@@ -5,7 +5,12 @@ const GTM_CONTAINER_ID = 'GTM-MVG3L93Z';
  * Leave empty until a production Ads account ID is configured.
  * Prefer firing Ads conversions from GTM when the AW ID is wired there.
  */
-const GOOGLE_ADS_ID: string = '';
+const GOOGLE_ADS_ID: string = 'AW-18380114797';
+/**
+ * Google Ads conversion action "Tour Booking Complete" (primary).
+ * Fired only on /booking-success after the booking API succeeded.
+ */
+const BOOKING_CONVERSION_SEND_TO = 'AW-18380114797/eBUhCMfsrbodEO2WqbxE';
 const CONSENT_KEY = 'google_consent';
 
 type ConsentValue = 'granted' | 'denied';
@@ -197,16 +202,23 @@ function configureGoogleTags(): void {
   }
 }
 
-function sendGaEvent(eventName: string, params: Record<string, unknown> = {}): void {
+function sendGaEvent(
+  eventName: string,
+  params: Record<string, unknown> = {},
+  options: { gtmEvent?: boolean } = {},
+): void {
   if (!isBrowser()) {
     return;
   }
-  if (!analyticsAllowed(getStoredConsent())) {
-    return;
-  }
+  // No consent check here: Consent Mode v2 (defaults in index.html) decides
+  // what Google may store. Without consent Google receives cookieless pings
+  // only, which it uses for modelled conversions. Dropping the event entirely
+  // meant most UK/EU bookings were never measured.
   ensureGtag();
   // Object form for GTM Custom Event triggers (Ads / GTM-only tags).
-  window.dataLayer.push({ event: eventName, ...params });
+  if (options.gtmEvent !== false) {
+    window.dataLayer.push({ event: eventName, ...params });
+  }
   // Arguments form for the direct GA4 gtag.js config (G-MLGT0JLHNQ).
   window.gtag?.('event', eventName, params);
 }
@@ -261,7 +273,9 @@ export function trackTourBookingSuccess(params: TourBookingSuccessParams): void 
     eventParams['travelers'] = params.travelers;
   }
 
-  sendGaEvent('tour_booking_success', eventParams);
+  // GA4 only. The Google Ads conversion fires once on /booking-success
+  // (trackBookingConversion), so skip the GTM Custom Event to avoid a duplicate.
+  sendGaEvent('tour_booking_success', eventParams, { gtmEvent: false });
 }
 
 /**
@@ -292,6 +306,15 @@ export function trackBookingConversion(
     params['value'] = value;
   }
   sendGaEvent('conversion_event_submit_lead_form', params);
+
+  // Google Ads "Tour Booking Complete": real booking value, deduped by order id.
+  ensureGtag();
+  window.gtag?.('event', 'conversion', {
+    send_to: BOOKING_CONVERSION_SEND_TO,
+    value: value > 0 ? value : 1,
+    currency,
+    transaction_id: orderNumber,
+  });
 }
 
 let whatsappClicksBound = false;
