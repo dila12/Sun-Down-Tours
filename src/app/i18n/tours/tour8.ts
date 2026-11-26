@@ -339,39 +339,39 @@ export const TOUR8: TourContent = {
   de: {
     title: '8 Tage Sri Lanka Privatreise | Safari, Kultur, Bergland & Strand',
     description:
-      'Eine unvergessliche 8 tagige Sri Lanka Privatreise mit Wilpattu Safari, Anuradhapura, Sigiriya, Kandy, Abenteuern in Ella und einem entspannten Aufenthalt an der Sudkuste.',
+      'Eine unvergessliche 8 tägige Sri Lanka Privatreise mit Wilpattu Safari, Anuradhapura, Sigiriya, Kandy, Abenteuern in Ella und einem entspannten Aufenthalt an der Südküste.',
     duration: '8 Tage',
     persons: '1-20 Personen',
     tourType: 'Rundreise',
     overview:
-      'Entdecken Sie Sri Lankas Tierwelt, antike Konigreiche, malerische Berge und goldene Strande auf dieser perfekt ausbalancierten 8 tagigen Reise. Diese Rundreise verbindet Safari Abenteuer, UNESCO Welterbestatten, Berglandschaften, Teeplantagen, Wasserfalle und entspannte Kustenerlebnisse mit Halbpension und privatem Transport.',
+      'Entdecken Sie Sri Lankas Tierwelt, antike Königreiche, malerische Berge und goldene Strande auf dieser perfekt ausbalancierten 8 tägigen Reise. Diese Rundreise verbindet Safari Abenteuer, UNESCO Welterbestätten, Berglandschaften, Teeplantagen, Wasserfälle und entspannte Küstenerlebnisse mit Halbpension und privatem Transport.',
     includes: PACKAGE_INCLUDES.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
-      'Acht Tage sind der ideale Zeitrahmen fur antike Konigreiche, das dramatische Hugelland und einen richtigen Strandabschluss, ohne Eile. Diese private Sri Lanka Rundreise verbindet den Sonnenuntergang am Pidurangala und den Lowenfelsen Sigiriya mit den Hohlentempeln von Dambulla, den Zahnreliquien Ritualen in Kandy und den Panoramen des Ambuluwawa Turms uber den Teeplantagen. In Ella erwarten Sie die Nine Arches Bridge, Little Adam\'s Peak und die Ravana Wasserfalle, bevor eine Leoparden Safari in Yala und zwei Nachte an der Kuste von Mirissa mit Whale Watching, Schildkroten Schnorcheln und Sonnenuntergangs Kajaktouren folgen. Sundown Tours beinhaltet sieben Nachte Halbpension in 4 Sterne Hotels, Flughafentransfers und einen englischsprachigen Chauffeur mit unbegrenzter Kilometerleistung in Ihrem Privatfahrzeug. Eintrittsgebuhren und optionale Wasseraktivitaten bleiben Ihnen selbst uberlassen, sodass Sie sich starker auf Tierwelt oder Strandzeit konzentrieren konnen. Jeder Tag verbindet UNESCO Kulturerbe mit hautnahen Erlebnissen  Katamaranfahrten im Dorf, Gewurzmarkte und Zimt Bootssafaris , die bei Bustouren oft fehlen.',
+      'Acht Tage sind der ideale Zeitrahmen für antike Königreiche, das dramatische Hügelland und einen richtigen Strandabschluss, ohne Eile. Diese private Sri Lanka Rundreise verbindet den Sonnenuntergang am Pidurangala und den Löwenfelsen Sigiriya mit den Hohlentempeln von Dambulla, den Zahnreliquien Ritualen in Kandy und den Panoramen des Ambuluwawa Turms über den Teeplantagen. In Ella erwarten Sie die Nine Arches Bridge, Little Adam\'s Peak und die Ravana Wasserfälle, bevor eine Leoparden Safari in Yala und zwei Nächte an der Küste von Mirissa mit Whale Watching, Schildkröten Schnorcheln und Sonnenuntergangs Kajaktouren folgen. Sundown Tours beinhaltet sieben Nächte Halbpension in 4 Sterne Hotels, Flughafentransfers und einen englischsprachigen Chauffeur mit unbegrenzter Kilometerleistung in Ihrem Privatfahrzeug. Eintrittsgebühren und optionale Wasseraktivitäten bleiben Ihnen selbst überlassen, sodass Sie sich starker auf Tierwelt oder Strandzeit konzentrieren können. Jeder Tag verbindet UNESCO Kulturerbe mit hautnahen Erlebnissen  Katamaranfahrten im Dorf, Gewurzmärkte und Zimt Bootssafaris , die bei Bustouren oft fehlen.',
     highlights: [
-      'Sonnenuntergang am Pidurangala, Lowenfelsen Sigiriya und UNESCO Hohlentempel von Dambulla',
+      'Sonnenuntergang am Pidurangala, Löwenfelsen Sigiriya und UNESCO Hohlentempel von Dambulla',
       'Heilige Zahnreliquie in Kandy, kulturelle Tanzshow und Aussichtspunkte am Ambuluwawa Turm',
       'Nine Arch Bridge in Ella, Little Adam\'s Peak und Jeep Safari im Yala Nationalpark',
-      'Wal und Delfinbeobachtung in Mirissa, Schildkroten Schnorcheln und Wasseraktivitaten bei Sonnenuntergang',
-      'Sieben Nachte Halbpension in sorgfaltig ausgewahlten 4 Sterne Hotels, mit privatem Chauffeur und Flughafentransfers',
+      'Wal und Delfinbeobachtung in Mirissa, Schildkröten Schnorcheln und Wasseraktivitäten bei Sonnenuntergang',
+      'Sieben Nächte Halbpension in sorgfältig ausgewählten 4 Sterne Hotels, mit privatem Chauffeur und Flughafentransfers',
     ],
     whoIsFor:
-      'Perfekt fur Erstbesucher, Hochzeitsreisende und aktive Familien, die Kultur, Tierwelt und Strandtage in einer Reise verbinden mochten. Whale Watching erfordert einen fruhen Start; fur Reisende, die mehr Tempelzeit statt Wasseraktivitaten bevorzugen, passen wir das Tempo an.',
+      'Perfekt für Erstbesucher, Hochzeitsreisende und aktive Familien, die Kultur, Tierwelt und Strandtage in einer Reise verbinden möchten. Whale Watching erfordert einen frühen Start; für Reisende, die mehr Tempelzeit statt Wasseraktivitäten bevorzugen, passen wir das Tempo an.',
     bestTimeNote:
-      'Dezember to April ist die beste Zeit fur die Walsaison in Mirissa und trockenes Wetter an der Sudkuste. Das Kultur Dreieck und das Hugelland eignen sich ganzjahrig; Yala kann um September kurzzeitig schliessen  wir passen die Parkwahl entsprechend an.',
+      'Dezember bis April ist die beste Zeit für die Walsaison in Mirissa und trockenes Wetter an der Südküste. Das Kultur Dreieck und das Hügelland eignen sich ganzjährig; Yala kann um September kurzzeitig schliessen  wir passen die Parkwahl entsprechend an.',
     faq: [
       {
-        q: 'Wie viele Hotelnachte sind in der 8 tagigen Tour enthalten?',
-        a: 'Das Paket umfasst sieben Nachte in 4 Sterne Halbpension Hotels entlang der Route sowie Abholung und Ruckfahrt zum Flughafen. Mittagessen, Parkeintrittsgebuhren und whale watching Bootstickets werden vor Ort bezahlt.',
+        q: 'Wie viele Hotelnächte sind in der 8 tägigen Tour enthalten?',
+        a: 'Das Paket umfasst sieben Nächte in 4 Sterne Halbpension Hotels entlang der Route sowie Abholung und Rückfahrt zum Flughafen. Mittagessen, Parkeintrittsgebühren und whale watching Bootstickets werden vor Ort bezahlt.',
       },
       {
         q: 'Ist Whale Watching in Mirissa garantiert?',
-        a: 'Walsichtungen sind von November bis April sehr haufig, aber die Natur ist unvorhersehbar. Wir buchen seriose Anbieter fur den besten Morgenslot; bei rauer See empfehlen wir alternativ Schildkroten Schnorcheln oder einen entspannten Strandmorgen.',
+        a: 'Walsichtungen sind von November bis April sehr häufig, aber die Natur ist unvorhersehbar. Wir buchen seriöse Anbieter für den besten Morgenslot; bei rauer See empfehlen wir alternativ Schildkröten Schnorcheln oder einen entspannten Strandmorgen.',
       },
       {
-        q: 'Konnen wir Pidurangala gegen den vollstandigen Aufstieg auf den Sigiriya Felsen tauschen?',
-        a: 'Absolut. Tag 2 konzentriert sich auf den Lowenfelsen Sigiriya, wahrend Tag 1 Pidurangala fur den Sonnenuntergang nutzt. Teilen Sie uns Ihr Fitnessniveau mit, und wir konnen einen Aufstieg umkehren oder streichen, um Ihre Knie zu schonen.',
+        q: 'Können wir Pidurangala gegen den vollständigen Aufstieg auf den Sigiriya Felsen tauschen?',
+        a: 'Absolut. Tag 2 konzentriert sich auf den Löwenfelsen Sigiriya, während Tag 1 Pidurangala für den Sonnenuntergang nutzt. Teilen Sie uns Ihr Fitnessniveau mit, und wir können einen Aufstieg umkehren oder streichen, um Ihre Knie zu schönen.',
       },
     ],
     days: [
@@ -380,15 +380,15 @@ export const TOUR8: TourContent = {
         activities: [
           { type: 'Ankunft', title: 'Ankunft' },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Pidurangala Felsen',
             description:
-              'Beginnen Sie Ihr Sri Lanka Abenteuer mit einer Wanderung zum Pidurangala Felsen, einem der spektakularsten Aussichtspunkte im Kulturdreieck. Uber antike Tempelanlagen und Felsformationen erreichen Sie den Gipfel und erleben einen unvergesslichen Sonnenuntergang mit Blick auf die Felsenfestung Sigiriya, uppige Walder und ruhige Seen.',
+              'Beginnen Sie Ihr Sri Lanka Abenteuer mit einer Wanderung zum Pidurangala Felsen, einem der spektakulärsten Aussichtspunkte im Kulturdreieck. Über antike Tempelanlagen und Felsformationen erreichen Sie den Gipfel und erleben einen unvergesslichen Sonnenuntergang mit Blick auf die Felsenfestung Sigiriya, üppige Wälder und ruhige Seen.',
           },
           {
             type: 'Unterkunft',
             title: 'Fresco Water Villa',
-            description: 'Ubernachtung im Hotel Fresco Water Villa (oder ahnlich)  Halbpension.',
+            description: 'Übernachtung im Hotel Fresco Water Villa (oder ähnlich)  Halbpension.',
             extra: ['4 Sterne Hotel (Premium)', 'Eigenes Bad', 'Abendessen'],
           },
         ],
@@ -397,34 +397,34 @@ export const TOUR8: TourContent = {
         title: 'Sigiriya & Dambulla',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Sigiriya Felsenfestung',
             description:
-              'Erkunden Sie die legendare Felsenfestung Sigiriya, eine UNESCO Welterbestatte und eines der beruhmtesten Wahrzeichen Sri Lankas. Die im 5. Jahrhundert von Konig Kashyapa errichtete Festung erhebt sich fast 200 Meter uber die Ebene und besticht durch Fresken, Gartenanlagen, die Spiegelwand und beeindruckende Ingenieurskunst.',
+              'Erkunden Sie die legendäre Felsenfestung Sigiriya, eine UNESCO Welterbestatte und eines der berühmtesten Wahrzeichen Sri Lankas. Die im 5. Jahrhundert von König Kashyapa errichtete Festung erhebt sich fast 200 Meter über die Ebene und besticht durch Fresken, Gartenanlagen, die Spiegelwand und beeindruckende Ingenieurskunst.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Dorf und Seeabenteuer Hiriwadunna',
             description:
-              'Erleben Sie das authentische Dorfleben Sri Lankas bei einem gefuhrten Besuch in Hiriwadunna. Durchqueren Sie malerische Landschaften, Seen und Felder, lernen Sie jahrhundertealte Traditionen kennen und unternehmen Sie eine ruhige Katamaran Fahrt uber den Dorfsee.',
+              'Erleben Sie das authentische Dorfleben Sri Lankas bei einem geführten Besuch in Hiriwadunna. Durchqueren Sie malerische Landschaften, Seen und Felder, lernen Sie jahrhundertealte Traditionen kennen und unternehmen Sie eine ruhige Katamaran Fahrt über den Dorfsee.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Hohlentempel von Dambulla',
             description:
-              'Besuchen Sie den prachtigen Hohlentempel von Dambulla, Sri Lankas grossten und besterhaltenen Hohlentempelkomplex und eine UNESCO Welterbestatte. Die uber 2.000 Jahre alte Pilgerstatte umfasst funf Hohlenschreine mit buddhistischen Wandmalereien und gut erhaltenen Statuen.',
+              'Besuchen Sie den prächtigen Hohlentempel von Dambulla, Sri Lankas grössten und besterhaltenen Hohlentempelkomplex und eine UNESCO Welterbestatte. Die über 2.000 Jahre alte Pilgerstätte umfasst fünf Hohlenschreine mit buddhistischen Wandmalereien und gut erhaltenen Statuen.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Dambulla Wirtschaftszentrum',
             description:
-              'Entdecken Sie das lebhafte Dambulla Economic Center, Sri Lankas grossten Grossmarkt fur Obst und Gemuse. Erleben Sie das geschaftige Treiben der Handler aus dem ganzen Land und die bunte Vielfalt an tropischen Fruchten, Gemuse und Gewurzen.',
+              'Entdecken Sie das lebhafte Dambulla Economic Center, Sri Lankas grössten Grossmarkt für Obst und Gemüse. Erleben Sie das geschäftige Treiben der Händler aus dem ganzen Land und die bunte Vielfalt an tropischen Früchten, Gemüse und Gewürzen.',
           },
           {
             type: 'Unterkunft',
             title: 'Fresco Water Villa',
-            description: 'Ubernachtung mit Halbpension.',
-            extra: ['Fruhstuck', 'Abendessen'],
+            description: 'Übernachtung mit Halbpension.',
+            extra: ['Frühstück', 'Abendessen'],
           },
         ],
       },
@@ -432,68 +432,68 @@ export const TOUR8: TourContent = {
         title: 'Kandy Stadtrundfahrt',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Sri Dalada Maligawa',
             description:
-              'Besuchen Sie den weltberuhmten Zahntempel (Sri Dalada Maligawa), eine der heiligsten buddhistischen Pilgerstatten und UNESCO Welterbestatte im historischen Kandy. Bewundern Sie die kandyanische Architektur, kunstvolle Schnitzereien und goldverzierte Schreine.',
+              'Besuchen Sie den weltberühmten Zahntempel (Sri Dalada Maligawa), eine der heiligsten buddhistischen Pilgerstatten und UNESCO Welterbestatte im historischen Kandy. Bewundern Sie die kandyanische Architektur, kunstvolle Schnitzereien und goldverzierte Schreine.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Kandy Lake Club  Kulturelle Tanzshow',
             description:
-              'Erleben Sie die lebendigen Traditionen Sri Lankas bei der beruhmten Kandy Tanzshow mit traditionellem Trommelspiel, energiegeladenen Volkstanzen, farbenprachtigen Kostumen sowie Feuerlauf und Feuerspuck Darbietungen.',
+              'Erleben Sie die lebendigen Traditionen Sri Lankas bei der berühmten Kandy Tanzshow mit traditionellem Trommelspiel, energiegeladenen Volkstanzen, farbenprächtigen Kostümen sowie Feuerlauf und Feuerspuck Darbietungen.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Sri Muthumariamman Tempel',
             description:
-              'Erkunden Sie den prachtvollen Sri Muthumariamman Tempel, einen der schonsten Hindutempel Sri Lankas. Bekannt fur seine farbenfrohe Architektur und detailreichen Skulpturen im drawidischen Stil, spiegelt er die multikulturelle Geschichte des Landes wider.',
+              'Erkunden Sie den prachtvollen Sri Muthumariamman Tempel, einen der schönsten Hindutempel Sri Lankas. Bekannt für seine farbenfrohe Architektur und detailreichen Skulpturen im drawidischen Stil, spiegelt er die multikulturelle Geschichte des Landes wider.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Nalanda Gedige',
             description:
-              'Entdecken Sie das geheimnisvolle Nalanda Gedige nahe Matale, eines der einzigartigsten historischen Monumente Sri Lankas. Das uber tausend Jahre alte Steinbauwerk vereint hinduistische und buddhistische Architektur inmitten friedlicher Landschaften.',
+              'Entdecken Sie das geheimnisvolle Nalanda Gedige nahe Matale, eines der einzigartigsten historischen Monumente Sri Lankas. Das über tausend Jahre alte Steinbauwerk vereint hinduistische und buddhistische Architektur inmitten friedlicher Landschaften.',
           },
           {
             type: 'Unterkunft',
             title: 'Hotel Topaz',
-            description: 'Ubernachtung im Hotel Topaz (oder ahnlich)  Halbpension.',
+            description: 'Übernachtung im Hotel Topaz (oder ähnlich)  Halbpension.',
             extra: ['4 Sterne Hotel (Premium)', 'Eigenes Bad'],
           },
         ],
       },
       {
-        title: 'Nuwara Eliya uber die Ramboda Wasserfalle',
+        title: 'Nuwara Eliya über die Ramboda Wasserfälle',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Royal Botanical Garden',
             description:
-              'Besuchen Sie die weltberuhmten Royal Botanical Gardens in Peradeniya, einen der grossten und schonsten botanischen Garten Asiens. Auf uber 147 Hektar wachsen mehr als 4.000 Pflanzenarten  seltene Orchideen, eine Palmenallee, Heilpflanzen und tropische Blutenbaume.',
+              'Besuchen Sie die weltberühmten Royal Botanical Gardens in Peradeniya, einen der grössten und schönsten botanischen Garten Asiens. Auf über 147 Hektar wachsen mehr als 4.000 Pflanzenarten  seltene Orchideen, eine Palmenallee, Heilpflanzen und tropische Blutenbäume.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Ambuluwawa Turm',
             description:
-              'Besteigen Sie den beruhmten Ambuluwawa Turm im gleichnamigen Biodiversitatskomplex, einen der einzigartigsten Aussichtspunkte Sri Lankas. Auf einem Berggipfel gelegen, bietet er einen 360 Grad Panoramablick auf Bergketten, Walder, Flusse, Teeplantagen und Dorfer.',
+              'Besteigen Sie den berühmten Ambuluwawa Turm im gleichnamigen Biodiversitätskomplex, einen der einzigartigsten Aussichtspunkte Sri Lankas. Auf einem Berggipfel gelegen, bietet er einen 360 Grad Panoramablick auf Bergketten, Wälder, Flüsse, Teeplantagen und Dörfer.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Bluefield Teefabrik',
             description:
-              'Entdecken Sie das Erbe des Ceylon Tees bei einem gefuhrten Besuch der bekannten Bluefield Teefabrik in Nuwara Eliya. Inmitten uppiger Teeplantagen und nebelverhangener Hugel erfahren Sie alles uber den traditionellen Herstellungsprozess vom Blattpflucken bis zur fertigen Tasse.',
+              'Entdecken Sie das Erbe des Ceylon Tees bei einem geführten Besuch der bekannten Bluefield Teefabrik in Nuwara Eliya. Inmitten üppiger Teeplantagen und nebelverhangener Hügel erfahren Sie alles über den traditionellen Herstellungsprozess vom Blattpflücken bis zur fertigen Tasse.',
           },
           {
-            type: 'Gefuhrte Tour',
-            title: 'Aussichtspunkt Ramboda Wasserfalle',
+            type: 'Geführte Tour',
+            title: 'Aussichtspunkt Ramboda Wasserfälle',
             description:
-              'Geniessen Sie spektakulare Ausblicke auf die Ramboda Wasserfalle, einen der hochsten und malerischsten Wasserfalle Sri Lankas. Umgeben von Teeplantagen und nebligen Berglandschaften sturzt der Wasserfall uber schroffe Felsen  ein beeindruckendes Naturschauspiel.',
+              'Geniessen Sie spektakuläre Ausblicke auf die Ramboda Wasserfälle, einen der höchsten und malerischsten Wasserfälle Sri Lankas. Umgeben von Teeplantagen und nebligen Berglandschaften stürzt der Wasserfall über schroffe Felsen  ein beeindruckendes Naturschauspiel.',
           },
           {
             type: 'Unterkunft',
             title: 'Ramboda Falls Hotel',
-            description: 'Ubernachtung im Ramboda Falls Hotel (oder ahnlich)  Halbpension.',
+            description: 'Übernachtung im Ramboda Falls Hotel (oder ähnlich)  Halbpension.',
             extra: ['4 Sterne Hotel (Premium)', 'Eigenes Bad'],
           },
         ],
@@ -502,93 +502,93 @@ export const TOUR8: TourContent = {
         title: 'Ella Abenteuer',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Nine Arches Bridge',
             description:
-              'Besuchen Sie die beruhmte Nine Arches Bridge, eines der meistfotografierten Wahrzeichen Sri Lankas und ein Meisterwerk kolonialer Eisenbahnbaukunst. Die aus Stein errichtete Brucke inmitten von Teeplantagen ist bis heute in Betrieb.',
+              'Besuchen Sie die berühmte Nine Arches Bridge, eines der meistfotografierten Wahrzeichen Sri Lankas und ein Meisterwerk kolonialer Eisenbahnbaukunst. Die aus Stein errichtete Brücke inmitten von Teeplantagen ist bis heute in Betrieb.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Lake Gregory',
             description:
-              'Geniessen Sie einen entspannten Besuch am malerischen Lake Gregory, einer der beliebtesten Freizeitattraktionen von Nuwara Eliya. Umgeben von Berglandschaften und kuhlem Hochlandklima ladt der See zu Bootsfahrten, Spaziergangen und Fotografie ein.',
+              'Geniessen Sie einen entspannten Besuch am malerischen Lake Gregory, einer der beliebtesten Freizeitattraktionen von Nuwara Eliya. Umgeben von Berglandschaften und kühlem Hochlandklima lädt der See zu Bootsfahrten, Spaziergängen und Fotografie ein.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Little Adam’s Peak',
             description:
-              'Wandern Sie zum Little Adam’s Peak, einem der beliebtesten Aussichtspunkte Ellas. Der leichte, lohnende Aufstieg fuhrt durch Teeplantagen und grune Hugel bis zum Gipfel, wo ein 360 Grad Panoramablick auf die Ella Gap und die Taler wartet.',
+              'Wandern Sie zum Little Adam’s Peak, einem der beliebtesten Aussichtspunkte Ellas. Der leichte, lohnende Aufstieg führt durch Teeplantagen und grüne Hügel bis zum Gipfel, wo ein 360 Grad Panoramablick auf die Ella Gap und die Taler wartet.',
           },
           {
             type: 'Unterkunft',
             title: 'La Ella Breeze Hotel',
-            description: 'Ubernachtung im La Ella Breeze Hotel (oder ahnlich)  Halbpension.',
-            extra: ['4 Sterne Hotel (Premium)', 'Fruhstuck', 'Eigenes Bad', 'Abendessen'],
+            description: 'Übernachtung im La Ella Breeze Hotel (oder ähnlich)  Halbpension.',
+            extra: ['4 Sterne Hotel (Premium)', 'Frühstück', 'Eigenes Bad', 'Abendessen'],
           },
         ],
       },
       {
-        title: 'Yala Nationalpark & Ravana Wasserfalle',
+        title: 'Yala Nationalpark & Ravana Wasserfälle',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Yala Nationalpark',
             description:
-              'Erleben Sie eine unvergessliche Safari im Yala Nationalpark, Sri Lankas beruhmtestem Park und einem der besten Orte Asiens, um wilde Leoparden zu beobachten. Der Park beherbergt Elefanten, Lippenbaren, Krokodile, Sikahirsche, Wildschweine, Buffel und uber 215 Vogelarten.',
+              'Erleben Sie eine unvergessliche Safari im Yala Nationalpark, Sri Lankas berühmtestem Park und einem der besten Orte Asiens, um wilde Leoparden zu beobachten. Der Park beherbergt Elefanten, Lippenbären, Krokodile, Sikahirsche, Wildschweine, Büffel und über 215 Vogelarten.',
           },
           {
-            type: 'Gefuhrte Tour',
-            title: 'Ravana Wasserfalle',
+            type: 'Geführte Tour',
+            title: 'Ravana Wasserfälle',
             description:
-              'Besuchen Sie die atemberaubenden Ravana Wasserfalle, eines der schonsten und bekanntesten Wasserfalle Sri Lankas inmitten der Berge von Ella. Der Legende nach versteckte Konig Ravana hier Prinzessin Sita in nahegelegenen Hohlen.',
+              'Besuchen Sie die atemberaubenden Ravana Wasserfälle, eines der schönsten und bekanntesten Wasserfälle Sri Lankas inmitten der Berge von Ella. Der Legende nach versteckte König Ravana hier Prinzessin Sita in nahegelegenen Hohlen.',
           },
           {
             type: 'Unterkunft',
             title: 'Mandara Resort Hotel',
-            description: 'Ubernachtung in Mirissa.',
-            extra: ['Fruhstuck & Abendessen inklusive', '4 Sterne Hotel'],
+            description: 'Übernachtung in Mirissa.',
+            extra: ['Frühstück & Abendessen inklusive', '4 Sterne Hotel'],
           },
         ],
       },
       {
-        title: 'Mirissa  Whale Watching & Wasseraktivitaten',
+        title: 'Mirissa  Whale Watching & Wasseraktivitäten',
         activities: [
           {
             type: 'Whale Watching',
             title: 'Wal und Delfinbeobachtung in Mirissa',
             description:
-              'Erleben Sie ein unvergessliches Whale und Dolphin Watching Abenteuer in Mirissa, Sri Lankas fuhrendem Ziel fur Meereswildtiere. Fahren Sie hinaus in den Indischen Ozean auf der Suche nach Blauwalen, Pottwalen, Bryde Walen und verspielten Delfinschulen.',
+              'Erleben Sie ein unvergessliches Whale und Dolphin Watching Abenteuer in Mirissa, Sri Lankas fuhrendem Ziel für Meereswildtiere. Fahren Sie hinaus in den Indischen Ozean auf der Suche nach Blauwalen, Pottwalen, Bryde Walen und verspielten Delfinschulen.',
           },
           {
             type: 'Schnorcheln',
             title: 'Schnorchel Erlebnis mit Walen in Mirissa',
             description:
-              'Entdecken Sie die farbenfrohe Unterwasserwelt Mirissas bei einem spannenden Schnorchelausflug in kristallklarem, tropischem Wasser. Erkunden Sie bunte Korallenformationen und eine vielfaltige Riff Tierwelt entlang der Sudkuste Sri Lankas.',
+              'Entdecken Sie die farbenfrohe Unterwasserwelt Mirissas bei einem spannenden Schnorchelausflug in kristallklarem, tropischem Wasser. Erkunden Sie bunte Korallenformationen und eine vielfältige Riff Tierwelt entlang der Südküste Sri Lankas.',
           },
           {
             type: 'Schnorcheln',
-            title: 'Schildkroten Schnorchelabenteuer in Mirissa',
+            title: 'Schildkröten Schnorchelabenteuer in Mirissa',
             description:
-              'Schwimmen Sie mit anmutigen Meeresschildkroten im warmen Wasser von Mirissa  eines der beliebtesten Meereserlebnisse Sri Lankas. Beobachten Sie Grune Meeresschildkroten und Karettschildkroten zwischen Korallenriffen und tropischen Fischen.',
+              'Schwimmen Sie mit anmutigen Meeresschildkröten im warmen Wasser von Mirissa  eines der beliebtesten Meereserlebnisse Sri Lankas. Beobachten Sie Grüne Meeresschildkröten und Karettschildkröten zwischen Korallenriffen und tropischen Fischen.',
           },
           {
-            type: 'Wasseraktivitat',
+            type: 'Wasseraktivität',
             title: 'Sonnenuntergangs Kajaktour in Mirissa',
             description:
-              'Erleben Sie einen tropischen Sonnenuntergang bei einer ruhigen Kajaktour entlang der malerischen Kuste von Mirissa, wahrend sich der Himmel in Orange, Rosa und Goldtone verfarbt.',
+              'Erleben Sie einen tropischen Sonnenuntergang bei einer ruhigen Kajaktour entlang der malerischen Küste von Mirissa, während sich der Himmel in Orange, Rosa und Goldtone verfärbt.',
           },
           {
             type: 'Bootsfahrt',
             title: 'Sonnenuntergangs Bootsfahrt in Mirissa',
             description:
-              'Gehen Sie an Bord fur eine entspannte Sonnenuntergangs Bootsfahrt in Mirissa mit Panoramablick auf die Sudkuste Sri Lankas. Beobachten Sie, wie die Sonne uber dem Indischen Ozean versinkt  ein romantisches Erlebnis fur die ganze Familie.',
+              'Gehen Sie an Bord für eine entspannte Sonnenuntergangs Bootsfahrt in Mirissa mit Panoramablick auf die Südküste Sri Lankas. Beobachten Sie, wie die Sonne über dem Indischen Ozean versinkt  ein romantisches Erlebnis für die ganze Familie.',
           },
           {
             type: 'Unterkunft',
             title: 'Mandara Resort Hotel',
             description:
-              'Verbringen Sie eine komfortable Ubernachtung im Mandara Resort Hotel oder einem ahnlichen Strandhotel in Mirissa. Das Paket beinhaltet Halbpension mit Fruhstuck und Abendessen fur einen angenehmen Aufenthalt an Sri Lankas schoner Sudkuste.',
-            extra: ['4 Sterne Hotel (Premium)', 'Fruhstuck inklusive', 'Eigenes Bad', 'Abendessen inklusive'],
+              'Verbringen Sie eine komfortable Übernachtung im Mandara Resort Hotel oder einem ähnlichen Strandhotel in Mirissa. Das Paket beinhaltet Halbpension mit Frühstück und Abendessen für einen angenehmen Aufenthalt an Sri Lankas schöner Südküste.',
+            extra: ['4 Sterne Hotel (Premium)', 'Frühstück inklusive', 'Eigenes Bad', 'Abendessen inklusive'],
           },
         ],
       },
@@ -599,19 +599,19 @@ export const TOUR8: TourContent = {
             type: 'Natur und Kulturerlebnis',
             title: 'Coconut Tree Hill Mirissa',
             description:
-              'Besuchen Sie den ikonischen Coconut Tree Hill in Mirissa, einen der meistfotografierten Kustenaussichtspunkte Sri Lankas. Auf einer Klippe uber dem turkisblauen Indischen Ozean gelegen, saumen hohe Kokospalmen diese malerische Landschaft.',
+              'Besuchen Sie den ikonischen Coconut Tree Hill in Mirissa, einen der meistfotografierten Küstenaussichtspunkte Sri Lankas. Auf einer Klippe über dem türkisblauen Indischen Ozean gelegen, säumen hohe Kokospalmen diese malerische Landschaft.',
           },
           {
             type: 'Naturschutz',
-            title: 'Meeresschildkroten Schutzprojekt',
+            title: 'Meeresschildkröten Schutzprojekt',
             description:
-              'Besuchen Sie ein Meeresschildkroten Schutzzentrum an der Sudkuste und erfahren Sie mehr uber den Schutz der Meeresfauna, Brutprogramme und Rehabilitationsmassnahmen.',
+              'Besuchen Sie ein Meeresschildkröten Schutzzentrum an der Südküste und erfahren Sie mehr über den Schutz der Meeresfauna, Brutprogramme und Rehabilitationsmassnahmen.',
           },
           {
             type: 'Bootssafari',
             title: 'Madu Fluss Safari',
             description:
-              'Geniessen Sie eine malerische Bootssafari durch die Mangrovenwalder und kleinen Inseln des Madu Flusses. Entdecken Sie den lokalen Zimtanbau und die vielfaltige Feuchtgebietswelt.',
+              'Geniessen Sie eine malerische Bootssafari durch die Mangrovenwalder und kleinen Inseln des Madu Flusses. Entdecken Sie den lokalen Zimtanbau und die vielfältige Feuchtgebietswelt.',
           },
           { type: 'Abreise', title: 'Abreisetransfer' },
         ],
@@ -619,59 +619,59 @@ export const TOUR8: TourContent = {
     ],
   },
   fr: {
-    title: 'Circuit Prive de 8 Jours au Sri Lanka | Safari, Culture, Montagnes & Plage',
+    title: 'Circuit Privé de 8 Jours au Sri Lanka | Safari, Culture, Montagnes & Plage',
     description:
-      'Un circuit prive inoubliable de 8 jours au Sri Lanka, avec le safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, les aventures d’Ella et un sejour reposant sur la cote sud.',
+      'Un circuit privé inoubliable de 8 jours au Sri Lanka, avec le safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, les aventures d’Ella et un séjour reposant sur la côte sud.',
     duration: '8 jours',
     persons: '1-20 personnes',
     tourType: 'Circuit',
     overview:
-      'Decouvrez la faune, les royaumes antiques, les montagnes pittoresques et les plages dorees du Sri Lanka lors de ce circuit de 8 jours parfaitement equilibre. Ce voyage combine safari, sites classes UNESCO, paysages de montagne, plantations de the, cascades et detente cotiere, avec hebergement en demi pension et transport prive.',
+      'Découvrez la faune, les royaumes antiques, les montagnes pittoresques et les plages dorées du Sri Lanka lors de ce circuit de 8 jours parfaitement équilibre. Ce voyage combine safari, sites classes UNESCO, paysages de montagne, plantations de the, cascades et détente côtière, avec hébergement en demi pension et transport privé.',
     includes: PACKAGE_INCLUDES.fr,
     excludes: PACKAGE_EXCLUDES.fr,
     seoIntro:
-      'Huit jours, c’est la duree ideale pour decouvrir des royaumes anciens, le spectaculaire pays des collines et une vraie conclusion en bord de mer, sans se presser. Ce circuit prive au Sri Lanka associe le coucher de soleil sur Pidurangala et le Rocher du Lion de Sigiriya aux temples grottes de Dambulla, aux rituels de la Relique de la Dent a Kandy et aux panoramas de la tour d’Ambuluwawa au dessus des plantations de the. Ella offre le pont Nine Arches, Little Adam’s Peak et les chutes de Ravana, avant un safari aux leopards a Yala et deux nuits sur la cote de Mirissa pour l’observation des baleines, la plongee avec les tortues et le kayak au coucher du soleil. Sundown Tours inclut sept nuits en demi pension dans des hotels 4 etoiles, les transferts aeroport et un chauffeur anglophone au kilometrage illimite dans votre vehicule prive. Les frais d’entree et les activites nautiques optionnelles restent a votre discretion, afin que vous puissiez privilegier la faune ou le temps de plage. Chaque jour associe patrimoine UNESCO et experiences immersives sorties en catamaran de village, marches d’epices et safaris en bateau a cannelle que les circuits en autocar omettent souvent.',
+      'Huit jours, c’est la durée idéale pour découvrir des royaumes anciens, le spectaculaire pays des collines et une vraie conclusion en bord de mer, sans se presser. Ce circuit privé au Sri Lanka associe le coucher de soleil sur Pidurangala et le Rocher du Lion de Sigiriya aux temples grottes de Dambulla, aux rituels de la Relique de la Dent à Kandy et aux panoramas de la tour d’Ambuluwawa au dessus des plantations de the. Ella offre le pont Nine Arches, Little Adam’s Peak et les chutes de Ravana, avant un safari aux léopards à Yala et deux nuits sur la côte de Mirissa pour l’observation des baleines, la plongée avec les tortues et le kayak au coucher du soleil. Sundown Tours inclut sept nuits en demi pension dans des hôtels 4 étoiles, les transferts aéroport et un chauffeur anglophone au kilométrage illimité dans votre véhicule privé. Les frais d’entrée et les activités nautiques optionnelles restent à votre discrétion, afin que vous puissiez privilégier la faune ou le temps de plage. Chaque jour associe patrimoine UNESCO et expériences immersives sorties en catamaran de village, marches d’épices et safaris en bateau a cannelle que les circuits en autocar omettent souvent.',
     highlights: [
-      'Coucher de soleil a Pidurangala, Rocher du Lion de Sigiriya et temples grottes UNESCO de Dambulla',
-      'Relique de la Dent Sacree a Kandy, spectacle de danse traditionnelle et points de vue de la tour d’Ambuluwawa',
-      'Nine Arch Bridge a Ella, Little Adam’s Peak et safari en jeep dans le parc national de Yala',
-      'Observation des baleines et dauphins a Mirissa, plongee avec les tortues et activites nautiques au coucher du soleil',
-      'Sept nuits en demi pension dans des hotels 4 etoiles soigneusement selectionnes, avec chauffeur prive et transferts aeroport',
+      'Coucher de soleil à Pidurangala, Rocher du Lion de Sigiriya et temples grottes UNESCO de Dambulla',
+      'Relique de la Dent Sacrée à Kandy, spectacle de danse traditionnelle et points de vue de la tour d’Ambuluwawa',
+      'Nine Arch Bridge à Ella, Little Adam’s Peak et safari en jeep dans le parc national de Yala',
+      'Observation des baleines et dauphins à Mirissa, plongée avec les tortues et activités nautiques au coucher du soleil',
+      'Sept nuits en demi pension dans des hôtels 4 étoiles soigneusement sélectionnés, avec chauffeur privé et transferts aéroport',
     ],
     whoIsFor:
-      'Parfait pour les primo visiteurs, les jeunes maries et les familles actives qui souhaitent combiner culture, faune et journees a la plage dans un seul itineraire. L’observation des baleines necessite un depart matinal ; nous adaptons le rythme pour les voyageurs preferant plus de temps dans les temples que d’activites marines.',
+      'Parfait pour les primo visiteurs, les jeunes mariés et les familles actives qui souhaitent combiner culture, faune et journées à la plage dans un seul itinéraire. L’observation des baleines nécessité un départ matinal ; nous adaptons le rythme pour les voyageurs préférant plus de temps dans les temples que d’activités marines.',
     bestTimeNote:
-      'Decembre avril est ideal pour la saison des baleines a Mirissa et un temps sec sur la cote sud. Le Triangle culturel et le pays des collines se visitent toute l’annee ; Yala peut fermer brievement autour de septembre nous ajustons le choix du parc en consequence.',
+      'Décembre avril est idéal pour la saison des baleines à Mirissa et un temps sec sur la côte sud. Le Triangle culturel et le pays des collines se visitent toute l’année ; Yala peut fermer brièvement autour de septembre nous ajustons le choix du parc en conséquence.',
     faq: [
       {
-        q: 'Combien de nuits d’hotel sont incluses dans le circuit de 8 jours ?',
-        a: 'Le forfait couvre sept nuits en hotels 4 etoiles en demi pension le long du parcours, ainsi que la prise en charge et la depose a l’aeroport. Les dejeuners, les frais d’entree des parcs et les billets de bateau pour l’observation des baleines sont payes sur place.',
+        q: 'Combien de nuits d’hôtel sont incluses dans le circuit de 8 jours ?',
+        a: 'Le forfait couvre sept nuits en hôtels 4 étoiles en demi pension le long du parcours, ainsi que la prise en charge et la déposé à l’aéroport. Les déjeuners, les frais d’entrée des parcs et les billets de bateau pour l’observation des baleines sont payes sur place.',
       },
       {
-        q: 'L’observation des baleines a Mirissa est elle garantie ?',
-        a: 'Les observations de baleines sont tres frequentes de novembre a avril, mais la nature reste imprevisible. Nous reservons des operateurs reputes pour le meilleur creneau matinal ; en cas de mer agitee, nous proposons plutot la plongee avec les tortues ou une matinee plage detendue.',
+        q: 'L’observation des baleines à Mirissa est elle garantie ?',
+        a: 'Les observations de baleines sont très fréquentes de novembre a avril, mais la nature reste imprévisible. Nous réservons des opérateurs réputés pour le meilleur créneau matinal ; en cas de mer agitée, nous proposons plutôt la plongée avec les tortues ou une matinée plage détendue.',
       },
       {
-        q: 'Peut on remplacer Pidurangala par l’ascension complete du rocher de Sigiriya ?',
-        a: 'Bien sur. Le jour 2 est consacre au Rocher du Lion de Sigiriya tandis que le jour 1 utilise Pidurangala pour le coucher de soleil. Indiquez nous votre niveau de forme physique et nous pouvons inverser ou supprimer une ascension pour preserver vos genoux.',
+        q: 'Peut on remplacer Pidurangala par l’ascension complète du rocher de Sigiriya ?',
+        a: 'Bien sur. Le jour 2 est consacre au Rocher du Lion de Sigiriya tandis que le jour 1 utilise Pidurangala pour le coucher de soleil. Indiquez nous votre niveau de forme physique et nous pouvons inverser ou supprimer une ascension pour préserver vos genoux.',
       },
     ],
     days: [
       {
-        title: 'Arrivee & Rocher de Pidurangala',
+        title: 'Arrivée & Rocher de Pidurangala',
         activities: [
-          { type: 'Arrivee', title: 'Arrivee' },
+          { type: 'Arrivée', title: 'Arrivée' },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Rocher de Pidurangala',
             description:
-              'Debutez votre aventure sri lankaise par une randonnee memorable jusqu’au rocher de Pidurangala, l’un des points de vue les plus spectaculaires du Triangle Culturel. Grimpez a travers d’anciens sites de temples et des formations rocheuses jusqu’au sommet, ou un coucher de soleil inoubliable devoile la forteresse de Sigiriya, les forets luxuriantes et les lacs paisibles.',
+              'Debutez votre aventure sri lankaise par une randonnée mémorable jusqu’au rocher de Pidurangala, l’un des points de vue les plus spectaculaires du Triangle Culturel. Grimpez à travers d’anciens sites de temples et des formations rocheuses jusqu’au sommet, ou un coucher de soleil inoubliable dévoile la forteresse de Sigiriya, les forêts luxuriantes et les lacs paisibles.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Fresco Water Villa',
-            description: 'Hebergement a l’hotel Fresco Water Villa (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Salle de bain privee', 'Diner'],
+            description: 'Hébergement à l’hôtel Fresco Water Villa (ou similaire), en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée', 'Diner'],
           },
         ],
       },
@@ -679,34 +679,34 @@ export const TOUR8: TourContent = {
         title: 'Sigiriya & Dambulla',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Rocher du Lion de Sigiriya',
             description:
-              'Explorez la legendaire forteresse du Rocher du Lion de Sigiriya, site classe UNESCO et l’un des monuments les plus emblematiques du Sri Lanka. Construite au Ve siecle par le roi Kashyapa, cette citadelle s’eleve a pres de 200 metres au dessus de la plaine et presente fresques, jardins, mur des miroirs et prouesses d’ingenierie remarquables.',
+              'Explorez la légendaire forteresse du Rocher du Lion de Sigiriya, site classe UNESCO et l’un des monuments les plus emblématiques du Sri Lanka. Construite au Ve siècle par le roi Kashyapa, cette citadelle s’élevé a près de 200 mètres au dessus de la plaine et présente fresques, jardins, mur des miroirs et prouesses d’ingénierie remarquables.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Village et lac de Hiriwadunna',
             description:
-              'Vivez la vie rurale authentique du Sri Lanka lors d’une visite guidee du village traditionnel de Hiriwadunna. Traversez une campagne pittoresque, des lacs et des rizieres tout en decouvrant des traditions seculaires, avant une paisible balade en catamaran sur le lac du village.',
+              'Vivez la vie rurale authentique du Sri Lanka lors d’une visite guidée du village traditionnel de Hiriwadunna. Traversez une campagne pittoresque, des lacs et des rizières tout en découvrant des traditions séculaires, avant une paisible balade en catamaran sur le lac du village.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Temple des Grottes de Dambulla',
             description:
-              'Visitez le magnifique Temple des Grottes de Dambulla, le plus grand et le mieux preserve complexe de grottes du Sri Lanka, classe UNESCO. Vieux de plus de 2 000 ans, ce lieu de pelerinage abrite cinq sanctuaires ornes de fresques bouddhistes et de statues remarquablement conservees.',
+              'Visitez le magnifique Temple des Grottes de Dambulla, le plus grand et le mieux préservé complexe de grottes du Sri Lanka, classe UNESCO. Vieux de plus de 2 000 ans, ce lieu de pèlerinage abrite cinq sanctuaires ornés de fresques bouddhistes et de statues remarquablement conservées.',
           },
           {
-            type: 'Visite guidee',
-            title: 'Marche economique de Dambulla',
+            type: 'Visite guidée',
+            title: 'Marche économique de Dambulla',
             description:
-              'Explorez le marche de gros de Dambulla, le plus grand marche de fruits et legumes du Sri Lanka. Decouvrez l’effervescence des commercants venus de toute l’ile et la variete coloree de fruits tropicaux, legumes et epices.',
+              'Explorez le marche de gros de Dambulla, le plus grand marche de fruits et légumes du Sri Lanka. Découvrez l’effervescence des commerçants venus de toute l’ile et la variété colorée de fruits tropicaux, légumes et épices.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Fresco Water Villa',
             description: 'Nuit en demi pension.',
-            extra: ['Petit dejeuner', 'Diner'],
+            extra: ['Petit déjeuner', 'Diner'],
           },
         ],
       },
@@ -714,34 +714,34 @@ export const TOUR8: TourContent = {
         title: 'Visite de la ville de Kandy',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Sri Dalada Maligawa',
             description:
-              'Visitez le celebre Temple de la Dent Sacree (Sri Dalada Maligawa), l’un des sites de pelerinage bouddhistes les plus sacres au monde et un site classe UNESCO dans la ville historique de Kandy. Admirez son architecture kandyenne, ses sculptures raffinees et ses sanctuaires aux toits dores.',
+              'Visitez le célèbre Temple de la Dent Sacrée (Sri Dalada Maligawa), l’un des sites de pèlerinage bouddhistes les plus sacrés au monde et un site classe UNESCO dans la ville historique de Kandy. Admirez son architecture kandyenne, ses sculptures raffinées et ses sanctuaires aux toits dorés.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Kandy Lake Club  Spectacle de danse culturelle',
             description:
-              'Decouvrez les traditions vivantes du Sri Lanka lors du celebre spectacle de danse de Kandy, avec percussions traditionnelles, danses folkloriques energiques, costumes colores et numeros de marche sur le feu.',
+              'Découvrez les traditions vivantes du Sri Lanka lors du célèbre spectacle de danse de Kandy, avec percussions traditionnelles, danses folkloriques énergiques, costumes colorés et numéros de marche sur le feu.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Temple Sri Muthumariamman',
             description:
-              'Explorez le magnifique temple Sri Muthumariamman, l’un des plus beaux temples hindous du Sri Lanka. Repute pour son architecture coloree de style dravidien et ses sculptures detaillees, il symbolise l’heritage multiculturel du pays.',
+              'Explorez le magnifique temple Sri Muthumariamman, l’un des plus beaux temples hindous du Sri Lanka. Réputé pour son architecture colorée de style dravidien et ses sculptures détaillées, il symbolise l’héritage multiculturel du pays.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Nalanda Gedige',
             description:
-              'Decouvrez le mysterieux Nalanda Gedige, pres de Matale, l’un des monuments historiques les plus singuliers du Sri Lanka. Cette structure en pierre vieille de plus de mille ans mele influences hindoues et bouddhistes dans un cadre paisible.',
+              'Découvrez le mystérieux Nalanda Gedige, près de Matale, l’un des monuments historiques les plus singuliers du Sri Lanka. Cette structure en pierre vieille de plus de mille ans mêle influences hindoues et bouddhistes dans un cadre paisible.',
           },
           {
-            type: 'Hebergement',
-            title: 'Hotel Topaz',
-            description: 'Hebergement a l’Hotel Topaz (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Salle de bain privee'],
+            type: 'Hébergement',
+            title: 'Hôtel Topaz',
+            description: 'Hébergement à l’Hôtel Topaz (ou similaire), en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée'],
           },
         ],
       },
@@ -749,63 +749,63 @@ export const TOUR8: TourContent = {
         title: 'Nuwara Eliya via les chutes de Ramboda',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Jardins botaniques royaux',
             description:
-              'Explorez les celebres jardins botaniques royaux de Peradeniya, l’un des plus grands et plus beaux jardins botaniques d’Asie. Sur plus de 147 hectares, decouvrez plus de 4 000 especes de plantes, dont des orchidees rares, une allee de palmiers et des plantes medicinales.',
+              'Explorez les célèbres jardins botaniques royaux de Peradeniya, l’un des plus grands et plus beaux jardins botaniques d’Asie. Sur plus de 147 hectares, découvrez plus de 4 000 espèces de plantes, dont des orchidées rares, une allée de palmiers et des plantes médicinales.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Tour d’Ambuluwawa',
             description:
-              'Visitez le complexe de biodiversite d’Ambuluwawa et grimpez a sa celebre tour, l’un des points de vue les plus originaux du Sri Lanka. Perchee au sommet d’une montagne, elle offre une vue panoramique a 360° sur les chaines montagneuses, forets, rivieres et plantations de the.',
+              'Visitez le complexe de biodiversité d’Ambuluwawa et grimpez a sa célèbre tour, l’un des points de vue les plus originaux du Sri Lanka. Perchée au sommet d’une montagne, elle offre une vue panoramique à 360° sur les chaines montagneuses, forêts, rivières et plantations de the.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Fabrique de the Bluefield',
             description:
-              'Decouvrez l’heritage du the de Ceylan lors d’une visite guidee de la reputee usine Bluefield a Nuwara Eliya. Au coeur de plantations vallonnees et de collines embrumees, apprenez tout du processus de fabrication du the, de la cueillette a la tasse.',
+              'Découvrez l’héritage du the de Ceylan lors d’une visite guidée de la réputée usine Bluefield à Nuwara Eliya. Au coeur de plantations vallonnees et de collines embrumees, apprenez tout du processus de fabrication du the, de la cueillette à la tasse.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Point de vue des chutes de Ramboda',
             description:
-              'Admirez les spectaculaires chutes de Ramboda, parmi les plus hautes et les plus pittoresques du Sri Lanka. Nichee entre plantations de the et paysages montagneux embrumes, la cascade devale des falaises rocheuses pour un spectacle naturel impressionnant.',
+              'Admirez les spectaculaires chutes de Ramboda, parmi les plus hautes et les plus pittoresques du Sri Lanka. Nichée entre plantations de the et paysages montagneux embrumes, la cascade dévale des falaises rocheuses pour un spectacle naturel impressionnant.',
           },
           {
-            type: 'Hebergement',
-            title: 'Ramboda Falls Hotel',
-            description: 'Hebergement au Ramboda Falls Hotel (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Salle de bain privee'],
+            type: 'Hébergement',
+            title: 'Ramboda Falls Hôtel',
+            description: 'Hébergement au Ramboda Falls Hôtel (ou similaire), en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée'],
           },
         ],
       },
       {
-        title: 'Aventures a Ella',
+        title: 'Aventures à Ella',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Nine Arches Bridge',
             description:
-              'Visitez l’emblematique Nine Arches Bridge, l’un des sites les plus photographies du Sri Lanka et un chef d’oeuvre de l’ingenierie ferroviaire coloniale. Ce pont de pierre, construit sans acier au coeur des plantations de the d’Ella, reste aujourd’hui un pont ferroviaire actif.',
+              'Visitez l’emblématique Nine Arches Bridge, l’un des sites les plus photographies du Sri Lanka et un chef d’oeuvre de l’ingénierie ferroviaire coloniale. Ce pont de pierre, construit sans acier au coeur des plantations de the d’Ella, reste aujourd’hui un pont ferroviaire actif.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Lake Gregory',
             description:
-              'Profitez d’une visite reposante au pittoresque lac Gregory, l’une des attractions les plus populaires de Nuwara Eliya. Entoure de paysages montagneux et d’un climat frais, il invite a la balade, la photographie et les activites nautiques.',
+              'Profitez d’une visite reposante au pittoresque lac Gregory, l’une des attractions les plus populaires de Nuwara Eliya. Entoure de paysages montagneux et d’un climat frais, il invite à la balade, la photographie et les activités nautiques.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Little Adam’s Peak',
             description:
-              'Partez pour une randonnee pittoresque jusqu’au Little Adam’s Peak, l’un des points de vue les plus prises d’Ella. Cette ascension facile traverse plantations de the et collines verdoyantes jusqu’a un panorama a 360° sur l’Ella Gap et les vallees environnantes.',
+              'Partez pour une randonnée pittoresque jusqu’au Little Adam’s Peak, l’un des points de vue les plus prises d’Ella. Cette ascension facile traverse plantations de the et collines verdoyantes jusqu’à un panorama à 360° sur l’Ella Gap et les vallées environnantes.',
           },
           {
-            type: 'Hebergement',
-            title: 'La Ella Breeze Hotel',
-            description: 'Hebergement au La Ella Breeze Hotel (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Petit dejeuner', 'Salle de bain privee', 'Diner'],
+            type: 'Hébergement',
+            title: 'La Ella Breeze Hôtel',
+            description: 'Hébergement au La Ella Breeze Hôtel (ou similaire), en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Petit déjeuner', 'Salle de bain privée', 'Diner'],
           },
         ],
       },
@@ -813,89 +813,89 @@ export const TOUR8: TourContent = {
         title: 'Parc national de Yala & chutes de Ravana',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Parc national de Yala',
             description:
-              'Partez pour un safari inoubliable dans le parc national de Yala, le plus celebre du Sri Lanka et l’un des meilleurs endroits d’Asie pour observer les leopards sauvages. Le parc abrite elephants, ours lippus, crocodiles, cerfs tachetes, sangliers, buffles et plus de 215 especes d’oiseaux.',
+              'Partez pour un safari inoubliable dans le parc national de Yala, le plus célèbre du Sri Lanka et l’un des meilleurs endroits d’Asie pour observer les léopards sauvages. Le parc abrite éléphants, ours lippus, crocodiles, cerfs tachetes, sangliers, buffles et plus de 215 espèces d’oiseaux.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Chutes de Ravana',
             description:
-              'Visitez les magnifiques chutes de Ravana, parmi les plus belles et emblematiques cascades du Sri Lanka, au coeur des montagnes d’Ella. Selon la legende, le roi Ravana y aurait cache la princesse Sita dans des grottes voisines.',
+              'Visitez les magnifiques chutes de Ravana, parmi les plus belles et emblématiques cascades du Sri Lanka, au coeur des montagnes d’Ella. Selon la légende, le roi Ravana y aurait cache la princesse Sita dans des grottes voisines.',
           },
           {
-            type: 'Hebergement',
-            title: 'Mandara Resort Hotel',
-            description: 'Nuit a Mirissa.',
-            extra: ['Petit dejeuner & diner inclus', 'Hotel 4 etoiles'],
+            type: 'Hébergement',
+            title: 'Mandara Resort Hôtel',
+            description: 'Nuit à Mirissa.',
+            extra: ['Petit déjeuner & diner inclus', 'Hôtel 4 étoiles'],
           },
         ],
       },
       {
-        title: 'Mirissa  Observation des baleines & activites nautiques',
+        title: 'Mirissa  Observation des baleines & activités nautiques',
         activities: [
           {
             type: 'Observation des baleines',
             title: 'Observation des baleines et dauphins de Mirissa',
             description:
-              'Partez pour une inoubliable sortie d’observation des baleines et dauphins a Mirissa, la destination phare du Sri Lanka pour la faune marine. Naviguez en haute mer a la recherche de baleines bleues, cachalots, baleines de Bryde et de bancs de dauphins joueurs.',
+              'Partez pour une inoubliable sortie d’observation des baleines et dauphins à Mirissa, la destination phare du Sri Lanka pour la faune marine. Naviguez en haute mer à la recherche de baleines bleues, cachalots, baleines de Bryde et de bancs de dauphins joueurs.',
           },
           {
-            type: 'Plongee avec tuba',
+            type: 'Plongée avec tuba',
             title: 'Snorkeling sur les sites de baleines de Mirissa',
             description:
-              'Decouvrez le monde sous marin colore de Mirissa lors d’une seance de snorkeling dans des eaux tropicales cristallines. Explorez formations coralliennes et poissons de recif le long de la cote sud du Sri Lanka.',
+              'Découvrez le monde sous marin coloré de Mirissa lors d’une séance de snorkeling dans des eaux tropicales cristallines. Explorez formations coralliennes et poissons de récif le long de la côte sud du Sri Lanka.',
           },
           {
-            type: 'Plongee avec tuba',
+            type: 'Plongée avec tuba',
             title: 'Aventure snorkeling avec les tortues de Mirissa',
             description:
-              'Nagez aupres de gracieuses tortues marines dans les eaux chaudes de Mirissa, l’une des activites marines les plus populaires du Sri Lanka. Observez tortues vertes et tortues imbriquees parmi poissons tropicaux et recifs coralliens.',
+              'Nagez auprès de gracieuses tortues marines dans les eaux chaudes de Mirissa, l’une des activités marines les plus populaires du Sri Lanka. Observez tortues vertes et tortues imbriquées parmi poissons tropicaux et récifs coralliens.',
           },
           {
-            type: 'Activite nautique',
-            title: 'Sortie kayak au coucher du soleil a Mirissa',
+            type: 'Activité nautique',
+            title: 'Sortie kayak au coucher du soleil à Mirissa',
             description:
-              'Vivez la magie d’un coucher de soleil tropical lors d’une paisible sortie en kayak le long de la cote pittoresque de Mirissa, tandis que le ciel se pare de teintes orangees, roses et dorees.',
+              'Vivez la magie d’un coucher de soleil tropical lors d’une paisible sortie en kayak le long de la côte pittoresque de Mirissa, tandis que le ciel se pare de teintes orangees, roses et dorées.',
           },
           {
             type: 'Sortie en bateau',
-            title: 'Balade en bateau au coucher du soleil a Mirissa',
+            title: 'Balade en bateau au coucher du soleil à Mirissa',
             description:
-              'Embarquez pour une croisiere reposante au coucher du soleil a Mirissa, avec vue panoramique sur la cote sud du Sri Lanka. Regardez le soleil disparaitre dans l’ocean Indien lors de cette experience romantique et familiale.',
+              'Embarquez pour une croisière reposante au coucher du soleil à Mirissa, avec vue panoramique sur la côte sud du Sri Lanka. Regardez le soleil disparaître dans l’océan Indien lors de cette expérience romantique et familiale.',
           },
           {
-            type: 'Hebergement',
-            title: 'Mandara Resort Hotel',
+            type: 'Hébergement',
+            title: 'Mandara Resort Hôtel',
             description:
-              'Profitez d’une nuit confortable au Mandara Resort Hotel ou dans un etablissement balneaire similaire a Mirissa. Le forfait comprend la demi pension avec petit dejeuner et diner pour un sejour agreable sur la magnifique cote sud du Sri Lanka.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Petit dejeuner inclus', 'Salle de bain privee', 'Diner inclus'],
+              'Profitez d’une nuit confortable au Mandara Resort Hôtel ou dans un établissement balnéaire similaire à Mirissa. Le forfait comprend la demi pension avec petit déjeuner et diner pour un séjour agréable sur la magnifique côte sud du Sri Lanka.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Petit déjeuner inclus', 'Salle de bain privée', 'Diner inclus'],
           },
         ],
       },
       {
-        title: 'Mirissa & depart',
+        title: 'Mirissa & départ',
         activities: [
           {
-            type: 'Experience nature & culture',
+            type: 'Expérience nature & culture',
             title: 'Coconut Tree Hill Mirissa',
             description:
-              'Visitez l’emblematique Coconut Tree Hill a Mirissa, l’un des points de vue cotiers les plus photographies du Sri Lanka. Perche sur une falaise dominant les eaux turquoise de l’ocean Indien, ce site borde de cocotiers offre un cadre tropical de carte postale.',
+              'Visitez l’emblématique Coconut Tree Hill à Mirissa, l’un des points de vue côtiers les plus photographies du Sri Lanka. Perche sur une falaise dominant les eaux turquoise de l’océan Indien, ce site borde de cocotiers offre un cadre tropical de carte postale.',
           },
           {
             type: 'Conservation',
             title: 'Projet de conservation des tortues marines',
             description:
-              'Visitez un centre de conservation des tortues marines sur la cote sud et decouvrez les efforts de protection de la faune marine, les programmes d’ecloserie et de rehabilitation.',
+              'Visitez un centre de conservation des tortues marines sur la côte sud et découvrez les efforts de protection de la faune marine, les programmes d’ecloserie et de réhabilitation.',
           },
           {
             type: 'Safari en bateau',
-            title: 'Safari sur la riviere Madu',
+            title: 'Safari sur la rivière Madu',
             description:
-              'Profitez d’un safari en bateau pittoresque a travers les mangroves et petites iles de la riviere Madu. Decouvrez la culture locale de la cannelle et une faune de zones humides variee.',
+              'Profitez d’un safari en bateau pittoresque à travers les mangroves et petites îles de la rivière Madu. Découvrez la culture locale de la cannelle et une faune de zones humides variée.',
           },
-          { type: 'Depart', title: 'Transfert de depart' },
+          { type: 'Départ', title: 'Transfert de départ' },
         ],
       },
     ],
@@ -912,18 +912,18 @@ export const TOUR8: TourContent = {
     includes: PACKAGE_INCLUDES.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
-      'Otto giorni sono la durata ideale per antichi regni, il fascino drammatico delle colline e un vero finale in spiaggia, senza fretta. Questo tour privato in Sri Lanka abbina il tramonto a Pidurangala e il Lion Rock di Sigiriya ai templi rupestri di Dambulla, ai rituali della Reliquia del Dente a Kandy e ai panorami della Torre di Ambuluwawa sopra le piantagioni di te. Ella offre il ponte Nine Arches, Little Adam’s Peak e le cascate di Ravana, prima di un safari ai leopardi a Yala e due notti sulla costa di Mirissa per l’osservazione delle balene, lo snorkeling con le tartarughe e il kayak al tramonto. Sundown Tours include sette notti in mezza pensione in hotel 4 stelle, i transfer aeroportuali e un autista di lingua inglese con chilometraggio illimitato nel vostro veicolo privato. I biglietti d’ingresso e le attivita marine opzionali restano a vostra discrezione, cosi potete concentrarvi maggiormente sulla fauna selvatica o sul tempo in spiaggia. Ogni giorno unisce patrimonio UNESCO ed esperienze pratiche gite in catamarano nei villaggi, mercati delle spezie e safari in barca tra le piantagioni di cannella che i tour in autobus spesso saltano.',
+      'Otto giorni sono la durata ideale per antichi regni, il fascino drammatico delle colline e un vero finale in spiaggia, senza fretta. Questo tour privato in Sri Lanka abbina il tramonto a Pidurangala e il Lion Rock di Sigiriya ai templi rupestri di Dambulla, ai rituali della Reliquia del Dente a Kandy e ai panorami della Torre di Ambuluwawa sopra le piantagioni di te. Ella offre il ponte Nine Arches, Little Adam’s Peak e le cascate di Ravana, prima di un safari ai leopardi a Yala e due notti sulla costa di Mirissa per l’osservazione delle balene, lo snorkeling con le tartarughe e il kayak al tramonto. Sundown Tours include sette notti in mezza pensione in hotel 4 stelle, i transfer aeroportuali e un autista di lingua inglese con chilometraggio illimitato nel vostro veicolo privato. I biglietti d’ingresso e le attività marine opzionali restano a vostra discrezione, cosi potete concentrarvi maggiormente sulla fauna selvatica o sul tempo in spiaggia. Ogni giorno unisce patrimonio UNESCO ed esperienze pratiche gite in catamarano nei villaggi, mercati delle spezie e safari in barca tra le piantagioni di cannella che i tour in autobus spesso saltano.',
     highlights: [
       'Tramonto a Pidurangala, Lion Rock di Sigiriya e templi rupestri UNESCO di Dambulla',
       'Sacra Reliquia del Dente a Kandy, spettacolo di danza tradizionale e panorami dalla Torre di Ambuluwawa',
       'Nine Arch Bridge a Ella, Little Adam’s Peak e safari in jeep nel Parco Nazionale di Yala',
-      'Osservazione di balene e delfini a Mirissa, snorkeling con le tartarughe e attivita acquatiche al tramonto',
+      'Osservazione di balene e delfini a Mirissa, snorkeling con le tartarughe e attività acquatiche al tramonto',
       'Sette notti in mezza pensione in hotel da 4 stelle attentamente selezionati, con autista privato e transfer aeroportuali',
     ],
     whoIsFor:
-      'Perfetto per chi visita lo Sri Lanka per la prima volta, le coppie in luna di miele e le famiglie attive che desiderano unire cultura, fauna selvatica e giornate in spiaggia in un unico itinerario. L’osservazione delle balene richiede una partenza anticipata; per chi preferisce piu tempo nei templi rispetto alle attivita marine adattiamo il ritmo.',
+      'Perfetto per chi visita lo Sri Lanka per la prima volta, le coppie in luna di miele e le famiglie attive che desiderano unire cultura, fauna selvatica e giornate in spiaggia in un unico itinerario. L’osservazione delle balene richiede una partenza anticipata; per chi preferisce più tempo nei templi rispetto alle attività marine adattiamo il ritmo.',
     bestTimeNote:
-      'Dicembre aprile e il periodo migliore per la stagione delle balene a Mirissa e per il clima secco sulla costa meridionale. Il Triangolo Culturale e le colline si visitano tutto l’anno; Yala puo chiudere brevemente intorno a settembre adattiamo di conseguenza la scelta del parco.',
+      'Dicembre aprile è il periodo migliore per la stagione delle balene a Mirissa e per il clima secco sulla costa meridionale. Il Triangolo Culturale e le colline si visitano tutto l’anno; Yala può chiudere brevemente intorno a settembre adattiamo di conseguenza la scelta del parco.',
     faq: [
       {
         q: 'Quante notti in hotel sono incluse nel tour di 8 giorni?',
@@ -947,7 +947,7 @@ export const TOUR8: TourContent = {
             type: 'Tour guidato',
             title: 'Roccia di Pidurangala',
             description:
-              'Inizia la tua avventura sri lankese con un’escursione memorabile alla Roccia di Pidurangala, uno dei punti panoramici piu spettacolari del Triangolo Culturale. Attraverso antichi templi e formazioni rocciose raggiungerai la cima, dove un tramonto indimenticabile svela la Rocca di Sigiriya, foreste lussureggianti e laghi tranquilli.',
+              'Inizia la tua avventura sri lankese con un’escursione memorabile alla Roccia di Pidurangala, uno dei punti panoramici più spettacolari del Triangolo Culturale. Attraverso antichi templi e formazioni rocciose raggiungerai la cima, dove un tramonto indimenticabile svela la Rocca di Sigiriya, foreste lussureggianti e laghi tranquilli.',
           },
           {
             type: 'Sistemazione',
@@ -964,7 +964,7 @@ export const TOUR8: TourContent = {
             type: 'Tour guidato',
             title: 'Roccia del Leone di Sigiriya',
             description:
-              'Esplora la leggendaria Fortezza della Roccia del Leone di Sigiriya, sito UNESCO e uno dei simboli piu iconici dello Sri Lanka. Costruita nel V secolo dal re Kashyapa, questa cittadella rocciosa si innalza per quasi 200 metri e custodisce affreschi, giardini, il Muro degli Specchi e straordinarie opere di ingegneria.',
+              'Esplora la leggendaria Fortezza della Roccia del Leone di Sigiriya, sito UNESCO è uno dei simboli più iconici dello Sri Lanka. Costruita nel V secolo dal re Kashyapa, questa cittadella rocciosa si innalza per quasi 200 metri e custodisce affreschi, giardini, il Muro degli Specchi e straordinarie opere di ingegneria.',
           },
           {
             type: 'Tour guidato',
@@ -976,13 +976,13 @@ export const TOUR8: TourContent = {
             type: 'Tour guidato',
             title: 'Tempio delle Grotte di Dambulla',
             description:
-              'Visita il magnifico Tempio delle Grotte di Dambulla, il complesso rupestre piu grande e meglio conservato dello Sri Lanka e sito UNESCO. Con oltre 2.000 anni di storia, questo luogo di pellegrinaggio custodisce cinque santuari con affreschi buddisti e statue ben conservate.',
+              'Visita il magnifico Tempio delle Grotte di Dambulla, il complesso rupestre più grande è meglio conservato dello Sri Lanka e sito UNESCO. Con oltre 2.000 anni di storia, questo luogo di pellegrinaggio custodisce cinque santuari con affreschi buddisti e statue ben conservate.',
           },
           {
             type: 'Tour guidato',
             title: 'Mercato economico di Dambulla',
             description:
-              'Scopri il vivace mercato all’ingrosso di Dambulla, il piu grande mercato di frutta e verdura dello Sri Lanka. Osserva il fermento di commercianti provenienti da tutta l’isola e la varieta colorata di frutti tropicali, verdure e spezie.',
+              'Scopri il vivace mercato all’ingrosso di Dambulla, il più grande mercato di frutta e verdura dello Sri Lanka. Osserva il fermento di commercianti provenienti da tutta l’isola e la varietà colorata di frutti tropicali, verdure e spezie.',
           },
           {
             type: 'Sistemazione',
@@ -993,13 +993,13 @@ export const TOUR8: TourContent = {
         ],
       },
       {
-        title: 'Tour della citta di Kandy',
+        title: 'Tour della città di Kandy',
         activities: [
           {
             type: 'Tour guidato',
             title: 'Sri Dalada Maligawa',
             description:
-              'Visita il celebre Tempio del Sacro Dente (Sri Dalada Maligawa), uno dei luoghi di pellegrinaggio buddisti piu sacri al mondo e sito UNESCO nella storica citta di Kandy. Ammira l’architettura kandyana, gli intagli e i santuari dai tetti dorati.',
+              'Visita il celebre Tempio del Sacro Dente (Sri Dalada Maligawa), uno dei luoghi di pellegrinaggio buddisti più sacri al mondo e sito UNESCO nella storica città di Kandy. Ammira l’architettura kandyana, gli intagli e i santuari dai tetti dorati.',
           },
           {
             type: 'Tour guidato',
@@ -1011,13 +1011,13 @@ export const TOUR8: TourContent = {
             type: 'Tour guidato',
             title: 'Tempio Sri Muthumariamman',
             description:
-              'Esplora il magnifico Tempio Sri Muthumariamman, uno dei templi induisti piu belli dello Sri Lanka. Noto per l’architettura colorata in stile dravidico e le sculture dettagliate, simboleggia il patrimonio multiculturale del paese.',
+              'Esplora il magnifico Tempio Sri Muthumariamman, uno dei templi induisti più belli dello Sri Lanka. Noto per l’architettura colorata in stile dravidico e le sculture dettagliate, simboleggia il patrimonio multiculturale del paese.',
           },
           {
             type: 'Tour guidato',
             title: 'Nalanda Gedige',
             description:
-              'Scopri il misterioso Nalanda Gedige, vicino a Matale, uno dei monumenti storici piu singolari dello Sri Lanka. Questa struttura in pietra millenaria unisce influenze induiste e buddiste in un paesaggio pacifico.',
+              'Scopri il misterioso Nalanda Gedige, vicino a Matale, uno dei monumenti storici più singolari dello Sri Lanka. Questa struttura in pietra millenaria unisce influenze induiste e buddiste in un paesaggio pacifico.',
           },
           {
             type: 'Sistemazione',
@@ -1034,25 +1034,25 @@ export const TOUR8: TourContent = {
             type: 'Tour guidato',
             title: 'Giardini botanici reali',
             description:
-              'Esplora i celebri Giardini Botanici Reali di Peradeniya, uno dei piu grandi e belli dell’Asia. Su oltre 147 acri troverai piu di 4.000 specie vegetali, tra cui orchidee rare, viali di palme e piante medicinali.',
+              'Esplora i celebri Giardini Botanici Reali di Peradeniya, uno dei più grandi e belli dell’Asia. Su oltre 147 acri troverai più di 4.000 specie vegetali, tra cui orchidee rare, viali di palme e piante medicinali.',
           },
           {
             type: 'Tour guidato',
             title: 'Torre di Ambuluwawa',
             description:
-              'Visita il complesso di biodiversita di Ambuluwawa e sali sulla sua famosa torre, uno dei punti panoramici piu singolari dello Sri Lanka. In cima a un monte, offre una vista a 360° su catene montuose, foreste, fiumi e piantagioni di te.',
+              'Visita il complesso di biodiversità di Ambuluwawa e sali sulla sua famosa torre, uno dei punti panoramici più singolari dello Sri Lanka. In cima a un monte, offre una vista a 360° su catene montuose, foreste, fiumi e piantagioni di te.',
           },
           {
             type: 'Tour guidato',
             title: 'Fabbrica di te Bluefield',
             description:
-              'Scopri l’eredita del te di Ceylon con una visita guidata alla rinomata fabbrica Bluefield a Nuwara Eliya. Tra piantagioni ondulate e colline nebbiose, conoscerai il processo di produzione del te dalla raccolta alla tazza.',
+              'Scopri l’eredità del te di Ceylon con una visita guidata alla rinomata fabbrica Bluefield a Nuwara Eliya. Tra piantagioni ondulate e colline nebbiose, conoscerai il processo di produzione del te dalla raccolta alla tazza.',
           },
           {
             type: 'Tour guidato',
             title: 'Punto panoramico delle cascate di Ramboda',
             description:
-              'Ammira le spettacolari Cascate di Ramboda, tra le piu alte e pittoresche dello Sri Lanka. Circondate da piantagioni di te e paesaggi montani nebbiosi, precipitano su scogliere rocciose in uno spettacolo naturale straordinario.',
+              'Ammira le spettacolari Cascate di Ramboda, tra le più alte e pittoresche dello Sri Lanka. Circondate da piantagioni di te e paesaggi montani nebbiosi, precipitano su scogliere rocciose in uno spettacolo naturale straordinario.',
           },
           {
             type: 'Sistemazione',
@@ -1069,19 +1069,19 @@ export const TOUR8: TourContent = {
             type: 'Tour guidato',
             title: 'Nine Arches Bridge',
             description:
-              'Visita l’iconico Nine Arches Bridge, uno dei luoghi piu fotografati dello Sri Lanka e un capolavoro dell’ingegneria ferroviaria coloniale. Costruito in pietra senza acciaio tra le piantagioni di te di Ella, e ancora oggi un ponte ferroviario attivo.',
+              'Visita l’iconico Nine Arches Bridge, uno dei luoghi più fotografati dello Sri Lanka e un capolavoro dell’ingegneria ferroviaria coloniale. Costruito in pietra senza acciaio tra le piantagioni di te di Ella, e ancora oggi un ponte ferroviario attivo.',
           },
           {
             type: 'Tour guidato',
             title: 'Lake Gregory',
             description:
-              'Concediti una visita rilassante al pittoresco Lake Gregory, una delle attrazioni piu amate di Nuwara Eliya. Circondato da paesaggi montani e clima fresco, invita a passeggiate, fotografia e gite in barca.',
+              'Concediti una visita rilassante al pittoresco Lake Gregory, una delle attrazioni più amate di Nuwara Eliya. Circondato da paesaggi montani e clima fresco, invita a passeggiate, fotografia e gite in barca.',
           },
           {
             type: 'Tour guidato',
             title: 'Little Adam’s Peak',
             description:
-              'Percorri un sentiero panoramico fino al Little Adam’s Peak, uno dei punti panoramici piu amati di Ella. La facile salita attraversa piantagioni di te e colline verdi fino a una vista a 360° sull’Ella Gap e le valli circostanti.',
+              'Percorri un sentiero panoramico fino al Little Adam’s Peak, uno dei punti panoramici più amati di Ella. La facile salita attraversa piantagioni di te e colline verdi fino a una vista a 360° sull’Ella Gap e le valli circostanti.',
           },
           {
             type: 'Sistemazione',
@@ -1098,13 +1098,13 @@ export const TOUR8: TourContent = {
             type: 'Tour guidato',
             title: 'Parco Nazionale di Yala',
             description:
-              'Vivi un safari indimenticabile nel Parco Nazionale di Yala, il piu famoso dello Sri Lanka e uno dei migliori luoghi in Asia per osservare i leopardi selvatici. Il parco ospita elefanti, orsi labiati, coccodrilli, cervi pomellati, cinghiali, bufali e oltre 215 specie di uccelli.',
+              'Vivi un safari indimenticabile nel Parco Nazionale di Yala, il più famoso dello Sri Lanka è uno dei migliori luoghi in Asia per osservare i leopardi selvatici. Il parco ospita elefanti, orsi labiati, coccodrilli, cervi pomellati, cinghiali, bufali e oltre 215 specie di uccelli.',
           },
           {
             type: 'Tour guidato',
             title: 'Cascate di Ravana',
             description:
-              'Visita le splendide Cascate di Ravana, tra le piu belle e iconiche dello Sri Lanka, tra le montagne di Ella. Secondo la leggenda, il re Ravana vi avrebbe nascosto la principessa Sita in grotte vicine.',
+              'Visita le splendide Cascate di Ravana, tra le più belle e iconiche dello Sri Lanka, tra le montagne di Ella. Secondo la leggenda, il re Ravana vi avrebbe nascosto la principessa Sita in grotte vicine.',
           },
           {
             type: 'Sistemazione',
@@ -1115,7 +1115,7 @@ export const TOUR8: TourContent = {
         ],
       },
       {
-        title: 'Mirissa  Whale watching & attivita acquatiche',
+        title: 'Mirissa  Whale watching & attività acquatiche',
         activities: [
           {
             type: 'Whale watching',
@@ -1133,10 +1133,10 @@ export const TOUR8: TourContent = {
             type: 'Snorkeling',
             title: 'Avventura di snorkeling con le tartarughe a Mirissa',
             description:
-              'Nuota accanto a graziose tartarughe marine nelle acque calde di Mirissa, una delle attivita marine piu amate dello Sri Lanka. Osserva tartarughe verdi ed embricate tra pesci tropicali e barriere coralline.',
+              'Nuota accanto a graziose tartarughe marine nelle acque calde di Mirissa, una delle attività marine più amate dello Sri Lanka. Osserva tartarughe verdi ed embricate tra pesci tropicali e barriere coralline.',
           },
           {
-            type: 'Attivita acquatica',
+            type: 'Attività acquatica',
             title: 'Gita in kayak al tramonto a Mirissa',
             description:
               'Vivi la magia di un tramonto tropicale con una tranquilla escursione in kayak lungo la pittoresca costa di Mirissa, mentre il cielo si tinge di arancione, rosa e oro.',
@@ -1163,7 +1163,7 @@ export const TOUR8: TourContent = {
             type: 'Esperienza natura & cultura',
             title: 'Coconut Tree Hill Mirissa',
             description:
-              'Visita l’iconica Coconut Tree Hill a Mirissa, uno dei punti panoramici costieri piu fotografati dello Sri Lanka. Su una scogliera che domina le acque turchesi dell’Oceano Indiano, questo luogo bordato di palme da cocco offre un paesaggio tropicale da cartolina.',
+              'Visita l’iconica Coconut Tree Hill a Mirissa, uno dei punti panoramici costieri più fotografati dello Sri Lanka. Su una scogliera che domina le acque turchesi dell’Oceano Indiano, questo luogo bordato di palme da cocco offre un paesaggio tropicale da cartolina.',
           },
           {
             type: 'Conservazione',
@@ -1183,41 +1183,41 @@ export const TOUR8: TourContent = {
     ],
   },
   es: {
-    title: 'Tour Privado de 8 Dias por Sri Lanka | Safari, Cultura, Montanas & Playa',
+    title: 'Tour Privado de 8 Días por Sri Lanka | Safari, Cultura, Montañas & Playa',
     description:
-      'Un inolvidable tour privado de 8 dias por Sri Lanka que incluye el safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, aventuras en Ella y una relajante estancia en la costa sur.',
-    duration: '8 dias',
+      'Un inolvidable tour privado de 8 días por Sri Lanka que incluye el safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, aventuras en Ella y una relajante estancia en la costa sur.',
+    duration: '8 días',
     persons: '1-20 personas',
     tourType: 'Circuito',
     overview:
-      'Descubre la fauna, los antiguos reinos, las montanas escenicas y las playas doradas de Sri Lanka en este circuito de 8 dias perfectamente equilibrado. El viaje combina safari, sitios declarados Patrimonio de la Humanidad, paisajes de montana, plantaciones de te, cascadas y experiencias costeras relajantes, con alojamiento en media pension y transporte privado.',
+      'Descubre la fauna, los antiguos reinos, las montañas escénicas y las playas doradas de Sri Lanka en este circuito de 8 días perfectamente equilibrado. El viaje combina safari, sitios declarados Patrimonio de la Humanidad, paisajes de montaña, plantaciones de te, cascadas y experiencias costeras relajantes, con alojamiento en media pensión y transporte privado.',
     includes: PACKAGE_INCLUDES.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
-      'Ocho dias son la duracion perfecta para reinos antiguos, el espectacular paisaje de las colinas y un autentico final de playa, sin prisas. Este circuito privado por Sri Lanka combina el atardecer en Pidurangala y el Lion Rock de Sigiriya con los templos rupestres de Dambulla, los rituales de la Reliquia del Diente en Kandy y las vistas panoramicas de la Torre de Ambuluwawa sobre las plantaciones de te. Ella ofrece el puente Nine Arches, Little Adam’s Peak y las cataratas de Ravana, antes de un safari de leopardos en Yala y dos noches en la costa de Mirissa para el avistamiento de ballenas, el esnorquel con tortugas y el kayak al atardecer. Sundown Tours incluye siete noches en media pension en hoteles de 4 estrellas, traslados al aeropuerto y un chofer de habla inglesa con kilometraje ilimitado en su vehiculo privado. Las entradas y las actividades marinas opcionales quedan a su discrecion, para que pueda centrarse mas en la fauna o en el tiempo de playa. Cada dia combina patrimonio UNESCO con experiencias practicas: paseos en catamaran por pueblos, mercados de especias y safaris en barco entre plantaciones de canela, que los tours en autobus suelen omitir.',
+      'Ocho días son la duración perfecta para reinos antiguos, el espectacular paisaje de las colinas y un auténtico final de playa, sin prisas. Este circuito privado por Sri Lanka combina el atardecer en Pidurangala y el Lion Rock de Sigiriya con los templos rupestres de Dambulla, los rituales de la Reliquia del Diente en Kandy y las vistas panorámicas de la Torre de Ambuluwawa sobre las plantaciones de te. Ella ofrece el puente Nine Arches, Little Adam’s Peak y las cataratas de Ravana, antes de un safari de leopardos en Yala y dos noches en la costa de Mirissa para el avistamiento de ballenas, el esnorquel con tortugas y el kayak al atardecer. Sundown Tours incluye siete noches en media pensión en hoteles de 4 estrellas, traslados al aeropuerto y un chofer de habla inglesa con kilometraje ilimitado en su vehículo privado. Las entradas y las actividades marinas opcionales quedan a su discreción, para que pueda centrarse más en la fauna o en el tiempo de playa. Cada día combina patrimonio UNESCO con experiencias prácticas: paseos en catamaran por pueblos, mercados de especias y safaris en barco entre plantaciones de canela, que los tours en autobús suelen omitir.',
     highlights: [
       'Atardecer en Pidurangala, Lion Rock de Sigiriya y templos rupestres UNESCO de Dambulla',
-      'Reliquia del Diente Sagrado en Kandy, espectaculo de danza tradicional y vistas desde la Torre de Ambuluwawa',
+      'Reliquia del Diente Sagrado en Kandy, espectáculo de danza tradicional y vistas desde la Torre de Ambuluwawa',
       'Nine Arch Bridge en Ella, Little Adam’s Peak y safari en jeep por el Parque Nacional de Yala',
-      'Avistamiento de ballenas y delfines en Mirissa, esnorquel con tortugas y actividades acuaticas al atardecer',
-      'Siete noches en media pension en hoteles de 4 estrellas cuidadosamente seleccionados, con chofer privado y traslados al aeropuerto',
+      'Avistamiento de ballenas y delfines en Mirissa, esnorquel con tortugas y actividades acuáticas al atardecer',
+      'Siete noches en media pensión en hoteles de 4 estrellas cuidadosamente seleccionados, con chofer privado y traslados al aeropuerto',
     ],
     whoIsFor:
-      'Perfecto para quienes visitan Sri Lanka por primera vez, parejas en luna de miel y familias activas que desean combinar cultura, fauna y dias de playa en un solo itinerario. El avistamiento de ballenas requiere salir temprano; para quienes prefieren mas tiempo en templos que en actividades marinas, adaptamos el ritmo.',
+      'Perfecto para quienes visitan Sri Lanka por primera vez, parejas en luna de miel y familias activas que desean combinar cultura, fauna y días de playa en un solo itinerario. El avistamiento de ballenas requiere salir temprano; para quienes prefieren más tiempo en templos que en actividades marinas, adaptamos el ritmo.',
     bestTimeNote:
-      'Diciembre abril es la mejor epoca para la temporada de ballenas en Mirissa y el clima seco en la costa sur. El Triangulo Cultural y las tierras altas se visitan todo el ano; Yala puede cerrar brevemente alrededor de septiembre, por lo que ajustamos la eleccion del parque en consecuencia.',
+      'Diciembre abril es la mejor época para la temporada de ballenas en Mirissa y el clima seco en la costa sur. El Triángulo Cultural y las tierras altas se visitan todo el año; Yala puede cerrar brevemente alrededor de septiembre, por lo que ajustamos la elección del parque en consecuencia.',
     faq: [
       {
-        q: 'Cuantas noches de hotel estan incluidas en el circuito de 8 dias?',
-        a: 'El paquete incluye siete noches en hoteles de 4 estrellas en media pension a lo largo de la ruta, ademas de la recogida y el traslado al aeropuerto. El almuerzo, las entradas a los parques y los tickets del barco para el avistamiento de ballenas se pagan in situ.',
+        q: 'Cuantas noches de hotel están incluidas en el circuito de 8 días?',
+        a: 'El paquete incluye siete noches en hoteles de 4 estrellas en media pensión a lo largo de la ruta, además de la recogida y el traslado al aeropuerto. El almuerzo, las entradas a los parques y los tickets del barco para el avistamiento de ballenas se pagan in situ.',
       },
       {
-        q: 'Esta garantizado el avistamiento de ballenas en Mirissa?',
-        a: 'Los avistamientos de ballenas son muy frecuentes de noviembre a abril, pero la naturaleza es impredecible. Reservamos operadores de confianza en el mejor horario matutino; si el mar esta agitado, proponemos como alternativa el esnorquel con tortugas o una manana tranquila de playa.',
+        q: 'Está garantizado el avistamiento de ballenas en Mirissa?',
+        a: 'Los avistamientos de ballenas son muy frecuentes de noviembre a abril, pero la naturaleza es impredecible. Reservamos operadores de confianza en el mejor horario matutino; si el mar esta agitado, proponemos como alternativa el esnorquel con tortugas o una mañana tranquila de playa.',
       },
       {
         q: 'Podemos cambiar Pidurangala por la subida completa a la roca de Sigiriya?',
-        a: 'Por supuesto. El dia 2 se centra en el Lion Rock de Sigiriya, mientras que el dia 1 utiliza Pidurangala para el atardecer. Indiquenos su nivel de forma fisica y podremos invertir o eliminar una de las subidas para proteger sus rodillas.',
+        a: 'Por supuesto. El día 2 se centra en el Lion Rock de Sigiriya, mientras que el día 1 utiliza Pidurangala para el atardecer. Indiquenos su nivel de forma física y podremos invertir o eliminar una de las subidas para proteger sus rodillas.',
       },
     ],
     days: [
@@ -1229,13 +1229,13 @@ export const TOUR8: TourContent = {
             type: 'Visita guiada',
             title: 'Roca de Pidurangala',
             description:
-              'Comienza tu aventura en Sri Lanka con una memorable caminata a la Roca de Pidurangala, uno de los miradores mas espectaculares del Triangulo Cultural. A traves de antiguos templos y formaciones rocosas llegaras a la cima, donde un inolvidable atardecer revela la Roca Fortaleza de Sigiriya, bosques exuberantes y lagos tranquilos.',
+              'Comienza tu aventura en Sri Lanka con una memorable caminata a la Roca de Pidurangala, uno de los miradores más espectaculares del Triángulo Cultural. A través de antiguos templos y formaciones rocosas llegaras a la cima, donde un inolvidable atardecer revela la Roca Fortaleza de Sigiriya, bosques exuberantes y lagos tranquilos.',
           },
           {
             type: 'Alojamiento',
             title: 'Fresco Water Villa',
-            description: 'Alojamiento en el Hotel Fresco Water Villa (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Bano privado', 'Cena'],
+            description: 'Alojamiento en el Hotel Fresco Water Villa (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Baño privado', 'Cena'],
           },
         ],
       },
@@ -1246,30 +1246,30 @@ export const TOUR8: TourContent = {
             type: 'Visita guiada',
             title: 'Roca Fortaleza del Leon de Sigiriya',
             description:
-              'Explora la legendaria Roca Fortaleza del Leon de Sigiriya, sitio Patrimonio de la Humanidad y uno de los simbolos mas iconicos de Sri Lanka. Construida en el siglo V por el rey Kashyapa, esta ciudadela se eleva casi 200 metros sobre la llanura y alberga frescos, jardines, el Muro de los Espejos y notables logros de ingenieria.',
+              'Explora la legendaria Roca Fortaleza del Leon de Sigiriya, sitio Patrimonio de la Humanidad y uno de los símbolos más icónicos de Sri Lanka. Construida en el siglo V por el rey Kashyapa, esta ciudadela se eleva casi 200 metros sobre la llanura y alberga frescos, jardines, el Muro de los Espejos y notables logros de ingeniería.',
           },
           {
             type: 'Visita guiada',
             title: 'Aldea y lago de Hiriwadunna',
             description:
-              'Vive la autentica vida rural de Sri Lanka con una visita guiada al pueblo tradicional de Hiriwadunna. Recorre campos pintorescos, lagos y arrozales mientras descubres tradiciones centenarias, con un tranquilo paseo en catamaran por el lago del pueblo.',
+              'Vive la auténtica vida rural de Sri Lanka con una visita guiada al pueblo tradicional de Hiriwadunna. Recorre campos pintorescos, lagos y arrozales mientras descubres tradiciones centenarias, con un tranquilo paseo en catamaran por el lago del pueblo.',
           },
           {
             type: 'Visita guiada',
             title: 'Templo de las Cuevas de Dambulla',
             description:
-              'Visita el magnifico Templo de las Cuevas de Dambulla, el complejo rupestre mas grande y mejor conservado de Sri Lanka, declarado Patrimonio de la Humanidad. Con mas de 2.000 anos de historia, este lugar de peregrinacion alberga cinco santuarios con murales budistas y estatuas bien conservadas.',
+              'Visita el magnifico Templo de las Cuevas de Dambulla, el complejo rupestre más grande y mejor conservado de Sri Lanka, declarado Patrimonio de la Humanidad. Con más de 2.000 años de historia, este lugar de peregrinación alberga cinco santuarios con murales budistas y estatuas bien conservadas.',
           },
           {
             type: 'Visita guiada',
-            title: 'Mercado economico de Dambulla',
+            title: 'Mercado económico de Dambulla',
             description:
               'Descubre el animado mercado mayorista de Dambulla, el mayor mercado de frutas y verduras de Sri Lanka. Observa el bullicio de comerciantes de toda la isla y la colorida variedad de frutas tropicales, verduras y especias.',
           },
           {
             type: 'Alojamiento',
             title: 'Fresco Water Villa',
-            description: 'Noche en media pension.',
+            description: 'Noche en media pensión.',
             extra: ['Desayuno', 'Cena'],
           },
         ],
@@ -1281,31 +1281,31 @@ export const TOUR8: TourContent = {
             type: 'Visita guiada',
             title: 'Sri Dalada Maligawa',
             description:
-              'Visita el celebre Templo del Diente Sagrado (Sri Dalada Maligawa), uno de los lugares de peregrinacion budista mas sagrados del mundo y sitio Patrimonio de la Humanidad en la historica ciudad de Kandy. Admira su arquitectura candiana, sus tallados y sus santuarios de techos dorados.',
+              'Visita el celebre Templo del Diente Sagrado (Sri Dalada Maligawa), uno de los lugares de peregrinación budista más sagrados del mundo y sitio Patrimonio de la Humanidad en la histórica ciudad de Kandy. Admira su arquitectura candiana, sus tallados y sus santuarios de techos dorados.',
           },
           {
             type: 'Visita guiada',
-            title: 'Kandy Lake Club  Espectaculo de danza cultural',
+            title: 'Kandy Lake Club  Espectáculo de danza cultural',
             description:
-              'Descubre las vibrantes tradiciones de Sri Lanka en el famoso espectaculo de danza de Kandy, con tambores tradicionales, energeticas danzas folcloricas, coloridos trajes y actuaciones de fuego.',
+              'Descubre las vibrantes tradiciones de Sri Lanka en el famoso espectáculo de danza de Kandy, con tambores tradicionales, energéticas danzas folclóricas, coloridos trajes y actuaciones de fuego.',
           },
           {
             type: 'Visita guiada',
             title: 'Templo Sri Muthumariamman',
             description:
-              'Explora el magnifico Templo Sri Muthumariamman, uno de los templos hindues mas bellos de Sri Lanka. Conocido por su arquitectura colorida de estilo dravidico y sus detalladas esculturas, simboliza el patrimonio multicultural del pais.',
+              'Explora el magnifico Templo Sri Muthumariamman, uno de los templos hindúes más bellos de Sri Lanka. Conocido por su arquitectura colorida de estilo dravidico y sus detalladas esculturas, simboliza el patrimonio multicultural del país.',
           },
           {
             type: 'Visita guiada',
             title: 'Nalanda Gedige',
             description:
-              'Descubre el misterioso Nalanda Gedige, cerca de Matale, uno de los monumentos historicos mas singulares de Sri Lanka. Esta estructura de piedra milenaria combina influencias hindues y budistas en un paisaje sereno.',
+              'Descubre el misterioso Nalanda Gedige, cerca de Matale, uno de los monumentos históricos más singulares de Sri Lanka. Esta estructura de piedra milenaria combina influencias hindúes y budistas en un paisaje sereno.',
           },
           {
             type: 'Alojamiento',
             title: 'Hotel Topaz',
-            description: 'Alojamiento en el Hotel Topaz (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Bano privado'],
+            description: 'Alojamiento en el Hotel Topaz (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Baño privado'],
           },
         ],
       },
@@ -1314,33 +1314,33 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Visita guiada',
-            title: 'Jardines Botanicos Reales',
+            title: 'Jardines Botánicos Reales',
             description:
-              'Explora los celebres Jardines Botanicos Reales de Peradeniya, uno de los mas grandes y hermosos de Asia. En mas de 147 hectareas encontraras mas de 4.000 especies de plantas, incluidas orquideas raras, una avenida de palmeras y plantas medicinales.',
+              'Explora los célebres Jardines Botánicos Reales de Peradeniya, uno de los más grandes y hermosos de Asia. En más de 147 hectáreas encontraras más de 4.000 especies de plantas, incluidas orquídeas raras, una avenida de palmeras y plantas medicinales.',
           },
           {
             type: 'Visita guiada',
             title: 'Torre de Ambuluwawa',
             description:
-              'Visita el complejo de biodiversidad de Ambuluwawa y sube a su famosa torre, uno de los miradores mas singulares de Sri Lanka. Situada en la cima de una montana, ofrece vistas panoramicas de 360° sobre cadenas montanosas, bosques, rios y plantaciones de te.',
+              'Visita el complejo de biodiversidad de Ambuluwawa y sube a su famosa torre, uno de los miradores más singulares de Sri Lanka. Situada en la cima de una montaña, ofrece vistas panorámicas de 360° sobre cadenas montañosas, bosques, ríos y plantaciones de te.',
           },
           {
             type: 'Visita guiada',
             title: 'Fabrica de te Bluefield',
             description:
-              'Descubre la herencia del te de Ceilan con una visita guiada a la reconocida fabrica Bluefield en Nuwara Eliya. Entre ondulantes plantaciones y colinas cubiertas de niebla, conoceras el proceso tradicional de elaboracion del te.',
+              'Descubre la herencia del te de Ceilán con una visita guiada a la reconocida fabrica Bluefield en Nuwara Eliya. Entre ondulantes plantaciones y colinas cubiertas de niebla, conocerás el proceso tradicional de elaboración del te.',
           },
           {
             type: 'Visita guiada',
             title: 'Mirador de las Cascadas de Ramboda',
             description:
-              'Disfruta de vistas espectaculares de las Cascadas de Ramboda, una de las mas altas y pintorescas de Sri Lanka. Rodeada de plantaciones de te y paisajes montanosos brumosos, la cascada cae sobre acantilados rocosos en un impresionante espectaculo natural.',
+              'Disfruta de vistas espectaculares de las Cascadas de Ramboda, una de las más altas y pintorescas de Sri Lanka. Rodeada de plantaciones de te y paisajes montañosos brumosos, la cascada cae sobre acantilados rocosos en un impresionante espectáculo natural.',
           },
           {
             type: 'Alojamiento',
             title: 'Ramboda Falls Hotel',
-            description: 'Alojamiento en el Ramboda Falls Hotel (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Bano privado'],
+            description: 'Alojamiento en el Ramboda Falls Hotel (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Baño privado'],
           },
         ],
       },
@@ -1351,25 +1351,25 @@ export const TOUR8: TourContent = {
             type: 'Visita guiada',
             title: 'Nine Arches Bridge',
             description:
-              'Visita el iconico Nine Arches Bridge, uno de los lugares mas fotografiados de Sri Lanka y una obra maestra de la ingenieria ferroviaria colonial. Construido en piedra sin usar acero entre las plantaciones de te de Ella, sigue siendo un puente ferroviario activo.',
+              'Visita el icónico Nine Arches Bridge, uno de los lugares más fotografiados de Sri Lanka y una obra maestra de la ingeniería ferroviaria colonial. Construido en piedra sin usar acero entre las plantaciones de te de Ella, sigue siendo un puente ferroviario activo.',
           },
           {
             type: 'Visita guiada',
             title: 'Lake Gregory',
             description:
-              'Disfruta de una visita relajante al pintoresco Lake Gregory, una de las atracciones mas populares de Nuwara Eliya. Rodeado de paisajes montanosos y clima fresco, invita a paseos, fotografia y paseos en bote.',
+              'Disfruta de una visita relajante al pintoresco Lake Gregory, una de las atracciones más populares de Nuwara Eliya. Rodeado de paisajes montañosos y clima fresco, invita a paseos, fotografía y paseos en bote.',
           },
           {
             type: 'Visita guiada',
             title: 'Little Adam’s Peak',
             description:
-              'Emprende una caminata escenica hasta el Little Adam’s Peak, uno de los miradores mas populares de Ella. La sencilla y gratificante subida atraviesa plantaciones de te y colinas verdes hasta una vista de 360° sobre el Ella Gap y los valles circundantes.',
+              'Emprende una caminata escénica hasta el Little Adam’s Peak, uno de los miradores más populares de Ella. La sencilla y gratificante subida atraviesa plantaciones de te y colinas verdes hasta una vista de 360° sobre el Ella Gap y los valles circundantes.',
           },
           {
             type: 'Alojamiento',
             title: 'La Ella Breeze Hotel',
-            description: 'Alojamiento en el La Ella Breeze Hotel (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno', 'Bano privado', 'Cena'],
+            description: 'Alojamiento en el La Ella Breeze Hotel (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno', 'Baño privado', 'Cena'],
           },
         ],
       },
@@ -1380,13 +1380,13 @@ export const TOUR8: TourContent = {
             type: 'Visita guiada',
             title: 'Parque Nacional de Yala',
             description:
-              'Vive un safari inolvidable en el Parque Nacional de Yala, el mas famoso de Sri Lanka y uno de los mejores lugares de Asia para avistar leopardos salvajes. El parque alberga elefantes, osos perezosos, cocodrilos, ciervos moteados, jabalies, bufalos y mas de 215 especies de aves.',
+              'Vive un safari inolvidable en el Parque Nacional de Yala, el más famoso de Sri Lanka y uno de los mejores lugares de Asia para avistar leopardos salvajes. El parque alberga elefantes, osos perezosos, cocodrilos, ciervos moteados, jabalíes, búfalos y más de 215 especies de aves.',
           },
           {
             type: 'Visita guiada',
             title: 'Cascadas de Ravana',
             description:
-              'Visita las impresionantes Cascadas de Ravana, entre las mas bellas e iconicas de Sri Lanka, en las montanas de Ella. Segun la leyenda, el rey Ravana escondio alli a la princesa Sita en cuevas cercanas.',
+              'Visita las impresionantes Cascadas de Ravana, entre las más bellas e icónicas de Sri Lanka, en las montañas de Ella. Según la leyenda, el rey Ravana escondió allí a la princesa Sita en cuevas cercanas.',
           },
           {
             type: 'Alojamiento',
@@ -1397,7 +1397,7 @@ export const TOUR8: TourContent = {
         ],
       },
       {
-        title: 'Mirissa  Avistamiento de ballenas y actividades acuaticas',
+        title: 'Mirissa  Avistamiento de ballenas y actividades acuáticas',
         activities: [
           {
             type: 'Avistamiento de ballenas',
@@ -1415,10 +1415,10 @@ export const TOUR8: TourContent = {
             type: 'Buceo con tubo',
             title: 'Aventura de esnorquel con tortugas en Mirissa',
             description:
-              'Nada junto a elegantes tortugas marinas en las calidas aguas de Mirissa, una de las actividades marinas mas populares de Sri Lanka. Observa tortugas verdes y carey entre peces tropicales y arrecifes de coral.',
+              'Nada junto a elegantes tortugas marinas en las cálidas aguas de Mirissa, una de las actividades marinas más populares de Sri Lanka. Observa tortugas verdes y carey entre peces tropicales y arrecifes de coral.',
           },
           {
-            type: 'Actividad acuatica',
+            type: 'Actividad acuática',
             title: 'Paseo en kayak al atardecer en Mirissa',
             description:
               'Vive la magia de un atardecer tropical con un tranquilo paseo en kayak por la pintoresca costa de Mirissa, mientras el cielo se tine de tonos naranjas, rosados y dorados.',
@@ -1427,14 +1427,14 @@ export const TOUR8: TourContent = {
             type: 'Paseo en barco',
             title: 'Paseo en barco al atardecer en Mirissa',
             description:
-              'Embarcate en un relajante paseo en barco al atardecer en Mirissa con vistas panoramicas de la costa sur de Sri Lanka, viendo como el sol se pone sobre el Oceano Indico.',
+              'Embarcate en un relajante paseo en barco al atardecer en Mirissa con vistas panorámicas de la costa sur de Sri Lanka, viendo como el sol se pone sobre el Océano Indicó.',
           },
           {
             type: 'Alojamiento',
             title: 'Mandara Resort Hotel',
             description:
-              'Disfruta de una comoda noche en el Mandara Resort Hotel o en un establecimiento frente a la playa similar en Mirissa. El paquete incluye media pension con desayuno y cena para una estancia agradable en la hermosa costa sur de Sri Lanka.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno incluido', 'Bano privado', 'Cena incluida'],
+              'Disfruta de una cómoda noche en el Mandara Resort Hotel o en un establecimiento frente a la playa similar en Mirissa. El paquete incluye media pensión con desayuno y cena para una estancia agradable en la hermosa costa sur de Sri Lanka.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno incluido', 'Baño privado', 'Cena incluida'],
           },
         ],
       },
@@ -1445,19 +1445,19 @@ export const TOUR8: TourContent = {
             type: 'Experiencia natural y cultural',
             title: 'Coconut Tree Hill Mirissa',
             description:
-              'Visita el iconico Coconut Tree Hill en Mirissa, uno de los miradores costeros mas fotografiados de Sri Lanka. Sobre un acantilado con vistas a las aguas turquesas del Oceano Indico, este lugar bordeado de cocoteros ofrece un paisaje tropical de postal.',
+              'Visita el icónico Coconut Tree Hill en Mirissa, uno de los miradores costeros más fotografiados de Sri Lanka. Sobre un acantilado con vistas a las aguas turquesas del Océano Indicó, este lugar bordeado de cocoteros ofrece un paisaje tropical de postal.',
           },
           {
-            type: 'Conservacion',
-            title: 'Proyecto de conservacion de tortugas marinas',
+            type: 'Conservación',
+            title: 'Proyecto de conservación de tortugas marinas',
             description:
-              'Visita un centro de conservacion de tortugas marinas en la costa sur y descubre los esfuerzos de proteccion de la fauna marina, los programas de incubacion y rehabilitacion.',
+              'Visita un centro de conservación de tortugas marinas en la costa sur y descubre los esfuerzos de protección de la fauna marina, los programas de incubación y rehabilitación.',
           },
           {
             type: 'Safari en barco',
             title: 'Safari por el rio Madu',
             description:
-              'Disfruta de un pintoresco safari en barco por los manglares y pequenas islas del rio Madu, descubriendo el cultivo local de canela y una diversa fauna de humedales.',
+              'Disfruta de un pintoresco safari en barco por los manglares y pequeñas islas del rio Madu, descubriendo el cultivo local de canela y una diversa fauna de humedales.',
           },
           { type: 'Salida', title: 'Traslado de salida' },
         ],
@@ -1465,41 +1465,41 @@ export const TOUR8: TourContent = {
     ],
   },
   pl: {
-    title: '8 dniowa Prywatna Wycieczka po Sri Lance | Safari, Kultura, Wyzyny i Plaza',
+    title: '8 dniowa Prywatna Wycieczka po Sri Lance | Safari, Kultura, Wyżyny i Plaża',
     description:
-      'Niezapomniana 8 dniowa prywatna wycieczka po Sri Lance obejmujaca safari w Wilpattu, Anuradhapure, Sigiriya, Kandy, przygody w Elli oraz relaksujacy pobyt na poludniowym wybrzezu.',
+      'Niezapomniana 8 dniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapure, Sigiriya, Kandy, przygody w Elli oraz relaksujacy pobyt na południowym wybrzeżu.',
     duration: '8 dni',
-    persons: '1-20 osob',
+    persons: '1-20 osób',
     tourType: 'Wycieczka objazdowa',
     overview:
-      'Odkryj dzika przyrode, starozytne krolestwa, malownicze gory i zlote plaze Sri Lanki podczas tej doskonale zbalansowanej 8 dniowej podrozy. Wycieczka laczy przygode safari, obiekty UNESCO, krajobrazy wyzynne, plantacje herbaty, wodospady i relaksujace doswiadczenia nadmorskie, z zakwaterowaniem w opcji HB i prywatnym transportem.',
+      'Odkryj dzika przyrodę, starożytne królestwa, malownicze góry i złote plażę Sri Lanki podczas tej doskonale zbalansowanej 8 dniowej podróży. Wycieczka łączy przygodę safari, obiekty UNESCO, krajobrazy wyzynne, plantacje herbaty, wodospady i relaksujące doświadczenia nadmorskie, z zakwaterowaniem w opcji HB i prywatnym transportem.',
     includes: PACKAGE_INCLUDES.pl,
     excludes: PACKAGE_EXCLUDES.pl,
     seoIntro:
-      'Osiem dni to idealny czas na starozytne krolestwa, dramatyczne krajobrazy gorskie i prawdziwy final na plazy, bez pospiechu. Ta prywatna wycieczka po Sri Lance laczy zachod slonca na Pidurangali i Lion Rock w Sigiriya z jaskiniowymi swiatyniami Dambulli, rytualami Relikwii Zeba w Kandy oraz panoramami z wiezy Ambuluwawa nad plantacjami herbaty. Ella oferuje most Nine Arches, Little Adam’s Peak i wodospady Ravana, a potem safari z lampartami w Yali oraz dwie noce na wybrzezu Mirissy z obserwacja wielorybow, snorkelingiem z zolwiami i kajakami o zachodzie slonca. Sundown Tours obejmuje siedem nocy w formule half  board w hotelach 4 gwiazdkowych, transfery na lotnisko oraz anglojezycznego kierowce z nielimitowanym przebiegiem w Panstwa prywatnym pojezdzie. Oplaty za wstep i opcjonalne aktywnosci morskie pozostaja do Panstwa decyzji, dzieki czemu mozna skupic sie bardziej na dzikiej przyrodzie lub czasie na plazy. Kazdy dzien laczy dziedzictwo UNESCO z praktycznymi doswiadczeniami  rejsy katamaranem po wioskach, targi przypraw i safari lodzia wsrod plantacji cynamonu  ktore w wycieczkach autokarowych czesto sa pomijane.',
+      'Osiem dni to idealny czas na starożytne królestwa, dramatyczne krajobrazy górskie i prawdziwy final na plaży, bez pośpiechu. Ta prywatna wycieczka po Sri Lance łączy zachód słońca na Pidurangali i Lion Rock w Sigiriya z jaskiniowymi swiatyniami Dambulli, rytualami Relikwii Zęba w Kandy oraz panoramami z wieży Ambuluwawa nad plantacjami herbaty. Ella oferuje most Nine Arches, Little Adam’s Peak i wodospady Ravana, a potem safari z lampartami w Yali oraz dwie noce na wybrzeżu Mirissy z obserwacja wielorybów, snorkelingiem z zolwiami i kajakami o zachodzie słońca. Sundown Tours obejmuje siedem nocy w formule half  board w hotelach 4 gwiazdkowych, transfery na lotnisko oraz anglojęzycznego kierowcę z nielimitowanym przebiegiem w Państwa prywatnym pojeździe. Opłaty za wstęp i opcjonalne aktywności morskie pozostają do Państwa decyzji, dzięki czemu można skupić się bardziej na dzikiej przyrodzie lub czasie na plaży. Każdy dzień łączy dziedzictwo UNESCO z praktycznymi doświadczeniami  rejsy katamaranem po wioskach, targi przypraw i safari łodzią wśród plantacji cynamonu  które w wycieczkach autokarowych często są pomijane.',
     highlights: [
-      'Zachod slonca na Pidurangali, Lion Rock w Sigiriya i jaskiniowe swiatynie UNESCO w Dambulli',
-      'Swieta Relikwia Zeba w Kandy, tradycyjny pokaz tanca i panoramy z wiezy Ambuluwawa',
+      'Zachód słońca na Pidurangali, Lion Rock w Sigiriya i jaskiniowe świątynię UNESCO w Dambulli',
+      'Święta Relikwia Zęba w Kandy, tradycyjny pokaz tańca i panoramy z wieży Ambuluwawa',
       'Most Nine Arch w Elli, Little Adam’s Peak i safari jeepem w Parku Narodowym Yala',
-      'Obserwacja wielorybow i delfinow w Mirissie, snorkeling z zolwiami i aktywnosci wodne o zachodzie slonca',
+      'Obserwacja wielorybów i delfinów w Mirissie, snorkeling z zolwiami i aktywności wodne o zachodzie słońca',
       'Siedem nocy w formule half  board w starannie wybranych hotelach 4 gwiazdkowych, z prywatnym kierowca i transferami na lotnisko',
     ],
     whoIsFor:
-      'Idealna dla osob odwiedzajacych Sri Lanke po raz pierwszy, par w podrozy poslubnej i aktywnych rodzin, ktore chca polaczyc kulture, dzika przyrode i dni na plazy w jednym planie podrozy. Obserwacja wielorybow wymaga wczesnego wyjazdu; dla podroznych preferujacych wiecej czasu w swiatyniach niz na aktywnosciach morskich dostosowujemy tempo.',
+      'Idealna dla osób odwiedzających Sri Lanke po raz pierwszy, par w podróży poślubnej i aktywnych rodzin, które chcą połączyć kulturę, dzika przyrodę i dni na plaży w jednym planie podróży. Obserwacja wielorybów wymaga wczesnego wyjazdu; dla podróżnych preferujacych więcej czasu w świątyniach niż na aktywnosciach morskich dostosowujemy tempo.',
     bestTimeNote:
-      'Grudzien–kwiecien to najlepszy czas na sezon wielorybow w Mirissie i sucha pogode na poludniowym wybrzezu. Trojkat Kulturowy i wyzyny mozna zwiedzac caly rok; Yala moze byc zamknieta na krotko wokol wrzesnia  odpowiednio dostosowujemy wybor parku.',
+      'Grudzień–kwiecień to najlepszy czas na sezon wielorybów w Mirissie i sucha pogodę na południowym wybrzeżu. Trójkąt Kulturowy i wyżyny można zwiedzać cały rok; Yala może być zamknięta na krótko wokół września  odpowiednio dostosowujemy wybór parku.',
     faq: [
       {
-        q: 'Ile nocy w hotelu jest wliczonych w 8 dniowa wycieczke?',
-        a: 'Pakiet obejmuje siedem nocy w hotelach 4 gwiazdkowych z wyzywieniem HB wzdluz trasy, a takze odbior i odwoz z lotniska. Lunch, oplaty za wstep do parkow i bilety na lodz do obserwacji wielorybow placi sie na miejscu.',
+        q: 'Ile nocy w hotelu jest wliczonych w 8 dniowa wycieczkę?',
+        a: 'Pakiet obejmuje siedem nocy w hotelach 4 gwiazdkowych z wyżywieniem HB wzdłuż trasy, a także odbiór i odwoz z lotniska. Lunch, opłaty za wstęp do parków i bilety na łódź do obserwacji wielorybów płaci się na miejscu.',
       },
       {
-        q: 'Czy obserwacja wielorybow w Mirissie jest gwarantowana?',
-        a: 'Obserwacje wielorybow sa bardzo czeste od listopada do kwietnia, ale natura jest nieprzewidywalna. Rezerwujemy renomowanych operatorow na najlepszy poranny termin; w razie wzburzonego morza proponujemy snorkeling z zolwiami lub spokojny poranek na plazy.',
+        q: 'Czy obserwacja wielorybów w Mirissie jest gwarantowana?',
+        a: 'Obserwacje wielorybów są bardzo częste od listopada do kwietnia, ale natura jest nieprzewidywalna. Rezerwujemy renomowanych operatorów na najlepszy poranny termin; w razie wzburzonego morza proponujemy snorkeling z zolwiami lub spokojny poranek na plaży.',
       },
       {
-        q: 'Czy mozemy zamienic Pidurangale na pelna wspinaczke na skale Sigiriya?',
-        a: 'Oczywiscie. Dzien 2 skupia sie na Lion Rock w Sigiriya, a dzien 1 wykorzystuje Pidurangale na zachod slonca. Podajcie nam swoj poziom sprawnosci fizycznej, a my mozemy odwrocic lub pominac jedna ze wspinaczek, by chronic Panstwa kolana.',
+        q: 'Czy możemy zamienić Pidurangale na pełna wspinaczkę na skale Sigiriya?',
+        a: 'Oczywiście. Dzień 2 skupia się na Lion Rock w Sigiriya, a dzień 1 wykorzystuje Pidurangale na zachód słońca. Podajcie nam swój poziom sprawności fizycznej, a my możemy odwrócić lub pominąć jedna ze wspinaczek, by chronić Państwa kolana.',
       },
     ],
     days: [
@@ -1511,13 +1511,13 @@ export const TOUR8: TourContent = {
             type: 'Wycieczka z przewodnikiem',
             title: 'Skala Pidurangala',
             description:
-              'Zacznij swoja przygode na Sri Lance od niezapomnianej wedrowki na Skale Pidurangala, jeden z najbardziej spektakularnych punktow widokowych Trojkata Kulturowego. Przejdz przez tereny starozytnych swiatyn i formacje skalne, by na szczycie ujrzec zachod slonca nad Skalna Forteca Sigiriya, bujnymi lasami i spokojnymi jeziorami.',
+              'Zacznij swoją przygodę na Sri Lance od niezapomnianej wędrówki na Skale Pidurangala, jeden z najbardziej spektakularnych punktów widokowych Trójkąta Kulturowego. Przejdź przez tereny starożytnych świątyń i formacje skalne, by na szczycie ujrzeć zachód słońca nad Skalna Forteca Sigiriya, bujnymi lasami i spokojnymi jeziorami.',
           },
           {
             type: 'Nocleg',
             title: 'Fresco Water Villa',
             description: 'Nocleg w hotelu Fresco Water Villa (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna lazienka', 'Kolacja'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna łazienka', 'Kolacja'],
           },
         ],
       },
@@ -1528,31 +1528,31 @@ export const TOUR8: TourContent = {
             type: 'Wycieczka z przewodnikiem',
             title: 'Skalna Forteca Sigiriya',
             description:
-              'Zwiedz legendarna Skalna Fortece Sigiriya, wpisana na liste UNESCO i jeden z najbardziej ikonicznych symboli Sri Lanki. Wybudowana w V wieku przez krola Kasjape forteca wznosi sie na blisko 200 metrow i skrywa freski, ogrody, Mur Zwierciadel oraz imponujace osiagniecia inzynieryjne.',
+              'Zwiedz legendarna Skalna Fortece Sigiriya, wpisana na listę UNESCO i jeden z najbardziej ikonicznych symboli Sri Lanki. Wybudowana w V wieku przez króla Kasjape forteca wznosi się na blisko 200 metrów i skrywa freski, ogrody, Mur Zwierciadel oraz imponujące osiągnięcia inżynieryjne.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Wioska i jezioro Hiriwadunna',
             description:
-              'Poznaj autentyczne zycie wiejskie Sri Lanki podczas wycieczki z przewodnikiem do tradycyjnej wioski Hiriwadunna. Przemierzaj malownicza okolice, jeziora i pola ryzowe, odkrywajac wielowiekowe tradycje, a nastepnie odbadz spokojny rejs katamaranem po wioskowym jeziorze.',
+              'Poznaj autentyczne życie wiejskie Sri Lanki podczas wycieczki z przewodnikiem do tradycyjnej wioski Hiriwadunna. Przemierzaj malownicza okolice, jeziora i pola ryżowe, odkrywając wielowiekowe tradycje, a następnie odbadz spokojny rejs katamaranem po wioskowym jeziorze.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Swiatynia Jaskiniowa w Dambulli',
+            title: 'Świątynia Jaskiniowa w Dambulli',
             description:
-              'Odwiedz wspaniala Swiatynie Jaskiniowa w Dambulli, najwiekszy i najlepiej zachowany kompleks jaskiniowy Sri Lanki, wpisany na liste UNESCO. To ponad 2000 letnie miejsce pielgrzymek obejmuje piec sanktuariow z buddyjskimi malowidlami i dobrze zachowanymi statuami.',
+              'Odwiedź wspaniała Świątynię Jaskiniowa w Dambulli, największy i najlepiej zachowany kompleks jaskiniowy Sri Lanki, wpisany na listę UNESCO. To ponad 2000 letnie miejsce pielgrzymek obejmuje pięć sanktuariów z buddyjskimi malowidlami i dobrze zachowanymi statuami.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Centrum Ekonomiczne w Dambulli',
             description:
-              'Odkryj tetniace zyciem Centrum Ekonomiczne w Dambulli, najwiekszy hurtowy rynek owocow i warzyw na Sri Lance. Zobacz gwar handlowcow z calej wyspy oraz kolorowa rozmaitosc tropikalnych owocow, warzyw i przypraw.',
+              'Odkryj tetniace życiem Centrum Ekonomiczne w Dambulli, największy hurtowy rynek owoców i warzyw na Sri Lance. Zobacz gwar handlowców z całej wyspy oraz kolorowa rozmaitość tropikalnych owoców, warzyw i przypraw.',
           },
           {
             type: 'Nocleg',
             title: 'Fresco Water Villa',
             description: 'Nocleg w opcji HB.',
-            extra: ['Sniadanie', 'Kolacja'],
+            extra: ['Śniadanie', 'Kolacja'],
           },
         ],
       },
@@ -1563,31 +1563,31 @@ export const TOUR8: TourContent = {
             type: 'Wycieczka z przewodnikiem',
             title: 'Sri Dalada Maligawa',
             description:
-              'Odwiedz slynna Swiatynie Zeba Buddy (Sri Dalada Maligawa), jedno z najswietszych miejsc pielgrzymek buddyjskich na swiecie i obiekt UNESCO w historycznym Kandy. Podziwiaj kandyjska architekture, kunsztowne rzezbienia i zlocone sanktuaria.',
+              'Odwiedź słynna Świątynię Zęba Buddy (Sri Dalada Maligawa), jedno z najswietszych miejsc pielgrzymek buddyjskich na świecie i obiekt UNESCO w historycznym Kandy. Podziwiaj kandyjska architekturę, kunsztowne rzezbienia i zlocone sanktuaria.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Kandy Lake Club  Widowisko taneczne',
             description:
-              'Poznaj zywe tradycje Sri Lanki podczas slynnego widowiska tanecznego w Kandy z tradycyjnymi bebnami, energicznymi tancami ludowymi, kolorowymi kostiumami oraz pokazami chodzenia po ogniu.',
+              'Poznaj żywe tradycje Sri Lanki podczas słynnego widowiska tanecznego w Kandy z tradycyjnymi bebnami, energicznymi tańcami ludowymi, kolorowymi kostiumami oraz pokazami chodzenia po ogniu.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Swiatynia Sri Muthumariamman',
+            title: 'Świątynia Sri Muthumariamman',
             description:
-              'Zwiedz wspaniala swiatynie Sri Muthumariamman, jedna z najpiekniejszych swiatyn hinduskich na Sri Lance. Znana z kolorowej architektury w stylu drawidyjskim i szczegolowych rzezb, symbolizuje wielokulturowe dziedzictwo kraju.',
+              'Zwiedz wspaniała świątynię Sri Muthumariamman, jedna z najpiękniejszych świątyń hinduskich na Sri Lance. Znana z kolorowej architektury w stylu drawidyjskim i szczegółowych rzeźb, symbolizuje wielokulturowe dziedzictwo kraju.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Nalanda Gedige',
             description:
-              'Odkryj tajemniczy Nalanda Gedige w poblizu Matale, jeden z najbardziej unikalnych zabytkow historycznych Sri Lanki. Ta ponad tysiacletnia kamienna budowla laczy wplywy hinduskie i buddyjskie wsrod spokojnych krajobrazow.',
+              'Odkryj tajemniczy Nalanda Gedige w pobliżu Matale, jeden z najbardziej unikalnych zabytków historycznych Sri Lanki. Ta ponad tysiacletnia kamienna budowla łączy wpływy hinduskie i buddyjskie wśród spokojnych krajobrazów.',
           },
           {
             type: 'Nocleg',
             title: 'Hotel Topaz',
             description: 'Nocleg w Hotelu Topaz (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna lazienka'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna łazienka'],
           },
         ],
       },
@@ -1596,33 +1596,33 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Krolewskie Ogrody Botaniczne',
+            title: 'Królewskie Ogrody Botaniczne',
             description:
-              'Zwiedz slynne Krolewskie Ogrody Botaniczne w Peradeniya, jedne z najwiekszych i najpiekniejszych w Azji. Na ponad 147 hektarach znajdziesz ponad 4000 gatunkow roslin, w tym rzadkie orchidee, aleje palmowa i rosliny lecznicze.',
+              'Zwiedz słynne Królewskie Ogrody Botaniczne w Peradeniya, jedne z największych i najpiękniejszych w Azji. Na ponad 147 hektarach znajdziesz ponad 4000 gatunków roślin, w tym rzadkie orchidee, aleje palmowa i rośliny lecznicze.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Wieza Ambuluwawa',
+            title: 'Wieża Ambuluwawa',
             description:
-              'Odwiedz kompleks bioroznorodnosci Ambuluwawa i wejdz na slynna wieze, jeden z najbardziej niezwyklych punktow widokowych Sri Lanki. Usytuowana na szczycie gory, oferuje panoramiczny widok 360° na pasma gorskie, lasy, rzeki i plantacje herbaty.',
+              'Odwiedź kompleks bioróżnorodności Ambuluwawa i wejdź na słynna wieżę, jeden z najbardziej niezwykłych punktów widokowych Sri Lanki. Usytuowana na szczycie góry, oferuje panoramiczny widok 360° na pasma górskie, lasy, rzeki i plantacje herbaty.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Fabryka herbaty Bluefield',
             description:
-              'Odkryj dziedzictwo herbaty cejlonskiej podczas wycieczki z przewodnikiem do znanej fabryki Bluefield w Nuwara Eliya. Wsrod rozleglych plantacji i mglistych wzgorz poznaj tradycyjny proces produkcji herbaty.',
+              'Odkryj dziedzictwo herbaty cejlonskiej podczas wycieczki z przewodnikiem do znanej fabryki Bluefield w Nuwara Eliya. Wśród rozległych plantacji i mglistych wzgórz poznaj tradycyjny proces produkcji herbaty.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Punkt widokowy wodospadow Ramboda',
+            title: 'Punkt widokowy wodospadów Ramboda',
             description:
-              'Zachwyc sie widokiem wodospadow Ramboda, jednych z najwyzszych i najbardziej malowniczych na Sri Lance. Otoczony plantacjami herbaty i mglistymi gorskimi krajobrazami wodospad spada po skalistych klifach, tworzac zjawiskowy widok.',
+              'Zachwyc się widokiem wodospadów Ramboda, jednych z najwyższych i najbardziej malowniczych na Sri Lance. Otoczony plantacjami herbaty i mglistymi górskimi krajobrazami wodospad spada po skalistych klifach, tworząc zjawiskowy widok.',
           },
           {
             type: 'Nocleg',
             title: 'Ramboda Falls Hotel',
             description: 'Nocleg w Ramboda Falls Hotel (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna lazienka'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna łazienka'],
           },
         ],
       },
@@ -1631,27 +1631,27 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Most Dziewieciu Lukow',
+            title: 'Most Dziewięciu Łuków',
             description:
-              'Odwiedz ikoniczny Most Dziewieciu Lukow, jedno z najczesciej fotografowanych miejsc na Sri Lance i arcydzielo kolonialnej inzynierii kolejowej. Zbudowany z kamienia bez uzycia stali most wsrod plantacji herbaty Elli wciaz sluzy jako aktywna linia kolejowa.',
+              'Odwiedź ikoniczny Most Dziewięciu Łuków, jedno z najczęściej fotografowanych miejsc na Sri Lance i arcydzieło kolonialnej inżynierii kolejowej. Zbudowany z kamienia bez użycia stali most wśród plantacji herbaty Elli wciąż służy jako aktywna linia kolejowa.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Jezioro Gregory',
             description:
-              'Skorzystaj z relaksujacej wizyty przy malowniczym Jeziorze Gregory, jednej z najpopularniejszych atrakcji Nuwara Eliya. Otoczone gorskim krajobrazem i chlodnym klimatem, zaprasza do spacerow, fotografii i przejazdzek lodka.',
+              'Skorzystaj z relaksujacej wizyty przy malowniczym Jeziorze Gregory, jednej z najpopularniejszych atrakcji Nuwara Eliya. Otoczone górskim krajobrazem i chłodnym klimatem, zaprasza do spacerów, fotografii i przejazdzek łódka.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Little Adam’s Peak',
             description:
-              'Wybierz sie na malownicza wedrowke na Little Adam’s Peak, jeden z najpopularniejszych punktow widokowych Elli. Latwe podejscie prowadzi przez plantacje herbaty i zielone wzgorza do panoramy 360° na Ella Gap i okoliczne doliny.',
+              'Wybierz się na malownicza wędrówkę na Little Adam’s Peak, jeden z najpopularniejszych punktów widokowych Elli. Łatwe podejście prowadzi przez plantacje herbaty i zielone wzgórza do panoramy 360° na Ella Gap i okoliczne doliny.',
           },
           {
             type: 'Nocleg',
             title: 'La Ella Breeze Hotel',
             description: 'Nocleg w La Ella Breeze Hotel (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Sniadanie', 'Prywatna lazienka', 'Kolacja'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Śniadanie', 'Prywatna łazienka', 'Kolacja'],
           },
         ],
       },
@@ -1662,61 +1662,61 @@ export const TOUR8: TourContent = {
             type: 'Wycieczka z przewodnikiem',
             title: 'Park Narodowy Yala',
             description:
-              'Przezyj niezapomniane safari w Parku Narodowym Yala, najslynniejszym na Sri Lance i jednym z najlepszych miejsc w Azji do obserwacji dzikich lampartow. Park jest domem dla sloni, niedzwiedzi wargaczy, krokodyli, jeleni plamistych, dzikich swin, bawolow i ponad 215 gatunkow ptakow.',
+              'Przeżyj niezapomniane safari w Parku Narodowym Yala, najsłynniejszym na Sri Lance i jednym z najlepszych miejsc w Azji do obserwacji dzikich lampartow. Park jest domem dla słoni, niedźwiedzi wargaczy, krokodyli, jeleni plamistych, dzikich świń, bawolow i ponad 215 gatunków ptaków.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Wodospady Ravana',
             description:
-              'Odwiedz zapierajace dech wodospady Ravana, jedne z najpiekniejszych i najbardziej ikonicznych na Sri Lance, wsrod gor Elli. Wedlug legendy krol Rawana ukryl tu ksiezniczke Site w pobliskich jaskiniach.',
+              'Odwiedź zapierajace dech wodospady Ravana, jedne z najpiękniejszych i najbardziej ikonicznych na Sri Lance, wśród gór Elli. Według legendy król Rawana ukrył tu księżniczkę Site w pobliskich jaskiniach.',
           },
           {
             type: 'Nocleg',
             title: 'Mandara Resort Hotel',
             description: 'Nocleg w Mirissie.',
-            extra: ['Sniadanie i kolacja w cenie', 'Hotel 4 gwiazdkowy'],
+            extra: ['Śniadanie i kolacja w cenie', 'Hotel 4 gwiazdkowy'],
           },
         ],
       },
       {
-        title: 'Mirissa  Obserwacja wielorybow i sporty wodne',
+        title: 'Mirissa  Obserwacja wielorybów i sporty wodne',
         activities: [
           {
-            type: 'Obserwacja wielorybow',
-            title: 'Obserwacja wielorybow i delfinow w Mirissie',
+            type: 'Obserwacja wielorybów',
+            title: 'Obserwacja wielorybów i delfinów w Mirissie',
             description:
-              'Wyrusz na niezapomniana wyprawe obserwacji wielorybow i delfinow w Mirissie, glownym osrodku fauny morskiej Sri Lanki. Wyplyn na wody Oceanu Indyjskiego w poszukiwaniu waleni blekitnych, kaszalotow, waleni Brydy oraz swobodnych stad delfinow.',
+              'Wyrusz na niezapomniana wyprawę obserwacji wielorybów i delfinów w Mirissie, głównym ośrodku fauny morskiej Sri Lanki. Wyplyn na wody Oceanu Indyjskiego w poszukiwaniu waleni błękitnych, kaszalotow, waleni Brydy oraz swobodnych stąd delfinów.',
           },
           {
             type: 'Snorkeling',
-            title: 'Snorkeling w miejscach obserwacji wielorybow w Mirissie',
+            title: 'Snorkeling w miejscach obserwacji wielorybów w Mirissie',
             description:
-              'Odkryj kolorowy podwodny swiat Mirissy podczas snorkelingu w krystalicznie czystych tropikalnych wodach, wsrod formacji koralowych i ryb rafowych na poludniowym wybrzezu.',
+              'Odkryj kolorowy podwodny świat Mirissy podczas snorkelingu w krystalicznie czystych tropikalnych wodach, wśród formacji koralowych i ryb rafowych na południowym wybrzeżu.',
           },
           {
             type: 'Snorkeling',
             title: 'Przygoda snorkelingowa z zolwiami w Mirissie',
             description:
-              'Poplyn u boku pelnych gracji zolwi morskich w cieplych wodach Mirissy, jednej z najpopularniejszych atrakcji morskich Sri Lanki. Obserwuj zolwie zielone i zolwie szylkretowe wsrod tropikalnych ryb i raf koralowych.',
+              'Poplyn u boku pełnych gracji żółwi morskich w ciepłych wodach Mirissy, jednej z najpopularniejszych atrakcji morskich Sri Lanki. Obserwuj żółwie zielone i żółwie szylkretowe wśród tropikalnych ryb i raf koralowych.',
           },
           {
             type: 'Sport wodny',
-            title: 'Rejs kajakiem o zachodzie slonca w Mirissie',
+            title: 'Rejs kajakiem o zachodzie słońca w Mirissie',
             description:
-              'Poczuj magie tropikalnego zachodu slonca podczas spokojnego rejsu kajakiem wzdluz malowniczego wybrzeza Mirissy, gdy niebo przybiera odcienie pomaranczu, rozu i zlota.',
+              'Poczuj magię tropikalnego zachodu słońca podczas spokojnego rejsu kajakiem wzdłuż malowniczego wybrzeża Mirissy, gdy niebo przybiera odcienie pomaranczu, różu i złota.',
           },
           {
-            type: 'Rejs lodzia',
-            title: 'Rejs lodzia o zachodzie slonca w Mirissie',
+            type: 'Rejs łodzią',
+            title: 'Rejs łodzią o zachodzie słońca w Mirissie',
             description:
-              'Wyplyn na relaksujacy rejs o zachodzie slonca w Mirissie z panoramicznym widokiem na poludniowe wybrzeze Sri Lanki, obserwujac, jak slonce zachodzi nad Oceanem Indyjskim.',
+              'Wyplyn na relaksujacy rejs o zachodzie słońca w Mirissie z panoramicznym widokiem na południowe wybrzeże Sri Lanki, obserwując, jak słońce zachodzi nad Oceanem Indyjskim.',
           },
           {
             type: 'Nocleg',
             title: 'Mandara Resort Hotel',
             description:
-              'Ciesz sie komfortowym noclegiem w Mandara Resort Hotel lub podobnym obiekcie przy plazy w Mirissie. Pakiet obejmuje opcje HB ze sniadaniem i kolacja, zapewniajac przyjemny pobyt na przepieknym poludniowym wybrzezu Sri Lanki.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Sniadanie w cenie', 'Prywatna lazienka', 'Kolacja w cenie'],
+              'Ciesz się komfortowym noclegiem w Mandara Resort Hotel lub podobnym obiekcie przy plaży w Mirissie. Pakiet obejmuje opcje HB ze śniadaniem i kolacja, zapewniając przyjemny pobyt na przepięknym południowym wybrzeżu Sri Lanki.',
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Śniadanie w cenie', 'Prywatna łazienka', 'Kolacja w cenie'],
           },
         ],
       },
@@ -1724,22 +1724,22 @@ export const TOUR8: TourContent = {
         title: 'Mirissa i wyjazd',
         activities: [
           {
-            type: 'Doswiadczenie przyrodnicze i kulturowe',
+            type: 'Doświadczenie przyrodnicze i kulturowe',
             title: 'Coconut Tree Hill Mirissa',
             description:
-              'Odwiedz ikoniczne Coconut Tree Hill w Mirissie, jeden z najczesciej fotografowanych punktow widokowych na wybrzezu Sri Lanki. Na klifie z widokiem na turkusowe wody Oceanu Indyjskiego, to miejsce otoczone wysokimi palmami kokosowymi tworzy krajobraz jak z pocztowki.',
+              'Odwiedź ikoniczne Coconut Tree Hill w Mirissie, jeden z najczęściej fotografowanych punktów widokowych na wybrzeżu Sri Lanki. Na klifie z widokiem na turkusowe wody Oceanu Indyjskiego, to miejsce otoczone wysokimi palmami kokosowymi tworzy krajobraz jak z pocztówki.',
           },
           {
             type: 'Ochrona przyrody',
-            title: 'Projekt ochrony zolwi morskich',
+            title: 'Projekt ochrony żółwi morskich',
             description:
-              'Odwiedz centrum ochrony zolwi morskich na poludniowym wybrzezu i poznaj dzialania na rzecz ochrony fauny morskiej, programy wylegu i rehabilitacji.',
+              'Odwiedź centrum ochrony żółwi morskich na południowym wybrzeżu i poznaj działania na rzecz ochrony fauny morskiej, programy wylegu i rehabilitacji.',
           },
           {
-            type: 'Safari lodzia',
+            type: 'Safari łodzią',
             title: 'Safari na rzece Madu',
             description:
-              'Skorzystaj z malowniczego safari lodzia przez lasy namorzynowe i male wyspy rzeki Madu, odkrywajac lokalne uprawy cynamonu i bogata flore i faune terenow podmoklych.',
+              'Skorzystaj z malowniczego safari łodzią przez lasy namorzynowe i małe wyspy rzeki Madu, odkrywając lokalne uprawy cynamonu i bogata florę i faunę terenów podmokłych.',
           },
           { type: 'Wyjazd', title: 'Transfer na wyjazd' },
         ],

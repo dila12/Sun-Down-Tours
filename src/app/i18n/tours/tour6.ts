@@ -228,41 +228,41 @@ export const TOUR6: TourContent = {
     ],
   },
   de: {
-    title: 'Sri Lanka Privatreise  6 Tage | Kulturerbe, Hugelland & Wildlife Safari',
+    title: 'Sri Lanka Privatreise  6 Tage | Kulturerbe, Hügelland & Wildlife Safari',
     description:
-      'Erleben Sie Sri Lanka in 6 unvergesslichen Tagen mit antiken Stadten, UNESCO Welterbestatten, malerischen Teeplantagen, spannenden Wildlife Safaris und entspannten Kustenerlebnissen.',
+      'Erleben Sie Sri Lanka in 6 unvergesslichen Tagen mit antiken Städten, UNESCO Welterbestätten, malerischen Teeplantagen, spannenden Wildlife Safaris und entspannten Küstenerlebnissen.',
     duration: '6 Tage',
     persons: '2-20 Personen',
     tourType: 'Rundreise',
     overview:
-      'Erleben Sie die Highlights Sri Lankas auf dieser ausgewogenen 6 tagigen Privatreise. Reisen Sie durch das Kulturdreieck, erkunden Sie die Felsenfestung Sigiriya, besuchen Sie den heiligen Zahntempel in Kandy, fahren Sie durch die nebligen Teeplantagen von Nuwara Eliya, erleben Sie eine spannende Safari im Udawalawe Nationalpark und entspannen Sie an der wunderschonen Sudwestkuste. Mit privatem Transport, einem erfahrenen englischsprachigen Fahrer und komfortablen Unterkunften bietet diese Reise die ideale Mischung aus Kultur, Natur, Tierwelt und Erholung  perfekt fur Paare, Familien und kleine Gruppen.',
+      'Erleben Sie die Highlights Sri Lankas auf dieser ausgewogenen 6 tägigen Privatreise. Reisen Sie durch das Kulturdreieck, erkunden Sie die Felsenfestung Sigiriya, besuchen Sie den heiligen Zahntempel in Kandy, fahren Sie durch die nebligen Teeplantagen von Nuwara Eliya, erleben Sie eine spannende Safari im Udawalawe Nationalpark und entspannen Sie an der wunderschönen Sudwestkuste. Mit privatem Transport, einem erfahrenen englischsprachigen Fahrer und komfortablen Unterkünften bietet diese Reise die ideale Mischung aus Kultur, Natur, Tierwelt und Erholung  perfekt für Paare, Familien und kleine Gruppen.',
     includes: PACKAGE_INCLUDES.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
-      'Sechs Tage bieten Ihnen Sri Lankas Kultur Dreieck, das nebelige Teeland, Leopardengebiete und die von Palmen gesaumte Sudkuste, ohne das Tempo einer Marathonwoche. Diese private Rundreise beginnt mit den Elefanten von Pinnawala und einer Jeep Safari in Minneriya bei Sigiriya, fuhrt dann zum Aufstieg auf den Lowenfelsen und zur heiligen Zahnreliquie in Kandy, bevor es weiter durch die Peradeniya Garten, die Ramboda Wasserfalle und aktive Teeplantagen in Nuwara Eliya geht. Am vierten Tag folgt eine 4x4 Safari im Yala Nationalpark; auf der letzten Etappe stehen statt Tierwelt die Aussichtspunkte von Mirissa, der Leuchtturm Dondra Head, der Schutz von Meeresschildkroten und eine Bootstour durch die Mangroven des Madu Flusses auf dem Programm. Sundown Tours plant die Fahrzeiten so, dass Ihre Energie fur die Felsbesteigung und die fruhen Safari Starts erhalten bleibt. Ihr englischsprachiger Chauffeur ubernimmt die Navigation in einem privaten klimatisierten Fahrzeug mit unbegrenzter Kilometerleistung. Die Hotels konnen auf Halbpension in der 3 to 4 Sterne Kategorie organisiert werden; Eintrittsgebuhren und Mittagessen bleiben flexibel, sodass Sie entscheiden, welche Tempel, Parks und Restaurants Ihnen am wichtigsten sind.',
+      'Sechs Tage bieten Ihnen Sri Lankas Kultur Dreieck, das nebelige Teeland, Leopardengebiete und die von Palmen gesaumte Südküste, ohne das Tempo einer Marathonwoche. Diese private Rundreise beginnt mit den Elefanten von Pinnawala und einer Jeep Safari in Minneriya bei Sigiriya, führt dann zum Aufstieg auf den Löwenfelsen und zur heiligen Zahnreliquie in Kandy, bevor es weiter durch die Peradeniya Garten, die Ramboda Wasserfälle und aktive Teeplantagen in Nuwara Eliya geht. Am vierten Tag folgt eine 4x4 Safari im Yala Nationalpark; auf der letzten Etappe stehen statt Tierwelt die Aussichtspunkte von Mirissa, der Leuchtturm Dondra Head, der Schutz von Meeresschildkröten und eine Bootstour durch die Mangroven des Madu Flusses auf dem Programm. Sundown Tours plant die Fahrzeiten so, dass Ihre Energie für die Felsbesteigung und die frühen Safari Starts erhalten bleibt. Ihr englischsprachiger Chauffeur übernimmt die Navigation in einem privaten klimatisierten Fahrzeug mit unbegrenzter Kilometerleistung. Die Hotels können auf Halbpension in der 3 bis 4 Sterne Kategorie organisiert werden; Eintrittsgebühren und Mittagessen bleiben flexibel, sodass Sie entscheiden, welche Tempel, Parks und Restaurants Ihnen am wichtigsten sind.',
     highlights: [
-      'Elefanten Safari in Minneriya und Aufstieg zum UNESCO Lowenfelsen Sigiriya',
+      'Elefanten Safari in Minneriya und Aufstieg zum UNESCO Löwenfelsen Sigiriya',
       'Zahntempel in Kandy, kulturelle Tanzshow und Peradeniya Botanical Gardens',
-      'Besuch einer Teefabrik in Nuwara Eliya, Ramboda Wasserfalle und malerische Fahrten durchs Hugelland',
-      'Jeep Safari im Yala Nationalpark auf der Suche nach Elefanten, Leoparden und Kustenfeuchtgebieten',
-      'Kuste von Mirissa, Leuchtturm Dondra, Schildkroten Aufzuchtstation und Bootssafari auf dem Madu Fluss',
+      'Besuch einer Teefabrik in Nuwara Eliya, Ramboda Wasserfälle und malerische Fahrten durchs Hügelland',
+      'Jeep Safari im Yala Nationalpark auf der Suche nach Elefanten, Leoparden und Küstenfeuchtgebieten',
+      'Küste von Mirissa, Leuchtturm Dondra, Schildkröten Aufzuchtstation und Bootssafari auf dem Madu Fluss',
     ],
     whoIsFor:
-      'Ideal fur Paare, Familien und kleine Gruppen, die Kultur, Tierwelt und Strande in weniger als einer Woche ohne Selbstfahren erleben mochten. Moderate Fitness ist fur Sigiriya hilfreich; fur Senioren schlagen wir gerne leichtere Aussichtspunkte vor.',
+      'Ideal für Paare, Familien und kleine Gruppen, die Kultur, Tierwelt und Strande in weniger als einer Woche ohne Selbstfahren erleben möchten. Moderate Fitness ist für Sigiriya hilfreich; für Senioren schlagen wir gerne leichtere Aussichtspunkte vor.',
     bestTimeNote:
-      'Ganzjahrig moglich, doch Dezember to April bietet das trockenste Wetter an der Sudkuste und zuverlassigen Zugang zu Yala. Mai to September eignet sich fur das Kultur Dreieck; bei Schliessung von Yala wegen Wartungsarbeiten weichen wir auf Udawalawe aus.',
+      'Ganzjährig möglich, doch Dezember bis April bietet das trockenste Wetter an der Südküste und zuverlässigen Zugang zu Yala. Mai bis September eignet sich für das Kultur Dreieck; bei Schliessung von Yala wegen Wartungsarbeiten weichen wir auf Udawalawe aus.',
     faq: [
       {
-        q: 'Ist die Hotelunterkunft im Preis der 6 tagigen Tour enthalten?',
-        a: 'Ja. Ausgewahlte 4 Sterne Hotels mit taglichem Fruhstuck und Abendessen (Halbpension) sind im Paket enthalten.'
+        q: 'Ist die Hotelunterkunft im Preis der 6 tägigen Tour enthalten?',
+        a: 'Ja. Ausgewählte 4 Sterne Hotels mit täglichem Frühstück und Abendessen (Halbpension) sind im Paket enthalten.'
       },
       {
         q: 'Welche Elefanten Safari besuchen wir  Minneriya oder Kaudulla?',
-        a: 'Wir nutzen Minneriya oder das nahegelegene Kaudulla, je nach saisonaler Elefantenansammlung. Ihr Fahrer bestatigt den besten Park fur Ihre Reisedaten, um die Sichtungschancen wilder Elefanten zu maximieren.',
+        a: 'Wir nutzen Minneriya oder das nahegelegene Kaudulla, je nach saisonaler Elefantenansammlung. Ihr Fahrer bestätigt den besten Park für Ihre Reisedaten, um die Sichtungschancen wilder Elefanten zu maximieren.',
       },
       {
         q: 'Kann diese Tour in Colombo statt am Flughafen beginnen?',
-        a: 'Ja. Wir holen Sie am Flughafen Bandaranaike, in jedem Hotel in Colombo oder an der Sudkuste ab und bringen Sie am 6. Tag zu Ihrem gewunschten Zielort.',
+        a: 'Ja. Wir holen Sie am Flughafen Bandaranaike, in jedem Hotel in Colombo oder an der Südküste ab und bringen Sie am 6. Tag zu Ihrem gewünschten Zielort.',
       },
     ],
     days: [
@@ -279,24 +279,24 @@ export const TOUR6: TourContent = {
             type: 'Tiererlebnis',
             title: 'Pinnawala Elefantenwaisenhaus',
             description:
-              'Besuchen Sie das Pinnawala Elefantenwaisenhaus, ein bekanntes Schutzzentrum fur gerettete und verwaiste Elefanten. Beobachten Sie die Tiere aus der Nahe und  je nach Zeitpunkt  ihr unvergessliches Bad im Fluss.',
+              'Besuchen Sie das Pinnawala Elefantenwaisenhaus, ein bekanntes Schutzzentrum für gerettete und verwaiste Elefanten. Beobachten Sie die Tiere aus der Nahe und  je nach Zeitpunkt  ihr unvergessliches Bad im Fluss.',
           },
           {
             type: 'Safari',
             title: 'Safari im Minneriya Nationalpark',
             description:
-              'Erleben Sie eine spannende 4x4 Jeep Safari im Minneriya Nationalpark, bekannt fur „The Gathering"  eine der grossten Ansammlungen wilder Elefanten in Asien. Entdecken Sie Elefanten, Hirsche, Buffel und eine vielfaltige Vogelwelt.',
+              'Erleben Sie eine spannende 4x4 Jeep Safari im Minneriya Nationalpark, bekannt für „The Gathering"  eine der grössten Ansammlungen wilder Elefanten in Asien. Entdecken Sie Elefanten, Hirsche, Büffel und eine vielfältige Vogelwelt.',
           },
           {
-            type: 'Dorferlebnis',
+            type: 'Dörferlebnis',
             title: 'Dorftour Hiriwadunna',
-            description: 'Erleben Sie das authentische landliche Leben Sri Lankas.',
+            description: 'Erleben Sie das authentische ländliche Leben Sri Lankas.',
           },
           {
             type: 'Unterkunft',
             title: 'Fresco Water Villa  Sigiriya',
-            description: 'Ubernachtung in der Fresco Water Villa (oder ahnlich).',
-            extra: ['Fruhstuck & Abendessen inklusive'],
+            description: 'Übernachtung in der Fresco Water Villa (oder ähnlich).',
+            extra: ['Frühstück & Abendessen inklusive'],
           },
         ],
       },
@@ -304,28 +304,28 @@ export const TOUR6: TourContent = {
         title: 'Sigiriya nach Kandy  Kulturerbe',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Sigiriya Felsenfestung',
             description:
-              'Besteigen Sie die UNESCO gelistete Lowenfelsen Festung Sigiriya, einen im 5. Jahrhundert errichteten Konigspalast, der dramatisch uber den Dschungelebenen aufragt. Entdecken Sie antike Fresken, die Spiegelwand und den Panoramablick vom Gipfel.',
+              'Besteigen Sie die UNESCO gelistete Löwenfelsen Festung Sigiriya, einen im 5. Jahrhundert errichteten Königspalast, der dramatisch über den Dschungelebenen aufragt. Entdecken Sie antike Fresken, die Spiegelwand und den Panoramablick vom Gipfel.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Zahntempel (Sri Dalada Maligawa)',
             description:
-              'Besuchen Sie den Zahntempel in Kandy, einen der heiligsten buddhistischen Tempel der Welt. Erleben Sie traditionelle Rituale und bewundern Sie die schone kandyanische Architektur.',
+              'Besuchen Sie den Zahntempel in Kandy, einen der heiligsten buddhistischen Tempel der Welt. Erleben Sie traditionelle Rituale und bewundern Sie die schöne kandyanische Architektur.',
           },
           {
             type: 'Kulturerlebnis',
             title: 'Kandyanische Tanzshow',
             description:
-              'Geniessen Sie am Abend eine Kulturshow mit traditioneller kandyanischer Trommelmusik, Feuerlauf und farbenprachtigen Kostumen, die Sri Lankas reiches kunstlerisches Erbe zeigen.',
+              'Geniessen Sie am Abend eine Kulturshow mit traditioneller kandyanischer Trommelmusik, Feuerlauf und farbenprächtigen Kostümen, die Sri Lankas reiches künstlerisches Erbe zeigen.',
           },
           {
             type: 'Unterkunft',
             title: 'Hotel Topaz  Kandy',
-            description: 'Ubernachtung im Hotel Topaz (oder ahnlich).',
-            extra: ['Fruhstuck & Abendessen inklusive', '4 Sterne Hotel'],
+            description: 'Übernachtung im Hotel Topaz (oder ähnlich).',
+            extra: ['Frühstück & Abendessen inklusive', '4 Sterne Hotel'],
           },
         ],
       },
@@ -336,25 +336,25 @@ export const TOUR6: TourContent = {
             type: 'Natur',
             title: 'Royal Botanical Gardens Peradeniya',
             description:
-              'Erkunden Sie einen der schonsten botanischen Garten Asiens mit exotischen Orchideen, hohen Palmenallee, Heilpflanzen und wunderschon angelegten Anlagen am Mahaweli Fluss.',
+              'Erkunden Sie einen der schönsten botanischen Garten Asiens mit exotischen Orchideen, hohen Palmenallee, Heilpflanzen und wunderschön angelegten Anlagen am Mahaweli Fluss.',
           },
           {
             type: 'Natur',
             title: 'Ramboda Wasserfall',
             description:
-              'Halten Sie an den Ramboda Wasserfallen, einem der hochsten Wasserfalle Sri Lankas, umgeben von malerischen Teeplantagen und kuhler Bergluft.',
+              'Halten Sie an den Ramboda Wasserfällen, einem der höchsten Wasserfälle Sri Lankas, umgeben von malerischen Teeplantagen und kühler Bergluft.',
           },
           {
             type: 'Tee Erlebnis',
             title: 'Besuch einer Teefabrik & Plantage',
             description:
-              'Erfahren Sie, wie der weltberuhmte Ceylon Tee vom Blatt bis zur Tasse hergestellt wird. Spazieren Sie durch uppige Teeplantagen und geniessen Sie eine frische Tee Verkostung im Hochland Sri Lankas.',
+              'Erfahren Sie, wie der weltberühmte Ceylon Tee vom Blatt bis zur Tasse hergestellt wird. Spazieren Sie durch üppige Teeplantagen und geniessen Sie eine frische Tee Verkostung im Hochland Sri Lankas.',
           },
           {
             type: 'Unterkunft',
             title: 'Ramboda Falls Hotel',
-            description: 'Ubernachtung im Ramboda Falls Hotel (oder ahnlich).',
-            extra: ['Fruhstuck & Abendessen inklusive', '4 Sterne Hotel'],
+            description: 'Übernachtung im Ramboda Falls Hotel (oder ähnlich).',
+            extra: ['Frühstück & Abendessen inklusive', '4 Sterne Hotel'],
           },
         ],
       },
@@ -365,12 +365,12 @@ export const TOUR6: TourContent = {
             type: 'Safari',
             title: 'Safari im Yala Nationalpark',
             description:
-              'Erleben Sie eine aufregende Safari im Yala Nationalpark, einem der besten Orte Sri Lankas, um wilde Elefanten in ihrem naturlichen Lebensraum zu beobachten. Entdecken Sie Elefanten, Krokodile, Hirsche und Vogelwelt in den weiten Graslandschaften.',
+              'Erleben Sie eine aufregende Safari im Yala Nationalpark, einem der besten Orte Sri Lankas, um wilde Elefanten in ihrem natürlichen Lebensraum zu beobachten. Entdecken Sie Elefanten, Krokodile, Hirsche und Vogelwelt in den weiten Graslandschaften.',
           },
           {
             type: 'Unterkunft',
-            title: 'Grand Tamarind Lake (oder ahnlich)  Halbpension',
-            description: 'Unterkunft im Grand Tamarind Lake oder ahnlichem Hotel  Halbpension.',
+            title: 'Grand Tamarind Lake (oder ähnlich)  Halbpension',
+            description: 'Unterkunft im Grand Tamarind Lake oder ähnlichem Hotel  Halbpension.',
             extra: ['4 Sterne Hotel (Premium)', 'Eigenes Bad', 'Abendessen'],
           },
         ],
@@ -379,26 +379,26 @@ export const TOUR6: TourContent = {
         title: 'Yala zur Sudwestkuste  Fluss & Naturschutz',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Coconut Tree Hill (Mirissa)',
             description: 'Ein malerischer Ort in Mirissa mit atemberaubendem Blick auf hohe Kokospalmen und den Indischen Ozean.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Leuchtturm Dondra Head',
             description:
-              'Am sudlichsten Punkt Sri Lankas gelegen, bietet dieser Leuchtturm einen Panoramablick auf den Ozean und historischen Charme.',
+              'Am südlichsten Punkt Sri Lankas gelegen, bietet dieser Leuchtturm einen Panoramablick auf den Ozean und historischen Charme.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Mirissa Beach',
-            description: 'Ein tropisches Paradies, bekannt fur goldenen Sand, klares Wasser und lebendige Sonnenuntergange.',
+            description: 'Ein tropisches Paradies, bekannt für goldenen Sand, klares Wasser und lebendige Sonnenuntergänge.',
           },
           {
             type: 'Unterkunft',
             title: 'Somerset Mirissa Hotel',
-            description: 'Unterkunft im Somerset Mirissa Hotel oder ahnlichem Hotel  Halbpension.',
-            extra: ['4 Sterne Hotel (Premium)', 'Fruhstuck', 'Eigenes Bad', 'Abendessen'],
+            description: 'Unterkunft im Somerset Mirissa Hotel oder ähnlichem Hotel  Halbpension.',
+            extra: ['4 Sterne Hotel (Premium)', 'Frühstück', 'Eigenes Bad', 'Abendessen'],
           },
         ],
       },
@@ -407,208 +407,208 @@ export const TOUR6: TourContent = {
         activities: [
           {
             type: 'Naturschutz',
-            title: 'Meeresschildkroten Schutzprojekt',
+            title: 'Meeresschildkröten Schutzprojekt',
             description:
-              'Besuchen Sie ein Meeresschildkroten Schutzzentrum an der Sudkuste und erfahren Sie mehr uber den Schutz der Meeresfauna, Brutprogramme und Rehabilitationsmassnahmen.',
+              'Besuchen Sie ein Meeresschildkröten Schutzzentrum an der Südküste und erfahren Sie mehr über den Schutz der Meeresfauna, Brutprogramme und Rehabilitationsmassnahmen.',
           },
           {
             type: 'Bootssafari',
             title: 'Bootssafari auf dem Madu Fluss',
             description:
-              'Geniessen Sie eine malerische Bootssafari durch die Mangrovenwalder und kleinen Inseln des Madu Flusses. Entdecken Sie den lokalen Zimtanbau und die vielfaltige Feuchtgebietswelt.',
+              'Geniessen Sie eine malerische Bootssafari durch die Mangrovenwalder und kleinen Inseln des Madu Flusses. Entdecken Sie den lokalen Zimtanbau und die vielfältige Feuchtgebietswelt.',
           },
         ],
       },
     ],
   },
   fr: {
-    title: 'Circuit Prive de 6 Jours au Sri Lanka | Patrimoine Culturel, Hauts Plateaux & Safari Animalier',
+    title: 'Circuit Privé de 6 Jours au Sri Lanka | Patrimoine Culturel, Hauts Plateaux & Safari Animalier',
     description:
-      'Decouvrez le Sri Lanka en 6 jours inoubliables : cites antiques, sites classes a l’UNESCO, plantations de the pittoresques, safaris palpitants et moments de detente sur la cote.',
+      'Découvrez le Sri Lanka en 6 jours inoubliables : cités antiques, sites classes à l’UNESCO, plantations de the pittoresques, safaris palpitants et moments de détente sur la côte.',
     duration: '6 jours',
-    persons: '2 a 20 personnes',
+    persons: '2 à 20 personnes',
     tourType: 'Circuit',
     overview:
-      'Decouvrez les incontournables du Sri Lanka lors de ce circuit prive de 6 jours parfaitement equilibre. Traversez le Triangle Culturel, explorez la forteresse rocheuse de Sigiriya, decouvrez le sacre Temple de la Dent a Kandy, parcourez les plantations de the brumeuses de Nuwara Eliya, profitez d’un safari palpitant dans le parc national d’Udawalawe et detendez vous le long de la magnifique cote sud ouest. Avec un transport prive, un chauffeur guide anglophone experimente et des hebergements confortables, ce circuit offre la combinaison ideale de culture, de nature, de faune et de detente  parfait pour les couples, les familles et les petits groupes.',
+      'Découvrez les incontournables du Sri Lanka lors de ce circuit privé de 6 jours parfaitement équilibre. Traversez le Triangle Culturel, explorez la forteresse rocheuse de Sigiriya, découvrez le sacré Temple de la Dent à Kandy, parcourez les plantations de the brumeuses de Nuwara Eliya, profitez d’un safari palpitant dans le parc national d’Udawalawe et détendez vous le long de la magnifique côte sud ouest. Avec un transport privé, un chauffeur guide anglophone expérimenté et des hébergements confortables, ce circuit offre la combinaison idéale de culture, de nature, de faune et de détente  parfait pour les couples, les familles et les petits groupes.',
     includes: PACKAGE_INCLUDES.fr,
     excludes: PACKAGE_EXCLUDES.fr,
     seoIntro:
-      'Six jours permettent de decouvrir le triangle culturel du Sri Lanka, le pays du the embrume, le territoire des leopards et la cote sud bordee de palmiers, sans le rythme d’une semaine marathon. Ce circuit prive debute avec les elephants de Pinnawala et un safari en jeep a Minneriya pres de Sigiriya, puis l’ascension de la forteresse du Rocher du Lion et la Relique de la Dent Sacree a Kandy, avant de traverser les jardins de Peradeniya, les chutes de Ramboda et des plantations de the en activite a Nuwara Eliya. Le quatrieme jour propose un safari en 4x4 dans le parc national de Yala ; la derniere etape remplace la faune par les points de vue de Mirissa, le phare de Dondra Head, la conservation des tortues marines et une balade en bateau dans les mangroves de la riviere Madu. Sundown Tours planifie les trajets pour preserver votre energie lors des ascensions et des departs matinaux en safari. Votre chauffeur anglophone gere la navigation dans un vehicule prive climatise au kilometrage illimite. Les hotels peuvent etre organises en demi pension dans des etablissements 3-4 etoiles ; les frais d’entree et les dejeuners restent flexibles afin que vous choisissiez les temples, parcs et restaurants qui vous tiennent le plus a coeur.',
+      'Six jours permettent de découvrir le triangle culturel du Sri Lanka, le pays du the embrume, le territoire des léopards et la côte sud bordée de palmiers, sans le rythme d’une semaine marathon. Ce circuit privé débute avec les éléphants de Pinnawala et un safari en jeep à Minneriya près de Sigiriya, puis l’ascension de la forteresse du Rocher du Lion et la Relique de la Dent Sacrée à Kandy, avant de traverser les jardins de Peradeniya, les chutes de Ramboda et des plantations de the en activité à Nuwara Eliya. Le quatrième jour propose un safari en 4x4 dans le parc national de Yala ; la dernière étape remplace la faune par les points de vue de Mirissa, le phare de Dondra Head, la conservation des tortues marines et une balade en bateau dans les mangroves de la rivière Madu. Sundown Tours planifie les trajets pour préserver votre énergie lors des ascensions et des départs matinaux en safari. Votre chauffeur anglophone gère la navigation dans un véhicule privé climatisé au kilométrage illimité. Les hôtels peuvent être organisés en demi pension dans des établissements 3-4 étoiles ; les frais d’entrée et les déjeuners restent flexibles afin que vous choisissiez les temples, parcs et restaurants qui vous tiennent le plus a coeur.',
     highlights: [
-      'Safari aux elephants a Minneriya et ascension du Rocher du Lion classe UNESCO a Sigiriya',
-      'Temple de la Dent a Kandy, spectacle de danse traditionnelle et jardins botaniques de Peradeniya',
-      'Visite d’une fabrique de the a Nuwara Eliya, chutes de Ramboda et routes panoramiques dans les hauts plateaux',
-      'Safari en jeep dans le parc national de Yala a la recherche d’elephants, de leopards et de zones humides cotieres',
-      'Cote de Mirissa, phare de Dondra, ecloserie de tortues et safari en bateau sur la riviere Madu',
+      'Safari aux éléphants à Minneriya et ascension du Rocher du Lion classe UNESCO à Sigiriya',
+      'Temple de la Dent à Kandy, spectacle de danse traditionnelle et jardins botaniques de Peradeniya',
+      'Visite d’une fabrique de the à Nuwara Eliya, chutes de Ramboda et routes panoramiques dans les hauts plateaux',
+      'Safari en jeep dans le parc national de Yala à la recherche d’éléphants, de léopards et de zones humides côtières',
+      'Côte de Mirissa, phare de Dondra, ecloserie de tortues et safari en bateau sur la rivière Madu',
     ],
     whoIsFor:
-      'Ideal pour les couples, familles et petits groupes qui souhaitent culture, faune et plages en moins d’une semaine sans conduire eux memes. Une forme physique moderee aide pour Sigiriya ; nous pouvons proposer des points de vue plus legers pour les seniors.',
+      'Idéal pour les couples, familles et petits groupes qui souhaitent culture, faune et plages en moins d’une semaine sans conduire eux mêmes. Une forme physique modérée aide pour Sigiriya ; nous pouvons proposer des points de vue plus légers pour les seniors.',
     bestTimeNote:
-      'Toute l’annee, mais decembre avril offre le temps le plus sec sur la cote sud et un acces fiable a Yala. Mai septembre convient au Triangle culturel ; nous remplacons par Udawalawe si Yala ferme pour entretien.',
+      'Toute l’année, mais décembre avril offre le temps le plus sec sur la côte sud et un accès fiable à Yala. Mai septembre convient au Triangle culturel ; nous remplaçons par Udawalawe si Yala ferme pour entretien.',
     faq: [
       {
-        q: 'L’hebergement hotelier est il inclus dans le prix du circuit de 6 jours ?',
-        a: 'Oui. Des hotels 4 etoiles selectionnes avec petit dejeuner et diner (demi pension) sont inclus dans le forfait.',
+        q: 'L’hébergement hôtelier est il inclus dans le prix du circuit de 6 jours ?',
+        a: 'Oui. Des hôtels 4 étoiles sélectionnés avec petit déjeuner et diner (demi pension) sont inclus dans le forfait.',
       },
       {
-        q: 'Quel safari aux elephants visitons nous Minneriya ou Kaudulla ?',
-        a: 'Nous utilisons Minneriya ou le proche parc de Kaudulla selon le rassemblement saisonnier des elephants. Votre chauffeur confirme le meilleur parc pour vos dates de voyage afin de maximiser les observations d’elephants sauvages.',
+        q: 'Quel safari aux éléphants visitons nous Minneriya ou Kaudulla ?',
+        a: 'Nous utilisons Minneriya ou le proche parc de Kaudulla selon le rassemblement saisonnier des éléphants. Votre chauffeur confirme le meilleur parc pour vos dates de voyage afin de maximiser les observations d’éléphants sauvages.',
       },
       {
-        q: 'Ce circuit peut il debuter a Colombo plutot qu’a l’aeroport ?',
-        a: 'Oui. Nous pouvons vous prendre en charge a l’aeroport international de Bandaranaike, dans tout hotel de Colombo ou sur la cote sud, et vous deposer au point de sortie de votre choix le jour 6.',
+        q: 'Ce circuit peut il débuter à Colombo plutôt qu’a l’aéroport ?',
+        a: 'Oui. Nous pouvons vous prendre en charge à l’aéroport international de Bandaranaike, dans tout hôtel de Colombo ou sur la côte sud, et vous déposer au point de sortie de votre choix le jour 6.',
       },
     ],
     days: [
       {
-        title: 'De l’aeroport a Sigiriya  Elephants & aventure safari',
+        title: 'De l’aéroport à Sigiriya  Éléphants & aventure safari',
         activities: [
           {
-            type: 'Arrivee',
-            title: 'Prise en charge a l’aeroport',
+            type: 'Arrivée',
+            title: 'Prise en charge à l’aéroport',
             description:
-              'Rencontrez votre chauffeur guide professionnel a l’aeroport international de Bandaranaike et debutez votre voyage prive au Sri Lanka en direction du Triangle Culturel.',
+              'Rencontrez votre chauffeur guide professionnel à l’aéroport international de Bandaranaike et debutez votre voyage privé au Sri Lanka en direction du Triangle Culturel.',
           },
           {
-            type: 'Rencontre animaliere',
-            title: 'Orphelinat des elephants de Pinnawala',
+            type: 'Rencontre animalière',
+            title: 'Orphelinat des éléphants de Pinnawala',
             description:
-              'Visitez l’orphelinat des elephants de Pinnawala, un sanctuaire repute qui prend soin des elephants secourus et orphelins. Observez les de pres et, selon l’horaire, assistez a leur memorable baignade dans la riviere.',
+              'Visitez l’orphelinat des éléphants de Pinnawala, un sanctuaire réputé qui prend soin des éléphants secourus et orphelins. Observez les de près et, selon l’horaire, assistez a leur mémorable baignade dans la rivière.',
           },
           {
             type: 'Safari',
             title: 'Safari au parc national de Minneriya',
             description:
-              'Profitez d’un safari en 4x4 palpitant dans le parc national de Minneriya, celebre pour « Le Rassemblement » l’un des plus grands regroupements d’elephants sauvages d’Asie. Observez elephants, cerfs, buffles et une avifaune variee.',
+              'Profitez d’un safari en 4x4 palpitant dans le parc national de Minneriya, célèbre pour « Le Rassemblement » l’un des plus grands regroupements d’éléphants sauvages d’Asie. Observez éléphants, cerfs, buffles et une avifaune variée.',
           },
           {
-            type: 'Experience villageoise',
+            type: 'Expérience villageoise',
             title: 'Visite du village de Hiriwadunna',
-            description: 'Decouvrez la vie rurale authentique du Sri Lanka.',
+            description: 'Découvrez la vie rurale authentique du Sri Lanka.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Fresco Water Villa  Sigiriya',
-            description: 'Nuit a la Fresco Water Villa (ou similaire).',
-            extra: ['Petit dejeuner & diner inclus'],
+            description: 'Nuit à la Fresco Water Villa (ou similaire).',
+            extra: ['Petit déjeuner & diner inclus'],
           },
         ],
       },
       {
-        title: 'De Sigiriya a Kandy  Patrimoine culturel',
+        title: 'De Sigiriya à Kandy  Patrimoine culturel',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Forteresse rocheuse de Sigiriya',
             description:
-              'Gravissez la forteresse du Rocher du Lion de Sigiriya, classee a l’UNESCO, un palais royal du Ve siecle qui s’eleve de facon spectaculaire au dessus de la jungle. Decouvrez les fresques anciennes, le Mur des Miroirs et la vue panoramique du sommet.',
+              'Gravissez la forteresse du Rocher du Lion de Sigiriya, classée à l’UNESCO, un palais royal du Ve siècle qui s’élevé de façon spectaculaire au dessus de la jungle. Découvrez les fresques anciennes, le Mur des Miroirs et la vue panoramique du sommet.',
           },
           {
-            type: 'Visite guidee',
-            title: 'Temple de la Dent Sacree',
+            type: 'Visite guidée',
+            title: 'Temple de la Dent Sacrée',
             description:
-              'Visitez le Sri Dalada Maligawa a Kandy, l’un des temples bouddhistes les plus sacres au monde. Assistez aux rituels traditionnels et admirez la belle architecture kandyenne du temple.',
+              'Visitez le Sri Dalada Maligawa à Kandy, l’un des temples bouddhistes les plus sacrés au monde. Assistez aux rituels traditionnels et admirez la belle architecture kandyenne du temple.',
           },
           {
-            type: 'Experience culturelle',
+            type: 'Expérience culturelle',
             title: 'Spectacle de danse traditionnelle de Kandy',
             description:
-              'Profitez d’un spectacle de danse en soiree mettant en valeur les percussions kandyennes traditionnelles, la marche sur le feu et des costumes chatoyants, reflet du riche heritage artistique du Sri Lanka.',
+              'Profitez d’un spectacle de danse en soirée mettant en valeur les percussions kandyennes traditionnelles, la marche sur le feu et des costumes chatoyants, reflet du riche héritage artistique du Sri Lanka.',
           },
           {
-            type: 'Hebergement',
-            title: 'Hotel Topaz  Kandy',
-            description: 'Nuit a l’Hotel Topaz (ou similaire).',
-            extra: ['Petit dejeuner & diner inclus', 'Hotel 4 etoiles'],
+            type: 'Hébergement',
+            title: 'Hôtel Topaz  Kandy',
+            description: 'Nuit à l’Hôtel Topaz (ou similaire).',
+            extra: ['Petit déjeuner & diner inclus', 'Hôtel 4 étoiles'],
           },
         ],
       },
       {
-        title: 'De Kandy a Nuwara Eliya  Pays du the pittoresque',
+        title: 'De Kandy à Nuwara Eliya  Pays du the pittoresque',
         activities: [
           {
             type: 'Nature',
             title: 'Jardins botaniques royaux de Peradeniya',
             description:
-              'Explorez l’un des plus beaux jardins botaniques d’Asie, avec ses orchidees exotiques, ses allees de palmiers, ses plantes medicinales et ses jardins magnifiquement amenages le long de la riviere Mahaweli.',
+              'Explorez l’un des plus beaux jardins botaniques d’Asie, avec ses orchidées exotiques, ses allées de palmiers, ses plantes médicinales et ses jardins magnifiquement aménagés le long de la rivière Mahaweli.',
           },
           {
             type: 'Nature',
             title: 'Cascade de Ramboda',
             description:
-              'Arret a la cascade de Ramboda, l’une des plus hautes cascades du Sri Lanka, entouree de plantations de the et d’un air de montagne rafraichissant.',
+              'Arrêt à la cascade de Ramboda, l’une des plus hautes cascades du Sri Lanka, entourée de plantations de the et d’un air de montagne rafraichissant.',
           },
           {
-            type: 'Decouverte du the',
+            type: 'Découverte du the',
             title: 'Visite d’une fabrique et plantation de the',
             description:
-              'Decouvrez comment le celebre the de Ceylan est produit, de la feuille a la tasse. Promenez vous dans de luxuriantes plantations de the et savourez une degustation fraiche dans les hauts plateaux du Sri Lanka.',
+              'Découvrez comment le célèbre the de Ceylan est produit, de la feuille à la tasse. Promenez vous dans de luxuriantes plantations de the et savourez une dégustation fraiche dans les hauts plateaux du Sri Lanka.',
           },
           {
-            type: 'Hebergement',
-            title: 'Ramboda Falls Hotel',
-            description: 'Nuit au Ramboda Falls Hotel (ou similaire).',
-            extra: ['Petit dejeuner & diner inclus', 'Hotel 4 etoiles'],
+            type: 'Hébergement',
+            title: 'Ramboda Falls Hôtel',
+            description: 'Nuit au Ramboda Falls Hôtel (ou similaire).',
+            extra: ['Petit déjeuner & diner inclus', 'Hôtel 4 étoiles'],
           },
         ],
       },
       {
-        title: 'De Nuwara Eliya a Yala  Rencontre avec la faune',
+        title: 'De Nuwara Eliya à Yala  Rencontre avec la faune',
         activities: [
           {
             type: 'Safari',
             title: 'Safari au parc national de Yala',
             description:
-              'Partez pour un safari palpitant dans le parc national de Yala, l’un des meilleurs endroits du Sri Lanka pour observer les elephants sauvages dans leur habitat naturel. Reperez elephants, crocodiles, cerfs et oiseaux dans les vastes plaines herbeuses.',
+              'Partez pour un safari palpitant dans le parc national de Yala, l’un des meilleurs endroits du Sri Lanka pour observer les éléphants sauvages dans leur habitat naturel. Repérez éléphants, crocodiles, cerfs et oiseaux dans les vastes plaines herbeuses.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Grand Tamarind Lake (ou similaire)  demi pension',
-            description: 'Hebergement au Grand Tamarind Lake ou hotel similaire  demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Salle de bain privee', 'Diner'],
+            description: 'Hébergement au Grand Tamarind Lake ou hôtel similaire  demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée', 'Diner'],
           },
         ],
       },
       {
-        title: 'De Yala a la cote sud ouest  Riviere & preservation',
+        title: 'De Yala à la côte sud ouest  Rivière & préservation',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Coconut Tree Hill (Mirissa)',
-            description: 'Un site pittoresque a Mirissa offrant une vue imprenable sur des cocotiers luxuriants et l’ocean Indien.',
+            description: 'Un site pittoresque à Mirissa offrant une vue imprenable sur des cocotiers luxuriants et l’océan Indien.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Phare de Dondra Head',
-            description: 'Situe a la pointe sud du Sri Lanka, il offre une vue panoramique sur l’ocean et un charme historique.',
+            description: 'Situe à la pointe sud du Sri Lanka, il offre une vue panoramique sur l’océan et un charme historique.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Plage de Mirissa',
-            description: 'Un paradis tropical repute pour son sable dore, ses eaux cristallines et ses couchers de soleil eclatants.',
+            description: 'Un paradis tropical réputé pour son sable doré, ses eaux cristallines et ses couchers de soleil éclatants.',
           },
           {
-            type: 'Hebergement',
-            title: 'Somerset Mirissa Hotel',
-            description: 'Hebergement au Somerset Mirissa Hotel ou hotel similaire  demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Petit dejeuner', 'Salle de bain privee', 'Diner'],
+            type: 'Hébergement',
+            title: 'Somerset Mirissa Hôtel',
+            description: 'Hébergement au Somerset Mirissa Hôtel ou hôtel similaire  demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Petit déjeuner', 'Salle de bain privée', 'Diner'],
           },
         ],
       },
       {
-        title: 'Depart de la cote sud ouest  Preservation & safari',
+        title: 'Départ de la côte sud ouest  Préservation & safari',
         activities: [
           {
-            type: 'Preservation',
+            type: 'Préservation',
             title: 'Projet de conservation des tortues marines',
             description:
-              'Visitez un centre de conservation des tortues marines sur la cote sud et decouvrez la protection de la faune marine, les programmes d’elevage et les efforts de rehabilitation.',
+              'Visitez un centre de conservation des tortues marines sur la côte sud et découvrez la protection de la faune marine, les programmes d’élevage et les efforts de réhabilitation.',
           },
           {
             type: 'Safari fluvial',
-            title: 'Safari sur la riviere Madu',
+            title: 'Safari sur la rivière Madu',
             description:
-              'Profitez d’un safari en bateau pittoresque a travers les mangroves et petites iles de la riviere Madu. Decouvrez la culture locale de la cannelle et la faune variee des zones humides.',
+              'Profitez d’un safari en bateau pittoresque à travers les mangroves et petites îles de la rivière Madu. Découvrez la culture locale de la cannelle et la faune variée des zones humides.',
           },
         ],
       },
@@ -617,7 +617,7 @@ export const TOUR6: TourContent = {
   it: {
     title: 'Tour Privato di 6 Giorni in Sri Lanka | Patrimonio Culturale, Colline e Safari nella Fauna Selvatica',
     description:
-      'Scoprite lo Sri Lanka in 6 giorni indimenticabili tra citta antiche, siti UNESCO, pittoresche piantagioni di te, emozionanti safari nella fauna selvatica ed esperienze costiere rilassanti.',
+      'Scoprite lo Sri Lanka in 6 giorni indimenticabili tra città antiche, siti UNESCO, pittoresche piantagioni di te, emozionanti safari nella fauna selvatica ed esperienze costiere rilassanti.',
     duration: '6 giorni',
     persons: '2-20 persone',
     tourType: 'Tour',
@@ -635,20 +635,20 @@ export const TOUR6: TourContent = {
       'Costa di Mirissa, faro di Dondra, vivaio delle tartarughe e safari in barca sul fiume Madu',
     ],
     whoIsFor:
-      'Ideale per coppie, famiglie e piccoli gruppi che desiderano cultura, fauna selvatica e spiagge in meno di una settimana senza guidare. Una forma fisica moderata e utile per Sigiriya; per gli anziani possiamo suggerire punti panoramici piu accessibili.',
+      'Ideale per coppie, famiglie e piccoli gruppi che desiderano cultura, fauna selvatica e spiagge in meno di una settimana senza guidare. Una forma fisica moderata e utile per Sigiriya; per gli anziani possiamo suggerire punti panoramici più accessibili.',
     bestTimeNote:
-      'Tutto l’anno, ma dicembre aprile offre il clima piu secco sulla costa meridionale e un accesso affidabile a Yala. Maggio settembre e adatto al Triangolo Culturale; sostituiamo con Udawalawe se Yala chiude per manutenzione.',
+      'Tutto l’anno, ma dicembre aprile offre il clima più secco sulla costa meridionale e un accesso affidabile a Yala. Maggio settembre è adatto al Triangolo Culturale; sostituiamo con Udawalawe se Yala chiude per manutenzione.',
     faq: [
       {
-        q: 'L’alloggio in hotel e incluso nel prezzo del tour di 6 giorni?',
+        q: 'L’alloggio in hotel è incluso nel prezzo del tour di 6 giorni?',
         a: 'Si. Hotel 4 stelle selezionati con colazione e cena (mezza pensione) sono inclusi nel pacchetto.',
       },
       {
         q: 'Quale safari agli elefanti visitiamo Minneriya o Kaudulla?',
-        a: 'Utilizziamo Minneriya o il vicino Kaudulla in base al raduno stagionale degli elefanti. Il vostro autista confermera il parco migliore per le vostre date di viaggio per massimizzare gli avvistamenti di elefanti selvatici.',
+        a: 'Utilizziamo Minneriya o il vicino Kaudulla in base al raduno stagionale degli elefanti. Il vostro autista confermerà il parco migliore per le vostre date di viaggio per massimizzare gli avvistamenti di elefanti selvatici.',
       },
       {
-        q: 'Questo tour puo iniziare da Colombo invece che dall’aeroporto?',
+        q: 'Questo tour può iniziare da Colombo invece che dall’aeroporto?',
         a: 'Si. Possiamo venire a prendervi all’aeroporto di Bandaranaike, in qualsiasi hotel di Colombo o sulla costa meridionale e riportarvi nel luogo desiderato il sesto giorno.',
       },
     ],
@@ -672,7 +672,7 @@ export const TOUR6: TourContent = {
             type: 'Safari',
             title: 'Safari nel Parco Nazionale di Minneriya',
             description:
-              'Godetevi un emozionante safari in 4x4 nel Parco Nazionale di Minneriya, famoso per “The Gathering” uno dei piu grandi raduni di elefanti selvatici in Asia. Avvistate elefanti, cervi, bufali e una ricca avifauna.',
+              'Godetevi un emozionante safari in 4x4 nel Parco Nazionale di Minneriya, famoso per “The Gathering” uno dei più grandi raduni di elefanti selvatici in Asia. Avvistate elefanti, cervi, bufali e una ricca avifauna.',
           },
           {
             type: 'Esperienza di villaggio',
@@ -700,7 +700,7 @@ export const TOUR6: TourContent = {
             type: 'Tour guidato',
             title: 'Tempio della Sacra Reliquia del Dente',
             description:
-              'Visitate il Sri Dalada Maligawa a Kandy, uno dei templi buddisti piu sacri al mondo. Assistete ai rituali tradizionali e ammirate la splendida architettura kandyana del tempio.',
+              'Visitate il Sri Dalada Maligawa a Kandy, uno dei templi buddisti più sacri al mondo. Assistete ai rituali tradizionali e ammirate la splendida architettura kandyana del tempio.',
           },
           {
             type: 'Esperienza culturale',
@@ -723,13 +723,13 @@ export const TOUR6: TourContent = {
             type: 'Natura',
             title: 'Royal Botanical Gardens di Peradeniya',
             description:
-              'Esplorate uno dei piu bei giardini botanici dell’Asia, con orchidee esotiche, alti viali di palme, piante medicinali e giardini splendidamente disposti lungo il fiume Mahaweli.',
+              'Esplorate uno dei più bei giardini botanici dell’Asia, con orchidee esotiche, alti viali di palme, piante medicinali e giardini splendidamente disposti lungo il fiume Mahaweli.',
           },
           {
             type: 'Natura',
             title: 'Cascata di Ramboda',
             description:
-              'Sosta alla cascata di Ramboda, una delle piu alte dello Sri Lanka, circondata da pittoresche piantagioni di te e dall’aria fresca di montagna.',
+              'Sosta alla cascata di Ramboda, una delle più alte dello Sri Lanka, circondata da pittoresche piantagioni di te e dall’aria fresca di montagna.',
           },
           {
             type: 'Esperienza del te',
@@ -773,7 +773,7 @@ export const TOUR6: TourContent = {
           {
             type: 'Tour guidato',
             title: 'Faro di Dondra Head',
-            description: 'Situato all’estremita meridionale dello Sri Lanka, offre una vista panoramica sull’oceano e un fascino storico.',
+            description: 'Situato all’estremità meridionale dello Sri Lanka, offre una vista panoramica sull’oceano e un fascino storico.',
           },
           {
             type: 'Tour guidato',
@@ -808,41 +808,41 @@ export const TOUR6: TourContent = {
     ],
   },
   es: {
-    title: 'Circuito Privado de 6 Dias en Sri Lanka | Patrimonio Cultural, Colinas y Safari de Fauna Salvaje',
+    title: 'Circuito Privado de 6 Días en Sri Lanka | Patrimonio Cultural, Colinas y Safari de Fauna Salvaje',
     description:
-      'Descubra Sri Lanka en 6 dias inolvidables con ciudades antiguas, sitios declarados Patrimonio de la Humanidad, pintorescas plantaciones de te, emocionantes safaris de fauna y relajantes experiencias costeras.',
-    duration: '6 dias',
+      'Descubra Sri Lanka en 6 días inolvidables con ciudades antiguas, sitios declarados Patrimonio de la Humanidad, pintorescas plantaciones de te, emocionantes safaris de fauna y relajantes experiencias costeras.',
+    duration: '6 días',
     persons: '2-20 personas',
     tourType: 'Circuito',
     overview:
-      'Descubra lo mas destacado de Sri Lanka en este circuito privado de 6 dias perfectamente equilibrado. Recorra el Triangulo Cultural, explore la Fortaleza Rocosa de Sigiriya, visite el sagrado Templo de la Reliquia del Diente en Kandy, atraviese las neblinosas plantaciones de te de Nuwara Eliya, disfrute de un emocionante safari en el Parque Nacional de Udawalawe y relajese en la hermosa costa suroeste. Con transporte privado, un conductor guia de habla inglesa experimentado y alojamientos comodos, este circuito ofrece la combinacion ideal de cultura, naturaleza, fauna y relax, perfecto para parejas, familias y grupos pequenos.',
+      'Descubra lo más destacado de Sri Lanka en este circuito privado de 6 días perfectamente equilibrado. Recorra el Triángulo Cultural, explore la Fortaleza Rocosa de Sigiriya, visite el sagrado Templo de la Reliquia del Diente en Kandy, atraviese las neblinosas plantaciones de te de Nuwara Eliya, disfrute de un emocionante safari en el Parque Nacional de Udawalawe y relajese en la hermosa costa suroeste. Con transporte privado, un conductor guía de habla inglesa experimentado y alojamientos cómodos, este circuito ofrece la combinación ideal de cultura, naturaleza, fauna y relax, perfecto para parejas, familias y grupos pequeños.',
     includes: PACKAGE_INCLUDES.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
-      'Seis dias le ofrecen el triangulo cultural de Sri Lanka, las neblinosas montanas del te, el territorio de los leopardos y la costa sur bordeada de palmeras, sin el ritmo de una semana maraton. Este circuito privado comienza con los elefantes de Pinnawala y un safari en jeep en Minneriya cerca de Sigiriya, despues asciende a la fortaleza del Lion Rock y a la Reliquia del Diente Sagrado en Kandy, antes de recorrer los Jardines de Peradeniya, las cataratas de Ramboda y plantaciones de te en activo en Nuwara Eliya. El cuarto dia ofrece un safari en 4x4 por el Parque Nacional de Yala; el ultimo tramo sustituye la fauna por los miradores de Mirissa, el faro de Dondra Head, la conservacion de tortugas marinas y un paseo en barco por los manglares del rio Madu. Sundown Tours planifica los trayectos para preservar su energia en las subidas y las salidas tempranas de safari. Su chofer de habla inglesa se encarga de la navegacion en un vehiculo privado con aire acondicionado y kilometraje ilimitado. Los hoteles pueden organizarse en media pension en establecimientos de 3-4 estrellas; las entradas y los almuerzos se mantienen flexibles para que usted decida que templos, parques y restaurantes le interesan mas.',
+      'Seis días le ofrecen el triángulo cultural de Sri Lanka, las neblinosas montañas del te, el territorio de los leopardos y la costa sur bordeada de palmeras, sin el ritmo de una semana maratón. Este circuito privado comienza con los elefantes de Pinnawala y un safari en jeep en Minneriya cerca de Sigiriya, después asciende a la fortaleza del Lion Rock y a la Reliquia del Diente Sagrado en Kandy, antes de recorrer los Jardines de Peradeniya, las cataratas de Ramboda y plantaciones de te en activo en Nuwara Eliya. El cuarto día ofrece un safari en 4x4 por el Parque Nacional de Yala; el último tramo sustituye la fauna por los miradores de Mirissa, el faro de Dondra Head, la conservación de tortugas marinas y un paseo en barco por los manglares del rio Madu. Sundown Tours planifica los trayectos para preservar su energía en las subidas y las salidas tempranas de safari. Su chofer de habla inglesa se encarga de la navegación en un vehículo privado con aire acondicionado y kilometraje ilimitado. Los hoteles pueden organizarse en media pensión en establecimientos de 3-4 estrellas; las entradas y los almuerzos se mantienen flexibles para que usted decida que templos, parques y restaurantes le interesan más.',
     highlights: [
       'Safari de elefantes en Minneriya y ascenso al Lion Rock, Patrimonio de la Humanidad en Sigiriya',
-      'Templo del Diente en Kandy, espectaculo de danza tradicional y Jardines Botanicos de Peradeniya',
+      'Templo del Diente en Kandy, espectáculo de danza tradicional y Jardines Botánicos de Peradeniya',
       'Visita a una fabrica de te en Nuwara Eliya, cataratas de Ramboda y trayectos panoramicos por las colinas',
       'Safari en jeep por el Parque Nacional de Yala en busca de elefantes, leopardos y humedales costeros',
       'Costa de Mirissa, faro de Dondra, vivero de tortugas y safari en barco por el rio Madu',
     ],
     whoIsFor:
-      'Ideal para parejas, familias y grupos pequenos que desean cultura, fauna y playas en menos de una semana sin conducir. Una forma fisica moderada ayuda en Sigiriya; para personas mayores podemos sugerir miradores mas accesibles.',
+      'Ideal para parejas, familias y grupos pequeños que desean cultura, fauna y playas en menos de una semana sin conducir. Una forma física moderada ayuda en Sigiriya; para personas mayores podemos sugerir miradores más accesibles.',
     bestTimeNote:
-      'Disponible todo el ano, aunque diciembre abril ofrece el clima mas seco en la costa sur y un acceso fiable a Yala. Mayo septiembre es adecuado para el Triangulo Cultural; sustituimos por Udawalawe si Yala cierra por mantenimiento.',
+      'Disponible todo el año, aunque diciembre abril ofrece el clima más seco en la costa sur y un acceso fiable a Yala. Mayo septiembre es adecuado para el Triángulo Cultural; sustituimos por Udawalawe si Yala cierra por mantenimiento.',
     faq: [
       {
-        q: 'El alojamiento en hotel esta incluido en el precio del circuito de 6 dias?',
-        a: 'Si. Hoteles de 4 estrellas seleccionados con desayuno y cena (media pension) estan incluidos en el paquete.',
+        q: 'El alojamiento en hotel está incluido en el precio del circuito de 6 días?',
+        a: 'Si. Hoteles de 4 estrellas seleccionados con desayuno y cena (media pensión) están incluidos en el paquete.',
       },
       {
         q: 'Que safari de elefantes visitamos: Minneriya o Kaudulla?',
-        a: 'Utilizamos Minneriya o el cercano Kaudulla segun la concentracion estacional de elefantes. Su conductor confirmara el mejor parque para sus fechas de viaje para maximizar las posibilidades de ver elefantes salvajes.',
+        a: 'Utilizamos Minneriya o el cercano Kaudulla según la concentración estacional de elefantes. Su conductor confirmara el mejor parque para sus fechas de viaje para maximizar las posibilidades de ver elefantes salvajes.',
       },
       {
         q: 'Puede este circuito comenzar en Colombo en lugar del aeropuerto?',
-        a: 'Si. Podemos recogerle en el aeropuerto internacional de Bandaranaike, en cualquier hotel de Colombo o en la costa sur, y dejarle en el punto de salida que prefiera el dia 6.',
+        a: 'Si. Podemos recogerle en el aeropuerto internacional de Bandaranaike, en cualquier hotel de Colombo o en la costa sur, y dejarle en el punto de salida que prefiera el día 6.',
       },
     ],
     days: [
@@ -853,24 +853,24 @@ export const TOUR6: TourContent = {
             type: 'Llegada',
             title: 'Recogida en el aeropuerto',
             description:
-              'Reunase con su conductor guia profesional en el Aeropuerto Internacional Bandaranaike e inicie su viaje privado por Sri Lanka rumbo al Triangulo Cultural.',
+              'Reunase con su conductor guía profesional en el Aeropuerto Internacional Bandaranaike e inicie su viaje privado por Sri Lanka rumbo al Triángulo Cultural.',
           },
           {
             type: 'Experiencia con fauna',
             title: 'Orfanato de Elefantes de Pinnawala',
             description:
-              'Visite el orfanato de elefantes de Pinnawala, un reconocido santuario que cuida de elefantes rescatados y huerfanos. Observe a los elefantes de cerca y, segun el horario, presencie su memorable bano en el rio.',
+              'Visite el orfanato de elefantes de Pinnawala, un reconocido santuario que cuida de elefantes rescatados y huérfanos. Observe a los elefantes de cerca y, según el horario, presencie su memorable baño en el rio.',
           },
           {
             type: 'Safari',
             title: 'Safari en el Parque Nacional de Minneriya',
             description:
-              'Disfrute de un emocionante safari en 4x4 por el Parque Nacional de Minneriya, famoso por “El Encuentro” una de las mayores congregaciones de elefantes salvajes de Asia. Observe elefantes, ciervos, bufalos y una gran variedad de aves.',
+              'Disfrute de un emocionante safari en 4x4 por el Parque Nacional de Minneriya, famoso por “El Encuentro” una de las mayores congregaciones de elefantes salvajes de Asia. Observe elefantes, ciervos, búfalos y una gran variedad de aves.',
           },
           {
             type: 'Experiencia de aldea',
             title: 'Visita a la aldea de Hiriwadunna',
-            description: 'Viva la autentica vida rural de Sri Lanka.',
+            description: 'Viva la auténtica vida rural de Sri Lanka.',
           },
           {
             type: 'Alojamiento',
@@ -887,19 +887,19 @@ export const TOUR6: TourContent = {
             type: 'Visita guiada',
             title: 'Fortaleza Rocosa de Sigiriya',
             description:
-              'Suba a la Fortaleza de la Roca del Leon de Sigiriya, declarada Patrimonio de la Humanidad, un palacio real del siglo V que se eleva de forma espectacular sobre la selva. Descubra los antiguos frescos, el Muro de los Espejos y las vistas panoramicas de la cima.',
+              'Suba a la Fortaleza de la Roca del Leon de Sigiriya, declarada Patrimonio de la Humanidad, un palacio real del siglo V que se eleva de forma espectacular sobre la selva. Descubra los antiguos frescos, el Muro de los Espejos y las vistas panorámicas de la cima.',
           },
           {
             type: 'Visita guiada',
             title: 'Templo de la Sagrada Reliquia del Diente',
             description:
-              'Visite el Sri Dalada Maligawa en Kandy, uno de los templos budistas mas sagrados del mundo. Sea testigo de rituales tradicionales y admire la hermosa arquitectura kandiana del templo.',
+              'Visite el Sri Dalada Maligawa en Kandy, uno de los templos budistas más sagrados del mundo. Sea testigo de rituales tradicionales y admire la hermosa arquitectura kandiana del templo.',
           },
           {
             type: 'Experiencia cultural',
-            title: 'Espectaculo de Danza Tradicional de Kandy',
+            title: 'Espectáculo de Danza Tradicional de Kandy',
             description:
-              'Disfrute de un espectaculo de danza nocturno con percusion kandiana tradicional, caminata sobre fuego y coloridos trajes que muestran el rico patrimonio artistico de Sri Lanka.',
+              'Disfrute de un espectáculo de danza nocturno con percusión kandiana tradicional, caminata sobre fuego y coloridos trajes que muestran el rico patrimonio artístico de Sri Lanka.',
           },
           {
             type: 'Alojamiento',
@@ -910,25 +910,25 @@ export const TOUR6: TourContent = {
         ],
       },
       {
-        title: 'De Kandy a Nuwara Eliya  Pintoresco Pais del Te',
+        title: 'De Kandy a Nuwara Eliya  Pintoresco País del Te',
         activities: [
           {
             type: 'Naturaleza',
-            title: 'Jardines Botanicos Reales de Peradeniya',
+            title: 'Jardines Botánicos Reales de Peradeniya',
             description:
-              'Explore uno de los jardines botanicos mas bellos de Asia, con orquideas exoticas, avenidas de palmeras, plantas medicinales y jardines maravillosamente disenados junto al rio Mahaweli.',
+              'Explore uno de los jardines botánicos más bellos de Asia, con orquídeas exóticas, avenidas de palmeras, plantas medicinales y jardines maravillosamente diseñados junto al rio Mahaweli.',
           },
           {
             type: 'Naturaleza',
             title: 'Cascada de Ramboda',
             description:
-              'Parada en las cascadas de Ramboda, una de las mas altas de Sri Lanka, rodeada de pintorescas plantaciones de te y aire fresco de montana.',
+              'Parada en las cascadas de Ramboda, una de las más altas de Sri Lanka, rodeada de pintorescas plantaciones de te y aire fresco de montaña.',
           },
           {
             type: 'Experiencia del te',
-            title: 'Visita a una fabrica y plantacion de te',
+            title: 'Visita a una fabrica y plantación de te',
             description:
-              'Descubra como se produce el famoso te de Ceilan, de la hoja a la taza. Camine entre exuberantes plantaciones de te y disfrute de una cata fresca en las tierras altas de Sri Lanka.',
+              'Descubra como se produce el famoso te de Ceilán, de la hoja a la taza. Camine entre exuberantes plantaciones de te y disfrute de una cata fresca en las tierras altas de Sri Lanka.',
           },
           {
             type: 'Alojamiento',
@@ -949,127 +949,127 @@ export const TOUR6: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Grand Tamarind Lake (o similar)  media pension',
-            description: 'Alojamiento en Grand Tamarind Lake o hotel similar  media pension.',
-            extra: ['Hotel de 4 estrellas (Premium)', 'Bano privado', 'Cena'],
+            title: 'Grand Tamarind Lake (o similar)  media pensión',
+            description: 'Alojamiento en Grand Tamarind Lake o hotel similar  media pensión.',
+            extra: ['Hotel de 4 estrellas (Premium)', 'Baño privado', 'Cena'],
           },
         ],
       },
       {
-        title: 'De Yala a la Costa Suroeste  Rio y Conservacion',
+        title: 'De Yala a la Costa Suroeste  Rio y Conservación',
         activities: [
           {
             type: 'Visita guiada',
             title: 'Coconut Tree Hill (Mirissa)',
-            description: 'Un lugar pintoresco en Mirissa con vistas impresionantes de altas palmeras de coco y el oceano Indico.',
+            description: 'Un lugar pintoresco en Mirissa con vistas impresionantes de altas palmeras de coco y el océano Indicó.',
           },
           {
             type: 'Visita guiada',
             title: 'Faro de Dondra Head',
-            description: 'Situado en el extremo sur de Sri Lanka, ofrece vistas panoramicas del oceano y encanto historico.',
+            description: 'Situado en el extremo sur de Sri Lanka, ofrece vistas panorámicas del océano y encanto histórico.',
           },
           {
             type: 'Visita guiada',
             title: 'Playa de Mirissa',
-            description: 'Un paraiso tropical conocido por su arena dorada, aguas cristalinas y vibrantes atardeceres.',
+            description: 'Un paraíso tropical conocido por su arena dorada, aguas cristalinas y vibrantes atardeceres.',
           },
           {
             type: 'Alojamiento',
             title: 'Somerset Mirissa Hotel',
-            description: 'Alojamiento en el Somerset Mirissa Hotel o hotel similar  media pension.',
-            extra: ['Hotel de 4 estrellas (Premium)', 'Desayuno', 'Bano privado', 'Cena'],
+            description: 'Alojamiento en el Somerset Mirissa Hotel o hotel similar  media pensión.',
+            extra: ['Hotel de 4 estrellas (Premium)', 'Desayuno', 'Baño privado', 'Cena'],
           },
         ],
       },
       {
-        title: 'Salida desde la Costa Suroeste  Conservacion y Safari',
+        title: 'Salida desde la Costa Suroeste  Conservación y Safari',
         activities: [
           {
-            type: 'Conservacion',
-            title: 'Proyecto de Conservacion de Tortugas Marinas',
+            type: 'Conservación',
+            title: 'Proyecto de Conservación de Tortugas Marinas',
             description:
-              'Visite un centro de conservacion de tortugas marinas en la costa sur y conozca la proteccion de la fauna marina, los programas de incubacion y los esfuerzos de rehabilitacion.',
+              'Visite un centro de conservación de tortugas marinas en la costa sur y conozca la protección de la fauna marina, los programas de incubación y los esfuerzos de rehabilitación.',
           },
           {
             type: 'Safari en barco',
             title: 'Safari por el Rio Madu',
             description:
-              'Disfrute de un pintoresco safari en barco por los manglares y pequenas islas del rio Madu. Descubra el cultivo local de canela y la variada fauna de los humedales.',
+              'Disfrute de un pintoresco safari en barco por los manglares y pequeñas islas del rio Madu. Descubra el cultivo local de canela y la variada fauna de los humedales.',
           },
         ],
       },
     ],
   },
   pl: {
-    title: 'Prywatna Wycieczka 6 Dniowa po Sri Lance | Dziedzictwo Kulturowe, Wyzyny i Safari z Dzika Przyroda',
+    title: 'Prywatna Wycieczka 6 Dniowa po Sri Lance | Dziedzictwo Kulturowe, Wyżyny i Safari z Dzika Przyroda',
     description:
-      'Odkryj Sri Lanke podczas 6 niezapomnianych dni pelnych starozytnych miast, obiektow UNESCO, malowniczych plantacji herbaty, emocjonujacych safari i relaksujacego wypoczynku na wybrzezu.',
+      'Odkryj Sri Lanke podczas 6 niezapomnianych dni pełnych starożytnych miast, obiektów UNESCO, malowniczych plantacji herbaty, emocjonujących safari i relaksujacego wypoczynku na wybrzeżu.',
     duration: '6 dni',
-    persons: '2-20 osob',
+    persons: '2-20 osób',
     tourType: 'Wycieczka',
     overview:
-      'Odkryj najwazniejsze atrakcje Sri Lanki podczas tej idealnie zbalansowanej 6 dniowej prywatnej wycieczki. Przemierz Trojkat Kulturowy, zwiedz Skalna Fortece Sigiriya, odwiedz swieta Swiatynie Zeba Buddy w Kandy, przejedz przez mgliste plantacje herbaty w Nuwara Eliya, przezyj emocjonujace safari w Parku Narodowym Udawalawe i odpocznij na przepieknym poludniowo zachodnim wybrzezu. Dzieki prywatnemu transportowi, doswiadczonemu kierowcy przewodnikowi mowiacemu po angielsku oraz komfortowym opcjom noclegowym ta wycieczka oferuje idealne polaczenie kultury, natury, dzikiej przyrody i relaksu  doskonala dla par, rodzin i malych grup.',
+      'Odkryj najważniejsze atrakcje Sri Lanki podczas tej idealnie zbalansowanej 6 dniowej prywatnej wycieczki. Przemierz Trójkąt Kulturowy, zwiedz Skalna Fortece Sigiriya, odwiedź święta Świątynię Zęba Buddy w Kandy, przejedz przez mgliste plantacje herbaty w Nuwara Eliya, przeżyj emocjonujące safari w Parku Narodowym Udawalawe i odpocznij na przepięknym południowo zachodnim wybrzeżu. Dzięki prywatnemu transportowi, doswiadczonemu kierowcy przewodnikowi mowiacemu po angielsku oraz komfortowym opcjom noclegowym ta wycieczka oferuje idealne połączenie kultury, natury, dzikiej przyrody i relaksu  doskonała dla par, rodzin i małych grup.',
     includes: PACKAGE_INCLUDES.pl,
     excludes: PACKAGE_EXCLUDES.pl,
     seoIntro:
-      'Szesc dni to Trojkat Kulturowy Sri Lanki, mgliste krainy herbaty, terytorium lampartow i poludniowe wybrzeze otoczone palmami, bez tempa maratonskiego tygodnia. Ta prywatna wycieczka zaczyna sie od sloni w Pinnawali i safari jeepem w Minneriya blisko Sigiriya, nastepnie prowadzi na szczyt fortecy Lion Rock i do Swietej Relikwii Zeba w Kandy, a potem przez Ogrody Peradeniya, wodospady Ramboda i dzialajace plantacje herbaty w Nuwara Eliya. Czwarty dzien to safari 4x4 w Parku Narodowym Yala; ostatni etap zamienia dzika przyrode na punkty widokowe w Mirissie, latarnie morska Dondra Head, ochrone zolwi morskich i przejazdzke lodzia przez namorzyny rzeki Madu. Sundown Tours planuje trasy tak, by zachowac Panstwa energie na wspinaczki i wczesne wyjazdy na safari. Anglojezyczny kierowca zajmuje sie nawigacja w prywatnym klimatyzowanym pojezdzie z nielimitowanym przebiegiem. Hotele mozna zorganizowac w formule half  board w obiektach 3-4 gwiazdkowych; oplaty za wstep i lunch pozostaja elastyczne, dzieki czemu sami wybieraja Panstwo, ktore swiatynie, parki i restauracje sa najwazniejsze.',
+      'Sześć dni to Trójkąt Kulturowy Sri Lanki, mgliste krainy herbaty, terytorium lampartow i południowe wybrzeże otoczone palmami, bez tempa maratonskiego tygodnia. Ta prywatna wycieczka zaczyna się od słoni w Pinnawali i safari jeepem w Minneriya blisko Sigiriya, następnie prowadzi na szczyt fortecy Lion Rock i do Świętej Relikwii Zęba w Kandy, a potem przez Ogrody Peradeniya, wodospady Ramboda i działające plantacje herbaty w Nuwara Eliya. Czwarty dzień to safari 4x4 w Parku Narodowym Yala; ostatni etap zamienia dzika przyrodę na punkty widokowe w Mirissie, latarnie morska Dondra Head, ochronę żółwi morskich i przejażdżkę łodzią przez namorzyny rzeki Madu. Sundown Tours planuje trasy tak, by zachować Państwa energię na wspinaczki i wczesne wyjazdy na safari. Anglojęzyczny kierowca zajmuje się nawigacja w prywatnym klimatyzowanym pojeździe z nielimitowanym przebiegiem. Hotele można zorganizować w formule half  board w obiektach 3-4 gwiazdkowych; opłaty za wstęp i lunch pozostają elastyczne, dzięki czemu sami wybierają Państwo, które świątynię, parki i restauracje są najważniejsze.',
     highlights: [
       'Safari ze sloniami w Minneriya i wspinaczka na Lion Rock, obiekt UNESCO w Sigiriya',
-      'Swiatynia Zeba w Kandy, tradycyjny pokaz tanca i Ogrody Botaniczne Peradeniya',
-      'Wizyta w fabryce herbaty w Nuwara Eliya, wodospady Ramboda i widokowe trasy przez wzgorza',
-      'Safari jeepem w Parku Narodowym Yala w poszukiwaniu sloni, lampartow i przybrzeznych mokradel',
-      'Wybrzeze Mirissa, latarnia morska Dondra, wylegarnia zolwi i safari lodzia na rzece Madu',
+      'Świątynia Zęba w Kandy, tradycyjny pokaz tańca i Ogrody Botaniczne Peradeniya',
+      'Wizyta w fabryce herbaty w Nuwara Eliya, wodospady Ramboda i widokowe trasy przez wzgórza',
+      'Safari jeepem w Parku Narodowym Yala w poszukiwaniu słoni, lampartow i przybrzeżnych mokradeł',
+      'Wybrzeże Mirissa, latarnia morska Dondra, wylegarnia żółwi i safari łodzią na rzece Madu',
     ],
     whoIsFor:
-      'Idealna dla par, rodzin i malych grup, ktore chca doswiadczyc kultury, dzikiej przyrody i plaz w mniej niz tydzien bez samodzielnej jazdy. Umiarkowana kondycja pomaga przy Sigiriya; dla seniorow mozemy zaproponowac latwiejsze punkty widokowe.',
+      'Idealna dla par, rodzin i małych grup, które chcą doświadczyć kultury, dzikiej przyrody i plaż w mniej niż tydzień bez samodzielnej jazdy. Umiarkowana kondycja pomaga przy Sigiriya; dla seniorów możemy zaproponować łatwiejsze punkty widokowe.',
     bestTimeNote:
-      'Dostepna caly rok, choc grudzien–kwiecien to najsuchsza pogoda na poludniowym wybrzezu i pewny dostep do Yala. Maj to wrzesien pasuje do Trojkata Kulturowego; jesli Yala jest zamknieta z powodu prac konserwacyjnych, zastepujemy ja Udawalawe.',
+      'Dostępna cały rok, choć grudzień–kwiecień to najsuchsza pogoda na południowym wybrzeżu i pewny dostęp do Yala. od Maja do września pasuje do Trójkąta Kulturowego; jeśli Yala jest zamknięta z powodu prac konserwacyjnych, zastepujemy ja Udawalawe.',
     faq: [
       {
-        q: 'Czy zakwaterowanie w hotelu jest wliczone w cene 6 dniowej wycieczki?',
-        a: 'Tak. Wybrane hotele 4 gwiazdkowe ze sniadaniem i kolacja (Half Board) sa wliczone w cene pakietu.',
+        q: 'Czy zakwaterowanie w hotelu jest wliczone w cenę 6 dniowej wycieczki?',
+        a: 'Tak. Wybrane hotele 4 gwiazdkowe ze śniadaniem i kolacja (Half Board) są wliczone w cenę pakietu.',
       },
       {
-        q: 'Ktore safari ze sloniami odwiedzamy  Minneriya czy Kaudulla?',
-        a: 'Korzystamy z Minneriya lub sasiedniego Kaudulla, zaleznie od sezonowego zgromadzenia sloni. Kierowca potwierdzi najlepszy park na Panstwa daty podrozy, aby zmaksymalizowac szanse zobaczenia dzikich sloni.',
+        q: 'Które safari ze sloniami odwiedzamy  Minneriya czy Kaudulla?',
+        a: 'Korzystamy z Minneriya lub sąsiedniego Kaudulla, zależnie od sezonowego zgromadzenia słoni. Kierowca potwierdzi najlepszy park na Państwa daty podróży, aby zmaksymalizować szanse zobaczenia dzikich słoni.',
       },
       {
-        q: 'Czy ta wycieczka moze zaczynac sie w Colombo, a nie na lotnisku?',
-        a: 'Tak. Mozemy odebrac Panstwa z lotniska Bandaranaike, z kazdego hotelu w Colombo lub z poludniowego wybrzeza i odwiezc w wybrane miejsce 6. dnia.',
+        q: 'Czy ta wycieczka może zaczynać się w Colombo, a nie na lotnisku?',
+        a: 'Tak. Możemy odebrać Państwa z lotniska Bandaranaike, z każdego hotelu w Colombo lub z południowego wybrzeża i odwieźć w wybrane miejsce 6. dnia.',
       },
     ],
     days: [
       {
-        title: 'Z Lotniska do Sigiriya  Slonie i Przygoda Safari',
+        title: 'Z Lotniska do Sigiriya  Słonie i Przygoda Safari',
         activities: [
           {
             type: 'Przyjazd',
-            title: 'Odbior z lotniska',
+            title: 'Odbiór z lotniska',
             description:
-              'Spotkaj sie ze swoim profesjonalnym kierowca przewodnikiem na Miedzynarodowym Lotnisku Bandaranaike i zacznij swoja prywatna podroz po Sri Lance w kierunku Trojkata Kulturowego.',
+              'Spotkaj się ze swoim profesjonalnym kierowca przewodnikiem na Międzynarodowym Lotnisku Bandaranaike i zacznij swoją prywatna podróż po Sri Lance w kierunku Trójkąta Kulturowego.',
           },
           {
             type: 'Spotkanie z dzika przyroda',
-            title: 'Sierociniec dla Sloni w Pinnawali',
+            title: 'Sierociniec dla Słoni w Pinnawali',
             description:
-              'Odwiedz sierociniec dla sloni w Pinnawali, znane sanktuarium opiekujace sie uratowanymi i osieroconymi sloniami. Obserwuj slonie z bliska i, w zaleznosci od godziny, zobacz ich niezapomniana kapiel w rzece.',
+              'Odwiedź sierociniec dla słoni w Pinnawali, znane sanktuarium opiekujace się uratowanymi i osieroconymi sloniami. Obserwuj słonie z bliska i, w zależności od godziny, zobacz ich niezapomniana kąpiel w rzece.',
           },
           {
             type: 'Safari',
             title: 'Safari w Parku Narodowym Minneriya',
             description:
-              'Zazyj emocjonujacego safari 4x4 w Parku Narodowym Minneriya, znanym z „Zgromadzenia" jednego z najwiekszych skupisk dzikich sloni w Azji. Zobacz slonie, jelenie, bawoly i bogata awifaune.',
+              'Zazyj emocjonujacego safari 4x4 w Parku Narodowym Minneriya, znanym z „Zgromadzenia" jednego z największych skupisk dzikich słoni w Azji. Zobacz słonie, jelenie, bawoły i bogata awifaune.',
           },
           {
-            type: 'Doswiadczenie wioski',
+            type: 'Doświadczenie wioski',
             title: 'Wycieczka do wioski Hiriwadunna',
-            description: 'Poznaj autentyczne wiejskie zycie Sri Lanki.',
+            description: 'Poznaj autentyczne wiejskie życie Sri Lanki.',
           },
           {
             type: 'Nocleg',
             title: 'Fresco Water Villa  Sigiriya',
             description: 'Nocleg w Fresco Water Villa (lub podobnym).',
-            extra: ['Sniadanie i kolacja wliczone'],
+            extra: ['Śniadanie i kolacja wliczone'],
           },
         ],
       },
@@ -1080,25 +1080,25 @@ export const TOUR6: TourContent = {
             type: 'Wycieczka z przewodnikiem',
             title: 'Skalna Forteca Sigiriya',
             description:
-              'Wspinaj sie na wpisana na liste UNESCO Skalna Fortece Lwa w Sigiriya, krolewski palac z V wieku wznoszacy sie dramatycznie nad dzungla. Odkryj starozytne freski, Mur Zwierciadlany i panoramiczny widok ze szczytu.',
+              'Wspinaj się na wpisana na listę UNESCO Skalna Fortece Lwa w Sigiriya, królewski pałac z V wieku wznoszacy się dramatycznie nad dżungla. Odkryj starożytne freski, Mur Zwierciadlany i panoramiczny widok ze szczytu.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Swiatynia Swietej Relikwii Zeba',
+            title: 'Świątynia Świętej Relikwii Zęba',
             description:
-              'Odwiedz Sri Dalada Maligawa w Kandy, jedna z najswietszych buddyjskich swiatyn na swiecie. Zobacz tradycyjne rytualy i podziwiaj piekna kandyjska architekture swiatyni.',
+              'Odwiedź Sri Dalada Maligawa w Kandy, jedna z najswietszych buddyjskich świątyń na świecie. Zobacz tradycyjne rytuały i podziwiaj piękna kandyjska architekturę świątyni.',
           },
           {
-            type: 'Doswiadczenie kulturowe',
-            title: 'Pokaz Tradycyjnych Tancow Kandy',
+            type: 'Doświadczenie kulturowe',
+            title: 'Pokaz Tradycyjnych Tańców Kandy',
             description:
-              'Zazyj wieczornego pokazu tanca z tradycyjnymi kandyjskimi bebnami, chodzeniem po ogniu i barwnymi kostiumami, prezentujacymi bogate artystyczne dziedzictwo Sri Lanki.',
+              'Zazyj wieczornego pokazu tańca z tradycyjnymi kandyjskimi bebnami, chodzeniem po ogniu i barwnymi kostiumami, prezentujacymi bogate artystyczne dziedzictwo Sri Lanki.',
           },
           {
             type: 'Nocleg',
             title: 'Hotel Topaz  Kandy',
             description: 'Nocleg w Hotelu Topaz (lub podobnym).',
-            extra: ['Sniadanie i kolacja wliczone', 'Hotel 4 gwiazdkowy'],
+            extra: ['Śniadanie i kolacja wliczone', 'Hotel 4 gwiazdkowy'],
           },
         ],
       },
@@ -1107,27 +1107,27 @@ export const TOUR6: TourContent = {
         activities: [
           {
             type: 'Natura',
-            title: 'Krolewskie Ogrody Botaniczne w Peradeniya',
+            title: 'Królewskie Ogrody Botaniczne w Peradeniya',
             description:
-              'Zwiedz jeden z najpiekniejszych ogrodow botanicznych Azji, z egzotycznymi orchideami, wysokimi alejami palm, roslinami leczniczymi i pieknie zaprojektowanymi terenami wzdluz rzeki Mahaweli.',
+              'Zwiedz jeden z najpiękniejszych ogrodów botanicznych Azji, z egzotycznymi orchideami, wysokimi alejami palm, roślinami leczniczymi i pięknie zaprojektowanymi terenami wzdłuż rzeki Mahaweli.',
           },
           {
             type: 'Natura',
             title: 'Wodospad Ramboda',
             description:
-              'Zatrzymaj sie przy wodospadzie Ramboda, jednym z najwyzszych na Sri Lance, otoczonym malowniczymi plantacjami herbaty i chlodnym gorskim powietrzem.',
+              'Zatrzymaj się przy wodospadzie Ramboda, jednym z najwyższych na Sri Lance, otoczonym malowniczymi plantacjami herbaty i chłodnym górskim powietrzem.',
           },
           {
-            type: 'Doswiadczenie z herbata',
+            type: 'Doświadczenie z herbata',
             title: 'Wizyta w fabryce i na plantacji herbaty',
             description:
-              'Poznaj proces produkcji slynnej herbaty cejlonskiej  od liscia do filizanki. Przejdz sie przez bujne plantacje herbaty i skosztuj swiezej herbaty w gorskiej krainie Sri Lanki.',
+              'Poznaj proces produkcji słynnej herbaty cejlonskiej  od liścia do filiżanki. Przejdź się przez bujne plantacje herbaty i skosztuj świeżej herbaty w górskiej krainie Sri Lanki.',
           },
           {
             type: 'Nocleg',
             title: 'Ramboda Falls Hotel',
             description: 'Nocleg w Ramboda Falls Hotel (lub podobnym).',
-            extra: ['Sniadanie i kolacja wliczone', 'Hotel 4 gwiazdkowy'],
+            extra: ['Śniadanie i kolacja wliczone', 'Hotel 4 gwiazdkowy'],
           },
         ],
       },
@@ -1138,18 +1138,18 @@ export const TOUR6: TourContent = {
             type: 'Safari',
             title: 'Safari w Parku Narodowym Yala',
             description:
-              'Wyrusz na emocjonujace safari w Parku Narodowym Yala, jednym z najlepszych miejsc na Sri Lance do obserwacji dzikich sloni w naturalnym srodowisku. Zobacz slonie, krokodyle, jelenie i ptaki na rozleglych trawiastych rowninach.',
+              'Wyrusz na emocjonujące safari w Parku Narodowym Yala, jednym z najlepszych miejsc na Sri Lance do obserwacji dzikich słoni w naturalnym środowisku. Zobacz słonie, krokodyle, jelenie i ptaki na rozległych trawiastych równinach.',
           },
           {
             type: 'Nocleg',
-            title: 'Grand Tamarind Lake (lub podobny)  wyzywienie HB',
-            description: 'Nocleg w Grand Tamarind Lake lub podobnym hotelu  ze sniadaniem i kolacja.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna lazienka', 'Kolacja'],
+            title: 'Grand Tamarind Lake (lub podobny)  wyżywienie HB',
+            description: 'Nocleg w Grand Tamarind Lake lub podobnym hotelu  ze śniadaniem i kolacja.',
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna łazienka', 'Kolacja'],
           },
         ],
       },
       {
-        title: 'Z Yali na Poludniowo Zachodnie Wybrzeze  Rzeka i Ochrona Przyrody',
+        title: 'Z Yali na Południowo Zachodnie Wybrzeże  Rzeka i Ochrona Przyrody',
         activities: [
           {
             type: 'Wycieczka z przewodnikiem',
@@ -1159,35 +1159,35 @@ export const TOUR6: TourContent = {
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Latarnia morska Dondra Head',
-            description: 'Polozona na najbardziej poludniowym punkcie Sri Lanki, oferuje panoramiczny widok na ocean i historyczny charakter.',
+            description: 'Położona na najbardziej południowym punkcie Sri Lanki, oferuje panoramiczny widok na ocean i historyczny charakter.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Plaza Mirissa',
-            description: 'Tropikalna rajska plaza znana ze zlotego piasku, czystej wody i barwnych zachodow slonca.',
+            title: 'Plaża Mirissa',
+            description: 'Tropikalna rajska plaża znana ze złotego piasku, czystej wody i barwnych zachodów słońca.',
           },
           {
             type: 'Nocleg',
             title: 'Somerset Mirissa Hotel',
-            description: 'Nocleg w Somerset Mirissa Hotel lub podobnym hotelu  ze sniadaniem i kolacja.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Sniadanie', 'Prywatna lazienka', 'Kolacja'],
+            description: 'Nocleg w Somerset Mirissa Hotel lub podobnym hotelu  ze śniadaniem i kolacja.',
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Śniadanie', 'Prywatna łazienka', 'Kolacja'],
           },
         ],
       },
       {
-        title: 'Wyjazd z Poludniowo Zachodniego Wybrzeza  Ochrona Przyrody i Safari',
+        title: 'Wyjazd z Południowo Zachodniego Wybrzeża  Ochrona Przyrody i Safari',
         activities: [
           {
             type: 'Ochrona przyrody',
-            title: 'Projekt Ochrony Zolwi Morskich',
+            title: 'Projekt Ochrony Żółwi Morskich',
             description:
-              'Odwiedz centrum ochrony zolwi morskich na poludniowym wybrzezu i poznaj programy ochrony fauny morskiej, wylegarnie i dzialania rehabilitacyjne.',
+              'Odwiedź centrum ochrony żółwi morskich na południowym wybrzeżu i poznaj programy ochrony fauny morskiej, wylegarnie i działania rehabilitacyjne.',
           },
           {
-            type: 'Safari lodzia',
+            type: 'Safari łodzią',
             title: 'Safari na Rzece Madu',
             description:
-              'Skorzystaj z malowniczego safari lodzia przez lasy namorzynowe i male wyspy rzeki Madu. Poznaj lokalne uprawy cynamonu i bogata przyrode terenow podmoklych.',
+              'Skorzystaj z malowniczego safari łodzią przez lasy namorzynowe i małe wyspy rzeki Madu. Poznaj lokalne uprawy cynamonu i bogata przyrodę terenów podmokłych.',
           },
         ],
       },

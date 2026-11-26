@@ -1,19 +1,19 @@
 import type { Locale } from '../locales';
 
 const deIncludes = [
-  'Klimatisiertes Privatfahrzeug wahrend der gesamten Reise',
+  'Klimatisiertes Privatfahrzeug während der gesamten Reise',
   'Privater englischsprachiger Fahrer immer inklusive',
-  'Optionaler Sprachguide verfugbar auf Englisch, Deutsch, Polnisch und Russisch',
-  'Flughafen Abholung und Ruckfahrt',
+  'Optionaler Sprachguide verfügbar auf Englisch, Deutsch, Polnisch und Russisch',
+  'Flughafen Abholung und Rückfahrt',
   'Halbpension Unterkunft (3 Sterne oder 4 Sterne Hotels auf Anfrage)',
-  'Kraftstoff, Parkgebuhren und Mautgebuhren',
-  'Kostenloses Flaschenwasser wahrend der Transfers',
+  'Kraftstoff, Parkgebühren und Mautgebuhren',
+  'Kostenloses Flaschenwasser während der Transfers',
   'Eine Panorama Zugfahrt von Nanu Oya nach Ella',
   'Zugtickets (nach Verfugbarkeit)',
 ];
 
 const deExcludes = [
-  'Eintrittsgelder zu Sehenswurdigkeiten (vor Ort direkt von Reisenden zu zahlen)',
+  'Eintrittsgelder zu Sehenswürdigkeiten (vor Ort direkt von Reisenden zu zahlen)',
   'Mittagessen',
 ];
 
@@ -43,15 +43,15 @@ export const PACKAGE_INCLUDES: Record<Locale, string[]> = {
     'Treinkaartjes (afhankelijk van beschikbaarheid)',
   ],
   fr: [
-    'Vehicule prive climatise pendant tout le circuit',
-    'Chauffeur prive anglophone toujours inclus',
+    'Véhicule privé climatisé pendant tout le circuit',
+    'Chauffeur privé anglophone toujours inclus',
     'Guide linguistique optionnel disponible en anglais, allemand, polonais et russe',
-    'Prise en charge et depot a l aeroport',
-    'Hebergement en demi pension (hotels 3 etoiles ou 4 etoiles sur demande)',
-    'Carburant, frais de parking et peages',
+    'Prise en charge et dépôt a l aéroport',
+    'Hébergement en demi pension (hôtels 3 étoiles ou 4 étoiles sur demande)',
+    'Carburant, frais de parking et péages',
     'Eau en bouteille offerte pendant les transferts',
-    'Un trajet en train panoramique de Nanu Oya a Ella',
-    'Billets de train (sous reserve de disponibilite)',
+    'Un trajet en train panoramique de Nanu Oya à Ella',
+    'Billets de train (sous réserve de disponibilité)',
   ],
   it: [
     'Veicolo privato climatizzato per tutto il tour',
@@ -62,29 +62,29 @@ export const PACKAGE_INCLUDES: Record<Locale, string[]> = {
     'Carburante, parcheggio e pedaggi',
     'Acqua in bottiglia in omaggio durante i trasferimenti',
     'Un viaggio in treno panoramico da Nanu Oya a Ella',
-    'Biglietti del treno (soggetti a disponibilita)',
+    'Biglietti del treno (soggetti a disponibilità)',
   ],
   es: [
-    'Vehiculo privado con aire acondicionado durante todo el circuito',
+    'Vehículo privado con aire acondicionado durante todo el circuito',
     'Conductor privado de habla inglesa siempre incluido',
-    'Guia de idioma opcional disponible en ingles, aleman, polaco y ruso',
+    'Guía de idioma opcional disponible en inglés, alemán, polaco y ruso',
     'Recogida y regreso al aeropuerto',
-    'Alojamiento en media pension (hoteles 3 estrellas o 4 estrellas bajo peticion)',
+    'Alojamiento en media pensión (hoteles 3 estrellas o 4 estrellas bajo petición)',
     'Combustible, parking y peajes',
-    'Agua embotellada de cortesia durante los traslados',
-    'Un viaje en tren panoramico de Nanu Oya a Ella',
+    'Agua embotellada de cortesía durante los traslados',
+    'Un viaje en tren panorámico de Nanu Oya a Ella',
     'Billetes de tren (sujeto a disponibilidad)',
   ],
   pl: [
-    'Prywatny klimatyzowany pojazd przez cala wycieczke',
+    'Prywatny klimatyzowany pojazd przez całą wycieczkę',
     'Prywatny angielskojezyczny kierowca zawsze w cenie',
-    'Opcjonalny przewodnik jezykowy dostepny po angielsku, niemiecku, polsku i rosyjsku',
-    'Odbior i odwoz na lotnisko',
-    'Zakwaterowanie Half Board (hotele 3 lub 4 gwiazdkowe na zyczenie)',
-    'Paliwo, parking i oplat autostradowe',
-    'Woda butelkowana podczas transferow',
-    'Panoramiczna przejazdzka pociagiem z Nanu Oya do Ella',
-    'Bilety kolejowe (w zaleznosci od dostepnosci)',
+    'Opcjonalny przewodnik językowy dostępny po angielsku, niemiecku, polsku i rosyjsku',
+    'Odbiór i odwoz na lotnisko',
+    'Zakwaterowanie Half Board (hotele 3 lub 4 gwiazdkowe na życzenie)',
+    'Paliwo, parking i opłat autostradowe',
+    'Woda butelkowana podczas transferów',
+    'Panoramiczna przejażdżka pociągiem z Nanu Oya do Ella',
+    'Bilety kolejowe (w zależności od dostępności)',
   ],
   ru: [
     'Частный автомобиль с кондиционером на весь тур',
@@ -111,8 +111,8 @@ export const PACKAGE_EXCLUDES: Record<Locale, string[]> = {
     'Lunch',
   ],
   fr: [
-    'Frais d entree aux attractions (a payer sur place par les voyageurs)',
-    'Dejeuner',
+    'Frais d entrée aux attractions (a payer sur place par les voyageurs)',
+    'Déjeuner',
   ],
   it: [
     'Biglietti di ingresso alle attrazioni (da pagare in loco dai viaggiatori)',
@@ -123,7 +123,7 @@ export const PACKAGE_EXCLUDES: Record<Locale, string[]> = {
     'Almuerzo',
   ],
   pl: [
-    'Bilety wstepu do atrakcji (platne na miejscu przez podroznych)',
+    'Bilety wstępu do atrakcji (płatne na miejscu przez podróżnych)',
     'Lunch',
   ],
   ru: [

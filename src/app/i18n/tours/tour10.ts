@@ -341,39 +341,39 @@ export const TOUR10: TourContent = {
   de: {
     title: '10 Tage Sri Lanka Privatreise | Safari, Kultur, Bergland & Strand',
     description:
-      'Eine unvergessliche 10 tagige Sri Lanka Privatreise mit Wilpattu Safari, Anuradhapura, Sigiriya, Kandy, Abenteuern in Ella und einem entspannten Aufenthalt an der Sudkuste.',
+      'Eine unvergessliche 10 tägige Sri Lanka Privatreise mit Wilpattu Safari, Anuradhapura, Sigiriya, Kandy, Abenteuern in Ella und einem entspannten Aufenthalt an der Südküste.',
     duration: '10 Tage',
     persons: '1-20 Personen',
     tourType: 'Rundreise',
     overview:
-      'Entdecken Sie Sri Lankas Tierwelt, antike Konigreiche, malerische Berge und goldene Strande auf dieser perfekt ausbalancierten 10 tagigen Reise. Diese Rundreise verbindet Safari Abenteuer, UNESCO Welterbestatten, Berglandschaften, Teeplantagen, Wasserfalle und entspannte Kustenerlebnisse mit Halbpension und privatem Transport.',
+      'Entdecken Sie Sri Lankas Tierwelt, antike Königreiche, malerische Berge und goldene Strande auf dieser perfekt ausbalancierten 10 tägigen Reise. Diese Rundreise verbindet Safari Abenteuer, UNESCO Welterbestätten, Berglandschaften, Teeplantagen, Wasserfälle und entspannte Küstenerlebnisse mit Halbpension und privatem Transport.',
     includes: PACKAGE_INCLUDES.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
-      'Zehn Tage lassen Sie Sri Lanka in menschlichem Tempo erleben  von Leopardengebiet in Wilpattu und dem heiligen Bodhi Baum in Anuradhapura uber Sigiriya, Kandy, die Nine Arches Bridge in Ella und ausgedehnte Strandtage an der Sudkuste bis zu einem Finale in Colombo. Diese private Rundreise kombiniert zwei Wildtier Safaris, ayurvedisches Wellness, Wasserfalle im Teeland und entspannte Strandzeit in Hikkaduwa mit den Mangroven des Madu Flusses, Schildkroten Aufzuchtstationen und Hauptstadt Sehenswurdigkeiten wie dem Gangaramaya Tempel und Galle Face Green. Sundown Tours beinhaltet neun Nachte Halbpension in 4 Sterne Unterkunften, Flughafentransfers und einen englischsprachigen Chauffeur in einem privaten klimatisierten Fahrzeug. Eintrittsgebuhren und Mittagessen bleiben flexibel, sodass Sie die optionalen Stopps selbst steuern. Die zusatzlichen Tage im Vergleich zu einer einwochigen Reise bedeuten weniger Fahrzeit pro Highlight, Raum fur spontane Besuche von Gewurzgarten und genug Strandmorgen, um wirklich zu entspannen  statt nur den Ozean zu fotografieren und weiterzuziehen.',
+      'Zehn Tage lassen Sie Sri Lanka in menschlichem Tempo erleben  von Leopardengebiet in Wilpattu und dem heiligen Bodhi Baum in Anuradhapura über Sigiriya, Kandy, die Nine Arches Bridge in Ella und ausgedehnte Strandtage an der Südküste bis zu einem Finale in Colombo. Diese private Rundreise kombiniert zwei Wildtier Safaris, ayurvedisches Wellness, Wasserfälle im Teeland und entspannte Strandzeit in Hikkaduwa mit den Mangroven des Madu Flusses, Schildkröten Aufzuchtstationen und Hauptstadt Sehenswürdigkeiten wie dem Gangaramaya Tempel und Galle Face Green. Sundown Tours beinhaltet neun Nächte Halbpension in 4 Sterne Unterkünften, Flughafentransfers und einen englischsprachigen Chauffeur in einem privaten klimatisierten Fahrzeug. Eintrittsgebühren und Mittagessen bleiben flexibel, sodass Sie die optionalen Stopps selbst steuern. Die zusätzlichen Tage im Vergleich zu einer einwöchigen Reise bedeuten weniger Fahrzeit pro Highlight, Raum für spontane Besuche von Gewürzgarten und genug Strandmorgen, um wirklich zu entspannen  statt nur den Ozean zu fotografieren und weiterzuziehen.',
     highlights: [
-      'Jeep Safaris in Wilpattu und Minneriya sowie Yala ahnliche Tierwelt im Suden',
-      'Heilige Statten von Anuradhapura, Lowenfelsen Sigiriya und Zahnreliquien Tempel in Kandy',
-      'Nine Arch Bridge in Ella, Teefabriken, Ramboda Wasserfalle und Landschaft des Hugellands',
-      'Ausgedehnte Strandaufenthalte in Hikkaduwa und Mirissa mit Besuchen von Schildkroten Schutzprojekten',
-      'Stadtrundfahrt in Colombo  Independence Square, Gangaramaya, Galle Face und Pettah Markte',
+      'Jeep Safaris in Wilpattu und Minneriya sowie Yala ähnliche Tierwelt im Süden',
+      'Heilige Statten von Anuradhapura, Löwenfelsen Sigiriya und Zahnreliquien Tempel in Kandy',
+      'Nine Arch Bridge in Ella, Teefabriken, Ramboda Wasserfälle und Landschaft des Hügellands',
+      'Ausgedehnte Strandaufenthalte in Hikkaduwa und Mirissa mit Besuchen von Schildkröten Schutzprojekten',
+      'Stadtrundfahrt in Colombo  Independence Square, Gangaramaya, Galle Face und Pettah Märkte',
     ],
     whoIsFor:
-      'Am besten fur Reisende mit einer vollen Ferienwoche plus Pufferzeit, die Tiefgang statt Tempo wunschen  Familien mit Teenagern, Fotografen und Wiederholungsbesucher, die das Kulturerbe im Norden der Mitte zur klassischen Sudroute hinzufugen mochten.',
+      'Am besten für Reisende mit einer vollen Ferienwoche plus Pufferzeit, die Tiefgang statt Tempo wünschen  Familien mit Teenagern, Fotografen und Wiederholungsbesucher, die das Kulturerbe im Norden der Mitte zur klassischen Sudroute hinzufügen möchten.',
     bestTimeNote:
-      'Dezember to April eignet sich fur die West und Sudkustenstrande sowie den Zugang zu Wilpattu. Mai to September funktioniert gut, wenn Sie das Kultur Dreieck priorisieren und gelegentliche Nachmittagsschauer im Hugelland nicht storen.',
+      'Dezember bis April eignet sich für die West und Sudkustenstrande sowie den Zugang zu Wilpattu. Mai bis September funktioniert gut, wenn Sie das Kultur Dreieck priorisieren und gelegentliche Nachmittagsschauer im Hügelland nicht stören.',
     faq: [
       {
-        q: 'Wie unterscheidet sich die 10 tagige Tour von Ihren 7- oder 8 tagigen Reisen?',
-        a: 'Sie erhalten zusatzlich Wilpattu und Anuradhapura zu Beginn, zwei zusatzliche Strandnachte rund um Hikkaduwa/Mirissa und einen vollen Sightseeing Tag in Colombo am Ende  mit weniger mehrstundigen Fahrten an einem einzigen Tag.',
+        q: 'Wie unterscheidet sich die 10 tägige Tour von Ihren 7- oder 8 tägigen Reisen?',
+        a: 'Sie erhalten zusätzlich Wilpattu und Anuradhapura zu Beginn, zwei zusätzliche Strandnächte rund um Hikkaduwa/Mirissa und einen vollen Sightseeing Tag in Colombo am Ende  mit weniger mehrstündigen Fahrten an einem einzigen Tag.',
       },
       {
-        q: 'Sind alle neun Hotelnachte im Preis enthalten?',
-        a: 'Ja  neun Nachte in 4 Sterne Halbpension Hotels, das Privatfahrzeug, der Fahrer und die Flughafentransfers sind enthalten. Parktickets, Safari Jeeps, Mittagessen und optionale Ayurveda Behandlungen werden vor Ort bezahlt.',
+        q: 'Sind alle neun Hotelnächte im Preis enthalten?',
+        a: 'Ja  neun Nächte in 4 Sterne Halbpension Hotels, das Privatfahrzeug, der Fahrer und die Flughafentransfers sind enthalten. Parktickets, Safari Jeeps, Mittagessen und optionale Ayurveda Behandlungen werden vor Ort bezahlt.',
       },
       {
-        q: 'Konnen wir am Flughafen enden, anstatt am 10. Tag Colombo zu besichtigen?',
-        a: 'Ja. Bei einem Nachmittagsflug verkurzen wir die Colombo Rundfahrt auf Ihre Wunsch Stopps oder bringen Sie direkt zum Flughafen Bandaranaike  teilen Sie uns bei der Buchung Ihre Flugzeit mit.',
+        q: 'Können wir am Flughafen enden, anstatt am 10. Tag Colombo zu besichtigen?',
+        a: 'Ja. Bei einem Nachmittagsflug verkürzen wir die Colombo Rundfahrt auf Ihre Wunsch Stopps oder bringen Sie direkt zum Flughafen Bandaranaike  teilen Sie uns bei der Buchung Ihre Flugzeit mit.',
       },
     ],
     days: [
@@ -384,12 +384,12 @@ export const TOUR10: TourContent = {
             type: 'Safari',
             title: 'Wilpattu Nationalpark Safari',
             description:
-              'Erkunden Sie Sri Lankas grossten Nationalpark bei einer 5 stundigen 4x4 Jeep Safari. Halten Sie Ausschau nach Leoparden, Lippenbaren, Elefanten, Hirschen, Krokodilen und einer vielfaltigen Vogelwelt.',
+              'Erkunden Sie Sri Lankas grössten Nationalpark bei einer 5 stündigen 4x4 Jeep Safari. Halten Sie Ausschau nach Leoparden, Lippenbären, Elefanten, Hirschen, Krokodilen und einer vielfältigen Vogelwelt.',
           },
           {
             type: 'Unterkunft',
             title: 'Thimbiri Wewa Resort  Wilpattu',
-            description: 'Ubernachtung im Thimbiri Wewa Resort Wilpattu (oder ahnlich)  Halbpension.',
+            description: 'Übernachtung im Thimbiri Wewa Resort Wilpattu (oder ähnlich)  Halbpension.',
             extra: ['Abendessen inklusive', 'Hotel gehobener Klasse'],
           },
         ],
@@ -398,7 +398,7 @@ export const TOUR10: TourContent = {
         title: 'Wilpattu  Anuradhapura  Sigiriya',
         activities: [
           {
-            type: 'Religioser Besuch',
+            type: 'Religiöser Besuch',
             title: 'Sri Maha Bodhi Tempel',
             description: 'Besuchen Sie den heiligen Sri Maha Bodhi Baum in Anuradhapura.',
           },
@@ -408,15 +408,15 @@ export const TOUR10: TourContent = {
             description: 'Erkunden Sie eines der heiligsten buddhistischen Monumente Sri Lankas.',
           },
           {
-            type: 'Aussichtswanderung',
+            type: 'Aussichtswänderung',
             title: 'Sonnenuntergang am Pidurangala Felsen',
-            description: 'Besteigen Sie den Pidurangala Felsen fur einen atemberaubenden Sonnenuntergang.',
+            description: 'Besteigen Sie den Pidurangala Felsen für einen atemberaubenden Sonnenuntergang.',
           },
           {
             type: 'Unterkunft',
             title: 'Fresco Water Villa  Sigiriya',
-            description: 'Ubernachtung in der Fresco Water Villa (oder ahnlich).',
-            extra: ['Fruhstuck & Abendessen inklusive', '4 Sterne Hotel'],
+            description: 'Übernachtung in der Fresco Water Villa (oder ähnlich).',
+            extra: ['Frühstück & Abendessen inklusive', '4 Sterne Hotel'],
           },
         ],
       },
@@ -424,30 +424,30 @@ export const TOUR10: TourContent = {
         title: 'Sigiriya Kulturdreieck',
         activities: [
           {
-            type: 'UNESCO Statte',
+            type: 'UNESCO Stätte',
             title: 'Sigiriya Felsenfestung',
             description: 'Besteigen Sie die UNESCO gelistete Felsenfestung Sigiriya.',
           },
           {
-            type: 'Dorferlebnis',
+            type: 'Dörferlebnis',
             title: 'Dorftour Hiriwadunna',
-            description: 'Erleben Sie das authentische landliche Leben Sri Lankas.',
+            description: 'Erleben Sie das authentische ländliche Leben Sri Lankas.',
           },
           {
             type: 'Safari',
             title: 'Minneriya Safari',
-            description: 'Geniessen Sie eine 4x4 Jeep Safari, bekannt fur ihre Elefantenansammlungen.',
+            description: 'Geniessen Sie eine 4x4 Jeep Safari, bekannt für ihre Elefantenansammlungen.',
           },
           {
             type: 'Wellness',
             title: 'Ayurveda Massage',
-            description: 'Entspannen Sie bei einer traditionellen Krauterolmassage.',
+            description: 'Entspannen Sie bei einer traditionellen Kräuterolmassage.',
           },
           {
             type: 'Unterkunft',
             title: 'Fresco Water Villa  Sigiriya',
-            description: 'Ubernachtung in der Fresco Water Villa (oder ahnlich).',
-            extra: ['Fruhstuck & Abendessen inklusive', '4 Sterne Hotel'],
+            description: 'Übernachtung in der Fresco Water Villa (oder ähnlich).',
+            extra: ['Frühstück & Abendessen inklusive', '4 Sterne Hotel'],
           },
         ],
       },
@@ -456,11 +456,11 @@ export const TOUR10: TourContent = {
         activities: [
           {
             type: 'Kulturbesuch',
-            title: 'Matale Gewurzgarten',
-            description: 'Entdecken Sie Sri Lankas beruhmte Gewurze und Krauter.',
+            title: 'Matale Gewürzgarten',
+            description: 'Entdecken Sie Sri Lankas berühmte Gewürze und Kräuter.',
           },
           {
-            type: 'UNESCO Statte',
+            type: 'UNESCO Stätte',
             title: 'Zahntempel (Sri Dalada Maligawa)',
             description: 'Besuchen Sie Sri Lankas heiligsten buddhistischen Tempel in Kandy.',
           },
@@ -472,8 +472,8 @@ export const TOUR10: TourContent = {
           {
             type: 'Unterkunft',
             title: 'Hotel Topaz  Kandy',
-            description: 'Ubernachtung im Hotel Topaz (oder ahnlich) in Kandy  Halbpension.',
-            extra: ['Hotel 4 Sterne (Premium)', 'Eigenes Bad', 'Fruhstuck', 'Abendessen inklusive'],
+            description: 'Übernachtung im Hotel Topaz (oder ähnlich) in Kandy  Halbpension.',
+            extra: ['Hotel 4 Sterne (Premium)', 'Eigenes Bad', 'Frühstück', 'Abendessen inklusive'],
           },
         ],
       },
@@ -483,18 +483,18 @@ export const TOUR10: TourContent = {
           {
             type: 'Tee Erlebnis',
             title: 'Bluefield Teefabrik',
-            description: 'Erfahren Sie, wie der weltberuhmte Ceylon Tee hergestellt wird.',
+            description: 'Erfahren Sie, wie der weltberühmte Ceylon Tee hergestellt wird.',
           },
           {
             type: 'Natur',
             title: 'Ramboda Wasserfall',
-            description: 'Besuchen Sie einen der hochsten Wasserfalle Sri Lankas.',
+            description: 'Besuchen Sie einen der höchsten Wasserfälle Sri Lankas.',
           },
           {
             type: 'Unterkunft',
             title: 'Oak Ray Ella Gap Hotel',
-            description: 'Ubernachtung im Oak Ray Ella Gap Hotel (oder ahnlich)  Halbpension.',
-            extra: ['Hotel 4 Sterne (Premium)', 'Eigenes Bad', 'Fruhstuck', 'Abendessen inklusive'],
+            description: 'Übernachtung im Oak Ray Ella Gap Hotel (oder ähnlich)  Halbpension.',
+            extra: ['Hotel 4 Sterne (Premium)', 'Eigenes Bad', 'Frühstück', 'Abendessen inklusive'],
           },
         ],
       },
@@ -502,9 +502,9 @@ export const TOUR10: TourContent = {
         title: 'Ella  Hikkaduwa',
         activities: [
           {
-            type: 'Sehenswurdigkeit',
+            type: 'Sehenswürdigkeit',
             title: 'Nine Arches Bridge',
-            description: 'Besuchen Sie die beruhmte Eisenbahnbrucke aus der Kolonialzeit.',
+            description: 'Besuchen Sie die berühmte Eisenbahnbrücke aus der Kolonialzeit.',
           },
           {
             type: 'Tierwelt',
@@ -514,8 +514,8 @@ export const TOUR10: TourContent = {
           {
             type: 'Unterkunft',
             title: 'Somerset Mirissa Hotel',
-            description: 'Ubernachtung im Somerset Mirissa Hotel (oder ahnlich)  Halbpension.',
-            extra: ['Hotel 4 Sterne (Premium)', 'Fruhstuck', 'Eigenes Bad', 'Abendessen'],
+            description: 'Übernachtung im Somerset Mirissa Hotel (oder ähnlich)  Halbpension.',
+            extra: ['Hotel 4 Sterne (Premium)', 'Frühstück', 'Eigenes Bad', 'Abendessen'],
           },
         ],
       },
@@ -530,8 +530,8 @@ export const TOUR10: TourContent = {
           {
             type: 'Unterkunft',
             title: 'Somerset Mirissa Hotel',
-            description: 'Ubernachtung im Somerset Mirissa Hotel (oder ahnlich)  Halbpension.',
-            extra: ['Hotel 4 Sterne (Premium)', 'Fruhstuck', 'Eigenes Bad', 'Abendessen'],
+            description: 'Übernachtung im Somerset Mirissa Hotel (oder ähnlich)  Halbpension.',
+            extra: ['Hotel 4 Sterne (Premium)', 'Frühstück', 'Eigenes Bad', 'Abendessen'],
           },
         ],
       },
@@ -546,37 +546,37 @@ export const TOUR10: TourContent = {
           {
             type: 'Unterkunft',
             title: 'Somerset Mirissa Hotel',
-            description: 'Ubernachtung im Somerset Mirissa Hotel (oder ahnlich)  Halbpension.',
-            extra: ['Hotel 4 Sterne (Premium)', 'Fruhstuck', 'Eigenes Bad', 'Abendessen'],
+            description: 'Übernachtung im Somerset Mirissa Hotel (oder ähnlich)  Halbpension.',
+            extra: ['Hotel 4 Sterne (Premium)', 'Frühstück', 'Eigenes Bad', 'Abendessen'],
           },
         ],
       },
       {
-        title: 'Wasseraktivitaten nach Kalutara',
+        title: 'Wasseraktivitäten nach Kalutara',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Peraliya Tsunami Denkmal',
             description:
-              'Das Peraliya Tsunami Denkmal ehrt die Opfer des Tsunamis von 2004 mit einer imposanten Buddha Statue als Symbol fur Frieden und Erinnerung, nahe dem Ort der schlimmsten Tsunami Katastrophe Sri Lankas.',
+              'Das Peraliya Tsunami Denkmal ehrt die Opfer des Tsunamis von 2004 mit einer imposanten Buddha Statue als Symbol für Frieden und Erinnerung, nahe dem Ort der schlimmsten Tsunami Katastrophe Sri Lankas.',
           },
           {
             type: 'Naturschutz',
-            title: 'Besuch der Koggala Schildkrotenaufzucht',
+            title: 'Besuch der Koggala Schildkrötenaufzucht',
             description:
-              'Besuchen Sie die Koggala Schildkrotenaufzucht und das Schutzzentrum, in dem gefahrdete Meeresschildkroten geschutzt und rehabilitiert werden. Erfahren Sie mehr uber Sri Lankas Meeresschutzbemuhungen und beobachten Sie Jungschildkroten in den Aufzuchtbecken.',
+              'Besuchen Sie die Koggala Schildkrötenaufzucht und das Schutzzentrum, in dem gefährdete Meeresschildkröten geschützt und rehabilitiert werden. Erfahren Sie mehr über Sri Lankas Meeresschutzbemühungen und beobachten Sie Jungschildkröten in den Aufzuchtbecken.',
           },
           {
             type: 'Bootssafari',
             title: 'Madu Fluss Bootssafari',
             description:
-              'Erleben Sie eine malerische Bootssafari durch die Mangrovenwalder und kleinen Inseln des Madu Flusses. Besuchen Sie traditionelle Zimtplantagen und eines der schonsten Feuchtgebiete Sri Lankas.',
+              'Erleben Sie eine malerische Bootssafari durch die Mangrovenwalder und kleinen Inseln des Madu Flusses. Besuchen Sie traditionelle Zimtplantagen und eines der schönsten Feuchtgebiete Sri Lankas.',
           },
           {
             type: 'Unterkunft',
             title: 'Kamili Beach Resort',
-            description: 'Ubernachtung im Kamili Beach Resort (oder ahnlich)  Halbpension.',
-            extra: ['Hotel 4 Sterne (Premium)', 'Eigenes Bad', 'Fruhstuck', 'Abendessen inklusive'],
+            description: 'Übernachtung im Kamili Beach Resort (oder ähnlich)  Halbpension.',
+            extra: ['Hotel 4 Sterne (Premium)', 'Eigenes Bad', 'Frühstück', 'Abendessen inklusive'],
           },
         ],
       },
@@ -584,98 +584,98 @@ export const TOUR10: TourContent = {
         title: 'Abreise von Colombo',
         activities: [
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Peraliya Tsunami Denkmal',
             description:
-              'Das Peraliya Tsunami Denkmal ehrt die Opfer des Tsunamis von 2004 mit einer imposanten Buddha Statue als Symbol fur Frieden und Erinnerung, nahe dem Ort der schlimmsten Tsunami Katastrophe Sri Lankas.',
+              'Das Peraliya Tsunami Denkmal ehrt die Opfer des Tsunamis von 2004 mit einer imposanten Buddha Statue als Symbol für Frieden und Erinnerung, nahe dem Ort der schlimmsten Tsunami Katastrophe Sri Lankas.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Independence Memorial Hall',
             description:
-              'Der Unabhangigkeitsplatz in Colombo ist ein historisches Denkmal zur Erinnerung an die Unabhangigkeit Sri Lankas mit prachtvoller Kolonialarchitektur, uppigen Garten und einer friedlichen Atmosphare.',
+              'Der Unabhängigkeitsplatz in Colombo ist ein historisches Denkmal zur Erinnerung an die Unabhängigkeit Sri Lankas mit prachtvoller Kolonialarchitektur, üppigen Garten und einer friedlichen Atmosphäre.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Gangaramaya Tempel',
             description:
-              'Der Gangaramaya Tempel in Colombo ist ein wunderschoner buddhistischer Tempel, der sri lankische, thailandische und chinesische Architektur vereint, mit Statuen, Reliquien und einer ruhigen Lage am See.',
+              'Der Gangaramaya Tempel in Colombo ist ein wunderschöner buddhistischer Tempel, der sri lankische, thailändische und chinesische Architektur vereint, mit Statuen, Reliquien und einer ruhigen Lage am See.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Galle Face Green',
             description:
-              'Galle Face Green in Colombo ist eine malerische Uferpromenade  perfekt fur entspannte Spaziergange, atemberaubende Sonnenuntergange und Streetfood in lebendiger Atmosphare am Indischen Ozean.',
+              'Galle Face Green in Colombo ist eine malerische Uferpromenade  perfekt für entspannte Spaziergänge, atemberaubende Sonnenuntergänge und Streetfood in lebendiger Atmosphäre am Indischen Ozean.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Pettah Markt',
             description:
-              'Der Colombo Fort Market ist ein belebtes Zentrum mit einer Mischung aus lokalen Waren, Kleidung, Gewurzen und Streetfood  ein lebendiges Einkaufserlebnis im Herzen der Stadt.',
+              'Der Colombo Fort Market ist ein belebtes Zentrum mit einer Mischung aus lokalen Waren, Kleidung, Gewürzen und Streetfood  ein lebendiges Einkaufserlebnis im Herzen der Stadt.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Rote Moschee (Jami Ul Alfar Moschee)',
             description:
-              'Die Jami Ul Alfar Moschee, bekannt als Rote Moschee in Colombo, ist ein ikonisches Wahrzeichen mit auffalliger rot weisser Architektur und gibt Einblick in Sri Lankas reiches islamisches Erbe.',
+              'Die Jami Ul Alfar Moschee, bekannt als Rote Moschee in Colombo, ist ein ikonisches Wahrzeichen mit auffälliger rot weisser Architektur und gibt Einblick in Sri Lankas reiches islamisches Erbe.',
           },
         ],
       },
     ],
   },
   fr: {
-    title: 'Circuit Prive de 10 Jours au Sri Lanka | Safari, Culture, Montagnes & Plage',
+    title: 'Circuit Privé de 10 Jours au Sri Lanka | Safari, Culture, Montagnes & Plage',
     description:
-      'Un circuit prive inoubliable de 10 jours au Sri Lanka, avec le safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, les aventures d’Ella et un sejour reposant sur la cote sud.',
+      'Un circuit privé inoubliable de 10 jours au Sri Lanka, avec le safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, les aventures d’Ella et un séjour reposant sur la côte sud.',
     duration: '10 jours',
     persons: '1-20 personnes',
     tourType: 'Circuit',
     overview:
-      'Decouvrez la faune, les royaumes antiques, les montagnes pittoresques et les plages dorees du Sri Lanka lors de ce circuit de 10 jours parfaitement equilibre. Ce voyage combine safari, sites classes UNESCO, paysages de montagne, plantations de the, cascades et detente cotiere, avec hebergement en demi pension et transport prive.',
+      'Découvrez la faune, les royaumes antiques, les montagnes pittoresques et les plages dorées du Sri Lanka lors de ce circuit de 10 jours parfaitement équilibre. Ce voyage combine safari, sites classes UNESCO, paysages de montagne, plantations de the, cascades et détente côtière, avec hébergement en demi pension et transport privé.',
     includes: PACKAGE_INCLUDES.fr,
     excludes: PACKAGE_EXCLUDES.fr,
     seoIntro:
-      'Dix jours vous permettent de decouvrir le Sri Lanka a un rythme humain du territoire des leopards a Wilpattu et de l’arbre de la Bodhi sacre a Anuradhapura, en passant par Sigiriya, Kandy, le pont Nine Arches a Ella et de longues journees de plage sur la cote sud, jusqu’a une conclusion a Colombo. Ce circuit prive combine deux safaris fauniques, du bien etre ayurvedique, des cascades dans le pays du the et un sejour tranquille a la plage de Hikkaduwa, avec les mangroves de la riviere Madu, des ecloseries de tortues et des sites emblematiques de la capitale comme le temple de Gangaramaya et Galle Face Green. Sundown Tours inclut neuf nuits d’hebergement en demi pension dans des hotels 4 etoiles, les transferts aeroport et un chauffeur anglophone dans un vehicule prive climatise. Les frais d’entree et les dejeuners restent flexibles afin que vous gardiez le controle des arrets optionnels. Les jours supplementaires par rapport a un itineraire d’une semaine signifient moins de route par site, de la place pour des visites spontanees de jardins d’epices et suffisamment de matinees a la plage pour vraiment vous detendre pas seulement photographier l’ocean et repartir.',
+      'Dix jours vous permettent de découvrir le Sri Lanka a un rythme humain du territoire des léopards à Wilpattu et de l’arbre de la Bodhi sacré à Anuradhapura, en passant par Sigiriya, Kandy, le pont Nine Arches à Ella et de longues journées de plage sur la côte sud, jusqu’à une conclusion à Colombo. Ce circuit privé combine deux safaris fauniques, du bien être ayurvedique, des cascades dans le pays du the et un séjour tranquille à la plage de Hikkaduwa, avec les mangroves de la rivière Madu, des ecloseries de tortues et des sites emblématiques de la capitale comme le temple de Gangaramaya et Galle Face Green. Sundown Tours inclut neuf nuits d’hébergement en demi pension dans des hôtels 4 étoiles, les transferts aéroport et un chauffeur anglophone dans un véhicule privé climatisé. Les frais d’entrée et les déjeuners restent flexibles afin que vous gardiez le contrôle des arrêts optionnels. Les jours supplémentaires par rapport a un itinéraire d’une semaine signifient moins de route par site, de la place pour des visites spontanées de jardins d’épices et suffisamment de matinées à la plage pour vraiment vous détendre pas seulement photographier l’océan et repartir.',
     highlights: [
-      'Safaris en jeep a Wilpattu et Minneriya, ainsi que faune de type Yala dans le sud',
-      'Sites sacres d’Anuradhapura, Rocher du Lion de Sigiriya et temple de la Dent a Kandy',
-      'Nine Arch Bridge a Ella, fabriques de the, chutes de Ramboda et paysages des hauts plateaux',
-      'Longs sejours a la plage a Hikkaduwa et Mirissa avec visites de sites de conservation des tortues',
+      'Safaris en jeep à Wilpattu et Minneriya, ainsi que faune de type Yala dans le sud',
+      'Sites sacrés d’Anuradhapura, Rocher du Lion de Sigiriya et temple de la Dent à Kandy',
+      'Nine Arch Bridge à Ella, fabriques de the, chutes de Ramboda et paysages des hauts plateaux',
+      'Longs séjours à la plage à Hikkaduwa et Mirissa avec visites de sites de conservation des tortues',
       'Visite de la ville de Colombo Independence Square, Gangaramaya, Galle Face et marches de Pettah',
     ],
     whoIsFor:
-      'Ideal pour les voyageurs disposant d’une semaine complete de vacances plus quelques jours tampons, qui preferent la profondeur a la vitesse familles avec adolescents, photographes et visiteurs recurrents ajoutant le patrimoine du centre nord au parcours classique du sud.',
+      'Idéal pour les voyageurs disposant d’une semaine complète de vacances plus quelques jours tampons, qui préfèrent la profondeur à la vitesse familles avec adolescents, photographes et visiteurs récurrents ajoutant le patrimoine du centre nord au parcours classique du sud.',
     bestTimeNote:
-      'Decembre avril convient aux plages des cotes ouest et sud ainsi qu’a l’acces a Wilpattu. Mai septembre fonctionne bien si vous privilegiez le Triangle culturel et que quelques averses d’apres midi dans les collines ne vous derangent pas.',
+      'Décembre avril convient aux plages des côtes ouest et sud ainsi qu’a l’accès à Wilpattu. Mai septembre fonctionne bien si vous privilégiez le Triangle culturel et que quelques averses d’après midi dans les collines ne vous dérangent pas.',
     faq: [
       {
-        q: 'En quoi le circuit de 10 jours differe t il de vos itineraires de 7 ou 8 jours ?',
-        a: 'Vous gagnez Wilpattu et Anuradhapura au debut, deux nuits de plage supplementaires autour de Hikkaduwa/Mirissa et une journee complete de visite de Colombo a la fin avec moins de trajets de plusieurs heures entasses dans une seule journee.',
+        q: 'En quoi le circuit de 10 jours diffère t il de vos itinéraires de 7 ou 8 jours ?',
+        a: 'Vous gagnez Wilpattu et Anuradhapura au début, deux nuits de plage supplémentaires autour de Hikkaduwa/Mirissa et une journée complète de visite de Colombo à la fin avec moins de trajets de plusieurs heures entassés dans une seule journée.',
       },
       {
-        q: 'Les neuf nuits d’hotel sont elles toutes incluses dans le prix ?',
-        a: 'Oui neuf nuits en hotels 4 etoiles en demi pension, le vehicule prive, le chauffeur et les transferts aeroport sont inclus. Les billets de parc, les jeeps de safari, les dejeuners et les soins ayurvediques optionnels sont payes sur place.',
+        q: 'Les neuf nuits d’hôtel sont elles toutes incluses dans le prix ?',
+        a: 'Oui neuf nuits en hôtels 4 étoiles en demi pension, le véhicule privé, le chauffeur et les transferts aéroport sont inclus. Les billets de parc, les jeeps de safari, les déjeuners et les soins ayurvediques optionnels sont payes sur place.',
       },
       {
-        q: 'Pouvons nous terminer a l’aeroport plutot que de visiter Colombo le jour 10 ?',
-        a: 'Oui. Si vous avez un vol dans l’apres midi, nous raccourcissons le circuit de Colombo a vos incontournables ou vous transferons directement a l’aeroport international de Bandaranaike indiquez nous l’heure de votre vol lors de la reservation.',
+        q: 'Pouvons nous terminer à l’aéroport plutôt que de visiter Colombo le jour 10 ?',
+        a: 'Oui. Si vous avez un vol dans l’après midi, nous raccourcissons le circuit de Colombo à vos incontournables où vous transferons directement à l’aéroport international de Bandaranaike indiquez nous l’heure de votre vol lors de la réservation.',
       },
     ],
     days: [
       {
-        title: 'Aeroport / Hotel  Wilpattu',
+        title: 'Aéroport / Hôtel  Wilpattu',
         activities: [
           {
             type: 'Safari',
             title: 'Safari au parc national de Wilpattu',
             description:
-              'Explorez le plus grand parc national du Sri Lanka lors d’un safari en 4x4 de 5 heures. Guettez leopards, ours lippus, elephants, cerfs, crocodiles et une riche avifaune.',
+              'Explorez le plus grand parc national du Sri Lanka lors d’un safari en 4x4 de 5 heures. Guettez léopards, ours lippus, éléphants, cerfs, crocodiles et une riche avifaune.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Thimbiri Wewa Resort  Wilpattu',
             description: 'Nuit au Thimbiri Wewa Resort Wilpattu (ou similaire), en demi pension.',
-            extra: ['Diner inclus', 'Hotel de standing'],
+            extra: ['Diner inclus', 'Hôtel de standing'],
           },
         ],
       },
@@ -685,23 +685,23 @@ export const TOUR10: TourContent = {
           {
             type: 'Visite religieuse',
             title: 'Temple de Sri Maha Bodhi',
-            description: 'Visitez l’arbre sacre Sri Maha Bodhi a Anuradhapura.',
+            description: 'Visitez l’arbre sacré Sri Maha Bodhi à Anuradhapura.',
           },
           {
             type: 'Visite historique',
             title: 'Ruwanweli Maha Seya',
-            description: 'Decouvrez l’un des monuments bouddhistes les plus sacres du Sri Lanka.',
+            description: 'Découvrez l’un des monuments bouddhistes les plus sacrés du Sri Lanka.',
           },
           {
-            type: 'Randonnee panoramique',
+            type: 'Randonnée panoramique',
             title: 'Coucher de soleil au rocher de Pidurangala',
-            description: 'Grimpez au rocher de Pidurangala pour un coucher de soleil a couper le souffle.',
+            description: 'Grimpez au rocher de Pidurangala pour un coucher de soleil à couper le souffle.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Fresco Water Villa  Sigiriya',
             description: 'Nuit au Fresco Water Villa (ou similaire).',
-            extra: ['Petit dejeuner & diner inclus', 'Hotel 4 etoiles'],
+            extra: ['Petit déjeuner & diner inclus', 'Hôtel 4 étoiles'],
           },
         ],
       },
@@ -711,28 +711,28 @@ export const TOUR10: TourContent = {
           {
             type: 'Site classe UNESCO',
             title: 'Forteresse du Rocher du Lion de Sigiriya',
-            description: 'Grimpez a la forteresse du Rocher du Lion de Sigiriya, classee UNESCO.',
+            description: 'Grimpez à la forteresse du Rocher du Lion de Sigiriya, classée UNESCO.',
           },
           {
-            type: 'Experience villageoise',
+            type: 'Expérience villageoise',
             title: 'Visite du village de Hiriwadunna',
-            description: 'Decouvrez la vie rurale authentique du Sri Lanka.',
+            description: 'Découvrez la vie rurale authentique du Sri Lanka.',
           },
           {
             type: 'Safari',
             title: 'Safari de Minneriya',
-            description: 'Profitez d’un safari en 4x4 repute pour ses rassemblements d’elephants.',
+            description: 'Profitez d’un safari en 4x4 réputé pour ses rassemblements d’éléphants.',
           },
           {
-            type: 'Bien etre',
+            type: 'Bien être',
             title: 'Massage ayurvedique',
-            description: 'Detendez vous avec un massage traditionnel a l’huile d’herbes.',
+            description: 'Détendez vous avec un massage traditionnel à l’huile d’herbes.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Fresco Water Villa  Sigiriya',
             description: 'Nuit au Fresco Water Villa (ou similaire).',
-            extra: ['Petit dejeuner & diner inclus', 'Hotel 4 etoiles'],
+            extra: ['Petit déjeuner & diner inclus', 'Hôtel 4 étoiles'],
           },
         ],
       },
@@ -741,13 +741,13 @@ export const TOUR10: TourContent = {
         activities: [
           {
             type: 'Visite culturelle',
-            title: 'Jardin d’epices de Matale',
-            description: 'Decouvrez les epices et herbes celebres du Sri Lanka.',
+            title: 'Jardin d’épices de Matale',
+            description: 'Découvrez les épices et herbes célèbres du Sri Lanka.',
           },
           {
             type: 'Site classe UNESCO',
-            title: 'Temple de la Dent Sacree',
-            description: 'Visitez le temple bouddhiste le plus sacre du Sri Lanka, a Kandy.',
+            title: 'Temple de la Dent Sacrée',
+            description: 'Visitez le temple bouddhiste le plus sacré du Sri Lanka, à Kandy.',
           },
           {
             type: 'Spectacle culturel',
@@ -755,10 +755,10 @@ export const TOUR10: TourContent = {
             description: 'Profitez de danses traditionnelles kandyennes.',
           },
           {
-            type: 'Hebergement',
-            title: 'Hotel Topaz  Kandy',
-            description: 'Nuit a l’Hotel Topaz (ou similaire) a Kandy, en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Salle de bain privee', 'Petit dejeuner', 'Diner inclus'],
+            type: 'Hébergement',
+            title: 'Hôtel Topaz  Kandy',
+            description: 'Nuit à l’Hôtel Topaz (ou similaire) à Kandy, en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée', 'Petit déjeuner', 'Diner inclus'],
           },
         ],
       },
@@ -766,9 +766,9 @@ export const TOUR10: TourContent = {
         title: 'Kandy  Nuwara Eliya  Ella',
         activities: [
           {
-            type: 'Experience du the',
+            type: 'Expérience du the',
             title: 'Fabrique de the Blue Field',
-            description: 'Decouvrez comment le celebre the de Ceylan est produit.',
+            description: 'Découvrez comment le célèbre the de Ceylan est produit.',
           },
           {
             type: 'Nature',
@@ -776,10 +776,10 @@ export const TOUR10: TourContent = {
             description: 'Visitez l’une des plus hautes cascades du Sri Lanka.',
           },
           {
-            type: 'Hebergement',
-            title: 'Oak Ray Ella Gap Hotel',
-            description: 'Nuit a l’Oak Ray Ella Gap Hotel (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Salle de bain privee', 'Petit dejeuner', 'Diner inclus'],
+            type: 'Hébergement',
+            title: 'Oak Ray Ella Gap Hôtel',
+            description: 'Nuit à l’Oak Ray Ella Gap Hôtel (ou similaire), en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée', 'Petit déjeuner', 'Diner inclus'],
           },
         ],
       },
@@ -789,34 +789,18 @@ export const TOUR10: TourContent = {
           {
             type: 'Site remarquable',
             title: 'Nine Arch Bridge',
-            description: 'Visitez le celebre pont ferroviaire de l’epoque coloniale.',
+            description: 'Visitez le célèbre pont ferroviaire de l’époque coloniale.',
           },
           {
             type: 'Faune sauvage',
-            title: 'Elephant Transit Home',
-            description: 'Observez de jeunes elephants secourus.',
+            title: 'Éléphant Transit Home',
+            description: 'Observez de jeunes éléphants secourus.',
           },
           {
-            type: 'Hebergement',
-            title: 'Somerset Mirissa Hotel',
-            description: 'Hebergement au Somerset Mirissa Hotel (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Petit dejeuner', 'Salle de bain privee', 'Diner'],
-          },
-        ],
-      },
-      {
-        title: 'Plage de Hikkaduwa',
-        activities: [
-          {
-            type: 'Detente a la plage',
-            title: 'Plage de Hikkaduwa',
-            description: 'Detendez vous sur des plages dorees et baignez vous dans l’ocean Indien.',
-          },
-          {
-            type: 'Hebergement',
-            title: 'Somerset Mirissa Hotel',
-            description: 'Hebergement au Somerset Mirissa Hotel (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Petit dejeuner', 'Salle de bain privee', 'Diner'],
+            type: 'Hébergement',
+            title: 'Somerset Mirissa Hôtel',
+            description: 'Hébergement au Somerset Mirissa Hôtel (ou similaire), en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Petit déjeuner', 'Salle de bain privée', 'Diner'],
           },
         ],
       },
@@ -824,85 +808,101 @@ export const TOUR10: TourContent = {
         title: 'Plage de Hikkaduwa',
         activities: [
           {
-            type: 'Detente a la plage',
+            type: 'Détente à la plage',
             title: 'Plage de Hikkaduwa',
-            description: 'Detendez vous sur des plages dorees et baignez vous dans l’ocean Indien.',
+            description: 'Détendez vous sur des plages dorées et baignez vous dans l’océan Indien.',
           },
           {
-            type: 'Hebergement',
-            title: 'Somerset Mirissa Hotel',
-            description: 'Hebergement au Somerset Mirissa Hotel (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Petit dejeuner', 'Salle de bain privee', 'Diner'],
+            type: 'Hébergement',
+            title: 'Somerset Mirissa Hôtel',
+            description: 'Hébergement au Somerset Mirissa Hôtel (ou similaire), en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Petit déjeuner', 'Salle de bain privée', 'Diner'],
           },
         ],
       },
       {
-        title: 'Activites nautiques vers Kalutara',
+        title: 'Plage de Hikkaduwa',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Détente à la plage',
+            title: 'Plage de Hikkaduwa',
+            description: 'Détendez vous sur des plages dorées et baignez vous dans l’océan Indien.',
+          },
+          {
+            type: 'Hébergement',
+            title: 'Somerset Mirissa Hôtel',
+            description: 'Hébergement au Somerset Mirissa Hôtel (ou similaire), en demi pension.',
+            extra: ['Hôtel 4 étoiles (Premium)', 'Petit déjeuner', 'Salle de bain privée', 'Diner'],
+          },
+        ],
+      },
+      {
+        title: 'Activités nautiques vers Kalutara',
+        activities: [
+          {
+            type: 'Visite guidée',
             title: 'Memorial du tsunami de Peraliya',
             description:
-              'Le memorial du tsunami de Peraliya honore les victimes du tsunami de 2004, avec une imposante statue de Bouddha symbolisant la paix et le souvenir, pres du site de la pire catastrophe tsunamique du Sri Lanka.',
+              'Le memorial du tsunami de Peraliya honore les victimes du tsunami de 2004, avec une imposante statue de Bouddha symbolisant la paix et le souvenir, près du site de la pire catastrophe tsunamique du Sri Lanka.',
           },
           {
             type: 'Conservation de la faune',
             title: 'Visite de l’ecloserie de tortues de Koggala',
             description:
-              'Visitez l’ecloserie et le centre de conservation des tortues de Koggala, ou des tortues marines menacees sont protegees et rehabilitees. Decouvrez les efforts de conservation marine du Sri Lanka et observez les bebes tortues dans les bassins d’ecloserie.',
+              'Visitez l’ecloserie et le centre de conservation des tortues de Koggala, ou des tortues marines menacées sont protégées et rehabilitees. Découvrez les efforts de conservation marine du Sri Lanka et observez les bébés tortues dans les bassins d’ecloserie.',
           },
           {
             type: 'Safari en bateau',
-            title: 'Safari en bateau sur la riviere Madu',
+            title: 'Safari en bateau sur la rivière Madu',
             description:
-              'Decouvrez un safari en bateau pittoresque a travers les mangroves et petites iles de la riviere Madu. Visitez des plantations traditionnelles de cannelle et explorez l’un des plus beaux ecosystemes humides du Sri Lanka.',
+              'Découvrez un safari en bateau pittoresque à travers les mangroves et petites îles de la rivière Madu. Visitez des plantations traditionnelles de cannelle et explorez l’un des plus beaux écosystèmes humides du Sri Lanka.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Kamili Beach Resort',
             description: 'Nuit au Kamili Beach Resort (ou similaire), en demi pension.',
-            extra: ['Hotel 4 etoiles (Premium)', 'Salle de bain privee', 'Petit dejeuner', 'Diner inclus'],
+            extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée', 'Petit déjeuner', 'Diner inclus'],
           },
         ],
       },
       {
-        title: 'Depart depuis Colombo',
+        title: 'Départ depuis Colombo',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Memorial du tsunami de Peraliya',
             description:
-              'Le memorial du tsunami de Peraliya honore les victimes du tsunami de 2004, avec une imposante statue de Bouddha symbolisant la paix et le souvenir, pres du site de la pire catastrophe tsunamique du Sri Lanka.',
+              'Le memorial du tsunami de Peraliya honore les victimes du tsunami de 2004, avec une imposante statue de Bouddha symbolisant la paix et le souvenir, près du site de la pire catastrophe tsunamique du Sri Lanka.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Independence Memorial Hall',
             description:
-              'Le Independence Square de Colombo est un site historique commemorant l’independance du Sri Lanka, avec une architecture coloniale majestueuse, des jardins luxuriants et une atmosphere paisible.',
+              'Le Independence Square de Colombo est un site historique commémorant l’indépendance du Sri Lanka, avec une architecture coloniale majestueuse, des jardins luxuriants et une atmosphère paisible.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Temple Gangaramaya',
             description:
-              'Le temple Gangaramaya de Colombo est un magnifique temple bouddhiste melant architectures sri lankaise, thailandaise et chinoise, avec statues, reliques et un cadre paisible au bord du lac.',
+              'Le temple Gangaramaya de Colombo est un magnifique temple bouddhiste mêlant architectures sri lankaise, thaïlandaise et chinoise, avec statues, reliques et un cadre paisible au bord du lac.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Galle Face Green',
             description:
-              'Galle Face Green a Colombo est une promenade pittoresque en bord de mer, ideale pour des balades relaxantes, des couchers de soleil superbes et la street food, dans une ambiance animee au bord de l’ocean Indien.',
+              'Galle Face Green à Colombo est une promenade pittoresque en bord de mer, idéale pour des balades relaxantes, des couchers de soleil superbes et la street food, dans une ambiance animée au bord de l’océan Indien.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Marche de Pettah',
             description:
-              'Le Colombo Fort Market est un lieu anime proposant un melange de produits locaux, vetements, epices et street food, offrant une experience de shopping vivante au coeur de la ville.',
+              'Le Colombo Fort Market est un lieu anime proposant un mélange de produits locaux, vêtements, épices et street food, offrant une expérience de shopping vivante au coeur de la ville.',
           },
           {
-            type: 'Visite guidee',
-            title: 'Mosquee Rouge (mosquee Jami Ul Alfar)',
+            type: 'Visite guidée',
+            title: 'Mosquée Rouge (mosquée Jami Ul Alfar)',
             description:
-              'La mosquee Jami Ul Alfar, ou Mosquee Rouge de Colombo, est un site emblematique a l’architecture rouge et blanche saisissante, offrant un apercu du riche patrimoine islamique du Sri Lanka.',
+              'La mosquée Jami Ul Alfar, ou Mosquée Rouge de Colombo, est un site emblématique à l’architecture rouge et blanche saisissante, offrant un aperçu du riche patrimoine islamique du Sri Lanka.',
           },
         ],
       },
@@ -926,16 +926,16 @@ export const TOUR10: TourContent = {
       'Siti sacri di Anuradhapura, Lion Rock di Sigiriya e Tempio della Reliquia del Dente a Kandy',
       'Nine Arch Bridge a Ella, fabbriche di te, cascate di Ramboda e panorami dell’altopiano',
       'Soggiorni prolungati in spiaggia a Hikkaduwa e Mirissa con visite ai centri di conservazione delle tartarughe',
-      'Tour della citta di Colombo Independence Square, Gangaramaya, Galle Face e mercati di Pettah',
+      'Tour della città di Colombo Independence Square, Gangaramaya, Galle Face e mercati di Pettah',
     ],
     whoIsFor:
-      'Ideale per i viaggiatori con una settimana intera di vacanza piu giorni cuscinetto che preferiscono la profondita alla velocita famiglie con adolescenti, fotografi e visitatori abituali che aggiungono il patrimonio del nord centrale al classico percorso meridionale.',
+      'Ideale per i viaggiatori con una settimana intera di vacanza più giorni cuscinetto che preferiscono la profondità alla velocità famiglie con adolescenti, fotografi e visitatori abituali che aggiungono il patrimonio del nord centrale al classico percorso meridionale.',
     bestTimeNote:
-      'Dicembre aprile e adatto alle spiagge della costa occidentale e meridionale e all’accesso a Wilpattu. Maggio settembre funziona bene se date priorita al Triangolo Culturale e non vi dispiacciono occasionali piogge pomeridiane sulle colline.',
+      'Dicembre aprile è adatto alle spiagge della costa occidentale e meridionale e all’accesso a Wilpattu. Maggio settembre funziona bene se date priorità al Triangolo Culturale e non vi dispiacciono occasionali piogge pomeridiane sulle colline.',
     faq: [
       {
         q: 'In cosa differisce il tour di 10 giorni dai vostri itinerari di 7 o 8 giorni?',
-        a: 'Guadagnate Wilpattu e Anuradhapura all’inizio, due notti extra in spiaggia intorno a Hikkaduwa/Mirissa e una giornata completa di visite a Colombo alla fine con meno viaggi di piu ore concentrati in un solo giorno.',
+        a: 'Guadagnate Wilpattu e Anuradhapura all’inizio, due notti extra in spiaggia intorno a Hikkaduwa/Mirissa e una giornata completa di visite a Colombo alla fine con meno viaggi di più ore concentrati in un solo giorno.',
       },
       {
         q: 'Tutte le nove notti in hotel sono incluse nel prezzo?',
@@ -954,7 +954,7 @@ export const TOUR10: TourContent = {
             type: 'Safari',
             title: 'Safari al Parco Nazionale di Wilpattu',
             description:
-              'Esplora il parco nazionale piu grande dello Sri Lanka in un safari in 4x4 di 5 ore. Cerca leopardi, orsi labiati, elefanti, cervi, coccodrilli e una ricca avifauna.',
+              'Esplora il parco nazionale più grande dello Sri Lanka in un safari in 4x4 di 5 ore. Cerca leopardi, orsi labiati, elefanti, cervi, coccodrilli e una ricca avifauna.',
           },
           {
             type: 'Sistemazione',
@@ -975,7 +975,7 @@ export const TOUR10: TourContent = {
           {
             type: 'Visita storica',
             title: 'Ruwanweli Maha Seya',
-            description: 'Esplora uno dei monumenti buddisti piu sacri dello Sri Lanka.',
+            description: 'Esplora uno dei monumenti buddisti più sacri dello Sri Lanka.',
           },
           {
             type: 'Escursione panoramica',
@@ -1032,7 +1032,7 @@ export const TOUR10: TourContent = {
           {
             type: 'Sito UNESCO',
             title: 'Tempio del Sacro Dente',
-            description: 'Visita il tempio buddista piu sacro dello Sri Lanka, a Kandy.',
+            description: 'Visita il tempio buddista più sacro dello Sri Lanka, a Kandy.',
           },
           {
             type: 'Spettacolo culturale',
@@ -1058,7 +1058,7 @@ export const TOUR10: TourContent = {
           {
             type: 'Natura',
             title: 'Cascata di Ramboda',
-            description: 'Visita una delle cascate piu alte dello Sri Lanka.',
+            description: 'Visita una delle cascate più alte dello Sri Lanka.',
           },
           {
             type: 'Sistemazione',
@@ -1122,7 +1122,7 @@ export const TOUR10: TourContent = {
         ],
       },
       {
-        title: 'Attivita acquatiche verso Kalutara',
+        title: 'Attività acquatiche verso Kalutara',
         activities: [
           {
             type: 'Tour guidato',
@@ -1140,7 +1140,7 @@ export const TOUR10: TourContent = {
             type: 'Safari in barca',
             title: 'Safari in barca sul fiume Madu',
             description:
-              'Vivi un pittoresco safari in barca tra le mangrovie e le piccole isole del fiume Madu. Visita le tradizionali piantagioni di cannella ed esplora uno dei piu bei ecosistemi umidi dello Sri Lanka.',
+              'Vivi un pittoresco safari in barca tra le mangrovie e le piccole isole del fiume Madu. Visita le tradizionali piantagioni di cannella ed esplora uno dei più bei ecosistemi umidi dello Sri Lanka.',
           },
           {
             type: 'Sistemazione',
@@ -1181,7 +1181,7 @@ export const TOUR10: TourContent = {
             type: 'Tour guidato',
             title: 'Mercato di Pettah',
             description:
-              'Il Colombo Fort Market e un vivace mercato che offre un mix di prodotti locali, abbigliamento, spezie e street food, per un’esperienza di shopping vibrante nel cuore della citta.',
+              'Il Colombo Fort Market e un vivace mercato che offre un mix di prodotti locali, abbigliamento, spezie e street food, per un’esperienza di shopping vibrante nel cuore della città.',
           },
           {
             type: 'Tour guidato',
@@ -1194,40 +1194,40 @@ export const TOUR10: TourContent = {
     ],
   },
   es: {
-    title: 'Tour Privado de 10 Dias por Sri Lanka | Safari, Cultura, Montanas & Playa',
+    title: 'Tour Privado de 10 Días por Sri Lanka | Safari, Cultura, Montañas & Playa',
     description:
-      'Un inolvidable tour privado de 10 dias por Sri Lanka que incluye el safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, aventuras en Ella y una relajante estancia en la costa sur.',
-    duration: '10 dias',
+      'Un inolvidable tour privado de 10 días por Sri Lanka que incluye el safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, aventuras en Ella y una relajante estancia en la costa sur.',
+    duration: '10 días',
     persons: '1-20 personas',
     tourType: 'Circuito',
     overview:
-      'Descubre la fauna, los antiguos reinos, las montanas escenicas y las playas doradas de Sri Lanka en este circuito de 10 dias perfectamente equilibrado. El viaje combina safari, sitios declarados Patrimonio de la Humanidad, paisajes de montana, plantaciones de te, cascadas y experiencias costeras relajantes, con alojamiento en media pension y transporte privado.',
+      'Descubre la fauna, los antiguos reinos, las montañas escénicas y las playas doradas de Sri Lanka en este circuito de 10 días perfectamente equilibrado. El viaje combina safari, sitios declarados Patrimonio de la Humanidad, paisajes de montaña, plantaciones de te, cascadas y experiencias costeras relajantes, con alojamiento en media pensión y transporte privado.',
     includes: PACKAGE_INCLUDES.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
-      'Diez dias le permiten disfrutar de Sri Lanka a un ritmo humano: desde el territorio de los leopardos en Wilpattu y el sagrado arbol de la Bodhi en Anuradhapura, pasando por Sigiriya, Kandy, el puente Nine Arches en Ella y largos dias de playa en la costa sur, hasta un final en Colombo. Este circuito privado combina dos safaris de fauna, bienestar ayurvedico, cascadas en el pais del te y un tiempo relajado en la playa de Hikkaduwa, con los manglares del rio Madu, viveros de tortugas e hitos de la capital como el Templo de Gangaramaya y Galle Face Green. Sundown Tours incluye nueve noches de alojamiento en media pension en hoteles de 4 estrellas, traslados al aeropuerto y un chofer de habla inglesa en un vehiculo privado con aire acondicionado. Las entradas y los almuerzos se mantienen flexibles para que usted controle las paradas opcionales. Los dias adicionales respecto a un itinerario de una semana significan menos conduccion por cada punto destacado, espacio para visitas espontaneas a jardines de especias y suficientes mananas de playa para relajarse de verdad, no solo fotografiar el oceano y seguir adelante.',
+      'Diez días le permiten disfrutar de Sri Lanka a un ritmo humano: desde el territorio de los leopardos en Wilpattu y el sagrado árbol de la Bodhi en Anuradhapura, pasando por Sigiriya, Kandy, el puente Nine Arches en Ella y largos días de playa en la costa sur, hasta un final en Colombo. Este circuito privado combina dos safaris de fauna, bienestar ayurvedico, cascadas en el país del te y un tiempo relajado en la playa de Hikkaduwa, con los manglares del rio Madu, viveros de tortugas e hitos de la capital como el Templo de Gangaramaya y Galle Face Green. Sundown Tours incluye nueve noches de alojamiento en media pensión en hoteles de 4 estrellas, traslados al aeropuerto y un chofer de habla inglesa en un vehículo privado con aire acondicionado. Las entradas y los almuerzos se mantienen flexibles para que usted controle las paradas opcionales. Los días adicionales respecto a un itinerario de una semana significan menos conducción por cada punto destacado, espacio para visitas espontáneas a jardines de especias y suficientes mañanas de playa para relajarse de verdad, no solo fotografiar el océano y seguir adelante.',
     highlights: [
-      'Safaris en jeep en Wilpattu y Minneriya, ademas de fauna al estilo Yala en el sur',
+      'Safaris en jeep en Wilpattu y Minneriya, además de fauna al estilo Yala en el sur',
       'Lugares sagrados de Anuradhapura, Lion Rock de Sigiriya y templo de la Reliquia del Diente en Kandy',
-      'Nine Arch Bridge en Ella, fabricas de te, cataratas de Ramboda y paisajes de las tierras altas',
-      'Estancias prolongadas en las playas de Hikkaduwa y Mirissa con visitas a centros de conservacion de tortugas',
+      'Nine Arch Bridge en Ella, fábricas de te, cataratas de Ramboda y paisajes de las tierras altas',
+      'Estancias prolongadas en las playas de Hikkaduwa y Mirissa con visitas a centros de conservación de tortugas',
       'Recorrido por la ciudad de Colombo: Independence Square, Gangaramaya, Galle Face y mercados de Pettah',
     ],
     whoIsFor:
-      'Ideal para viajeros con una semana completa de vacaciones mas dias de margen que prefieren profundidad a velocidad: familias con adolescentes, fotografos y visitantes recurrentes que anaden el patrimonio del centro norte a la ruta clasica del sur.',
+      'Ideal para viajeros con una semana completa de vacaciones más días de margen que prefieren profundidad a velocidad: familias con adolescentes, fotógrafos y visitantes recurrentes que añaden el patrimonio del centro norte a la ruta clásica del sur.',
     bestTimeNote:
-      'Diciembre abril es adecuado para las playas de las costas oeste y sur y el acceso a Wilpattu. Mayo septiembre funciona bien si prioriza el Triangulo Cultural y no le importan algunas lluvias vespertinas ocasionales en las colinas.',
+      'Diciembre abril es adecuado para las playas de las costas oeste y sur y el acceso a Wilpattu. Mayo septiembre funciona bien si prioriza el Triángulo Cultural y no le importan algunas lluvias vespertinas ocasionales en las colinas.',
     faq: [
       {
-        q: 'En que se diferencia el circuito de 10 dias de sus itinerarios de 7 u 8 dias?',
-        a: 'Se anaden Wilpattu y Anuradhapura al inicio, dos noches de playa adicionales en Hikkaduwa/Mirissa y un dia completo de turismo en Colombo al final, con menos trayectos de varias horas concentrados en un solo dia.',
+        q: 'En que se diferencia el circuito de 10 días de sus itinerarios de 7 u 8 días?',
+        a: 'Se añaden Wilpattu y Anuradhapura al inicio, dos noches de playa adicionales en Hikkaduwa/Mirissa y un día completo de turismo en Colombo al final, con menos trayectos de varias horas concentrados en un solo día.',
       },
       {
-        q: 'Estan incluidas las nueve noches de hotel en el precio?',
-        a: 'Si: nueve noches en hoteles de 4 estrellas en media pension, el vehiculo privado, el conductor y los traslados al aeropuerto estan incluidos. Las entradas a los parques, los jeeps de safari, los almuerzos y los tratamientos ayurvedicos opcionales se pagan in situ.',
+        q: 'Están incluidas las nueve noches de hotel en el precio?',
+        a: 'Si: nueve noches en hoteles de 4 estrellas en media pensión, el vehículo privado, el conductor y los traslados al aeropuerto están incluidos. Las entradas a los parques, los jeeps de safari, los almuerzos y los tratamientos ayurvedicos opcionales se pagan in situ.',
       },
       {
-        q: 'Podemos terminar en el aeropuerto en lugar de hacer turismo en Colombo el dia 10?',
+        q: 'Podemos terminar en el aeropuerto en lugar de hacer turismo en Colombo el día 10?',
         a: 'Si. Si tiene un vuelo por la tarde, reducimos el recorrido por Colombo a sus paradas imprescindibles o le trasladamos directamente al aeropuerto internacional de Bandaranaike; indiquenos la hora de su vuelo al reservar.',
       },
     ],
@@ -1239,13 +1239,13 @@ export const TOUR10: TourContent = {
             type: 'Safari',
             title: 'Safari en el Parque Nacional de Wilpattu',
             description:
-              'Explora el parque nacional mas grande de Sri Lanka en un safari en 4x4 de 5 horas. Busca leopardos, osos bezudos, elefantes, ciervos, cocodrilos y una rica avifauna.',
+              'Explora el parque nacional más grande de Sri Lanka en un safari en 4x4 de 5 horas. Busca leopardos, osos bezudos, elefantes, ciervos, cocodrilos y una rica avifauna.',
           },
           {
             type: 'Alojamiento',
             title: 'Thimbiri Wewa Resort  Wilpattu',
-            description: 'Noche en el Thimbiri Wewa Resort Wilpattu (o similar), en media pension.',
-            extra: ['Cena incluida', 'Hotel de categoria'],
+            description: 'Noche en el Thimbiri Wewa Resort Wilpattu (o similar), en media pensión.',
+            extra: ['Cena incluida', 'Hotel de categoría'],
           },
         ],
       },
@@ -1255,15 +1255,15 @@ export const TOUR10: TourContent = {
           {
             type: 'Visita religiosa',
             title: 'Templo de Sri Maha Bodhi',
-            description: 'Visita el sagrado arbol Sri Maha Bodhi en Anuradhapura.',
+            description: 'Visita el sagrado árbol Sri Maha Bodhi en Anuradhapura.',
           },
           {
-            type: 'Visita historica',
+            type: 'Visita histórica',
             title: 'Ruwanweli Maha Seya',
-            description: 'Explora uno de los monumentos budistas mas sagrados de Sri Lanka.',
+            description: 'Explora uno de los monumentos budistas más sagrados de Sri Lanka.',
           },
           {
-            type: 'Caminata panoramica',
+            type: 'Caminata panorámica',
             title: 'Atardecer en la Roca de Pidurangala',
             description: 'Sube a la Roca de Pidurangala para disfrutar de un atardecer espectacular.',
           },
@@ -1276,7 +1276,7 @@ export const TOUR10: TourContent = {
         ],
       },
       {
-        title: 'Triangulo Cultural de Sigiriya',
+        title: 'Triángulo Cultural de Sigiriya',
         activities: [
           {
             type: 'Sitio Patrimonio de la Humanidad',
@@ -1286,7 +1286,7 @@ export const TOUR10: TourContent = {
           {
             type: 'Experiencia rural',
             title: 'Recorrido por el pueblo de Hiriwadunna',
-            description: 'Descubre la autentica vida rural de Sri Lanka.',
+            description: 'Descubre la auténtica vida rural de Sri Lanka.',
           },
           {
             type: 'Safari',
@@ -1311,24 +1311,24 @@ export const TOUR10: TourContent = {
         activities: [
           {
             type: 'Visita cultural',
-            title: 'Jardin de especias de Matale',
+            title: 'Jardín de especias de Matale',
             description: 'Descubre las famosas especias y hierbas de Sri Lanka.',
           },
           {
             type: 'Sitio Patrimonio de la Humanidad',
             title: 'Templo del Diente Sagrado',
-            description: 'Visita el templo budista mas sagrado de Sri Lanka, en Kandy.',
+            description: 'Visita el templo budista más sagrado de Sri Lanka, en Kandy.',
           },
           {
-            type: 'Espectaculo cultural',
-            title: 'Espectaculo de danza cultural de Kandy',
+            type: 'Espectáculo cultural',
+            title: 'Espectáculo de danza cultural de Kandy',
             description: 'Disfruta de las tradicionales danzas candianas.',
           },
           {
             type: 'Alojamiento',
             title: 'Hotel Topaz  Kandy',
-            description: 'Noche en el Hotel Topaz (o similar) en Kandy, en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Bano privado', 'Desayuno', 'Cena incluida'],
+            description: 'Noche en el Hotel Topaz (o similar) en Kandy, en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Baño privado', 'Desayuno', 'Cena incluida'],
           },
         ],
       },
@@ -1338,18 +1338,18 @@ export const TOUR10: TourContent = {
           {
             type: 'Experiencia del te',
             title: 'Fabrica de te Blue Field',
-            description: 'Descubre como se produce el famoso te de Ceilan.',
+            description: 'Descubre como se produce el famoso te de Ceilán.',
           },
           {
             type: 'Naturaleza',
             title: 'Cascada de Ramboda',
-            description: 'Visita una de las cascadas mas altas de Sri Lanka.',
+            description: 'Visita una de las cascadas más altas de Sri Lanka.',
           },
           {
             type: 'Alojamiento',
             title: 'Oak Ray Ella Gap Hotel',
-            description: 'Noche en el Oak Ray Ella Gap Hotel (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Bano privado', 'Desayuno', 'Cena incluida'],
+            description: 'Noche en el Oak Ray Ella Gap Hotel (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Baño privado', 'Desayuno', 'Cena incluida'],
           },
         ],
       },
@@ -1357,20 +1357,20 @@ export const TOUR10: TourContent = {
         title: 'Ella  Hikkaduwa',
         activities: [
           {
-            type: 'Lugar emblematico',
+            type: 'Lugar emblemático',
             title: 'Nine Arch Bridge',
-            description: 'Visita el famoso puente ferroviario de la epoca colonial.',
+            description: 'Visita el famoso puente ferroviario de la época colonial.',
           },
           {
             type: 'Vida salvaje',
             title: 'Elephant Transit Home',
-            description: 'Observa a las crias de elefante rescatadas.',
+            description: 'Observa a las crías de elefante rescatadas.',
           },
           {
             type: 'Alojamiento',
             title: 'Somerset Mirissa Hotel',
-            description: 'Alojamiento en el Somerset Mirissa Hotel (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno', 'Bano privado', 'Cena'],
+            description: 'Alojamiento en el Somerset Mirissa Hotel (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno', 'Baño privado', 'Cena'],
           },
         ],
       },
@@ -1380,13 +1380,13 @@ export const TOUR10: TourContent = {
           {
             type: 'Relax en la playa',
             title: 'Playa de Hikkaduwa',
-            description: 'Relajate en playas doradas y nada en el Oceano Indico.',
+            description: 'Relajate en playas doradas y nada en el Océano Indicó.',
           },
           {
             type: 'Alojamiento',
             title: 'Somerset Mirissa Hotel',
-            description: 'Alojamiento en el Somerset Mirissa Hotel (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno', 'Bano privado', 'Cena'],
+            description: 'Alojamiento en el Somerset Mirissa Hotel (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno', 'Baño privado', 'Cena'],
           },
         ],
       },
@@ -1396,42 +1396,42 @@ export const TOUR10: TourContent = {
           {
             type: 'Relax en la playa',
             title: 'Playa de Hikkaduwa',
-            description: 'Relajate en playas doradas y nada en el Oceano Indico.',
+            description: 'Relajate en playas doradas y nada en el Océano Indicó.',
           },
           {
             type: 'Alojamiento',
             title: 'Somerset Mirissa Hotel',
-            description: 'Alojamiento en el Somerset Mirissa Hotel (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno', 'Bano privado', 'Cena'],
+            description: 'Alojamiento en el Somerset Mirissa Hotel (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Desayuno', 'Baño privado', 'Cena'],
           },
         ],
       },
       {
-        title: 'Actividades acuaticas hacia Kalutara',
+        title: 'Actividades acuáticas hacia Kalutara',
         activities: [
           {
             type: 'Visita guiada',
             title: 'Memorial del Tsunami de Peraliya',
             description:
-              'El Memorial del Tsunami de Peraliya honra a las victimas del tsunami de 2004, con una imponente estatua de Buda como simbolo de paz y recuerdo cerca del lugar del peor desastre de tsunami de Sri Lanka.',
+              'El Memorial del Tsunami de Peraliya honra a las víctimas del tsunami de 2004, con una imponente estatua de Buda como símbolo de paz y recuerdo cerca del lugar del peor desastre de tsunami de Sri Lanka.',
           },
           {
-            type: 'Conservacion de fauna',
+            type: 'Conservación de fauna',
             title: 'Visita al criadero de tortugas de Koggala',
             description:
-              'Visita el criadero y centro de conservacion de tortugas de Koggala, donde se protegen y rehabilitan tortugas marinas en peligro. Descubre los esfuerzos de conservacion marina de Sri Lanka y observa a las crias en los tanques de cria.',
+              'Visita el criadero y centro de conservación de tortugas de Koggala, donde se protegen y rehabilitan tortugas marinas en peligro. Descubre los esfuerzos de conservación marina de Sri Lanka y observa a las crías en los tanques de cría.',
           },
           {
             type: 'Safari en barco',
             title: 'Safari en barco por el rio Madu',
             description:
-              'Disfruta de un pintoresco safari en barco por los manglares y pequenas islas del rio Madu. Visita plantaciones tradicionales de canela y explora uno de los ecosistemas de humedales mas bellos de Sri Lanka.',
+              'Disfruta de un pintoresco safari en barco por los manglares y pequeñas islas del rio Madu. Visita plantaciones tradicionales de canela y explora uno de los ecosistemas de humedales más bellos de Sri Lanka.',
           },
           {
             type: 'Alojamiento',
             title: 'Kamili Beach Resort',
-            description: 'Noche en el Kamili Beach Resort (o similar), en media pension.',
-            extra: ['Hotel 4 estrellas (Premium)', 'Bano privado', 'Desayuno', 'Cena incluida'],
+            description: 'Noche en el Kamili Beach Resort (o similar), en media pensión.',
+            extra: ['Hotel 4 estrellas (Premium)', 'Baño privado', 'Desayuno', 'Cena incluida'],
           },
         ],
       },
@@ -1442,13 +1442,13 @@ export const TOUR10: TourContent = {
             type: 'Visita guiada',
             title: 'Memorial del Tsunami de Peraliya',
             description:
-              'El Memorial del Tsunami de Peraliya honra a las victimas del tsunami de 2004, con una imponente estatua de Buda como simbolo de paz y recuerdo cerca del lugar del peor desastre de tsunami de Sri Lanka.',
+              'El Memorial del Tsunami de Peraliya honra a las víctimas del tsunami de 2004, con una imponente estatua de Buda como símbolo de paz y recuerdo cerca del lugar del peor desastre de tsunami de Sri Lanka.',
           },
           {
             type: 'Visita guiada',
             title: 'Independence Memorial Hall',
             description:
-              'La Plaza de la Independencia en Colombo es un hito historico construido para conmemorar la independencia de Sri Lanka, con una grandiosa arquitectura colonial, jardines exuberantes y un ambiente sereno.',
+              'La Plaza de la Independencia en Colombo es un hito histórico construido para conmemorar la independencia de Sri Lanka, con una grandiosa arquitectura colonial, jardines exuberantes y un ambiente sereno.',
           },
           {
             type: 'Visita guiada',
@@ -1460,60 +1460,60 @@ export const TOUR10: TourContent = {
             type: 'Visita guiada',
             title: 'Galle Face Green',
             description:
-              'Galle Face Green en Colombo es un pintoresco paseo frente al mar, ideal para caminatas relajantes, atardeceres impresionantes y comida callejera, con un ambiente animado junto al Oceano Indico.',
+              'Galle Face Green en Colombo es un pintoresco paseo frente al mar, ideal para caminatas relajantes, atardeceres impresionantes y comida callejera, con un ambiente animado junto al Océano Indicó.',
           },
           {
             type: 'Visita guiada',
             title: 'Mercado de Pettah',
             description:
-              'El Colombo Fort Market es un animado centro que ofrece una mezcla de productos locales, ropa, especias y comida callejera, brindando una vibrante experiencia de compras en el corazon de la ciudad.',
+              'El Colombo Fort Market es un animado centro que ofrece una mezcla de productos locales, ropa, especias y comida callejera, brindando una vibrante experiencia de compras en el corazón de la ciudad.',
           },
           {
             type: 'Visita guiada',
             title: 'Mezquita Roja (Mezquita Jami Ul Alfar)',
             description:
-              'La Mezquita Jami Ul Alfar, o Mezquita Roja de Colombo, es un hito iconico con una llamativa arquitectura roja y blanca, que ofrece una vision del rico patrimonio islamico de Sri Lanka.',
+              'La Mezquita Jami Ul Alfar, o Mezquita Roja de Colombo, es un hito icónico con una llamativa arquitectura roja y blanca, que ofrece una visión del rico patrimonio islámico de Sri Lanka.',
           },
         ],
       },
     ],
   },
   pl: {
-    title: '10 dniowa Prywatna Wycieczka po Sri Lance | Safari, Kultura, Wyzyny i Plaza',
+    title: '10 dniowa Prywatna Wycieczka po Sri Lance | Safari, Kultura, Wyżyny i Plaża',
     description:
-      'Niezapomniana 10 dniowa prywatna wycieczka po Sri Lance obejmujaca safari w Wilpattu, Anuradhapure, Sigiriya, Kandy, przygody w Elli oraz relaksujacy pobyt na poludniowym wybrzezu.',
+      'Niezapomniana 10 dniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapure, Sigiriya, Kandy, przygody w Elli oraz relaksujacy pobyt na południowym wybrzeżu.',
     duration: '10 dni',
-    persons: '1-20 osob',
+    persons: '1-20 osób',
     tourType: 'Wycieczka objazdowa',
     overview:
-      'Odkryj dzika przyrode, starozytne krolestwa, malownicze gory i zlote plaze Sri Lanki podczas tej doskonale zbalansowanej 10 dniowej podrozy. Wycieczka laczy przygode safari, obiekty UNESCO, krajobrazy wyzynne, plantacje herbaty, wodospady i relaksujace doswiadczenia nadmorskie, z zakwaterowaniem w opcji HB i prywatnym transportem.',
+      'Odkryj dzika przyrodę, starożytne królestwa, malownicze góry i złote plażę Sri Lanki podczas tej doskonale zbalansowanej 10 dniowej podróży. Wycieczka łączy przygodę safari, obiekty UNESCO, krajobrazy wyzynne, plantacje herbaty, wodospady i relaksujące doświadczenia nadmorskie, z zakwaterowaniem w opcji HB i prywatnym transportem.',
     includes: PACKAGE_INCLUDES.pl,
     excludes: PACKAGE_EXCLUDES.pl,
     seoIntro:
-      'Dziesiec dni pozwala poznac Sri Lanke w ludzkim tempie  od terytorium lampartow w Wilpattu i swietego drzewa Bodhi w Anuradhapurze, przez Sigiriya, Kandy, most Nine Arches w Elli i dlugie dni na plazy na poludniowym wybrzezu, az po final w Colombo. Ta prywatna wycieczka laczy dwa safari z dzika przyroda, ajurwedyjski wellness, wodospady w krainie herbaty i spokojny czas na plazy w Hikkaduwie z namorzynami rzeki Madu, wylegarniami zolwi i symbolami stolicy, takimi jak swiatynia Gangaramaya i Galle Face Green. Sundown Tours obejmuje dziewiec nocy zakwaterowania w formule half  board w hotelach 4 gwiazdkowych, transfery na lotnisko oraz anglojezycznego kierowce w prywatnym klimatyzowanym pojezdzie. Oplaty za wstep i lunch pozostaja elastyczne, dzieki czemu sami kontroluja Panstwo opcjonalne przystanki. Dodatkowe dni w porownaniu do tygodniowego planu oznaczaja mniej jazdy na kazda atrakcje, miejsce na spontaniczne wizyty w ogrodach przypraw i wystarczajaco wiele plazowych porankow, by naprawde odpoczac  a nie tylko sfotografowac ocean i jechac dalej.',
+      'Dziesięć dni pozwala poznać Sri Lanke w ludzkim tempie  od terytorium lampartow w Wilpattu i świętego drzewa Bodhi w Anuradhapurze, przez Sigiriya, Kandy, most Nine Arches w Elli i długie dni na plaży na południowym wybrzeżu, aż po final w Colombo. Ta prywatna wycieczka łączy dwa safari z dzika przyroda, ajurwedyjski wellness, wodospady w krainie herbaty i spokojny czas na plaży w Hikkaduwie z namorzynami rzeki Madu, wylegarniami żółwi i symbolami stolicy, takimi jak świątynia Gangaramaya i Galle Face Green. Sundown Tours obejmuje dziewięć nocy zakwaterowania w formule half  board w hotelach 4 gwiazdkowych, transfery na lotnisko oraz anglojęzycznego kierowcę w prywatnym klimatyzowanym pojeździe. Opłaty za wstęp i lunch pozostają elastyczne, dzięki czemu sami kontrolują Państwo opcjonalne przystanki. Dodatkowe dni w porównaniu do tygodniowego planu oznaczają mniej jazdy na każda atrakcje, miejsce na spontaniczne wizyty w ogrodach przypraw i wystarczająco wiele plażowych porankow, by naprawdę odpocząć  a nie tylko sfotografować ocean i jechać dalej.',
     highlights: [
-      'Safari jeepem w Wilpattu i Minneriya oraz dzika przyroda w stylu Yala na poludniu',
-      'Swiete miejsca Anuradhapury, Lion Rock w Sigiriya i swiatynia Relikwii Zeba w Kandy',
-      'Most Nine Arch w Elli, fabryki herbaty, wodospady Ramboda i krajobrazy gorskiego kraju',
-      'Wydluzone pobyty na plazach Hikkaduwa i Mirissa z wizytami w osrodkach ochrony zolwi',
+      'Safari jeepem w Wilpattu i Minneriya oraz dzika przyroda w stylu Yala na południu',
+      'Święte miejsca Anuradhapury, Lion Rock w Sigiriya i świątynia Relikwii Zęba w Kandy',
+      'Most Nine Arch w Elli, fabryki herbaty, wodospady Ramboda i krajobrazy górskiego kraju',
+      'Wydłużone pobyty na plażach Hikkaduwa i Mirissa z wizytami w ośrodkach ochrony żółwi',
       'Wycieczka po Colombo  Independence Square, Gangaramaya, Galle Face i targi Pettah',
     ],
     whoIsFor:
-      'Najlepsza dla podroznych z pelnym tygodniem urlopu plus dniami buforowymi, ktorzy wola glebie niz tempo  rodzin z nastolatkami, fotografow i powracajacych gosci dodajacych dziedzictwo polnocno centralne do klasycznej trasy poludniowej.',
+      'Najlepsza dla podróżnych z pełnym tygodniem urlopu plus dniami buforowymi, którzy wola glebie niż tempo  rodzin z nastolatkami, fotografów i powracających gości dodajacych dziedzictwo północno centralne do klasycznej trasy południowej.',
     bestTimeNote:
-      'Grudzien–kwiecien sprawdza sie na plazach zachodniego i poludniowego wybrzeza oraz przy dostepie do Wilpattu. Maj to wrzesien dziala dobrze, jesli priorytetem jest Trojkat Kulturowy i nie przeszkadzaja Panstwu okazjonalne popoludniowe deszcze w gorach.',
+      'Grudzień–kwiecień sprawdza się na plażach zachodniego i południowego wybrzeża oraz przy dostępie do Wilpattu. od Maja do września działa dobrze, jeśli priorytetem jest Trójkąt Kulturowy i nie przeszkadzają Państwu okazjonalne popołudniowe deszcze w górach.',
     faq: [
       {
-        q: 'Czym rozni sie 10 dniowa wycieczka od Panstwa planow 7- lub 8 dniowych?',
-        a: 'Zyskujecie Wilpattu i Anuradhapure na poczatku, dwie dodatkowe noce na plazy w okolicach Hikkaduwy/Mirissy oraz caly dzien zwiedzania Colombo na koniec  z mniejsza liczba wielogodzinnych przejazdow skupionych w jednym dniu.',
+        q: 'Czym różni się 10 dniowa wycieczka od Państwa planów 7- lub 8 dniowych?',
+        a: 'Zyskujecie Wilpattu i Anuradhapure na początku, dwie dodatkowe noce na plaży w okolicach Hikkaduwy/Mirissy oraz cały dzień zwiedzania Colombo na koniec  z mniejsza liczba wielogodzinnych przejazdów skupionych w jednym dniu.',
       },
       {
-        q: 'Czy wszystkie dziewiec nocy w hotelu sa wliczone w cene?',
-        a: 'Tak  dziewiec nocy w hotelach 4 gwiazdkowych z wyzywieniem HB, prywatny pojazd, kierowca i transfery na lotnisko sa wliczone. Bilety do parkow, jeepy na safari, lunche i opcjonalne zabiegi ajurwedyjskie placi sie na miejscu.',
+        q: 'Czy wszystkie dziewięć nocy w hotelu są wliczone w cenę?',
+        a: 'Tak  dziewięć nocy w hotelach 4 gwiazdkowych z wyżywieniem HB, prywatny pojazd, kierowca i transfery na lotnisko są wliczone. Bilety do parków, jeepy na safari, lunche i opcjonalne zabiegi ajurwedyjskie płaci się na miejscu.',
       },
       {
-        q: 'Czy mozemy zakonczyc na lotnisku, a nie zwiedzac Colombo 10. dnia?',
-        a: 'Tak. Jesli Panstwa lot jest po poludniu, skracamy trase po Colombo do najwazniejszych punktow lub przewozimy Panstwa bezposrednio na lotnisko Bandaranaike  podajcie nam godzine lotu przy rezerwacji.',
+        q: 'Czy możemy zakończyć na lotnisku, a nie zwiedzać Colombo 10. dnia?',
+        a: 'Tak. Jeśli Państwa lot jest po południu, skracamy trasę po Colombo do najważniejszych punktów lub przewozimy Państwa bezpośrednio na lotnisko Bandaranaike  podajcie nam godzinę lotu przy rezerwacji.',
       },
     ],
     days: [
@@ -1524,13 +1524,13 @@ export const TOUR10: TourContent = {
             type: 'Safari',
             title: 'Safari w Parku Narodowym Wilpattu',
             description:
-              'Zwiedz najwiekszy park narodowy Sri Lanki podczas 5 godzinnego safari terenowym 4x4. Wypatruj lampartow, niedzwiedzi wargaczy, sloni, jeleni, krokodyli i bogatego ptactwa.',
+              'Zwiedz największy park narodowy Sri Lanki podczas 5 godzinnego safari terenowym 4x4. Wypatruj lampartow, niedźwiedzi wargaczy, słoni, jeleni, krokodyli i bogatego ptactwa.',
           },
           {
             type: 'Nocleg',
             title: 'Thimbiri Wewa Resort  Wilpattu',
             description: 'Nocleg w Thimbiri Wewa Resort Wilpattu (lub podobnym), w opcji HB.',
-            extra: ['Kolacja w cenie', 'Hotel wyzszej klasy'],
+            extra: ['Kolacja w cenie', 'Hotel wyższej klasy'],
           },
         ],
       },
@@ -1539,55 +1539,55 @@ export const TOUR10: TourContent = {
         activities: [
           {
             type: 'Wizyta religijna',
-            title: 'Swiatynia Sri Maha Bodhi',
-            description: 'Odwiedz swieta figowiec Sri Maha Bodhi w Anuradhapurze.',
+            title: 'Świątynia Sri Maha Bodhi',
+            description: 'Odwiedź święta figowiec Sri Maha Bodhi w Anuradhapurze.',
           },
           {
             type: 'Wizyta historyczna',
             title: 'Ruwanweli Maha Seya',
-            description: 'Zwiedz jeden z najswietszych buddyjskich pomnikow Sri Lanki.',
+            description: 'Zwiedz jeden z najswietszych buddyjskich pomników Sri Lanki.',
           },
           {
-            type: 'Malownicza wedrowka',
-            title: 'Zachod slonca na Skale Pidurangala',
-            description: 'Wejdz na Skale Pidurangala, by zobaczyc zapierajacy dech zachod slonca.',
+            type: 'Malownicza wędrówka',
+            title: 'Zachód słońca na Skale Pidurangala',
+            description: 'Wejdź na Skale Pidurangala, by zobaczyć zapierajacy dech zachód słońca.',
           },
           {
             type: 'Nocleg',
             title: 'Fresco Water Villa  Sigiriya',
             description: 'Nocleg w Fresco Water Villa (lub podobnym).',
-            extra: ['Sniadanie i kolacja w cenie', 'Hotel 4 gwiazdkowy'],
+            extra: ['Śniadanie i kolacja w cenie', 'Hotel 4 gwiazdkowy'],
           },
         ],
       },
       {
-        title: 'Trojkat Kulturowy Sigiriya',
+        title: 'Trójkąt Kulturowy Sigiriya',
         activities: [
           {
             type: 'Obiekt UNESCO',
             title: 'Skalna Forteca Sigiriya',
-            description: 'Wejdz na wpisana na liste UNESCO Skalna Fortece Sigiriya.',
+            description: 'Wejdź na wpisana na listę UNESCO Skalna Fortece Sigiriya.',
           },
           {
-            type: 'Doswiadczenie wiejskie',
+            type: 'Doświadczenie wiejskie',
             title: 'Wycieczka do wioski Hiriwadunna',
-            description: 'Poznaj autentyczne zycie wiejskie Sri Lanki.',
+            description: 'Poznaj autentyczne życie wiejskie Sri Lanki.',
           },
           {
             type: 'Safari',
             title: 'Safari w Minneriya',
-            description: 'Skorzystaj z safari terenowego 4x4, znanego ze zgromadzen sloni.',
+            description: 'Skorzystaj z safari terenowego 4x4, znanego ze zgromadzeń słoni.',
           },
           {
             type: 'Wellness',
-            title: 'Masaz ajurwedyjski',
-            description: 'Zrelaksuj sie przy tradycyjnym masazu ziolowymi olejkami.',
+            title: 'Masaż ajurwedyjski',
+            description: 'Zrelaksuj się przy tradycyjnym masażu ziolowymi olejkami.',
           },
           {
             type: 'Nocleg',
             title: 'Fresco Water Villa  Sigiriya',
             description: 'Nocleg w Fresco Water Villa (lub podobnym).',
-            extra: ['Sniadanie i kolacja w cenie', 'Hotel 4 gwiazdkowy'],
+            extra: ['Śniadanie i kolacja w cenie', 'Hotel 4 gwiazdkowy'],
           },
         ],
       },
@@ -1596,24 +1596,24 @@ export const TOUR10: TourContent = {
         activities: [
           {
             type: 'Wizyta kulturalna',
-            title: 'Ogrod przypraw w Matale',
-            description: 'Odkryj slynne przyprawy i ziola Sri Lanki.',
+            title: 'Ogród przypraw w Matale',
+            description: 'Odkryj słynne przyprawy i zioła Sri Lanki.',
           },
           {
             type: 'Obiekt UNESCO',
-            title: 'Swiatynia Zeba Buddy',
-            description: 'Odwiedz najswietsza buddyjska swiatynie Sri Lanki w Kandy.',
+            title: 'Świątynia Zęba Buddy',
+            description: 'Odwiedź najświętsza buddyjska świątynię Sri Lanki w Kandy.',
           },
           {
             type: 'Widowisko kulturalne',
             title: 'Widowisko taneczne w Kandy',
-            description: 'Ciesz sie tradycyjnymi kandyjskimi tancami.',
+            description: 'Ciesz się tradycyjnymi kandyjskimi tańcami.',
           },
           {
             type: 'Nocleg',
             title: 'Hotel Topaz  Kandy',
             description: 'Nocleg w Hotelu Topaz (lub podobnym) w Kandy, w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna lazienka', 'Sniadanie', 'Kolacja w cenie'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna łazienka', 'Śniadanie', 'Kolacja w cenie'],
           },
         ],
       },
@@ -1621,20 +1621,20 @@ export const TOUR10: TourContent = {
         title: 'Kandy  Nuwara Eliya  Ella',
         activities: [
           {
-            type: 'Doswiadczenie herbaciane',
+            type: 'Doświadczenie herbaciane',
             title: 'Fabryka herbaty Blue Field',
-            description: 'Poznaj proces produkcji slynnej herbaty cejlonskiej.',
+            description: 'Poznaj proces produkcji słynnej herbaty cejlonskiej.',
           },
           {
             type: 'Natura',
             title: 'Wodospad Ramboda',
-            description: 'Odwiedz jeden z najwyzszych wodospadow Sri Lanki.',
+            description: 'Odwiedź jeden z najwyższych wodospadów Sri Lanki.',
           },
           {
             type: 'Nocleg',
             title: 'Oak Ray Ella Gap Hotel',
             description: 'Nocleg w Oak Ray Ella Gap Hotel (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna lazienka', 'Sniadanie', 'Kolacja w cenie'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna łazienka', 'Śniadanie', 'Kolacja w cenie'],
           },
         ],
       },
@@ -1644,7 +1644,7 @@ export const TOUR10: TourContent = {
           {
             type: 'Atrakcja',
             title: 'Most Nine Arch',
-            description: 'Odwiedz slynny kolejowy most z czasow kolonialnych.',
+            description: 'Odwiedź słynny kolejowy most z czasów kolonialnych.',
           },
           {
             type: 'Dzika przyroda',
@@ -1655,39 +1655,39 @@ export const TOUR10: TourContent = {
             type: 'Nocleg',
             title: 'Somerset Mirissa Hotel',
             description: 'Nocleg w Somerset Mirissa Hotel (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Sniadanie', 'Prywatna lazienka', 'Kolacja'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Śniadanie', 'Prywatna łazienka', 'Kolacja'],
           },
         ],
       },
       {
-        title: 'Plaza Hikkaduwa',
+        title: 'Plaża Hikkaduwa',
         activities: [
           {
-            type: 'Relaks na plazy',
-            title: 'Plaza Hikkaduwa',
-            description: 'Odpocznij na zlotych plazach i poplywaj w Oceanie Indyjskim.',
+            type: 'Relaks na plaży',
+            title: 'Plaża Hikkaduwa',
+            description: 'Odpocznij na złotych plażach i poplywaj w Oceanie Indyjskim.',
           },
           {
             type: 'Nocleg',
             title: 'Somerset Mirissa Hotel',
             description: 'Nocleg w Somerset Mirissa Hotel (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Sniadanie', 'Prywatna lazienka', 'Kolacja'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Śniadanie', 'Prywatna łazienka', 'Kolacja'],
           },
         ],
       },
       {
-        title: 'Plaza Hikkaduwa',
+        title: 'Plaża Hikkaduwa',
         activities: [
           {
-            type: 'Relaks na plazy',
-            title: 'Plaza Hikkaduwa',
-            description: 'Odpocznij na zlotych plazach i poplywaj w Oceanie Indyjskim.',
+            type: 'Relaks na plaży',
+            title: 'Plaża Hikkaduwa',
+            description: 'Odpocznij na złotych plażach i poplywaj w Oceanie Indyjskim.',
           },
           {
             type: 'Nocleg',
             title: 'Somerset Mirissa Hotel',
             description: 'Nocleg w Somerset Mirissa Hotel (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Sniadanie', 'Prywatna lazienka', 'Kolacja'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Śniadanie', 'Prywatna łazienka', 'Kolacja'],
           },
         ],
       },
@@ -1698,25 +1698,25 @@ export const TOUR10: TourContent = {
             type: 'Wycieczka z przewodnikiem',
             title: 'Pomnik Tsunami w Peraliya',
             description:
-              'Pomnik Tsunami w Peraliya czci pamiec ofiar tsunami z 2004 roku, z gorujaca figura Buddy jako symbolem pokoju i pamieci, blisko miejsca najgorszej katastrofy tsunami w historii Sri Lanki.',
+              'Pomnik Tsunami w Peraliya czci pamięć ofiar tsunami z 2004 roku, z gorujaca figura Buddy jako symbolem pokoju i pamięci, blisko miejsca najgorszej katastrofy tsunami w historii Sri Lanki.',
           },
           {
             type: 'Ochrona dzikiej przyrody',
-            title: 'Wizyta w wylegarni zolwi w Koggali',
+            title: 'Wizyta w wylegarni żółwi w Koggali',
             description:
-              'Odwiedz wylegarnie i centrum ochrony zolwi w Koggali, gdzie chronione i przywracane do zdrowia sa zagrozone zolwie morskie. Poznaj dzialania Sri Lanki na rzecz ochrony morskiej i zobacz male zolwie w basenach wylegowych.',
+              'Odwiedź wylegarnie i centrum ochrony żółwi w Koggali, gdzie chronione i przywracane do zdrowia są zagrożone żółwie morskie. Poznaj działania Sri Lanki na rzecz ochrony morskiej i zobacz małe żółwie w basenach wylegowych.',
           },
           {
-            type: 'Safari lodzia',
-            title: 'Safari lodzia po rzece Madu',
+            type: 'Safari łodzią',
+            title: 'Safari łodzią po rzece Madu',
             description:
-              'Doswiadcz malowniczego safari lodzia przez lasy namorzynowe i male wyspy rzeki Madu. Odwiedz tradycyjne plantacje cynamonu i odkryj jeden z najpiekniejszych ekosystemow podmoklych Sri Lanki.',
+              'Doswiadcz malowniczego safari łodzią przez lasy namorzynowe i małe wyspy rzeki Madu. Odwiedź tradycyjne plantacje cynamonu i odkryj jeden z najpiękniejszych ekosystemów podmokłych Sri Lanki.',
           },
           {
             type: 'Nocleg',
             title: 'Kamili Beach Resort',
             description: 'Nocleg w Kamili Beach Resort (lub podobnym), w opcji HB.',
-            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna lazienka', 'Sniadanie', 'Kolacja w cenie'],
+            extra: ['Hotel 4 gwiazdkowy (Premium)', 'Prywatna łazienka', 'Śniadanie', 'Kolacja w cenie'],
           },
         ],
       },
@@ -1727,37 +1727,37 @@ export const TOUR10: TourContent = {
             type: 'Wycieczka z przewodnikiem',
             title: 'Pomnik Tsunami w Peraliya',
             description:
-              'Pomnik Tsunami w Peraliya czci pamiec ofiar tsunami z 2004 roku, z gorujaca figura Buddy jako symbolem pokoju i pamieci, blisko miejsca najgorszej katastrofy tsunami w historii Sri Lanki.',
+              'Pomnik Tsunami w Peraliya czci pamięć ofiar tsunami z 2004 roku, z gorujaca figura Buddy jako symbolem pokoju i pamięci, blisko miejsca najgorszej katastrofy tsunami w historii Sri Lanki.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Independence Memorial Hall',
             description:
-              'Independence Square w Kolombo to historyczny zabytek wzniesiony na pamiatke niepodleglosci Sri Lanki, z okazala kolonialna architektura, bujnymi ogrodami i spokojna atmosfera.',
+              'Independence Square w Kolombo to historyczny zabytek wzniesiony na pamiątkę niepodległości Sri Lanki, z okazała kolonialna architektura, bujnymi ogrodami i spokojna atmosfera.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Swiatynia Gangaramaya',
+            title: 'Świątynia Gangaramaya',
             description:
-              'Swiatynia Gangaramaya w Kolombo to piekna buddyjska swiatynia laczaca architekture syngaleska, tajska i chinska, z figurami, relikwiami i spokojnym otoczeniem nad jeziorem.',
+              'Świątynia Gangaramaya w Kolombo to piękna buddyjska świątynia łącząca architekturę syngaleska, tajska i chińska, z figurami, relikwiami i spokojnym otoczeniem nad jeziorem.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Galle Face Green',
             description:
-              'Galle Face Green w Kolombo to malownicza nadmorska promenada, idealna na relaksujace spacery, wspaniale zachody slonca i street food, z zywa atmosfera nad Oceanem Indyjskim.',
+              'Galle Face Green w Kolombo to malownicza nadmorska promenada, idealna na relaksujące spacery, wspaniale zachody słońca i street food, z żywa atmosfera nad Oceanem Indyjskim.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Rynek Pettah',
             description:
-              'Colombo Fort Market to gwarne centrum handlowe z lokalnymi towarami, odzieza, przyprawami i street foodem, zapewniajace zywe zakupy w samym sercu miasta.',
+              'Colombo Fort Market to gwarne centrum handlowe z lokalnymi towarami, odzieżą, przyprawami i street foodem, zapewniające żywe zakupy w samym sercu miasta.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Czerwony Meczet (Meczet Jami Ul Alfar)',
             description:
-              'Meczet Jami Ul Alfar, znany jako Czerwony Meczet w Kolombo, to ikoniczny zabytek o charakterystycznej czerwono bialej architekturze, ukazujacy bogate islamskie dziedzictwo Sri Lanki.',
+              'Meczet Jami Ul Alfar, znany jako Czerwony Meczet w Kolombo, to ikoniczny zabytek o charakterystycznej czerwono białej architekturze, ukazujący bogate islamskie dziedzictwo Sri Lanki.',
           },
         ],
       },

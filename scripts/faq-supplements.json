@@ -13,11 +13,11 @@
     "fr": [
       {
         "q": "Ou se trouve Sigiriya ?",
-        "a": "Sigiriya se trouve dans le Triangle culturel, a l’interieur des terres au nord de Colombo. Le trajet depuis Colombo ou l’aeroport dure en general quatre a cinq heures en voiture privee, et environ deux heures depuis Kandy. Nous n’utilisons pas le train comme transfert principal."
+        "a": "Sigiriya se trouve dans le Triangle culturel, à l’intérieur des terres au nord de Colombo. Le trajet depuis Colombo où l’aéroport dure en général quatre à cinq heures en voiture privée, et environ deux heures depuis Kandy. Nous n’utilisons pas le train comme transfert principal."
       },
       {
         "q": "Sigiriya est il le Lion Rock ?",
-        "a": "Oui. Lion Rock, le rocher du lion et Sigiriya designent la meme forteresse. La visite comprend l’ascension, les jardins d’eau et, en option, Pidurangala."
+        "a": "Oui. Lion Rock, le rocher du lion et Sigiriya désignent la même forteresse. La visite comprend l’ascension, les jardins d’eau et, en option, Pidurangala."
       }
     ],
     "it": [
@@ -33,7 +33,7 @@
     "es": [
       {
         "q": "Donde esta Sigiriya?",
-        "a": "Sigiriya esta en el Triangulo Cultural, en el interior al norte de Colombo. En coche privado el trayecto desde Colombo o el aeropuerto suele durar de cuatro a cinco horas, y unas dos horas desde Kandy. No usamos el tren como traslado principal."
+        "a": "Sigiriya está en el Triángulo Cultural, en el interior al norte de Colombo. En coche privado el trayecto desde Colombo o el aeropuerto suele durar de cuatro a cinco horas, y unas dos horas desde Kandy. No usamos el tren como traslado principal."
       },
       {
         "q": "Sigiriya es el Lion Rock?",
@@ -42,12 +42,12 @@
     ],
     "pl": [
       {
-        "q": "Gdzie lezy Sigiriya?",
-        "a": "Sigiriya lezy w Trojkacie Kulturowym, w glebi wyspy na polnoc od Kolombo. Prywatnym autem dojazd z Kolombo lub z lotniska trwa zwykle cztery do pieciu godzin, a z Kandy okolo dwoch. Pociag nie jest naszym glownym transferem."
+        "q": "Gdzie leży Sigiriya?",
+        "a": "Sigiriya leży w Trójkącie Kulturowym, w głębi wyspy na północ od Kolombo. Prywatnym autem dojazd z Kolombo lub z lotniska trwa zwykle cztery do pięciu godzin, a z Kandy około dwóch. Pociąg nie jest naszym głównym transferem."
       },
       {
         "q": "Czy Sigiriya to Lion Rock?",
-        "a": "Tak. Lion Rock, Lwiej Skaly i Sigiriya oznaczaja te sama fortece. Wizyta obejmuje wejscie, ogrody wodne i opcjonalnie Pidurangale."
+        "a": "Tak. Lion Rock, Lwiej Skały i Sigiriya oznaczają te sama fortece. Wizyta obejmuje wejście, ogrody wodne i opcjonalnie Pidurangale."
       }
     ],
     "ru": [
@@ -80,26 +80,26 @@
     ],
     "fr": [
       {
-        "q": "Que faire a Ella en dehors du train ?",
-        "a": "Le Nine Arch Bridge, Little Adam’s Peak ou Ella Rock, puis une fabrique de the. Le lendemain matin, Yala peut suivre si vous voulez un safari. Le train de Kandy a Ella reste l’arrivee classique."
+        "q": "Que faire à Ella en dehors du train ?",
+        "a": "Le Nine Arch Bridge, Little Adam’s Peak ou Ella Rock, puis une fabrique de the. Le lendemain matin, Yala peut suivre si vous voulez un safari. Le train de Kandy à Ella reste l’arrivée classique."
       }
     ],
     "it": [
       {
         "q": "Cosa fare a Ella oltre al treno?",
-        "a": "Nine Arch Bridge, Little Adam’s Peak o Ella Rock e una fabbrica di te. La mattina dopo si puo proseguire verso Yala per un safari. Il treno da Kandy a Ella resta l’arrivo classico."
+        "a": "Nine Arch Bridge, Little Adam’s Peak o Ella Rock e una fabbrica di te. La mattina dopo si può proseguire verso Yala per un safari. Il treno da Kandy a Ella resta l’arrivo classico."
       }
     ],
     "es": [
       {
-        "q": "Que hacer en Ella ademas del tren?",
-        "a": "Nine Arch Bridge, Little Adam’s Peak o Ella Rock y una fabrica de te. A la manana siguiente se puede seguir hacia Yala para un safari. El tren de Kandy a Ella sigue siendo la llegada clasica."
+        "q": "Que hacer en Ella además del tren?",
+        "a": "Nine Arch Bridge, Little Adam’s Peak o Ella Rock y una fabrica de te. A la mañana siguiente se puede seguir hacia Yala para un safari. El tren de Kandy a Ella sigue siendo la llegada clásica."
       }
     ],
     "pl": [
       {
-        "q": "Co robic w Elli poza przejazdem pociagiem?",
-        "a": "Nine Arch Bridge, Little Adam’s Peak albo Ella Rock i fabryka herbaty. Nastepnego ranka mozna jechac do Yali na safari. Pociag z Kandy do Elli zostaje klasycznym dojazdem."
+        "q": "Co robić w Elli poza przejazdem pociągiem?",
+        "a": "Nine Arch Bridge, Little Adam’s Peak albo Ella Rock i fabryka herbaty. Następnego ranka można jechać do Yali na safari. Pociąg z Kandy do Elli zostaje klasycznym dojazdem."
       }
     ],
     "ru": [
@@ -130,8 +130,8 @@
     ],
     "pl": [
       {
-        "q": "Co warto zobaczyc w Kandy?",
-        "a": "Swiatynie Relikwii Zeba, spacer wokol jeziora, ogrody Peradeniya i opcjonalny pokaz tanca. Dalej jedzie sie do Elli pociagiem albo samochodem."
+        "q": "Co warto zobaczyć w Kandy?",
+        "a": "Świątynię Relikwii Zęba, spacer wokół jeziora, ogrody Peradeniya i opcjonalny pokaz tańca. Dalej jedzie się do Elli pociągiem albo samochodem."
       }
     ],
     "ru": [
@@ -150,28 +150,28 @@
   "destColombo": {
     "it": [
       {
-        "q": "Quanto dista l’aeroporto di Colombo dalla citta?",
-        "a": "Di solito da 45 a 90 minuti, secondo il traffico. Negombo e piu vicina a CMB del centro di Colombo."
+        "q": "Quanto dista l’aeroporto di Colombo dalla città?",
+        "a": "Di solito da 45 a 90 minuti, secondo il traffico. Negombo e più vicina a CMB del centro di Colombo."
       },
       {
         "q": "Conviene dormire a Colombo dopo un volo dall’Italia?",
-        "a": "Se atterrate tardi, Negombo o un hotel sulla costa ovest e spesso piu semplice. Colombo citta ha senso se il giorno dopo volete musei e una cena in citta."
+        "a": "Se atterrate tardi, Negombo o un hotel sulla costa ovest e spesso più semplice. Colombo città ha senso se il giorno dopo volete musei e una cena in città."
       }
     ],
     "es": [
       {
         "q": "Merece la pena Colombo en un viaje a Sri Lanka?",
-        "a": "Si como puerta de entrada: una noche o un dia de ciudad. La mayoria de los viajeros sigue despues hacia Sigiriya, Kandy, Ella, Yala y la costa."
+        "a": "Si como puerta de entrada: una noche o un día de ciudad. La mayoría de los viajeros sigue después hacia Sigiriya, Kandy, Ella, Yala y la costa."
       }
     ],
     "pl": [
       {
-        "q": "Czy Kolombo warto zobaczyc w trakcie wyjazdu na Sri Lanke?",
-        "a": "Tak jako brama: jedna noc albo jeden dzien w miescie. Potem wiekszosc gosci jedzie do Sigiriyi, Kandy, Elli, Yali i na wybrzeze."
+        "q": "Czy Kolombo warto zobaczyć w trakcie wyjazdu na Sri Lanke?",
+        "a": "Tak jako brama: jedna noc albo jeden dzień w mieście. Potem większość gości jedzie do Sigiriyi, Kandy, Elli, Yali i na wybrzeże."
       },
       {
-        "q": "Czy nocowac w Kolombo po przylocie z Polski?",
-        "a": "Przy poznych ladowaniach Negombo albo hotel na zachodnim wybrzezu jest zwykle prostszy. Kolombo ma sens, jesli nastepnego dnia chcecie muzea i kolacje w miescie."
+        "q": "Czy nocować w Kolombo po przylocie z Polski?",
+        "a": "Przy późnych ladowaniach Negombo albo hotel na zachodnim wybrzeżu jest zwykle prostszy. Kolombo ma sens, jeśli następnego dnia chcecie muzea i kolacje w mieście."
       }
     ],
     "ru": [
@@ -198,14 +198,14 @@
   "destNegombo": {
     "it": [
       {
-        "q": "Negombo e meglio di Colombo per la prima notte?",
-        "a": "Per gli arrivi tardivi di solito si: trasferimento piu corto e hotel sulla spiaggia. Scegliete Colombo se volete musei e un’intera giornata in citta."
+        "q": "Negombo è meglio di Colombo per la prima notte?",
+        "a": "Per gli arrivi tardivi di solito si: trasferimento più corto e hotel sulla spiaggia. Scegliete Colombo se volete musei e un’intera giornata in città."
       }
     ],
     "pl": [
       {
-        "q": "Czy Negombo jest lepsze niz Kolombo na pierwsza noc?",
-        "a": "Przy poznych przylotach zwykle tak: krotszy transfer i hotel przy plazy. Kolombo wybierzcie, jesli chcecie muzea i caly dzien w miescie."
+        "q": "Czy Negombo jest lepsze niż Kolombo na pierwsza noc?",
+        "a": "Przy późnych przylotach zwykle tak: krótszy transfer i hotel przy plaży. Kolombo wybierzcie, jeśli chcecie muzea i cały dzień w mieście."
       }
     ],
     "ru": [
@@ -225,13 +225,13 @@
     "es": [
       {
         "q": "Bentota es buena idea en el verano europeo?",
-        "a": "A menudo no para banarse: de mayo a septiembre es el monzon de la costa oeste. Conviene la costa este o el Triangulo Cultural, o aceptar un tiempo de playa irregular."
+        "a": "A menudo no para bañarse: de mayo a septiembre es el monzón de la costa oeste. Conviene la costa este o el Triángulo Cultural, o aceptar un tiempo de playa irregular."
       }
     ],
     "pl": [
       {
-        "q": "Czy Bentota sprawdza sie w europejskie lato?",
-        "a": "Czesto nie do kapieli: od maja do wrzesnia to monsun zachodniego wybrzeza. Lepszy jest wschod albo Trojkat Kulturowy, albo trzeba przyjac zmienną pogode na plazy."
+        "q": "Czy Bentota sprawdza się w europejskie lato?",
+        "a": "Często nie do kąpieli: od maja do września to monsun zachodniego wybrzeża. Lepszy jest wschód albo Trójkąt Kulturowy, albo trzeba przyjąć zmienną pogodę na plaży."
       }
     ],
     "ru": [
@@ -244,20 +244,20 @@
   "destWeligama": {
     "it": [
       {
-        "q": "Un tour di 7 giorni puo includere Weligama?",
+        "q": "Un tour di 7 giorni può includere Weligama?",
         "a": "Si come finale al mare dopo Sigiriya, Kandy, Ella e un safari, non come prima notte dopo CMB."
       }
     ],
     "es": [
       {
-        "q": "Un circuito de 7 dias puede incluir Weligama?",
-        "a": "Si como final de playa despues de Sigiriya, Kandy, Ella y un safari, no como primera noche tras CMB."
+        "q": "Un circuito de 7 días puede incluir Weligama?",
+        "a": "Si como final de playa después de Sigiriya, Kandy, Ella y un safari, no como primera noche tras CMB."
       }
     ],
     "pl": [
       {
-        "q": "Czy 7 dniowa wycieczka moze obejmowac Welgame?",
-        "a": "Tak jako plazowe zakonczenie po Sigiriyi, Kandy, Elli i safari, a nie jako pierwsza noc po CMB."
+        "q": "Czy 7 dniowa wycieczka może obejmować Welgame?",
+        "a": "Tak jako plażowe zakończenie po Sigiriyi, Kandy, Elli i safari, a nie jako pierwsza noc po CMB."
       }
     ],
     "ru": [
@@ -271,19 +271,19 @@
     "it": [
       {
         "q": "Trincomalee o Arugam Bay?",
-        "a": "Arugam Bay e il paese del surf piu a sud est. Trincomalee offre porto, templi e spiagge piu tranquille per le famiglie in stagione."
+        "a": "Arugam Bay e il paese del surf più a sud est. Trincomalee offre porto, templi e spiagge più tranquille per le famiglie in stagione."
       }
     ],
     "es": [
       {
         "q": "Trincomalee o Arugam Bay?",
-        "a": "Arugam Bay es el pueblo de surf mas al sureste. Trincomalee ofrece puerto, templos y playas mas tranquilas para familias en temporada."
+        "a": "Arugam Bay es el pueblo de surf más al sureste. Trincomalee ofrece puerto, templos y playas más tranquilas para familias en temporada."
       }
     ],
     "pl": [
       {
         "q": "Trincomalee czy Arugam Bay?",
-        "a": "Arugam Bay to miejscowosc surfingowa dalej na poludniowy wschod. Trincomalee to port, swiatynie i spokojniejsze plaze rodzinne w sezonie."
+        "a": "Arugam Bay to miejscowość surfingowa dalej na południowy wschód. Trincomalee to port, świątynię i spokojniejsze plażę rodzinne w sezonie."
       }
     ],
     "ru": [
@@ -296,34 +296,34 @@
   "guideBestTime": {
     "fr": [
       {
-        "q": "Le Sri Lanka en aout est il une bonne idee ?",
-        "a": "Oui pour le Triangle culturel, Kandy (selon les dates de la Perahera) et la cote est. C’est un mois plus faible pour les plages de Galle, Mirissa et Hiriketiya a cause de la mousson du sud ouest."
+        "q": "Le Sri Lanka en août est il une bonne idée ?",
+        "a": "Oui pour le Triangle culturel, Kandy (selon les dates de la Perahera) et la côte est. C’est un mois plus faible pour les plages de Galle, Mirissa et Hiriketiya a cause de la mousson du sud ouest."
       }
     ],
     "it": [
       {
         "q": "Com’e il meteo in Sri Lanka?",
-        "a": "Dipende dalla costa. Due monsoni: ovest e sud sono di solito piu asciutti da dicembre a marzo, l’est spesso meglio da aprile a settembre. Il Triangolo Culturale si visita quasi tutto l’anno."
+        "a": "Dipende dalla costa. Due monsoni: ovest e sud sono di solito più asciutti da dicembre a marzo, l’est spesso meglio da aprile a settembre. Il Triangolo Culturale si visita quasi tutto l’anno."
       },
       {
         "q": "Lo Sri Lanka ad agosto e una buona idea?",
-        "a": "Si per il Triangolo Culturale, Kandy (se le date della Perahera coincidono) e la costa est. E un mese piu debole per le spiagge di Galle, Mirissa e Hiriketiya a causa del monsone di sud ovest."
+        "a": "Si per il Triangolo Culturale, Kandy (se le date della Perahera coincidono) e la costa est. E un mese più debole per le spiagge di Galle, Mirissa e Hiriketiya a causa del monsone di sud ovest."
       }
     ],
     "es": [
       {
         "q": "Sri Lanka en agosto es una buena idea?",
-        "a": "Si para el Triangulo Cultural, Kandy (si coinciden las fechas de la Perahera) y la costa este. Es un mes mas debil para las playas de Galle, Mirissa y Hiriketiya por el monzon del suroeste."
+        "a": "Si para el Triángulo Cultural, Kandy (si coinciden las fechas de la Perahera) y la costa este. Es un mes más débil para las playas de Galle, Mirissa y Hiriketiya por el monzón del suroeste."
       }
     ],
     "pl": [
       {
         "q": "Jaka jest pogoda na Sri Lance?",
-        "a": "Zalezy od wybrzeza. Dwa monsuny: zachod i poludnie sa zwykle najsuchsze od grudnia do marca, wschod czesto lepszy od kwietnia do wrzesnia. Trojkat Kulturowy da sie zwiedzac przez wiekszosc roku."
+        "a": "Zależy od wybrzeża. Dwa monsuny: zachód i południe są zwykle najsuchsze od grudnia do marca, wschód często lepszy od kwietnia do września. Trójkąt Kulturowy da się zwiedzać przez większość roku."
       },
       {
-        "q": "Czy Sri Lanka w sierpniu to dobry pomysl?",
-        "a": "Tak dla Trojkata Kulturowego, Kandy (jesli wypadnie Perahera) i wschodniego wybrzeza. To slabszy miesiac na plaze w Galle, Mirissie i Hiriketiyi przez monsun poludniowo zachodni."
+        "q": "Czy Sri Lanka w sierpniu to dobry pomysł?",
+        "a": "Tak dla Trójkąta Kulturowego, Kandy (jeśli wypadnie Perahera) i wschodniego wybrzeża. To słabszy miesiąc na plażę w Galle, Mirissie i Hiriketiyi przez monsun południowo zachodni."
       }
     ],
     "ru": [
@@ -343,27 +343,27 @@
     "it": [
       {
         "q": "Quali sono i requisiti di ingresso in Sri Lanka per i viaggiatori europei?",
-        "a": "Prima della partenza serve l’ETA su eta.gov.lk. Dal 25 maggio 2026 l’ETA turistica e gratuita per 30 giorni con doppio ingresso per molti passaporti europei, ma la domanda va fatta in anticipo. Tenete circa sei mesi di validita del passaporto e una prova del viaggio successivo."
+        "a": "Prima della partenza serve l’ETA su eta.gov.lk. Dal 25 maggio 2026 l’ETA turistica è gratuita per 30 giorni con doppio ingresso per molti passaporti europei, ma la domanda va fatta in anticipo. Tenete circa sei mesi di validità del passaporto e una prova del viaggio successivo."
       },
       {
         "q": "Quali sono i requisiti di ingresso dallo UK?",
-        "a": "I passaporti britannici richiedono l’ETA su eta.gov.lk prima del volo. Dal 25 maggio 2026 l’ETA turistica e gratuita per 30 giorni con doppio ingresso, ma va comunque richiesta in anticipo."
+        "a": "I passaporti britannici richiedono l’ETA su eta.gov.lk prima del volo. Dal 25 maggio 2026 l’ETA turistica è gratuita per 30 giorni con doppio ingresso, ma va comunque richiesta in anticipo."
       }
     ],
     "es": [
       {
         "q": "Cuales son los requisitos de entrada a Sri Lanka para viajeros europeos?",
-        "a": "Hay que obtener la ETA en eta.gov.lk antes de viajar. Desde el 25 de mayo de 2026 la ETA turistica es gratuita durante 30 dias con doble entrada para muchos pasaportes europeos, pero la solicitud sigue siendo previa. Conservad unos seis meses de validez del pasaporte y una prueba de viaje de salida."
+        "a": "Hay que obtener la ETA en eta.gov.lk antes de viajar. Desde el 25 de mayo de 2026 la ETA turística es gratuita durante 30 días con doble entrada para muchos pasaportes europeos, pero la solicitud sigue siendo previa. Conservad unos seis meses de validez del pasaporte y una prueba de viaje de salida."
       }
     ],
     "pl": [
       {
-        "q": "Jakie sa wymogi wjazdu na Sri Lanke dla podroznych z Europy?",
-        "a": "Przed wylotem trzeba uzyskac ETA na eta.gov.lk. Od 25 maja 2026 turystyczna ETA jest bezplatna na 30 dni z podwojnym wjazdem dla wielu europejskich paszportow, ale wniosek sklada sie wczesniej. Zostawcie okolo szesciu miesiecy waznosci paszportu i potwierdzenie dalszej podrozy."
+        "q": "Jakie są wymogi wjazdu na Sri Lanke dla podróżnych z Europy?",
+        "a": "Przed wylotem trzeba uzyskać ETA na eta.gov.lk. Od 25 maja 2026 turystyczna ETA jest bezpłatna na 30 dni z podwójnym wjazdem dla wielu europejskich paszportów, ale wniosek składa się wcześniej. Zostawcie około sześciu miesięcy ważności paszportu i potwierdzenie dalszej podróży."
       },
       {
-        "q": "Jakie sa wymogi wjazdu z Wielkiej Brytanii?",
-        "a": "Paszport brytyjski wymaga ETA na eta.gov.lk przed lotem. Od 25 maja 2026 turystyczna ETA jest bezplatna na 30 dni z podwojnym wjazdem, ale wniosek i tak sklada sie z wyprzedzeniem."
+        "q": "Jakie są wymogi wjazdu z Wielkiej Brytanii?",
+        "a": "Paszport brytyjski wymaga ETA na eta.gov.lk przed lotem. Od 25 maja 2026 turystyczna ETA jest bezpłatna na 30 dni z podwójnym wjazdem, ale wniosek i tak składa się z wyprzedzeniem."
       }
     ],
     "nl": [
@@ -391,7 +391,7 @@
     "pl": [
       {
         "q": "Czy publikujecie dzisiejszy kurs funta do rupii?",
-        "a": "Kurs funta do rupii sri lankijskiej zmienia sie codziennie. Na wyspie placi sie w rupiach. Wyceniamy wakacje, nie przesylamy pieniedzy z Wielkiej Brytanii."
+        "a": "Kurs funta do rupii sri lankijskiej zmienia się codziennie. Na wyspie płaci się w rupiach. Wyceniamy wakacje, nie przesyłamy pieniędzy z Wielkiej Brytanii."
       }
     ]
   },
@@ -399,7 +399,7 @@
     "fr": [
       {
         "q": "Ceylon curry est il un restaurant en Allemagne ?",
-        "a": "Sur ce site, ceylon curry designe le riz et le curry sri lankais sur l’ile. Nous n’exploitons pas de restaurant ni d’imbiss en Allemagne."
+        "a": "Sur ce site, ceylon curry désigne le riz et le curry sri lankais sur l’ile. Nous n’exploitons pas de restaurant ni d’imbiss en Allemagne."
       }
     ],
     "it": [
@@ -417,7 +417,7 @@
     "pl": [
       {
         "q": "Czy ceylon curry to restauracja w Niemczech?",
-        "a": "Na tej stronie ceylon curry oznacza ryz z curry na Sri Lance. Nie prowadzimy restauracji ani imbissu w Niemczech."
+        "a": "Na tej stronie ceylon curry oznacza ryż z curry na Sri Lance. Nie prowadzimy restauracji ani imbissu w Niemczech."
       }
     ],
     "ru": [
@@ -431,33 +431,33 @@
     "fr": [
       {
         "q": "Le Sri Lanka est il sur par rapport aux informations ?",
-        "a": "Sur les itineraires de vacances habituels, oui en general avec un chauffeur prive. Nous ne sommes pas une redaction d’actualite et nous ne couvrons pas les scores de cricket."
+        "a": "Sur les itinéraires de vacances habituels, oui en général avec un chauffeur privé. Nous ne sommes pas une rédaction d’actualité et nous ne couvrons pas les scores de cricket."
       }
     ],
     "it": [
       {
-        "q": "E sicuro viaggiare in Sri Lanka dall’Europa?",
+        "q": "È sicuro viaggiare in Sri Lanka dall’Europa?",
         "a": "Si sulle rotte turistiche abituali, con trasporti affidabili, oggetti di valore al sicuro tra la folla e il rispetto delle regole nei templi. Controllate gli avvisi del vostro ministero degli esteri prima del volo."
       },
       {
-        "q": "Lo Sri Lanka e sicuro rispetto alle notizie?",
+        "q": "Lo Sri Lanka è sicuro rispetto alle notizie?",
         "a": "Sulle rotte di vacanza standard in genere si, con un autista privato. Non siamo una redazione di notizie e non seguiamo i risultati di cricket."
       }
     ],
     "es": [
       {
         "q": "Es seguro viajar a Sri Lanka desde Europa?",
-        "a": "Si en las rutas turisticas habituales, con transporte de confianza, los objetos de valor bien guardados en las aglomeraciones y respeto de las normas en los templos. Consultad el aviso de vuestro ministerio de exteriores antes de volar."
+        "a": "Si en las rutas turísticas habituales, con transporte de confianza, los objetos de valor bien guardados en las aglomeraciones y respeto de las normas en los templos. Consultad el aviso de vuestro ministerio de exteriores antes de volar."
       }
     ],
     "pl": [
       {
-        "q": "Czy bezpiecznie jechac na Sri Lanke z Europy?",
-        "a": "Tak na typowych trasach wakacyjnych, z rzetelnym transportem, kosztownosciami schowanymi w tlumie i z szacunkiem dla zasad w swiatyniach. Przed wylotem sprawdzcie komunikaty swojego MSZ."
+        "q": "Czy bezpiecznie jechać na Sri Lanke z Europy?",
+        "a": "Tak na typowych trasach wakacyjnych, z rzetelnym transportem, kosztownosciami schowanymi w tłumie i z szacunkiem dla zasad w świątyniach. Przed wylotem sprawdźcie komunikaty swojego MSZ."
       },
       {
-        "q": "Czy Sri Lanka jest bezpieczna w porownaniu z wiadomosciami?",
-        "a": "Na standardowych trasach wakacyjnych zwykle tak, z prywatnym kierowca. Nie jestesmy redakcja wiadomosci i nie relacjonujemy wynikow krykieta."
+        "q": "Czy Sri Lanka jest bezpieczna w porównaniu z wiadomościami?",
+        "a": "Na standardowych trasach wakacyjnych zwykle tak, z prywatnym kierowca. Nie jesteśmy redakcja wiadomości i nie relacjonujemy wyników krykieta."
       }
     ],
     "ru": [
@@ -484,14 +484,14 @@
   "monthAugust": {
     "fr": [
       {
-        "q": "Yala est il interessant en aout ?",
-        "a": "Les conditions de safari de saison seche sont souvent favorables au milieu de l’annee. Verifiez les dates de fermeture annuelle du parc avant de bloquer un jeep."
+        "q": "Yala est il intéressant en août ?",
+        "a": "Les conditions de safari de saison sèche sont souvent favorables au milieu de l’année. Vérifiez les dates de fermeture annuelle du parc avant de bloquer un jeep."
       }
     ],
     "it": [
       {
-        "q": "Si puo nuotare a Mirissa o Hiriketiya in agosto?",
-        "a": "A volte nei giorni piu calmi, ma il monsone di sud ovest porta spesso mare mosso e pioggia. Non costruite l’intero viaggio su queste baie in agosto."
+        "q": "Si può nuotare a Mirissa o Hiriketiya in agosto?",
+        "a": "A volte nei giorni più calmi, ma il monsone di sud ovest porta spesso mare mosso e pioggia. Non costruite l’intero viaggio su queste baie in agosto."
       },
       {
         "q": "Yala e una buona scelta in agosto?",
@@ -500,22 +500,22 @@
     ],
     "es": [
       {
-        "q": "Se puede banar uno en Mirissa o Hiriketiya en agosto?",
-        "a": "A veces en dias mas calmados, pero el monzon del suroeste suele traer mar gruesa y lluvia. No organiceis todo el viaje alrededor de esas bahias en agosto."
+        "q": "Se puede bañar uno en Mirissa o Hiriketiya en agosto?",
+        "a": "A veces en días más calmados, pero el monzón del suroeste suele traer mar gruesa y lluvia. No organiceis todo el viaje alrededor de esas bahías en agosto."
       },
       {
-        "q": "Yala es buena opcion en agosto?",
-        "a": "Las condiciones de safari de temporada seca suelen ser favorables a mitad de ano. Confirmad las fechas de cierre anual del parque antes de reservar un jeep."
+        "q": "Yala es buena opción en agosto?",
+        "a": "Las condiciones de safari de temporada seca suelen ser favorables a mitad de año. Confirmad las fechas de cierre anual del parque antes de reservar un jeep."
       }
     ],
     "pl": [
       {
-        "q": "Czy w sierpniu da sie kapac w Mirissie lub Hiriketiyi?",
-        "a": "Czasem w spokojniejsze dni, ale monsun poludniowo zachodni czesto oznacza wzburzone morze i deszcz. Nie opierajcie calej podrozy na tych zatokach w sierpniu."
+        "q": "Czy w sierpniu da się kąpać w Mirissie lub Hiriketiyi?",
+        "a": "Czasem w spokojniejsze dni, ale monsun południowo zachodni często oznacza wzburzone morze i deszcz. Nie opierajcie całej podróży na tych zatokach w sierpniu."
       },
       {
-        "q": "Czy Yala w sierpniu to dobry wybor?",
-        "a": "Warunki safari w porze suchej sa czesto korzystne w srodku roku. Sprawdzcie roczne daty zamkniecia parku, zanim zarezerwujecie jeepa."
+        "q": "Czy Yala w sierpniu to dobry wybór?",
+        "a": "Warunki safari w porze suchej są często korzystne w środku roku. Sprawdźcie roczne daty zamknięcia parku, zanim zarezerwujecie jeepa."
       }
     ],
     "ru": [

@@ -115,93 +115,93 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     h1: 'Sri Lanka Rundreise aus Deutschland: Tour, Einreise und Urlaub',
     lead:
       'Sri Lanka tour und sri lanka private tours aus Deutschland: Flugzeit, beste Reisezeit, Einreise, Euro Rupie, Uhrzeit und wie daraus eine ruhige Rundreise wird. Keine Flugtickets, keine Hubschrauber Touren.',
-    heroAlt: 'Private Sri Lanka Rundreise mit Fahrer Guide fur Reisende aus Deutschland',
+    heroAlt: 'Private Sri Lanka Rundreise mit Fahrer Guide für Reisende aus Deutschland',
     sections: [
       {
         title: 'Sri Lanka Urlaub aus Deutschland  privat, kein Reisebus',
-        body: 'Sundown Tours ist ein Veranstalter mit Sitz in Sri Lanka. Wir verkaufen keine Flugtickets. Wir holen Sie am Flughafen Colombo (CMB) mit einem lizenzierten Fahrer Guide ab und fuhren eine massgeschneiderte Rundreise: Kulturdreieck, Bergland, Safari und Strand.\n\nHeutiger name von ceylon ist Sri Lanka. Ceylon land, sri lanka ceylon und ceylon sri lanka meinen dieselbe Insel. Ceylon tee und ceylon zimt tragen den alten Namen; wir fahren Touren, kein Gewurzshop.\n\nSuchen wie „gunstige Fluge nach Sri Lanka“ oder „SriLankan Airlines“ gelten dem Ticket. Suchen wie „Sri Lanka Rundreise“, „Urlaub Sri Lanka“, „Sri Lanka Reise“ und „Rundreise 2 Wochen“ sind unser Feld: unabhangiges Reisen mit lokalem Team seit 1992.',
+        body: 'Sundown Tours ist ein Veranstalter mit Sitz in Sri Lanka. Wir verkaufen keine Flugtickets. Wir holen Sie am Flughafen Colombo (CMB) mit einem lizenzierten Fahrer Guide ab und führen eine massgeschneiderte Rundreise: Kulturdreieck, Bergland, Safari und Strand.\n\nHeutiger name von ceylon ist Sri Lanka. Ceylon land, sri lanka ceylon und ceylon sri lanka meinen dieselbe Insel. Ceylon tee und ceylon zimt tragen den alten Namen; wir fahren Touren, kein Gewürzshop.\n\nSuchen wie „günstige Flüge nach Sri Lanka“ oder „SriLankan Airlines“ gelten dem Ticket. Suchen wie „Sri Lanka Rundreise“, „Urlaub Sri Lanka“, „Sri Lanka Reise“ und „Rundreise 2 Wochen“ sind unser Feld: unabhängiges Reisen mit lokalem Team seit 1992.',
       },
       {
-        title: 'Flugzeit Frankfurt to Sri Lanka und Direktflug',
-        body: 'Ein Flug Frankfurt to Colombo (CMB) dauert in der Luft typischerweise etwa 9,5 bis 11 Stunden, je nach Direktverbindung oder Zwischenstopp. Direktfluge gibt es saisonal oder an ausgewahlten Tagen  den aktuellen Flugplan bestatigt die Airline. Viele Gaste fliegen uber Dubai, Doha, Abu Dhabi, Istanbul oder mit SriLankan Airlines.\n\nMunchen, Dusseldorf, Berlin und Hamburg bedeuten meist einen Umstieg. Flugpreise nennen wir nicht. Sobald Ihre Daten feststehen, kalkulieren wir die Rundreise am Boden und legen die erste Hotelnacht um Ihre tatsachliche Ankunft  auch nach Nachtflugen.',
+        title: 'Flugzeit Frankfurt bis Sri Lanka und Direktflug',
+        body: 'Ein Flug Frankfurt bis Colombo (CMB) dauert in der Luft typischerweise etwa 9,5 bis 11 Stunden, je nach Direktverbindung oder Zwischenstopp. Direktflüge gibt es saisonal oder an ausgewählten Tagen  den aktuellen Flugplan bestätigt die Airline. Viele Gäste fliegen über Dubai, Doha, Abu Dhabi, Istanbul oder mit SriLankan Airlines.\n\nMunchen, Düsseldorf, Berlin und Hamburg bedeuten meist einen Umstieg. Flugpreise nennen wir nicht. Sobald Ihre Daten feststehen, kalkulieren wir die Rundreise am Boden und legen die erste Hotelnacht um Ihre tatsächliche Ankunft  auch nach Nachtflügen.',
       },
       {
         title: 'Flughafen Sri Lanka (CMB) nach dem Langstreckenflug',
-        body: 'Der Bandaranaike International Airport liegt in Katunayake, nicht in der Innenstadt von Colombo. Strandhotels in Negombo sind 20 to 40 minuten vom Terminal entfernt und passen zu spaten Ankunften aus Deutschland. Colombo Stadt dauert typischerweise  45 to 90 minuten. Westkustenhotels um Kalutara/Waskaduwa etwa 1,5 to 2 Stunden; Galle Fort 2,5 to 3,5 Stunden uber die Southern Expressway.\n\nNoch in derselben Nacht nach Sigiriya (4 to 5 Stunden) nach einem Frankfurt Nachtflug ist selten sinnvoll. Die meisten Gaste aus Deutschland ubernachten in Negombo oder an der Westkuste und starten am nachsten Morgen ins Kulturdreieck.',
+        body: 'Der Bandaranaike International Airport liegt in Katunayake, nicht in der Innenstadt von Colombo. Strandhotels in Negombo sind 20 bis 40 minuten vom Terminal entfernt und passen zu späten Ankunften aus Deutschland. Colombo Stadt dauert typischerweise  45 bis 90 minuten. Westküstenhotels um Kalutara/Waskaduwa etwa 1,5 bis 2 Stunden; Galle Fort 2,5 bis 3,5 Stunden über die Southern Expressway.\n\nNoch in derselben Nacht nach Sigiriya (4 bis 5 Stunden) nach einem Frankfurt Nachtflug ist selten sinnvoll. Die meisten Gäste aus Deutschland übernachten in Negombo oder an der Westküste und starten am nächsten Morgen ins Kulturdreieck.',
       },
       {
-        title: 'Einreise Sri Lanka fur deutsche Reisepasse',
-        body: 'Deutsche Staatsangehorige benotigen vor dem Boarding eine Electronic Travel Authorisation (ETA). Ab 25. Mai 2026 ist die Touristen ETA fur 40 gelistete Lander  darunter Deutschland  30 Tage mit Doppeleinreise kostenlos. Den Antrag stellen Sie trotzdem vorab auf eta.gov.lk. Kostenlos heisst nicht: ohne Antrag einreisen.\n\nRechnen Sie mit rund sechs Monaten Passgultigkeit und einem Nachweis fur die Weiter- oder Ruckreise. Nur die offizielle Seite nutzen. Details zu Verlangerungen und Fake Visa Seiten stehen in unserem Visum Ratgeber.',
+        title: 'Einreise Sri Lanka für deutsche Reisepässe',
+        body: 'Deutsche Staatsangehörige benötigen vor dem Boarding eine Electronic Travel Authorisation (ETA). Ab 25. Mai 2026 ist die Touristen ETA für 40 gelistete Länder  darunter Deutschland  30 Tage mit Doppeleinreise kostenlos. Den Antrag stellen Sie trotzdem vorab auf eta.gov.lk. Kostenlos heisst nicht: ohne Antrag einreisen.\n\nRechnen Sie mit rund sechs Monaten Passgültigkeit und einem Nachweis für die Weiter- oder Rückreise. Nur die offizielle Seite nutzen. Details zu Verlängerungen und Fake Visa Seiten stehen in unserem Visum Ratgeber.',
       },
       {
         title: 'Beste Reisezeit, Wetter Sri Lanka und Regenzeit',
-        body: 'Es gibt keinen einzigen besten Monat. Dezember bis Marz ist Hochsaison fur West und Sudkuste (Bentota, Mirissa, Weligama, Galle). Mai bis September begunstigt oft die Ostkuste (Trincomalee, Arugam Bay) und eignet sich gut furs Kulturdreieck sowie Trockenzeit Safaris in Yala oder Udawalawe.\n\nDer Sudwestmonsun (etwa Mai to September) ist die Regenzeit, die die meisten mit Colombo, Galle und der Sudwestkuste meinen. Der Nordostmonsun trifft die Ostkuste spater im Jahr. Eine private Route fuhrt Sie zur jeweils trockeneren Kuste.\n\nSri Lanka hat UTC+5:30  4,5 Stunden vor Deutschland im Winter, 3,5 Stunden wahrend der mitteleuropaischen Sommerzeit (Zeitverschiebung).',
+        body: 'Es gibt keinen einzigen besten Monat. Dezember bis März ist Hochsaison für West und Südküste (Bentota, Mirissa, Weligama, Galle). Mai bis September begünstigt oft die Ostküste (Trincomalee, Arugam Bay) und eignet sich gut fürs Kulturdreieck sowie Trockenzeit Safaris in Yala oder Udawalawe.\n\nDer Südwestmonsun (etwa Mai bis September) ist die Regenzeit, die die meisten mit Colombo, Galle und der Sudwestkuste meinen. Der Nordostmonsun trifft die Ostküste später im Jahr. Eine private Route führt Sie zur jeweils trockeneren Küste.\n\nSri Lanka hat UTC+5:30  4,5 Stunden vor Deutschland im Winter, 3,5 Stunden während der mitteleuropäischen Sommerzeit (Zeitverschiebung).',
       },
       {
         title: 'Eine Woche oder Rundreise Sri Lanka 2 Wochen',
-        body: 'Sieben Tage vor Ort decken Sigiriya Lion Rock, Kandy, Ella, eine Safari und ein Strandfinale ab. Zehn bis vierzehn Tage entsprechen der stark steigenden Suche „Rundreise Sri Lanka 2 Wochen“: ruhigeres Teeland, ein zweiter Wildlife Morgen (Yala oder Udawalawe), Galle Fort, Mirissa oder Weligama und in der richtigen Saison die Ostkuste.\n\nNur Strand im All inclusive Resort (etwa RIU) ist ein anderes Produkt. Wer Kultur und Tiere plus Baden will, fahrt besser eine Chauffeur Rundreise und hangt zwei oder drei Strandnachte an.',
+        body: 'Sieben Tage vor Ort decken Sigiriya Lion Rock, Kandy, Ella, eine Safari und ein Strandfinale ab. Zehn bis vierzehn Tage entsprechen der stark steigenden Suche „Rundreise Sri Lanka 2 Wochen“: ruhigeres Teeland, ein zweiter Wildlife Morgen (Yala oder Udawalawe), Galle Fort, Mirissa oder Weligama und in der richtigen Saison die Ostküste.\n\nNur Strand im All inclusive Resort (etwa RIU) ist ein anderes Produkt. Wer Kultur und Tiere plus Baden will, fahrt besser eine Chauffeur Rundreise und hängt zwei oder drei Strandnächte an.',
       },
       {
         title: 'Sicherheit und Sri Lanka mit Kindern',
-        body: 'Auf den ublichen Urlaubsrouten ist Sri Lanka bei normaler Vorsicht in der Regel sicher. Taschendiebstahl in Menschenmengen ist wahrscheinlicher als Gewaltkriminalitat. Inoffizielle „Fuhrer“ an Tempeln und Tuk tuk Umwege zu Laden sind die haufigsten Argernisse. Ein vorab gebuchter Privatfahrer nimmt den Grossteil davon.\n\nFamilienreisen funktionieren mit kurzeren Etappen, Hotelpool, Elefanten in Udawalawe und Strand am Ende. Vor dem Flug die aktuellen Hinweise des Auswartigen Amts prufen.',
+        body: 'Auf den üblichen Urlaubsrouten ist Sri Lanka bei normaler Vorsicht in der Regel sicher. Taschendiebstahl in Menschenmengen ist wahrscheinlicher als Gewaltkriminalität. Inoffizielle „Führer“ an Tempeln und Tuk tuk Umwege zu Laden sind die häufigsten Argernisse. Ein vorab gebuchter Privatfahrer nimmt den Grossteil davon.\n\nFamilienreisen funktionieren mit kürzeren Etappen, Hotelpool, Elefanten in Udawalawe und Strand am Ende. Vor dem Flug die aktuellen Hinweise des Auswärtigen Amts prüfen.',
       },
       {
         title: 'Sri Lanka und Malediven',
-        body: 'Ein kurzer Malediven Anschluss ist im Fenster einer Doppeleinreise ETA moglich. Das ist ein separater Flug ab CMB, keine Autofahrt. Wir organisieren den Landteil in Sri Lanka; den Inselhop buchen Sie bei der Airline oder einem Malediven Veranstalter.',
+        body: 'Ein kurzer Malediven Anschluss ist im Fenster einer Doppeleinreise ETA möglich. Das ist ein separater Flug ab CMB, keine Autofahrt. Wir organisieren den Landteil in Sri Lanka; den Inselhop buchen Sie bei der Airline oder einem Malediven Veranstalter.',
       },
       {
         title: 'Euro Sri Lanka, Rupie und Reisekosten',
-        body: 'Die Wahrung ist die sri lankische Rupie (LKR). Suchen wie sri lanka euro, euro sri lanka, euro in sri lanka und sri lanka rupie euro meinen einen groben Uberblick, keinen Live Bankkurs. Karte plus etwas Bargeld reicht; Geldautomaten gibt es in den Stadten. Private Rundreisen rechnen wir klar, damit Fahrer, Hotels und Parktickets nicht im Kursdschungel verschwinden.\n\nAm Flughafen wechseln Sie oft schlechter als in Colombo oder Negombo. Devisen verkaufen wir nicht.',
+        body: 'Die Wahrung ist die sri lankische Rupie (LKR). Suchen wie sri lanka euro, euro sri lanka, euro in sri lanka und sri lanka rupie euro meinen einen groben Überblick, keinen Live Bankkurs. Karte plus etwas Bargeld reicht; Geldautomaten gibt es in den Städten. Private Rundreisen rechnen wir klar, damit Fahrer, Hotels und Parktickets nicht im Kursdschungel verschwinden.\n\nAm Flughafen wechseln Sie oft schlechter als in Colombo oder Negombo. Devisen verkaufen wir nicht.',
       },
       {
         title: 'Sprache Sri Lanka und Uhrzeit Sri Lanka',
-        body: 'Sprache Sri Lanka: Singhalesisch und Tamilisch sind Amtssprachen. Im Tourismus spricht man Englisch. Planung auf Deutsch machen wir per WhatsApp vor dem Flug; der Fahrer Guide vor Ort spricht in der Regel Englisch, andere Sprachen auf Anfrage.\n\nUhrzeit Sri Lanka (sri lanka time): UTC+5:30. Das sind 4,5 Stunden Vorsprung gegenuber Deutschland im Winter und 3,5 Stunden in der Sommerzeit.',
+        body: 'Sprache Sri Lanka: Singhalesisch und Tamilisch sind Amtssprachen. Im Tourismus spricht man Englisch. Planung auf Deutsch machen wir per WhatsApp vor dem Flug; der Fahrer Guide vor Ort spricht in der Regel Englisch, andere Sprachen auf Anfrage.\n\nUhrzeit Sri Lanka (sri lanka time): UTC+5:30. Das sind 4,5 Stunden Vorsprung gegenüber Deutschland im Winter und 3,5 Stunden in der Sommerzeit.',
       },
     ],
     faq: [
       {
         q: 'Wie lange dauert der Flug von Frankfurt nach Sri Lanka?',
-        a: 'In der Luft typischerweise etwa 9,5 to 11 Stunden, plus Umsteigezeit. Ob ein Direktflug an Ihren Daten existiert, sagt der aktuelle Airline Flugplan. Wir legen die erste Nacht um Ihre echte Ankunft.',
+        a: 'In der Luft typischerweise etwa 9,5 bis 11 Stunden, plus Umsteigezeit. Ob ein Direktflug an Ihren Daten existiert, sagt der aktuelle Airline Flugplan. Wir legen die erste Nacht um Ihre echte Ankunft.',
       },
       {
         q: 'Wie lange fliegt man nach Sri Lanka?',
-        a: 'Wie lange fliegt man nach sri lanka hangt vom Umsteigen ab. Frankfurt to Colombo oft 9,5 bis 11 Stunden in der Luft. Flug nach sri lanka und sri lanka airlines Tickets kaufen Sie bei der Airline. Wir holen Sie am Flughafen ab.',
+        a: 'Wie lange fliegt man nach sri lanka hängt vom Umsteigen ab. Frankfurt bis Colombo oft 9,5 bis 11 Stunden in der Luft. Flug nach sri lanka und sri lanka airlines Tickets kaufen Sie bei der Airline. Wir holen Sie am Flughafen ab.',
       },
       {
-        q: 'Wie spat ist es in Sri Lanka?',
-        a: 'Wie spat ist es in sri lanka: UTC+5:30 (time in sri lanka, sri lanka time). 4,5 Stunden vor Deutschland im Winter, 3,5 Stunden in der Sommerzeit.',
+        q: 'Wie spät ist es in Sri Lanka?',
+        a: 'Wie spät ist es in sri lanka: UTC+5:30 (time in sri lanka, sri lanka time). 4,5 Stunden vor Deutschland im Winter, 3,5 Stunden in der Sommerzeit.',
       },
       {
         q: 'Gibt es einen Direktflug von Deutschland nach Sri Lanka?',
-        a: 'An manchen Tagen und in manchen Saisons ja, oft mit SriLankan Airlines oder Partnern. Viele fliegen weiter uber den Golf oder Istanbul. Den Live Flugplan pruft die Airline  wir verkaufen keine Tickets.',
+        a: 'An manchen Tagen und in manchen Saisons ja, oft mit SriLankan Airlines oder Partnern. Viele fliegen weiter über den Golf oder Istanbul. Den Live Flugplan prüft die Airline  wir verkaufen keine Tickets.',
       },
       {
         q: 'Was gilt bei der Einreise Sri Lanka mit deutschem Pass?',
-        a: 'ETA vorab auf eta.gov.lk beantragen. Ab 25. Mai 2026 ist die Touristen ETA fur Deutschland 30 Tage mit Doppeleinreise kostenlos, die Genehmigung brauchen Sie trotzdem vor dem Flug.',
+        a: 'ETA vorab auf eta.gov.lk beantragen. Ab 25. Mai 2026 ist die Touristen ETA für Deutschland 30 Tage mit Doppeleinreise kostenlos, die Genehmigung brauchen Sie trotzdem vor dem Flug.',
       },
       {
         q: 'Wie lange sollte eine Sri Lanka Rundreise aus Deutschland dauern?',
-        a: 'Sieben Tage decken die Klassiker ab. Zehn bis vierzehn Tage (zwei Wochen Urlaub inkl. Flug) sind entspannter fur Teeland, eine zweite Safari und richtigen Strand.',
+        a: 'Sieben Tage decken die Klassiker ab. Zehn bis vierzehn Tage (zwei Wochen Urlaub inkl. Flug) sind entspannter für Teeland, eine zweite Safari und richtigen Strand.',
       },
       {
         q: 'Was ist eine rundreise sri lanka 2 wochen?',
-        a: 'Sri lanka rundreise 2 wochen vor Ort: Kulturdreieck, Ella, Safari und rundreise sri lanka und baden an der Kuste. Flugzeit sri lanka extra einplanen, Tickets kaufen Sie selbst.',
+        a: 'Sri lanka rundreise 2 wochen vor Ort: Kulturdreieck, Ella, Safari und rundreise sri lanka und baden an der Küste. Flugzeit sri lanka extra einplanen, Tickets kaufen Sie selbst.',
       },
       {
         q: 'Ist das urlaub sri lanka all inclusive?',
-        a: 'Sri lanka all inclusive im Katalog Sinne ist Resort. Wir machen private sri lanka pauschalreise mit Fahrer und Hotels, oft Halbpension, plus Strandnachte. Kein TUI, kein Check24.',
+        a: 'Sri lanka all inclusive im Katalog Sinne ist Resort. Wir machen private sri lanka pauschalreise mit Fahrer und Hotels, oft Halbpension, plus Strandnächte. Kein TUI, kein Check24.',
       },
       {
-        q: 'Ist Sri Lanka sicher fur Reisende aus Deutschland?',
-        a: 'Ja auf den Standardrouten bei seriosem Transport und ublicher Vorsicht. Ein lizenzierter Fahrer Guide ist fur die meisten Gaste aus DE, AT und CH die ubliche Losung. Aktuelle Lage: Auswartiges Amt.',
+        q: 'Ist Sri Lanka sicher für Reisende aus Deutschland?',
+        a: 'Ja auf den Standardrouten bei seriosem Transport und üblicher Vorsicht. Ein lizenzierter Fahrer Guide ist für die meisten Gäste aus DE, AT und CH die übliche Lösung. Aktuelle Lage: Auswärtiges Amt.',
       },
       {
         q: 'Welche Uhrzeit hat Sri Lanka / wie gross ist die Zeitverschiebung?',
-        a: 'Uhrzeit Sri Lanka liegt in UTC+5:30. Das sind 4,5 Stunden Vorsprung gegenuber Deutschland im Winter und 3,5 Stunden wahrend der Sommerzeit (sri lanka time).',
+        a: 'Uhrzeit Sri Lanka liegt in UTC+5:30. Das sind 4,5 Stunden Vorsprung gegenüber Deutschland im Winter und 3,5 Stunden während der Sommerzeit (sri lanka time).',
       },
       {
         q: 'Wie ist der Euro Kurs in Sri Lanka?',
-        a: 'Sri Lanka euro und euro sri lanka rupees andern sich taglich. Zahlen Sie vor Ort in Rupien. Wir nennen Rundreise Preise klar in einer vereinbarten Wahrung, sind aber keine Wechselstube.',
+        a: 'Sri Lanka euro und euro sri lanka rupees ändern sich täglich. Zahlen Sie vor Ort in Rupien. Wir nennen Rundreise Preise klar in einer vereinbarten Wahrung, sind aber keine Wechselstube.',
       },
       {
         q: 'Welche Sprache spricht man in Sri Lanka?',
@@ -209,19 +209,19 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       },
       {
         q: 'Kann ich Euro in Sri Lanka Rupien wechseln?',
-        a: 'Euro in sri lanka rupien wechseln: ja, in Rupien vor Ort. 1 euro in sri lanka rupees und wechselkurs euro sri lanka rupie andern sich taglich. Wir sind keine Wechselstube und kein Live Ticker.',
+        a: 'Euro in sri lanka rupien wechseln: ja, in Rupien vor Ort. 1 euro in sri lanka rupees und wechselkurs euro sri lanka rupie ändern sich täglich. Wir sind keine Wechselstube und kein Live Ticker.',
       },
       {
         q: 'Wie lautet der heutige Name von Ceylon?',
-        a: 'Heutiger name von ceylon ist Sri Lanka. Ceylon land und sri lanka ceylon sind dieselbe Insel. Im Kreuzwortratsel oft acht Buchstaben ohne Leerzeichen: SRILANKA. Wir planen Urlaub dort, keine Bank of Ceylon Konten und keine Restaurants in Deutschland.',
+        a: 'Heutiger name von ceylon ist Sri Lanka. Ceylon land und sri lanka ceylon sind dieselbe Insel. Im Kreuzworträtsel oft acht Buchstaben ohne Leerzeichen: SRILANKA. Wir planen Urlaub dort, keine Bank of Ceylon Konten und keine Restaurants in Deutschland.',
       },
       {
         q: 'Kann ich Ceylon Tee und Zimt auf der Rundreise sehen?',
-        a: 'Ja: ceylon tee in den Bergen, ceylon zimt im Gewurzgarten. Ceylon zimt unterschied zu cassia zimt erklart der Guide vor Ort. Wir verkaufen keinen zimt kaufen Versand nach Deutschland.',
+        a: 'Ja: ceylon tee in den Bergen, ceylon zimt im Gewürzgarten. Ceylon zimt unterschied zu cassia zimt erklärt der Guide vor Ort. Wir verkaufen keinen zimt kaufen Versand nach Deutschland.',
       },
     ],
     ctaTitle: 'Private Sri Lanka Rundreise aus Deutschland planen',
-    ctaBody: 'Schicken Sie Ihre Flugdaten ab Frankfurt, Munchen oder einem anderen Flughafen und Ihre Wunsche. Wir antworten mit einer massgeschneiderten Chauffeur Route  kein fixer Busabfahrtstermin.',
+    ctaBody: 'Schicken Sie Ihre Flugdaten ab Frankfurt, München oder einem anderen Flughafen und Ihre Wünsche. Wir antworten mit einer massgeschneiderten Chauffeur Route  kein fixer Busabfahrtstermin.',
     ctaLabel: 'Sundown Tours kontaktieren',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Rundreise' },

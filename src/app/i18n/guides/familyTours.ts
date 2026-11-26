@@ -84,40 +84,40 @@ export const FAMILY_TOURS_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Warum Familien private Touren bevorzugen',
-        body: 'Kinder brauchen Snacks, Toilettenpausen und flexible Zeitplanung etwas, das ein Gruppenbus nicht bieten kann. Ein privater Fahrer halt an, wann immer es Ihrer Familie passt, halt die Klimaanlage am Laufen und passt den Tagesplan spontan an, wenn jemand mude ist oder ihm unterwegs schlecht wird.\n\nTeilen Sie uns Ihre Wunsche zu Kindersitzen oder Sitzerhohungen schon vor der Anreise mit, damit die passenden Sitze bereits im Fahrzeug montiert sind, wenn Sie landen und nicht erst am ersten Tag organisiert werden mussen.',
+        body: 'Kinder brauchen Snacks, Toilettenpausen und flexible Zeitplanung etwas, das ein Gruppenbus nicht bieten kann. Ein privater Fahrer halt an, wann immer es Ihrer Familie passt, halt die Klimaanlage am Laufen und passt den Tagesplan spontan an, wenn jemand müde ist oder ihm unterwegs schlecht wird.\n\nTeilen Sie uns Ihre Wünsche zu Kindersitzen oder Sitzerhöhungen schon vor der Anreise mit, damit die passenden Sitze bereits im Fahrzeug montiert sind, wenn Sie landen und nicht erst am ersten Tag organisiert werden müssen.',
       },
       {
-        title: 'Das richtige Tempo fur jedes Alter',
-        body: 'Kleinkinder und Vorschulkinder kommen mit weniger Hotelwechseln und mehr Ruhezeit am Pool, im Garten oder am Strand besser zurecht. Altere Kinder und Teenager geniessen oft den Aufstieg zum Sigiriya Felsen (mit realistischen Erwartungen vorab), eine Zugfahrt durch die Berge und einen fruhen Safari Vormittag im Jeep.\n\nWir vermeiden es, Tempelbesuch, Wanderung und lange Fahrstrecke in einen einzigen Tag zu packen es sei denn, Ihre Teenager wunschen sich ausdrucklich ein volles Programm. Lieber ruhigere Vormittage.',
+        title: 'Das richtige Tempo für jedes Alter',
+        body: 'Kleinkinder und Vorschulkinder kommen mit weniger Hotelwechseln und mehr Ruhezeit am Pool, im Garten oder am Strand besser zurecht. Ältere Kinder und Teenager geniessen oft den Aufstieg zum Sigiriya Felsen (mit realistischen Erwartungen vorab), eine Zugfahrt durch die Berge und einen frühen Safari Vormittag im Jeep.\n\nWir vermeiden es, Tempelbesuch, Wanderung und lange Fahrstrecke in einen einzigen Tag zu packen es sei denn, Ihre Teenager wünschen sich ausdrücklich ein volles Programm. Lieber ruhigere Vormittage.',
       },
       {
         title: 'Wildlife und Sicherheit mit Kindern',
-        body: 'Jeep Safaris werden fur Familien richtig unvergesslich, wenn sie in die kuhleren Morgenstunden gelegt werden und die Erwartungen an Tierbeobachtungen realistisch bleiben. Unsere Guides erklaren allen Gasten auch den Kindern , sitzen zu bleiben, leise zu sein und Wildtiere niemals zu futtern.\n\nTempelbesuche erfordern zuruckhaltende Kleidung und blosse Fusse auf dem Steinboden packen Sie Socken fur heisse Nachmittage ein. Wir erklaren die Etikette vorab auch Ihren Kindern, damit niemand uberrascht wird.',
+        body: 'Jeep Safaris werden für Familien richtig unvergesslich, wenn sie in die kühleren Morgenstunden gelegt werden und die Erwartungen an Tierbeobachtungen realistisch bleiben. Unsere Guides erklären allen Gästen auch den Kindern , sitzen zu bleiben, leise zu sein und Wildtiere niemals zu futtern.\n\nTempelbesuche erfordern zurückhaltende Kleidung und blosse Fusse auf dem Steinboden packen Sie Socken für heisse Nachmittage ein. Wir erklären die Etikette vorab auch Ihren Kindern, damit niemand überrascht wird.',
       },
       {
         title: 'Hotels und praktische Logistik',
-        body: 'Familienzimmer, verbundene Zimmer oder Villen mit eigenem Pool sind fur Eltern deutlich entspannter als jede Nacht ein neues Boutique Doppelzimmer. Wir schlagen Unterkunfte vor, die das standige Neupacken reduzieren und Ihren Kindern Zeit zum Entspannen lassen.\n\nEine WhatsApp Gruppe mit Ihrem Fahrer Guide hilft, taglich mitzuteilen, wie es den Kindern geht mude, hungrig, bestens gelaunt , damit sich die Route in Echtzeit anpassen lasst, statt erst am Abend zu reagieren.',
+        body: 'Familienzimmer, verbundene Zimmer oder Villen mit eigenem Pool sind für Eltern deutlich entspannter als jede Nacht ein neues Boutique Doppelzimmer. Wir schlagen Unterkünfte vor, die das ständige Neupacken reduzieren und Ihren Kindern Zeit zum Entspannen lassen.\n\nEine WhatsApp Gruppe mit Ihrem Fahrer Guide hilft, täglich mitzuteilen, wie es den Kindern geht müde, hungrig, bestens gelaunt , damit sich die Route in Echtzeit anpassen lässt, statt erst am Abend zu reagieren.',
       },
       {
         title: 'Eine Familienreise mit Sundown Tours planen',
-        body: 'Nennen Sie uns das Alter Ihrer Kinder, Ihren Schulferienzeitraum und die Highlights, die Sie unbedingt sehen mochten wir erstellen eine private Route mit klaren Fahrzeiten, optionalen Safaris und ein paar Strandnachten zur Erholung.\n\nDie Abholung am Flughafen Bandaranaike (CMB) ist bei jedem mehrtagigen Familienpaket inklusive, damit der anstrengendste Tag der Reise entspannt und planbar bleibt.',
+        body: 'Nennen Sie uns das Alter Ihrer Kinder, Ihren Schulferienzeitraum und die Highlights, die Sie unbedingt sehen möchten wir erstellen eine private Route mit klaren Fahrzeiten, optionalen Safaris und ein paar Strandnächten zur Erholung.\n\nDie Abholung am Flughafen Bandaranaike (CMB) ist bei jedem mehrtägigen Familienpaket inklusive, damit der anstrengendste Tag der Reise entspannt und planbar bleibt.',
       },
     ],
     faq: [
       {
         q: 'Wie lang sollte eine Familienreise durch Sri Lanka sein?',
-        a: 'Sieben bis zehn Tage passen fur die meisten Familien eine Mischung aus kulturellen Highlights, einem Wildlife Vormittag und genugend Strandzeit, ohne dass jemand am Ende erschopft ist.',
+        a: 'Sieben bis zehn Tage passen für die meisten Familien eine Mischung aus kulturellen Highlights, einem Wildlife Vormittag und genügend Strandzeit, ohne dass jemand am Ende erschöpft ist.',
       },
       {
-        q: 'Sind Safaris fur kleine Kinder geeignet?',
-        a: 'Oft ja, besonders bei kurzeren Jeep Touren am Morgen sagen Sie uns aber vorab das Alter und die Schlafenszeiten Ihrer Kinder, damit wir Park und Timing passend wahlen.',
+        q: 'Sind Safaris für kleine Kinder geeignet?',
+        a: 'Oft ja, besonders bei kürzeren Jeep Touren am Morgen sagen Sie uns aber vorab das Alter und die Schlafenszeiten Ihrer Kinder, damit wir Park und Timing passend wahlen.',
       },
       {
-        q: 'Konnen Sie Kindersitze bereitstellen?',
-        a: 'Ja fragen Sie danach bereits bei der Buchung, damit wir die passende Grosse und Verfugbarkeit fur Ihr Fahrzeug bestatigen konnen.',
+        q: 'Können Sie Kindersitze bereitstellen?',
+        a: 'Ja fragen Sie danach bereits bei der Buchung, damit wir die passende Grosse und Verfügbarkeit für Ihr Fahrzeug bestätigen können.',
       },
       {
-        q: 'Wie gehen Sie mit wahlerischen Essern um?',
+        q: 'Wie gehen Sie mit wählerischen Essern um?',
         a: 'Hotels und Restaurants am Strassenrand bieten fast immer einfache Reis, Nudel- oder westliche Gerichte neben lokalen Speisen an, und wir planen Mittagsstopps mit Familien im Hinterkopf.',
       },
     ],
@@ -125,9 +125,9 @@ export const FAMILY_TOURS_GUIDE: ArticleContent = {
     ctaBody: 'Nennen Sie uns das Alter Ihrer Kinder und Ihre Reisedaten wir gestalten eine private Chauffeur Route mit einem Tempo, das zu Ihrer Familie passt.',
     ctaLabel: 'Kontakt aufnehmen',
     relatedTours: [
-      { pageId: 'tour7', label: '7 tagige Sri Lanka Rundreise' },
-      { pageId: 'tour10', label: '10 tagige Sri Lanka Rundreise' },
-      { pageId: 'tour5', label: '5 tagige Sri Lanka Rundreise' },
+      { pageId: 'tour7', label: '7 tägige Sri Lanka Rundreise' },
+      { pageId: 'tour10', label: '10 tägige Sri Lanka Rundreise' },
+      { pageId: 'tour5', label: '5 tägige Sri Lanka Rundreise' },
     ],
     relatedDestinations: [
       { pageId: 'destYala', label: 'Yala' },
@@ -144,51 +144,51 @@ export const FAMILY_TOURS_GUIDE: ArticleContent = {
   },
 
   fr: {
-    h1: 'Circuits Sri Lanka en famille : voyages prives avec enfants',
-    lead: 'Les vacances en famille au Sri Lanka se passent mieux avec un vehicule prive, des journees de route plus courtes et un melange de faune, d’etapes culturelles douces et de temps a la plage. Nous planifions selon les dates de vacances scolaires en Europe et l’age de vos enfants pas selon un horaire de bus fixe.',
-    heroAlt: 'Circuit prive au Sri Lanka adapte aux familles, avec faune et temps a la plage',
+    h1: 'Circuits Sri Lanka en famille : voyages privés avec enfants',
+    lead: 'Les vacances en famille au Sri Lanka se passent mieux avec un véhicule privé, des journées de route plus courtes et un mélange de faune, d’étapes culturelles douces et de temps à la plage. Nous planifions selon les dates de vacances scolaires en Europe et l’âge de vos enfants pas selon un horaire de bus fixe.',
+    heroAlt: 'Circuit privé au Sri Lanka adapte aux familles, avec faune et temps à la plage',
     sections: [
       {
-        title: 'Pourquoi les familles preferent les circuits prives',
-        body: 'Les enfants ont besoin de collations, de pauses toilettes et d’horaires flexibles ce qu’un circuit en autocar partage ne peut pas offrir. Un chauffeur prive s’arrete quand votre famille en a besoin, garde la climatisation en marche et ajuste le programme du jour si quelqu’un est fatigue ou a le mal des transports.\n\nIndiquez nous vos preferences de siege auto ou de rehausseur avant votre arrivee, afin que les bons sieges soient deja installes dans le vehicule a votre atterrissage, plutot que regles le premier jour.',
+        title: 'Pourquoi les familles préfèrent les circuits privés',
+        body: 'Les enfants ont besoin de collations, de pauses toilettes et d’horaires flexibles ce qu’un circuit en autocar partage ne peut pas offrir. Un chauffeur privé s’arrête quand votre famille en a besoin, garde la climatisation en marche et ajuste le programme du jour si quelqu’un est fatigue ou a le mal des transports.\n\nIndiquez nous vos préférences de siège auto ou de rehausseur avant votre arrivée, afin que les bons sièges soient déjà installés dans le véhicule à votre atterrissage, plutôt que règles le premier jour.',
       },
       {
-        title: 'Le bon rythme selon l’age des enfants',
-        body: 'Les tout petits et les enfants d’age prescolaire s’adaptent mieux avec moins de changements d’hotel et plus de temps calme a la piscine, au jardin ou a la plage. Les enfants plus grands et les adolescents apprecient souvent l’ascension du Sigiriya (avec des attentes realistes fixees a l’avance), un trajet en train panoramique et une matinee de safari en jeep.\n\nNous evitons de caser un temple, une randonnee et un long trajet dans une seule journee a moins que vos adolescents ne demandent expressement un programme charge. Nous preferons des matinees plus tranquilles.',
+        title: 'Le bon rythme selon l’âge des enfants',
+        body: 'Les tout petits et les enfants d’âge préscolaire s’adaptent mieux avec moins de changements d’hôtel et plus de temps calme à la piscine, au jardin ou à la plage. Les enfants plus grands et les adolescents apprécient souvent l’ascension du Sigiriya (avec des attentes réalistes fixées à l’avance), un trajet en train panoramique et une matinée de safari en jeep.\n\nNous evitons de caser un temple, une randonnée et un long trajet dans une seule journée à moins que vos adolescents ne demandent expressément un programme charge. Nous préférons des matinées plus tranquilles.',
       },
       {
-        title: 'Faune et securite avec des enfants',
-        body: 'Les safaris en jeep deviennent vraiment memorables pour les familles lorsqu’ils sont programmes aux heures fraiches du matin, avec des attentes realistes sur les animaux que l’on peut observer. Nos guides expliquent a tous les invites, enfants compris, de rester assis, de parler doucement et de ne jamais nourrir les animaux sauvages.\n\nLes visites de temples demandent une tenue modeste et des pieds nus sur le sol de pierre prevoyez des chaussettes pour les apres midis chauds. Nous expliquons l’etiquette a vos enfants a l’avance pour que personne ne soit pris au depourvu.',
+        title: 'Faune et sécurité avec des enfants',
+        body: 'Les safaris en jeep deviennent vraiment mémorables pour les familles lorsqu’ils sont programmes aux heures fraîches du matin, avec des attentes réalistes sur les animaux que l’on peut observer. Nos guides expliquent à tous les invités, enfants compris, de rester assis, de parler doucement et de ne jamais nourrir les animaux sauvages.\n\nLes visites de temples demandent une tenue modeste et des pieds nus sur le sol de pierre prévoyez des chaussettes pour les après midis chauds. Nous expliquons l’étiquette à vos enfants à l’avance pour que personne ne soit pris au dépourvu.',
       },
       {
-        title: 'Hotels et logistique pratique',
-        body: 'Des chambres familiales, des chambres communicantes ou des villas avec piscine privee sont bien plus reposantes pour les parents que de changer d’hotel boutique chaque soir. Nous proposons des bases qui reduisent le rangement des valises et laissent vos enfants souffler.\n\nUn groupe WhatsApp avec votre chauffeur guide permet de signaler chaque jour la forme des enfants fatigues, affames, en pleine forme afin d’ajuster l’itineraire en temps reel plutot que d’attendre un bilan en soiree.',
+        title: 'Hôtels et logistique pratique',
+        body: 'Des chambres familiales, des chambres communicantes ou des villas avec piscine privée sont bien plus reposantes pour les parents que de changer d’hôtel boutique chaque soir. Nous proposons des bases qui réduisent le rangement des valises et laissent vos enfants souffler.\n\nUn groupe WhatsApp avec votre chauffeur guide permet de signaler chaque jour la forme des enfants fatigues, affamés, en pleine forme afin d’ajuster l’itinéraire en temps réel plutôt que d’attendre un bilan en soirée.',
       },
       {
         title: 'Organiser un circuit en famille avec Sundown Tours',
-        body: 'Indiquez nous l’age de vos enfants, votre periode de vacances scolaires et vos incontournables ; nous proposerons un itineraire prive avec des temps de route clairs, des safaris en option et quelques nuits a la plage pour recuperer.\n\nLe transfert depuis l’aeroport de Bandaranaike (CMB) est inclus dans tous nos forfaits familiaux de plusieurs jours, pour que la journee la plus fatigante du voyage reste calme et previsible.',
+        body: 'Indiquez nous l’âge de vos enfants, votre période de vacances scolaires et vos incontournables ; nous proposerons un itinéraire privé avec des temps de route clairs, des safaris en option et quelques nuits à la plage pour récupérer.\n\nLe transfert depuis l’aéroport de Bandaranaike (CMB) est inclus dans tous nos forfaits familiaux de plusieurs jours, pour que la journée la plus fatigante du voyage reste calme et prévisible.',
       },
     ],
     faq: [
       {
-        q: 'Quelle est une bonne duree pour un circuit en famille au Sri Lanka ?',
-        a: 'Sept a dix jours conviennent a la plupart des familles, en combinant quelques temps forts culturels, une matinee de faune et assez de temps a la plage pour eviter l’epuisement en fin de sejour.',
+        q: 'Quelle est une bonne durée pour un circuit en famille au Sri Lanka ?',
+        a: 'Sept à dix jours conviennent à la plupart des familles, en combinant quelques temps forts culturels, une matinée de faune et assez de temps à la plage pour éviter l’épuisement en fin de séjour.',
       },
       {
         q: 'Les safaris conviennent ils aux jeunes enfants ?',
-        a: 'Souvent oui, surtout lors de sorties matinales plus courtes en jeep mais indiquez nous d’abord l’age de vos enfants et leurs horaires de sieste afin que nous choisissions le bon parc et le bon moment.',
+        a: 'Souvent oui, surtout lors de sorties matinales plus courtes en jeep mais indiquez nous d’abord l’âge de vos enfants et leurs horaires de sieste afin que nous choisissions le bon parc et le bon moment.',
       },
       {
-        q: 'Pouvez vous fournir des sieges enfant ?',
-        a: 'Oui demandez les des la reservation afin que nous confirmions la taille adaptee et la disponibilite pour votre vehicule.',
+        q: 'Pouvez vous fournir des sièges enfant ?',
+        a: 'Oui demandez les des la réservation afin que nous confirmions la taille adaptée et la disponibilité pour votre véhicule.',
       },
       {
-        q: 'Comment gerez vous les enfants difficiles a table ?',
-        a: 'Les hotels et restaurants en bord de route proposent presque toujours du riz, des nouilles ou des plats occidentaux simples a cote des plats locaux, et nous prevoyons les pauses dejeuner en pensant aux familles.',
+        q: 'Comment gérez vous les enfants difficiles a table ?',
+        a: 'Les hôtels et restaurants en bord de route proposent presque toujours du riz, des nouilles ou des plats occidentaux simples a côte des plats locaux, et nous prévoyons les pauses déjeuner en pensant aux familles.',
       },
     ],
-    ctaTitle: 'Organiser un circuit prive en famille',
-    ctaBody: 'Indiquez nous l’age de vos enfants et vos dates de voyage nous concevrons un itineraire prive avec chauffeur, au rythme adapte a votre famille.',
+    ctaTitle: 'Organiser un circuit privé en famille',
+    ctaBody: 'Indiquez nous l’âge de vos enfants et vos dates de voyage nous concevrons un itinéraire privé avec chauffeur, au rythme adapte à votre famille.',
     ctaLabel: 'Nous contacter',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit de 7 jours au Sri Lanka' },
@@ -203,36 +203,36 @@ export const FAMILY_TOURS_GUIDE: ArticleContent = {
     ],
     relatedGuides: [
       { pageId: 'guideSafari', label: 'Guide du safari' },
-      { pageId: 'guideSafety', label: 'Guide de securite' },
-      { pageId: 'guideBestTime', label: 'Meilleure periode pour visiter' },
-      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur prive' },
+      { pageId: 'guideSafety', label: 'Guide de sécurité' },
+      { pageId: 'guideBestTime', label: 'Meilleure période pour visiter' },
+      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur privé' },
     ],
   },
 
   it: {
     h1: 'Tour Sri Lanka in famiglia: viaggi privati con bambini',
-    lead: 'Le vacanze in famiglia in Sri Lanka riescono meglio con un veicolo privato, giornate di guida piu brevi e un mix di natura selvaggia, tappe culturali leggere e tempo in spiaggia. Pianifichiamo in base alle vacanze scolastiche europee e all’eta dei vostri figli non secondo un orario di pullman fisso.',
+    lead: 'Le vacanze in famiglia in Sri Lanka riescono meglio con un veicolo privato, giornate di guida più brevi e un mix di natura selvaggia, tappe culturali leggere e tempo in spiaggia. Pianifichiamo in base alle vacanze scolastiche europee e all’eta dei vostri figli non secondo un orario di pullman fisso.',
     heroAlt: 'Tour privato in Sri Lanka adatto alle famiglie, con fauna selvatica e tempo in spiaggia',
     sections: [
       {
-        title: 'Perche le famiglie preferiscono i tour privati',
-        body: 'I bambini hanno bisogno di merende, pause bagno e orari flessibili qualcosa che un tour in pullman condiviso non puo offrire. Un autista privato si ferma quando serve alla vostra famiglia, tiene l’aria condizionata accesa e modifica il programma della giornata se qualcuno e stanco o soffre il mal d’auto.\n\nComunicateci le vostre preferenze su seggiolini o rialzi prima dell’arrivo, cosi i seggiolini giusti sono gia montati in auto quando atterrate, invece di essere sistemati il primo giorno.',
+        title: 'Perché le famiglie preferiscono i tour privati',
+        body: 'I bambini hanno bisogno di merende, pause bagno e orari flessibili qualcosa che un tour in pullman condiviso non può offrire. Un autista privato si ferma quando serve alla vostra famiglia, tiene l’aria condizionata accesa e modifica il programma della giornata se qualcuno e stanco o soffre il mal d’auto.\n\nComunicateci le vostre preferenze su seggiolini o rialzi prima dell’arrivo, cosi i seggiolini giusti sono già montati in auto quando atterrate, invece di essere sistemati il primo giorno.',
       },
       {
         title: 'Il ritmo giusto per ogni eta',
-        body: 'I bambini piccoli e in eta prescolare si adattano meglio con meno cambi di hotel e piu tempo di relax in piscina, in giardino o in spiaggia. I bambini piu grandi e gli adolescenti spesso amano la salita a Sigiriya (con aspettative realistiche impostate in anticipo), un tratto in treno panoramico e una mattinata di safari in jeep.\n\nEvitiamo di concentrare tempio, escursione e lungo trasferimento in un solo giorno, a meno che i vostri adolescenti non chiedano esplicitamente un programma intenso. Preferiamo mattine piu tranquille.',
+        body: 'I bambini piccoli e in eta prescolare si adattano meglio con meno cambi di hotel e più tempo di relax in piscina, in giardino o in spiaggia. I bambini più grandi e gli adolescenti spesso amano la salita a Sigiriya (con aspettative realistiche impostate in anticipo), un tratto in treno panoramico e una mattinata di safari in jeep.\n\nEvitiamo di concentrare tempio, escursione è lungo trasferimento in un solo giorno, a meno che i vostri adolescenti non chiedano esplicitamente un programma intenso. Preferiamo mattine più tranquille.',
       },
       {
         title: 'Fauna selvatica e sicurezza con i bambini',
-        body: 'I safari in jeep diventano davvero memorabili per le famiglie quando sono programmati nelle ore piu fresche del mattino, con aspettative realistiche su cosa si potra osservare. Le nostre guide istruiscono tutti gli ospiti, bambini compresi, a restare seduti, parlare piano e non dare mai da mangiare agli animali selvatici.\n\nLe visite ai templi richiedono abbigliamento sobrio e piedi nudi sul pavimento di pietra portate un paio di calzini per i pomeriggi caldi. Spieghiamo l’etichetta ai vostri bambini in anticipo, cosi nessuno viene colto di sorpresa.',
+        body: 'I safari in jeep diventano davvero memorabili per le famiglie quando sono programmati nelle ore più fresche del mattino, con aspettative realistiche su cosa si potrà osservare. Le nostre guide istruiscono tutti gli ospiti, bambini compresi, a restare seduti, parlare piano e non dare mai da mangiare agli animali selvatici.\n\nLe visite ai templi richiedono abbigliamento sobrio e piedi nudi sul pavimento di pietra portate un paio di calzini per i pomeriggi caldi. Spieghiamo l’etichetta ai vostri bambini in anticipo, cosi nessuno viene colto di sorpresa.',
       },
       {
         title: 'Hotel e logistica pratica',
-        body: 'Camere familiari, camere comunicanti o soggiorni in villa con piscina privata sono molto piu comodi per i genitori rispetto a cambiare boutique hotel ogni sera. Suggeriamo basi che riducano il continuo disfare e rifare le valigie e lascino ai bambini tempo per rilassarsi.\n\nUn gruppo WhatsApp con il vostro autista guida permette di segnalare ogni giorno come stanno i bambini stanchi, affamati, in gran forma cosi l’itinerario puo adattarsi in tempo reale invece di aspettare un bilancio serale.',
+        body: 'Camere familiari, camere comunicanti o soggiorni in villa con piscina privata sono molto più comodi per i genitori rispetto a cambiare boutique hotel ogni sera. Suggeriamo basi che riducano il continuo disfare e rifare le valigie e lascino ai bambini tempo per rilassarsi.\n\nUn gruppo WhatsApp con il vostro autista guida permette di segnalare ogni giorno come stanno i bambini stanchi, affamati, in gran forma cosi l’itinerario può adattarsi in tempo reale invece di aspettare un bilancio serale.',
       },
       {
         title: 'Pianificare un tour in famiglia con Sundown Tours',
-        body: 'Comunicateci l’eta dei vostri figli, il periodo delle vacanze scolastiche e le tappe imperdibili: proporremo un itinerario privato con tempi di guida chiari, safari opzionali e alcune notti al mare per recuperare energie.\n\nIl trasferimento dall’aeroporto di Bandaranaike (CMB) e incluso in ogni pacchetto famiglia di piu giorni, cosi il giorno piu faticoso del viaggio resta tranquillo e prevedibile.',
+        body: 'Comunicateci l’eta dei vostri figli, il periodo delle vacanze scolastiche e le tappe imperdibili: proporremo un itinerario privato con tempi di guida chiari, safari opzionali e alcune notti al mare per recuperare energie.\n\nIl trasferimento dall’aeroporto di Bandaranaike (CMB) è incluso in ogni pacchetto famiglia di più giorni, cosi il giorno più faticoso del viaggio resta tranquillo e prevedibile.',
       },
     ],
     faq: [
@@ -242,14 +242,14 @@ export const FAMILY_TOURS_GUIDE: ArticleContent = {
       },
       {
         q: 'I safari sono adatti ai bambini piccoli?',
-        a: 'Spesso si, soprattutto con uscite mattutine piu brevi in jeep ma diteci prima l’eta dei vostri figli e gli orari dei pisolini, cosi possiamo scegliere il parco e l’orario giusti.',
+        a: 'Spesso si, soprattutto con uscite mattutine più brevi in jeep ma diteci prima l’eta dei vostri figli e gli orari dei pisolini, cosi possiamo scegliere il parco e l’orario giusti.',
       },
       {
         q: 'Potete fornire seggiolini per bambini?',
-        a: 'Si richiedeteli al momento della prenotazione, cosi possiamo confermare la misura corretta e la disponibilita per il vostro veicolo.',
+        a: 'Si richiedeteli al momento della prenotazione, cosi possiamo confermare la misura corretta e la disponibilità per il vostro veicolo.',
       },
       {
-        q: 'Come gestite i bambini piu difficili con il cibo?',
+        q: 'Come gestite i bambini più difficili con il cibo?',
         a: 'Hotel e ristoranti lungo strada offrono quasi sempre riso, pasta o piatti occidentali semplici accanto a quelli locali, e pianifichiamo le soste pranzo pensando alle famiglie.',
       },
     ],
@@ -276,56 +276,56 @@ export const FAMILY_TOURS_GUIDE: ArticleContent = {
   },
 
   es: {
-    h1: 'Tours familiares por Sri Lanka: viajes privados con ninos',
-    lead: 'Las vacaciones en familia en Sri Lanka funcionan mejor con un vehiculo privado, jornadas de carretera mas cortas y una mezcla de fauna, paradas culturales suaves y tiempo de playa. Planificamos segun las fechas de vacaciones escolares en Europa y la edad de sus hijos no segun un horario fijo de autobus.',
+    h1: 'Tours familiares por Sri Lanka: viajes privados con niños',
+    lead: 'Las vacaciones en familia en Sri Lanka funcionan mejor con un vehículo privado, jornadas de carretera más cortas y una mezcla de fauna, paradas culturales suaves y tiempo de playa. Planificamos según las fechas de vacaciones escolares en Europa y la edad de sus hijos no según un horario fijo de autobús.',
     heroAlt: 'Tour privado por Sri Lanka apto para familias, con fauna y tiempo de playa',
     sections: [
       {
         title: 'Por que las familias prefieren los tours privados',
-        body: 'Los ninos necesitan meriendas, paradas para el bano y horarios flexibles algo que un tour en autobus compartido no puede ofrecer. Un chofer privado se detiene cuando su familia lo necesita, mantiene el aire acondicionado encendido y ajusta el plan del dia si alguien esta cansado o mareado.\n\nCuentenos sus preferencias de silla infantil o alzador antes de llegar, para que los asientos adecuados ya esten instalados en el vehiculo cuando aterricen, en lugar de resolverlo el primer dia.',
+        body: 'Los niños necesitan meriendas, paradas para el baño y horarios flexibles algo que un tour en autobús compartido no puede ofrecer. Un chofer privado se detiene cuando su familia lo necesita, mantiene el aire acondicionado encendido y ajusta el plan del día si alguien esta cansado o mareado.\n\nCuentenos sus preferencias de silla infantil o alzador antes de llegar, para que los asientos adecuados ya estén instalados en el vehículo cuando aterricen, en lugar de resolverlo el primer día.',
       },
       {
-        title: 'El ritmo adecuado segun la edad',
-        body: 'Los mas pequenos y los ninos en edad preescolar se adaptan mejor con menos cambios de hotel y mas tiempo tranquilo en la piscina, el jardin o la playa. Los ninos mayores y los adolescentes suelen disfrutar de la subida a Sigiriya (con expectativas realistas fijadas de antemano), un tramo en tren panoramico y una manana de safari en jeep.\n\nEvitamos meter un templo, una caminata y un traslado largo en un mismo dia, salvo que sus adolescentes pidan expresamente un programa intenso. Preferimos mananas mas tranquilas.',
+        title: 'El ritmo adecuado según la edad',
+        body: 'Los más pequeños y los niños en edad preescolar se adaptan mejor con menos cambios de hotel y más tiempo tranquilo en la piscina, el jardín o la playa. Los niños mayores y los adolescentes suelen disfrutar de la subida a Sigiriya (con expectativas realistas fijadas de antemano), un tramo en tren panorámico y una mañana de safari en jeep.\n\nEvitamos meter un templo, una caminata y un traslado largo en un mismo día, salvo que sus adolescentes pidan expresamente un programa intenso. Preferimos mañanas más tranquilas.',
       },
       {
-        title: 'Fauna y seguridad con ninos',
-        body: 'Los safaris en jeep se vuelven realmente memorables para las familias cuando se programan en las horas mas frescas de la manana y con expectativas realistas sobre lo que se podra ver. Nuestros guias indican a todos los huespedes, incluidos los ninos, que permanezcan sentados, hablen bajo y nunca den de comer a los animales.\n\nLas visitas a los templos requieren ropa recatada y pies descalzos sobre el suelo de piedra lleve calcetines para las tardes calurosas. Explicamos la etiqueta a sus hijos de antemano para que nadie se sienta sorprendido.',
+        title: 'Fauna y seguridad con niños',
+        body: 'Los safaris en jeep se vuelven realmente memorables para las familias cuando se programan en las horas más frescas de la mañana y con expectativas realistas sobre lo que se podrá ver. Nuestros guías indican a todos los huéspedes, incluidos los niños, que permanezcan sentados, hablen bajo y nunca den de comer a los animales.\n\nLas visitas a los templos requieren ropa recatada y pies descalzos sobre el suelo de piedra lleve calcetines para las tardes calurosas. Explicamos la etiqueta a sus hijos de antemano para que nadie se sienta sorprendido.',
       },
       {
-        title: 'Hoteles y logistica practica',
-        body: 'Las habitaciones familiares, las habitaciones comunicadas o los alojamientos tipo villa con piscina propia son mucho mas comodos para los padres que cambiar de hotel boutique cada noche. Sugerimos bases que reduzcan el ir y venir de maletas y dejen a sus hijos tiempo para relajarse.\n\nUn grupo de WhatsApp con su chofer guia permite contar cada dia como estan los ninos cansados, hambrientos, animados para que el itinerario se ajuste en tiempo real en lugar de esperar a un balance por la noche.',
+        title: 'Hoteles y logística práctica',
+        body: 'Las habitaciones familiares, las habitaciones comunicadas o los alojamientos tipo villa con piscina propia son mucho más cómodos para los padres que cambiar de hotel boutique cada noche. Sugerimos bases que reduzcan el ir y venir de maletas y dejen a sus hijos tiempo para relajarse.\n\nUn grupo de WhatsApp con su chofer guía permite contar cada día como están los niños cansados, hambrientos, animados para que el itinerario se ajuste en tiempo real en lugar de esperar a un balance por la noche.',
       },
       {
         title: 'Planificar un tour familiar con Sundown Tours',
-        body: 'Cuentenos la edad de sus hijos, su periodo de vacaciones escolares y las paradas imprescindibles, y le propondremos una ruta privada con tiempos de conduccion claros, safaris opcionales y algunas noches de playa para recuperar energia.\n\nEl traslado desde el aeropuerto de Bandaranaike (CMB) esta incluido en todos los paquetes familiares de varios dias, para que el dia mas agotador del viaje se mantenga tranquilo y previsible.',
+        body: 'Cuéntenos la edad de sus hijos, su periodo de vacaciones escolares y las paradas imprescindibles, y le propondremos una ruta privada con tiempos de conducción claros, safaris opcionales y algunas noches de playa para recuperar energía.\n\nEl traslado desde el aeropuerto de Bandaranaike (CMB) está incluido en todos los paquetes familiares de varios días, para que el día más agotador del viaje se mantenga tranquilo y previsible.',
       },
     ],
     faq: [
       {
-        q: 'Cual es una buena duracion para un tour familiar por Sri Lanka?',
-        a: 'De siete a diez dias es lo que mejor funciona para la mayoria de las familias, combinando algunos momentos culturales, una manana de fauna y suficiente tiempo de playa para evitar el agotamiento al final del viaje.',
+        q: 'Cual es una buena duración para un tour familiar por Sri Lanka?',
+        a: 'De siete a diez días es lo que mejor funciona para la mayoría de las familias, combinando algunos momentos culturales, una mañana de fauna y suficiente tiempo de playa para evitar el agotamiento al final del viaje.',
       },
       {
-        q: 'Los safaris son adecuados para ninos pequenos?',
-        a: 'A menudo si, sobre todo en salidas matutinas mas cortas en jeep pero cuentenos antes la edad de sus hijos y sus horarios de siesta para elegir el parque y el momento adecuados.',
+        q: 'Los safaris son adecuados para niños pequeños?',
+        a: 'A menudo si, sobre todo en salidas matutinas más cortas en jeep pero cuéntenos antes la edad de sus hijos y sus horarios de siesta para elegir el parque y el momento adecuados.',
       },
       {
         q: 'Pueden proporcionar sillas infantiles?',
-        a: 'Si solicitelas al reservar para que podamos confirmar la talla correcta y la disponibilidad para su vehiculo.',
+        a: 'Si solicitelas al reservar para que podamos confirmar la talla correcta y la disponibilidad para su vehículo.',
       },
       {
-        q: 'Como gestionan a los ninos mas exigentes con la comida?',
+        q: 'Como gestionan a los niños más exigentes con la comida?',
         a: 'Los hoteles y restaurantes de carretera casi siempre ofrecen arroz, pasta o platos occidentales sencillos junto a los locales, y planificamos las paradas para comer pensando en las familias.',
       },
     ],
     ctaTitle: 'Planifique un tour privado en familia',
-    ctaBody: 'Cuentenos la edad de sus hijos y las fechas del viaje disenaremos un itinerario privado con chofer, con un ritmo pensado para su familia.',
-    ctaLabel: 'Contactenos',
+    ctaBody: 'Cuéntenos la edad de sus hijos y las fechas del viaje disenaremos un itinerario privado con chofer, con un ritmo pensado para su familia.',
+    ctaLabel: 'Contáctenos',
     relatedTours: [
-      { pageId: 'tour7', label: 'Tour de 7 dias por Sri Lanka' },
-      { pageId: 'tour10', label: 'Tour de 10 dias por Sri Lanka' },
-      { pageId: 'tour5', label: 'Tour de 5 dias por Sri Lanka' },
+      { pageId: 'tour7', label: 'Tour de 7 días por Sri Lanka' },
+      { pageId: 'tour10', label: 'Tour de 10 días por Sri Lanka' },
+      { pageId: 'tour5', label: 'Tour de 5 días por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destYala', label: 'Yala' },
@@ -334,60 +334,60 @@ export const FAMILY_TOURS_GUIDE: ArticleContent = {
       { pageId: 'destSigiriya', label: 'Sigiriya' },
     ],
     relatedGuides: [
-      { pageId: 'guideSafari', label: 'Guia de safari' },
-      { pageId: 'guideSafety', label: 'Guia de seguridad' },
-      { pageId: 'guideBestTime', label: 'Mejor epoca para viajar' },
-      { pageId: 'guidePrivateDriver', label: 'Guia del chofer privado' },
+      { pageId: 'guideSafari', label: 'Guía de safari' },
+      { pageId: 'guideSafety', label: 'Guía de seguridad' },
+      { pageId: 'guideBestTime', label: 'Mejor época para viajar' },
+      { pageId: 'guidePrivateDriver', label: 'Guía del chofer privado' },
     ],
   },
 
   pl: {
-    h1: 'Sri Lanka wycieczki rodzinne: prywatne podroze z dziecmi',
-    lead: 'Rodzinne wakacje na Sri Lance najlepiej udaja sie z prywatnym samochodem, krotszymi dniami jazdy i polaczeniem dzikiej przyrody, lagodnych przystankow kulturowych i czasu na plazy. Planujemy w oparciu o terminy wakacji szkolnych w Europie i wiek Waszych dzieci a nie sztywny grafik autokaru.',
-    heroAlt: 'Przyjazna rodzinom prywatna wycieczka po Sri Lance z dzika przyroda i czasem na plazy',
+    h1: 'Sri Lanka wycieczki rodzinne: prywatne podróże z dziećmi',
+    lead: 'Rodzinne wakacje na Sri Lance najlepiej udają się z prywatnym samochodem, krotszymi dniami jazdy i połączeniem dzikiej przyrody, łagodnych przystanków kulturowych i czasu na plaży. Planujemy w oparciu o terminy wakacji szkolnych w Europie i wiek Waszych dzieci a nie sztywny grafik autokaru.',
+    heroAlt: 'Przyjazna rodzinom prywatna wycieczka po Sri Lance z dzika przyroda i czasem na plaży',
     sections: [
       {
-        title: 'Dlaczego rodziny wybieraja prywatne wycieczki',
-        body: 'Dzieci potrzebuja przekasek, przerw na toalete i elastycznego harmonogramu czegos, czego wspolny autokar po prostu nie zapewni. Prywatny kierowca zatrzyma sie, kiedy potrzebuje tego Wasza rodzina, utrzyma klimatyzacje i na biezaco zmieni plan dnia, jesli ktos jest zmeczony albo choruje w samochodzie.\n\nPoinformujcie nas o preferencjach dotyczacych fotelikow lub podkladek przed przylotem, aby odpowiednie foteliki byly juz zamontowane w samochodzie, gdy wyladujecie, zamiast zalatwiac to pierwszego dnia.',
+        title: 'Dlaczego rodziny wybierają prywatne wycieczki',
+        body: 'Dzieci potrzebują przekąsek, przerw na toaletę i elastycznego harmonogramu czegoś, czego wspólny autokar po prostu nie zapewni. Prywatny kierowca zatrzyma się, kiedy potrzebuje tego Wasza rodzina, utrzyma klimatyzację i na bieżąco zmieni plan dnia, jeśli ktoś jest zmęczony albo choruje w samochodzie.\n\nPoinformujcie nas o preferencjach dotyczących fotelikow lub podkladek przed przylotem, aby odpowiednie foteliki były już zamontowane w samochodzie, gdy wyladujecie, zamiast załatwiać to pierwszego dnia.',
       },
       {
-        title: 'Odpowiednie tempo dla roznego wieku',
-        body: 'Maluchy i dzieci w wieku przedszkolnym lepiej radza sobie przy mniejszej liczbie zmian hoteli i wiekszej ilosci czasu na relaks przy basenie, w ogrodzie lub na plazy. Starsze dzieci i nastolatki czesto lubia wspinaczke na Sigiriya (z realistycznymi oczekiwaniami ustalonymi wczesniej), odcinek malownicza koleja i poranne safari jeepem.\n\nUnikamy laczenia swiatyni, wedrowki i dlugiego transferu w jednym dniu, chyba ze Wasi nastolatkowie wyraznie poprosza o napiety program. Wolimy spokojniejsze poranki.',
+        title: 'Odpowiednie tempo dla różnego wieku',
+        body: 'Maluchy i dzieci w wieku przedszkolnym lepiej radzą sobie przy mniejszej liczbie zmian hoteli i większej ilości czasu na relaks przy basenie, w ogrodzie lub na plaży. Starsze dzieci i nastolatki często lubią wspinaczkę na Sigiriya (z realistycznymi oczekiwaniami ustalonymi wcześniej), odcinek malownicza koleją i poranne safari jeepem.\n\nUnikamy łączenia świątyni, wędrówki i długiego transferu w jednym dniu, chyba ze Wasi nastolatkowie wyraźnie poproszą o napięty program. Wolimy spokojniejsze poranki.',
       },
       {
-        title: 'Dzika przyroda i bezpieczenstwo z dziecmi',
-        body: 'Safari jeepem staja sie naprawde niezapomniane dla rodzin, gdy sa zaplanowane na chlodniejsze godziny poranne i polaczone z realistycznymi oczekiwaniami co do zwierzat, ktore mozna zobaczyc. Nasi przewodnicy instruuja wszystkich gosci, takze dzieci, aby siedzieli spokojnie, mowili cicho i nigdy nie karmili dzikich zwierzat.\n\nWizyty w swiatyniach wymagaja skromnego ubioru i bosych stop na kamiennej posadzce spakujcie skarpetki na gorace popoludnia. Wczesniej tlumaczymy zasady etykiety Waszym dzieciom, aby nikt nie poczul sie zaskoczony.',
+        title: 'Dzika przyroda i bezpieczeństwo z dziećmi',
+        body: 'Safari jeepem stają się naprawdę niezapomniane dla rodzin, gdy są zaplanowane na chłodniejsze godziny poranne i połączone z realistycznymi oczekiwaniami co do zwierząt, które można zobaczyć. Nasi przewodnicy instruuja wszystkich gości, także dzieci, aby siedzieli spokojnie, mówili cicho i nigdy nie karmili dzikich zwierząt.\n\nWizyty w świątyniach wymagają skromnego ubioru i bosych stop na kamiennej posadzce spakujcie skarpetki na gorące popołudnia. Wcześniej tłumaczymy zasady etykiety Waszym dzieciom, aby nikt nie poczuł się zaskoczony.',
       },
       {
         title: 'Hotele i praktyczna logistyka',
-        body: 'Pokoje rodzinne, pokoje polaczone lub pobyty w stylu willi z wlasnym basenem sa dla rodzicow duzo wygodniejsze niz zmiana butikowego hotelu co noc. Proponujemy bazy, ktore ograniczaja ciagle pakowanie i daja dzieciom czas na odpoczynek.\n\nGrupa na WhatsAppie z Waszym kierowca przewodnikiem pozwala codziennie relacjonowac, jak radza sobie dzieci zmeczone, glodne, w swietnej formie dzieki czemu trasa moze byc modyfikowana na biezaco, zamiast czekac na wieczorne podsumowanie.',
+        body: 'Pokoje rodzinne, pokoje połączone lub pobyty w stylu willi z własnym basenem są dla rodziców dużo wygodniejsze niż zmiana butikowego hotelu co noc. Proponujemy bazy, które ograniczają ciągle pakowanie i dają dzieciom czas na odpoczynek.\n\nGrupa na WhatsAppie z Waszym kierowca przewodnikiem pozwala codziennie relacjonować, jak radzą sobie dzieci zmęczone, głodne, w świetnej formie dzięki czemu trasa może być modyfikowana na bieżąco, zamiast czekać na wieczorne podsumowanie.',
       },
       {
         title: 'Planowanie wycieczki rodzinnej z Sundown Tours',
-        body: 'Podajcie nam wiek dzieci, termin wakacji szkolnych i miejsca, ktore koniecznie chcecie zobaczyc, a zaproponujemy prywatna trase z jasnymi czasami jazdy, opcjonalnymi safari i kilkoma nocami na plazy dla regeneracji sil.\n\nOdbior z lotniska Bandaranaike (CMB) jest wliczony w kazdy wielodniowy pakiet rodzinny, dzieki czemu najbardziej meczacy dzien podrozy pozostaje spokojny i przewidywalny.',
+        body: 'Podajcie nam wiek dzieci, termin wakacji szkolnych i miejsca, które koniecznie chcecie zobaczyć, a zaproponujemy prywatna trasę z jasnymi czasami jazdy, opcjonalnymi safari i kilkoma nocami na plaży dla regeneracji sił.\n\nOdbior z lotniska Bandaranaike (CMB) jest wliczony w każdy wielodniowy pakiet rodzinny, dzięki czemu najbardziej męczący dzień podróży pozostaje spokojny i przewidywalny.',
       },
     ],
     faq: [
       {
-        q: 'Jaka dlugosc wycieczki rodzinnej po Sri Lance jest odpowiednia?',
-        a: 'Siedem do dziesieciu dni sprawdza sie dla wiekszosci rodzin, laczac kilka atrakcji kulturowych, jeden poranek z dzika przyroda i wystarczajaco duzo czasu na plazy, by uniknac zmeczenia pod koniec podrozy.',
+        q: 'Jaka długość wycieczki rodzinnej po Sri Lance jest odpowiednia?',
+        a: 'Siedem do dziesięciu dni sprawdza się dla większości rodzin, łącząc kilka atrakcji kulturowych, jeden poranek z dzika przyroda i wystarczająco dużo czasu na plaży, by uniknąć zmęczenia pod koniec podróży.',
       },
       {
-        q: 'Czy safari sa odpowiednie dla malych dzieci?',
-        a: 'Czesto tak, zwlaszcza podczas krotszych porannych wyjazdow jeepem ale podajcie nam wczesniej wiek dzieci i godziny drzemek, abysmy mogli dobrac odpowiedni park i pore.',
+        q: 'Czy safari są odpowiednie dla małych dzieci?',
+        a: 'Często tak, zwłaszcza podczas krótszych porannych wyjazdów jeepem ale podajcie nam wcześniej wiek dzieci i godziny drzemek, abyśmy mogli dobrać odpowiedni park i porę.',
       },
       {
         q: 'Czy zapewniacie foteliki dla dzieci?',
-        a: 'Tak poproscie o nie juz przy rezerwacji, abysmy mogli potwierdzic odpowiedni rozmiar i dostepnosc dla Waszego pojazdu.',
+        a: 'Tak poproście o nie już przy rezerwacji, abyśmy mogli potwierdzić odpowiedni rozmiar i dostępność dla Waszego pojazdu.',
       },
       {
-        q: 'Jak radzicie sobie z wybrednymi w jedzeniu dziecmi?',
-        a: 'Hotele i restauracje przy drodze niemal zawsze oferuja proste dania z ryzu, makaronu lub kuchni zachodniej obok dan lokalnych, a przystanki na lunch planujemy z mysla o rodzinach.',
+        q: 'Jak radzicie sobie z wybrednymi w jedzeniu dziećmi?',
+        a: 'Hotele i restauracje przy drodze niemal zawsze oferują proste dania z ryżu, makaronu lub kuchni zachodniej obok dan lokalnych, a przystanki na lunch planujemy z myślą o rodzinach.',
       },
     ],
-    ctaTitle: 'Zaplanuj prywatna wycieczke rodzinna',
-    ctaBody: 'Podajcie nam wiek dzieci i terminy podrozy zaprojektujemy prywatna trase z kierowca, w tempie dopasowanym do Waszej rodziny.',
-    ctaLabel: 'Skontaktuj sie z nami',
+    ctaTitle: 'Zaplanuj prywatna wycieczkę rodzinna',
+    ctaBody: 'Podajcie nam wiek dzieci i terminy podróży zaprojektujemy prywatna trasę z kierowca, w tempie dopasowanym do Waszej rodziny.',
+    ctaLabel: 'Skontaktuj się z nami',
     relatedTours: [
       { pageId: 'tour7', label: '7 dniowa wycieczka po Sri Lance' },
       { pageId: 'tour10', label: '10 dniowa wycieczka po Sri Lance' },
@@ -401,8 +401,8 @@ export const FAMILY_TOURS_GUIDE: ArticleContent = {
     ],
     relatedGuides: [
       { pageId: 'guideSafari', label: 'Przewodnik po safari' },
-      { pageId: 'guideSafety', label: 'Przewodnik po bezpieczenstwie' },
-      { pageId: 'guideBestTime', label: 'Najlepszy czas na podroz' },
+      { pageId: 'guideSafety', label: 'Przewodnik po bezpieczeństwie' },
+      { pageId: 'guideBestTime', label: 'Najlepszy czas na podróż' },
       { pageId: 'guidePrivateDriver', label: 'Przewodnik po prywatnym kierowcy' },
     ],
   },

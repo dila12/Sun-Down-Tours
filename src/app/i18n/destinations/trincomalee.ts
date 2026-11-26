@@ -53,37 +53,37 @@ export const TRINCOMALEE_DEST: ArticleContent = {
     ],
   },
   de: {
-    h1: 'Trincomalee, Sri Lanka: Ostkuste, Strande und Naturhafen',
+    h1: 'Trincomalee, Sri Lanka: Ostküste, Strande und Naturhafen',
     lead:
-      'Trincomalee (Nilaveli, Uppuveli) ist die Antwort der Ostkuste, wenn der Sudwestmonsun Galle und Bentota nass macht. Steigende Suchen nach „Ostkuste Sri Lanka“ und „Trincomalee“ passen zum trockeneren Fenster etwa von Mai bis September.',
-    heroAlt: 'Ostkustenstrand bei Trincomalee, Sri Lanka',
+      'Trincomalee (Nilaveli, Uppuveli) ist die Antwort der Ostküste, wenn der Südwestmonsun Galle und Bentota nass macht. Steigende Suchen nach „Ostküste Sri Lanka“ und „Trincomalee“ passen zum trockeneren Fenster etwa von Mai bis September.',
+    heroAlt: 'Ostküstenstrand bei Trincomalee, Sri Lanka',
     sections: [
       {
-        title: 'Wann die Ostkuste die bessere Wahl ist',
-        body: 'Etwa von Mai bis September ist der Osten oft trockener, wahrend Colombo, Bentota, Mirissa und der Sudwesten Monsunregen abbekommen. Ab November kann der Nordostmonsun diese Seite treffen. Eine Dezember Sudkustenroute nicht ungepruft auf Trincomalee kopieren.',
+        title: 'Wann die Ostküste die bessere Wahl ist',
+        body: 'Etwa von Mai bis September ist der Osten oft trockener, während Colombo, Bentota, Mirissa und der Südwesten Monsunregen abbekommen. Ab November kann der Nordostmonsun diese Seite treffen. Eine Dezember Sudkustenroute nicht ungeprüft auf Trincomalee kopieren.',
       },
       {
         title: 'Strande, Tempel und Pigeon Island',
-        body: 'Heller Sand in Nilaveli und Uppuveli, Koneswaram Tempel auf Swami Rock, der Naturhafen und saisonales Schnorcheln an Pigeon Island (Genehmigungen, lizenzierte Boote). Das Tempo ist ruhiger als Mirissa im Winterhoch.\n\nVom Kulturdreieck ist die Fahrt lang genug, dass Trincomalee eigene Nachte braucht, keinen Alibi Nachmittag.',
+        body: 'Heller Sand in Nilaveli und Uppuveli, Koneswaram Tempel auf Swami Rock, der Naturhafen und saisonales Schnorcheln an Pigeon Island (Genehmigungen, lizenzierte Boote). Das Tempo ist ruhiger als Mirissa im Winterhoch.\n\nVom Kulturdreieck ist die Fahrt lang genug, dass Trincomalee eigene Nächte braucht, keinen Alibi Nachmittag.',
       },
       {
         title: 'Trincomalee in der Rundreise',
-        body: 'Am besten auf 10 to 14 Tage Touren in der Ostkusten Trockenzeit: Sigiriya/Kandy, dann Osten, zuruck Richtung CMB. Sudkuste und Trincomalee in sieben Tagen erzwingen meist zu viel Asphalt.',
+        body: 'Am besten auf 10 bis 14 Tage Touren in der Ostkusten Trockenzeit: Sigiriya/Kandy, dann Osten, zurück Richtung CMB. Südküste und Trincomalee in sieben Tagen erzwingen meist zu viel Asphalt.',
       },
     ],
     faq: [
       {
         q: 'Ist Trincomalee im August gut?',
-        a: 'Zum Baden oft ja, wahrend die Sudwestkuste im Monsun steckt. Vorhersage prufen; ein privater Fahrer kann trotzdem umplanen.',
+        a: 'Zum Baden oft ja, während die Sudwestkuste im Monsun steckt. Vorhersage prüfen; ein privater Fahrer kann trotzdem umplanen.',
       },
       {
         q: 'Trincomalee oder Arugam Bay?',
-        a: 'Arugam Bay ist der Surf Ort weiter sudostlich. Trincomalee steht fur Hafen, Tempel und ruhigere Familienstrande in der Saison.',
+        a: 'Arugam Bay ist der Surf Ort weiter südöstlich. Trincomalee steht für Hafen, Tempel und ruhigere Familienstrande in der Saison.',
       },
     ],
-    ctaTitle: 'Ostkuste privat planen',
-    ctaBody: 'Daten schicken. Wenn der Monsun den Osten begunstigt, bauen wir Trincomalee ein statt eines nassen Sudkusten Finales.',
-    ctaLabel: 'Diese Kuste planen',
+    ctaTitle: 'Ostküste privat planen',
+    ctaBody: 'Daten schicken. Wenn der Monsun den Osten begünstigt, bauen wir Trincomalee ein statt eines nassen Sudkusten Finales.',
+    ctaLabel: 'Diese Küste planen',
     relatedTours: [
       { pageId: 'tour10', label: '10 Tage Rundreise' },
       { pageId: 'tour8', label: '8 Tage Rundreise' },
@@ -100,35 +100,35 @@ export const TRINCOMALEE_DEST: ArticleContent = {
     ],
   },
   fr: {
-    h1: 'Trincomalee Sri Lanka : plages de la cote est et port',
+    h1: 'Trincomalee Sri Lanka : plages de la côte est et port',
     lead:
-      'Trincomalee (Nilaveli, Uppuveli) est la reponse de la cote est quand la mousson du sud ouest mouille Galle et Bentota. Mai to septembre est en general la fenetre seche pour nager et snorkeler.',
-    heroAlt: 'Plage de la cote est pres de Trincomalee, Sri Lanka',
+      'Trincomalee (Nilaveli, Uppuveli) est la réponse de la côte est quand la mousson du sud ouest mouille Galle et Bentota. Mai à septembre est en général la fenêtre sèche pour nager et snorkeler.',
+    heroAlt: 'Plage de la côte est près de Trincomalee, Sri Lanka',
     sections: [
       {
-        title: 'Quand choisir la cote est',
-        body: 'Environ mai a septembre, l’est est souvent plus sec pendant que Colombo, Bentota, Mirissa et le sud ouest prennent la mousson. Des novembre, la mousson du nord est peut toucher ce versant. Ne copiez pas un itineraire sud de decembre sur Trincomalee sans verifier la saison.',
+        title: 'Quand choisir la côte est',
+        body: 'Environ mai à septembre, l’est est souvent plus sec pendant que Colombo, Bentota, Mirissa et le sud ouest prennent la mousson. Des novembre, la mousson du nord est peut toucher ce versant. Ne copiez pas un itinéraire sud de décembre sur Trincomalee sans vérifier la saison.',
       },
       {
         title: 'Plages, temples et Pigeon Island',
-        body: 'Sable clair a Nilaveli et Uppuveli, temple Koneswaram sur Swami Rock, port naturel, snorkeling saisonnier a Pigeon Island (permis et bateaux agrees). Le rythme est plus calme que Mirissa en haute saison d’hiver.\n\nDepuis le Triangle Culturel, la route est assez longue : Trincomalee merite des nuits dediees, pas un apres midi symbolique.',
+        body: 'Sable clair à Nilaveli et Uppuveli, temple Koneswaram sur Swami Rock, port naturel, snorkeling saisonnier à Pigeon Island (permis et bateaux agréés). Le rythme est plus calme que Mirissa en haute saison d’hiver.\n\nDepuis le Triangle Culturel, la route est assez longue : Trincomalee mérite des nuits dédiées, pas un après midi symbolique.',
       },
       {
-        title: 'Dans un circuit prive',
-        body: 'Ideal en juillet to aout pour les familles francaises en vacances scolaires qui veulent nager. Combinez Sigiriya puis l’est, plutot que de forcer une semaine Mirissa contre la mer.',
+        title: 'Dans un circuit privé',
+        body: 'Idéal en juillet à août pour les familles françaises en vacances scolaires qui veulent nager. Combinez Sigiriya puis l’est, plutôt que de forcer une semaine Mirissa contre la mer.',
       },
     ],
     faq: [
       {
-        q: 'Trincomalee est elle meilleure que Mirissa en aout ?',
-        a: 'Souvent oui pour nager : aout tombe dans la mousson du sud ouest. L’est est alors en general plus sec.',
+        q: 'Trincomalee est elle meilleure que Mirissa en août ?',
+        a: 'Souvent oui pour nager : août tombe dans la mousson du sud ouest. L’est est alors en général plus sec.',
       },
       {
-        q: 'Combien de nuits a Trincomalee ?',
+        q: 'Combien de nuits à Trincomalee ?',
         a: 'Deux ou trois nuits minimum : le transfert depuis Sigiriya ou Kandy est long. Une seule nuit fatigue plus qu’elle ne repose.',
       },
     ],
-    ctaTitle: 'Ajouter la cote est selon vos dates',
+    ctaTitle: 'Ajouter la côte est selon vos dates',
     ctaBody: 'Envoyez le mois de voyage. Nous choisissons ouest/sud ou Trincomalee selon la mousson.',
     ctaLabel: 'Planifier la saison',
     relatedTours: [
@@ -149,38 +149,38 @@ export const TRINCOMALEE_DEST: ArticleContent = {
   es: {
     h1: 'Trincomalee Sri Lanka: playas del este y Pigeon Island',
     lead:
-      'Trincomalee (Nilaveli, Uppuveli) es la respuesta de la costa este cuando el monzon del suroeste moja Galle y Bentota. Mayo to septiembre suele ser la ventana seca para nadar y hacer snorkel en Pigeon Island.',
+      'Trincomalee (Nilaveli, Uppuveli) es la respuesta de la costa este cuando el monzón del suroeste moja Galle y Bentota. Mayo a septiembre suele ser la ventana seca para nadar y hacer snorkel en Pigeon Island.',
     heroAlt: 'Playa de la costa este cerca de Trincomalee, Sri Lanka',
     sections: [
       {
         title: 'Cuando elegir la costa este',
-        body: 'Aprox. mayo a septiembre el este suele estar mas seco mientras Colombo, Bentota, Mirissa y el suroeste toman el monzon. Desde noviembre el monzon del noreste puede tocar este lado. No copieis un itinerario sur de diciembre en Trincomalee sin mirar la temporada.',
+        body: 'Aprox. mayo a septiembre el este suele estar más seco mientras Colombo, Bentota, Mirissa y el suroeste toman el monzón. Desde noviembre el monzón del noreste puede tocar este lado. No copieis un itinerario sur de diciembre en Trincomalee sin mirar la temporada.',
       },
       {
         title: 'Playas, templos y Pigeon Island',
-        body: 'Arena clara en Nilaveli y Uppuveli, templo Koneswaram en Swami Rock, puerto natural, snorkel de temporada en Pigeon Island (permisos y barcos autorizados). El ritmo es mas calmo que Mirissa en invierno europeo.\n\nDesde el Triangulo Cultural la carretera es larga: Trincomalee merece noches propias, no una tarde simbolica.',
+        body: 'Arena clara en Nilaveli y Uppuveli, templo Koneswaram en Swami Rock, puerto natural, snorkel de temporada en Pigeon Island (permisos y barcos autorizados). El ritmo es más calmo que Mirissa en invierno europeo.\n\nDesde el Triángulo Cultural la carretera es larga: Trincomalee merece noches propias, no una tarde simbólica.',
       },
       {
         title: 'Como incluir Trincomalee en una ruta',
-        body: 'Es una buena opcion para circuitos de 10 a 14 dias durante la temporada seca del este: Sigiriya y Kandy, despues la costa oriental y finalmente regreso hacia CMB. Intentar combinar las playas del sur y Trincomalee en siete dias suele implicar demasiadas horas de carretera.',
+        body: 'Es una buena opción para circuitos de 10 a 14 días durante la temporada seca del este: Sigiriya y Kandy, después la costa oriental y finalmente regreso hacia CMB. Intentar combinar las playas del sur y Trincomalee en siete días suele implicar demasiadas horas de carretera.',
       },
     ],
     faq: [
       {
         q: 'Trincomalee es mejor que Mirissa en agosto?',
-        a: 'A menudo si para nadar: agosto cae en el monzon del suroeste. El este suele estar mas seco.',
+        a: 'A menudo si para nadar: agosto cae en el monzón del suroeste. El este suele estar más seco.',
       },
       {
         q: 'Trincomalee o Arugam Bay?',
-        a: 'Arugam Bay es el pueblo de surf mas al sureste. Trincomalee ofrece puerto, templos y playas mas tranquilas para familias en temporada.',
+        a: 'Arugam Bay es el pueblo de surf más al sureste. Trincomalee ofrece puerto, templos y playas más tranquilas para familias en temporada.',
       },
     ],
-    ctaTitle: 'Anadir la costa este segun vuestras fechas',
-    ctaBody: 'Enviad el mes de viaje. Elegimos oeste/sur o Trincomalee segun el monzon.',
+    ctaTitle: 'Añadir la costa este según vuestras fechas',
+    ctaBody: 'Enviad el mes de viaje. Elegimos oeste/sur o Trincomalee según el monzón.',
     ctaLabel: 'Planificar la temporada',
     relatedTours: [
-      { pageId: 'tour10', label: 'Circuito 10 dias' },
-      { pageId: 'tour8', label: 'Circuito 8 dias' },
+      { pageId: 'tour10', label: 'Circuito 10 días' },
+      { pageId: 'tour8', label: 'Circuito 8 días' },
     ],
     relatedDestinations: [
       { pageId: 'destSigiriya', label: 'Sigiriya' },
@@ -188,42 +188,42 @@ export const TRINCOMALEE_DEST: ArticleContent = {
       { pageId: 'destYala', label: 'Yala' },
     ],
     relatedGuides: [
-      { pageId: 'guideBeaches', label: 'Playas segun la temporada' },
-      { pageId: 'guideBestTime', label: 'Mejor epoca' },
-      { pageId: 'marketSpain', label: 'Desde Espana' },
+      { pageId: 'guideBeaches', label: 'Playas según la temporada' },
+      { pageId: 'guideBestTime', label: 'Mejor época' },
+      { pageId: 'marketSpain', label: 'Desde España' },
     ],
   },
   pl: {
-    h1: 'Trincomalee Sri Lanka: plaze wschodniego wybrzeza',
+    h1: 'Trincomalee Sri Lanka: plażę wschodniego wybrzeża',
     lead:
-      'Trincomalee (Nilaveli, Uppuveli) to odpowiedz wschodu, gdy monsun poludniowo zachodni moczy Galle i Bentote. Maj to wrzesien to zwykle suche okno na kapiel i snorkeling przy Pigeon Island.',
-    heroAlt: 'Plaza wschodniego wybrzeza kolo Trincomalee, Sri Lanka',
+      'Trincomalee (Nilaveli, Uppuveli) to odpowiedz wschodu, gdy monsun południowo zachodni moczy Galle i Bentote. od Maja do września to zwykle suche okno na kąpiel i snorkeling przy Pigeon Island.',
+    heroAlt: 'Plaża wschodniego wybrzeża koło Trincomalee, Sri Lanka',
     sections: [
       {
-        title: 'Kiedy wybrac wschod',
-        body: 'Ok. maja to wrzesnia wschod bywa suchszy, gdy Kolombo, Bentota, Mirissa i poludniowy zachod biora monsun. Od listopada monsun polnocno wschodni moze moczyc te strone. Nie kopiujcie grudniowej trasy poludnia na Trincomalee bez sprawdzenia sezonu.',
+        title: 'Kiedy wybrać wschód',
+        body: 'Ok. maja to września wschód bywa suchszy, gdy Kolombo, Bentota, Mirissa i południowy zachód biorą monsun. Od listopada monsun północno wschodni może moczyć te stronę. Nie kopiujcie grudniowej trasy południa na Trincomalee bez sprawdzenia sezonu.',
       },
       {
-        title: 'Plaze, swiatynie i Pigeon Island',
-        body: 'Jasny piasek Nilaveli i Uppuveli, swiatynia Koneswaram na Swami Rock, naturalny port oraz sezonowy snorkeling przy Pigeon Island (wymagane pozwolenia i licencjonowane lodzie). W szczycie zimowego sezonu jest tu spokojniej niz w Mirissie.\n\nDojazd z Trojkata Kulturowego jest dlugi, dlatego warto zaplanowac w Trincomalee kilka noclegow zamiast symbolicznego popoludnia.',
+        title: 'Plażę, świątynię i Pigeon Island',
+        body: 'Jasny piasek Nilaveli i Uppuveli, świątynia Koneswaram na Swami Rock, naturalny port oraz sezonowy snorkeling przy Pigeon Island (wymagane pozwolenia i licencjonowane lodzie). W szczycie zimowego sezonu jest tu spokojniej niż w Mirissie.\n\nDojazd z Trójkąta Kulturowego jest długi, dlatego warto zaplanować w Trincomalee kilka noclegów zamiast symbolicznego popołudnia.',
       },
       {
         title: 'Trincomalee na trasie objazdu',
-        body: 'Najlepiej pasuje do 10–14-dniowej podrozy w suchym sezonie na wschodzie: Sigiriya i Kandy, potem wybrzeze wschodnie i powrot w strone CMB. Polaczenie plaz poludnia i Trincomalee w siedem dni oznacza zwykle zbyt wiele godzin jazdy.',
+        body: 'Najlepiej pasuje do 10–14-dniowej podróży w suchym sezonie na wschodzie: Sigiriya i Kandy, potem wybrzeże wschodnie i powrót w stronę CMB. Połączenie plaż południa i Trincomalee w siedem dni oznacza zwykle zbyt wiele godzin jazdy.',
       },
     ],
     faq: [
       {
-        q: 'Czy Trincomalee jest lepsze niz Mirissa w sierpniu?',
-        a: 'Czesto tak do kapieli: sierpien wpada w monsun poludniowo zachodni. Wschod bywa wtedy suchszy.',
+        q: 'Czy Trincomalee jest lepsze niż Mirissa w sierpniu?',
+        a: 'Często tak do kąpieli: sierpień wpada w monsun południowo zachodni. Wschód bywa wtedy suchszy.',
       },
       {
         q: 'Trincomalee czy Arugam Bay?',
-        a: 'Arugam Bay to miejscowosc surfingowa dalej na poludniowy wschod. Trincomalee to port, swiatynie i spokojniejsze plaze rodzinne w sezonie.',
+        a: 'Arugam Bay to miejscowość surfingowa dalej na południowy wschód. Trincomalee to port, świątynię i spokojniejsze plażę rodzinne w sezonie.',
       },
     ],
-    ctaTitle: 'Dodac wschod wedlug Waszych dat',
-    ctaBody: 'Wyslijcie miesiac wyjazdu. Wybierzemy zachod/poludnie albo Trincomalee wedlug monsunu.',
+    ctaTitle: 'Dodać wschód według Waszych dat',
+    ctaBody: 'Wyślijcie miesiąc wyjazdu. Wybierzemy zachód/południe albo Trincomalee według monsunu.',
     ctaLabel: 'Zaplanuj sezon',
     relatedTours: [
       { pageId: 'tour10', label: 'Wycieczka 10 dni' },
@@ -235,7 +235,7 @@ export const TRINCOMALEE_DEST: ArticleContent = {
       { pageId: 'destYala', label: 'Yala' },
     ],
     relatedGuides: [
-      { pageId: 'guideBeaches', label: 'Plaze wedlug sezonu' },
+      { pageId: 'guideBeaches', label: 'Plażę według sezonu' },
       { pageId: 'guideBestTime', label: 'Pogoda' },
       { pageId: 'marketPoland', label: 'Z Polski' },
     ],
@@ -243,16 +243,16 @@ export const TRINCOMALEE_DEST: ArticleContent = {
   it: {
     h1: 'Trincomalee Sri Lanka: spiagge della costa est e Pigeon Island',
     lead:
-      'Trincomalee (Nilaveli, Uppuveli) e la risposta dell’est quando il monsone sud ovest bagna Galle e Bentota. Maggio to settembre e in genere la finestra secca per nuotare e fare snorkel a Pigeon Island; Arugam Bay e piu a sud sulla stessa costa.',
+      'Trincomalee (Nilaveli, Uppuveli) e la risposta dell’est quando il monsone sud ovest bagna Galle e Bentota. Maggio a settembre e in genere la finestra secca per nuotare e fare snorkel a Pigeon Island; Arugam Bay e più a sud sulla stessa costa.',
     heroAlt: 'Spiaggia della costa est vicino a Trincomalee, Sri Lanka',
     sections: [
       {
         title: 'Quando scegliere la costa est',
-        body: 'Circa maggio to settembre l’est e spesso piu secco mentre Colombo, Bentota, Mirissa e il sud ovest prendono il monsone. Da novembre il monsone nord est puo bagnare questo lato. Non copiate un itinerario sud di dicembre su Trincomalee senza controllare la stagione.',
+        body: 'Circa maggio a settembre l’est e spesso più secco mentre Colombo, Bentota, Mirissa e il sud ovest prendono il monsone. Da novembre il monsone nord est può bagnare questo lato. Non copiate un itinerario sud di dicembre su Trincomalee senza controllare la stagione.',
       },
       {
         title: 'Spiagge, templi e Pigeon Island',
-        body: 'La sabbia chiara di Nilaveli e Uppuveli, il tempio Koneswaram su Swami Rock, il porto naturale e lo snorkeling stagionale a Pigeon Island (con permessi e barche autorizzate) sono le tappe principali. In alta stagione invernale il ritmo e piu tranquillo che a Mirissa.\n\nDal Triangolo Culturale il trasferimento e lungo: Trincomalee merita alcune notti dedicate, non una breve sosta pomeridiana.',
+        body: 'La sabbia chiara di Nilaveli e Uppuveli, il tempio Koneswaram su Swami Rock, il porto naturale e lo snorkeling stagionale a Pigeon Island (con permessi e barche autorizzate) sono le tappe principali. In alta stagione invernale il ritmo e più tranquillo che a Mirissa.\n\nDal Triangolo Culturale il trasferimento è lungo: Trincomalee merita alcune notti dedicate, non una breve sosta pomeridiana.',
       },
       {
         title: 'Inserire Trincomalee in un tour',
@@ -261,12 +261,12 @@ export const TRINCOMALEE_DEST: ArticleContent = {
     ],
     faq: [
       {
-        q: 'Trincomalee e meglio di Mirissa ad agosto?',
-        a: 'Spesso si per nuotare: agosto cade nel monsone sud ovest. L’est e in genere piu secco.',
+        q: 'Trincomalee è meglio di Mirissa ad agosto?',
+        a: 'Spesso si per nuotare: agosto cade nel monsone sud ovest. L’est e in genere più secco.',
       },
       {
         q: 'Trincomalee o Arugam Bay?',
-        a: 'Arugam Bay e il paese del surf piu a sud est. Trincomalee offre porto, templi e spiagge piu tranquille per le famiglie in stagione.',
+        a: 'Arugam Bay e il paese del surf più a sud est. Trincomalee offre porto, templi e spiagge più tranquille per le famiglie in stagione.',
       },
     ],
     ctaTitle: 'Aggiungere l’est in base alle date',

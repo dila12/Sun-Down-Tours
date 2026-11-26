@@ -73,57 +73,57 @@ export const HONEYMOON_GUIDE: ArticleContent = {
     ],
   },
   de: {
-    h1: 'Sri Lanka Flitterwochen: Private Routen fur Paare',
+    h1: 'Sri Lanka Flitterwochen: Private Routen für Paare',
     lead:
-      'Sri Lanka eignet sich fur Flitterwochen mit Kultur, Teehochland und Strand im privaten Tempo statt im Gruppentakt. Privates Fahrzeug, flexible Hotelnachte und ehrliche Fahrzeiten halten die Reise romantischvon Sigiriya Sonnenaufgangen bis zu Abenden an der Sudkuste.',
-    heroAlt: 'Private Sri Lanka Flitterwochen mit Chauffeur gefuhrter Rundreise',
+      'Sri Lanka eignet sich für Flitterwochen mit Kultur, Teehochland und Strand im privaten Tempo statt im Gruppentakt. Privates Fahrzeug, flexible Hotelnächte und ehrliche Fahrzeiten halten die Reise romantischvon Sigiriya Sonnenaufgangen bis zu Abenden an der Südküste.',
+    heroAlt: 'Private Sri Lanka Flitterwochen mit Chauffeur geführter Rundreise',
     sections: [
       {
         title: 'Warum Paare private Flitterwochen in Sri Lanka wahlen',
-        body: 'Feste Bustouren passen selten zum Tempo eines Paares. Private Chauffeur Routen lassen Sie an einem Aussichtspunkt langer bleiben, einen vollen Stopp uberspringen oder einen Spa Nachmittag einfugen, ohne mit einer grossen Gruppe zu verhandeln.\n\nDie Distanzen passen zu einer 8 to 12 Tage Route mit Cultural Triangle, Kandy oder Ella und einem Strandfinale bei Galle oder Mirissa.',
+        body: 'Feste Bustouren passen selten zum Tempo eines Paares. Private Chauffeur Routen lassen Sie an einem Aussichtspunkt langer bleiben, einen vollen Stopp überspringen oder einen Spa Nachmittag einfügen, ohne mit einer grossen Gruppe zu verhandeln.\n\nDie Distanzen passen zu einer 8 bis 12 Tage Route mit Cultural Triangle, Kandy oder Ella und einem Strandfinale bei Galle oder Mirissa.',
       },
       {
         title: 'Klassische Form einer Flitterwochen Route',
-        body: 'Viele Paare beginnen mit Sigiriya und Dambulla, fahren weiter nach Kandy, queren das Teehochland Richtung Ella, legen optional einen sanften Safari Morgen ein und enden an der Sudwestkuste. Luxusreisende wahlen oft Boutique Hotels und weniger Hotelwechsel.\n\nWir halten die Tagesfahrten ehrlichromantische Reisen scheitern, wenn jeder Tag funf Stunden Transfer ist.',
+        body: 'Viele Paare beginnen mit Sigiriya und Dambulla, fahren weiter nach Kandy, queren das Teehochland Richtung Ella, legen optional einen sanften Safari Morgen ein und enden an der Sudwestkuste. Luxusreisende wahlen oft Boutique Hotels und weniger Hotelwechsel.\n\nWir halten die Tagesfahrten ehrlichromantische Reisen scheitern, wenn jeder Tag fünf Stunden Transfer ist.',
       },
       {
-        title: 'Tempo, Privatsphare und besondere Akzente',
-        body: 'Nennen Sie uns Jahrestage, Heiratsantragsplane oder Essenswunsche fruh. Wir konnen ruhigere Hotelkategorien, spatere Starts nach langen Reisetagen und private Abendessen organisieren, wo Partner das erlauben.\n\nFotografen wollen oft Sonnenaufgang am Sigiriya oder goldene Stunde in Ellawir legen das, ohne den Rest des Tages zu uberladen.',
+        title: 'Tempo, Privatsphäre und besondere Akzente',
+        body: 'Nennen Sie uns Jahrestage, Heiratsantragsplane oder Essenswünsche früh. Wir können ruhigere Hotelkategorien, spätere Starts nach langen Reisetagen und private Abendessen organisieren, wo Partner das erlauben.\n\nFotografen wollen oft Sonnenaufgang am Sigiriya oder goldene Stunde in Ellawir legen das, ohne den Rest des Tages zu überladen.',
       },
       {
         title: 'Budget- versus Luxus Flitterwochen',
-        body: 'Beides funktioniert mit privatem Fahrer. Budget betont saubere Mittelklassehotels und ausgewahlte Eintritte; Luxus setzt auf Boutique Aufenthalte, Spa und sorgfaltig getimtes Sightseeing.\n\nAngebote listen Fahrzeug, Fahrerkosten und optionale Hotels/Safaris getrennt, damit Sie die Ausgaben steuern.',
+        body: 'Beides funktioniert mit privatem Fahrer. Budget betont saubere Mittelklassehotels und ausgewählte Eintritte; Luxus setzt auf Boutique Aufenthalte, Spa und sorgfältig getimtes Sightseeing.\n\nAngebote listen Fahrzeug, Fahrerkosten und optionale Hotels/Safaris getrennt, damit Sie die Ausgaben steuern.',
       },
       {
         title: 'Planung mit Sundown Tours',
-        body: 'Von Waskaduwa aus planen wir private Flitterwochen Runden fur Paare aus UK und Europa. Sie schreiben dasselbe Planungsteam per WhatsApp vor und wahrend der Reise.\n\nTeilen Sie Reisemonat, Hotelstil und Must seeswir antworten mit einer vorgeschlagenen Route und klaren Preisen.',
+        body: 'Von Waskaduwa aus planen wir private Flitterwochen Runden für Paare aus UK und Europa. Sie schreiben dasselbe Planungsteam per WhatsApp vor und während der Reise.\n\nTeilen Sie Reisemonat, Hotelstil und Must seeswir antworten mit einer vorgeschlagenen Route und klaren Preisen.',
       },
     ],
     faq: [
       {
-        q: 'Wie viele Tage fur Flitterwochen in Sri Lanka?',
-        a: 'Acht bis zwolf Tage passen fur die meisten Paare, die Kultur, Berge und Strand ohne Hektik wollen. Kurzere Reisen konzentrieren sich auf weniger Regionen.',
+        q: 'Wie viele Tage für Flitterwochen in Sri Lanka?',
+        a: 'Acht bis zwölf Tage passen für die meisten Paare, die Kultur, Berge und Strand ohne Hektik wollen. Kürzere Reisen konzentrieren sich auf weniger Regionen.',
       },
       {
-        q: 'Ist Sri Lanka sicher fur Flitterwochen Paare?',
-        a: 'Touristenrouten sind gut befahren. Wir nutzen Privatfahrzeuge und praktische Sicherheitshinweise; unser Sicherheitsratgeber erklart Tempel und Wildlife Etikette.',
+        q: 'Ist Sri Lanka sicher für Flitterwochen Paare?',
+        a: 'Touristenrouten sind gut befahren. Wir nutzen Privatfahrzeuge und praktische Sicherheitshinweise; unser Sicherheitsratgeber erklärt Tempel und Wildlife Etikette.',
       },
       {
-        q: 'Konnen Sie eine Safari in die Flitterwochen legen?',
+        q: 'Können Sie eine Safari in die Flitterwochen legen?',
         a: 'Jaoft ein halber Tag Jeep in Yala oder Udawalawe, so platziert, dass der Rest des Tages ruhig bleibt.',
       },
       {
         q: 'Gibt es Flughafenabholung?',
-        a: 'Ja. Privater CMB Pickup und Rucktransfer sind Standard in unseren mehrtagigen Flitterwochen Routen.',
+        a: 'Ja. Privater CMB Pickup und Rücktransfer sind Standard in unseren mehrtägigen Flitterwochen Routen.',
       },
     ],
     ctaTitle: 'Private Flitterwochen in Sri Lanka planen',
-    ctaBody: 'Nennen Sie Daten und Hotelstilwir schlagen eine Chauffeur Route mit klarer Preisubersicht vor.',
+    ctaBody: 'Nennen Sie Daten und Hotelstilwir schlagen eine Chauffeur Route mit klarer Preisübersicht vor.',
     ctaLabel: 'Kontakt',
     relatedTours: [
-      { pageId: 'tour10', label: '10 tagige Sri Lanka Tour' },
-      { pageId: 'tour8', label: '8 tagige Privattour' },
-      { pageId: 'tour7', label: '7 tagige Sri Lanka Tour' },
+      { pageId: 'tour10', label: '10 tägige Sri Lanka Tour' },
+      { pageId: 'tour8', label: '8 tägige Privattour' },
+      { pageId: 'tour7', label: '7 tägige Sri Lanka Tour' },
     ],
     relatedDestinations: [
       { pageId: 'destSigiriya', label: 'Sigiriya' },
@@ -138,56 +138,56 @@ export const HONEYMOON_GUIDE: ArticleContent = {
     ],
   },
   fr: {
-    h1: 'Lune de miel au Sri Lanka : circuits prives pour couples',
+    h1: 'Lune de miel au Sri Lanka : circuits privés pour couples',
     lead:
-      'Le Sri Lanka convient aux lunes de miel qui veulent culture, pays du the et plage sans le rythme d’un circuit de groupe. Vehicule prive, nuits d’hotel souples et journees de route realistes gardent le voyage romantiquedes levers de soleil a Sigiriya aux soirees sur la cote sud.',
-    heroAlt: 'Voyage de noces prive au Sri Lanka avec chauffeur guide',
+      'Le Sri Lanka convient aux lunes de miel qui veulent culture, pays du the et plage sans le rythme d’un circuit de groupe. Véhicule privé, nuits d’hôtel souples et journées de route réalistes gardent le voyage romantiquedes levers de soleil à Sigiriya aux soirées sur la côte sud.',
+    heroAlt: 'Voyage de noces privé au Sri Lanka avec chauffeur guide',
     sections: [
       {
-        title: 'Pourquoi les couples choisissent une lune de miel privee',
-        body: 'Les cars a horaires fixes collent rarement au rythme d’un couple. Un itineraire avec chauffeur prive permet de s’attarder a un belvedere, d’eviter une etape trop pleine ou d’ajouter un apres midi spa sans negocier avec un grand groupe.\n\nLes distances tiennent dans une route de 8 to 12 jours melant triangle culturel, Kandy ou Ella, et une fin plage pres de Galle ou Mirissa.',
+        title: 'Pourquoi les couples choisissent une lune de miel privée',
+        body: 'Les cars a horaires fixes collent rarement au rythme d’un couple. Un itinéraire avec chauffeur privé permet de s’attarder a un belvedere, d’éviter une étape trop pleine ou d’ajouter un après midi spa sans négocier avec un grand groupe.\n\nLes distances tiennent dans une route de 8 à 12 jours mêlant triangle culturel, Kandy ou Ella, et une fin plage près de Galle ou Mirissa.',
       },
       {
-        title: 'Forme classique d’un itineraire de noces',
-        body: 'Beaucoup de couples commencent par Sigiriya et Dambulla, continuent vers Kandy, traversent le pays du the vers Ella, ajoutent parfois une matinee safari douce, puis finissent sur la cote sud ouest. Les voyageurs luxe choisissent souvent des hotels boutique et moins de changements d’hotel.\n\nNous tenons les trajets quotidiens honnetesun voyage romantique echoue si chaque jour est un transfert de cinq heures.',
+        title: 'Forme classique d’un itinéraire de noces',
+        body: 'Beaucoup de couples commencent par Sigiriya et Dambulla, continuent vers Kandy, traversent le pays du the vers Ella, ajoutent parfois une matinée safari douce, puis finissent sur la côte sud ouest. Les voyageurs luxe choisissent souvent des hôtels boutique et moins de changements d’hôtel.\n\nNous tenons les trajets quotidiens honnetesun voyage romantique échoué si chaque jour est un transfert de cinq heures.',
       },
       {
-        title: 'Rythme, intimite et petites attentions',
-        body: 'Indiquez tot anniversaires, projets de demande en mariage ou regimes. Nous pouvons viser des hotels plus calmes, des departs plus tardifs apres de longs voyages, et des diners prives quand les partenaires le permettent.\n\nLes photographes veulent souvent le lever de soleil a Sigiriya ou l’heure doree a Ellanous le calons sans surcharger le reste de la journee.',
+        title: 'Rythme, intimité et petites attentions',
+        body: 'Indiquez tôt anniversaires, projets de demande en mariage ou régimes. Nous pouvons viser des hôtels plus calmes, des départs plus tardifs après de longs voyages, et des diners privés quand les partenaires le permettent.\n\nLes photographes veulent souvent le lever de soleil à Sigiriya où l’heure dorée à Ellanous le calons sans surcharger le reste de la journée.',
       },
       {
         title: 'Lune de miel budget ou luxe',
-        body: 'Les deux fonctionnent avec un chauffeur prive. Le budget mise sur des hotels milieu de gamme propres et des billets d’entree choisis ; le luxe sur des sejours boutique, le spa et des visites bien minutees.\n\nLes devis separent vehicule, frais de chauffeur et hotels/safaris optionnels pour que vous maitrisiez le budget.',
+        body: 'Les deux fonctionnent avec un chauffeur privé. Le budget mise sur des hôtels milieu de gamme propres et des billets d’entrée choisis ; le luxe sur des séjours boutique, le spa et des visites bien minutees.\n\nLes devis séparent véhicule, frais de chauffeur et hôtels/safaris optionnels pour que vous maitrisiez le budget.',
       },
       {
         title: 'Planifier avec Sundown Tours',
-        body: 'Bases a Waskaduwa, nous concevons des circuits de noces prives pour des couples du Royaume Uni et d’Europe. Vous ecrivez a la meme equipe sur WhatsApp avant et pendant le voyage.\n\nPartagez le mois, le style d’hotel et la liste des incontournablesnous repondons avec une route proposee et des prix clairs.',
+        body: 'Bases à Waskaduwa, nous concevons des circuits de noces privés pour des couples du Royaume Uni et d’Europe. Vous écrivez à la même équipe sur WhatsApp avant et pendant le voyage.\n\nPartagez le mois, le style d’hôtel et la liste des incontournablesnous répondons avec une route proposée et des prix clairs.',
       },
     ],
     faq: [
       {
         q: 'Combien de jours pour une lune de miel au Sri Lanka ?',
-        a: 'Huit a douze jours conviennent a la plupart des couples qui veulent culture, collines et plage sans se presser. Les sejours plus courts se concentrent sur moins de regions.',
+        a: 'Huit a douze jours conviennent à la plupart des couples qui veulent culture, collines et plage sans se presser. Les séjours plus courts se concentrent sur moins de régions.',
       },
       {
         q: 'Le Sri Lanka est il sur pour un couple en lune de miel ?',
-        a: 'Les routes touristiques sont frequentees. Nous utilisons des vehicules prives et des conseils pratiques ; notre guide securite couvre temples et faune.',
+        a: 'Les routes touristiques sont fréquentées. Nous utilisons des véhicules privés et des conseils pratiques ; notre guide sécurité couvre temples et faune.',
       },
       {
         q: 'Pouvez vous inclure un safari ?',
-        a: 'Ouisouvent une demi journee en jeep a Yala ou Udawalawe, placee pour que le reste du jour reste calme.',
+        a: 'Ouisouvent une demi journée en jeep à Yala ou Udawalawe, placée pour que le reste du jour reste calme.',
       },
       {
-        q: 'Proposez vous la prise en charge a l’aeroport ?',
-        a: 'Oui. Pickup et retour CMB prives sont standard sur nos itineraires de noces de plusieurs jours.',
+        q: 'Proposez vous la prise en charge à l’aéroport ?',
+        a: 'Oui. Pickup et retour CMB privés sont standard sur nos itinéraires de noces de plusieurs jours.',
       },
     ],
-    ctaTitle: 'Planifier une lune de miel privee au Sri Lanka',
+    ctaTitle: 'Planifier une lune de miel privée au Sri Lanka',
     ctaBody: 'Indiquez dates et style d’hotelnous proposons une route chauffeur avec des prix transparents.',
     ctaLabel: 'Nous contacter',
     relatedTours: [
       { pageId: 'tour10', label: 'Circuit 10 jours au Sri Lanka' },
-      { pageId: 'tour8', label: 'Circuit prive 8 jours' },
+      { pageId: 'tour8', label: 'Circuit privé 8 jours' },
       { pageId: 'tour7', label: 'Circuit 7 jours au Sri Lanka' },
     ],
     relatedDestinations: [
@@ -197,9 +197,9 @@ export const HONEYMOON_GUIDE: ArticleContent = {
       { pageId: 'destYala', label: 'Yala' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Meilleure periode' },
+      { pageId: 'guideBestTime', label: 'Meilleure période' },
       { pageId: 'guideBeaches', label: 'Guide des plages' },
-      { pageId: 'guidePrivateDriver', label: 'Guide chauffeur prive' },
+      { pageId: 'guidePrivateDriver', label: 'Guide chauffeur privé' },
     ],
   },
   it: {
@@ -209,8 +209,8 @@ export const HONEYMOON_GUIDE: ArticleContent = {
     heroAlt: 'Viaggio di nozze privato in Sri Lanka con autista guida',
     sections: [
       {
-        title: 'Perche le coppie scelgono una luna di miele privata',
-        body: 'I pullman a orario fisso raramente coincidono con il ritmo di una coppia. Un itinerario con autista privato permette di restare a un belvedere, saltare una tappa affollata o aggiungere un pomeriggio spa senza trattare con un grande gruppo.\n\nLe distanze stanno in una rotta di 8 to 12 giorni che mescola Triangolo Culturale, Kandy o Ella e un finale spiaggia vicino a Galle o Mirissa.',
+        title: 'Perché le coppie scelgono una luna di miele privata',
+        body: 'I pullman a orario fisso raramente coincidono con il ritmo di una coppia. Un itinerario con autista privato permette di restare a un belvedere, saltare una tappa affollata o aggiungere un pomeriggio spa senza trattare con un grande gruppo.\n\nLe distanze stanno in una rotta di 8 a 12 giorni che mescola Triangolo Culturale, Kandy o Ella e un finale spiaggia vicino a Galle o Mirissa.',
       },
       {
         title: 'Forma classica di un itinerario di nozze',
@@ -218,7 +218,7 @@ export const HONEYMOON_GUIDE: ArticleContent = {
       },
       {
         title: 'Ritmo, privacy e tocchi speciali',
-        body: 'Diteci presto anniversari, piani di proposta o esigenze alimentari. Possiamo scegliere categorie d’hotel piu quiete, partenze piu tarde dopo lunghi viaggi e cene private dove i partner lo consentono.\n\nI fotografi spesso vogliono l’alba a Sigiriya o l’ora d’oro a Ellale inseriamo senza riempire il resto della giornata.',
+        body: 'Diteci presto anniversari, piani di proposta o esigenze alimentari. Possiamo scegliere categorie d’hotel più quiete, partenze più tarde dopo lunghi viaggi e cene private dove i partner lo consentono.\n\nI fotografi spesso vogliono l’alba a Sigiriya o l’ora d’oro a Ellale inseriamo senza riempire il resto della giornata.',
       },
       {
         title: 'Luna di miele budget o lusso',
@@ -232,19 +232,19 @@ export const HONEYMOON_GUIDE: ArticleContent = {
     faq: [
       {
         q: 'Quanti giorni per una luna di miele in Sri Lanka?',
-        a: 'Otto dodici giorni vanno bene per la maggior parte delle coppie che vogliono cultura, colline e spiaggia senza fretta. Viaggi piu corti si concentrano su meno regioni.',
+        a: 'Otto dodici giorni vanno bene per la maggior parte delle coppie che vogliono cultura, colline e spiaggia senza fretta. Viaggi più corti si concentrano su meno regioni.',
       },
       {
-        q: 'Lo Sri Lanka e sicuro per le coppie in luna di miele?',
+        q: 'Lo Sri Lanka è sicuro per le coppie in luna di miele?',
         a: 'Le rotte turistiche sono frequentate. Usiamo veicoli privati e consigli pratici; la guida alla sicurezza copre templi e fauna.',
       },
       {
         q: 'Potete inserire un safari?',
-        a: 'Sispesso mezza giornata in jeep a Yala o Udawalawe, piazzata perche il resto del giorno resti rilassato.',
+        a: 'Sispesso mezza giornata in jeep a Yala o Udawalawe, piazzata perché il resto del giorno resti rilassato.',
       },
       {
         q: 'Offrite il ritiro in aeroporto?',
-        a: 'Si. Pickup e ritorno CMB privati sono standard sui nostri itinerari di nozze di piu giorni.',
+        a: 'Si. Pickup e ritorno CMB privati sono standard sui nostri itinerari di nozze di più giorni.',
       },
     ],
     ctaTitle: 'Pianifica una luna di miele privata in Sri Lanka',
@@ -270,55 +270,55 @@ export const HONEYMOON_GUIDE: ArticleContent = {
   es: {
     h1: 'Luna de miel en Sri Lanka: rutas privadas para parejas',
     lead:
-      'Sri Lanka encaja con lunas de miel que quieren cultura, pais del te y playa sin el ritmo de un tour de grupo. Vehiculo privado, noches de hotel flexibles y dias de conduccion realistas mantienen el viaje romanticode amaneceres en Sigiriya a atardeceres en la costa sur.',
-    heroAlt: 'Viaje de novios privado por Sri Lanka con chofer guia',
+      'Sri Lanka encaja con lunas de miel que quieren cultura, país del te y playa sin el ritmo de un tour de grupo. Vehículo privado, noches de hotel flexibles y días de conducción realistas mantienen el viaje romanticode amaneceres en Sigiriya a atardeceres en la costa sur.',
+    heroAlt: 'Viaje de novios privado por Sri Lanka con chofer guía',
     sections: [
       {
         title: 'Por que las parejas eligen una luna de miel privada',
-        body: 'Los autocares de horario fijo rara vez coinciden con el ritmo de una pareja. Un itinerario con chofer privado permite quedarse en un mirador, saltarse una parada llena o anadir una tarde de spa sin negociar con un grupo grande.\n\nLas distancias caben en una ruta de 8 to 12 dias que mezcla Triangulo Cultural, Kandy o Ella y un final de playa cerca de Galle o Mirissa.',
+        body: 'Los autocares de horario fijo rara vez coinciden con el ritmo de una pareja. Un itinerario con chofer privado permite quedarse en un mirador, saltarse una parada llena o añadir una tarde de spa sin negociar con un grupo grande.\n\nLas distancias caben en una ruta de 8 a 12 días que mezcla Triángulo Cultural, Kandy o Ella y un final de playa cerca de Galle o Mirissa.',
       },
       {
-        title: 'Forma clasica de una ruta de novios',
-        body: 'Muchas parejas empiezan por Sigiriya y Dambulla, siguen a Kandy, cruzan el pais del te hacia Ella, anaden a veces una manana de safari suave y terminan en la costa suroeste. Quien busca lujo suele elegir hoteles boutique y menos cambios de hotel.\n\nMantenemos los trayectos diarios honestosun viaje romantico falla si cada dia es un traslado de cinco horas.',
+        title: 'Forma clásica de una ruta de novios',
+        body: 'Muchas parejas empiezan por Sigiriya y Dambulla, siguen a Kandy, cruzan el país del te hacia Ella, añaden a veces una mañana de safari suave y terminan en la costa suroeste. Quien busca lujo suele elegir hoteles boutique y menos cambios de hotel.\n\nMantenemos los trayectos diarios honestosun viaje romántico falla si cada día es un traslado de cinco horas.',
       },
       {
         title: 'Ritmo, intimidad y detalles especiales',
-        body: 'Cuentenos pronto aniversarios, planes de peticion de mano o dietas. Podemos apuntar a categorias de hotel mas tranquilas, salidas mas tardias tras viajes largos y cenas privadas cuando los socios lo permiten.\n\nLos fotografos suelen querer el amanecer en Sigiriya o la hora dorada en Ellalo encajamos sin saturar el resto del dia.',
+        body: 'Cuéntenos pronto aniversarios, planes de petición de mano o dietas. Podemos apuntar a categorías de hotel más tranquilas, salidas más tardías tras viajes largos y cenas privadas cuando los socios lo permiten.\n\nLos fotógrafos suelen querer el amanecer en Sigiriya o la hora dorada en Ellalo encajamos sin saturar el resto del día.',
       },
       {
         title: 'Luna de miel presupuesto o lujo',
-        body: 'Ambas funcionan con chofer privado. El presupuesto enfatiza hoteles mid range limpios y entradas selectivas; el lujo, estancias boutique, spa y visitas bien cronometradas.\n\nLos presupuestos separan vehiculo, gastos de chofer y hoteles/safaris opcionales para que controle el gasto.',
+        body: 'Ambas funcionan con chofer privado. El presupuesto enfatiza hoteles mid range limpios y entradas selectivas; el lujo, estancias boutique, spa y visitas bien cronometradas.\n\nLos presupuestos separan vehículo, gastos de chofer y hoteles/safaris opcionales para que controle el gasto.',
       },
       {
         title: 'Planificar con Sundown Tours',
-        body: 'Desde Waskaduwa disenamos circuitos de novios privados para parejas del Reino Unido y Europa. Escribe al mismo equipo por WhatsApp antes y durante el viaje.\n\nComparta mes, estilo de hotel y lista de imprescindiblesrespondemos con una ruta propuesta y precios claros.',
+        body: 'Desde Waskaduwa diseñamos circuitos de novios privados para parejas del Reino Unido y Europa. Escribe al mismo equipo por WhatsApp antes y durante el viaje.\n\nComparta mes, estilo de hotel y lista de imprescindiblesrespondemos con una ruta propuesta y precios claros.',
       },
     ],
     faq: [
       {
-        q: 'Cuantos dias para una luna de miel en Sri Lanka?',
-        a: 'Ocho a doce dias van bien para la mayoria de parejas que quieren cultura, colinas y playa sin prisa. Viajes mas cortos se centran en menos regiones.',
+        q: 'Cuantos días para una luna de miel en Sri Lanka?',
+        a: 'Ocho a doce días van bien para la mayoría de parejas que quieren cultura, colinas y playa sin prisa. Viajes más cortos se centran en menos regiones.',
       },
       {
         q: 'Es seguro Sri Lanka para parejas de luna de miel?',
-        a: 'Las rutas turisticas estan muy transitadas. Usamos vehiculos privados y consejos practicos; nuestra guia de seguridad cubre templos y fauna.',
+        a: 'Las rutas turísticas están muy transitadas. Usamos vehículos privados y consejos prácticos; nuestra guía de seguridad cubre templos y fauna.',
       },
       {
         q: 'Podeis incluir un safari?',
-        a: 'Sia menudo media jornada en jeep en Yala o Udawalawe, colocada para que el resto del dia siga relajado.',
+        a: 'Sia menudo media jornada en jeep en Yala o Udawalawe, colocada para que el resto del día siga relajado.',
       },
       {
         q: 'Ofreceis recogida en el aeropuerto?',
-        a: 'Si. Pickup y regreso CMB privados son estandar en nuestros itinerarios de novios de varios dias.',
+        a: 'Si. Pickup y regreso CMB privados son estándar en nuestros itinerarios de novios de varios días.',
       },
     ],
     ctaTitle: 'Planificar una luna de miel privada en Sri Lanka',
     ctaBody: 'Indique fechas y estilo de hotel: proponemos una ruta con chofer y precios transparentes.',
     ctaLabel: 'Contactar',
     relatedTours: [
-      { pageId: 'tour10', label: 'Circuito 10 dias por Sri Lanka' },
-      { pageId: 'tour8', label: 'Circuito privado 8 dias' },
-      { pageId: 'tour7', label: 'Circuito 7 dias por Sri Lanka' },
+      { pageId: 'tour10', label: 'Circuito 10 días por Sri Lanka' },
+      { pageId: 'tour8', label: 'Circuito privado 8 días' },
+      { pageId: 'tour7', label: 'Circuito 7 días por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destSigiriya', label: 'Sigiriya' },
@@ -327,58 +327,58 @@ export const HONEYMOON_GUIDE: ArticleContent = {
       { pageId: 'destYala', label: 'Yala' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Mejor epoca' },
-      { pageId: 'guideBeaches', label: 'Guia de playas' },
-      { pageId: 'guidePrivateDriver', label: 'Guia de chofer privado' },
+      { pageId: 'guideBestTime', label: 'Mejor época' },
+      { pageId: 'guideBeaches', label: 'Guía de playas' },
+      { pageId: 'guidePrivateDriver', label: 'Guía de chofer privado' },
     ],
   },
   pl: {
-    h1: 'Miesiac miodowy na Sri Lance: prywatne trasy dla par',
+    h1: 'Miesiąc miodowy na Sri Lance: prywatne trasy dla par',
     lead:
-      'Sri Lanka pasuje do miesiaca miodowego z kultura, krajem herbaty i plaza bez tempa grupowego touru. Prywatny pojazd, elastyczne noce hotelowe i realistyczne dni jazdy trzymaja podroz romantycznaod wschodow slonca w Sigiriyi po wieczory na poludniowym wybrzezu.',
-    heroAlt: 'Prywatny miesiac miodowy na Sri Lance z kierowca przewodnikiem',
+      'Sri Lanka pasuje do miesiąca miodowego z kultura, krajem herbaty i plaża bez tempa grupowego touru. Prywatny pojazd, elastyczne noce hotelowe i realistyczne dni jazdy trzymają podróż romantycznaod wschodow słońca w Sigiriyi po wieczory na południowym wybrzeżu.',
+    heroAlt: 'Prywatny miesiąc miodowy na Sri Lance z kierowca przewodnikiem',
     sections: [
       {
-        title: 'Dlaczego pary wybieraja prywatny miesiac miodowy',
-        body: 'Sztywne autobusy rzadko trafiaja w tempo pary. Prywatna trasa z kierowca pozwala zostac dluzej przy widoku, pominac tloczny przystanek albo dodac popoludnie spa bez negocjacji z duza grupa.\n\nOdleglosci mieszcza sie w 8 to 12 dniowej trasie laczacej Trojkat Kulturowy, Kandy lub Elle i final plazowy kolo Galle lub Mirissy.',
+        title: 'Dlaczego pary wybierają prywatny miesiąc miodowy',
+        body: 'Sztywne autobusy rzadko trafiają w tempo pary. Prywatna trasa z kierowca pozwala zostać dłużej przy widoku, pominąć tloczny przystanek albo dodać popołudnie spa bez negocjacji z dużą grupa.\n\nOdleglosci mieszczą się w 8 do 12 dniowej trasie łączącej Trójkąt Kulturowy, Kandy lub Elle i final plażowy koło Galle lub Mirissy.',
       },
       {
-        title: 'Klasyczny ksztalt trasy miesiaca miodowego',
-        body: 'Wiele par zaczyna od Sigiriyi i Dambulli, jedzie do Kandy, przecina kraj herbaty w strone Elli, czasem dodaje lagodny poranek safari i konczy na poludniowo zachodnim wybrzezu. Goscie luksusowi czesto wybieraja hotele boutique i mniej zmian hotelu.\n\nTrzymamy dzienne jazdy uczciwieromantyczna podroz pada, gdy kazdy dzien to piec godzin transferu.',
+        title: 'Klasyczny kształt trasy miesiąca miodowego',
+        body: 'Wiele par zaczyna od Sigiriyi i Dambulli, jedzie do Kandy, przecina kraj herbaty w stronę Elli, czasem dodaje łagodny poranek safari i kończy na południowo zachodnim wybrzeżu. Goście luksusowi często wybierają hotele boutique i mniej zmian hotelu.\n\nTrzymamy dzienne jazdy uczciwieromantyczna podróż pada, gdy każdy dzień to pięć godzin transferu.',
       },
       {
-        title: 'Tempo, prywatnosc i drobne akcenty',
-        body: 'Wczesnie podajcie rocznice, plany oswiadczyn albo diety. Mozemy celowac w spokojniejsze kategorie hoteli, pozniejsze starty po dlugich podrozach i prywatne kolacje, gdy partnerzy na to pozwalaja.\n\nFotografowie czesto chca wschod w Sigiriyi albo zlota godzine w Elliwpinamy to bez przeladowania reszty dnia.',
+        title: 'Tempo, prywatność i drobne akcenty',
+        body: 'Wcześnie podajcie rocznicę, plany oswiadczyn albo diety. Możemy celować w spokojniejsze kategorie hoteli, późniejsze starty po długich podróżach i prywatne kolacje, gdy partnerzy na to pozwalają.\n\nFotografowie często chcą wschód w Sigiriyi albo złota godzinę w Elliwpinamy to bez przeładowania reszty dnia.',
       },
       {
-        title: 'Miesiac miodowy budzetowy albo luksusowy',
-        body: 'Oba dzialaja z prywatnym kierowca. Budzet stawia na czyste hotele sredniej klasy i wybrane bilety wstepu; luksus na boutique, spa i starannie ustawione zwiedzanie.\n\nWyceny rozdzielaja pojazd, koszty kierowcy i opcjonalne hotele/safari, zebyscie kontrolowali wydatek.',
+        title: 'Miesiąc miodowy budżetowy albo luksusowy',
+        body: 'Oba działają z prywatnym kierowca. Budżet stawia na czyste hotele średniej klasy i wybrane bilety wstępu; luksus na boutique, spa i starannie ustawione zwiedzanie.\n\nWyceny rozdzielają pojazd, koszty kierowcy i opcjonalne hotele/safari, żebyście kontrolowali wydatek.',
       },
       {
         title: 'Planowanie z Sundown Tours',
-        body: 'Z Waskaduwa planujemy prywatne petle miesiaca miodowego dla par z UK i Europy. Piszecie do tego samego zespolu na WhatsApp przed i w trakcie podrozy.\n\nPodajcie miesiac, styl hotelu i liste must seeodpisujemy propozycja trasy i jasnymi cenami.',
+        body: 'Z Waskaduwa planujemy prywatne pętlę miesiąca miodowego dla par z UK i Europy. Piszecie do tego samego zespołu na WhatsApp przed i w trakcie podróży.\n\nPodajcie miesiąc, styl hotelu i listę must seeodpisujemy propozycja trasy i jasnymi cenami.',
       },
     ],
     faq: [
       {
-        q: 'Ile dni na miesiac miodowy na Sri Lance?',
-        a: 'Osiem do dwunastu dni pasuje wiekszosci par, ktore chca kulture, wzgorza i plaze bez pospiechu. Krotsze wyjazdy skupiaja sie na mniejszej liczbie regionow.',
+        q: 'Ile dni na miesiąc miodowy na Sri Lance?',
+        a: 'Osiem do dwunastu dni pasuje większości par, które chcą kulturę, wzgórza i plażę bez pośpiechu. Krótsze wyjazdy skupiają się na mniejszej liczbie regionów.',
       },
       {
-        q: 'Czy Sri Lanka jest bezpieczna dla par w miesiacu miodowym?',
-        a: 'Trasy turystyczne sa uczeszczane. Jezdzimy prywatnymi pojazdami i dajemy praktyczne wskazowki; przewodnik bezpieczenstwa obejmuje swiatynie i dzika przyrode.',
+        q: 'Czy Sri Lanka jest bezpieczna dla par w miesiącu miodowym?',
+        a: 'Trasy turystyczne są uczeszczane. Jeździmy prywatnymi pojazdami i dajemy praktyczne wskazówki; przewodnik bezpieczeństwa obejmuje świątynię i dzika przyrodę.',
       },
       {
-        q: 'Czy mozecie wstawic safari?',
-        a: 'Takczesto pol dnia jeepa w Yala lub Udawalawe, tak ulozone, by reszta dnia zostala spokojna.',
+        q: 'Czy możecie wstawić safari?',
+        a: 'Takczesto pol dnia jeepa w Yala lub Udawalawe, tak ułożone, by reszta dnia została spokojna.',
       },
       {
-        q: 'Czy jest odbior z lotniska?',
-        a: 'Tak. Prywatny pickup i powrot CMB sa standardem w naszych wielodniowych trasach miesiaca miodowego.',
+        q: 'Czy jest odbiór z lotniska?',
+        a: 'Tak. Prywatny pickup i powrót CMB są standardem w naszych wielodniowych trasach miesiąca miodowego.',
       },
     ],
-    ctaTitle: 'Zaplanuj prywatny miesiac miodowy na Sri Lance',
-    ctaBody: 'Podajcie daty i styl hoteluzaproponujemy trase z kierowca i przejrzyste ceny.',
+    ctaTitle: 'Zaplanuj prywatny miesiąc miodowy na Sri Lance',
+    ctaBody: 'Podajcie daty i styl hoteluzaproponujemy trasę z kierowca i przejrzyste ceny.',
     ctaLabel: 'Kontakt',
     relatedTours: [
       { pageId: 'tour10', label: '10 dniowa wycieczka po Sri Lance' },
@@ -392,8 +392,8 @@ export const HONEYMOON_GUIDE: ArticleContent = {
       { pageId: 'destYala', label: 'Yala' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Najlepszy czas na podroz' },
-      { pageId: 'guideBeaches', label: 'Przewodnik po plazach' },
+      { pageId: 'guideBestTime', label: 'Najlepszy czas na podróż' },
+      { pageId: 'guideBeaches', label: 'Przewodnik po plażach' },
       { pageId: 'guidePrivateDriver', label: 'Przewodnik prywatnego kierowcy' },
     ],
   },

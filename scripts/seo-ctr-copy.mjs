@@ -224,7 +224,7 @@ export const SEO_CTR_COPY = {
     },
     about: {
       title: "Über Sundown Tours | Privatreisen seit 1992",
-      description: "Sundown Tours plant seit 1992 private Rundreisen mit Fahrer auf Sri Lanka. Lokales Team für europaische Gaste. Jetzt anfragen für Ihr Angebot.",
+      description: "Sundown Tours plant seit 1992 private Rundreisen mit Fahrer auf Sri Lanka. Lokales Team für europäische Gäste. Jetzt anfragen für Ihr Angebot.",
       keywords: "Sundown Tours, Sri Lanka Reiseveranstalter, Privatreise seit 1992, lokaler Fahrer",
     },
     contact: {
@@ -298,9 +298,9 @@ export const SEO_CTR_COPY = {
       keywords: "Sri Lanka Ziele, Ella Sigiriya Yala, Privatreise Orte, Galle Mirissa",
     },
     guides: {
-      title: "Sri Lanka Reisefuhrer | Tipps für Privatreisen",
+      title: "Sri Lanka Reiseführer | Tipps für Privatreisen",
       description: "Praktische Guides: beste Reisezeit, Tipps zum privaten Fahrer und Visa-Grundlagen für Europa. Besser planen. Jetzt anfragen. Lokales Team vor Ort.",
-      keywords: "Sri Lanka Reisefuhrer, beste Reisezeit, privater Fahrer Tipps, Visa Sri Lanka",
+      keywords: "Sri Lanka Reiseführer, beste Reisezeit, privater Fahrer Tipps, Visa Sri Lanka",
     },
     destElla: {
       title: "Ella Sri Lanka | Nine Arch Bridge & Teeland",
@@ -314,7 +314,7 @@ export const SEO_CTR_COPY = {
     },
     destYala: {
       title: "Yala Nationalpark | Private Safari Tipps",
-      description: "Yala-Jeepsafari auf Privatreise: Leoparden-Chancen, Gate-Zeiten und Kombination mit Ella oder Kuste. Jetzt anfragen für Ihr Datum. Seit 1992.",
+      description: "Yala-Jeepsafari auf Privatreise: Leoparden-Chancen, Gate-Zeiten und Kombination mit Ella oder Küste. Jetzt anfragen für Ihr Datum. Seit 1992.",
       keywords: "Yala Nationalpark, Yala Safari, Leopard Safari Sri Lanka, Privatsafari",
     },
     destKandy: {
@@ -334,12 +334,12 @@ export const SEO_CTR_COPY = {
     },
     guideBestTime: {
       title: "Beste Reisezeit Sri Lanka | Saison-Guide",
-      description: "Wann Sri Lanka bereisen: Trockenfenster je Kuste und Hügelland, Monsun-Hinweise und Routenwechsel. Jetzt anfragen für Ihre Daten. Fuer Gäste aus Europa.",
+      description: "Wann Sri Lanka bereisen: Trockenfenster je Küste und Hügelland, Monsun-Hinweise und Routenwechsel. Jetzt anfragen für Ihre Daten. Fuer Gäste aus Europa.",
       keywords: "beste Reisezeit Sri Lanka, Wetter Sri Lanka, Monsun, Trockenzeit Tour",
     },
     guidePrivateDriver: {
       title: "Privater Fahrer Sri Lanka | Chauffeur-Guide",
-      description: "Was ein privater Fahrer auf Sri Lanka umfasst: Fahrzeug, Tempo, Hotelstops und typische Ablaufe für Europa-Gaste. Jetzt anfragen. Lokales Team vor Ort.",
+      description: "Was ein privater Fahrer auf Sri Lanka umfasst: Fahrzeug, Tempo, Hotelstops und typische Abläufe für Europa-Gäste. Jetzt anfragen. Lokales Team vor Ort.",
       keywords: "privater Fahrer Sri Lanka, Chauffeur Guide, Privatreise mit Fahrer",
     },
     guideVisa: {
@@ -354,11 +354,11 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Stornobedingungen | Sundown Tours Sri Lanka",
-      description: "Stornoregeln für private Sri Lanka Touren. Kostenlose Stornierung ist oft bis 14 Tage vor Start moglich. Details lesen, dann anfragen. Sicher planen.",
+      description: "Stornoregeln für private Sri Lanka Touren. Kostenlose Stornierung ist oft bis 14 Tage vor Start möglich. Details lesen, dann anfragen. Sicher planen.",
       keywords: "Storno Sri Lanka Tour, kostenlos stornieren 14 Tage, Sundown Tours Policy",
     },
     restaurants: {
-      title: "Essen auf Sri Lanka | Kuste und Tour Tipps",
+      title: "Essen auf Sri Lanka | Küste und Tour Tipps",
       description: "Wo Gäste auf Privatreisen essen: Meeresfrüchte an der Küste, Reis und Curry sowie das Sundown Beach Restaurant in Waskaduwa. Jetzt anfragen.",
       keywords: "Restaurants Sri Lanka, Sundown Beach Restaurant, Essen auf Rundreise",
     },
@@ -416,18 +416,18 @@ export const SEO_CTR_COPY = {
     },
     services: {
       title: "Chauffeur privé & services circuits | Sri Lanka",
-      description: "Circuits avec chauffeur, sejours sur mesure et excursions d une journée a Sri Lanka. Rythme flexible, accueil aéroport. Demandez un devis. Depuis 1992.",
+      description: "Circuits avec chauffeur, séjours sur mesure et excursions d une journée à Sri Lanka. Rythme flexible, accueil aéroport. Demandez un devis. Depuis 1992.",
       keywords: "chauffeur Sri Lanka, circuit sur mesure, excursion journée, service privé",
     },
     about: {
       title: "A propos de Sundown Tours | Depuis 1992",
-      description: "Sundown Tours organise des circuits privés avec chauffeur a Sri Lanka depuis 1992. Équipe locale pour voyageurs europeens. Demandez un devis.",
+      description: "Sundown Tours organise des circuits privés avec chauffeur à Sri Lanka depuis 1992. Équipe locale pour voyageurs européens. Demandez un devis.",
       keywords: "Sundown Tours, agence Sri Lanka, circuits privés depuis 1992, chauffeur local",
     },
     contact: {
       title: "Contact Sundown Tours | Devis Sri Lanka gratuit",
-      description: "Preparez un circuit privé Sri Lanka avec chauffeur. Indiquez dates et style; reponse sous un jour en general. Équipe depuis 1992. Demandez un devis.",
-      keywords: "contact circuit Sri Lanka, devis gratuit, reserver chauffeur Sri Lanka",
+      description: "Préparez un circuit privé Sri Lanka avec chauffeur. Indiquez dates et style; réponse sous un jour en général. Équipe depuis 1992. Demandez un devis.",
+      keywords: "contact circuit Sri Lanka, devis gratuit, réserver chauffeur Sri Lanka",
     },
     tour7: {
       title: "Circuit privé 7 jours | Wilpattu & Mirissa",
@@ -496,12 +496,12 @@ export const SEO_CTR_COPY = {
     },
     guides: {
       title: "Guides voyage Sri Lanka | Conseils circuit privé",
-      description: "Guides pratiques: meilleure periode, conseils chauffeur privé et bases visa pour l Europe. Mieux preparer. Demandez un devis. Voyageurs d’Europe bienvenus.",
-      keywords: "guide voyage Sri Lanka, meilleure periode, chauffeur privé, visa Sri Lanka",
+      description: "Guides pratiques: meilleure période, conseils chauffeur privé et bases visa pour l Europe. Mieux préparer. Demandez un devis. Voyageurs d’Europe bienvenus.",
+      keywords: "guide voyage Sri Lanka, meilleure période, chauffeur privé, visa Sri Lanka",
     },
     destElla: {
       title: "Ella Sri Lanka | Nine Arch Bridge & collines",
-      description: "Preparez Ella: Nine Arch Bridge, Little Adams Peak et the pour une journée ou un sejour. Avec chauffeur. Demandez un devis. Équipe locale sur place.",
+      description: "Préparez Ella: Nine Arch Bridge, Little Adams Peak et the pour une journée ou un séjour. Avec chauffeur. Demandez un devis. Équipe locale sur place.",
       keywords: "Ella Sri Lanka, Nine Arch Bridge, Little Adams Peak, tour privé Ella",
     },
     destSigiriya: {
@@ -511,52 +511,52 @@ export const SEO_CTR_COPY = {
     },
     destYala: {
       title: "Parc national de Yala | Safari privé conseils",
-      description: "Safari jeep à Yala en circuit privé: chances leopard, horaires et lien avec Ella ou la cote. Demandez un devis pour vos dates. Demandez un devis.",
+      description: "Safari jeep à Yala en circuit privé: chances leopard, horaires et lien avec Ella ou la côte. Demandez un devis pour vos dates. Demandez un devis.",
       keywords: "Yala parc national, safari Yala, leopard Sri Lanka, safari privé",
     },
     destKandy: {
       title: "Kandy Sri Lanka | Temple de la Dent guide",
-      description: "Decouvrir Kandy: Temple de la Dent, lac et porte des collines en circuit privé avec chauffeur. Conseils pratiques. Demandez un devis. Chauffeur privé.",
+      description: "Découvrir Kandy: Temple de la Dent, lac et porte des collines en circuit privé avec chauffeur. Conseils pratiques. Demandez un devis. Chauffeur privé.",
       keywords: "Kandy Sri Lanka, Temple de la Dent, tour privé Kandy, collines",
     },
     destGalle: {
-      title: "Fort de Galle Sri Lanka | Cote sud privée",
+      title: "Fort de Galle Sri Lanka | Côte sud privée",
       description: "Fort de Galle, phare et plages du sud en excursion ou circuit multi-jours avec chauffeur. Rythme calme. Demandez un devis. Équipe locale sur place.",
       keywords: "Fort de Galle, Galle Sri Lanka, côte sud privé, excursion Galle",
     },
     destMirissa: {
       title: "Mirissa Sri Lanka | Plage & saison baleines",
-      description: "Mirissa: plage, saison d observation des baleines et lien avec Galle ou un sejour sud en circuit privé. Demandez un devis. Équipe locale sur place.",
+      description: "Mirissa: plage, saison d observation des baleines et lien avec Galle ou un séjour sud en circuit privé. Demandez un devis. Équipe locale sur place.",
       keywords: "Mirissa Sri Lanka, plage Mirissa, baleines Mirissa, côte sud tour",
     },
     guideBestTime: {
-      title: "Meilleure periode Sri Lanka | Guide saisons",
-      description: "Quand partir a Sri Lanka: fenetres seches par côte et collines, mousson et routes adaptees. Demandez un devis pour vos dates. Équipe locale sur place.",
-      keywords: "meilleure periode Sri Lanka, meteo Sri Lanka, mousson, saison seche",
+      title: "Meilleure période Sri Lanka | Guide saisons",
+      description: "Quand partir à Sri Lanka: fenêtres sèches par côte et collines, mousson et routes adaptées. Demandez un devis pour vos dates. Équipe locale sur place.",
+      keywords: "meilleure période Sri Lanka, météo Sri Lanka, mousson, saison sèche",
     },
     guidePrivateDriver: {
       title: "Chauffeur privé Sri Lanka | Guide pratique",
-      description: "Ce qu inclut un chauffeur privé a Sri Lanka: vehicule, rythme, hotels et usages des voyageurs europeens. Demandez un devis. Accueil aéroport sur demande.",
+      description: "Ce qu inclut un chauffeur privé à Sri Lanka: véhicule, rythme, hôtels et usages des voyageurs européens. Demandez un devis. Accueil aéroport sur demande.",
       keywords: "chauffeur privé Sri Lanka, guide chauffeur, circuit avec chauffeur",
     },
     guideVisa: {
       title: "Visa & ETA Sri Lanka | Guide voyageurs Europe",
-      description: "ETA et bases d entree pour voyageurs europeens avant un circuit privé. Notes pratiques, pas un conseil juridique. Demandez un devis. Sur mesure.",
-      keywords: "visa Sri Lanka, ETA Sri Lanka, entree Europe, documents voyage",
+      description: "ETA et bases d entrée pour voyageurs européens avant un circuit privé. Notes pratiques, pas un conseil juridique. Demandez un devis. Sur mesure.",
+      keywords: "visa Sri Lanka, ETA Sri Lanka, entrée Europe, documents voyage",
     },
     testimonials: {
       title: "Avis clients | Sundown Tours Sri Lanka",
-      description: "Lisez de vrais avis sur nos circuits privés avec chauffeur a Sri Lanka, de voyageurs europeens. Feedback live et TripAdvisor. Demandez un devis.",
-      keywords: "avis Sundown Tours, avis circuit privé Sri Lanka, temoignages chauffeur",
+      description: "Lisez de vrais avis sur nos circuits privés avec chauffeur à Sri Lanka, de voyageurs européens. Feedback live et TripAdvisor. Demandez un devis.",
+      keywords: "avis Sundown Tours, avis circuit privé Sri Lanka, témoignages chauffeur",
     },
     cancellation: {
       title: "Politique d annulation | Sundown Tours",
-      description: "Conditions d annulation pour circuits privés Sri Lanka. Annulation gratuite souvent possible jusqu a 14 jours avant. Lisez puis demandez un devis.",
+      description: "Conditions d annulation pour circuits privés Sri Lanka. Annulation gratuite souvent possible jusqu à 14 jours avant. Lisez puis demandez un devis.",
       keywords: "annulation circuit Sri Lanka, gratuit 14 jours, politique Sundown Tours",
     },
     restaurants: {
-      title: "Ou manger a Sri Lanka | Cote & conseils tour",
-      description: "Ou mangent les voyageurs en circuit privé: fruits de mer cote, riz et curry et Sundown Beach Restaurant a Waskaduwa. Demandez un devis gratuit.",
+      title: "Ou manger à Sri Lanka | Côte & conseils tour",
+      description: "Ou mangent les voyageurs en circuit privé: fruits de mer côte, riz et curry et Sundown Beach Restaurant à Waskaduwa. Demandez un devis gratuit.",
       keywords: "restaurants Sri Lanka, Sundown Beach Restaurant, manger en circuit",
     },
     marketNetherlands: {
@@ -566,7 +566,7 @@ export const SEO_CTR_COPY = {
     },
     marketGermany: {
       title: "Circuits Sri Lanka depuis l Allemagne | chauffeur",
-      description: "Circuits privés pour voyageurs d Allemagne: avec chauffeur, jours flexibles, equipe locale depuis 1992. Demandez un devis. Demandez un devis.",
+      description: "Circuits privés pour voyageurs d Allemagne: avec chauffeur, jours flexibles, équipe locale depuis 1992. Demandez un devis. Demandez un devis.",
       keywords: "Sri Lanka Allemagne, circuit privé chauffeur, voyage depuis Allemagne",
     },
     marketFrance: {
@@ -576,27 +576,27 @@ export const SEO_CTR_COPY = {
     },
     marketItaly: {
       title: "Circuits Sri Lanka depuis l Italie | chauffeur",
-      description: "Circuits privés pour voyageurs d Italie: avec chauffeur, itinéraires souples, equipe locale depuis 1992. Demandez un devis. Voyageurs d’Europe bienvenus.",
+      description: "Circuits privés pour voyageurs d Italie: avec chauffeur, itinéraires souples, équipe locale depuis 1992. Demandez un devis. Voyageurs d’Europe bienvenus.",
       keywords: "Sri Lanka Italie, circuit privé chauffeur, voyage depuis Italie",
     },
     marketSpain: {
       title: "Circuits Sri Lanka depuis l Espagne | chauffeur",
-      description: "Circuits privés pour voyageurs d Espagne: avec chauffeur, jours flexibles, planification depuis 1992. Demandez un devis. Itineraires sur mesure.",
+      description: "Circuits privés pour voyageurs d Espagne: avec chauffeur, jours flexibles, planification depuis 1992. Demandez un devis. Itinéraires sur mesure.",
       keywords: "Sri Lanka Espagne, circuit privé chauffeur, voyage depuis Espagne",
     },
     marketPoland: {
       title: "Circuits Sri Lanka depuis la Pologne | chauffeur",
-      description: "Circuits privés pour voyageurs de Pologne: avec chauffeur, jours flexibles, equipe locale depuis 1992. Demandez un devis. Équipe locale sur place.",
+      description: "Circuits privés pour voyageurs de Pologne: avec chauffeur, jours flexibles, équipe locale depuis 1992. Demandez un devis. Équipe locale sur place.",
       keywords: "Sri Lanka Pologne, circuit privé chauffeur, voyage depuis Pologne",
     },
     marketRussia: {
       title: "Circuits Sri Lanka depuis la Russie | chauffeur",
-      description: "Circuits privés pour voyageurs de Russie: avec chauffeur, routes flexibles, equipe locale depuis 1992. Demandez un devis. Accueil aéroport sur demande.",
+      description: "Circuits privés pour voyageurs de Russie: avec chauffeur, routes flexibles, équipe locale depuis 1992. Demandez un devis. Accueil aéroport sur demande.",
       keywords: "Sri Lanka Russie, circuit privé chauffeur, voyage depuis Russie",
     },
     marketUK: {
       title: "Circuits Sri Lanka depuis le Royaume-Uni",
-      description: "Circuits privés pour voyageurs du Royaume-Uni: avec chauffeur, jours flexibles, equipe locale depuis 1992. Demandez un devis. Demandez un devis.",
+      description: "Circuits privés pour voyageurs du Royaume-Uni: avec chauffeur, jours flexibles, équipe locale depuis 1992. Demandez un devis. Demandez un devis.",
       keywords: "Sri Lanka UK, circuit privé chauffeur, voyage depuis Royaume-Uni",
     },
   },
@@ -753,7 +753,7 @@ export const SEO_CTR_COPY = {
     },
     restaurants: {
       title: "Dove mangiare in Sri Lanka | Costa e tour tips",
-      description: "Dove mangiano i viaggiatori in tour privato: frutti di mare in costa, riso e curry, piu Sundown Beach Restaurant a Waskaduwa. Richiedi un preventivo.",
+      description: "Dove mangiano i viaggiatori in tour privato: frutti di mare in costa, riso e curry, più Sundown Beach Restaurant a Waskaduwa. Richiedi un preventivo.",
       keywords: "ristoranti Sri Lanka, Sundown Beach Restaurant, mangiare in tour",
     },
     marketNetherlands: {
@@ -909,8 +909,8 @@ export const SEO_CTR_COPY = {
       keywords: "Yala parque nacional, safari Yala, leopardo Sri Lanka, safari privado",
     },
     destKandy: {
-      title: "Kandy Sri Lanka | Templo del Diente guia",
-      description: "Descubre Kandy: Templo del Diente, lago y puerta a las colinas en circuitos privados con chofer. Consejos practicos. Pide un presupuesto. A medida.",
+      title: "Kandy Sri Lanka | Templo del Diente guía",
+      description: "Descubre Kandy: Templo del Diente, lago y puerta a las colinas en circuitos privados con chofer. Consejos prácticos. Pide un presupuesto. A medida.",
       keywords: "Kandy Sri Lanka, Templo del Diente, tour privado Kandy, colinas",
     },
     destGalle: {
@@ -924,18 +924,18 @@ export const SEO_CTR_COPY = {
       keywords: "Mirissa Sri Lanka, playa Mirissa, ballenas Mirissa, costa sur tour",
     },
     guideBestTime: {
-      title: "Mejor época Sri Lanka | Guia de temporadas",
+      title: "Mejor época Sri Lanka | Guía de temporadas",
       description: "Cuando visitar Sri Lanka: ventanas secas por costa y colinas, monzón y rutas adaptadas. Pide un presupuesto para tus fechas. Pide un presupuesto.",
       keywords: "mejor época Sri Lanka, clima Sri Lanka, monzón, temporada seca",
     },
     guidePrivateDriver: {
-      title: "Chofer privado Sri Lanka | Guia práctica",
+      title: "Chofer privado Sri Lanka | Guía práctica",
       description: "Que incluye un chofer privado en Sri Lanka: vehículo, ritmo, hoteles y hábitos de viajeros europeos. Pide un presupuesto gratis. Chofer privado.",
-      keywords: "chofer privado Sri Lanka, guia chauffeur, circuito con chofer",
+      keywords: "chofer privado Sri Lanka, guía chauffeur, circuito con chofer",
     },
     guideVisa: {
-      title: "Visado y ETA Sri Lanka | Guia viajeros Europa",
-      description: "ETA y bases de entrada para viajeros europeos antes de un circuito privado. Notas practicas, no asesoría legal. Pide un presupuesto. Chofer privado.",
+      title: "Visado y ETA Sri Lanka | Guía viajeros Europa",
+      description: "ETA y bases de entrada para viajeros europeos antes de un circuito privado. Notas prácticas, no asesoría legal. Pide un presupuesto. Chofer privado.",
       keywords: "visado Sri Lanka, ETA Sri Lanka, entrada Europa, documentos viaje",
     },
     testimonials: {
@@ -944,9 +944,9 @@ export const SEO_CTR_COPY = {
       keywords: "opiniones Sundown Tours, reviews circuito privado Sri Lanka, testimonios",
     },
     cancellation: {
-      title: "Politica de cancelacion | Sundown Tours",
-      description: "Terminos de cancelacion para circuitos privados Sri Lanka. Cancelacion gratis suele ser posible hasta 14 días antes. Lee y pide un presupuesto.",
-      keywords: "cancelacion tour Sri Lanka, gratis 14 días, politica Sundown Tours",
+      title: "Política de cancelación | Sundown Tours",
+      description: "Términos de cancelación para circuitos privados Sri Lanka. Cancelación gratis suele ser posible hasta 14 días antes. Lee y pide un presupuesto.",
+      keywords: "cancelación tour Sri Lanka, gratis 14 días, política Sundown Tours",
     },
     restaurants: {
       title: "Dónde comer en Sri Lanka | Costa y tips de tour",
@@ -954,9 +954,9 @@ export const SEO_CTR_COPY = {
       keywords: "restaurantes Sri Lanka, Sundown Beach Restaurant, comer en circuito",
     },
     marketNetherlands: {
-      title: "Viajes Sri Lanka desde Paises Bajos | chofer",
-      description: "Circuitos privados para viajeros de Paises Bajos: con chofer, días flexibles, meet aeropuerto. Desde 1992. Pide un presupuesto. Planifica con confianza.",
-      keywords: "Sri Lanka Paises Bajos, circuito privado chofer, viaje desde Holanda",
+      title: "Viajes Sri Lanka desde Países Bajos | chofer",
+      description: "Circuitos privados para viajeros de Países Bajos: con chofer, días flexibles, meet aeropuerto. Desde 1992. Pide un presupuesto. Planifica con confianza.",
+      keywords: "Sri Lanka Países Bajos, circuito privado chofer, viaje desde Holanda",
     },
     marketGermany: {
       title: "Viajes Sri Lanka desde Alemania | con chofer",
@@ -974,9 +974,9 @@ export const SEO_CTR_COPY = {
       keywords: "Sri Lanka Italia, circuito privado chofer, viaje desde Italia",
     },
     marketSpain: {
-      title: "Circuito privado Sri Lanka desde Espana",
-      description: "Circuitos privados Sri Lanka para viajeros de Espana: con chofer, días flexibles, equipo local desde 1992. Pide un presupuesto. Ritmo privado flexible.",
-      keywords: "viaje Sri Lanka Espana, circuito privado chofer, desde Espana",
+      title: "Circuito privado Sri Lanka desde España",
+      description: "Circuitos privados Sri Lanka para viajeros de España: con chofer, días flexibles, equipo local desde 1992. Pide un presupuesto. Ritmo privado flexible.",
+      keywords: "viaje Sri Lanka España, circuito privado chofer, desde España",
     },
     marketPoland: {
       title: "Viajes Sri Lanka desde Polonia | con chofer",
@@ -1006,18 +1006,18 @@ export const SEO_CTR_COPY = {
       keywords: "pakiety Sri Lanka, wycieczka prywatna z kierowcą, tour 7 dni, itineraria",
     },
     services: {
-      title: "Prywatny kierowca i uslugi tour | Sri Lanka",
+      title: "Prywatny kierowca i usługi tour | Sri Lanka",
       description: "Prywatne wycieczki z kierowcą, urlopy na miarę i jednodniowe trasy po Sri Lance. Elastyczne tempo, odbiór na lotnisku. Zapytaj o bezpłatną ofertę.",
-      keywords: "kierowca Sri Lanka, wycieczka na miare, jednodniowa wycieczka, usluga prywatna",
+      keywords: "kierowca Sri Lanka, wycieczka na miarę, jednodniowa wycieczka, usługa prywatna",
     },
     about: {
       title: "O Sundown Tours | Prywatne wycieczki od 1992",
-      description: "Sundown Tours planuje prywatne wycieczki z kierowcą na Sri Lance od 1992. Lokalny zespół dla gości z Europy. Zapytaj o bezpłatna ofertę. Na miare.",
+      description: "Sundown Tours planuje prywatne wycieczki z kierowcą na Sri Lance od 1992. Lokalny zespół dla gości z Europy. Zapytaj o bezpłatna ofertę. Na miarę.",
       keywords: "Sundown Tours, operator Sri Lanka, wycieczki prywatne od 1992, lokalny kierowca",
     },
     contact: {
       title: "Kontakt Sundown Tours | Oferta Sri Lanka",
-      description: "Zaplanuj prywatna wycieczke Sri Lanka z kierowcą. Podaj daty i styl; odpowiadamy zwykle w ciagu dnia. Od 1992. Zapytaj o ofertę. Planuj ze spokojem.",
+      description: "Zaplanuj prywatna wycieczkę Sri Lanka z kierowcą. Podaj daty i styl; odpowiadamy zwykle w ciągu dnia. Od 1992. Zapytaj o ofertę. Planuj ze spokojem.",
       keywords: "kontakt tour Sri Lanka, bezpłatna oferta, rezerwacja kierowcy Sri Lanka",
     },
     tour7: {
@@ -1097,12 +1097,12 @@ export const SEO_CTR_COPY = {
     },
     destSigiriya: {
       title: "Sigiriya Sri Lanka | Lion Rock i Dambulla",
-      description: "Sigiriya Lion Rock i Dambulla w prywatnym dniu lub objazdzie z kierowcą. Wskazówki wejscia, timing i tempo. Zapytaj o ofertę. Lokalny zespół na miejscu.",
+      description: "Sigiriya Lion Rock i Dambulla w prywatnym dniu lub objazdzie z kierowcą. Wskazówki wejścia, timing i tempo. Zapytaj o ofertę. Lokalny zespół na miejscu.",
       keywords: "Sigiriya Sri Lanka, Lion Rock, jaskinie Dambulla, wycieczka prywatna Sigiriya",
     },
     destYala: {
       title: "Park narodowy Yala | Wskazówki prywatnego safari",
-      description: "Jeep safari w Yala na wycieczce prywatnej: szanse na lamparta, godziny bram i połączenie z Ella lub wybrzezem. Zapytaj o ofertę. Planuj ze spokojem.",
+      description: "Jeep safari w Yala na wycieczce prywatnej: szanse na lamparta, godziny bram i połączenie z Ella lub wybrzeżem. Zapytaj o ofertę. Planuj ze spokojem.",
       keywords: "Yala park narodowy, safari Yala, lampart Sri Lanka, prywatne safari",
     },
     destKandy: {
@@ -1111,8 +1111,8 @@ export const SEO_CTR_COPY = {
       keywords: "Kandy Sri Lanka, Świątynia Zebu, wycieczka prywatna Kandy, wzgórza",
     },
     destGalle: {
-      title: "Fort Galle Sri Lanka | Poludniowe wybrzeze",
-      description: "Fort Galle, latarnia i plazze południa w jednodniowce lub wielodniowym objazdzie z kierowcą. Spokojne tempo. Zapytaj o ofertę. Trasy na miare.",
+      title: "Fort Galle Sri Lanka | Południowe wybrzeże",
+      description: "Fort Galle, latarnia i plazze południa w jednodniowce lub wielodniowym objazdzie z kierowcą. Spokojne tempo. Zapytaj o ofertę. Trasy na miarę.",
       keywords: "Fort Galle, Galle Sri Lanka, południe prywatnie, wycieczka Galle",
     },
     destMirissa: {
@@ -1121,19 +1121,19 @@ export const SEO_CTR_COPY = {
       keywords: "Mirissa Sri Lanka, plaża Mirissa, wieloryby Mirissa, południe tour",
     },
     guideBestTime: {
-      title: "Najlepszy czas na Sri Lanke | Przewodnik sezonow",
-      description: "Kiedy jechac na Sri Lanke: okna suche wg wybrzeza i wzgorz, monsun i trasy dopasowane. Zapytaj o ofertę na Twoje daty. Lokalny zespół na miejscu.",
+      title: "Najlepszy czas na Sri Lanke | Przewodnik sezonów",
+      description: "Kiedy jechać na Sri Lanke: okna suche wg wybrzeża i wzgórz, monsun i trasy dopasowane. Zapytaj o ofertę na Twoje daty. Lokalny zespół na miejscu.",
       keywords: "najlepszy czas Sri Lanka, pogoda Sri Lanka, monsun, pora sucha",
     },
     guidePrivateDriver: {
       title: "Prywatny kierowca Sri Lanka | Praktyczny przewodnik",
-      description: "Co obejmuje prywatny kierowca na Sri Lance: auto, tempo, hotele i typowe nawyki gości z Europy. Zapytaj o bezpłatna ofertę. Meet na lotnisku na zyczenie.",
+      description: "Co obejmuje prywatny kierowca na Sri Lance: auto, tempo, hotele i typowe nawyki gości z Europy. Zapytaj o bezpłatna ofertę. Meet na lotnisku na życzenie.",
       keywords: "prywatny kierowca Sri Lanka, przewodnik chauffeur, wycieczka z kierowcą",
     },
     guideVisa: {
       title: "Wiza i ETA Sri Lanka | Przewodnik dla Europy",
-      description: "ETA i podstawy wjazdu dla podróżnych z Europy przed wycieczka prywatna. Wskazówki praktyczne, nie porada prawna. Zapytaj o ofertę. Na miare.",
-      keywords: "wiza Sri Lanka, ETA Sri Lanka, wjazd Europa, dokumenty podrozy",
+      description: "ETA i podstawy wjazdu dla podróżnych z Europy przed wycieczka prywatna. Wskazówki praktyczne, nie porada prawna. Zapytaj o ofertę. Na miarę.",
+      keywords: "wiza Sri Lanka, ETA Sri Lanka, wjazd Europa, dokumenty podróży",
     },
     testimonials: {
       title: "Opinie gości | Sundown Tours Sri Lanka",
@@ -1142,53 +1142,53 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Polityka anulowania | Sundown Tours Sri Lanka",
-      description: "Zasady anulowania prywatnych wycieczek Sri Lanka. Darmowe anulowanie zwykle do 14 dni przed startem. Przeczytaj i zapytaj o ofertę. Trasy na miare.",
+      description: "Zasady anulowania prywatnych wycieczek Sri Lanka. Darmowe anulowanie zwykle do 14 dni przed startem. Przeczytaj i zapytaj o ofertę. Trasy na miarę.",
       keywords: "anulowanie wycieczki Sri Lanka, darmowe 14 dni, polityka Sundown Tours",
     },
     restaurants: {
-      title: "Gdzie jesc na Sri Lance | Wybrzeze i tipy tour",
-      description: "Gdzie jedza podrozni na wycieczce prywatnej: owoce morza na wybrzezu, ryż z curry oraz Sundown Beach Restaurant w Waskaduwa. Zapytaj o ofertę.",
+      title: "Gdzie jeść na Sri Lance | Wybrzeże i tipy tour",
+      description: "Gdzie jedzą podróżni na wycieczce prywatnej: owoce morza na wybrzeżu, ryż z curry oraz Sundown Beach Restaurant w Waskaduwa. Zapytaj o ofertę.",
       keywords: "restauracje Sri Lanka, Sundown Beach Restaurant, jedzenie na wycieczce",
     },
     marketNetherlands: {
       title: "Wycieczki Sri Lanka z Holandii | z kierowcą",
       description: "Prywatne wycieczki dla podróżnych z Holandii: z kierowcą, elastyczne dni, meet na lotnisku. Od 1992. Zapytaj o ofertę. Lokalny zespół na miejscu.",
-      keywords: "Sri Lanka Holandia, wycieczka prywatna z kierowcą, podroz z Holandii",
+      keywords: "Sri Lanka Holandia, wycieczka prywatna z kierowcą, podróż z Holandii",
     },
     marketGermany: {
       title: "Wycieczki Sri Lanka z Niemiec | z kierowcą",
       description: "Prywatne wycieczki dla podróżnych z Niemiec: z kierowcą, elastyczne dni, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę. Zapytaj o ofertę.",
-      keywords: "Sri Lanka Niemcy, wycieczka prywatna z kierowcą, podroz z Niemiec",
+      keywords: "Sri Lanka Niemcy, wycieczka prywatna z kierowcą, podróż z Niemiec",
     },
     marketFrance: {
       title: "Wycieczki Sri Lanka z Francji | z kierowcą",
       description: "Prywatne wycieczki dla podróżnych z Francji: z kierowcą, elastyczne tempo, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę. Elastyczne prywatne tempo.",
-      keywords: "Sri Lanka Francja, wycieczka prywatna z kierowcą, podroz z Francji",
+      keywords: "Sri Lanka Francja, wycieczka prywatna z kierowcą, podróż z Francji",
     },
     marketItaly: {
       title: "Wycieczki Sri Lanka z Włoch | z kierowcą",
-      description: "Prywatne wycieczki dla podróżnych z Włoch: z kierowcą, elastyczne trasy, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę. Meet na lotnisku na zyczenie.",
-      keywords: "Sri Lanka Wlochy, wycieczka prywatna z kierowcą, podroz z Włoch",
+      description: "Prywatne wycieczki dla podróżnych z Włoch: z kierowcą, elastyczne trasy, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę. Meet na lotnisku na życzenie.",
+      keywords: "Sri Lanka Włochy, wycieczka prywatna z kierowcą, podróż z Włoch",
     },
     marketSpain: {
       title: "Wycieczki Sri Lanka z Hiszpanii | z kierowcą",
       description: "Prywatne wycieczki dla podróżnych z Hiszpanii: z kierowcą, elastyczne dni, planowanie od 1992. Zapytaj o bezpłatna ofertę. Lokalny zespół na miejscu.",
-      keywords: "Sri Lanka Hiszpania, wycieczka prywatna z kierowcą, podroz z Hiszpanii",
+      keywords: "Sri Lanka Hiszpania, wycieczka prywatna z kierowcą, podróż z Hiszpanii",
     },
     marketPoland: {
       title: "Prywatna wycieczka Sri Lanka z Polski | kierowca",
-      description: "Prywatne wycieczki Sri Lanka dla podróżnych z Polski: z kierowcą, elastyczne dni, lokalny zespół od 1992. Zapytaj o ofertę. Goscie z Europy mile widziani.",
+      description: "Prywatne wycieczki Sri Lanka dla podróżnych z Polski: z kierowcą, elastyczne dni, lokalny zespół od 1992. Zapytaj o ofertę. Goście z Europy mile widziani.",
       keywords: "wycieczka Sri Lanka Polska, prywatna wycieczka z kierowcą, z Polski",
     },
     marketRussia: {
       title: "Wycieczki Sri Lanka z Rosji | z kierowcą",
-      description: "Prywatne wycieczki dla podróżnych z Rosji: z kierowcą, elastyczne trasy, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę. Goscie z Europy mile widziani.",
-      keywords: "Sri Lanka Rosja, wycieczka prywatna z kierowcą, podroz z Rosji",
+      description: "Prywatne wycieczki dla podróżnych z Rosji: z kierowcą, elastyczne trasy, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę. Goście z Europy mile widziani.",
+      keywords: "Sri Lanka Rosja, wycieczka prywatna z kierowcą, podróż z Rosji",
     },
     marketUK: {
       title: "Wycieczki Sri Lanka z UK | z kierowcą",
       description: "Prywatne wycieczki dla podróżnych z UK: z kierowcą, elastyczne dni, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę dzisiaj. Zapytaj o ofertę.",
-      keywords: "Sri Lanka UK, wycieczka prywatna z kierowcą, podroz z Wielkiej Brytanii",
+      keywords: "Sri Lanka UK, wycieczka prywatna z kierowcą, podróż z Wielkiej Brytanii",
     },
   },
   ru: {

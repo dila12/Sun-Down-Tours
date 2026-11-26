@@ -390,43 +390,43 @@ export const TOUR7: TourContent = {
   de: {
     title: 'Sri Lanka Rundreise  7 Tage',
     description:
-      'Erleben Sie die Schonheit Sri Lankas auf einer 7 tagigen Privatreise voller Abenteuer, Kultur und Erholung.',
+      'Erleben Sie die Schönheit Sri Lankas auf einer 7 tägigen Privatreise voller Abenteuer, Kultur und Erholung.',
     duration: '7 Tage',
     persons: '20 Personen',
     tourType: 'Rundreise',
     overview:
-      'Wir organisieren fur Sie den perfekten Urlaub auf der „Paradiesinsel" Sri Lanka. Unser 7 Tage Paket (6 Nachte) verbindet alle beruhmten Hohepunkte mit seltenen, fur Sundown Tours typischen Erlebnissen  Unterbringung in Sri Lankas besten 4 Sterne Hotels auf Halbpension. Yala Safari, Sigiriya, die Nine Arches Bridge in Ella, die Zugfahrt nach Ella, der Zahntempel in Kandy, der Ramboda Wasserfall, die Wanderung auf Little Adam’s Peak, Nuwara Eliya, das Fort von Galle und eine Bootstour auf dem Bentota Fluss sind nur einige der Attraktionen. Insgesamt besuchen Sie 28 Attraktionen in 10 Distrikten  mit privatem Transport.',
+      'Wir organisieren für Sie den perfekten Urlaub auf der „Paradiesinsel" Sri Lanka. Unser 7 Tage Paket (6 Nächte) verbindet alle berühmten Höhepunkte mit seltenen, für Sundown Tours typischen Erlebnissen  Unterbringung in Sri Lankas besten 4 Sterne Hotels auf Halbpension. Yala Safari, Sigiriya, die Nine Arches Bridge in Ella, die Zugfahrt nach Ella, der Zahntempel in Kandy, der Ramboda Wasserfall, die Wanderung auf Little Adam’s Peak, Nuwara Eliya, das Fort von Galle und eine Bootstour auf dem Bentota Fluss sind nur einige der Attraktionen. Insgesamt besuchen Sie 28 Attraktionen in 10 Distrikten  mit privatem Transport.',
     includes: PACKAGE_INCLUDES.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
-      'Eine siebentagige Sri Lanka Rundreise ist das klassische Erstbesucher Programm und das aus gutem Grund. In einer Woche reisen Sie vom antiken Kultur Dreieck uber das neblige Teehochland bis in Leopardengebiete und an die palmen gesaumte Sudkuste, ohne sinnlose Umwege oder taglich ein neues Hotel. Sundown Tours hat diese private Route fur Paare, Familien und kleine Gruppen konzipiert, die Kultur, Tierwelt und Landschaft kombinieren mochten: Wilpattu Wildlife zu Beginn, Dorfleben und Elefantentreffen bei Sigiriya, Aufstieg auf den Lowenfelsen und Zahntempel Rituale in Kandy, malerische Zugfahrt nach Ella, Nine Arches Bridge und Little Adam\'s Peak, Jeep Safari im Yala Nationalpark sowie UNESCO Galle Fort plus Fluss und Schildkroten Erlebnisse vor der Abreise. Ihr englischsprachiger Chauffeur kummert sich um Navigation, Timing und lokales Wissen, wahrend Sie in einem klimatisierten Privatfahrzeug mit unbegrenzter Kilometerleistung reisen. Die Unterbringung erfolgt in ausgewahlten 4 Sterne Hotels auf Halbpension; Kategorie und Strandnachte passen wir auf Wunsch an.',
+      'Eine siebentagige Sri Lanka Rundreise ist das klassische Erstbesucher Programm und das aus gutem Grund. In einer Woche reisen Sie vom antiken Kultur Dreieck über das neblige Teehochland bis in Leopardengebiete und an die palmen gesaumte Südküste, ohne sinnlose Umwege oder täglich ein neues Hotel. Sundown Tours hat diese private Route für Paare, Familien und kleine Gruppen konzipiert, die Kultur, Tierwelt und Landschaft kombinieren möchten: Wilpattu Wildlife zu Beginn, Dorfleben und Elefantentreffen bei Sigiriya, Aufstieg auf den Löwenfelsen und Zahntempel Rituale in Kandy, malerische Zugfahrt nach Ella, Nine Arches Bridge und Little Adam\'s Peak, Jeep Safari im Yala Nationalpark sowie UNESCO Galle Fort plus Fluss und Schildkröten Erlebnisse vor der Abreise. Ihr englischsprachiger Chauffeur kümmert sich um Navigation, Timing und lokales Wissen, während Sie in einem klimatisierten Privatfahrzeug mit unbegrenzter Kilometerleistung reisen. Die Unterbringung erfolgt in ausgewählten 4 Sterne Hotels auf Halbpension; Kategorie und Strandnächte passen wir auf Wunsch an.',
     highlights: [
       '28 kuratierte Stopps in 10 Distrikten an 7 Tagen mit privatem Chauffeur und unbegrenzter Kilometerleistung',
-      'Wilpattu Safari, Sigiriya Lowenfelsen, Zahntempel in Kandy und Zugpanorama im Hugelland von Ella',
+      'Wilpattu Safari, Sigiriya Löwenfelsen, Zahntempel in Kandy und Zugpanorama im Hügelland von Ella',
       'Leoparden und Elefanten Safari im Yala Nationalpark im eigenen 4x4 Jeep',
-      'Halbpension in sorgfaltig ausgewahlten 4 Sterne Hotels',
+      'Halbpension in sorgfältig ausgewählten 4 Sterne Hotels',
       'Sundown Extras: Dorfkochkurs, Ayurveda, Sonnenuntergang am Pidurangala und Madu Fluss Mangroven',
     ],
     whoIsFor:
-      'Ideal fur Erstbesucher, Familien mit Teenagern und Paare, die Kultur, Tierwelt und Landschaft in einer Woche ohne Selbstfahren wunschen. Moderate Fitness fur Felsbesteigungen und kurze Wanderungen; fur Senioren passen wir das Tempo auf Wunsch an.',
+      'Ideal für Erstbesucher, Familien mit Teenagern und Paare, die Kultur, Tierwelt und Landschaft in einer Woche ohne Selbstfahren wünschen. Moderate Fitness für Felsbesteigungen und kurze Wanderungen; für Senioren passen wir das Tempo auf Wunsch an.',
     bestTimeNote:
-      'Ganzjahrig moglich; Dezember to April bietet trockeneres Wetter an West und Sudkuste und zuverlassigen Yala Zugang. Mai to September eignet sich fur das Kultur Dreieck und Ostkusten Erweiterungen; Safariparks passen wir saisonal fur Elefantentreffen an.',
+      'Ganzjährig möglich; Dezember bis April bietet trockeneres Wetter an West und Südküste und zuverlässigen Yala Zugang. Mai bis September eignet sich für das Kultur Dreieck und Ostkusten Erweiterungen; Safariparks passen wir saisonal für Elefantentreffen an.',
     faq: [
       {
         q: 'Wie viele Hotelubernachtungen sind in der 7 Tage Tour enthalten?',
-        a: 'Das Paket umfasst 6 Nachte in 4 Sterne Hotels auf Halbpension entlang der Route. Unterkunft und Verpflegung des Fahrers sind separat inklusive; Eintrittsgebuhren und Mittagessen tragen Sie selbst.',
+        a: 'Das Paket umfasst 6 Nächte in 4 Sterne Hotels auf Halbpension entlang der Route. Unterkunft und Verpflegung des Fahrers sind separat inklusive; Eintrittsgebühren und Mittagessen tragen Sie selbst.',
       },
       {
-        q: 'Konnen wir die Wilpattu Safari an Tag 1 anpassen oder Yala gegen einen anderen Park tauschen?',
-        a: 'Ja. Wildtierrouten variieren je nach Saison wir nutzen gegebenenfalls Minneriya/Kaudulla fur Elefantentreffen oder Udawalawe als Alternative. Nennen Sie uns Ihre Prioritaten bei der Buchung.',
+        q: 'Können wir die Wilpattu Safari an Tag 1 anpassen oder Yala gegen einen anderen Park tauschen?',
+        a: 'Ja. Wildtierrouten variieren je nach Saison wir nutzen gegebenenfalls Minneriya/Kaudulla für Elefantentreffen oder Udawalawe als Alternative. Nennen Sie uns Ihre Prioritäten bei der Buchung.',
       },
       {
         q: 'Ist die malerische Zugfahrt in Ella im Preis enthalten?',
-        a: 'Der ikonische Ella Zugabschnitt gehort zur Route; Fahrkarten sind nicht im Basispaket enthalten, aber unser Guide organisiert die bestmogliche Klasse und Zeit fur Ihre Gruppe.',
+        a: 'Der ikonische Ella Zugabschnitt gehört zur Route; Fahrkarten sind nicht im Basispaket enthalten, aber unser Guide organisiert die bestmögliche Klasse und Zeit für Ihre Gruppe.',
       },
       {
-        q: 'Welche Fitness braucht man fur Sigiriya und Little Adam\'s Peak?',
-        a: 'Sigiriya erfordert etwa 1.000 Stufen mit steileren Passagen; Little Adam\'s Peak ist eine sanftere 45 minutige Wanderung. Wer es leichter mochte, kann Pidurangala fur den Sonnenuntergang wahlen.',
+        q: 'Welche Fitness braucht man für Sigiriya und Little Adam\'s Peak?',
+        a: 'Sigiriya erfordert etwa 1.000 Stufen mit steileren Passagen; Little Adam\'s Peak ist eine sanftere 45 minütige Wanderung. Wer es leichter möchte, kann Pidurangala für den Sonnenuntergang wahlen.',
       },
     ],
     days: [
@@ -437,12 +437,12 @@ export const TOUR7: TourContent = {
             type: 'Safari',
             title: 'Safari im Wilpattu Nationalpark',
             description:
-              'Erkunden Sie Sri Lankas grossten Nationalpark bei einer 5 stundigen Jeep Safari im 4x4. Halten Sie Ausschau nach Leoparden, Lippenbaren, Elefanten, Hirschen, Krokodilen und einer vielfaltigen Vogelwelt.',
+              'Erkunden Sie Sri Lankas grössten Nationalpark bei einer 5 stündigen Jeep Safari im 4x4. Halten Sie Ausschau nach Leoparden, Lippenbären, Elefanten, Hirschen, Krokodilen und einer vielfältigen Vogelwelt.',
           },
           {
             type: 'Unterkunft',
             title: 'Thimbiri Wewa Resort  Wilpattu',
-            description: 'Ubernachtung im Thimbiri Wewa Resort Wilpattu (oder ahnlich). Auf Halbpension.',
+            description: 'Übernachtung im Thimbiri Wewa Resort Wilpattu (oder ähnlich). Auf Halbpension.',
             extra: ['Abendessen inklusive', 'Sterne Hotel'],
           },
         ],
@@ -451,34 +451,34 @@ export const TOUR7: TourContent = {
         title: 'Wilpattu  Sigiriya',
         activities: [
           {
-            type: 'Landerlebnis',
+            type: 'Länderlebnis',
             title: 'Dorf und See Abenteuer in Hiriwadunna',
             description:
-              'Erleben Sie das echte Landleben Sri Lankas bei einer traditionellen Dorftour in Hiriwadunna: ein Spaziergang durch Reisfelder, eine Ochsenkarrenfahrt und eine Kanufahrt uber den See. Beim Kochkurs bereiten Sie mit einer Familie authentische Gerichte im Tontopf uber dem Holzfeuer zu.',
+              'Erleben Sie das echte Landleben Sri Lankas bei einer traditionellen Dorftour in Hiriwadunna: ein Spaziergang durch Reisfelder, eine Ochsenkarrenfahrt und eine Kanufahrt über den See. Beim Kochkurs bereiten Sie mit einer Familie authentische Gerichte im Tontopf über dem Holzfeuer zu.',
           },
           {
             type: 'Safari',
             title: 'Jeep Safari in Kaudulla & Minneriya',
             description:
-              'Geniessen Sie eine 4x4 Jeep Safari in Kaudulla oder Minneriya  je nach Tierbewegungen und Saison. Beide Parks sind fur ihre grossen Elefantenherden bekannt; zur Trockenzeit erleben Sie mitunter die spektakulare „Elephant Gathering".',
+              'Geniessen Sie eine 4x4 Jeep Safari in Kaudulla oder Minneriya  je nach Tierbewegungen und Saison. Beide Parks sind für ihre grossen Elefantenherden bekannt; zur Trockenzeit erleben Sie mitunter die spektakuläre „Elephant Gathering".',
           },
           {
             type: 'Wellness',
             title: 'Ayurveda in Sigiriya  die gesunde Seite Ihrer Reise',
             description:
-              'Entspannen Sie nach dem aktiven Tag bei einer ayurvedischen Olmassage mit naturlichen Krauterolen in einem traditionellen Ayurveda Zentrum in Sigiriya  ideal, um Muskeln zu lockern und neue Energie zu tanken.',
+              'Entspannen Sie nach dem aktiven Tag bei einer ayurvedischen Olmassage mit natürlichen Kräuterolen in einem traditionellen Ayurveda Zentrum in Sigiriya  ideal, um Muskeln zu lockern und neue Energie zu tanken.',
           },
           {
             type: 'Aussichtspunkt',
             title: 'Sonnenuntergang am Pidurangala Felsen',
             description:
-              'Erklimmen Sie am Abend den Pidurangala Felsen fur einen der schonsten Sonnenuntergange Sri Lankas mit 360 Grad Blick auf den Sigiriya Lowenfelsen und den Dschungel. Der Aufstieg dauert etwa 20 to 30 Minuten.',
+              'Erklimmen Sie am Abend den Pidurangala Felsen für einen der schönsten Sonnenuntergänge Sri Lankas mit 360 Grad Blick auf den Sigiriya Löwenfelsen und den Dschungel. Der Aufstieg dauert etwa 20 bis 30 Minuten.',
           },
           {
             type: 'Unterkunft',
             title: 'Fresco Water Villa  Sigiriya',
-            description: 'Ubernachtung in der Fresco Water Villa (oder ahnlich).',
-            extra: ['Fruhstuck & Abendessen inklusive'],
+            description: 'Übernachtung in der Fresco Water Villa (oder ähnlich).',
+            extra: ['Frühstück & Abendessen inklusive'],
           },
         ],
       },
@@ -486,25 +486,25 @@ export const TOUR7: TourContent = {
         title: 'Sigiriya nach Kandy',
         activities: [
           {
-            type: 'UNESCO Statte',
-            title: 'Lowenfelsen Festung Sigiriya',
+            type: 'UNESCO Stätte',
+            title: 'Löwenfelsen Festung Sigiriya',
             description:
-              'Besuchen Sie die Felsenfestung Sigiriya, UNESCO Welterbe und im 5. Jahrhundert von Konig Kashyapa erbaut. Durch die koniglichen Wassergarten fuhrt der Weg vorbei an den beruhmten Fresken und der Spiegelwand bis zum Gipfel mit Palastruinen und Panoramablick.',
+              'Besuchen Sie die Felsenfestung Sigiriya, UNESCO Welterbe und im 5. Jahrhundert von König Kashyapa erbaut. Durch die königlichen Wassergarten führt der Weg vorbei an den berühmten Fresken und der Spiegelwand bis zum Gipfel mit Palastruinen und Panoramablick.',
           },
           {
-            type: 'UNESCO Statte',
-            title: 'Krauter und Gewurzgarten in Matale',
+            type: 'UNESCO Stätte',
+            title: 'Kräuter und Gewürzgarten in Matale',
             description:
-              'In einem Gewurzgarten in Matale sehen Sie, wie Zimt, Kardamom, Pfeffer, Vanille und Kakao angebaut werden, und erfahren mehr uber ihre ayurvedische Verwendung  mit einer Kostprobe frischen Gewurztees.',
+              'In einem Gewürzgarten in Matale sehen Sie, wie Zimt, Kardamom, Pfeffer, Vanille und Kakao angebaut werden, und erfahren mehr über ihre ayurvedische Verwendung  mit einer Kostprobe frischen Gewürztees.',
           },
           {
-            type: 'UNESCO Statte',
+            type: 'UNESCO Stätte',
             title: 'Edelstein und Gemmologie Museum',
             description:
-              'Entdecken Sie im Gemmologie Museum in Kandy die beruhmten Ceylon Edelsteine und lernen Sie, wie sie abgebaut, geschliffen und poliert werden.',
+              'Entdecken Sie im Gemmologie Museum in Kandy die berühmten Ceylon Edelsteine und lernen Sie, wie sie abgebaut, geschliffen und poliert werden.',
           },
           {
-            type: 'UNESCO Statte',
+            type: 'UNESCO Stätte',
             title: 'Zahntempel (Sri Dalada Maligawa)',
             description:
               'Besuchen Sie den Zahntempel in Kandy, eine der heiligsten buddhistischen Statten und UNESCO Welterbe. Bewundern Sie die kandyanische Architektur am See; zur Puja Zeit erleben Sie traditionelles Trommeln und Andachtsrituale.',
@@ -513,19 +513,19 @@ export const TOUR7: TourContent = {
             type: 'Kulturshow',
             title: 'Kulturshow im Kandy Lake Club',
             description:
-              'Geniessen Sie am Abend eine traditionelle Kandy Tanzshow mit farbenprachtigen Kostumen, Trommelmusik, Maskentanzen und Feuerlauf  ein perfekter kultureller Tagesabschluss.',
+              'Geniessen Sie am Abend eine traditionelle Kandy Tanzshow mit farbenprächtigen Kostümen, Trommelmusik, Maskentanzen und Feuerlauf  ein perfekter kultureller Tagesabschluss.',
           },
           {
             type: 'Aussichtspunkt',
             title: 'Aussichtspunkt Kandy',
             description:
-              'Vom Aussichtspunkt uber dem Kandy See geniessen Sie einen Panoramablick auf die Stadt, den Zahntempel und die grunen Hugel  ein idealer Fotostopp.',
+              'Vom Aussichtspunkt über dem Kandy See geniessen Sie einen Panoramablick auf die Stadt, den Zahntempel und die grünen Hügel  ein idealer Fotostopp.',
           },
           {
             type: 'Unterkunft',
             title: 'Hotel Topaz  Kandy',
-            description: 'Ubernachtung im Hotel Topaz (oder ahnlich).',
-            extra: ['Fruhstuck & Abendessen inklusive', '4 Sterne Hotel'],
+            description: 'Übernachtung im Hotel Topaz (oder ähnlich).',
+            extra: ['Frühstück & Abendessen inklusive', '4 Sterne Hotel'],
           },
         ],
       },
@@ -536,37 +536,37 @@ export const TOUR7: TourContent = {
             type: 'Kulturbesuch',
             title: 'Ambuluwawa Turm',
             description:
-              'Besuchen Sie den Ambuluwawa Turm bei Gampola, ein multireligioses Heiligtum auf einem Hugel. Uber die spiralformige Treppe erreichen Sie die Spitze mit atemberaubendem 360 Grad Blick auf das Hochland.',
+              'Besuchen Sie den Ambuluwawa Turm bei Gampola, ein multireligiöses Heiligtum auf einem Hügel. Über die spiralformige Treppe erreichen Sie die Spitze mit atemberaubendem 360 Grad Blick auf das Hochland.',
           },
           {
-            type: 'UNESCO Statte',
+            type: 'UNESCO Stätte',
             title: 'Besuch einer Teefabrik',
             description:
-              'In einer Teefabrik im Hochland erleben Sie, wie der weltberuhmte Ceylon Tee hergestellt wird  vom Pflucken uber Welken und Rollen bis zum Trocknen. Zum Abschluss eine Tasse frisch aufgebruhten Tees mit Bergblick.',
+              'In einer Teefabrik im Hochland erleben Sie, wie der weltberühmte Ceylon Tee hergestellt wird  vom Pflücken über Welken und Rollen bis zum Trocknen. Zum Abschluss eine Tasse frisch aufgebruhten Tees mit Bergblick.',
           },
           {
             type: 'Kulturshow',
             title: 'Ramboda Wasserfall',
             description:
-              'Halten Sie am rund 109 Meter hohen Ramboda Wasserfall bei Pussellawa, umgeben von Teeplantagen und uppigem Grun  ein erfrischender Panoramastopp im zentralen Hochland.',
+              'Halten Sie am rund 109 Meter hohen Ramboda Wasserfall bei Pussellawa, umgeben von Teeplantagen und uppigem Grün  ein erfrischender Panoramastopp im zentralen Hochland.',
           },
           {
             type: 'Stadttour',
             title: 'Nine Arch Bridge',
             description:
-              'Besuchen Sie die beruhmte Nine Arch Bridge in Ella, ganz aus Stein und Ziegeln erbaut, inmitten von Teeplantagen und Dschungel. Mit etwas Gluck fahrt gerade ein Zug uber die Brucke  ein perfektes Fotomotiv.',
+              'Besuchen Sie die berühmte Nine Arch Bridge in Ella, ganz aus Stein und Ziegeln erbaut, inmitten von Teeplantagen und Dschungel. Mit etwas Glück fahrt gerade ein Zug über die Brücke  ein perfektes Fotomotiv.',
           },
           {
             type: 'Stadttour',
             title: 'Abendtour durch Ella',
             description:
-              'Eine kurze Tour durch das charmante Bergstadtchen Ella mit Blick auf den Ella Gap und die umliegenden Taler  entspannte Atmosphare und viele Fotomoglichkeiten.',
+              'Eine kurze Tour durch das charmante Bergstädtchen Ella mit Blick auf den Ella Gap und die umliegenden Taler  entspannte Atmosphäre und viele Fotomöglichkeiten.',
           },
           {
             type: 'Unterkunft',
             title: 'La Ella Breeze Hotel',
-            description: 'Ubernachtung im La Ella Breeze Hotel oder ahnlich  auf Halbpension.',
-            extra: ['4 Sterne Hotel (Premium)', 'Fruhstuck', 'Eigenes Bad', 'Abendessen'],
+            description: 'Übernachtung im La Ella Breeze Hotel oder ähnlich  auf Halbpension.',
+            extra: ['4 Sterne Hotel (Premium)', 'Frühstück', 'Eigenes Bad', 'Abendessen'],
           },
         ],
       },
@@ -577,30 +577,30 @@ export const TOUR7: TourContent = {
             type: 'Zugfahrt',
             title: 'Zugfahrt durch Ella',
             description:
-              'Erleben Sie die beruhmte Zugfahrt durch Ella, eine der schonsten Bahnstrecken der Welt  vorbei an Teeplantagen, Nebelbergen, Tunneln und Wasserfallen mit spektakularen Ausblicken.',
+              'Erleben Sie die berühmte Zugfahrt durch Ella, eine der schönsten Bahnstrecken der Welt  vorbei an Teeplantagen, Nebelbergen, Tunneln und Wasserfällen mit spektakulären Ausblicken.',
           },
           {
             type: 'Aussichtspunkt',
             title: 'Little Adam’s Peak',
             description:
-              'Eine leichte Wanderung von 30 to 45 minuten durch Teefelder fuhrt zum Little Adam’s Peak mit Panoramablick auf den Ella Gap  fur fast alle Fitnesslevel geeignet.',
+              'Eine leichte Wanderung von 30 bis 45 minuten durch Teefelder führt zum Little Adam’s Peak mit Panoramablick auf den Ella Gap  für fast alle Fitnesslevel geeignet.',
           },
           {
             type: 'Wasserfall',
-            title: 'Ravana Wasserfalle',
+            title: 'Ravana Wasserfälle',
             description:
-              'Halt an den breiten Ravana Wasserfallen nahe Ella, laut Legende mit der Ramayana Geschichte verbunden  ein schoner, erfrischender Stopp mit klarer Bergluft.',
+              'Halt an den breiten Ravana Wasserfällen nahe Ella, laut Legende mit der Ramayana Geschichte verbunden  ein schöner, erfrischender Stopp mit klarer Bergluft.',
           },
           {
             type: 'Unterkunft',
             title: 'Mandara Resort Hotel',
-            description: 'Ubernachtung in Mirissa.',
-            extra: ['Fruhstuck & Abendessen inklusive', '4 Sterne Hotel'],
+            description: 'Übernachtung in Mirissa.',
+            extra: ['Frühstück & Abendessen inklusive', '4 Sterne Hotel'],
           },
         ],
       },
       {
-        title: 'Mirissa  Whale Watching & Wasseraktivitaten',
+        title: 'Mirissa  Whale Watching & Wasseraktivitäten',
         activities: [
           {
             type: 'Whale Watching',
@@ -616,45 +616,45 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Schnorcheln',
-            title: 'Schnorcheln mit Meeresschildkroten',
+            title: 'Schnorcheln mit Meeresschildkröten',
             description:
-              'Schwimmen Sie neben anmutigen Grunen und Echten Karettschildkroten in den warmen Gewassern Mirissas  ein unvergessliches Naturerlebnis.',
+              'Schwimmen Sie neben anmutigen Grünen und Echten Karettschildkröten in den warmen Gewässern Mirissas  ein unvergessliches Naturerlebnis.',
           },
           {
-            type: 'Wasseraktivitat',
+            type: 'Wasseraktivität',
             title: 'Sonnenuntergangs Kajaktour in Mirissa',
             description:
-              'Paddeln Sie bei einer ruhigen Kajaktour entlang der Kuste, wahrend der Himmel sich in Orange, Pink und Gold verfarbt  eine der schonsten Wasseraktivitaten im Suden.',
+              'Paddeln Sie bei einer ruhigen Kajaktour entlang der Küste, während der Himmel sich in Orange, Pink und Gold verfärbt  eine der schönsten Wasseraktivitäten im Süden.',
           },
           {
             type: 'Bootsfahrt',
             title: 'Sonnenuntergangs Bootsfahrt in Mirissa',
             description:
-              'Eine entspannte Bootsfahrt bei Sonnenuntergang mit Panoramablick auf die Sudkuste  romantisch und familienfreundlich zugleich.',
+              'Eine entspannte Bootsfahrt bei Sonnenuntergang mit Panoramablick auf die Südküste  romantisch und familienfreundlich zugleich.',
           },
           {
             type: 'Unterkunft',
             title: 'Mandara Resort Hotel',
             description:
-              'Komfortable Ubernachtung im Mandara Resort Hotel oder einem ahnlichen Strandhotel in Mirissa, auf Halbpension mit Fruhstuck und Abendessen.',
-            extra: ['4 Sterne Hotel (Premium)', 'Fruhstuck inklusive', 'Eigenes Bad', 'Abendessen inklusive'],
+              'Komfortable Übernachtung im Mandara Resort Hotel oder einem ähnlichen Strandhotel in Mirissa, auf Halbpension mit Frühstück und Abendessen.',
+            extra: ['4 Sterne Hotel (Premium)', 'Frühstück inklusive', 'Eigenes Bad', 'Abendessen inklusive'],
           },
         ],
       },
       {
-        title: 'Wasseraktivitaten & Abreise',
+        title: 'Wasseraktivitäten & Abreise',
         activities: [
           {
             type: 'Natur & Kultur',
             title: 'Coconut Tree Hill in Mirissa',
             description:
-              'Besuchen Sie den Coconut Tree Hill, einen der meistfotografierten Aussichtspunkte Sri Lankas: eine von Kokospalmen gesaumte Klippe mit Panoramablick uber den turkisen Ozean.',
+              'Besuchen Sie den Coconut Tree Hill, einen der meistfotografierten Aussichtspunkte Sri Lankas: eine von Kokospalmen gesaumte Klippe mit Panoramablick über den türkisen Ozean.',
           },
           {
             type: 'Artenschutz',
-            title: 'Schildkroten Aufzuchtstation Koggala',
+            title: 'Schildkröten Aufzuchtstation Koggala',
             description:
-              'Besuchen Sie die Schildkroten Aufzuchtstation in Koggala, wo bedrohte Meeresschildkroten geschutzt und aufgezogen werden, und erfahren Sie mehr uber Sri Lankas Meeresschutz.',
+              'Besuchen Sie die Schildkröten Aufzuchtstation in Koggala, wo bedrohte Meeresschildkröten geschützt und aufgezogen werden, und erfahren Sie mehr über Sri Lankas Meeresschutz.',
           },
           {
             type: 'Bootssafari',
@@ -674,60 +674,60 @@ export const TOUR7: TourContent = {
   fr: {
     title: 'Circuit au Sri Lanka  7 jours',
     description:
-      'Decouvrez la beaute du Sri Lanka lors d’un circuit prive de 7 jours melant aventure, culture et detente.',
+      'Découvrez la beauté du Sri Lanka lors d’un circuit privé de 7 jours mêlant aventure, culture et détente.',
     duration: '7 jours',
     persons: '20 personnes',
     tourType: 'Circuit',
     overview:
-      'Nous organisons pour vous les vacances parfaites sur l’« ile paradis », le Sri Lanka. Notre formule de 7 jours (6 nuits) reunit tous les sites celebres et des experiences rares propres a Sundown Tours, avec un hebergement dans les meilleurs hotels 4 etoiles en demi pension. Safari a Yala, Sigiriya, le Nine Arches Bridge d’Ella, le train d’Ella, le Temple de la Dent a Kandy, la cascade de Ramboda, l’ascension du Little Adam’s Peak, Nuwara Eliya, le fort de Galle et une balade en bateau sur la riviere Bentota ne sont que quelques temps forts. Au total, vous visiterez 28 sites repartis sur 10 districts, en transport prive.',
+      'Nous organisons pour vous les vacances parfaites sur l’« ile paradis », le Sri Lanka. Notre formule de 7 jours (6 nuits) réunit tous les sites célèbres et des expériences rares propres à Sundown Tours, avec un hébergement dans les meilleurs hôtels 4 étoiles en demi pension. Safari à Yala, Sigiriya, le Nine Arches Bridge d’Ella, le train d’Ella, le Temple de la Dent à Kandy, la cascade de Ramboda, l’ascension du Little Adam’s Peak, Nuwara Eliya, le fort de Galle et une balade en bateau sur la rivière Bentota ne sont que quelques temps forts. Au total, vous visiterez 28 sites repartis sur 10 districts, en transport privé.',
     includes: PACKAGE_INCLUDES.fr,
     excludes: PACKAGE_EXCLUDES.fr,
     seoIntro:
-      'Un circuit de sept jours au Sri Lanka est l’itineraire de reference pour une premiere visite. En une semaine, vous passez du Triangle culturel au pays du the brumeux, aux territoires des leopards et a la cote sud bordee de palmiers, sans retours inutiles ni changement d’hotel chaque soir. Sundown Tours a concu ce parcours prive pour les couples, familles et petits groupes : safari a Wilpattu, vie villageoise et rassemblements d’elephants pres de Sigiriya, ascension du Rocher du Lion et rituels au Temple de la Dent a Kandy, train panoramique vers Ella, Nine Arches Bridge et Little Adam’s Peak, safari en jeep a Yala, Fort de Galle classe UNESCO et experiences fluviales avant le depart. Votre chauffeur anglophone gere navigation et timing dans un vehicule prive climatise au kilometrage illimite. Hebergement en hotels 4 etoiles en demi pension, modifiable sur demande.',
+      'Un circuit de sept jours au Sri Lanka est l’itinéraire de référence pour une première visite. En une semaine, vous passez du Triangle culturel au pays du the brumeux, aux territoires des léopards et à la côte sud bordée de palmiers, sans retours inutiles ni changement d’hôtel chaque soir. Sundown Tours a conçu ce parcours privé pour les couples, familles et petits groupes : safari à Wilpattu, vie villageoise et rassemblements d’éléphants près de Sigiriya, ascension du Rocher du Lion et rituels au Temple de la Dent à Kandy, train panoramique vers Ella, Nine Arches Bridge et Little Adam’s Peak, safari en jeep à Yala, Fort de Galle classe UNESCO et expériences fluviales avant le départ. Votre chauffeur anglophone gère navigation et timing dans un véhicule privé climatisé au kilométrage illimité. Hébergement en hôtels 4 étoiles en demi pension, modifiable sur demande.',
     highlights: [
-      '28 etapes selectionnees dans 10 districts en 7 jours avec chauffeur prive et kilometrage illimite',
-      'Safari Wilpattu, Sigiriya, Temple de la Dent a Kandy et vues en train dans les collines d’Ella',
-      'Safari leopards et elephants a Yala en jeep 4x4 prive',
-      'Demi pension dans des hotels 4 etoiles soigneusement choisis',
-      'Extras Sundown : cuisine villageoise, ayurveda, coucher de soleil a Pidurangala et mangroves de la riviere Madu',
+      '28 étapes sélectionnées dans 10 districts en 7 jours avec chauffeur privé et kilométrage illimité',
+      'Safari Wilpattu, Sigiriya, Temple de la Dent à Kandy et vues en train dans les collines d’Ella',
+      'Safari léopards et éléphants à Yala en jeep 4x4 privé',
+      'Demi pension dans des hôtels 4 étoiles soigneusement choisis',
+      'Extras Sundown : cuisine villageoise, ayurveda, coucher de soleil à Pidurangala et mangroves de la rivière Madu',
     ],
     whoIsFor:
-      'Ideal pour les primo visiteurs, familles avec ados et couples souhaitant culture, faune et paysages en une semaine sans conduire. Fitness moderee pour les ascensions ; rythme adaptable pour les seniors.',
+      'Idéal pour les primo visiteurs, familles avec ados et couples souhaitant culture, faune et paysages en une semaine sans conduire. Fitness modérée pour les ascensions ; rythme adaptable pour les seniors.',
     bestTimeNote:
-      'Toute l’annee ; decembre to avril offre le temps le plus sec sur les cotes ouest et sud et un acces fiable a Yala. Mai to septembre convient au Triangle culturel ; nous adaptons les parcs safari selon la saison.',
+      'Toute l’année ; décembre à avril offre le temps le plus sec sur les côtes ouest et sud et un accès fiable à Yala. Mai à septembre convient au Triangle culturel ; nous adaptons les parcs safari selon la saison.',
     faq: [
       {
-        q: 'Combien de nuits d’hotel sont incluses dans le circuit de 7 jours ?',
-        a: 'Le forfait couvre 6 nuits en hotels 4 etoiles en demi pension. L’hebergement et les repas du chauffeur sont inclus ; entrees et dejeuners restent a votre charge.',
+        q: 'Combien de nuits d’hôtel sont incluses dans le circuit de 7 jours ?',
+        a: 'Le forfait couvre 6 nuits en hôtels 4 étoiles en demi pension. L’hébergement et les repas du chauffeur sont inclus ; entrées et déjeuners restent à votre charge.',
       },
       {
         q: 'Peut on personnaliser le safari Wilpattu ou remplacer Yala par un autre parc ?',
-        a: 'Oui. Les itineraires faune varient selon la saison Minneriya/Kaudulla ou Udawalawe sont des alternatives. Indiquez vos priorites a la reservation.',
+        a: 'Oui. Les itinéraires faune varient selon la saison Minneriya/Kaudulla ou Udawalawe sont des alternatives. Indiquez vos priorités à la réservation.',
       },
       {
-        q: 'Le train panoramique a Ella est il inclus dans le prix ?',
-        a: 'Le troncon emblematique fait partie du programme ; les billets ne sont pas inclus dans le tarif de base, mais notre guide organise la meilleure classe et horaire.',
+        q: 'Le train panoramique à Ella est il inclus dans le prix ?',
+        a: 'Le tronçon emblématique fait partie du programme ; les billets ne sont pas inclus dans le tarif de base, mais notre guide organise la meilleure classe et horaire.',
       },
       {
         q: 'Quel niveau de forme pour Sigiriya et Little Adam’s Peak ?',
-        a: 'Sigiriya compte environ 1 000 marches ; Little Adam’s Peak est une marche plus douce d’environ 45 minutes. Pidurangala au coucher du soleil est une option plus legere.',
+        a: 'Sigiriya compte environ 1 000 marches ; Little Adam’s Peak est une marche plus douce d’environ 45 minutes. Pidurangala au coucher du soleil est une option plus légère.',
       },
     ],
     days: [
       {
-        title: 'Aeroport / Hotel  Wilpattu',
+        title: 'Aéroport / Hôtel  Wilpattu',
         activities: [
           {
             type: 'Safari',
             title: 'Safari au parc national de Wilpattu',
             description:
-              'Explorez le plus grand parc national du Sri Lanka lors d’un safari en 4x4 de 5 heures. Guettez leopards, ours lippus, elephants, cerfs, crocodiles et une riche avifaune.',
+              'Explorez le plus grand parc national du Sri Lanka lors d’un safari en 4x4 de 5 heures. Guettez léopards, ours lippus, éléphants, cerfs, crocodiles et une riche avifaune.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Thimbiri Wewa Resort  Wilpattu',
             description: 'Nuit au Thimbiri Wewa Resort Wilpattu (ou similaire), en demi pension.',
-            extra: ['Diner inclus', 'Hotel de standing'],
+            extra: ['Diner inclus', 'Hôtel de standing'],
           },
         ],
       },
@@ -735,34 +735,34 @@ export const TOUR7: TourContent = {
         title: 'Wilpattu  Sigiriya',
         activities: [
           {
-            type: 'Experience rurale',
+            type: 'Expérience rurale',
             title: 'Village et lac de Hiriwadunna',
             description:
-              'Vivez la vie rurale authentique du Sri Lanka a Hiriwadunna : marche a travers les rizieres, balade en char a boeufs et en pirogue sur le lac. Lors d’un cours de cuisine, preparez des plats traditionnels avec une famille locale, dans des pots en terre au feu de bois.',
+              'Vivez la vie rurale authentique du Sri Lanka a Hiriwadunna : marche à travers les rizières, balade en char a boeufs et en pirogue sur le lac. Lors d’un cours de cuisine, préparez des plats traditionnels avec une famille locale, dans des pots en terre au feu de bois.',
           },
           {
             type: 'Safari',
-            title: 'Safari en jeep a Kaudulla & Minneriya',
+            title: 'Safari en jeep à Kaudulla & Minneriya',
             description:
-              'Profitez d’un safari en 4x4 a Kaudulla ou Minneriya selon la saison et les deplacements des animaux. Ces parcs sont reputes pour leurs grands troupeaux d’elephants ; en saison seche, vous pouvez assister au spectaculaire « rassemblement des elephants ».',
+              'Profitez d’un safari en 4x4 à Kaudulla ou Minneriya selon la saison et les déplacements des animaux. Ces parcs sont réputés pour leurs grands troupeaux d’éléphants ; en saison sèche, vous pouvez assister au spectaculaire « rassemblement des éléphants ».',
           },
           {
-            type: 'Bien etre',
-            title: 'Ayurveda a Sigiriya  le cote bien etre du voyage',
+            type: 'Bien être',
+            title: 'Ayurveda à Sigiriya  le côte bien être du voyage',
             description:
-              'Apres une journee active, detendez vous avec un massage ayurvedique aux huiles de plantes dans un centre traditionnel de Sigiriya, ideal pour relacher les muscles et retrouver de l’energie.',
+              'Après une journée active, détendez vous avec un massage ayurvedique aux huiles de plantes dans un centre traditionnel de Sigiriya, idéal pour relâcher les muscles et retrouver de l’énergie.',
           },
           {
             type: 'Point de vue',
             title: 'Coucher de soleil au rocher de Pidurangala',
             description:
-              'En soiree, grimpez au rocher de Pidurangala pour l’un des plus beaux couchers de soleil du Sri Lanka, avec vue a 360° sur le rocher du Lion de Sigiriya et la jungle. Ascension d’environ 20 a 30 minutes.',
+              'En soirée, grimpez au rocher de Pidurangala pour l’un des plus beaux couchers de soleil du Sri Lanka, avec vue à 360° sur le rocher du Lion de Sigiriya et la jungle. Ascension d’environ 20 à 30 minutes.',
           },
           {
-            type: 'Hebergement',
+            type: 'Hébergement',
             title: 'Fresco Water Villa  Sigiriya',
-            description: 'Nuit a la Fresco Water Villa (ou similaire).',
-            extra: ['Petit dejeuner & diner inclus'],
+            description: 'Nuit à la Fresco Water Villa (ou similaire).',
+            extra: ['Petit déjeuner & diner inclus'],
           },
         ],
       },
@@ -773,43 +773,43 @@ export const TOUR7: TourContent = {
             type: 'Site UNESCO',
             title: 'Forteresse du rocher du Lion de Sigiriya',
             description:
-              'Visitez la forteresse de Sigiriya, site du patrimoine mondial de l’UNESCO bati au Ve siecle par le roi Kashyapa. Traversez les jardins royaux, passez devant les celebres fresques et le mur miroir, puis atteignez le sommet et ses ruines de palais avec vue panoramique.',
+              'Visitez la forteresse de Sigiriya, site du patrimoine mondial de l’UNESCO bâti au Ve siècle par le roi Kashyapa. Traversez les jardins royaux, passez devant les célèbres fresques et le mur miroir, puis atteignez le sommet et ses ruines de palais avec vue panoramique.',
           },
           {
             type: 'Site UNESCO',
-            title: 'Jardin d’epices et de plantes de Matale',
+            title: 'Jardin d’épices et de plantes de Matale',
             description:
-              'Dans un jardin d’epices a Matale, decouvrez la culture de la cannelle, de la cardamome, du poivre, de la vanille et du cacao, ainsi que leurs usages ayurvediques, avec une degustation de the aux epices.',
+              'Dans un jardin d’épices à Matale, découvrez la culture de la cannelle, de la cardamome, du poivre, de la vanille et du cacao, ainsi que leurs usages ayurvediques, avec une dégustation de the aux épices.',
           },
           {
             type: 'Site UNESCO',
-            title: 'Musee des pierres precieuses',
+            title: 'Musée des pierres précieuses',
             description:
-              'Decouvrez au musee gemmologique de Kandy les celebres pierres de Ceylan et apprenez comment elles sont extraites, taillees et polies.',
+              'Découvrez au musée gemmologique de Kandy les célèbres pierres de Ceylan et apprenez comment elles sont extraites, taillées et polies.',
           },
           {
             type: 'Site UNESCO',
-            title: 'Temple de la Dent sacree',
+            title: 'Temple de la Dent sacrée',
             description:
-              'Visitez le Temple de la Dent a Kandy, l’un des sites bouddhistes les plus sacres et classe a l’UNESCO. Admirez l’architecture kandyenne au bord du lac ; a l’heure de la puja, assistez aux tambours et rituels devotionnels.',
+              'Visitez le Temple de la Dent à Kandy, l’un des sites bouddhistes les plus sacrés et classe à l’UNESCO. Admirez l’architecture kandyenne au bord du lac ; à l’heure de la puja, assistez aux tambours et rituels devotionnels.',
           },
           {
             type: 'Spectacle culturel',
             title: 'Spectacle culturel du Kandy Lake Club',
             description:
-              'En soiree, assistez a un spectacle de danse kandyenne : costumes colores, tambours, danses masquees et marche sur le feu  une belle conclusion culturelle de la journee.',
+              'En soirée, assistez a un spectacle de danse kandyenne : costumes colorés, tambours, danses masquées et marche sur le feu  une belle conclusion culturelle de la journée.',
           },
           {
             type: 'Point de vue',
             title: 'Point de vue de Kandy',
             description:
-              'Depuis le belvedere surplombant le lac de Kandy, profitez d’une vue panoramique sur la ville, le Temple de la Dent et les collines verdoyantes  un arret photo ideal.',
+              'Depuis le belvedere surplombant le lac de Kandy, profitez d’une vue panoramique sur la ville, le Temple de la Dent et les collines verdoyantes  un arrêt photo idéal.',
           },
           {
-            type: 'Hebergement',
-            title: 'Hotel Topaz  Kandy',
-            description: 'Nuit a l’hotel Topaz (ou similaire).',
-            extra: ['Petit dejeuner & diner inclus', 'Hotel 4 etoiles'],
+            type: 'Hébergement',
+            title: 'Hôtel Topaz  Kandy',
+            description: 'Nuit à l’hôtel Topaz (ou similaire).',
+            extra: ['Petit déjeuner & diner inclus', 'Hôtel 4 étoiles'],
           },
         ],
       },
@@ -820,37 +820,37 @@ export const TOUR7: TourContent = {
             type: 'Visite culturelle',
             title: 'Tour d’Ambuluwawa',
             description:
-              'Visitez la tour d’Ambuluwawa pres de Gampola, sanctuaire multireligieux perche sur une colline. Montez l’escalier en spirale jusqu’au sommet pour une vue a 360° epoustouflante sur les hauts plateaux.',
+              'Visitez la tour d’Ambuluwawa près de Gampola, sanctuaire multireligieux perche sur une colline. Montez l’escalier en spirale jusqu’au sommet pour une vue à 360° époustouflante sur les hauts plateaux.',
           },
           {
             type: 'Site UNESCO',
             title: 'Visite d’une fabrique de the',
             description:
-              'Dans une fabrique de the des hauts plateaux, decouvrez comment se fabrique le celebre the de Ceylan  de la cueillette au sechage  puis degustez une tasse fraichement infusee face aux montagnes.',
+              'Dans une fabrique de the des hauts plateaux, découvrez comment se fabrique le célèbre the de Ceylan  de la cueillette au séchage  puis dégustez une tasse fraichement infusee face aux montagnes.',
           },
           {
             type: 'Spectacle culturel',
             title: 'Cascade de Ramboda',
             description:
-              'Arret a la cascade de Ramboda (environ 109 m) pres de Pussellawa, entouree de plantations de the et de verdure  une pause panoramique rafraichissante dans les hauts plateaux.',
+              'Arrêt à la cascade de Ramboda (environ 109 m) près de Pussellawa, entourée de plantations de the et de verdure  une pause panoramique rafraichissante dans les hauts plateaux.',
           },
           {
             type: 'Visite de ville',
             title: 'Nine Arch Bridge',
             description:
-              'Visitez le celebre Nine Arch Bridge d’Ella, entierement construit en pierre et brique, au milieu des plantations de the et de la jungle. Avec un peu de chance, un train le traverse  un cliche parfait.',
+              'Visitez le célèbre Nine Arch Bridge d’Ella, entièrement construit en pierre et brique, au milieu des plantations de the et de la jungle. Avec un peu de chance, un train le traverse  un cliché parfait.',
           },
           {
             type: 'Visite de ville',
-            title: 'Tour d’Ella en soiree',
+            title: 'Tour d’Ella en soirée',
             description:
-              'Une courte visite de la charmante bourgade d’Ella, avec vue sur l’Ella Gap et les vallees environnantes  ambiance paisible et belles occasions de photos.',
+              'Une courte visite de la charmante bourgade d’Ella, avec vue sur l’Ella Gap et les vallées environnantes  ambiance paisible et belles occasions de photos.',
           },
           {
-            type: 'Hebergement',
-            title: 'La Ella Breeze Hotel',
-            description: 'Nuit au La Ella Breeze Hotel ou similaire, en demi pension.',
-            extra: ['Hotel 4 etoiles (premium)', 'Petit dejeuner', 'Salle de bain privee', 'Diner'],
+            type: 'Hébergement',
+            title: 'La Ella Breeze Hôtel',
+            description: 'Nuit au La Ella Breeze Hôtel ou similaire, en demi pension.',
+            extra: ['Hôtel 4 étoiles (premium)', 'Petit déjeuner', 'Salle de bain privée', 'Diner'],
           },
         ],
       },
@@ -859,96 +859,96 @@ export const TOUR7: TourContent = {
         activities: [
           {
             type: 'Trajet en train',
-            title: 'Trajet en train a Ella',
+            title: 'Trajet en train à Ella',
             description:
-              'Vivez le celebre trajet en train d’Ella, l’un des plus beaux au monde  a travers plantations de the, montagnes brumeuses, tunnels et cascades, avec des panoramas spectaculaires.',
+              'Vivez le célèbre trajet en train d’Ella, l’un des plus beaux au monde  à travers plantations de the, montagnes brumeuses, tunnels et cascades, avec des panoramas spectaculaires.',
           },
           {
             type: 'Point de vue',
             title: 'Little Adam’s Peak',
             description:
-              'Une randonnee facile de 30 a 45 minutes a travers les theiers mene au Little Adam’s Peak, avec vue panoramique sur l’Ella Gap  accessible a presque tous.',
+              'Une randonnée facile de 30 à 45 minutes à travers les theiers mène au Little Adam’s Peak, avec vue panoramique sur l’Ella Gap  accessible a presque tous.',
           },
           {
             type: 'Cascade',
             title: 'Chutes de Ravana',
             description:
-              'Arret aux larges chutes de Ravana pres d’Ella, liees selon la legende au Ramayana  une pause rafraichissante avec l’air pur des montagnes.',
+              'Arrêt aux larges chutes de Ravana près d’Ella, liées selon la légende au Ramayana  une pause rafraichissante avec l’air pur des montagnes.',
           },
           {
-            type: 'Hebergement',
-            title: 'Mandara Resort Hotel',
-            description: 'Nuit a Mirissa.',
-            extra: ['Petit dejeuner & diner inclus', 'Hotel 4 etoiles'],
+            type: 'Hébergement',
+            title: 'Mandara Resort Hôtel',
+            description: 'Nuit à Mirissa.',
+            extra: ['Petit déjeuner & diner inclus', 'Hôtel 4 étoiles'],
           },
         ],
       },
       {
-        title: 'Mirissa  Observation des baleines & activites nautiques',
+        title: 'Mirissa  Observation des baleines & activités nautiques',
         activities: [
           {
             type: 'Observation des baleines',
-            title: 'Observation des baleines & dauphins a Mirissa',
+            title: 'Observation des baleines & dauphins à Mirissa',
             description:
-              'Partez pour une sortie inoubliable d’observation des baleines et dauphins a Mirissa, l’un des meilleurs spots au monde. Sur l’ocean Indien, guettez baleines bleues, cachalots et bancs de dauphins joueurs.',
+              'Partez pour une sortie inoubliable d’observation des baleines et dauphins à Mirissa, l’un des meilleurs spots au monde. Sur l’océan Indien, guettez baleines bleues, cachalots et bancs de dauphins joueurs.',
           },
           {
             type: 'Snorkeling',
-            title: 'Snorkeling a Mirissa',
+            title: 'Snorkeling à Mirissa',
             description:
-              'Decouvrez en snorkeling les eaux cristallines de Mirissa, ses coraux colores et ses poissons tropicaux.',
+              'Découvrez en snorkeling les eaux cristallines de Mirissa, ses coraux colorés et ses poissons tropicaux.',
           },
           {
             type: 'Snorkeling',
             title: 'Snorkeling avec les tortues',
             description:
-              'Nagez aux cotes des gracieuses tortues vertes et imbriquees dans les eaux chaudes de Mirissa  une rencontre nature inoubliable.',
+              'Nagez aux côtes des gracieuses tortues vertes et imbriquées dans les eaux chaudes de Mirissa  une rencontre nature inoubliable.',
           },
           {
-            type: 'Activite nautique',
+            type: 'Activité nautique',
             title: 'Sortie en kayak au coucher du soleil',
             description:
-              'Pagayez le long de la cote lors d’une sortie tranquille en kayak, tandis que le ciel se pare d’orange, de rose et d’or  l’une des plus belles activites nautiques du sud.',
+              'Pagayez le long de la côte lors d’une sortie tranquille en kayak, tandis que le ciel se pare d’orange, de rose et d’or  l’une des plus belles activités nautiques du sud.',
           },
           {
             type: 'Balade en bateau',
             title: 'Balade en bateau au coucher du soleil',
             description:
-              'Une balade en bateau paisible au coucher du soleil, avec vue panoramique sur la cote sud  a la fois romantique et familiale.',
+              'Une balade en bateau paisible au coucher du soleil, avec vue panoramique sur la côte sud  à la fois romantique et familiale.',
           },
           {
-            type: 'Hebergement',
-            title: 'Mandara Resort Hotel',
+            type: 'Hébergement',
+            title: 'Mandara Resort Hôtel',
             description:
-              'Nuit confortable au Mandara Resort Hotel ou un hotel de plage similaire a Mirissa, en demi pension (petit dejeuner et diner).',
-            extra: ['Hotel 4 etoiles (premium)', 'Petit dejeuner inclus', 'Salle de bain privee', 'Diner inclus'],
+              'Nuit confortable au Mandara Resort Hôtel ou un hôtel de plage similaire à Mirissa, en demi pension (petit déjeuner et diner).',
+            extra: ['Hôtel 4 étoiles (premium)', 'Petit déjeuner inclus', 'Salle de bain privée', 'Diner inclus'],
           },
         ],
       },
       {
-        title: 'Activites nautiques & depart',
+        title: 'Activités nautiques & départ',
         activities: [
           {
             type: 'Nature & culture',
-            title: 'Coconut Tree Hill a Mirissa',
+            title: 'Coconut Tree Hill à Mirissa',
             description:
-              'Visitez Coconut Tree Hill, l’un des points de vue cotiers les plus photographies du Sri Lanka : une falaise bordee de cocotiers avec vue panoramique sur l’ocean turquoise.',
+              'Visitez Coconut Tree Hill, l’un des points de vue côtiers les plus photographies du Sri Lanka : une falaise bordée de cocotiers avec vue panoramique sur l’océan turquoise.',
           },
           {
             type: 'Conservation',
             title: 'Ecloserie de tortues de Koggala',
             description:
-              'Visitez l’ecloserie de tortues de Koggala, ou des tortues marines menacees sont protegees et rehabilitees, et decouvrez les efforts de conservation marine du Sri Lanka.',
+              'Visitez l’ecloserie de tortues de Koggala, ou des tortues marines menacées sont protégées et rehabilitees, et découvrez les efforts de conservation marine du Sri Lanka.',
           },
           {
             type: 'Safari en bateau',
-            title: 'Safari en bateau sur la riviere Madu',
+            title: 'Safari en bateau sur la rivière Madu',
             description:
-              'Un safari en bateau a travers les mangroves et les petites iles de la riviere Madu, avec la visite d’une plantation de cannelle traditionnelle.',
+              'Un safari en bateau à travers les mangroves et les petites îles de la rivière Madu, avec la visite d’une plantation de cannelle traditionnelle.',
           },
           {
-            type: 'Depart',
-            title: 'Transfert de depart',
+            type: 'Départ',
+            title: 'Transfert de départ',
           },
         ],
       },
@@ -978,7 +978,7 @@ export const TOUR7: TourContent = {
     whoIsFor:
       'Ideale per chi visita l’isola per la prima volta, famiglie con adolescenti e coppie che vogliono cultura, fauna e paesaggi in una settimana senza guidare. Fitness moderata per le salite; ritmo adattabile per anziani.',
     bestTimeNote:
-      'Tutto l’anno; dicembre to aprile offre il clima piu secco sulla costa ovest e sud e accesso affidabile a Yala. Maggio to settembre conviene al Triangolo culturale; adattiamo i parchi safari stagionalmente.',
+      'Tutto l’anno; dicembre a aprile offre il clima più secco sulla costa ovest e sud e accesso affidabile a Yala. Maggio a settembre conviene al Triangolo culturale; adattiamo i parchi safari stagionalmente.',
     faq: [
       {
         q: 'Quante notti in hotel sono incluse nel tour di 7 giorni?',
@@ -986,15 +986,15 @@ export const TOUR7: TourContent = {
       },
       {
         q: 'Possiamo personalizzare il safari Wilpattu o sostituire Yala con un altro parco?',
-        a: 'Si. Gli itinerari fauna variano per stagione Minneriya/Kaudulla o Udawalawe sono alternative. Comunicate le priorita alla prenotazione.',
+        a: 'Si. Gli itinerari fauna variano per stagione Minneriya/Kaudulla o Udawalawe sono alternative. Comunicate le priorità alla prenotazione.',
       },
       {
-        q: 'Il treno panoramico a Ella e incluso nel prezzo?',
+        q: 'Il treno panoramico a Ella è incluso nel prezzo?',
         a: 'Il tratto iconico fa parte del programma; i biglietti non sono nel prezzo base, ma la guida organizza classe e orario migliori.',
       },
       {
         q: 'Quale livello di forma per Sigiriya e Little Adam’s Peak?',
-        a: 'Sigiriya richiede circa 1.000 gradini; Little Adam’s Peak e una camminata piu leggera di 45 minuti. Pidurangala al tramonto e un’opzione piu facile.',
+        a: 'Sigiriya richiede circa 1.000 gradini; Little Adam’s Peak e una camminata più leggera di 45 minuti. Pidurangala al tramonto e un’opzione più facile.',
       },
     ],
     days: [
@@ -1005,7 +1005,7 @@ export const TOUR7: TourContent = {
             type: 'Safari',
             title: 'Safari al Parco Nazionale di Wilpattu',
             description:
-              'Esplora il parco nazionale piu grande dello Sri Lanka in un safari in 4x4 di 5 ore. Cerca leopardi, orsi labiati, elefanti, cervi, coccodrilli e una ricca avifauna.',
+              'Esplora il parco nazionale più grande dello Sri Lanka in un safari in 4x4 di 5 ore. Cerca leopardi, orsi labiati, elefanti, cervi, coccodrilli e una ricca avifauna.',
           },
           {
             type: 'Sistemazione',
@@ -1040,7 +1040,7 @@ export const TOUR7: TourContent = {
             type: 'Punto panoramico',
             title: 'Tramonto alla roccia di Pidurangala',
             description:
-              'In serata sali sulla roccia di Pidurangala per uno dei tramonti piu belli dello Sri Lanka, con vista a 360° sulla roccia del Leone di Sigiriya e sulla giungla. Salita di circa 20 to 30 minuti.',
+              'In serata sali sulla roccia di Pidurangala per uno dei tramonti più belli dello Sri Lanka, con vista a 360° sulla roccia del Leone di Sigiriya e sulla giungla. Salita di circa 20 a 30 minuti.',
           },
           {
             type: 'Sistemazione',
@@ -1075,7 +1075,7 @@ export const TOUR7: TourContent = {
             type: 'Sito UNESCO',
             title: 'Tempio del Sacro Dente',
             description:
-              'Visita il Tempio del Dente a Kandy, uno dei luoghi buddhisti piu sacri e patrimonio UNESCO. Ammira l’architettura kandyana in riva al lago; all’ora della puja assisti a tamburi e rituali devozionali.',
+              'Visita il Tempio del Dente a Kandy, uno dei luoghi buddhisti più sacri e patrimonio UNESCO. Ammira l’architettura kandyana in riva al lago; all’ora della puja assisti a tamburi e rituali devozionali.',
           },
           {
             type: 'Spettacolo culturale',
@@ -1087,7 +1087,7 @@ export const TOUR7: TourContent = {
             type: 'Punto panoramico',
             title: 'Punto panoramico di Kandy',
             description:
-              'Dal belvedere sopra il lago di Kandy goditi una vista panoramica sulla citta, sul Tempio del Dente e sulle colline verdi  una sosta fotografica ideale.',
+              'Dal belvedere sopra il lago di Kandy goditi una vista panoramica sulla città, sul Tempio del Dente e sulle colline verdi  una sosta fotografica ideale.',
           },
           {
             type: 'Sistemazione',
@@ -1119,13 +1119,13 @@ export const TOUR7: TourContent = {
               'Sosta alla cascata di Ramboda (circa 109 m) vicino a Pussellawa, tra piantagioni di te e verde rigoglioso  una pausa panoramica rinfrescante negli altopiani.',
           },
           {
-            type: 'Tour della citta',
+            type: 'Tour della città',
             title: 'Nine Arch Bridge',
             description:
               'Visita il celebre Nine Arch Bridge di Ella, costruito interamente in pietra e mattoni, tra piantagioni di te e giungla. Con un po’ di fortuna un treno lo attraversa  uno scatto perfetto.',
           },
           {
-            type: 'Tour della citta',
+            type: 'Tour della città',
             title: 'Tour serale di Ella',
             description:
               'Una breve visita dell’incantevole cittadina di Ella, con vista sull’Ella Gap e sulle valli circostanti  atmosfera tranquilla e tante occasioni fotografiche.',
@@ -1145,13 +1145,13 @@ export const TOUR7: TourContent = {
             type: 'Viaggio in treno',
             title: 'Viaggio in treno a Ella',
             description:
-              'Vivi il celebre viaggio in treno di Ella, uno dei piu belli al mondo  tra piantagioni di te, montagne nebbiose, gallerie e cascate, con panorami spettacolari.',
+              'Vivi il celebre viaggio in treno di Ella, uno dei più belli al mondo  tra piantagioni di te, montagne nebbiose, gallerie e cascate, con panorami spettacolari.',
           },
           {
             type: 'Punto panoramico',
             title: 'Little Adam’s Peak',
             description:
-              'Un’escursione facile di 30 to 45 minuti tra i campi di te porta al Little Adam’s Peak, con vista panoramica sull’Ella Gap  adatta a quasi tutti.',
+              'Un’escursione facile di 30 a 45 minuti tra i campi di te porta al Little Adam’s Peak, con vista panoramica sull’Ella Gap  adatta a quasi tutti.',
           },
           {
             type: 'Cascata',
@@ -1168,7 +1168,7 @@ export const TOUR7: TourContent = {
         ],
       },
       {
-        title: 'Mirissa  Avvistamento balene & attivita acquatiche',
+        title: 'Mirissa  Avvistamento balene & attività acquatiche',
         activities: [
           {
             type: 'Avvistamento balene',
@@ -1189,16 +1189,16 @@ export const TOUR7: TourContent = {
               'Nuota accanto alle eleganti tartarughe verdi ed embricate nelle acque calde di Mirissa  un incontro con la natura indimenticabile.',
           },
           {
-            type: 'Attivita acquatica',
+            type: 'Attività acquatica',
             title: 'Kayak al tramonto',
             description:
-              'Pagaia lungo la costa in una tranquilla uscita in kayak, mentre il cielo si tinge di arancione, rosa e oro  una delle attivita acquatiche piu belle del sud.',
+              'Pagaia lungo la costa in una tranquilla uscita in kayak, mentre il cielo si tinge di arancione, rosa e oro  una delle attività acquatiche più belle del sud.',
           },
           {
             type: 'Gita in barca',
             title: 'Gita in barca al tramonto',
             description:
-              'Una rilassante gita in barca al tramonto con vista panoramica sulla costa sud  romantica e adatta alle famiglie.',
+              'Una rilassante gita in barca al tramonto con vista panoramica sulla costa sud  romantica è adatta alle famiglie.',
           },
           {
             type: 'Sistemazione',
@@ -1210,13 +1210,13 @@ export const TOUR7: TourContent = {
         ],
       },
       {
-        title: 'Attivita acquatiche & partenza',
+        title: 'Attività acquatiche & partenza',
         activities: [
           {
             type: 'Natura & cultura',
             title: 'Coconut Tree Hill a Mirissa',
             description:
-              'Visita Coconut Tree Hill, uno dei punti panoramici costieri piu fotografati dello Sri Lanka: una scogliera orlata di palme con vista sull’oceano turchese.',
+              'Visita Coconut Tree Hill, uno dei punti panoramici costieri più fotografati dello Sri Lanka: una scogliera orlata di palme con vista sull’oceano turchese.',
           },
           {
             type: 'Conservazione',
@@ -1240,45 +1240,45 @@ export const TOUR7: TourContent = {
   },
 
   es: {
-    title: 'Circuito por Sri Lanka  7 dias',
+    title: 'Circuito por Sri Lanka  7 días',
     description:
-      'Descubre la belleza de Sri Lanka en un circuito privado de 7 dias con aventura, cultura y relax.',
-    duration: '7 dias',
+      'Descubre la belleza de Sri Lanka en un circuito privado de 7 días con aventura, cultura y relax.',
+    duration: '7 días',
     persons: '20 personas',
     tourType: 'Circuito',
     overview:
-      'Organizamos para ti las vacaciones perfectas en la «isla paraiso», Sri Lanka. Nuestro paquete de 7 dias (6 noches) reune todas las atracciones famosas y experiencias singulares propias de Sundown Tours, con alojamiento en los mejores hoteles de 4 estrellas en media pension. Safari en Yala, Sigiriya, el Nine Arches Bridge de Ella, el tren de Ella, el Templo del Diente en Kandy, la cascada de Ramboda, la subida al Little Adam’s Peak, Nuwara Eliya, el Fuerte de Galle y un paseo en barco por el rio Bentota son solo algunas. En total visitaras 28 lugares en 10 distritos, con transporte privado.',
+      'Organizamos para ti las vacaciones perfectas en la «isla paraíso», Sri Lanka. Nuestro paquete de 7 días (6 noches) reúne todas las atracciones famosas y experiencias singulares propias de Sundown Tours, con alojamiento en los mejores hoteles de 4 estrellas en media pensión. Safari en Yala, Sigiriya, el Nine Arches Bridge de Ella, el tren de Ella, el Templo del Diente en Kandy, la cascada de Ramboda, la subida al Little Adam’s Peak, Nuwara Eliya, el Fuerte de Galle y un paseo en barco por el rio Bentota son solo algunas. En total visitaras 28 lugares en 10 distritos, con transporte privado.',
     includes: PACKAGE_INCLUDES.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
-      'Un tour de siete dias por Sri Lanka es el itinerario de referencia para quienes visitan la isla por primera vez. En una semana se recorre el Triangulo Cultural, las montanas del te, territorio de leopardos y la costa sur, sin desplazamientos innecesarios. Sundown Tours diseno esta ruta privada para parejas, familias y grupos pequenos: safari en Wilpattu, vida rural y reuniones de elefantes cerca de Sigiriya, ascenso al Lion Rock y rituales en el Templo del Diente en Kandy, tren panoramico a Ella, Nine Arches Bridge y Little Adam\'s Peak, safari en jeep en Yala, Fuerte de Galle UNESCO y experiencias fluviales antes de la salida. Su chofer de habla inglesa conduce un vehiculo privado con aire acondicionado y kilometraje ilimitado. Alojamiento en hoteles 4 estrellas en media pension, adaptable bajo peticion.',
+      'Un tour de siete días por Sri Lanka es el itinerario de referencia para quienes visitan la isla por primera vez. En una semana se recorre el Triángulo Cultural, las montañas del te, territorio de leopardos y la costa sur, sin desplazamientos innecesarios. Sundown Tours diseño esta ruta privada para parejas, familias y grupos pequeños: safari en Wilpattu, vida rural y reuniones de elefantes cerca de Sigiriya, ascenso al Lion Rock y rituales en el Templo del Diente en Kandy, tren panorámico a Ella, Nine Arches Bridge y Little Adam\'s Peak, safari en jeep en Yala, Fuerte de Galle UNESCO y experiencias fluviales antes de la salida. Su chofer de habla inglesa conduce un vehículo privado con aire acondicionado y kilometraje ilimitado. Alojamiento en hoteles 4 estrellas en media pensión, adaptable bajo petición.',
     highlights: [
-      '28 paradas seleccionadas en 10 distritos en 7 dias con chofer privado y kilometraje ilimitado',
+      '28 paradas seleccionadas en 10 distritos en 7 días con chofer privado y kilometraje ilimitado',
       'Safari Wilpattu, Sigiriya, Templo del Diente en Kandy y vistas en tren en las colinas de Ella',
       'Safari de leopardos y elefantes en Yala en jeep 4x4 privado',
-      'Media pension en hoteles 4 estrellas cuidadosamente elegidos',
+      'Media pensión en hoteles 4 estrellas cuidadosamente elegidos',
       'Extras Sundown: cocina village, ayurveda, atardecer en Pidurangala y manglares del rio Madu',
     ],
     whoIsFor:
       'Ideal para primerizos, familias con adolescentes y parejas que buscan cultura, fauna y paisajes en una semana sin conducir. Fitness moderada para subidas; ritmo adaptable para mayores.',
     bestTimeNote:
-      'Todo el ano; diciembre to abril ofrece el clima mas seco en las costas oeste y sur y acceso fiable a Yala. Mayo to septiembre conviene al Triangulo Cultural; adaptamos parques safari segun temporada.',
+      'Todo el año; diciembre a abril ofrece el clima más seco en las costas oeste y sur y acceso fiable a Yala. Mayo a septiembre conviene al Triángulo Cultural; adaptamos parques safari según temporada.',
     faq: [
       {
-        q: 'Cuantas noches de hotel incluye el tour de 7 dias?',
-        a: 'El paquete cubre 6 noches en hoteles 4 estrellas en media pension. Alojamiento y comidas del chofer incluidos; entradas y almuerzos corren por su cuenta.',
+        q: 'Cuantas noches de hotel incluye el tour de 7 días?',
+        a: 'El paquete cubre 6 noches en hoteles 4 estrellas en media pensión. Alojamiento y comidas del chofer incluidos; entradas y almuerzos corren por su cuenta.',
       },
       {
         q: 'Podemos personalizar el safari Wilpattu o cambiar Yala por otro parque?',
-        a: 'Si. Las rutas de fauna varian por temporada Minneriya/Kaudulla o Udawalawe son alternativas. Indique sus prioridades al reservar.',
+        a: 'Si. Las rutas de fauna varían por temporada Minneriya/Kaudulla o Udawalawe son alternativas. Indique sus prioridades al reservar.',
       },
       {
-        q: 'El tren panoramico en Ella esta incluido en el precio?',
-        a: 'El tramo iconico forma parte del itinerario; los billetes no estan en el precio base, pero la guia organiza la mejor clase y horario.',
+        q: 'El tren panorámico en Ella está incluido en el precio?',
+        a: 'El tramo icónico forma parte del itinerario; los billetes no están en el precio base, pero la guía organiza la mejor clase y horario.',
       },
       {
         q: 'Que nivel de forma se necesita para Sigiriya y Little Adam\'s Peak?',
-        a: 'Sigiriya implica unos 1.000 escalones; Little Adam\'s Peak es una caminata mas suave de 45 minutos. Pidurangala al atardecer es una opcion mas ligera.',
+        a: 'Sigiriya implica unos 1.000 escalones; Little Adam\'s Peak es una caminata más suave de 45 minutos. Pidurangala al atardecer es una opción más ligera.',
       },
     ],
     days: [
@@ -1289,13 +1289,13 @@ export const TOUR7: TourContent = {
             type: 'Safari',
             title: 'Safari en el Parque Nacional de Wilpattu',
             description:
-              'Explora el parque nacional mas grande de Sri Lanka en un safari en 4x4 de 5 horas. Busca leopardos, osos bezudos, elefantes, ciervos, cocodrilos y una rica avifauna.',
+              'Explora el parque nacional más grande de Sri Lanka en un safari en 4x4 de 5 horas. Busca leopardos, osos bezudos, elefantes, ciervos, cocodrilos y una rica avifauna.',
           },
           {
             type: 'Alojamiento',
             title: 'Thimbiri Wewa Resort  Wilpattu',
-            description: 'Noche en el Thimbiri Wewa Resort Wilpattu (o similar), en media pension.',
-            extra: ['Cena incluida', 'Hotel de categoria'],
+            description: 'Noche en el Thimbiri Wewa Resort Wilpattu (o similar), en media pensión.',
+            extra: ['Cena incluida', 'Hotel de categoría'],
           },
         ],
       },
@@ -1306,25 +1306,25 @@ export const TOUR7: TourContent = {
             type: 'Experiencia rural',
             title: 'Aldea y lago de Hiriwadunna',
             description:
-              'Vive la autentica vida rural de Sri Lanka en Hiriwadunna: paseo entre arrozales, viaje en carro de bueyes y en canoa por el lago. En la clase de cocina preparas platos tradicionales con una familia local, en ollas de barro al fuego de lena.',
+              'Vive la auténtica vida rural de Sri Lanka en Hiriwadunna: paseo entre arrozales, viaje en carro de bueyes y en canoa por el lago. En la clase de cocina preparas platos tradicionales con una familia local, en ollas de barro al fuego de lena.',
           },
           {
             type: 'Safari',
             title: 'Safari en jeep en Kaudulla y Minneriya',
             description:
-              'Disfruta de un safari en 4x4 en Kaudulla o Minneriya segun la temporada y el movimiento de los animales. Estos parques son famosos por sus grandes manadas de elefantes; en la estacion seca puedes ver la espectacular «reunion de elefantes».',
+              'Disfruta de un safari en 4x4 en Kaudulla o Minneriya según la temporada y el movimiento de los animales. Estos parques son famosos por sus grandes manadas de elefantes; en la estación seca puedes ver la espectacular «reunión de elefantes».',
           },
           {
             type: 'Bienestar',
             title: 'Ayurveda en Sigiriya  el lado del bienestar',
             description:
-              'Tras un dia activo, relajate con un masaje ayurvedico con aceites de hierbas en un centro tradicional de Sigiriya, ideal para aliviar los musculos y recuperar energia.',
+              'Tras un día activo, relajate con un masaje ayurvedico con aceites de hierbas en un centro tradicional de Sigiriya, ideal para aliviar los músculos y recuperar energía.',
           },
           {
             type: 'Mirador',
             title: 'Atardecer en la roca de Pidurangala',
             description:
-              'Por la tarde sube a la roca de Pidurangala para uno de los atardeceres mas bonitos de Sri Lanka, con vista de 360° a la roca del Leon de Sigiriya y la jungla. Subida de unos 20 to 30 minutos.',
+              'Por la tarde sube a la roca de Pidurangala para uno de los atardeceres más bonitos de Sri Lanka, con vista de 360° a la roca del Leon de Sigiriya y la jungla. Subida de unos 20 a 30 minutos.',
           },
           {
             type: 'Alojamiento',
@@ -1341,37 +1341,37 @@ export const TOUR7: TourContent = {
             type: 'Sitio UNESCO',
             title: 'Fortaleza de la Roca del Leon de Sigiriya',
             description:
-              'Visita la fortaleza de Sigiriya, Patrimonio de la Humanidad construida en el siglo V por el rey Kashyapa. Cruza los jardines reales, pasa junto a los famosos frescos y el muro espejo, y llega a la cima con las ruinas del palacio y vistas panoramicas.',
+              'Visita la fortaleza de Sigiriya, Patrimonio de la Humanidad construida en el siglo V por el rey Kashyapa. Cruza los jardines reales, pasa junto a los famosos frescos y el muro espejo, y llega a la cima con las ruinas del palacio y vistas panorámicas.',
           },
           {
             type: 'Sitio UNESCO',
-            title: 'Jardin de especias de Matale',
+            title: 'Jardín de especias de Matale',
             description:
-              'En un jardin de especias en Matale descubre como se cultivan la canela, el cardamomo, la pimienta, la vainilla y el cacao y sus usos ayurvedicos, con una degustacion de te de especias.',
+              'En un jardín de especias en Matale descubre como se cultivan la canela, el cardamomo, la pimienta, la vainilla y el cacao y sus usos ayurvedicos, con una degustación de te de especias.',
           },
           {
             type: 'Sitio UNESCO',
             title: 'Museo de piedras preciosas',
             description:
-              'En el museo gemologico de Kandy descubre las famosas gemas de Ceilan y como se extraen, tallan y pulen.',
+              'En el museo gemologico de Kandy descubre las famosas gemas de Ceilán y como se extraen, tallan y pulen.',
           },
           {
             type: 'Sitio UNESCO',
             title: 'Templo del Diente Sagrado',
             description:
-              'Visita el Templo del Diente en Kandy, uno de los lugares budistas mas sagrados y Patrimonio de la Humanidad. Admira la arquitectura kandiana junto al lago; a la hora de la puja veras tambores y rituales devocionales.',
+              'Visita el Templo del Diente en Kandy, uno de los lugares budistas más sagrados y Patrimonio de la Humanidad. Admira la arquitectura kandiana junto al lago; a la hora de la puja veras tambores y rituales devocionales.',
           },
           {
-            type: 'Espectaculo cultural',
-            title: 'Espectaculo cultural del Kandy Lake Club',
+            type: 'Espectáculo cultural',
+            title: 'Espectáculo cultural del Kandy Lake Club',
             description:
-              'Por la noche asiste a un espectaculo de danza kandiana: trajes coloridos, tambores, danzas con mascaras y caminata sobre fuego  un gran cierre cultural del dia.',
+              'Por la noche asiste a un espectáculo de danza kandiana: trajes coloridos, tambores, danzas con máscaras y caminata sobre fuego  un gran cierre cultural del día.',
           },
           {
             type: 'Mirador',
             title: 'Mirador de Kandy',
             description:
-              'Desde el mirador sobre el lago de Kandy disfruta de una vista panoramica de la ciudad, el Templo del Diente y las colinas verdes  una parada fotografica ideal.',
+              'Desde el mirador sobre el lago de Kandy disfruta de una vista panorámica de la ciudad, el Templo del Diente y las colinas verdes  una parada fotográfica ideal.',
           },
           {
             type: 'Alojamiento',
@@ -1394,13 +1394,13 @@ export const TOUR7: TourContent = {
             type: 'Sitio UNESCO',
             title: 'Visita a una fabrica de te',
             description:
-              'En una fabrica de te de las tierras altas descubre como se elabora el famoso te de Ceilan  de la recoleccion al secado  y prueba una taza recien hecha frente a las montanas.',
+              'En una fabrica de te de las tierras altas descubre como se elabora el famoso te de Ceilán  de la recolección al secado  y prueba una taza recién hecha frente a las montañas.',
           },
           {
-            type: 'Espectaculo cultural',
+            type: 'Espectáculo cultural',
             title: 'Cascada de Ramboda',
             description:
-              'Parada en la cascada de Ramboda (unos 109 m) cerca de Pussellawa, entre plantaciones de te y vegetacion  una pausa panoramica refrescante en las tierras altas.',
+              'Parada en la cascada de Ramboda (unos 109 m) cerca de Pussellawa, entre plantaciones de te y vegetación  una pausa panorámica refrescante en las tierras altas.',
           },
           {
             type: 'Tour por la ciudad',
@@ -1417,8 +1417,8 @@ export const TOUR7: TourContent = {
           {
             type: 'Alojamiento',
             title: 'La Ella Breeze Hotel',
-            description: 'Noche en La Ella Breeze Hotel o similar, en media pension.',
-            extra: ['Hotel 4 estrellas (premium)', 'Desayuno', 'Bano privado', 'Cena'],
+            description: 'Noche en La Ella Breeze Hotel o similar, en media pensión.',
+            extra: ['Hotel 4 estrellas (premium)', 'Desayuno', 'Baño privado', 'Cena'],
           },
         ],
       },
@@ -1429,19 +1429,19 @@ export const TOUR7: TourContent = {
             type: 'Viaje en tren',
             title: 'Viaje en tren por Ella',
             description:
-              'Vive el famoso viaje en tren de Ella, uno de los mas bonitos del mundo  entre plantaciones de te, montanas neblinosas, tuneles y cascadas, con panoramicas espectaculares.',
+              'Vive el famoso viaje en tren de Ella, uno de los más bonitos del mundo  entre plantaciones de te, montañas neblinosas, túneles y cascadas, con panorámicas espectaculares.',
           },
           {
             type: 'Mirador',
             title: 'Little Adam’s Peak',
             description:
-              'Una caminata facil de 30 to 45 minutos entre campos de te lleva al Little Adam’s Peak, con vista panoramica del Ella Gap  apta para casi todos.',
+              'Una caminata fácil de 30 a 45 minutos entre campos de te lleva al Little Adam’s Peak, con vista panorámica del Ella Gap  apta para casi todos.',
           },
           {
             type: 'Cascada',
             title: 'Cascadas de Ravana',
             description:
-              'Parada en las anchas cascadas de Ravana cerca de Ella, ligadas segun la leyenda al Ramayana  una pausa refrescante con aire puro de montana.',
+              'Parada en las anchas cascadas de Ravana cerca de Ella, ligadas según la leyenda al Ramayana  una pausa refrescante con aire puro de montaña.',
           },
           {
             type: 'Alojamiento',
@@ -1452,13 +1452,13 @@ export const TOUR7: TourContent = {
         ],
       },
       {
-        title: 'Mirissa  Avistamiento de ballenas y actividades acuaticas',
+        title: 'Mirissa  Avistamiento de ballenas y actividades acuáticas',
         activities: [
           {
             type: 'Avistamiento de ballenas',
             title: 'Avistamiento de ballenas y delfines en Mirissa',
             description:
-              'Sal a un inolvidable avistamiento de ballenas y delfines en Mirissa, uno de los mejores lugares del mundo. En el oceano Indico busca ballenas azules, cachalotes y bancos de delfines juguetones.',
+              'Sal a un inolvidable avistamiento de ballenas y delfines en Mirissa, uno de los mejores lugares del mundo. En el océano Indicó busca ballenas azules, cachalotes y bancos de delfines juguetones.',
           },
           {
             type: 'Snorkel',
@@ -1470,49 +1470,49 @@ export const TOUR7: TourContent = {
             type: 'Snorkel',
             title: 'Snorkel con tortugas',
             description:
-              'Nada junto a las elegantes tortugas verdes y carey en las calidas aguas de Mirissa  un encuentro con la naturaleza inolvidable.',
+              'Nada junto a las elegantes tortugas verdes y carey en las cálidas aguas de Mirissa  un encuentro con la naturaleza inolvidable.',
           },
           {
-            type: 'Actividad acuatica',
+            type: 'Actividad acuática',
             title: 'Kayak al atardecer',
             description:
-              'Rema por la costa en una tranquila salida en kayak mientras el cielo se tine de naranja, rosa y dorado  una de las actividades acuaticas mas bonitas del sur.',
+              'Rema por la costa en una tranquila salida en kayak mientras el cielo se tine de naranja, rosa y dorado  una de las actividades acuáticas más bonitas del sur.',
           },
           {
             type: 'Paseo en barco',
             title: 'Paseo en barco al atardecer',
             description:
-              'Un relajante paseo en barco al atardecer con vista panoramica de la costa sur  romantico y familiar.',
+              'Un relajante paseo en barco al atardecer con vista panorámica de la costa sur  romántico y familiar.',
           },
           {
             type: 'Alojamiento',
             title: 'Mandara Resort Hotel',
             description:
-              'Comoda noche en el Mandara Resort Hotel o un hotel frente al mar similar en Mirissa, en media pension (desayuno y cena).',
-            extra: ['Hotel 4 estrellas (premium)', 'Desayuno incluido', 'Bano privado', 'Cena incluida'],
+              'Cómoda noche en el Mandara Resort Hotel o un hotel frente al mar similar en Mirissa, en media pensión (desayuno y cena).',
+            extra: ['Hotel 4 estrellas (premium)', 'Desayuno incluido', 'Baño privado', 'Cena incluida'],
           },
         ],
       },
       {
-        title: 'Actividades acuaticas y salida',
+        title: 'Actividades acuáticas y salida',
         activities: [
           {
             type: 'Naturaleza y cultura',
             title: 'Coconut Tree Hill en Mirissa',
             description:
-              'Visita Coconut Tree Hill, uno de los miradores costeros mas fotografiados de Sri Lanka: un acantilado bordeado de cocoteros con vista al oceano turquesa.',
+              'Visita Coconut Tree Hill, uno de los miradores costeros más fotografiados de Sri Lanka: un acantilado bordeado de cocoteros con vista al océano turquesa.',
           },
           {
-            type: 'Conservacion',
+            type: 'Conservación',
             title: 'Criadero de tortugas de Koggala',
             description:
-              'Visita el criadero de tortugas de Koggala, donde se protegen y rehabilitan tortugas marinas amenazadas, y conoce los esfuerzos de conservacion marina de Sri Lanka.',
+              'Visita el criadero de tortugas de Koggala, donde se protegen y rehabilitan tortugas marinas amenazadas, y conoce los esfuerzos de conservación marina de Sri Lanka.',
           },
           {
             type: 'Safari en barco',
             title: 'Safari en barco por el rio Madu',
             description:
-              'Un safari en barco entre los manglares y las pequenas islas del rio Madu, con visita a una plantacion tradicional de canela.',
+              'Un safari en barco entre los manglares y las pequeñas islas del rio Madu, con visita a una plantación tradicional de canela.',
           },
           {
             type: 'Salida',
@@ -1526,43 +1526,43 @@ export const TOUR7: TourContent = {
   pl: {
     title: 'Wycieczka po Sri Lance  7 dni',
     description:
-      'Odkryj piekno Sri Lanki podczas 7 dniowej prywatnej wycieczki pelnej przygod, kultury i relaksu.',
+      'Odkryj piękno Sri Lanki podczas 7 dniowej prywatnej wycieczki pełnej przygód, kultury i relaksu.',
     duration: '7 dni',
-    persons: '20 osob',
+    persons: '20 osób',
     tourType: 'Wycieczka objazdowa',
     overview:
-      'Organizujemy dla Ciebie idealny urlop na „rajskiej wyspie" Sri Lance. Nasz 7 dniowy pakiet (6 nocy) laczy wszystkie slynne atrakcje z rzadkimi przezyciami typowymi dla Sundown Tours, z zakwaterowaniem w najlepszych 4 gwiazdkowych hotelach w opcji HB. Safari w Yali, Sigiriya, most Nine Arches w Elli, przejazd pociagiem do Elli, Swiatynia Zeba w Kandy, wodospad Ramboda, wejscie na Little Adam’s Peak, Nuwara Eliya, Fort Galle i rejs po rzece Bentota to tylko niektore z nich. Lacznie odwiedzisz 28 atrakcji w 10 dystryktach, korzystajac z prywatnego transportu.',
+      'Organizujemy dla Ciebie idealny urlop na „rajskiej wyspie" Sri Lance. Nasz 7 dniowy pakiet (6 nocy) łączy wszystkie słynne atrakcje z rzadkimi przeżyciami typowymi dla Sundown Tours, z zakwaterowaniem w najlepszych 4 gwiazdkowych hotelach w opcji HB. Safari w Yali, Sigiriya, most Nine Arches w Elli, przejazd pociągiem do Elli, Świątynia Zęba w Kandy, wodospad Ramboda, wejście na Little Adam’s Peak, Nuwara Eliya, Fort Galle i rejs po rzece Bentota to tylko niektóre z nich. Łącznie odwiedzisz 28 atrakcji w 10 dystryktach, korzystając z prywatnego transportu.',
     includes: PACKAGE_INCLUDES.pl,
     excludes: PACKAGE_EXCLUDES.pl,
     seoIntro:
-      'Siedmiodniowa wycieczka po Sri Lance to klasyczny program dla osob odwiedzajacych wyspe po raz pierwszy. W tydzien przemierzysz Trojkat Kulturowy, mgliste regiony herbaciane, terytoria lampartow i poludniowe wybrzeze bez zbednych objazdow. Sundown Tours stworzylo te prywatna trase dla par, rodzin i malych grup: safari Wilpattu, zycie wioski i zgromadzenia sloni przy Sigiriya, wspinaczka na Lion Rock i rytualy w Swiatyni Zeba w Kandy, panoramiczny pociag do Ella, Nine Arches Bridge i Little Adam\'s Peak, safari jeepowe w Yala, twierdza Galle UNESCO i doswiadczenia rzeczne przed wyjazdem. Anglojezyczny kierowca prowadzi klimatyzowany pojazd prywatny z nieograniczonym przebiegiem. Zakwaterowanie w hotelach 4 gwiazdkowych w formule half  board, dostosowywane na zyczenie.',
+      'Siedmiodniowa wycieczka po Sri Lance to klasyczny program dla osób odwiedzających wyspę po raz pierwszy. W tydzień przemierzysz Trójkąt Kulturowy, mgliste regiony herbaciane, terytoria lampartow i południowe wybrzeże bez zbędnych objazdow. Sundown Tours stworzyło te prywatna trasę dla par, rodzin i małych grup: safari Wilpattu, życie wioski i zgromadzenia słoni przy Sigiriya, wspinaczka na Lion Rock i rytuały w Świątyni Zęba w Kandy, panoramiczny pociąg do Ella, Nine Arches Bridge i Little Adam\'s Peak, safari jeepowe w Yala, twierdza Galle UNESCO i doświadczenia rzeczne przed wyjazdem. Anglojęzyczny kierowca prowadzi klimatyzowany pojazd prywatny z nieograniczonym przebiegiem. Zakwaterowanie w hotelach 4 gwiazdkowych w formule half  board, dostosowywane na życzenie.',
     highlights: [
-      '28 wybranych przystankow w 10 dystryktach w 7 dni z prywatnym kierowca i nieograniczonym przebiegiem',
-      'Safari Wilpattu, Sigiriya, Swiatynia Zeba w Kandy i widoki z pociagu w regionie Ella',
-      'Safari po lampartach i sloniach w Yala we wlasnym jeepie 4x4',
+      '28 wybranych przystanków w 10 dystryktach w 7 dni z prywatnym kierowca i nieograniczonym przebiegiem',
+      'Safari Wilpattu, Sigiriya, Świątynia Zęba w Kandy i widoki z pociągu w regionie Ella',
+      'Safari po lampartach i sloniach w Yala we własnym jeepie 4x4',
       'half  board w starannie dobranych hotelach 4 gwiazdkowych',
-      'Dodatki Sundown: gotowanie wiejskie, ajurweda, zachod slonca na Pidurangala i namorzyny rzeki Madu',
+      'Dodatki Sundown: gotowanie wiejskie, ajurweda, zachód słońca na Pidurangala i namorzyny rzeki Madu',
     ],
     whoIsFor:
-      'Idealne dla debiutantow, rodzin z nastolatkami i par pragnacych kultury, przyrody i krajobrazow w tydzien bez samodzielnej jazdy. Umiarkowana kondycja na wspinaczki; tempo dostosowujemy dla seniorow.',
+      'Idealne dla debiutantów, rodzin z nastolatkami i par pragnących kultury, przyrody i krajobrazów w tydzień bez samodzielnej jazdy. Umiarkowana kondycja na wspinaczki; tempo dostosowujemy dla seniorów.',
     bestTimeNote:
-      'Caly rok; grudzien–kwiecien to najsuchsza pogoda na wybrzezach zachodnim i poludniowym oraz pewny dostep do Yala. Maj to wrzesien pasuje do Trojkata Kulturowego; parki safari dobieramy sezonowo.',
+      'Cały rok; grudzień–kwiecień to najsuchsza pogoda na wybrzeżach zachodnim i południowym oraz pewny dostęp do Yala. od Maja do września pasuje do Trójkąta Kulturowego; parki safari dobieramy sezonowo.',
     faq: [
       {
-        q: 'Ile noclegow w hotelu obejmuje 7 dniowa wycieczka?',
-        a: 'Pakiet obejmuje 6 nocy w hotelach 4 gwiazdkowych na half  board. Zakwaterowanie i posilki kierowcy w cenie; bilety wstepu i lunche we wlasnym zakresie.',
+        q: 'Ile noclegów w hotelu obejmuje 7 dniowa wycieczka?',
+        a: 'Pakiet obejmuje 6 nocy w hotelach 4 gwiazdkowych na half  board. Zakwaterowanie i posiłki kierowcy w cenie; bilety wstępu i lunche we własnym zakresie.',
       },
       {
-        q: 'Czy mozna dostosowac safari Wilpattu lub zamienic Yala na inny park?',
-        a: 'Tak. Trasy wildlife zaleza od sezonu Minneriya/Kaudulla lub Udawalawe to alternatywy. Podaj priorytety przy rezerwacji.',
+        q: 'Czy można dostosować safari Wilpattu lub zamienić Yala na inny park?',
+        a: 'Tak. Trasy wildlife zależą od sezonu Minneriya/Kaudulla lub Udawalawe to alternatywy. Podaj priorytety przy rezerwacji.',
       },
       {
-        q: 'Czy panoramiczny pociag w Ella jest w cenie?',
-        a: 'Ikoniczny odcinek jest w programie; bilety nie wchodza w cene bazowa, ale przewodnik organizuje najlepsza klase i termin.',
+        q: 'Czy panoramiczny pociąg w Ella jest w cenie?',
+        a: 'Ikoniczny odcinek jest w programie; bilety nie wchodzą w cenę bazowa, ale przewodnik organizuje najlepsza klasę i termin.',
       },
       {
         q: 'Jaka kondycja jest potrzebna na Sigiriya i Little Adam\'s Peak?',
-        a: 'Sigiriya to ok. 1000 stopni; Little Adam\'s Peak to lagodniejszy 45 minutowy spacer. Pidurangala o zachodzie slonca to lzejsza opcja.',
+        a: 'Sigiriya to ok. 1000 stopni; Little Adam\'s Peak to łagodniejszy 45 minutowy spacer. Pidurangala o zachodzie słońca to lżejsza opcja.',
       },
     ],
     days: [
@@ -1573,13 +1573,13 @@ export const TOUR7: TourContent = {
             type: 'Safari',
             title: 'Safari w Parku Narodowym Wilpattu',
             description:
-              'Zwiedz najwiekszy park narodowy Sri Lanki podczas 5 godzinnego safari terenowym 4x4. Wypatruj lampartow, niedzwiedzi wargaczy, sloni, jeleni, krokodyli i bogatego ptactwa.',
+              'Zwiedz największy park narodowy Sri Lanki podczas 5 godzinnego safari terenowym 4x4. Wypatruj lampartow, niedźwiedzi wargaczy, słoni, jeleni, krokodyli i bogatego ptactwa.',
           },
           {
             type: 'Nocleg',
             title: 'Thimbiri Wewa Resort  Wilpattu',
             description: 'Nocleg w Thimbiri Wewa Resort Wilpattu (lub podobnym), w opcji HB.',
-            extra: ['Kolacja w cenie', 'Hotel wyzszej klasy'],
+            extra: ['Kolacja w cenie', 'Hotel wyższej klasy'],
           },
         ],
       },
@@ -1587,34 +1587,34 @@ export const TOUR7: TourContent = {
         title: 'Wilpattu  Sigiriya',
         activities: [
           {
-            type: 'Doswiadczenie wiejskie',
+            type: 'Doświadczenie wiejskie',
             title: 'Wioska i jezioro Hiriwadunna',
             description:
-              'Poznaj autentyczne wiejskie zycie Sri Lanki w Hiriwadunna: spacer wsrod pol ryzowych, przejazdzka wozem zaprzezonym w woly i kajakiem po jeziorze. Podczas lekcji gotowania przygotujesz z lokalna rodzina tradycyjne dania w glinianych garnkach na ogniu.',
+              'Poznaj autentyczne wiejskie życie Sri Lanki w Hiriwadunna: spacer wśród pol ryżowych, przejażdżka wozem zaprzezonym w woły i kajakiem po jeziorze. Podczas lekcji gotowania przygotujesz z lokalna rodzina tradycyjne dania w glinianych garnkach na ogniu.',
           },
           {
             type: 'Safari',
             title: 'Safari jeepem w Kaudulli i Minneriyi',
             description:
-              'Ciesz sie safari 4x4 w Kaudulli lub Minneriyi, zaleznie od sezonu i przemieszczania sie zwierzat. Parki slyna z duzych stad sloni; w porze suchej mozesz zobaczyc spektakularne „zgromadzenie sloni".',
+              'Ciesz się safari 4x4 w Kaudulli lub Minneriyi, zależnie od sezonu i przemieszczania się zwierząt. Parki słyną z dużych stąd słoni; w porze suchej możesz zobaczyć spektakularne „zgromadzenie słoni".',
           },
           {
             type: 'Wellness',
-            title: 'Ajurweda w Sigiriya  zdrowa strona podrozy',
+            title: 'Ajurweda w Sigiriya  zdrowa strona podróży',
             description:
-              'Po aktywnym dniu zrelaksuj sie przy ajurwedyjskim masazu olejkami ziolowymi w tradycyjnym centrum w Sigiriya  idealnym na rozluznienie miesni i regeneracje.',
+              'Po aktywnym dniu zrelaksuj się przy ajurwedyjskim masażu olejkami ziolowymi w tradycyjnym centrum w Sigiriya  idealnym na rozluźnienie mięśni i regeneracje.',
           },
           {
             type: 'Punkt widokowy',
-            title: 'Zachod slonca na skale Pidurangala',
+            title: 'Zachód słońca na skale Pidurangala',
             description:
-              'Wieczorem wejdz na skale Pidurangala, by zobaczyc jeden z najpiekniejszych zachodow slonca na Sri Lance, z widokiem 360° na Lwia Skale Sigiriya i dzungle. Wejscie trwa okolo 20 to 30 minut.',
+              'Wieczorem wejdź na skale Pidurangala, by zobaczyć jeden z najpiękniejszych zachodów słońca na Sri Lance, z widokiem 360° na Lwia Skale Sigiriya i dżunglę. Wejście trwa około 20 do 30 minut.',
           },
           {
             type: 'Nocleg',
             title: 'Fresco Water Villa  Sigiriya',
             description: 'Nocleg we Fresco Water Villa (lub podobnym).',
-            extra: ['Sniadanie i kolacja w cenie'],
+            extra: ['Śniadanie i kolacja w cenie'],
           },
         ],
       },
@@ -1623,45 +1623,45 @@ export const TOUR7: TourContent = {
         activities: [
           {
             type: 'Obiekt UNESCO',
-            title: 'Twierdza Lwiej Skaly Sigiriya',
+            title: 'Twierdza Lwiej Skały Sigiriya',
             description:
-              'Zwiedz twierdze Sigiriya, obiekt UNESCO zbudowany w V wieku przez krola Kashyape. Przejdz przez krolewskie ogrody, minij slynne freski i lustrzana sciane, a na szczycie zobacz ruiny palacu i panorame okolicy.',
+              'Zwiedz twierdze Sigiriya, obiekt UNESCO zbudowany w V wieku przez króla Kashyape. Przejdź przez królewskie ogrody, minij słynne freski i lustrzana ścianę, a na szczycie zobacz ruiny pałacu i panoramę okolicy.',
           },
           {
             type: 'Obiekt UNESCO',
-            title: 'Ogrod przypraw w Matale',
+            title: 'Ogród przypraw w Matale',
             description:
-              'W ogrodzie przypraw w Matale zobaczysz, jak uprawia sie cynamon, kardamon, pieprz, wanilie i kakao, oraz poznasz ich zastosowania ajurwedyjskie, z degustacja herbaty przyprawowej.',
+              'W ogrodzie przypraw w Matale zobaczysz, jak uprawia się cynamon, kardamon, pieprz, wanilie i kakao, oraz poznasz ich zastosowania ajurwedyjskie, z degustacja herbaty przyprawowej.',
           },
           {
             type: 'Obiekt UNESCO',
             title: 'Muzeum kamieni szlachetnych',
             description:
-              'W muzeum gemmologicznym w Kandy poznaj slynne cejlonskie kamienie szlachetne i sposob ich wydobycia, szlifowania i polerowania.',
+              'W muzeum gemmologicznym w Kandy poznaj słynne cejlonskie kamienie szlachetne i sposób ich wydobycia, szlifowania i polerowania.',
           },
           {
             type: 'Obiekt UNESCO',
-            title: 'Swiatynia Zeba Buddy',
+            title: 'Świątynia Zęba Buddy',
             description:
-              'Odwiedz Swiatynie Zeba w Kandy, jedno z najswietszych miejsc buddyzmu i obiekt UNESCO. Podziwiaj architekture kandyjska nad jeziorem; w porze puja uslyszysz bebny i obrzedy modlitewne.',
+              'Odwiedź Świątynię Zęba w Kandy, jedno z najswietszych miejsc buddyzmu i obiekt UNESCO. Podziwiaj architekturę kandyjska nad jeziorem; w porze puja usłyszysz bębny i obrzędy modlitewne.',
           },
           {
             type: 'Pokaz kultury',
             title: 'Pokaz kultury w Kandy Lake Club',
             description:
-              'Wieczorem obejrzyj pokaz tanca kandyjskiego: barwne stroje, bebny, tance w maskach i chodzenie po ogniu  piekne kulturalne zwienczenie dnia.',
+              'Wieczorem obejrzyj pokaz tańca kandyjskiego: barwne stroje, bębny, tańce w maskach i chodzenie po ogniu  piękne kulturalne zwieńczenie dnia.',
           },
           {
             type: 'Punkt widokowy',
             title: 'Punkt widokowy Kandy',
             description:
-              'Z punktu widokowego nad jeziorem Kandy podziwiaj panorame miasta, Swiatyni Zeba i zielonych wzgorz  idealne miejsce na zdjecia.',
+              'Z punktu widokowego nad jeziorem Kandy podziwiaj panoramę miasta, Świątyni Zęba i zielonych wzgórz  idealne miejsce na zdjęcia.',
           },
           {
             type: 'Nocleg',
             title: 'Hotel Topaz  Kandy',
             description: 'Nocleg w Hotelu Topaz (lub podobnym).',
-            extra: ['Sniadanie i kolacja w cenie', 'Hotel 4 gwiazdki'],
+            extra: ['Śniadanie i kolacja w cenie', 'Hotel 4 gwiazdki'],
           },
         ],
       },
@@ -1670,39 +1670,39 @@ export const TOUR7: TourContent = {
         activities: [
           {
             type: 'Wizyta kulturalna',
-            title: 'Wieza Ambuluwawa',
+            title: 'Wieża Ambuluwawa',
             description:
-              'Odwiedz wieze Ambuluwawa kolo Gampoli, wielowyznaniowe sanktuarium na wzgorzu. Wejdz spiralnymi schodami na szczyt, by zobaczyc zapierajaca dech panorame 360° centralnych wyzyn.',
+              'Odwiedź wieżę Ambuluwawa koło Gampoli, wielowyznaniowe sanktuarium na wzgórzu. Wejdź spiralnymi schodami na szczyt, by zobaczyć zapierajaca dech panoramę 360° centralnych wyżyn.',
           },
           {
             type: 'Obiekt UNESCO',
             title: 'Wizyta w fabryce herbaty',
             description:
-              'W fabryce herbaty na wyzynach zobaczysz, jak powstaje slynna herbata cejlonska  od zbioru po suszenie  i skosztujesz swiezo zaparzonej filizanki z widokiem na gory.',
+              'W fabryce herbaty na wyzynach zobaczysz, jak powstaje słynna herbata cejlonska  od zbioru po suszenie  i skosztujesz świeżo zaparzonej filiżanki z widokiem na góry.',
           },
           {
             type: 'Pokaz kultury',
             title: 'Wodospad Ramboda',
             description:
-              'Postoj przy wodospadzie Ramboda (ok. 109 m) kolo Pussellawy, wsrod plantacji herbaty i bujnej zieleni  odswiezajaca panoramiczna przerwa na wyzynach.',
+              'Postój przy wodospadzie Ramboda (ok. 109 m) koło Pussellawy, wśród plantacji herbaty i bujnej zieleni  odswiezajaca panoramiczna przerwa na wyzynach.',
           },
           {
             type: 'Zwiedzanie miasta',
             title: 'Nine Arch Bridge',
             description:
-              'Zobacz slynny most Nine Arch w Elli, zbudowany w calosci z kamienia i cegly, wsrod plantacji herbaty i dzungli. Przy odrobinie szczescia przejedzie przez niego pociag  idealne ujecie.',
+              'Zobacz słynny most Nine Arch w Elli, zbudowany w całości z kamienia i cegły, wśród plantacji herbaty i dżungli. Przy odrobinie szczęścia przejedzie przez niego pociąg  idealne ujęcie.',
           },
           {
             type: 'Zwiedzanie miasta',
             title: 'Wieczorne zwiedzanie Elli',
             description:
-              'Krotkie zwiedzanie uroczego gorskiego miasteczka Ella, z widokiem na Ella Gap i okoliczne doliny  spokojna atmosfera i wiele okazji do zdjec.',
+              'Krótkie zwiedzanie uroczego górskiego miasteczka Ella, z widokiem na Ella Gap i okoliczne doliny  spokojna atmosfera i wiele okazji do zdjęć.',
           },
           {
             type: 'Nocleg',
             title: 'La Ella Breeze Hotel',
             description: 'Nocleg w La Ella Breeze Hotel lub podobnym, w opcji HB.',
-            extra: ['Hotel 4 gwiazdki (premium)', 'Sniadanie', 'Prywatna lazienka', 'Kolacja'],
+            extra: ['Hotel 4 gwiazdki (premium)', 'Śniadanie', 'Prywatna łazienka', 'Kolacja'],
           },
         ],
       },
@@ -1710,39 +1710,39 @@ export const TOUR7: TourContent = {
         title: 'Ella  Mirissa',
         activities: [
           {
-            type: 'Przejazd pociagiem',
-            title: 'Przejazd pociagiem przez Elle',
+            type: 'Przejazd pociągiem',
+            title: 'Przejazd pociągiem przez Elle',
             description:
-              'Przezyj slynny przejazd pociagiem przez Elle, jeden z najpiekniejszych na swiecie  wsrod plantacji herbaty, mglistych gor, tuneli i wodospadow, z zapierajacymi dech widokami.',
+              'Przeżyj słynny przejazd pociągiem przez Elle, jeden z najpiękniejszych na świecie  wśród plantacji herbaty, mglistych gór, tuneli i wodospadów, z zapierajacymi dech widokami.',
           },
           {
             type: 'Punkt widokowy',
             title: 'Little Adam’s Peak',
             description:
-              'Latwa wedrowka 30 to 45 minut wsrod pol herbacianych prowadzi na Little Adam’s Peak, z panorama Ella Gap  odpowiednia niemal dla wszystkich.',
+              'Łatwa wędrówka 30 do 45 minut wśród pol herbacianych prowadzi na Little Adam’s Peak, z panorama Ella Gap  odpowiednia niemal dla wszystkich.',
           },
           {
             type: 'Wodospad',
             title: 'Wodospady Ravana',
             description:
-              'Postoj przy szerokich wodospadach Ravana kolo Elli, wiazanych wedlug legendy z Ramajana  odswiezajaca przerwa z czystym gorskim powietrzem.',
+              'Postój przy szerokich wodospadach Ravana koło Elli, wiazanych według legendy z Ramajana  odswiezajaca przerwa z czystym górskim powietrzem.',
           },
           {
             type: 'Nocleg',
             title: 'Mandara Resort Hotel',
             description: 'Nocleg w Mirissie.',
-            extra: ['Sniadanie i kolacja w cenie', 'Hotel 4 gwiazdki'],
+            extra: ['Śniadanie i kolacja w cenie', 'Hotel 4 gwiazdki'],
           },
         ],
       },
       {
-        title: 'Mirissa  Obserwacja wielorybow i aktywnosci wodne',
+        title: 'Mirissa  Obserwacja wielorybów i aktywności wodne',
         activities: [
           {
-            type: 'Obserwacja wielorybow',
-            title: 'Obserwacja wielorybow i delfinow w Mirissie',
+            type: 'Obserwacja wielorybów',
+            title: 'Obserwacja wielorybów i delfinów w Mirissie',
             description:
-              'Wyrusz na niezapomniana obserwacje wielorybow i delfinow w Mirissie, jednym z najlepszych miejsc na swiecie. Na Oceanie Indyjskim wypatruj pletwali blekitnych, kaszalotow i stad figlarnych delfinow.',
+              'Wyrusz na niezapomniana obserwacje wielorybów i delfinów w Mirissie, jednym z najlepszych miejsc na świecie. Na Oceanie Indyjskim wypatruj pletwali błękitnych, kaszalotow i stąd figlarnych delfinów.',
           },
           {
             type: 'Snorkeling',
@@ -1754,49 +1754,49 @@ export const TOUR7: TourContent = {
             type: 'Snorkeling',
             title: 'Snorkeling z zolwiami',
             description:
-              'Poplywaj obok pelnych gracji zolwi zielonych i szylkretowych w cieplych wodach Mirissy  niezapomniane spotkanie z natura.',
+              'Poplywaj obok pełnych gracji żółwi zielonych i szylkretowych w ciepłych wodach Mirissy  niezapomniane spotkanie z natura.',
           },
           {
-            type: 'Aktywnosc wodna',
-            title: 'Kajak o zachodzie slonca',
+            type: 'Aktywność wodna',
+            title: 'Kajak o zachodzie słońca',
             description:
-              'Wiosluj wzdluz wybrzeza podczas spokojnej wyprawy kajakiem, gdy niebo mieni sie pomaranczem, rozem i zlotem  jedna z najpiekniejszych aktywnosci wodnych na poludniu.',
+              'Wiosluj wzdłuż wybrzeża podczas spokojnej wyprawy kajakiem, gdy niebo mieni się pomaranczem, rozem i złotem  jedna z najpiękniejszych aktywności wodnych na południu.',
           },
           {
-            type: 'Rejs lodzia',
-            title: 'Rejs lodzia o zachodzie slonca',
+            type: 'Rejs łodzią',
+            title: 'Rejs łodzią o zachodzie słońca',
             description:
-              'Relaksujacy rejs lodzia o zachodzie slonca z panorama poludniowego wybrzeza  romantyczny i przyjazny rodzinom.',
+              'Relaksujacy rejs łodzią o zachodzie słońca z panorama południowego wybrzeża  romantyczny i przyjazny rodzinom.',
           },
           {
             type: 'Nocleg',
             title: 'Mandara Resort Hotel',
             description:
-              'Wygodny nocleg w Mandara Resort Hotel lub podobnym hotelu przy plazy w Mirissie, w opcji HB (sniadanie i kolacja).',
-            extra: ['Hotel 4 gwiazdki (premium)', 'Sniadanie w cenie', 'Prywatna lazienka', 'Kolacja w cenie'],
+              'Wygodny nocleg w Mandara Resort Hotel lub podobnym hotelu przy plaży w Mirissie, w opcji HB (śniadanie i kolacja).',
+            extra: ['Hotel 4 gwiazdki (premium)', 'Śniadanie w cenie', 'Prywatna łazienka', 'Kolacja w cenie'],
           },
         ],
       },
       {
-        title: 'Aktywnosci wodne i wylot',
+        title: 'Aktywności wodne i wylot',
         activities: [
           {
             type: 'Natura i kultura',
             title: 'Coconut Tree Hill w Mirissie',
             description:
-              'Odwiedz Coconut Tree Hill, jeden z najczesciej fotografowanych punktow widokowych na wybrzezu Sri Lanki: klif obsadzony palmami kokosowymi z widokiem na turkusowy ocean.',
+              'Odwiedź Coconut Tree Hill, jeden z najczęściej fotografowanych punktów widokowych na wybrzeżu Sri Lanki: klif obsadzony palmami kokosowymi z widokiem na turkusowy ocean.',
           },
           {
             type: 'Ochrona przyrody',
-            title: 'Wylegarnia zolwi w Koggali',
+            title: 'Wylegarnia żółwi w Koggali',
             description:
-              'Odwiedz wylegarnie zolwi w Koggali, gdzie chroni sie i rehabilituje zagrozone zolwie morskie, i poznaj wysilki Sri Lanki na rzecz ochrony morz.',
+              'Odwiedź wylegarnie żółwi w Koggali, gdzie chroni się i rehabilituje zagrożone żółwie morskie, i poznaj wysiłki Sri Lanki na rzecz ochrony mórz.',
           },
           {
-            type: 'Safari lodzia',
-            title: 'Safari lodzia po rzece Madu',
+            type: 'Safari łodzią',
+            title: 'Safari łodzią po rzece Madu',
             description:
-              'Malownicze safari lodzia wsrod lasow namorzynowych i malych wysp rzeki Madu, z wizyta na tradycyjnej plantacji cynamonu.',
+              'Malownicze safari łodzią wśród lasów namorzynowych i małych wysp rzeki Madu, z wizyta na tradycyjnej plantacji cynamonu.',
           },
           {
             type: 'Wylot',

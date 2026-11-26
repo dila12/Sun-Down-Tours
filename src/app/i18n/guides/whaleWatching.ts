@@ -79,50 +79,50 @@ export const WHALE_WATCHING_GUIDE: ArticleContent = {
   de: {
     h1: 'Walbeobachtung in Sri Lanka: Mirissa, Trincomalee und private Touren',
     lead:
-      'Sri Lanka gehort zu den Orten, an denen Blauwale und Pottwale saisonal relativ nah an der Kuste zu sehen sind. Die meisten europaischen Reisenden kombinieren eine morgendliche Bootstour ab Mirissa oder Trincomalee mit einer privaten Chauffeur Route.',
-    heroAlt: 'Walbeobachtung an der Sudkuste Sri Lankas bei Mirissa',
+      'Sri Lanka gehört zu den Orten, an denen Blauwale und Pottwale saisonal relativ nah an der Küste zu sehen sind. Die meisten europäischen Reisenden kombinieren eine morgendliche Bootstour ab Mirissa oder Trincomalee mit einer privaten Chauffeur Route.',
+    heroAlt: 'Walbeobachtung an der Südküste Sri Lankas bei Mirissa',
     sections: [
       {
         title: 'Wo Walbeobachtung in Sri Lanka stattfindet',
-        body: 'Die wichtigsten Abfahrten sind Mirissa an der Sudkuste und Trincomalee an der Ostkuste  je nach Saison. Fruhe Morgenstunden sind ublich, wenn die See ruhiger ist.\n\nEin privater Fahrer erleichtert die Logistik: Ubernachtung nahe dem Hafen, fruher Transfer und ein ruhiger Nachmittag in Galle, Ella oder im Strandhotel.',
+        body: 'Die wichtigsten Abfahrten sind Mirissa an der Südküste und Trincomalee an der Ostküste  je nach Saison. Frühe Morgenstunden sind üblich, wenn die See ruhiger ist.\n\nEin privater Fahrer erleichtert die Logistik: Übernachtung nahe dem Hafen, früher Transfer und ein ruhiger Nachmittag in Galle, Ella oder im Strandhotel.',
       },
       {
         title: 'Beste Saison und realistische Erwartungen',
-        body: 'An der Sudkuste ist die Saison oft etwa von Dezember bis April stark; an der Ostkuste eher von Mai bis September  immer aktuell prufen. Sichtungen sind nie garantiert. Wahlen Sie lizenzierte Boote und meiden Sie „100 %-Garantien“.',
+        body: 'An der Südküste ist die Saison oft etwa von Dezember bis April stark; an der Ostküste eher von Mai bis September  immer aktuell prüfen. Sichtungen sind nie garantiert. Wahlen Sie lizenzierte Boote und meiden Sie „100 %-Garantien“.',
       },
       {
         title: 'Kombination mit einer Privattour',
-        body: 'Ein haufiges Muster: Kulturdreieck → Kandy/Ella → Sudkuste (Galle + Mirissa) → Strandtage. Familien legen die Bootstour oft in die Mitte der Reise.',
+        body: 'Ein häufiges Muster: Kulturdreieck → Kandy/Ella → Südküste (Galle + Mirissa) → Strandtage. Familien legen die Bootstour oft in die Mitte der Reise.',
       },
       {
-        title: 'Praktische Tipps fur den Bootstag',
-        body: 'Rutschfeste Schuhe, Sonnenschutz, ggf. Mittel gegen Seekrankheit und eine Trockentasche mitnehmen. Treffpunkt, Bootsgrosse und Regeln bei rauem Wetter am Vortag bestatigen.',
+        title: 'Praktische Tipps für den Bootstag',
+        body: 'Rutschfeste Schuhe, Sonnenschutz, ggf. Mittel gegen Seekrankheit und eine Trockentasche mitnehmen. Treffpunkt, Bootsgrosse und Regeln bei rauem Wetter am Vortag bestätigen.',
       },
       {
         title: 'Planung mit Sundown Tours',
-        body: 'Wir planen private Sudor Ostkusten Routen um Ihre Daten und Ihr Tempo. Bootstickets konnen transparent im Angebot stehen oder flexibel bleiben, bis das Wetter klar ist.',
+        body: 'Wir planen private Sudor Ostkusten Routen um Ihre Daten und Ihr Tempo. Bootstickets können transparent im Angebot stehen oder flexibel bleiben, bis das Wetter klar ist.',
       },
     ],
     faq: [
       {
         q: 'Ist Walbeobachtung in Sri Lanka garantiert?',
-        a: 'Nein. Seriose Anbieter garantieren keine Sichtungen.',
+        a: 'Nein. Seriöse Anbieter garantieren keine Sichtungen.',
       },
       {
         q: 'Mirissa oder Trincomalee?',
-        a: 'Abhangig von Reimonat und Restroute. Wir beraten anhand Ihrer Daten.',
+        a: 'Abhängig von Reimonat und Restroute. Wir beraten anhand Ihrer Daten.',
       },
       {
         q: 'Passt Walbeobachtung in eine 7 Tage Tour?',
         a: 'Ja, oft mit Galle und einem Strandabschluss, wenn die Saison passt.',
       },
       {
-        q: 'Geeignet fur Kinder?',
+        q: 'Geeignet für Kinder?',
         a: 'Oft ja bei ruhiger See  teilen Sie uns Alter und Empfindlichkeiten mit.',
       },
     ],
     ctaTitle: 'Walbeobachtung in Ihre Privattour einplanen',
-    ctaBody: 'Nennen Sie Reimonat und Gruppengrosse  wir schlagen eine realistische Chauffeur Route vor.',
+    ctaBody: 'Nennen Sie Reimonat und Gruppengrösse  wir schlagen eine realistische Chauffeur Route vor.',
     ctaLabel: 'Kontakt',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Sri Lanka Rundreise' },
@@ -136,7 +136,7 @@ export const WHALE_WATCHING_GUIDE: ArticleContent = {
     ],
     relatedGuides: [
       { pageId: 'guideBeaches', label: 'Sri Lanka Strande' },
-      { pageId: 'guideBestTime', label: 'Beste Reisezeit fur Sri Lanka' },
+      { pageId: 'guideBestTime', label: 'Beste Reisezeit für Sri Lanka' },
       { pageId: 'guidePrivateDriver', label: 'Privatfahrer Ratgeber' },
     ],
   },

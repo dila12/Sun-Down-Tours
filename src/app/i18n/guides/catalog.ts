@@ -144,7 +144,7 @@ export const GUIDE_HUB_CARDS: GuideHubCardMeta[] = [
   {
     pageId: 'marketFrance',
     image: 'assets/img/tour-galleries/seven-day/06.webp',
-    imageAlt: 'Circuit prive au Sri Lanka depuis la France avec chauffeur guide',
+    imageAlt: 'Circuit privé au Sri Lanka depuis la France avec chauffeur guide',
   },
   {
     pageId: 'marketItaly',
@@ -154,7 +154,7 @@ export const GUIDE_HUB_CARDS: GuideHubCardMeta[] = [
   {
     pageId: 'marketSpain',
     image: 'assets/img/package-8.webp',
-    imageAlt: 'Circuito privado por Sri Lanka desde Espana con chofer guia',
+    imageAlt: 'Circuito privado por Sri Lanka desde España con chofer guía',
   },
   {
     pageId: 'marketPoland',

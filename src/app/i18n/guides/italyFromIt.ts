@@ -99,45 +99,45 @@ export const ITALY_FROM_IT_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Viaggio Sri Lanka dall’Italiatour privato, non brochure di gruppo',
-        body: 'Sundown Tours e in Sri Lanka. Non vendiamo biglietti aerei e non siamo WeRoad ne Avventure nel Mondo. Vi aspettiamo a Colombo (CMB) con un autista guida autorizzato e costruiamo un itinerario su misura: Triangolo Culturale, paese del te, safari e mare.\n\nLe ricerche «voli Sri Lanka», Etihad o Flydubai riguardano il posto in aereo. «Viaggio Sri Lanka», «quando andare», «cosa vedere» e «tour Sri Lanka» e cio che organizziamo dal 1992. L’altro nome storico dell’isola e Ceylon: e storia, non una destinazione diversa.',
+        body: 'Sundown Tours e in Sri Lanka. Non vendiamo biglietti aerei e non siamo WeRoad ne Avventure nel Mondo. Vi aspettiamo a Colombo (CMB) con un autista guida autorizzato e costruiamo un itinerario su misura: Triangolo Culturale, paese del te, safari e mare.\n\nLe ricerche «voli Sri Lanka», Etihad o Flydubai riguardano il posto in aereo. «Viaggio Sri Lanka», «quando andare», «cosa vedere» e «tour Sri Lanka» e ciò che organizziamo dal 1992. L’altro nome storico dell’isola e Ceylon: e storia, non una destinazione diversa.',
       },
       {
         title: 'Dove si trova lo Sri Lanka e qual e la capitale',
         body: 'Lo Sri Lanka e un’isola nell’Oceano Indiano, a sud dell’India. Un prolungamento Maldive e un volo separato da CMB, non una tappa in auto. La capitale amministrativa e Sri Jayawardenepura Kotte; Colombo resta la porta commerciale dove atterrano quasi tutti i voli dall’Italia.',
       },
       {
-        title: 'Volo Milano to Sri Lanka: durata',
-        body: 'Di solito non c’e un diretto utile da Milano. In aria sono circa 10 to 13 ore piu uno scalo nel Golfo o a Istanbul (Doha, Dubai, Abu Dhabi compaiono nei trend perche sono scali comuni). Non quotiamo tariffe aeree ne vendiamo Etihad o Flydubai.\n\nCon le date chiuse, quotiamo il tour a terra e caliamo la prima notte d’hotel sull’arrivo reale a CMB.',
+        title: 'Volo Milano a Sri Lanka: durata',
+        body: 'Di solito non c’e un diretto utile da Milano. In aria sono circa 10 a 13 ore più uno scalo nel Golfo o a Istanbul (Doha, Dubai, Abu Dhabi compaiono nei trend perché sono scali comuni). Non quotiamo tariffe aeree ne vendiamo Etihad o Flydubai.\n\nCon le date chiuse, quotiamo il tour a terra e caliamo la prima notte d’hotel sull’arrivo reale a CMB.',
       },
       {
         title: 'Aeroporto Sri Lanka e Colombo',
-        body: 'L’aeroporto internazionale Bandaranaike e a Katunayake, non in centro. Negombo e a 20 to 40 minuti dal terminal e va bene per arrivi tardi da Milano. Colombo citta richiede in genere  45 to 90 minuti. Evitate Sigiriya la stessa notte dopo un volo lungo, salvo che insistiate.',
+        body: 'L’aeroporto internazionale Bandaranaike e a Katunayake, non in centro. Negombo e a 20 a 40 minuti dal terminal e va bene per arrivi tardi da Milano. Colombo città richiede in genere  45 a 90 minuti. Evitate Sigiriya la stessa notte dopo un volo lungo, salvo che insistiate.',
       },
       {
         title: 'Visto e ETA per passaporto italiano',
-        body: 'I cittadini italiani necessitano di un’Electronic Travel Authorisation (ETA) prima dell’imbarco. Dal 25 maggio 2026 l’ETA turistica e gratuita per 40 Paesi tra cui l’Italia, 30 giorni con doppio ingresso: va comunque richiesta in anticipo su eta.gov.lk.\n\nPassaporto con circa sei mesi di validita. Solo il sito ufficiale.',
+        body: 'I cittadini italiani necessitano di un’Electronic Travel Authorisation (ETA) prima dell’imbarco. Dal 25 maggio 2026 l’ETA turistica è gratuita per 40 Paesi tra cui l’Italia, 30 giorni con doppio ingresso: va comunque richiesta in anticipo su eta.gov.lk.\n\nPassaporto con circa sei mesi di validità. Solo il sito ufficiale.',
       },
       {
         title: 'Quando andare: meteo, agosto, dicembre',
-        body: 'Dicembre to marzo e il picco per mare ovest e sud (Negombo, Mirissa, Weligama, Galle). Agosto (Sri Lanka ad agosto) spesso favorisce l’est (Trincomalee, Pigeon Island, Arugam Bay), il Triangolo Culturale e il safari di stagione secca (Yala, Udawalawe, Wilpattu, Minneriya). Il monsone sud ovest e il «meteo» che si intende per Colombo e Galle in estate europea.\n\nOra in Sri Lanka: UTC+5:30, 4 h 30 avanti in inverno, 3 h 30 con l’ora legale italiana. Valuta: rupia srilankese (LKR). Non pubblichiamo un euro rate in tempo reale: cambiate in banca a Colombo o Negombo, non al peggior cambio aeroportuale.',
+        body: 'Dicembre a marzo e il picco per mare ovest e sud (Negombo, Mirissa, Weligama, Galle). Agosto (Sri Lanka ad agosto) spesso favorisce l’est (Trincomalee, Pigeon Island, Arugam Bay), il Triangolo Culturale e il safari di stagione secca (Yala, Udawalawe, Wilpattu, Minneriya). Il monsone sud ovest e il «meteo» che si intende per Colombo e Galle in estate europea.\n\nOra in Sri Lanka: UTC+5:30, 4 h 30 avanti in inverno, 3 h 30 con l’ora legale italiana. Valuta: rupia srilankese (LKR). Non pubblichiamo un euro rate in tempo reale: cambiate in banca a Colombo o Negombo, non al peggior cambio aeroportuale.',
       },
       {
         title: 'Cosa vedere: Lion Rock, Ella, safari, spiagge',
-        body: 'Un primo viaggio include di solito il Lion Rock di Sigiriya, Kandy, il treno Kandy to Ella, un safari in jeep a Yala o Udawalawe e un finale al mare a Mirissa, Weligama o Galle. Consultate anche Viaggiare Sicuri (MAECI) e la nostra guida pratica su strade e truffe.\n\nSette giorni coprono i punti forti. Dieci giorni sono piu comodi.',
+        body: 'Un primo viaggio include di solito il Lion Rock di Sigiriya, Kandy, il treno Kandy a Ella, un safari in jeep a Yala o Udawalawe e un finale al mare a Mirissa, Weligama o Galle. Consultate anche Viaggiare Sicuri (MAECI) e la nostra guida pratica su strade e truffe.\n\nSette giorni coprono i punti forti. Dieci giorni sono più comodi.',
       },
     ],
     faq: [
       {
         q: 'Quanto dura il volo da Milano allo Sri Lanka?',
-        a: 'Circa 10 to 13 ore in aria piu uno scalo. Non vendiamo biglietti; caliamo la prima notte sull’arrivo reale a CMB.',
+        a: 'Circa 10 a 13 ore in aria più uno scalo. Non vendiamo biglietti; caliamo la prima notte sull’arrivo reale a CMB.',
       },
       {
         q: 'Sri Lanka ad agosto: conviene?',
-        a: 'Si per Triangolo Culturale, Kandy e costa est. Piu debole per una settimana di mare a sud ovest. Vedete la guida di agosto.',
+        a: 'Si per Triangolo Culturale, Kandy e costa est. Più debole per una settimana di mare a sud ovest. Vedete la guida di agosto.',
       },
       {
-        q: 'Qual e il periodo migliore / quando andare in Sri Lanka?',
-        a: 'Dicembre to marzo per spiagge sud e ovest; maggio to settembre spesso meglio per l’est e il safari di stagione secca.',
+        q: 'Qual è il periodo migliore / quando andare in Sri Lanka?',
+        a: 'Dicembre a marzo per spiagge sud e ovest; maggio a settembre spesso meglio per l’est e il safari di stagione secca.',
       },
       {
         q: 'Cosa vedere in Sri Lanka al primo viaggio?',

@@ -84,17 +84,17 @@ export const TEA_COUNTRY_GUIDE: ArticleContent = {
   },
 
   de: {
-    h1: 'Sri Lanka Tee Land Ratgeber: Plantagen, Zuge und Bergstadte',
-    lead: 'Das Bergland zwischen Kandy und Ella ist kuhler, gruner und langsamer als die Kuste konturierte Teestraucher, Kolonialbungalows und neblige Grate, verbunden durch eine der schonsten Panorama Bahnstrecken Asiens. Wer weiss, wo er ubernachtet, was eine Fabriktour bringt und wie man sich fur 15-°C Morgen kleidet, erlebt ein Highlight statt eines feuchten Zwischenstopps.',
+    h1: 'Sri Lanka Tee Land Ratgeber: Plantagen, Zuge und Bergstädte',
+    lead: 'Das Bergland zwischen Kandy und Ella ist kühler, grüner und langsamer als die Küste konturierte Teestraucher, Kolonialbungalows und neblige Grate, verbunden durch eine der schönsten Panorama Bahnstrecken Asiens. Wer weiss, wo er übernachtet, was eine Fabriktour bringt und wie man sich für 15-°C Morgen kleidet, erlebt ein Highlight statt eines feuchten Zwischenstopps.',
     heroAlt: 'Reihen von Teestrauchern auf einer srilankischen Teeplantage im Bergland',
     sections: [
       {
         title: 'Was „Tee Land“ auf einer typischen Route umfasst',
-        body: 'Die meisten Rundreisen durchqueren die Berge in zwei bis drei Tagen, oft Kandy → Nuwara Eliya → Ella, mit optionalen Stopps an Plantagen oder Aussichtspunkten. Hohen von etwa 500 m bei Kandy bis uber 1.800 m am Horton Plains Temperaturen fallen schnell, Regen kommt ohne viel Vorwarnung.\n\nDas ist kein einzelner Ort, sondern ein Korridor aus Talern und Gipfeln; man erlebt ihn per Zug, kurzen Spaziergangen und ein bis zwei Ubernachtungsbasen statt einer Monument Checkliste.',
+        body: 'Die meisten Rundreisen durchqueren die Berge in zwei bis drei Tagen, oft Kandy → Nuwara Eliya → Ella, mit optionalen Stopps an Plantagen oder Aussichtspunkten. Hohen von etwa 500 m bei Kandy bis über 1.800 m am Horton Plains Temperaturen fallen schnell, Regen kommt ohne viel Vorwarnung.\n\nDas ist kein einzelner Ort, sondern ein Korridor aus Talern und Gipfeln; man erlebt ihn per Zug, kurzen Spaziergängen und ein bis zwei Übernachtungsbasen statt einer Monument Checkliste.',
       },
       {
         title: 'Nuwara Eliya: koloniale Bergstation und hohe Garten',
-        body: '„Little England“ liegt auf rund 1.900 m mit kuhlen Nachten, Tudor Fassaden und Rennbahn Rasen, der in den Tropen fremd wirkt. Pedro Estate und Mackwoods (Damro) bieten Fabriktouren und Verkostung; Gregory Lake Bootsfahrten bei passendem Wetter.\n\nIdeal fur Reisende mit formeller Gartenatmosphare und kuhleren Schlaftemperaturen. Warme Schichten einpacken Hotelzimmer haben selten Heizung, feuchte Wasche trocknet langsam.',
+        body: '„Little England“ liegt auf rund 1.900 m mit kühlen Nächten, Tudor Fassaden und Rennbahn Rasen, der in den Tropen fremd wirkt. Pedro Estate und Mackwoods (Damro) bieten Fabriktouren und Verkostung; Gregory Lake Bootsfahrten bei passendem Wetter.\n\nIdeal für Reisende mit formeller Gartenatmosphäre und kühleren Schlaftemperatüren. Warme Schichten einpacken Hotelzimmer haben selten Heizung, feuchte Wäsche trocknet langsam.',
       },
       {
         title: 'Ella: Aussichten, Wanderungen und entspanntes Zentrum',
@@ -102,44 +102,44 @@ export const TEA_COUNTRY_GUIDE: ArticleContent = {
       },
       {
         title: 'Kandys Verbindung zum Tee Tor zum Bergland',
-        body: 'Kandy ist Kulturstadt (Zahntempel, Botanischer Garten), aber auch ublicher Start des Aufstiegs ins Tee Land. Peradeniya zeigt Gewurzbeete und alte Baume als Ubergang von Tieflandhitze zu Bergkuhle.\n\nManche Touren ubernachten nicht in Nuwara Eliya, sondern fahren mit dem Zug von Kandy Richtung Ella und stoppen unterwegs an einer Plantage sinnvolle Verdichtung bei wenig Zeit, weniger Tiefe.',
+        body: 'Kandy ist Kulturstadt (Zahntempel, Botanischer Garten), aber auch üblicher Start des Aufstiegs ins Tee Land. Peradeniya zeigt Gewürzbeete und alte Bäume als Übergang von Tieflandhitze zu Bergkuhle.\n\nManche Touren übernachten nicht in Nuwara Eliya, sondern fahren mit dem Zug von Kandy Richtung Ella und stoppen unterwegs an einer Plantage sinnvolle Verdichtung bei wenig Zeit, weniger Tiefe.',
       },
       {
         title: 'Plantagenbesuche vs Fabriktouren und der Panoramazug',
-        body: 'Eine Fabriktour zeigt Welken, Rollen, Fermentieren und Verpacken lehrreich, manchmal laut und industriell; Verkostung am Ende ist der Lohn. Spaziergange uber Terrassen sind sanfter und fotogener, besonders fruh, wenn Pflucker aktiv sind und Licht weich ist.\n\nDie Strecke Kandy to Badulla (oft Kandy to Ella oder Nanu Oya to Ella) ist die Hauptattraktion reservierte Platze in Observation oder 1. Klasse wenn moglich, leichtes Gepack fur Bahnsteigtreppen, Verspatungen einplanen; die Aussicht zahlt, nicht die Punktlichkeit.',
+        body: 'Eine Fabriktour zeigt Welken, Rollen, Fermentieren und Verpacken lehrreich, manchmal laut und industriell; Verkostung am Ende ist der Lohn. Spaziergänge über Terrassen sind sanfter und fotogener, besonders früh, wenn Pflucker aktiv sind und Licht weich ist.\n\nDie Strecke Kandy bis Badulla (oft Kandy bis Ella oder Nanu Oya bis Ella) ist die Hauptattraktion reservierte Plätze in Observation oder 1. Klasse wenn möglich, leichtes Gepäck für Bahnsteigtreppen, Verspätungen einplanen; die Aussicht zahlt, nicht die Pünktlichkeit.',
       },
       {
-        title: 'Packliste fur kuhles Klima und praktische Tipps',
-        body: 'Fleece oder leichte Jacke, geschlossene Schuhe mit Grip fur nasse Bahnsteige, Regenjacke Regenschirme scheitern am Bergwind. Sonnenschutz trotzdem wichtig in der Hohe; UV stark bei Wolkenlucken.\n\nReisekrankheit betrifft manche auf kurvigen Bergstrassen vorn sitzen, kein schweres Curry vor langen Fahrten, Stopps an Aussichtspunkten statt Hetze. Tee Land belohnt langsame Morgen neblige Terrasse mit Orange Pekoe schlagt eine Autostunde.',
+        title: 'Packliste für kühles Klima und praktische Tipps',
+        body: 'Fleece oder leichte Jacke, geschlossene Schuhe mit Grip für nasse Bahnsteige, Regenjacke Regenschirme scheitern am Bergwind. Sonnenschutz trotzdem wichtig in der Hohe; UV stark bei Wolkenlücken.\n\nReisekrankheit betrifft manche auf kurvigen Bergstrassen vorn sitzen, kein schweres Curry vor langen Fahrten, Stopps an Aussichtspunkten statt Hetze. Tee Land belohnt langsame Morgen neblige Terrasse mit Orange Pekoe schlägt eine Autostunde.',
       },
     ],
     faq: [
       {
         q: 'Wie viele Tage im Tee Land?',
-        a: 'Zwei Nachte (oft Nuwara Eliya und Ella oder Kandy plus Ella) passen zu den meisten Wochenrouten. Eine Nacht ist hetzig; drei erlauben langsamere Wanderungen und besseres Wettergluck.',
+        a: 'Zwei Nächte (oft Nuwara Eliya und Ella oder Kandy plus Ella) passen zu den meisten Wochenrouten. Eine Nacht ist hetzig; drei erlauben langsamere Wanderungen und besseres Wetterglück.',
       },
       {
-        q: 'Lohnt sich der Zug Kandy to Ella?',
-        a: 'Ja wegen der Landschaft reservierte Platze in der Hochsaison voraus buchen, tags fahren, Verspatungen mit einplanen. Viele fahren ein Teilstuck und fahren den Rest.',
+        q: 'Lohnt sich der Zug Kandy bis Ella?',
+        a: 'Ja wegen der Landschaft reservierte Plätze in der Hochsaison voraus buchen, tags fahren, Verspätungen mit einplanen. Viele fahren ein Teilstück und fahren den Rest.',
       },
       {
         q: 'Was anziehen in Nuwara Eliya?',
-        a: 'Schichten T Shirt tags, Pullover oder Fleece nachts. Geschlossene Schuhe mit Grip; Regenjacke ganzjahrig.',
+        a: 'Schichten T Shirt tags, Pullover oder Fleece nachts. Geschlossene Schuhe mit Grip; Regenjacke ganzjährig.',
       },
       {
         q: 'Teefabrik mit Kindern?',
-        a: 'Meist willkommen; Maschinenlarm und heisse Flachen Hande halten auf Fabrikboden, bei sehr kleinen Kindern bei Larm vorsichtig.',
+        a: 'Meist willkommen; Maschinenlärm und heisse Flachen Hände halten auf Fabrikboden, bei sehr kleinen Kindern bei Lärm vorsichtig.',
       },
       {
-        q: 'Nuwara Eliya oder Ella zum Ubernachten?',
-        a: 'Nuwara Eliya fur koloniale Kuhle und Garten; Ella fur Wanderungen, Cafes und Nine Arch Bridge. Viele Routen nutzen je eine Nacht.',
+        q: 'Nuwara Eliya oder Ella zum Übernachten?',
+        a: 'Nuwara Eliya für koloniale Kühle und Garten; Ella für Wanderungen, Cafes und Nine Arch Bridge. Viele Routen nutzen je eine Nacht.',
       },
     ],
     ctaTitle: 'Tee Land in Ihre private Route einweben',
-    ctaBody: 'Nennen Sie Termine und Fitness wir balancieren Zugabschnitte, Plantagenstopps und Bergstadt Nachte ohne Uberlastung der Fahrtage.',
+    ctaBody: 'Nennen Sie Termine und Fitness wir balancieren Zugabschnitte, Plantagenstopps und Bergstadt Nächte ohne Überlastung der Fahrtage.',
     ctaLabel: 'Bergland Route planen',
     relatedTours: [
-      { pageId: 'tour7', label: '7 tagige private Sri Lanka Rundreise' },
+      { pageId: 'tour7', label: '7 tägige private Sri Lanka Rundreise' },
       { pageId: 'ellaDay', label: 'Ella Tagesausflug' },
       { pageId: 'kandyDay', label: 'Kandy Tagesausflug' },
     ],
@@ -148,7 +148,7 @@ export const TEA_COUNTRY_GUIDE: ArticleContent = {
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Beste Reisezeit fur Sri Lanka' },
+      { pageId: 'guideBestTime', label: 'Beste Reisezeit für Sri Lanka' },
       { pageId: 'guidePacking', label: 'Sri Lanka Packliste Ratgeber' },
       { pageId: 'guidePrivateDriver', label: 'Privatfahrer Ratgeber' },
     ],
@@ -156,83 +156,83 @@ export const TEA_COUNTRY_GUIDE: ArticleContent = {
 
   fr: {
     h1: 'Guide du pays du the au Sri Lanka : plantations, trains et villes de montagne',
-    lead: 'Les hautes terres entre Kandy et Ella sont plus fraiches, plus vertes et plus lentes que la cote theiers en terrasses, bungalows coloniaux et cretes brumeuses reliees par l’un des plus beaux trains panoramiques d’Asie. Savoir ou dormir, ce qu’implique une visite d’usine et comment s’habiller pour des matins a 15 °C fait la difference entre une halte humide et un moment fort du voyage.',
-    heroAlt: 'Rangees de theiers sur une plantation dans les hautes terres du Sri Lanka',
+    lead: 'Les hautes terres entre Kandy et Ella sont plus fraîches, plus vertes et plus lentes que la côte theiers en terrasses, bungalows coloniaux et crêtes brumeuses reliées par l’un des plus beaux trains panoramiques d’Asie. Savoir ou dormir, ce qu’implique une visite d’usine et comment s’habiller pour des matins à 15 °C fait la différence entre une halte humide et un moment fort du voyage.',
+    heroAlt: 'Rangées de theiers sur une plantation dans les hautes terres du Sri Lanka',
     sections: [
       {
-        title: 'Ce que couvre le « pays du the » sur un itineraire type',
-        body: 'La plupart des circuits traversent les collines en deux ou trois jours, souvent Kandy → Nuwara Eliya → Ella, avec arrets optionnels en plantation ou belvedere. Altitudes d’environ 500 m pres de Kandy a plus de 1 800 m a Horton Plains les temperatures chutent vite, la pluie arrive sans grand avertissement.\n\nCe n’est pas une ville unique mais un corridor de vallees et sommets ; on le vit en train, petites marches et une ou deux bases de nuit plutot qu’une liste de monuments payants.',
+        title: 'Ce que couvre le « pays du the » sur un itinéraire type',
+        body: 'La plupart des circuits traversent les collines en deux ou trois jours, souvent Kandy → Nuwara Eliya → Ella, avec arrêts optionnels en plantation ou belvedere. Altitudes d’environ 500 m près de Kandy a plus de 1 800 m à Horton Plains les températures chutent vite, la pluie arrive sans grand avertissement.\n\nCe n’est pas une ville unique mais un corridor de vallées et sommets ; on le vit en train, petites marches et une ou deux bases de nuit plutôt qu’une liste de monuments payants.',
       },
       {
         title: 'Nuwara Eliya : station coloniale et jardins d’altitude',
-        body: 'Surnommee « Little England », Nuwara Eliya se situe vers 1 900 m avec nuits fraiches, facades Tudor et pelouse de hippodrome incongrue sous les tropiques. Pedro Estate et Mackwoods (Damro) proposent visites d’usine et degustation ; Gregory Lake offre promenades en bateau par beau temps.\n\nConvient aux voyageurs recherchant jardins formels et nuits fraiches. Prevoyez des couches chaudes peu de chambres chauffees, linge humide seche lentement.',
+        body: 'Surnommée « Little England », Nuwara Eliya se situe vers 1 900 m avec nuits fraîches, façades Tudor et pelouse de hippodrome incongrue sous les tropiques. Pedro Estate et Mackwoods (Damro) proposent visites d’usine et dégustation ; Gregory Lake offre promenades en bateau par beau temps.\n\nConvient aux voyageurs recherchant jardins formels et nuits fraîches. Prévoyez des couches chaudes peu de chambres chauffées, linge humide sèche lentement.',
       },
       {
-        title: 'Ella : vues, randonnees et hub decontracte',
-        body: 'Ella est devenue le centre social des hautes terres guesthouses, cafes et randonnees vers Little Adam’s Peak et Ella Rock. Nine Arch Bridge vaut le coup synchronise avec un train (horaires avec le chauffeur). La ville plait aux voyageurs actifs preferant le informel au polish colonial.\n\nMeteo imprevisible : lever de soleil clair peut virer au nuage a midi. Prevoyez une journee entiere plutot qu’un simple transit si les vues comptent.',
+        title: 'Ella : vues, randonnées et hub décontracté',
+        body: 'Ella est devenue le centre social des hautes terres guesthouses, cafés et randonnées vers Little Adam’s Peak et Ella Rock. Nine Arch Bridge vaut le coup synchronise avec un train (horaires avec le chauffeur). La ville plait aux voyageurs actifs préférant le informel au polish colonial.\n\nMeteo imprévisible : lever de soleil clair peut virer au nuage a midi. Prévoyez une journée entière plutôt qu’un simple transit si les vues comptent.',
       },
       {
         title: 'Le lien de Kandy avec le the porte des collines',
-        body: 'Kandy est une ville culturelle (Temple de la Dent, jardin botanique), mais aussi le depart habituel vers le pays du the. Peradeniya montre epices et arbres matures comme transition entre chaleur des basses terres et fraicheur des collines.\n\nCertains circuits sautent Nuwara Eliya et prennent le train de Kandy vers Ella avec arret plantation en route compression sensee si le temps manque, au prix de moins de profondeur.',
+        body: 'Kandy est une ville culturelle (Temple de la Dent, jardin botanique), mais aussi le départ habituel vers le pays du the. Peradeniya montre épices et arbres matures comme transition entre chaleur des basses terres et fraîcheur des collines.\n\nCertains circuits sautent Nuwara Eliya et prennent le train de Kandy vers Ella avec arrêt plantation en route compression sensée si le temps manque, au prix de moins de profondeur.',
       },
       {
         title: 'Plantations vs usines et le train panoramique',
-        body: 'Une visite d’usine montre fletrissage, roulage, fermentation et conditionnement instructif mais parfois bruyant et industriel ; degustation finale recompense. Balades en plantation sur terrasses sont plus douces et photogeniques, surtout tot quand les cueilleuses sont actives et la lumiere douce.\n\nLa ligne Kandy to Badulla (souvent Kandy to Ella ou Nanu Oya to Ella) est le trajet phare reservez places observation ou 1re classe si possible, bagages legers pour escaliers de gare, retards possibles ; la vue prime sur la ponctualite.',
+        body: 'Une visite d’usine montre fletrissage, roulage, fermentation et conditionnement instructif mais parfois bruyant et industriel ; dégustation finale récompense. Balades en plantation sur terrasses sont plus douces et photogeniques, surtout tôt quand les cueilleuses sont actives et la lumière douce.\n\nLa ligne Kandy à Badulla (souvent Kandy à Ella ou Nanu Oya à Ella) est le trajet phare réservez places observation ou 1re classe si possible, bagages légers pour escaliers de gare, retards possibles ; la vue prime sur la ponctualité.',
       },
       {
         title: 'Bagages pour climat frais et conseils pratiques',
-        body: 'Polaire ou veste legere, chaussures fermees adherentes pour quais mouilles, impermeable parapluies perdent face au vent de montagne. Creme solaire reste utile en altitude ; UV fort quand les nuages se dechirent.\n\nMal des transports touche certains sur routes sinueuses siege avant, evitez curry lourd avant long trajet, pauses belvederes plutot que course a l’arrivee. Le pays du the recompense les matins lents terrasse brumeuse et orange pekoe valent mieux qu’une heure de voiture.',
+        body: 'Polaire ou veste légère, chaussures fermées adhérentes pour quais mouillés, imperméable parapluies perdent face au vent de montagne. Crème solaire reste utile en altitude ; UV fort quand les nuages se déchirent.\n\nMal des transports touche certains sur routes sinueuses siège avant, evitez curry lourd avant long trajet, pauses belvederes plutôt que course à l’arrivée. Le pays du the récompense les matins lents terrasse brumeuse et orange pekoe valent mieux qu’une heure de voiture.',
       },
     ],
     faq: [
       {
         q: 'Combien de jours dans le pays du the ?',
-        a: 'Deux nuits (souvent Nuwara Eliya et Ella, ou Kandy plus Ella) conviennent a la plupart des circuits d’une semaine. Une nuit est pressee ; trois permettent marches plus lentes et meilleure meteo.',
+        a: 'Deux nuits (souvent Nuwara Eliya et Ella, ou Kandy plus Ella) conviennent à la plupart des circuits d’une semaine. Une nuit est pressée ; trois permettent marches plus lentes et meilleure météo.',
       },
       {
-        q: 'Le train Kandy to Ella vaut il le coup ?',
-        a: 'Oui pour le paysage reservez places a l’avance en haute saison, voyage de jour, retards inclus dans l’experience. Beaucoup ne font qu’un troncon en train.',
+        q: 'Le train Kandy à Ella vaut il le coup ?',
+        a: 'Oui pour le paysage réservez places à l’avance en haute saison, voyage de jour, retards inclus dans l’expérience. Beaucoup ne font qu’un tronçon en train.',
       },
       {
-        q: 'Que porter a Nuwara Eliya ?',
-        a: 'Couches T shirt le jour, pull ou polaire la nuit. Chaussures fermees adherentes ; veste de pluie toute l’annee.',
+        q: 'Que porter à Nuwara Eliya ?',
+        a: 'Couches T shirt le jour, pull ou polaire la nuit. Chaussures fermées adhérentes ; veste de pluie toute l’année.',
       },
       {
         q: 'Visite d’usine avec enfants ?',
-        a: 'Generalement bienvenue ; bruit des machines et surfaces chaudes tenir la main en atelier, eviter si tres jeunes sensibles au bruit.',
+        a: 'Généralement bienvenue ; bruit des machines et surfaces chaudes tenir la main en atelier, éviter si très jeunes sensibles au bruit.',
       },
       {
         q: 'Nuwara Eliya ou Ella pour dormir ?',
-        a: 'Nuwara Eliya pour fraicheur coloniale et jardins ; Ella pour randonnees, cafes et Nine Arch Bridge. Beaucoup d’itineraires incluent une nuit dans chaque.',
+        a: 'Nuwara Eliya pour fraîcheur coloniale et jardins ; Ella pour randonnées, cafés et Nine Arch Bridge. Beaucoup d’itinéraires incluent une nuit dans chaque.',
       },
     ],
-    ctaTitle: 'Integrez le pays du the a votre route privee',
-    ctaBody: 'Indiquez dates et niveau de forme nous equilibrons troncons train, arrets plantation et nuits en ville de montagne sans surcharger les journees de route.',
+    ctaTitle: 'Integrez le pays du the à votre route privée',
+    ctaBody: 'Indiquez dates et niveau de forme nous equilibrons tronçons train, arrêts plantation et nuits en ville de montagne sans surcharger les journées de route.',
     ctaLabel: 'Planifier un parcours en montagne',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuit prive de 7 jours au Sri Lanka' },
-      { pageId: 'ellaDay', label: 'Excursion d’une journee a Ella' },
-      { pageId: 'kandyDay', label: 'Excursion d’une journee a Kandy' },
+      { pageId: 'tour7', label: 'Circuit privé de 7 jours au Sri Lanka' },
+      { pageId: 'ellaDay', label: 'Excursion d’une journée à Ella' },
+      { pageId: 'kandyDay', label: 'Excursion d’une journée à Kandy' },
     ],
     relatedDestinations: [
       { pageId: 'destElla', label: 'Ella' },
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Meilleure periode pour le Sri Lanka' },
+      { pageId: 'guideBestTime', label: 'Meilleure période pour le Sri Lanka' },
       { pageId: 'guidePacking', label: 'Guide des bagages pour le Sri Lanka' },
-      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur prive' },
+      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur privé' },
     ],
   },
 
   it: {
-    h1: 'Guida al paese del te nello Sri Lanka: piantagioni, treni e citta di montagna',
-    lead: 'L’entroterra collinare tra Kandy ed Ella e piu fresco, verde e lento della costa cespugli di te a contour, bungalow coloniali e crinali nebbiosi collegati da uno dei grandi treni panoramici dell’Asia. Sapere dove dormire, cosa implica una visita in fabbrica e come vestirsi per mattine a 15 °C fa la differenza tra sosta umida e momento clou del viaggio.',
+    h1: 'Guida al paese del te nello Sri Lanka: piantagioni, treni e città di montagna',
+    lead: 'L’entroterra collinare tra Kandy ed Ella e più fresco, verde e lento della costa cespugli di te a contour, bungalow coloniali e crinali nebbiosi collegati da uno dei grandi treni panoramici dell’Asia. Sapere dove dormire, cosa implica una visita in fabbrica e come vestirsi per mattine a 15 °C fa la differenza tra sosta umida e momento clou del viaggio.',
     heroAlt: 'File di cespugli di te su una piantagione nell’entroterra collinare dello Sri Lanka',
     sections: [
       {
         title: 'Cosa copre il « paese del te » in un itinerario tipico',
-        body: 'La maggior parte dei tour attraversa le colline in due o tre giorni, spesso Kandy → Nuwara Eliya → Ella, con soste opzionali in piantagione o belvedere. Quote da circa 500 m vicino Kandy a oltre 1.800 m a Horton Plains le temperature calano in fretta, la pioggia arriva con poco preavviso.\n\nNon e una singola citta ma un corridoio di valli e vette; si vive in treno, brevi passeggiate e una o due basi notturne piuttosto che una checklist di monumenti a pagamento.',
+        body: 'La maggior parte dei tour attraversa le colline in due o tre giorni, spesso Kandy → Nuwara Eliya → Ella, con soste opzionali in piantagione o belvedere. Quote da circa 500 m vicino Kandy a oltre 1.800 m a Horton Plains le temperature calano in fretta, la pioggia arriva con poco preavviso.\n\nNon e una singola città ma un corridoio di valli e vette; si vive in treno, brevi passeggiate e una o due basi notturne piuttosto che una checklist di monumenti a pagamento.',
       },
       {
         title: 'Nuwara Eliya: stazione coloniale e giardini d’altura',
@@ -240,15 +240,15 @@ export const TEA_COUNTRY_GUIDE: ArticleContent = {
       },
       {
         title: 'Ella: viste, escursioni e hub rilassato',
-        body: 'Ella e diventata il centro sociale dell’entroterra guesthouse, caffe e trekking verso Little Adam’s Peak e Ella Rock. Nine Arch Bridge meglio sincronizzato con un treno in passaggio (orari col autista). La citta va a viaggiatori attivi che preferiscono soggiorni informali al polish coloniale.\n\nMeteo imprevedibile: alba limpida puo diventare nuvola a mezzogiorno. Prevedete un giorno intero invece del passaggio se le viste contano.',
+        body: 'Ella e diventata il centro sociale dell’entroterra guesthouse, caffè e trekking verso Little Adam’s Peak e Ella Rock. Nine Arch Bridge meglio sincronizzato con un treno in passaggio (orari col autista). La città va a viaggiatori attivi che preferiscono soggiorni informali al polish coloniale.\n\nMeteo imprevedibile: alba limpida può diventare nuvola a mezzogiorno. Prevedete un giorno intero invece del passaggio se le viste contano.',
       },
       {
         title: 'Il legame di Kandy con il te porta verso le colline',
-        body: 'Kandy e citta culturale (Tempio del Dente, orto botanico), ma anche usual inizio della salita verso il paese del te. Peradeniya mostra spezie e alberi maturi come transizione dal caldo di pianura al fresco collinare.\n\nAlcuni tour saltano Nuwara Eliya e prendono il treno da Kandy verso Ella con sosta in piantagione compressione sensata se il tempo stringe, a scapito di profondita.',
+        body: 'Kandy e città culturale (Tempio del Dente, orto botanico), ma anche usual inizio della salita verso il paese del te. Peradeniya mostra spezie e alberi maturi come transizione dal caldo di pianura al fresco collinare.\n\nAlcuni tour saltano Nuwara Eliya e prendono il treno da Kandy verso Ella con sosta in piantagione compressione sensata se il tempo stringe, a scapito di profondità.',
       },
       {
         title: 'Piantagioni vs fabbriche e il treno panoramico',
-        body: 'Un tour di fabbrica mostra appassimento, rolling, fermentazione e confezionamento istruttivo ma a volte rumoroso e industriale; degustazione finale e la ricompensa. Passeggiate in piantagione su terrazze sono piu dolci e fotogeniche, soprattutto presto con raccoglitori attivi e luce morbida.\n\nLa linea Kandy to Badulla (spesso Kandy to Ella o Nanu Oya to Ella) e il viaggio clou prenotate posti observation o prima classe se possibile, bagagli leggeri per scale di stazione, ritardi possibili; il paesaggio conta, non la puntualita.',
+        body: 'Un tour di fabbrica mostra appassimento, rolling, fermentazione e confezionamento istruttivo ma a volte rumoroso e industriale; degustazione finale e la ricompensa. Passeggiate in piantagione su terrazze sono più dolci e fotogeniche, soprattutto presto con raccoglitori attivi e luce morbida.\n\nLa linea Kandy a Badulla (spesso Kandy a Ella o Nanu Oya a Ella) e il viaggio clou prenotate posti observation o prima classe se possibile, bagagli leggeri per scale di stazione, ritardi possibili; il paesaggio conta, non la puntualità.',
       },
       {
         title: 'Bagaglio per clima fresco e consigli pratici',
@@ -258,10 +258,10 @@ export const TEA_COUNTRY_GUIDE: ArticleContent = {
     faq: [
       {
         q: 'Quanti giorni nel paese del te?',
-        a: 'Due notti (spesso Nuwara Eliya ed Ella, o Kandy piu Ella) stanno in most tour settimanali. Una notte e affrettata; tre permettono passeggiate piu lente e piu fortuna col meteo.',
+        a: 'Due notti (spesso Nuwara Eliya ed Ella, o Kandy più Ella) stanno in most tour settimanali. Una notte e affrettata; tre permettono passeggiate più lente e più fortuna col meteo.',
       },
       {
-        q: 'Vale il treno Kandy to Ella?',
+        q: 'Vale il treno Kandy a Ella?',
         a: 'Si per il paesaggio prenotate posti riservati in anticipo in alta stagione, viaggiate di giorno, ritardi inclusi. Molti fanno un solo tratto in treno.',
       },
       {
@@ -274,11 +274,11 @@ export const TEA_COUNTRY_GUIDE: ArticleContent = {
       },
       {
         q: 'Nuwara Eliya o Ella per dormire?',
-        a: 'Nuwara Eliya per freschezza coloniale e giardini; Ella per trekking, caffe e Nine Arch Bridge. Molti itinerari includono una notte ciascuna.',
+        a: 'Nuwara Eliya per freschezza coloniale e giardini; Ella per trekking, caffè e Nine Arch Bridge. Molti itinerari includono una notte ciascuna.',
       },
     ],
     ctaTitle: 'Intrecciate il paese del te nel vostro percorso privato',
-    ctaBody: 'Indicate date e livello di forma bilanciamo tratti in treno, soste in piantagione e notti in citta di montagna senza sovraccaricare le giornate di guida.',
+    ctaBody: 'Indicate date e livello di forma bilanciamo tratti in treno, soste in piantagione e notti in città di montagna senza sovraccaricare le giornate di guida.',
     ctaLabel: 'Pianifica un percorso collinare',
     relatedTours: [
       { pageId: 'tour7', label: 'Tour privato di 7 giorni in Sri Lanka' },
@@ -297,131 +297,131 @@ export const TEA_COUNTRY_GUIDE: ArticleContent = {
   },
 
   es: {
-    h1: 'Guia del pais del te en Sri Lanka: plantaciones, trenes y pueblos de montana',
-    lead: 'Las tierras altas entre Kandy y Ella son mas frescas, verdes y pausadas que la costa campos de te en terrazas, bungalows coloniales y crestas brumosas unidas por uno de los grandes trenes panoramicos de Asia. Saber donde dormir, que implica una visita a fabrica y como vestirse para mananas de 15 °C marca la diferencia entre una parada humeda y un momento culminante del viaje.',
-    heroAlt: 'Filas de arbustos de te en una plantacion de las tierras altas de Sri Lanka',
+    h1: 'Guía del país del te en Sri Lanka: plantaciones, trenes y pueblos de montaña',
+    lead: 'Las tierras altas entre Kandy y Ella son más frescas, verdes y pausadas que la costa campos de te en terrazas, bungalows coloniales y crestas brumosas unidas por uno de los grandes trenes panoramicos de Asia. Saber donde dormir, que implica una visita a fabrica y como vestirse para mañanas de 15 °C marca la diferencia entre una parada húmeda y un momento culminante del viaje.',
+    heroAlt: 'Filas de arbustos de te en una plantación de las tierras altas de Sri Lanka',
     sections: [
       {
-        title: 'Que abarca el « pais del te » en un itinerario tipico',
-        body: 'La mayoria de tours cruzan las montanas en dos o tres dias, a menudo Kandy → Nuwara Eliya → Ella, con paradas opcionales en plantacion o mirador. Altitudes de unos 500 m cerca de Kandy a mas de 1.800 m en Horton Plains las temperaturas caen rapido y la lluvia llega con poco aviso.\n\nNo es un solo pueblo sino un corredor de valles y cumbres; se vive en tren, caminatas cortas y una o dos bases nocturnas mas que una lista de monumentos de pago.',
+        title: 'Que abarca el « país del te » en un itinerario típico',
+        body: 'La mayoría de tours cruzan las montañas en dos o tres días, a menudo Kandy → Nuwara Eliya → Ella, con paradas opcionales en plantación o mirador. Altitudes de unos 500 m cerca de Kandy a más de 1.800 m en Horton Plains las temperaturas caen rápido y la lluvia llega con poco aviso.\n\nNo es un solo pueblo sino un corredor de valles y cumbres; se vive en tren, caminatas cortas y una o dos bases nocturnas más que una lista de monumentos de pago.',
       },
       {
-        title: 'Nuwara Eliya: estacion colonial y jardines de altura',
-        body: 'Conocida como « Little England », Nuwara Eliya ronda los 1.900 m con noches frias, fachadas Tudor y cesped de hipodromo incongruente en el tropico. Pedro Estate y Mackwoods (Damro) ofrecen visitas de fabrica y degustacion; Gregory Lake paseos en barca con buen tiempo.\n\nEncaja con quien busca atmosfera de jardin formal y noches frescas. Lleve capas calientes pocas habitaciones con calefaccion, la ropa humeda seca despacio.',
+        title: 'Nuwara Eliya: estación colonial y jardines de altura',
+        body: 'Conocida como « Little England », Nuwara Eliya ronda los 1.900 m con noches frías, fachadas Tudor y césped de hipódromo incongruente en el trópico. Pedro Estate y Mackwoods (Damro) ofrecen visitas de fabrica y degustación; Gregory Lake paseos en barca con buen tiempo.\n\nEncaja con quien busca atmósfera de jardín formal y noches frescas. Lleve capas calientes pocas habitaciones con calefacción, la ropa húmeda seca despacio.',
       },
       {
         title: 'Ella: vistas, caminatas y centro relajado',
-        body: 'Ella se ha convertido en el centro social de las tierras altas guesthouses, cafes y caminatas a Little Adam’s Peak y Ella Rock. Nine Arch Bridge conviene sincronizarlo con un tren (horarios con el chofer). La ciudad va a viajeros activos que prefieren estancias informales al brillo colonial.\n\nClima impredecible: amanecer claro puede volverse nube al mediodia. Reserve un dia entero en lugar de paso rapido si las vistas importan.',
+        body: 'Ella se ha convertido en el centro social de las tierras altas guesthouses, cafés y caminatas a Little Adam’s Peak y Ella Rock. Nine Arch Bridge conviene sincronizarlo con un tren (horarios con el chofer). La ciudad va a viajeros activos que prefieren estancias informales al brillo colonial.\n\nClima impredecible: amanecer claro puede volverse nube al mediodía. Reserve un día entero en lugar de paso rápido si las vistas importan.',
       },
       {
-        title: 'El vinculo de Kandy con el te puerta a las montanas',
-        body: 'Kandy es ciudad cultural (Templo del Diente, jardin botanico), pero tambien inicio habitual del ascenso al pais del te. Peradeniya muestra especias y arboles maduros como transicion del calor de llanura al frescor de montana.\n\nAlgunos tours omiten Nuwara Eliya y toman el tren de Kandy hacia Ella con parada en plantacion compresion sensata si falta tiempo, a costa de menos profundidad.',
+        title: 'El vínculo de Kandy con el te puerta a las montañas',
+        body: 'Kandy es ciudad cultural (Templo del Diente, jardín botánico), pero también inicio habitual del ascenso al país del te. Peradeniya muestra especias y árboles maduros como transición del calor de llanura al frescor de montaña.\n\nAlgunos tours omiten Nuwara Eliya y toman el tren de Kandy hacia Ella con parada en plantación compresión sensata si falta tiempo, a costa de menos profundidad.',
       },
       {
-        title: 'Plantaciones vs fabricas y el tren panoramico',
-        body: 'Un tour de fabrica muestra marchitado, rodado, fermentacion y empaquetado instructivo pero a veces ruidoso e industrial; la degustacion final es la recompensa. Paseos en plantacion por terrazas son mas suaves y fotogenicos, sobre todo temprano con recolectores activos y luz suave.\n\nLa linea Kandy to Badulla (a menudo Kandy to Ella o Nanu Oya to Ella) es el trayecto estrella reserve asientos observation o primera clase si puede, equipaje ligero para escaleras de estacion, retrasos posibles; las vistas importan, no la puntualidad.',
+        title: 'Plantaciones vs fábricas y el tren panorámico',
+        body: 'Un tour de fabrica muestra marchitado, rodado, fermentación y empaquetado instructivo pero a veces ruidoso e industrial; la degustación final es la recompensa. Paseos en plantación por terrazas son más suaves y fotogenicos, sobre todo temprano con recolectores activos y luz suave.\n\nLa línea Kandy a Badulla (a menudo Kandy a Ella o Nanu Oya a Ella) es el trayecto estrella reserve asientos observation o primera clase si puede, equipaje ligero para escaleras de estación, retrasos posibles; las vistas importan, no la puntualidad.',
       },
       {
-        title: 'Equipaje para clima fresco y consejos practicos',
-        body: 'Forro polar o chaqueta ligera, calzado cerrado con agarre para andenes mojados, chubasquero paraguas pierde contra el viento de montana. Protector solar sigue siendo util en altitud; UV fuerte cuando se abren nubes.\n\nMareo afecta a algunos en carreteras sinuosas asiento delantero, evite curry pesado antes de traslados largos, paradas en miradores en lugar de correr a la llegada. El pais del te premia mananas lentas terraza brumosa con orange pekoe supera otra hora en coche.',
+        title: 'Equipaje para clima fresco y consejos prácticos',
+        body: 'Forro polar o chaqueta ligera, calzado cerrado con agarre para andenes mojados, chubasquero paraguas pierde contra el viento de montaña. Protector solar sigue siendo útil en altitud; UV fuerte cuando se abren nubes.\n\nMareo afecta a algunos en carreteras sinuosas asiento delantero, evite curry pesado antes de traslados largos, paradas en miradores en lugar de correr a la llegada. El país del te premia mañanas lentas terraza brumosa con orange pekoe supera otra hora en coche.',
       },
     ],
     faq: [
       {
-        q: 'Cuantos dias en el pais del te?',
-        a: 'Dos noches (a menudo Nuwara Eliya y Ella, o Kandy mas Ella) encajan en la mayoria de tours de una semana. Una noche es apresurada; tres permiten caminatas mas lentas y mejor suerte con el clima.',
+        q: 'Cuantos días en el país del te?',
+        a: 'Dos noches (a menudo Nuwara Eliya y Ella, o Kandy más Ella) encajan en la mayoría de tours de una semana. Una noche es apresurada; tres permiten caminatas más lentas y mejor suerte con el clima.',
       },
       {
-        q: 'Vale la pena el tren Kandy to Ella?',
-        a: 'Si por el paisaje reserve asientos con antelacion en temporada alta, viaje de dia, retrasos incluidos. Muchos hacen solo un tramo en tren.',
+        q: 'Vale la pena el tren Kandy a Ella?',
+        a: 'Si por el paisaje reserve asientos con antelación en temporada alta, viaje de día, retrasos incluidos. Muchos hacen solo un tramo en tren.',
       },
       {
         q: 'Que ropa llevar a Nuwara Eliya?',
-        a: 'Capas camiseta de dia, jersey o polar de noche. Calzado cerrado con agarre; chaqueta de lluvia todo el ano.',
+        a: 'Capas camiseta de día, jersey o polar de noche. Calzado cerrado con agarre; chaqueta de lluvia todo el año.',
       },
       {
-        q: 'Fabrica de te con ninos?',
-        a: 'Generalmente bienvenidos; ruido de maquinaria y superficies calientes tomar de la mano en planta, evitar si muy pequenos sensibles al ruido.',
+        q: 'Fabrica de te con niños?',
+        a: 'Generalmente bienvenidos; ruido de maquinaria y superficies calientes tomar de la mano en planta, evitar si muy pequeños sensibles al ruido.',
       },
       {
         q: 'Nuwara Eliya o Ella para dormir?',
-        a: 'Nuwara Eliya por frescura colonial y jardines; Ella por caminatas, cafes y Nine Arch Bridge. Muchos itinerarios incluyen una noche en cada una.',
+        a: 'Nuwara Eliya por frescura colonial y jardines; Ella por caminatas, cafés y Nine Arch Bridge. Muchos itinerarios incluyen una noche en cada una.',
       },
     ],
-    ctaTitle: 'Integre el pais del te en su ruta privada',
-    ctaBody: 'Indique fechas y nivel de forma equilibraremos tramos en tren, paradas en plantacion y noches en pueblo de montana sin sobrecargar dias de conduccion.',
-    ctaLabel: 'Planificar ruta de montana',
+    ctaTitle: 'Integre el país del te en su ruta privada',
+    ctaBody: 'Indique fechas y nivel de forma equilibraremos tramos en tren, paradas en plantación y noches en pueblo de montaña sin sobrecargar días de conducción.',
+    ctaLabel: 'Planificar ruta de montaña',
     relatedTours: [
-      { pageId: 'tour7', label: 'Tour privado de 7 dias por Sri Lanka' },
-      { pageId: 'ellaDay', label: 'Excursion de un dia a Ella' },
-      { pageId: 'kandyDay', label: 'Excursion de un dia a Kandy' },
+      { pageId: 'tour7', label: 'Tour privado de 7 días por Sri Lanka' },
+      { pageId: 'ellaDay', label: 'Excursión de un día a Ella' },
+      { pageId: 'kandyDay', label: 'Excursión de un día a Kandy' },
     ],
     relatedDestinations: [
       { pageId: 'destElla', label: 'Ella' },
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Mejor epoca para visitar Sri Lanka' },
-      { pageId: 'guidePacking', label: 'Guia de equipaje para Sri Lanka' },
-      { pageId: 'guidePrivateDriver', label: 'Guia del chofer privado' },
+      { pageId: 'guideBestTime', label: 'Mejor época para visitar Sri Lanka' },
+      { pageId: 'guidePacking', label: 'Guía de equipaje para Sri Lanka' },
+      { pageId: 'guidePrivateDriver', label: 'Guía del chofer privado' },
     ],
   },
 
   pl: {
-    h1: 'Przewodnik po kraju herbaty Sri Lanki: plantacje, pociagi i gorskie miasteczka',
-    lead: 'Gory miedzy Kandy a Ella sa chlodniejsze, bardziej zielone i wolniejsze niz wybrzeze konturowe krzewy herbaty, kolonialne bungalowy i mgliste grzbiety polaczone jedna z wielkich tras panoramicznych Azji. Wiedza, gdzie spac, co daje wizyta w fabryce i jak ubrac sie na 15-°C poranki, decyduje o wilgotnym przystanku albo o highlightcie wyjazdu.',
-    heroAlt: 'Rzedy krzewow herbaty na plantacji w gorskim interiorze Sri Lanki',
+    h1: 'Przewodnik po kraju herbaty Sri Lanki: plantacje, pociągi i górskie miasteczka',
+    lead: 'Góry między Kandy a Ella są chłodniejsze, bardziej zielone i wolniejsze niż wybrzeże konturowe krzewy herbaty, kolonialne bungalowy i mgliste grzbiety połączone jedna z wielkich tras panoramicznych Azji. Wiedza, gdzie spać, co daje wizyta w fabryce i jak ubrać się na 15-°C poranki, decyduje o wilgotnym przystanku albo o highlightcie wyjazdu.',
+    heroAlt: 'Rzędy krzewów herbaty na plantacji w górskim interiorze Sri Lanki',
     sections: [
       {
         title: 'Co obejmuje „kraj herbaty” w typowej trasie',
-        body: 'Wiekszosc tourow przekracza gory w dwa to trzy dni, czesto Kandy → Nuwara Eliya → Ella, z opcjonalnymi postojami na plantacji lub punkcie widokowym. Wysokosci od ok. 500 m kolo Kandy do ponad 1 800 m na Horton Plains temperatury spadaja szybko, deszcz przychodzi bez ostrzezenia.\n\nTo nie jedno miasto, lecz korytarz dolin i szczytow; przezywa sie go pociagiem, krotkimi spacerami i jedna–dwoma bazami noclegowymi, nie checklista platnych pomnikow.',
+        body: 'Większość tourow przekracza góry w dwa to trzy dni, często Kandy → Nuwara Eliya → Ella, z opcjonalnymi postojami na plantacji lub punkcie widokowym. Wysokości od ok. 500 m koło Kandy do ponad 1 800 m na Horton Plains temperatury spadają szybko, deszcz przychodzi bez ostrzeżenia.\n\nTo nie jedno miasto, lecz korytarz dolin i szczytów; przeżywa się go pociągiem, krótkimi spacerami i jedna–dwoma bazami noclegowymi, nie checklista płatnych pomników.',
       },
       {
         title: 'Nuwara Eliya: kolonialna stacja i wysokie ogrody',
-        body: '„Little England” lezy na ok. 1 900 m z chlodnymi nocami, fasadami w stylu Tudor i trawnikiem toru wyscigowego niepasujacym do tropikow. Pedro Estate i Mackwoods (Damro) oferuja fabryki i degustacje; Gregory Lake lodki przy dobrej pogodzie.\n\nDla podroznych szukajacych formalnego ogrodu i chlodniejszych nocy. Zapakuj warstwy cieple w pokojach rzadko jest ogrzewanie, wilgotna pralnia schnie wolno.',
+        body: '„Little England” leży na ok. 1 900 m z chlodnymi nocami, fasadami w stylu Tudor i trawnikiem toru wyścigowego niepasujacym do tropików. Pedro Estate i Mackwoods (Damro) oferują fabryki i degustację; Gregory Lake łódki przy dobrej pogodzie.\n\nDla podróżnych szukających formalnego ogrodu i chlodniejszych nocy. Zapakuj warstwy ciepłe w pokojach rzadko jest ogrzewanie, wilgotna pralnia schnie wolno.',
       },
       {
-        title: 'Ella: widoki, wedrowki i luzne centrum',
-        body: 'Ella stala sie spolecznym centrum gor guesthouse’y, kawiarnie i szlaki na Little Adam’s Peak i Ella Rock. Nine Arch Bridge najlepiej zsynchronizowac z przejazdem pociagu (harmonogram z kierowca). Miasteczko dla aktywnych, ktorzy wola luzny styl od kolonialnego polysku.\n\nPogoda nieprzewidywalna: czysty wschod moze do poludnia zasnac w chmurach. Zaplanuj caly dzien zamiast przejazdu, jesli widoki sa wazne.',
+        title: 'Ella: widoki, wędrówki i luźne centrum',
+        body: 'Ella stała się społecznym centrum gór guesthouse’y, kawiarnie i szlaki na Little Adam’s Peak i Ella Rock. Nine Arch Bridge najlepiej zsynchronizowac z przejazdem pociągu (harmonogram z kierowca). Miasteczko dla aktywnych, którzy wola luźny styl od kolonialnego połysku.\n\nPogoda nieprzewidywalna: czysty wschód może do południa zasnąć w chmurach. Zaplanuj cały dzień zamiast przejazdu, jeśli widoki są ważne.',
       },
       {
-        title: 'Powiazanie Kandy z herbata brama do gor',
-        body: 'Kandy to miasto kultury (Swiatynia Zeba, ogrod botaniczny), ale tez zwykly start wspinaczki ku krajowi herbaty. Peradeniya pokazuje przyprawy i stare drzewa jako przejscie od nizinnego goraca do gorskiej chlodnosci.\n\nNiektore trasy pomijaja nocleg w Nuwara Eliya i jada pociagiem z Kandy w strone Elli z krotkim postojem na plantacji sensowna kompresja przy malym czasie, kosztem glebi.',
+        title: 'Powiązanie Kandy z herbata brama do gór',
+        body: 'Kandy to miasto kultury (Świątynia Zęba, ogród botaniczny), ale też zwykły start wspinaczki ku krajowi herbaty. Peradeniya pokazuje przyprawy i stare drzewa jako przejście od nizinnego gorąca do górskiej chlodnosci.\n\nNiektore trasy pomijają nocleg w Nuwara Eliya i jada pociągiem z Kandy w stronę Elli z krótkim postojem na plantacji sensowna kompresja przy małym czasie, kosztem głębi.',
       },
       {
-        title: 'Plantacje vs fabryki i pociag panoramiczny',
-        body: 'Wizyta w fabryce pokazuje wiedniecie, rolkowanie, fermentacje i pakowanie pouczajaco, czasem glosno i przemyslowo; degustacja na koncu jest nagroda. Spacery po tarasach plantacji sa lagodniejsze i bardziej fotogeniczne, zwlaszcza rano, gdy zbieracze pracuja, a swiatlo miekkie.\n\nLinia Kandy to Badulla (czesto Kandy to Ella lub Nanu Oya to Ella) to glowna atrakcja rezerwuj miejsca observation lub pierwsza klasa, lekki bagaz na schody peronu, opoznienia mozliwe; liczy sie widok, nie punktualnosc.',
+        title: 'Plantacje vs fabryki i pociąg panoramiczny',
+        body: 'Wizyta w fabryce pokazuje wiedniecie, rolkowanie, fermentacje i pakowanie pouczajaco, czasem głośno i przemysłowo; degustacja na końcu jest nagroda. Spacery po tarasach plantacji są łagodniejsze i bardziej fotogeniczne, zwłaszcza rano, gdy zbieracze pracują, a światło miękkie.\n\nLinia Kandy to Badulla (często Kandy to Ella lub Nanu Oya to Ella) to główną atrakcja rezerwuj miejsca observation lub pierwsza klasa, lekki bagaż na schody peronu, opóźnienia możliwe; liczy się widok, nie punktualność.',
       },
       {
-        title: 'Pakowanie na chlodny klimat i praktyka',
-        body: 'Polar lub lekka kurtka, obuwie zamkniete z przyczepnoscia na mokre perony, kurtka przeciwdeszczowa parasole przegrywaja z gorskim wiatrem. Krem SPF wciaz wazny na wysokosci; UV mocne po rozejsciu chmur.\n\n Choroba lokomocyjna dotyka niektorych na kretych drogach siedzenie z przodu, unikaj ciezkiego curry przed dluga jazda, postoje na punktach widokowych zamiast pedu na miejsce. Kraj herbaty nagradza powolne poranki mglista taras z orange pekoe bije kolejna godzine w aucie.',
+        title: 'Pakowanie na chłodny klimat i praktyka',
+        body: 'Polar lub lekka kurtka, obuwie zamknięte z przyczepnoscia na mokre perony, kurtka przeciwdeszczowa parasole przegrywają z górskim wiatrem. Krem SPF wciąż ważny na wysokości; UV mocne po rozejsciu chmur.\n\n Choroba lokomocyjna dotyka niektórych na kretych drogach siedzenie z przodu, unikaj ciężkiego curry przed długa jazda, postoje na punktach widokowych zamiast pędu na miejsce. Kraj herbaty nagradza powolne poranki mglista taras z orange pekoe bije kolejna godzinę w aucie.',
       },
     ],
     faq: [
       {
         q: 'Ile dni w kraju herbaty?',
-        a: 'Dwie noce (czesto Nuwara Eliya i Ella albo Kandy plus Ella) pasuja do wiekszosci tygodniowych tras. Jedna noc to ped; trzy daja wolniejsze spacery i lepsza pogode.',
+        a: 'Dwie noce (często Nuwara Eliya i Ella albo Kandy plus Ella) pasują do większości tygodniowych tras. Jedna noc to pęd; trzy dają wolniejsze spacery i lepsza pogodę.',
       },
       {
-        q: 'Czy warto pociag Kandy to Ella?',
-        a: 'Tak dla krajobrazu rezerwuj miejsca z wyprzedzeniem w szczycie, jedz w dzien, opoznienia wliczone. Wielu jedzie tylko jednym odcinkiem.',
+        q: 'Czy warto pociąg Kandy to Ella?',
+        a: 'Tak dla krajobrazu rezerwuj miejsca z wyprzedzeniem w szczycie, jedz w dzień, opóźnienia wliczone. Wielu jedzie tylko jednym odcinkiem.',
       },
       {
-        q: 'Co nosic w Nuwara Eliya?',
-        a: 'Warstwy koszulka w dzien, sweter lub polar w nocy. Obuwie zamkniete z grip; kurtka przeciwdeszczowa przez caly rok.',
+        q: 'Co nosić w Nuwara Eliya?',
+        a: 'Warstwy koszulka w dzień, sweter lub polar w nocy. Obuwie zamknięte z grip; kurtka przeciwdeszczowa przez cały rok.',
       },
       {
-        q: 'Fabryka herbaty z dziecmi?',
-        a: 'Zwykle mile widziane; halas maszyn i gorace powierzchnie trzymac za reke na hali, unikac przy bardzo malych wrazliwych na halas.',
+        q: 'Fabryka herbaty z dziećmi?',
+        a: 'Zwykle mile widziane; hałas maszyn i gorące powierzchnie trzymać za rękę na hali, unikać przy bardzo małych wrażliwych na hałas.',
       },
       {
         q: 'Nuwara Eliya czy Ella na nocleg?',
-        a: 'Nuwara Eliya dla kolonialnej chlodnosci i ogrodow; Ella dla wedrowek, kawiarni i Nine Arch Bridge. Wiele tras ma po nocy w kazdej.',
+        a: 'Nuwara Eliya dla kolonialnej chlodnosci i ogrodów; Ella dla wędrówek, kawiarni i Nine Arch Bridge. Wiele tras ma po nocy w każdej.',
       },
     ],
-    ctaTitle: 'Wplec kraj herbaty w prywatna trase',
-    ctaBody: 'Podaj daty i kondycje zbalansujemy odcinki pociagu, postoje na plantacjach i noce w gorskich miasteczkach bez przeladowania dni jazdy.',
-    ctaLabel: 'Zaplanuj trase gorska',
+    ctaTitle: 'Wplec kraj herbaty w prywatna trasę',
+    ctaBody: 'Podaj daty i kondycje zbalansujemy odcinki pociągu, postoje na plantacjach i noce w górskich miasteczkach bez przeładowania dni jazdy.',
+    ctaLabel: 'Zaplanuj trasę górska',
     relatedTours: [
       { pageId: 'tour7', label: '7 dniowa prywatna wycieczka po Sri Lance' },
       { pageId: 'ellaDay', label: 'Jednodniowa wycieczka do Elli' },

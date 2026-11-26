@@ -53,37 +53,37 @@ export const BENTOTA_DEST: ArticleContent = {
     ],
   },
   de: {
-    h1: 'Bentota, Sri Lanka: Strandurlaub an der Westkuste',
+    h1: 'Bentota, Sri Lanka: Strandurlaub an der Westküste',
     lead:
       'Bentota ist der klassische Westkusten Streifen aus Sand, Flussmundung und Resorts  beliebt bei Reisenden aus Deutschland, die Baden nahe Colombo wollen und privat weiter nach Galle, Mirissa und Weligama fahren.',
-    heroAlt: 'Strand von Bentota an Sri Lankas Westkuste',
+    heroAlt: 'Strand von Bentota an Sri Lankas Westküste',
     sections: [
       {
         title: 'Wann Bentota passt',
-        body: 'Die Westkuste ist etwa von November bis April am besten: ruhigere See, volle Hotels. Ab Mai kann der Sudwestmonsun Regen und raue See bringen; dann ist die Ostkuste (Trincomalee) oft die bessere Badewahl. Ein privater Fahrer kann das Strandfinale umplanen, wenn die Vorhersage kippt.',
+        body: 'Die Westküste ist etwa von November bis April am besten: ruhigere See, volle Hotels. Ab Mai kann der Südwestmonsun Regen und raue See bringen; dann ist die Ostküste (Trincomalee) oft die bessere Badewahl. Ein privater Fahrer kann das Strandfinale umplanen, wenn die Vorhersage kippt.',
       },
       {
-        title: 'Strand, Fluss und Ausfluge',
-        body: 'Baden und Wassersport an der offenen Kuste, ruhigere Ecken an der Flussmundung, kurze Schildkrotenstationen (serioses Projekt wahlen) und Tagestouren zum Galle Fort. Bentota hat mehr Resort Infrastruktur als Hiriketiya  praktisch fur Familien mit Pools und langerem Sand.',
+        title: 'Strand, Fluss und Ausflüge',
+        body: 'Baden und Wassersport an der offenen Küste, ruhigere Ecken an der Flussmundung, kurze Schildkrötenstationen (seriöses Projekt wahlen) und Tagestouren zum Galle Fort. Bentota hat mehr Resort Infrastruktur als Hiriketiya  praktisch für Familien mit Pools und längerem Sand.',
       },
       {
         title: 'In der Rundreise',
-        body: 'Typisch: zuerst Kultur und Bergland, dann zwei oder drei Nachte Bentota oder Hikkaduwa vor CMB. Bentota plus komplette Sudkuste (Mirissa, Weligama) in einer Woche kostet Fahrzeit  eine Strandbasis wahlen, ausser Sie haben 10 to 14 Tage.',
+        body: 'Typisch: zuerst Kultur und Bergland, dann zwei oder drei Nächte Bentota oder Hikkaduwa vor CMB. Bentota plus komplette Südküste (Mirissa, Weligama) in einer Woche kostet Fahrzeit  eine Strandbasis wahlen, ausser Sie haben 10 bis 14 Tage.',
       },
     ],
     faq: [
       {
-        q: 'Ist Bentota im europaischen Sommer gut?',
-        a: 'Zum Baden oft nicht: Mai to September ist das Monsunfenster der Westkuste. Dann Ostkuste oder Kulturdreieck, oder gemischtes Strandwetter in Kauf nehmen.',
+        q: 'Ist Bentota im europäischen Sommer gut?',
+        a: 'Zum Baden oft nicht: Mai bis September ist das Monsunfenster der Westküste. Dann Ostküste oder Kulturdreieck, oder gemischtes Strandwetter in Kauf nehmen.',
       },
       {
         q: 'Bentota oder Mirissa?',
-        a: 'Bentota liegt naher an Colombo und ist resortlastiger. Mirissa passt zur Walbeobachtung (Nov to Apr) und zum lebendigeren Sudkusten Dorf.',
+        a: 'Bentota liegt näher an Colombo und ist resortlastiger. Mirissa passt zur Walbeobachtung (Nov bis Apr) und zum lebendigeren Sudkusten Dorf.',
       },
     ],
     ctaTitle: 'Bentota als privates Westkusten Finale',
-    ctaBody: 'Reisedaten nennen. Wir passen Kuste und Hotelstil an den Monsun an.',
-    ctaLabel: 'Strandnachte planen',
+    ctaBody: 'Reisedaten nennen. Wir passen Küste und Hotelstil an den Monsun an.',
+    ctaLabel: 'Strandnächte planen',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Rundreise' },
       { pageId: 'tour10', label: '10 Tage Rundreise' },
@@ -100,36 +100,36 @@ export const BENTOTA_DEST: ArticleContent = {
     ],
   },
   fr: {
-    h1: 'Bentota Sri Lanka : plage de la cote ouest et embouchure',
+    h1: 'Bentota Sri Lanka : plage de la côte ouest et embouchure',
     lead:
-      'Bentota est la bande classique de sable, de riviere et d’hotels de la cote ouestpratique apres Colombo, avec une liaison privee vers Galle, Mirissa et Weligama.',
-    heroAlt: 'Plage de Bentota sur la cote ouest du Sri Lanka',
+      'Bentota est la bande classique de sable, de rivière et d’hôtels de la côte ouestpratique après Colombo, avec une liaison privée vers Galle, Mirissa et Weligama.',
+    heroAlt: 'Plage de Bentota sur la côte ouest du Sri Lanka',
     sections: [
       {
         title: 'Quand Bentota convient',
-        body: 'La cote ouest est en general a son meilleur de novembre a avril : mer plus calme, hotels remplis. Des mai, la mousson du sud ouest peut apporter pluie et mer agitee ; l’est (Trincomalee) est alors souvent meilleur pour nager. Un chauffeur prive peut changer la fin de sejour si la meteo bascule.',
+        body: 'La côte ouest est en général a son meilleur de novembre a avril : mer plus calme, hôtels remplis. Des mai, la mousson du sud ouest peut apporter pluie et mer agitée ; l’est (Trincomalee) est alors souvent meilleur pour nager. Un chauffeur privé peut changer la fin de séjour si la météo bascule.',
       },
       {
-        title: 'Plage, riviere et environs',
-        body: 'Baignade et sports nautiques, coins plus calmes pres de l’embouchure, visites d’ecloseries de tortues (choisir un projet serieux) et journees au fort de Galle. Bentota a plus d’infrastructure resort que Hiriketiyautile en famille (piscines, long sable).',
+        title: 'Plage, rivière et environs',
+        body: 'Baignade et sports nautiques, coins plus calmes près de l’embouchure, visites d’ecloseries de tortues (choisir un projet sérieux) et journées au fort de Galle. Bentota a plus d’infrastructure resort que Hiriketiyautile en famille (piscines, long sable).',
       },
       {
         title: 'Dans un circuit',
-        body: 'Schema type : culture et collines d’abord, puis deux ou trois nuits Bentota ou Hikkaduwa avant CMB. Bentota plus toute la cote sud (Mirissa, Weligama) en une semaine coute du temps de routeune base plage, sauf si vous avez 10 to 14 jours.',
+        body: 'Schéma type : culture et collines d’abord, puis deux ou trois nuits Bentota ou Hikkaduwa avant CMB. Bentota plus toute la côte sud (Mirissa, Weligama) en une semaine coûte du temps de routeune base plage, sauf si vous avez 10 à 14 jours.',
       },
     ],
     faq: [
       {
-        q: 'Bentota est elle bonne en ete europeen ?',
-        a: 'Souvent non pour nager : mai to septembre est la fenetre de mousson de la cote ouest. Preferez l’est ou le Triangle Culturel, ou acceptez une plage irreguliere.',
+        q: 'Bentota est elle bonne en été européen ?',
+        a: 'Souvent non pour nager : mai à septembre est la fenêtre de mousson de la côte ouest. Préférez l’est ou le Triangle Culturel, ou acceptez une plage irrégulière.',
       },
       {
         q: 'Bentota ou Mirissa ?',
-        a: 'Bentota est plus proche de Colombo et plus « resort ». Mirissa convient a l’observation des baleines (nov.–avr.) et a un village sud plus anime.',
+        a: 'Bentota est plus proche de Colombo et plus « resort ». Mirissa convient à l’observation des baleines (nov.–avr.) et a un village sud plus anime.',
       },
     ],
-    ctaTitle: 'Ajouter Bentota en finale de cote ouest',
-    ctaBody: 'Donnez vos dates. Nous alignons la cote sur la mousson et le style d’hotel.',
+    ctaTitle: 'Ajouter Bentota en finale de côte ouest',
+    ctaBody: 'Donnez vos dates. Nous alignons la côte sur la mousson et le style d’hôtel.',
     ctaLabel: 'Planifier les nuits plage',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit 7 jours' },
@@ -149,38 +149,38 @@ export const BENTOTA_DEST: ArticleContent = {
   es: {
     h1: 'Bentota Sri Lanka: playa de la costa oeste',
     lead:
-      'Bentota es la franja clasica de arena, rio y resorts de la costa oestepractica despues de Colombo, con enlace privado a Galle, Mirissa y Weligama.',
+      'Bentota es la franja clásica de arena, rio y resorts de la costa oestepractica después de Colombo, con enlace privado a Galle, Mirissa y Weligama.',
     heroAlt: 'Playa de Bentota en la costa oeste de Sri Lanka',
     sections: [
       {
         title: 'Cuando encaja Bentota',
-        body: 'La costa oeste suele estar mejor de noviembre a abril: mar mas calmado, hoteles llenos. Desde mayo el monzon del suroeste puede traer lluvia y mar bravio; entonces el este (Trincomalee) suele ser mejor para nadar.',
+        body: 'La costa oeste suele estar mejor de noviembre a abril: mar más calmado, hoteles llenos. Desde mayo el monzón del suroeste puede traer lluvia y mar bravio; entonces el este (Trincomalee) suele ser mejor para nadar.',
       },
       {
         title: 'Playa, rio y alrededores',
-        body: 'Bano y deportes acuaticos, rincones mas tranquilos en la desembocadura, criaderos de tortugas (elegid un proyecto serio) y dias al Fuerte de Galle. Bentota tiene mas infraestructura de resort que Hiriketiya.',
+        body: 'Baño y deportes acuáticos, rincones más tranquilos en la desembocadura, criaderos de tortugas (elegid un proyecto serio) y días al Fuerte de Galle. Bentota tiene más infraestructura de resort que Hiriketiya.',
       },
       {
         title: 'En un circuito',
-        body: 'Patron tipico: cultura y montana primero, luego dos o tres noches en Bentota o Hikkaduwa antes de CMB. Bentota mas toda la costa sur en una semana cuesta tiempo de carretera: una base de playa, salvo que tengais 10 to 14 dias.',
+        body: 'Patrón típico: cultura y montaña primero, luego dos o tres noches en Bentota o Hikkaduwa antes de CMB. Bentota más toda la costa sur en una semana cuesta tiempo de carretera: una base de playa, salvo que tengais 10 a 14 días.',
       },
     ],
     faq: [
       {
         q: 'Bentota o Mirissa?',
-        a: 'Bentota esta mas cerca de Colombo y es mas resort. Mirissa encaja con ballenas (nov.–abr.) y un pueblo sur mas animado.',
+        a: 'Bentota está más cerca de Colombo y es más resort. Mirissa encaja con ballenas (nov.–abr.) y un pueblo sur más animado.',
       },
       {
         q: 'Bentota es buena idea en el verano europeo?',
-        a: 'A menudo no para banarse: de mayo a septiembre es el monzon de la costa oeste. Conviene la costa este o el Triangulo Cultural, o aceptar un tiempo de playa irregular.',
+        a: 'A menudo no para bañarse: de mayo a septiembre es el monzón de la costa oeste. Conviene la costa este o el Triángulo Cultural, o aceptar un tiempo de playa irregular.',
       },
     ],
-    ctaTitle: 'Anadir Bentota al final de costa oeste',
-    ctaBody: 'Dad fechas. Alineamos la costa con el monzon y el tipo de hotel.',
+    ctaTitle: 'Añadir Bentota al final de costa oeste',
+    ctaBody: 'Dad fechas. Alineamos la costa con el monzón y el tipo de hotel.',
     ctaLabel: 'Planificar noches de playa',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuito 7 dias' },
-      { pageId: 'tour10', label: 'Circuito 10 dias' },
+      { pageId: 'tour7', label: 'Circuito 7 días' },
+      { pageId: 'tour10', label: 'Circuito 10 días' },
     ],
     relatedDestinations: [
       { pageId: 'destGalle', label: 'Galle' },
@@ -189,42 +189,42 @@ export const BENTOTA_DEST: ArticleContent = {
     ],
     relatedGuides: [
       { pageId: 'guideBeaches', label: 'Playas' },
-      { pageId: 'guideBestTime', label: 'Mejor epoca' },
-      { pageId: 'marketSpain', label: 'Desde Espana' },
+      { pageId: 'guideBestTime', label: 'Mejor época' },
+      { pageId: 'marketSpain', label: 'Desde España' },
     ],
   },
   pl: {
-    h1: 'Bentota Sri Lanka: plaza zachodniego wybrzeza',
+    h1: 'Bentota Sri Lanka: plaża zachodniego wybrzeża',
     lead:
-      'Bentota to popularny odcinek zachodniego wybrzeza z plaza, ujscem rzeki i hotelami wypoczynkowymi. Lezy stosunkowo blisko Kolombo i dobrze laczy sie z prywatna trasa przez Galle, Mirisse i Weligame.',
-    heroAlt: 'Plaza Bentota na zachodnim wybrzezu Sri Lanki',
+      'Bentota to popularny odcinek zachodniego wybrzeża z plaża, ujscem rzeki i hotelami wypoczynkowymi. Leży stosunkowo blisko Kolombo i dobrze łączy się z prywatna trasa przez Galle, Mirisse i Weligame.',
+    heroAlt: 'Plaża Bentota na zachodnim wybrzeżu Sri Lanki',
     sections: [
       {
         title: 'Kiedy Bentota ma sens',
-        body: 'Zachodnie wybrzeze jest zwykle najlepsze od listopada do kwietnia: spokojniejsze morze, pelne hotele. Od maja monsun poludniowo zachodni moze przyniesc deszcz i fale; wtedy wschod (Trincomalee) bywa lepszy do kapieli.',
+        body: 'Zachodnie wybrzeże jest zwykle najlepsze od listopada do kwietnia: spokojniejsze morze, pełne hotele. Od maja monsun południowo zachodni może przynieść deszcz i fale; wtedy wschód (Trincomalee) bywa lepszy do kąpieli.',
       },
       {
-        title: 'Plaza, rzeka i pobliskie miejsca',
-        body: 'Na otwartym wybrzezu mozna plywac i uprawiac sporty wodne, a przy ujscu rzeki znalezc spokojniejsze miejsca. W poblizu sa projekty ochrony zolwi oraz Fort Galle na jednodniowa wycieczke. Bentota ma wiecej infrastruktury hotelowej niz Hiriketiya, co bywa wygodne dla rodzin szukajacych basenu i dluzszej plazy.',
+        title: 'Plaża, rzeka i pobliskie miejsca',
+        body: 'Na otwartym wybrzeżu można pływać i uprawiać sporty wodne, a przy ujscu rzeki znaleźć spokojniejsze miejsca. W pobliżu są projekty ochrony żółwi oraz Fort Galle na jednodniowa wycieczkę. Bentota ma więcej infrastruktury hotelowej niż Hiriketiya, co bywa wygodne dla rodzin szukających basenu i dłuższej plaży.',
       },
       {
         title: 'Bentota na trasie objazdu',
-        body: 'Typowa trasa najpierw prowadzi przez zabytki i gory, a potem obejmuje dwie lub trzy noce w Bentocie albo Hikkaduwie przed powrotem na CMB. Polaczenie Bentoty z dalszym poludniowym wybrzezem w jeden tydzien oznacza duzo jazdy, dlatego warto wybrac jedna baze plazowa. Na dluzsza, 10–14-dniowa podroz mozna zaplanowac oba regiony.',
+        body: 'Typowa trasa najpierw prowadzi przez zabytki i góry, a potem obejmuje dwie lub trzy noce w Bentocie albo Hikkaduwie przed powrotem na CMB. Połączenie Bentoty z dalszym południowym wybrzeżem w jeden tydzień oznacza dużo jazdy, dlatego warto wybrać jedna bazę plażowa. Na dłuższą, 10–14-dniowa podróż można zaplanować oba regiony.',
       },
     ],
     faq: [
       {
         q: 'Bentota czy Mirissa?',
-        a: 'Bentota blizej Kolombo i bardziej resortowa (w tym oferty all inclusive). Mirissa lepiej na wieloryby (lis.–kwi.) i zywsze poludniowe miasteczko.',
+        a: 'Bentota bliżej Kolombo i bardziej resortowa (w tym oferty all inclusive). Mirissa lepiej na wieloryby (lis.–kwi.) i zywsze południowe miasteczko.',
       },
       {
-        q: 'Czy Bentota sprawdza sie w europejskie lato?',
-        a: 'Czesto nie do kapieli: od maja do wrzesnia to monsun zachodniego wybrzeza. Lepszy jest wschod albo Trojkat Kulturowy, albo trzeba przyjac zmienną pogode na plazy.',
+        q: 'Czy Bentota sprawdza się w europejskie lato?',
+        a: 'Często nie do kąpieli: od maja do września to monsun zachodniego wybrzeża. Lepszy jest wschód albo Trójkąt Kulturowy, albo trzeba przyjąć zmienną pogodę na plaży.',
       },
     ],
-    ctaTitle: 'Dodac Bentote na finisz zachodniego wybrzeza',
-    ctaBody: 'Podajcie daty. Dopasujemy wybrzeze do monsunu i stylu hotelunie pakiet last minute.',
-    ctaLabel: 'Zaplanuj noce na plazy',
+    ctaTitle: 'Dodać Bentote na finisz zachodniego wybrzeża',
+    ctaBody: 'Podajcie daty. Dopasujemy wybrzeże do monsunu i stylu hotelunie pakiet last minute.',
+    ctaLabel: 'Zaplanuj noce na plaży',
     relatedTours: [
       { pageId: 'tour7', label: 'Wycieczka 7 dni' },
       { pageId: 'tour10', label: 'Wycieczka 10 dni' },
@@ -235,8 +235,8 @@ export const BENTOTA_DEST: ArticleContent = {
       { pageId: 'destWeligama', label: 'Weligama' },
     ],
     relatedGuides: [
-      { pageId: 'guideBeaches', label: 'Plaze' },
-      { pageId: 'guideBestTime', label: 'Pogoda / kiedy jechac' },
+      { pageId: 'guideBeaches', label: 'Plażę' },
+      { pageId: 'guideBestTime', label: 'Pogoda / kiedy jechać' },
       { pageId: 'marketPoland', label: 'Z Polski' },
     ],
   },
@@ -248,21 +248,21 @@ export const BENTOTA_DEST: ArticleContent = {
     sections: [
       {
         title: 'Quando Bentota ha senso',
-        body: 'La costa ovest e in genere al meglio da novembre ad aprile. Da maggio il monsone sud ovest puo portare pioggia e mare mosso; allora l’est (Trincomalee, Arugam Bay) e spesso migliore per nuotare.',
+        body: 'La costa ovest e in genere al meglio da novembre ad aprile. Da maggio il monsone sud ovest può portare pioggia e mare mosso; allora l’est (Trincomalee, Arugam Bay) e spesso migliore per nuotare.',
       },
       {
         title: 'Spiaggia, fiume e luoghi vicini',
-        body: 'Sulla costa aperta puoi nuotare e praticare sport acquatici; vicino alla foce del fiume trovi angoli piu tranquilli. Nei dintorni ci sono centri per la tutela delle tartarughe e il Forte di Galle, adatto a una gita di un giorno. Bentota offre piu servizi e hotel di Hiriketiya, una comodita per le famiglie che cercano piscina e spiagge ampie.',
+        body: 'Sulla costa aperta puoi nuotare e praticare sport acquatici; vicino alla foce del fiume trovi angoli più tranquilli. Nei dintorni ci sono centri per la tutela delle tartarughe e il Forte di Galle, adatto a una gita di un giorno. Bentota offre più servizi e hotel di Hiriketiya, una comodità per le famiglie che cercano piscina e spiagge ampie.',
       },
       {
         title: 'Bentota in un itinerario privato',
-        body: 'Un itinerario classico visita prima i siti culturali e gli altopiani, poi trascorre due o tre notti a Bentota o Hikkaduwa prima del trasferimento a CMB. Aggiungere tutta la costa sud in una settimana significa passare piu tempo in auto: conviene scegliere una sola base balneare. Con 10–14 giorni si possono includere entrambe le zone.',
+        body: 'Un itinerario classico visita prima i siti culturali e gli altopiani, poi trascorre due o tre notti a Bentota o Hikkaduwa prima del trasferimento a CMB. Aggiungere tutta la costa sud in una settimana significa passare più tempo in auto: conviene scegliere una sola base balneare. Con 10–14 giorni si possono includere entrambe le zone.',
       },
     ],
     faq: [
       {
         q: 'Bentota o Mirissa?',
-        a: 'Bentota e piu vicina a Colombo e piu resort. Mirissa va meglio per le balene (nov.–apr.) e un villaggio sud piu vivo.',
+        a: 'Bentota e più vicina a Colombo e più resort. Mirissa va meglio per le balene (nov.–apr.) e un villaggio sud più vivo.',
       },
       {
         q: 'Bentota va bene nell’estate europea?',

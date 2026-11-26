@@ -122,44 +122,44 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
   de: {
     title: 'Sri Lanka Galle Tagestour',
     description:
-      'Geniessen Sie eine gefuhrte Tagestour nach Galle mit malerischen Kustenattraktionen, kulturellen Sehenswurdigkeiten und unvergesslichen Erlebnissen.',
+      'Geniessen Sie eine geführte Tagestour nach Galle mit malerischen Küstenattraktionen, kulturellen Sehenswürdigkeiten und unvergesslichen Erlebnissen.',
     duration: '1 Tag',
-    persons: '1 to 20 Reisende',
+    persons: '1 bis 20 Reisende',
     tourType: 'Tagestour',
     overview:
-      'Diese gefuhrte Tagestour nach Galle bietet die perfekte Mischung aus Natur, Geschichte und Kultur. Sie besuchen die beruhmte Meeresschildkroten Aufzuchtstation, erkunden das historische Galle Dutch Fort, geniessen eine entspannte Bootsfahrt auf dem Bentota Fluss und erfahren mehr uber die Geschichte Sri Lankas im Tsunami Denkmal und im Moonstone Mine Centre. Ideal fur Paare, Familien und kleine Gruppen, die einen komfortablen und bereichernden Tagesausflug suchen.',
+      'Diese geführte Tagestour nach Galle bietet die perfekte Mischung aus Natur, Geschichte und Kultur. Sie besuchen die berühmte Meeresschildkröten Aufzuchtstation, erkunden das historische Galle Dutch Fort, geniessen eine entspannte Bootsfahrt auf dem Bentota Fluss und erfahren mehr über die Geschichte Sri Lankas im Tsunami Denkmal und im Moonstone Mine Centre. Ideal für Paare, Familien und kleine Gruppen, die einen komfortablen und bereichernden Tagesausflug suchen.',
     includes: [
-      'Alle Eintrittsgebuhren fur Attraktionen',
-      'Autobahngebuhren und Parkgebuhren',
+      'Alle Eintrittsgebühren für Attraktionen',
+      'Autobahngebühren und Parkgebühren',
       'Englischsprachiger professioneller Fahrer',
       'Klimatisiertes Privatfahrzeug',
     ],
-    excludes: ['Speisen & Getranke', 'Eintritts und Aktivitatsgebuhren'],
+    excludes: ['Speisen & Getränke', 'Eintritts und Aktivitätsgebuhren'],
     seoIntro:
-      'Eine Tagestour nach Galle vereint UNESCO Festungsmauern, Flussmangroven und Meeresschildkroten Schutz in einem entspannten privaten Ausflug ab Colombo oder der Sudkuste. Beginnen Sie an einer Meeresschildkroten Aufzuchtstation, um die Rehabilitationsarbeit zu sehen, schlendern Sie durch die gepflasterten Gassen und Wallanlagen des Galle Dutch Fort mit Blick auf den Indischen Ozean und gleiten Sie anschliessend auf einer Bootssafari durch die Mangroven des Bentota Flusses. Sundown Tours besucht ausserdem das Tsunami Denkmal in Peraliya fur einen bewegenden Einblick in die lokale Geschichte sowie eine Mondstein Mine, in der die beruhmten blau schimmernden Edelsteine Sri Lankas geschliffen und poliert werden. Ihr englischsprachiger Fahrer ubernimmt Autobahngebuhren und Parkplatze in einem klimatisierten Privatfahrzeug, wahrend die Eintrittsgebuhren der genannten Attraktionen bereits enthalten sind. Mittagspausen konnen flexibel in Fort Cafes oder Fischrestaurants eingelegt werden. Perfekt fur Kreuzfahrtgaste, Strandhotel Reisende und Familien, die Kultur und Natur erleben mochten, ohne eine Ubernachtung ausserhalb der Kuste einzuplanen.',
+      'Eine Tagestour nach Galle vereint UNESCO Festungsmauern, Flussmangroven und Meeresschildkröten Schutz in einem entspannten privaten Ausflug ab Colombo oder der Südküste. Beginnen Sie an einer Meeresschildkröten Aufzuchtstation, um die Rehabilitationsarbeit zu sehen, schlendern Sie durch die gepflasterten Gassen und Wallanlagen des Galle Dutch Fort mit Blick auf den Indischen Ozean und gleiten Sie anschliessend auf einer Bootssafari durch die Mangroven des Bentota Flusses. Sundown Tours besucht ausserdem das Tsunami Denkmal in Peraliya für einen bewegenden Einblick in die lokale Geschichte sowie eine Mondstein Mine, in der die berühmten blau schimmernden Edelsteine Sri Lankas geschliffen und poliert werden. Ihr englischsprachiger Fahrer übernimmt Autobahngebühren und Parkplätze in einem klimatisierten Privatfahrzeug, während die Eintrittsgebühren der genannten Attraktionen bereits enthalten sind. Mittagspausen können flexibel in Fort Cafes oder Fischrestaurants eingelegt werden. Perfekt für Kreuzfahrtgäste, Strandhotel Reisende und Familien, die Kultur und Natur erleben möchten, ohne eine Übernachtung ausserhalb der Küste einzuplanen.',
     highlights: [
-      'Besuch der Meeresschildkroten Aufzuchtstation mit Informationen zum Artenschutz',
+      'Besuch der Meeresschildkröten Aufzuchtstation mit Informationen zum Artenschutz',
       'UNESCO Weltkulturerbe Galle Dutch Fort mit Wallanlagen, Leuchtturm und Kolonialstrassen',
       'Malerische Bootsfahrt auf dem Bentota Fluss durch Mangroven und Zimtinseln',
-      'Tsunami Denkmal in Peraliya und Vorfuhrung in einer Mondstein Mine',
-      'Privater klimatisierter Transport inklusive Autobahngebuhren und Eintrittsgeldern',
+      'Tsunami Denkmal in Peraliya und Vorführung in einer Mondstein Mine',
+      'Privater klimatisierter Transport inklusive Autobahngebühren und Eintrittsgeldern',
     ],
     whoIsFor:
-      'Ideal fur Paare, Familien und Kreuzfahrtgaste mit Standort in Colombo, Bentota oder Mirissa, die einen gefuhrten Kusten und Kulturtag ohne mehrtagige Fahrten wunschen.',
+      'Ideal für Paare, Familien und Kreuzfahrtgäste mit Standort in Colombo, Bentota oder Mirissa, die einen geführten Küsten und Kulturtag ohne mehrtägige Fahrten wünschen.',
     bestTimeNote:
-      'Ganzjahrig moglich; von November bis April ist die See fur die Bootsfahrt ruhiger. Fruhe Spaziergange durch das Fort vermeiden die Mittagshitze auf den Wallanlagen.',
+      'Ganzjährig möglich; von November bis April ist die See für die Bootsfahrt ruhiger. Frühe Spaziergänge durch das Fort vermeiden die Mittagshitze auf den Wallanlagen.',
     faq: [
       {
-        q: 'Konnen Sie Gaste aus Hotels in Colombo fur die Galle Tagestour abholen?',
-        a: 'Ja  wir holen Sie in Colombo, Negombo, Bentota, Mirissa und in Hotels der Region Galle ab. Die Abfahrtszeit hangt von der Entfernung ab; aus Colombo ist ein fruher Start sinnvoll, um moglichst viel Zeit im Fort und auf dem Fluss zu haben.',
+        q: 'Können Sie Gäste aus Hotels in Colombo für die Galle Tagestour abholen?',
+        a: 'Ja  wir holen Sie in Colombo, Negombo, Bentota, Mirissa und in Hotels der Region Galle ab. Die Abfahrtszeit hängt von der Entfernung ab; aus Colombo ist ein früher Start sinnvoll, um möglichst viel Zeit im Fort und auf dem Fluss zu haben.',
       },
       {
-        q: 'Sind die Eintrittsgebuhren wirklich enthalten?',
-        a: 'Der Tourpreis umfasst die aufgefuhrten Eintrittsgebuhren, Autobahngebuhren und Parkgebuhren. Mahlzeiten, optionale Einkaufe und personliche Ausgaben organisieren Sie selbst.',
+        q: 'Sind die Eintrittsgebühren wirklich enthalten?',
+        a: 'Der Tourpreis umfasst die aufgeführten Eintrittsgebühren, Autobahngebühren und Parkgebühren. Mahlzeiten, optionale Einkäufe und persönliche Ausgaben organisieren Sie selbst.',
       },
       {
         q: 'Wie viel muss man im Galle Fort zu Fuss gehen?',
-        a: 'Das Fort besteht grosstenteils aus flachem Kopfsteinpflaster mit optionalen 30- bis 60 minutigen Spaziergangen auf den Wallanlagen. Bequeme Schuhe und Sonnenschutz werden empfohlen; fur Senioren konnen wir die Gehstrecke verkurzen.',
+        a: 'Das Fort besteht grösstenteils aus flachem Kopfsteinpflaster mit optionalen 30- bis 60 minütigen Spaziergängen auf den Wallanlagen. Bequeme Schuhe und Sonnenschutz werden empfohlen; für Senioren können wir die Gehstrecke verkürzen.',
       },
     ],
     days: [
@@ -167,34 +167,34 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
         title: 'Galle Tagestour Reiseroute',
         activities: [
           {
-            type: 'Gefuhrte Tour',
-            title: 'Meeresschildkroten Aufzuchtstation',
+            type: 'Geführte Tour',
+            title: 'Meeresschildkröten Aufzuchtstation',
             description:
-              'Besuchen Sie eine Meeresschildkroten Aufzuchtstation und erfahren Sie mehr uber Schutzprojekte, wahrend Sie verschiedene Schildkrotenarten beobachten.',
+              'Besuchen Sie eine Meeresschildkröten Aufzuchtstation und erfahren Sie mehr über Schutzprojekte, während Sie verschiedene Schildkrötenarten beobachten.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Galle Dutch Fort',
             description:
               'Erkunden Sie die UNESCO Welterbestatte Galle Dutch Fort, reich an Kolonialgeschichte und mit atemberaubenden Meerblicken.',
           },
           {
-            type: 'Aktivitat',
+            type: 'Aktivität',
             title: 'Bootsfahrt auf dem Bentota Fluss',
             description:
               'Geniessen Sie eine entspannte Bootsfahrt auf dem Bentota Fluss, umgeben von Mangroven und Tierwelt.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Tsunami Denkmal',
             description:
-              'Besuchen Sie das Tsunami Denkmal und erfahren Sie mehr uber den Tsunami von 2004 und seine Auswirkungen auf Sri Lanka.',
+              'Besuchen Sie das Tsunami Denkmal und erfahren Sie mehr über den Tsunami von 2004 und seine Auswirkungen auf Sri Lanka.',
           },
           {
-            type: 'Gefuhrte Tour',
+            type: 'Geführte Tour',
             title: 'Moonstone Mine Centre',
             description:
-              'Entdecken Sie, wie Sri Lankas beruhmte Mondsteine abgebaut und verarbeitet werden.',
+              'Entdecken Sie, wie Sri Lankas berühmte Mondsteine abgebaut und verarbeitet werden.',
           },
         ],
       },
@@ -202,81 +202,81 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
   },
 
   fr: {
-    title: 'Excursion a Galle au Sri Lanka',
+    title: 'Excursion à Galle au Sri Lanka',
     description:
-      'Profitez d’une excursion guidee d’une journee a Galle avec de superbes sites cotiers, des monuments culturels et des experiences memorables.',
+      'Profitez d’une excursion guidée d’une journée à Galle avec de superbes sites côtiers, des monuments culturels et des expériences mémorables.',
     duration: '1 jour',
-    persons: '1 to 20 voyageurs',
-    tourType: 'Excursion d’une journee',
+    persons: '1 à 20 voyageurs',
+    tourType: 'Excursion d’une journée',
     overview:
-      'Cette excursion guidee d’une journee a Galle offre un melange parfait de nature, d’histoire et de culture. Vous visiterez la celebre ecloserie de tortues marines, explorerez le fort historique de Galle (Dutch Fort), profiterez d’une balade en bateau reposante sur la riviere Bentota et decouvrirez l’histoire du Sri Lanka au Memorial du tsunami et au Moonstone Mine Centre. Ideal pour les couples, les familles et les petits groupes en quete d’une journee confortable et enrichissante.',
+      'Cette excursion guidée d’une journée à Galle offre un mélange parfait de nature, d’histoire et de culture. Vous visiterez la célèbre ecloserie de tortues marines, explorerez le fort historique de Galle (Dutch Fort), profiterez d’une balade en bateau reposante sur la rivière Bentota et découvrirez l’histoire du Sri Lanka au Memorial du tsunami et au Moonstone Mine Centre. Idéal pour les couples, les familles et les petits groupes en quête d’une journée confortable et enrichissante.',
     includes: [
-      'Tous les frais d’entree aux sites',
-      'Peages d’autoroute et frais de parking',
+      'Tous les frais d’entrée aux sites',
+      'Péages d’autoroute et frais de parking',
       'Chauffeur professionnel anglophone',
-      'Vehicule prive climatise',
+      'Véhicule privé climatisé',
     ],
-    excludes: ['Repas & boissons', 'Entrees & frais d’activites'],
+    excludes: ['Repas & boissons', 'Entrées & frais d’activités'],
     seoIntro:
-      'Une excursion d’une journee a Galle reunit les remparts classes a l’UNESCO, les mangroves fluviales et la protection marine en une seule sortie privee relaxante depuis Colombo ou la cote sud. Commencez par une ecloserie de tortues marines pour decouvrir le travail de rehabilitation, puis flanez dans les ruelles pavees et sur les remparts du fort de Galle (Dutch Fort) avec vue sur l’ocean Indien, avant de glisser a travers les mangroves de la riviere Bentota lors d’une balade en bateau. Sundown Tours inclut egalement le Memorial du tsunami de Peraliya pour un moment d’histoire locale poignant et la visite d’une mine de pierres de lune, ou sont taillees et polies les celebres gemmes bleutees du Sri Lanka. Votre chauffeur anglophone se charge des peages et du stationnement a bord d’un vehicule prive climatise, tandis que les droits d’entree des sites mentionnes sont inclus. Les pauses repas sont flexibles, dans des cafes du fort ou des restaurants de fruits de mer. Ideal pour les passagers de croisiere, les vacanciers en hotel de plage et les familles souhaitant allier culture et nature sans nuitee hors de la cote.',
+      'Une excursion d’une journée à Galle réunit les remparts classes à l’UNESCO, les mangroves fluviales et la protection marine en une seule sortie privée relaxante depuis Colombo ou la côte sud. Commencez par une ecloserie de tortues marines pour découvrir le travail de réhabilitation, puis flanez dans les ruelles pavées et sur les remparts du fort de Galle (Dutch Fort) avec vue sur l’océan Indien, avant de glisser à travers les mangroves de la rivière Bentota lors d’une balade en bateau. Sundown Tours inclut également le Memorial du tsunami de Peraliya pour un moment d’histoire locale poignant et la visite d’une mine de pierres de lune, ou sont taillées et polies les célèbres gemmes bleutees du Sri Lanka. Votre chauffeur anglophone se charge des péages et du stationnement à bord d’un véhicule privé climatisé, tandis que les droits d’entrée des sites mentionnes sont inclus. Les pauses repas sont flexibles, dans des cafés du fort ou des restaurants de fruits de mer. Idéal pour les passagers de croisière, les vacanciers en hôtel de plage et les familles souhaitant allier culture et nature sans nuitée hors de la côte.',
     highlights: [
       'Visite d’une ecloserie de tortues marines avec explications sur la conservation',
-      'Remparts, phare et rues coloniales du fort de Galle classe a l’UNESCO',
-      'Balade en bateau pittoresque sur la riviere Bentota a travers mangroves et iles a cannelle',
-      'Memorial du tsunami de Peraliya et demonstration dans une mine de pierres de lune',
-      'Transport prive climatise avec peages et droits d’entree inclus',
+      'Remparts, phare et rues coloniales du fort de Galle classe à l’UNESCO',
+      'Balade en bateau pittoresque sur la rivière Bentota à travers mangroves et îles a cannelle',
+      'Memorial du tsunami de Peraliya et démonstration dans une mine de pierres de lune',
+      'Transport privé climatisé avec péages et droits d’entrée inclus',
     ],
     whoIsFor:
-      'Ideal pour les couples, les familles et les passagers de croisiere bases a Colombo, Bentota ou Mirissa souhaitant une journee culturelle et cotiere guidee sans road trip de plusieurs jours.',
+      'Idéal pour les couples, les familles et les passagers de croisière bases à Colombo, Bentota ou Mirissa souhaitant une journée culturelle et côtière guidée sans road trip de plusieurs jours.',
     bestTimeNote:
-      'Praticable toute l’annee ; de novembre a avril, la mer est plus calme pour la balade en bateau. Une visite matinale du fort permet d’eviter la chaleur de midi sur les remparts.',
+      'Praticable toute l’année ; de novembre a avril, la mer est plus calme pour la balade en bateau. Une visite matinale du fort permet d’éviter la chaleur de midi sur les remparts.',
     faq: [
       {
-        q: 'Peut on etre pris en charge depuis un hotel de Colombo pour l’excursion a Galle ?',
-        a: 'Oui nous assurons la prise en charge depuis Colombo, Negombo, Bentota, Mirissa et les hotels de la region de Galle. L’heure de depart depend de la distance ; prevoyez un depart matinal depuis Colombo pour profiter au maximum du fort et de la riviere.',
+        q: 'Peut on être pris en charge depuis un hôtel de Colombo pour l’excursion à Galle ?',
+        a: 'Oui nous assurons la prise en charge depuis Colombo, Negombo, Bentota, Mirissa et les hôtels de la région de Galle. L’heure de départ dépend de la distance ; prévoyez un départ matinal depuis Colombo pour profiter au maximum du fort et de la rivière.',
       },
       {
-        q: 'Les droits d’entree sont ils vraiment inclus ?',
-        a: 'Le prix de l’excursion couvre les droits d’entree des sites listes, les peages et le stationnement. Les repas, les achats optionnels et les depenses personnelles restent a votre charge.',
+        q: 'Les droits d’entrée sont ils vraiment inclus ?',
+        a: 'Le prix de l’excursion couvre les droits d’entrée des sites listes, les péages et le stationnement. Les repas, les achats optionnels et les dépenses personnelles restent à votre charge.',
       },
       {
         q: 'Faut il marcher beaucoup dans le fort de Galle ?',
-        a: 'Le fort est presque entierement plat, sur des paves, avec des promenades optionnelles sur les remparts de 30 a 60 minutes. Chaussures confortables et protection solaire recommandees ; nous pouvons reduire la marche pour les personnes agees.',
+        a: 'Le fort est presque entièrement plat, sur des pavés, avec des promenades optionnelles sur les remparts de 30 à 60 minutes. Chaussures confortables et protection solaire recommandées ; nous pouvons réduire la marche pour les personnes âgées.',
       },
     ],
     days: [
       {
-        title: 'Itineraire de l’excursion a Galle',
+        title: 'Itinéraire de l’excursion à Galle',
         activities: [
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Ecloserie de tortues marines',
             description:
-              'Visitez une ecloserie de tortues marines et decouvrez les efforts de conservation en observant differentes especes de tortues.',
+              'Visitez une ecloserie de tortues marines et découvrez les efforts de conservation en observant différentes espèces de tortues.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Fort de Galle (Dutch Fort)',
             description:
-              'Explorez le site classe au patrimoine mondial de l’UNESCO du fort de Galle, riche en histoire coloniale et offrant de superbes vues sur l’ocean.',
+              'Explorez le site classe au patrimoine mondial de l’UNESCO du fort de Galle, riche en histoire coloniale et offrant de superbes vues sur l’océan.',
           },
           {
-            type: 'Activite',
-            title: 'Balade en bateau sur la riviere Bentota',
+            type: 'Activité',
+            title: 'Balade en bateau sur la rivière Bentota',
             description:
-              'Profitez d’une balade en bateau reposante le long de la riviere Bentota, entouree de mangroves et de faune sauvage.',
+              'Profitez d’une balade en bateau reposante le long de la rivière Bentota, entourée de mangroves et de faune sauvage.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Memorial du tsunami',
             description:
-              'Visitez le Memorial du tsunami et decouvrez le tsunami de 2004 et son impact sur le Sri Lanka.',
+              'Visitez le Memorial du tsunami et découvrez le tsunami de 2004 et son impact sur le Sri Lanka.',
           },
           {
-            type: 'Visite guidee',
+            type: 'Visite guidée',
             title: 'Moonstone Mine Centre',
             description:
-              'Decouvrez comment les celebres pierres de lune du Sri Lanka sont extraites et traitees.',
+              'Découvrez comment les célèbres pierres de lune du Sri Lanka sont extraites et traitées.',
           },
         ],
       },
@@ -288,7 +288,7 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
     description:
       'Vivi un’escursione guidata di un giorno a Galle tra affascinanti scorci costieri, siti culturali ed esperienze memorabili.',
     duration: '1 giorno',
-    persons: '1 to 20 viaggiatori',
+    persons: '1 a 20 viaggiatori',
     tourType: 'Tour di un giorno',
     overview:
       'Questa escursione guidata di un giorno a Galle offre il mix perfetto di natura, storia e cultura. Visiterai il famoso vivaio di tartarughe marine, esplorerai il Forte Olandese di Galle, farai una rilassante gita in barca sul fiume Bentota e scoprirai la storia dello Sri Lanka al Memoriale dello Tsunami e al Moonstone Mine Centre. Ideale per coppie, famiglie e piccoli gruppi in cerca di una giornata confortevole e ricca di scoperte.',
@@ -298,9 +298,9 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
       'Autista professionista di lingua inglese',
       'Veicolo privato climatizzato',
     ],
-    excludes: ['Cibo e bevande', 'Ingressi e costi delle attivita'],
+    excludes: ['Cibo e bevande', 'Ingressi e costi delle attività'],
     seoIntro:
-      'Un’escursione di un giorno a Galle racchiude le mura del forte patrimonio UNESCO, le mangrovie fluviali e la tutela marina in un’unica rilassante gita privata da Colombo o dalla costa sud. Si inizia in un vivaio di tartarughe marine per scoprire il lavoro di riabilitazione, per poi passeggiare tra le stradine in pietra e i bastioni del Forte Olandese di Galle con vista sull’Oceano Indiano, e infine scivolare tra le mangrovie del fiume Bentota durante una gita in barca. Sundown Tours include anche il Memoriale dello Tsunami di Peraliya, per un momento di storia locale toccante, e la visita a una miniera di pietre di luna, dove vengono tagliate e lucidate le famose gemme dai riflessi blu dello Sri Lanka. Il vostro autista di lingua inglese si occupa di pedaggi e parcheggi a bordo di un veicolo privato climatizzato, mentre gli ingressi alle attrazioni indicate sono gia inclusi. Le soste per il pranzo sono flessibili, tra caffe del forte o ristoranti di pesce. Perfetta per i passeggeri delle crociere, gli ospiti degli hotel sulla spiaggia e le famiglie che desiderano vivere cultura e natura senza pernottare fuori dalla costa.',
+      'Un’escursione di un giorno a Galle racchiude le mura del forte patrimonio UNESCO, le mangrovie fluviali e la tutela marina in un’unica rilassante gita privata da Colombo o dalla costa sud. Si inizia in un vivaio di tartarughe marine per scoprire il lavoro di riabilitazione, per poi passeggiare tra le stradine in pietra e i bastioni del Forte Olandese di Galle con vista sull’Oceano Indiano, e infine scivolare tra le mangrovie del fiume Bentota durante una gita in barca. Sundown Tours include anche il Memoriale dello Tsunami di Peraliya, per un momento di storia locale toccante, e la visita a una miniera di pietre di luna, dove vengono tagliate e lucidate le famose gemme dai riflessi blu dello Sri Lanka. Il vostro autista di lingua inglese si occupa di pedaggi e parcheggi a bordo di un veicolo privato climatizzato, mentre gli ingressi alle attrazioni indicate sono già inclusi. Le soste per il pranzo sono flessibili, tra caffè del forte o ristoranti di pesce. Perfetta per i passeggeri delle crociere, gli ospiti degli hotel sulla spiaggia e le famiglie che desiderano vivere cultura e natura senza pernottare fuori dalla costa.',
     highlights: [
       'Visita al vivaio di tartarughe marine con spiegazione sulla conservazione',
       'Bastioni, faro e vie coloniali del Forte Olandese di Galle, patrimonio UNESCO',
@@ -309,13 +309,13 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
       'Trasporto privato climatizzato con pedaggi e ingressi alle attrazioni incluse',
     ],
     whoIsFor:
-      'Ideale per coppie, famiglie e passeggeri di crociera con base a Colombo, Bentota o Mirissa che desiderano una giornata guidata di cultura costiera senza spostamenti di piu giorni.',
+      'Ideale per coppie, famiglie e passeggeri di crociera con base a Colombo, Bentota o Mirissa che desiderano una giornata guidata di cultura costiera senza spostamenti di più giorni.',
     bestTimeNote:
-      'Disponibile tutto l’anno; da novembre ad aprile il mare e piu calmo per la gita in barca. Le passeggiate al forte al mattino evitano il caldo di mezzogiorno sui bastioni.',
+      'Disponibile tutto l’anno; da novembre ad aprile il mare e più calmo per la gita in barca. Le passeggiate al forte al mattino evitano il caldo di mezzogiorno sui bastioni.',
     faq: [
       {
-        q: 'E possibile il ritiro dagli hotel di Colombo per l’escursione a Galle?',
-        a: 'Si effettuiamo il ritiro da Colombo, Negombo, Bentota, Mirissa e dagli hotel della zona di Galle. L’orario di partenza dipende dalla distanza; da Colombo conviene partire presto per avere piu tempo al forte e sul fiume.',
+        q: 'È possibile il ritiro dagli hotel di Colombo per l’escursione a Galle?',
+        a: 'Si effettuiamo il ritiro da Colombo, Negombo, Bentota, Mirissa e dagli hotel della zona di Galle. L’orario di partenza dipende dalla distanza; da Colombo conviene partire presto per avere più tempo al forte e sul fiume.',
       },
       {
         q: 'Gli ingressi alle attrazioni sono davvero inclusi?',
@@ -340,10 +340,10 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
             type: 'Tour guidato',
             title: 'Forte Olandese di Galle',
             description:
-              'Esplora il sito Patrimonio dell’Umanita UNESCO del Forte Olandese di Galle, ricco di storia coloniale e con vedute spettacolari sull’oceano.',
+              'Esplora il sito Patrimonio dell’Umanità UNESCO del Forte Olandese di Galle, ricco di storia coloniale e con vedute spettacolari sull’oceano.',
           },
           {
-            type: 'Attivita',
+            type: 'Attività',
             title: 'Gita in barca sul fiume Bentota',
             description:
               'Goditi una rilassante gita in barca lungo il fiume Bentota, circondato da mangrovie e fauna selvatica.',
@@ -366,63 +366,63 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
   },
 
   es: {
-    title: 'Excursion de un dia a Galle, Sri Lanka',
+    title: 'Excursión de un día a Galle, Sri Lanka',
     description:
-      'Disfruta de una excursion guiada de un dia a Galle con atractivos parajes costeros, hitos culturales y experiencias memorables.',
-    duration: '1 dia',
-    persons: '1 to 20 viajeros',
-    tourType: 'Excursion de un dia',
+      'Disfruta de una excursión guiada de un día a Galle con atractivos parajes costeros, hitos culturales y experiencias memorables.',
+    duration: '1 día',
+    persons: '1 a 20 viajeros',
+    tourType: 'Excursión de un día',
     overview:
-      'Esta excursion guiada de un dia a Galle ofrece una mezcla perfecta de naturaleza, historia y cultura. Visitaras el famoso vivero de tortugas marinas, exploraras el historico Fuerte Holandes de Galle, disfrutaras de un relajante paseo en barco por el rio Bentota y conoceras la historia de Sri Lanka en el Memorial del Tsunami y el Moonstone Mine Centre. Ideal para parejas, familias y grupos pequenos que buscan un dia comodo y enriquecedor.',
+      'Esta excursión guiada de un día a Galle ofrece una mezcla perfecta de naturaleza, historia y cultura. Visitaras el famoso vivero de tortugas marinas, exploraras el histórico Fuerte Holandés de Galle, disfrutaras de un relajante paseo en barco por el rio Bentota y conocerás la historia de Sri Lanka en el Memorial del Tsunami y el Moonstone Mine Centre. Ideal para parejas, familias y grupos pequeños que buscan un día cómodo y enriquecedor.',
     includes: [
       'Todas las entradas a las atracciones',
       'Peajes de autopista y aparcamiento',
       'Chofer profesional de habla inglesa',
-      'Vehiculo privado con aire acondicionado',
+      'Vehículo privado con aire acondicionado',
     ],
     excludes: ['Comidas y bebidas', 'Entradas y costes de actividades'],
     seoIntro:
-      'Una excursion de un dia a Galle reune las murallas del fuerte declarado Patrimonio de la Humanidad, los manglares del rio y la conservacion marina en una unica salida privada y relajada desde Colombo o la costa sur. Comience en un vivero de tortugas marinas para conocer la labor de rehabilitacion, pasee por las calles empedradas y las murallas del Fuerte Holandes de Galle con vistas al oceano Indico, y navegue despues por los manglares del rio Bentota en un paseo en barco. Sundown Tours incluye tambien el Memorial del Tsunami de Peraliya, para un emotivo recorrido por la historia local, y la visita a una mina de piedra lunar, donde se tallan y pulen las famosas gemas de brillo azulado de Sri Lanka. Su chofer de habla inglesa se encarga de los peajes y el aparcamiento en un vehiculo privado con aire acondicionado, mientras que las entradas a las atracciones indicadas ya estan incluidas. Las paradas para comer son flexibles, en cafes del fuerte o restaurantes de marisco. Perfecta para pasajeros de crucero, huespedes de hoteles de playa y familias que desean disfrutar de cultura y naturaleza sin pasar la noche fuera de la costa.',
+      'Una excursión de un día a Galle reúne las murallas del fuerte declarado Patrimonio de la Humanidad, los manglares del rio y la conservación marina en una única salida privada y relajada desde Colombo o la costa sur. Comience en un vivero de tortugas marinas para conocer la labor de rehabilitación, pasee por las calles empedradas y las murallas del Fuerte Holandés de Galle con vistas al océano Indicó, y navegue después por los manglares del rio Bentota en un paseo en barco. Sundown Tours incluye también el Memorial del Tsunami de Peraliya, para un emotivo recorrido por la historia local, y la visita a una mina de piedra lunar, donde se tallan y pulen las famosas gemas de brillo azulado de Sri Lanka. Su chofer de habla inglesa se encarga de los peajes y el aparcamiento en un vehículo privado con aire acondicionado, mientras que las entradas a las atracciones indicadas ya están incluidas. Las paradas para comer son flexibles, en cafés del fuerte o restaurantes de marisco. Perfecta para pasajeros de crucero, huéspedes de hoteles de playa y familias que desean disfrutar de cultura y naturaleza sin pasar la noche fuera de la costa.',
     highlights: [
-      'Visita a un vivero de tortugas marinas con explicacion sobre su conservacion',
-      'Murallas, faro y calles coloniales del Fuerte Holandes de Galle, Patrimonio de la Humanidad',
+      'Visita a un vivero de tortugas marinas con explicación sobre su conservación',
+      'Murallas, faro y calles coloniales del Fuerte Holandés de Galle, Patrimonio de la Humanidad',
       'Pintoresco paseo en barco por el rio Bentota entre manglares e islas de canela',
-      'Memorial del Tsunami de Peraliya y demostracion en una mina de piedra lunar',
+      'Memorial del Tsunami de Peraliya y demostración en una mina de piedra lunar',
       'Transporte privado con aire acondicionado, con peajes y entradas incluidos',
     ],
     whoIsFor:
-      'Ideal para parejas, familias y pasajeros de crucero alojados en Colombo, Bentota o Mirissa que buscan un dia costero y cultural guiado sin desplazamientos de varios dias.',
+      'Ideal para parejas, familias y pasajeros de crucero alojados en Colombo, Bentota o Mirissa que buscan un día costero y cultural guiado sin desplazamientos de varios días.',
     bestTimeNote:
-      'Disponible todo el ano; de noviembre a abril el mar esta mas calmado para el paseo en barco. Las visitas matutinas al fuerte evitan el calor del mediodia en las murallas.',
+      'Disponible todo el año; de noviembre a abril el mar está más calmado para el paseo en barco. Las visitas matutinas al fuerte evitan el calor del mediodía en las murallas.',
     faq: [
       {
-        q: 'Se puede recoger desde hoteles de Colombo para la excursion a Galle?',
-        a: 'Si, recogemos en Colombo, Negombo, Bentota, Mirissa y hoteles de la zona de Galle. La hora de salida depende de la distancia; conviene salir temprano desde Colombo para aprovechar mas tiempo en el fuerte y el rio.',
+        q: 'Se puede recoger desde hoteles de Colombo para la excursión a Galle?',
+        a: 'Si, recogemos en Colombo, Negombo, Bentota, Mirissa y hoteles de la zona de Galle. La hora de salida depende de la distancia; conviene salir temprano desde Colombo para aprovechar más tiempo en el fuerte y el rio.',
       },
       {
-        q: 'Las entradas estan realmente incluidas?',
-        a: 'El precio de la excursion incluye las entradas a las atracciones indicadas, los peajes y el aparcamiento. Las comidas, las compras opcionales y los gastos personales corren por su cuenta.',
+        q: 'Las entradas están realmente incluidas?',
+        a: 'El precio de la excursión incluye las entradas a las atracciones indicadas, los peajes y el aparcamiento. Las comidas, las compras opcionales y los gastos personales corren por su cuenta.',
       },
       {
         q: 'Cuanto se camina en el Fuerte de Galle?',
-        a: 'El fuerte es en su mayoria llano y empedrado, con paseos opcionales por las murallas de 30 a 60 minutos. Se recomienda calzado comodo y proteccion solar; para personas mayores podemos reducir el recorrido a pie.',
+        a: 'El fuerte es en su mayoría llano y empedrado, con paseos opcionales por las murallas de 30 a 60 minutos. Se recomienda calzado cómodo y protección solar; para personas mayores podemos reducir el recorrido a pie.',
       },
     ],
     days: [
       {
-        title: 'Itinerario de la excursion a Galle',
+        title: 'Itinerario de la excursión a Galle',
         activities: [
           {
             type: 'Tour guiado',
             title: 'Vivero de tortugas marinas',
             description:
-              'Visita un vivero de tortugas marinas y conoce los esfuerzos de conservacion mientras observas distintas especies de tortugas.',
+              'Visita un vivero de tortugas marinas y conoce los esfuerzos de conservación mientras observas distintas especies de tortugas.',
           },
           {
             type: 'Tour guiado',
-            title: 'Fuerte Holandes de Galle',
+            title: 'Fuerte Holandés de Galle',
             description:
-              'Explora el sitio Patrimonio de la Humanidad del Fuerte Holandes de Galle, rico en historia colonial y con vistas espectaculares al oceano.',
+              'Explora el sitio Patrimonio de la Humanidad del Fuerte Holandés de Galle, rico en historia colonial y con vistas espectaculares al océano.',
           },
           {
             type: 'Actividad',
@@ -450,44 +450,44 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
   pl: {
     title: 'Jednodniowa wycieczka do Galle, Sri Lanka',
     description:
-      'Zafunduj sobie calodniowa wycieczke z przewodnikiem do Galle, pelna nadmorskich atrakcji, kulturowych zabytkow i niezapomnianych wrazen.',
-    duration: '1 dzien',
-    persons: '1 to 20 podroznych',
+      'Zafunduj sobie calodniowa wycieczkę z przewodnikiem do Galle, pełna nadmorskich atrakcji, kulturowych zabytków i niezapomnianych wrażeń.',
+    duration: '1 dzień',
+    persons: '1 do 20 podróżnych',
     tourType: 'Wycieczka jednodniowa',
     overview:
-      'Ta calodniowa wycieczka z przewodnikiem do Galle to idealne polaczenie natury, historii i kultury. Odwiedzisz slynne wylegarnie zolwi morskich, zwiedzisz historyczny Holenderski Fort w Galle, odbedziesz relaksujacy rejs lodzia po rzece Bentota oraz poznasz historie Sri Lanki w Pomniku Tsunami i Moonstone Mine Centre. Idealna dla par, rodzin i malych grup szukajacych komfortowego i wartosciowego dnia.',
+      'Ta calodniowa wycieczka z przewodnikiem do Galle to idealne połączenie natury, historii i kultury. Odwiedzisz słynne wylegarnie żółwi morskich, zwiedzisz historyczny Holenderski Fort w Galle, odbedziesz relaksujacy rejs łodzią po rzece Bentota oraz poznasz historie Sri Lanki w Pomniku Tsunami i Moonstone Mine Centre. Idealna dla par, rodzin i małych grup szukających komfortowego i wartościowego dnia.',
     includes: [
-      'Wszystkie bilety wstepu do atrakcji',
-      'Oplaty autostradowe i parkingowe',
-      'Profesjonalny kierowca mowiacy po angielsku',
+      'Wszystkie bilety wstępu do atrakcji',
+      'Opłaty autostradowe i parkingowe',
+      'Profesjonalny kierowca mówiący po angielsku',
       'Klimatyzowany prywatny pojazd',
     ],
-    excludes: ['Jedzenie i napoje', 'Bilety wstepu i oplaty za atrakcje'],
+    excludes: ['Jedzenie i napoje', 'Bilety wstępu i opłaty za atrakcje'],
     seoIntro:
-      'Jednodniowa wycieczka do Galle laczy mury fortu wpisanego na liste UNESCO, namorzynowe lasy nad rzeka i ochrone morskich zolwi w jednym relaksujacym, prywatnym wypadzie z Colombo lub z poludniowego wybrzeza. Zaczynamy w wylegarni zolwi morskich, aby zobaczyc prace na rzecz ich ochrony, nastepnie przechadzamy sie brukowanymi uliczkami i walami Holenderskiego Fortu w Galle z widokiem na Ocean Indyjski, po czym plyniemy lodzia przez namorzyny rzeki Bentota. Sundown Tours obejmuje rowniez Pomnik Tsunami w Peraliya, bedacy poruszajacym swiadectwem lokalnej historii, oraz wizyte w kopalni kamieni ksiezycowych, gdzie szlifuje sie i poleruje slynne, niebiesko polyskujace klejnoty Sri Lanki. Nasz anglojezyczny kierowca zajmuje sie oplatami autostradowymi i parkingiem, prowadzac klimatyzowany prywatny pojazd, a bilety wstepu do wymienionych atrakcji sa juz wliczone w cene. Przerwy na lunch sa elastyczne  w kawiarniach na terenie fortu lub restauracjach z owocami morza. Idealna opcja dla pasazerow wycieczkowcow, gosci hoteli plazowych i rodzin, ktore chca poznac kulture i nature bez noclegu poza wybrzezem.',
+      'Jednodniowa wycieczka do Galle łączy mury fortu wpisanego na listę UNESCO, namorzynowe lasy nad rzeka i ochronę morskich żółwi w jednym relaksujacym, prywatnym wypadzie z Colombo lub z południowego wybrzeża. Zaczynamy w wylegarni żółwi morskich, aby zobaczyć prace na rzecz ich ochrony, następnie przechadzamy się brukowanymi uliczkami i walami Holenderskiego Fortu w Galle z widokiem na Ocean Indyjski, po czym płyniemy łodzią przez namorzyny rzeki Bentota. Sundown Tours obejmuje również Pomnik Tsunami w Peraliya, będący poruszającym świadectwem lokalnej historii, oraz wizytę w kopalni kamieni księżycowych, gdzie szlifuje się i poleruje słynne, niebiesko połyskujące klejnoty Sri Lanki. Nasz anglojęzyczny kierowca zajmuje się opłatami autostradowymi i parkingiem, prowadząc klimatyzowany prywatny pojazd, a bilety wstępu do wymienionych atrakcji są już wliczone w cenę. Przerwy na lunch są elastyczne  w kawiarniach na terenie fortu lub restauracjach z owocami morza. Idealna opcja dla pasażerów wycieczkowcow, gości hoteli plażowych i rodzin, które chcą poznać kulturę i nature bez noclegu poza wybrzeżem.',
     highlights: [
-      'Wizyta w wylegarni zolwi morskich z omowieniem dzialan ochronnych',
-      'Wpisane na liste UNESCO waly, latarnia morska i kolonialne uliczki Holenderskiego Fortu w Galle',
-      'Malowniczy rejs lodzia po rzece Bentota wsrod namorzynow i wysp cynamonowych',
-      'Pomnik Tsunami w Peraliya oraz prezentacja w kopalni kamieni ksiezycowych',
-      'Prywatny klimatyzowany transport z wliczonymi oplatami autostradowymi i biletami wstepu',
+      'Wizyta w wylegarni żółwi morskich z omowieniem działań ochronnych',
+      'Wpisane na listę UNESCO wały, latarnia morska i kolonialne uliczki Holenderskiego Fortu w Galle',
+      'Malowniczy rejs łodzią po rzece Bentota wśród namorzynow i wysp cynamonowych',
+      'Pomnik Tsunami w Peraliya oraz prezentacja w kopalni kamieni księżycowych',
+      'Prywatny klimatyzowany transport z wliczonymi opłatami autostradowymi i biletami wstępu',
     ],
     whoIsFor:
-      'Idealna dla par, rodzin i pasazerow wycieczkowcow zatrzymujacych sie w Colombo, Bentota lub Mirissie, ktorzy chca spedzic dzien na wybrzezu z przewodnikiem bez wielodniowej podrozy samochodem.',
+      'Idealna dla par, rodzin i pasażerów wycieczkowcow zatrzymujacych się w Colombo, Bentota lub Mirissie, którzy chcą spędzić dzień na wybrzeżu z przewodnikiem bez wielodniowej podróży samochodem.',
     bestTimeNote:
-      'Dostepna przez caly rok; od listopada do kwietnia morze jest spokojniejsze podczas rejsu lodzia. Poranne zwiedzanie fortu pozwala uniknac poludniowego upalu na walach.',
+      'Dostępna przez cały rok; od listopada do kwietnia morze jest spokojniejsze podczas rejsu łodzią. Poranne zwiedzanie fortu pozwala uniknąć południowego upału na wałach.',
     faq: [
       {
-        q: 'Czy mozecie odebrac nas z hoteli w Colombo na wycieczke do Galle?',
-        a: 'Tak  odbieramy z Colombo, Negombo, Bentota, Mirissy oraz hoteli w okolicy Galle. Godzina wyjazdu zalezy od odleglosci; z Colombo warto wyruszyc wczesnie, aby miec wiecej czasu na fort i rzeke.',
+        q: 'Czy możecie odebrać nas z hoteli w Colombo na wycieczkę do Galle?',
+        a: 'Tak  odbieramy z Colombo, Negombo, Bentota, Mirissy oraz hoteli w okolicy Galle. Godzina wyjazdu zależy od odległości; z Colombo warto wyruszyć wcześnie, aby mieć więcej czasu na fort i rzekę.',
       },
       {
-        q: 'Czy bilety wstepu sa naprawde wliczone w cene?',
-        a: 'Cena wycieczki obejmuje bilety wstepu do wymienionych atrakcji, oplaty autostradowe i parking. Posilki, opcjonalne zakupy i wydatki osobiste pokrywaja Panstwo samodzielnie.',
+        q: 'Czy bilety wstępu są naprawdę wliczone w cenę?',
+        a: 'Cena wycieczki obejmuje bilety wstępu do wymienionych atrakcji, opłaty autostradowe i parking. Posiłki, opcjonalne zakupy i wydatki osobiste pokrywają Państwo samodzielnie.',
       },
       {
-        q: 'Jak duzo trzeba chodzic w Forcie Galle?',
-        a: 'Fort jest w wiekszosci plaski i wybrukowany, z opcjonalnymi 30 to 60 minutowymi spacerami po walach. Zalecamy wygodne buty i ochrone przed sloncem; dla seniorow mozemy skrocic trase piesza.',
+        q: 'Jak dużo trzeba chodzić w Forcie Galle?',
+        a: 'Fort jest w większości płaski i wybrukowany, z opcjonalnymi 30 do 60 minutowymi spacerami po wałach. Zalecamy wygodne buty i ochronę przed słońcem; dla seniorów możemy skrócić trasę piesza.',
       },
     ],
     days: [
@@ -496,9 +496,9 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
         activities: [
           {
             type: 'Wycieczka z przewodnikiem',
-            title: 'Wylegarnia zolwi morskich',
+            title: 'Wylegarnia żółwi morskich',
             description:
-              'Odwiedz wylegarnie zolwi morskich i poznaj dzialania na rzecz ich ochrony, obserwujac rozne gatunki zolwi.',
+              'Odwiedź wylegarnie żółwi morskich i poznaj działania na rzecz ich ochrony, obserwując różne gatunki żółwi.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
@@ -507,22 +507,22 @@ Ideal for couples, families, and small groups looking for a comfortable and enri
               'Zwiedz obiekt UNESCO  Holenderski Fort w Galle, bogaty w historie kolonialna i z zapierajacymi dech widokami na ocean.',
           },
           {
-            type: 'Aktywnosc',
-            title: 'Rejs lodzia po rzece Bentota',
+            type: 'Aktywność',
+            title: 'Rejs łodzią po rzece Bentota',
             description:
-              'Zrelaksuj sie podczas rejsu lodzia po rzece Bentota, otoczonej lasami namorzynowymi i dzika przyroda.',
+              'Zrelaksuj się podczas rejsu łodzią po rzece Bentota, otoczonej lasami namorzynowymi i dzika przyroda.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Pomnik Tsunami',
             description:
-              'Odwiedz Pomnik Tsunami i poznaj historie tsunami z 2004 roku oraz jego wplyw na Sri Lanke.',
+              'Odwiedź Pomnik Tsunami i poznaj historie tsunami z 2004 roku oraz jego wpływ na Sri Lanke.',
           },
           {
             type: 'Wycieczka z przewodnikiem',
             title: 'Moonstone Mine Centre',
             description:
-              'Zobacz, jak wydobywa sie i przetwarza slynne sri lankijskie kamienie ksiezycowe.',
+              'Zobacz, jak wydobywa się i przetwarza słynne sri lankijskie kamienie księżycowe.',
           },
         ],
       },

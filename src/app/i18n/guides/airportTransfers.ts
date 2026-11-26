@@ -87,66 +87,66 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
   de: {
     h1: 'Sri Lanka Flughafentransfer: Privat ab Colombo (CMB)',
     lead:
-      'Der Bandaranaike International Airport (CMB) ist das Hauptankunftstor fur europaische Fluge. Ein vorab gebuchter privater Transfer nach Negombo, Colombo, Waskaduwa oder zum ersten Hotel nimmt die Unsicherheit von Taxametern und Nachtangebotenbesonders nach einem Nachtflug mit Gepack oder Kindern.',
+      'Der Bandaranaike International Airport (CMB) ist das Hauptankunftstor für europäische Flüge. Ein vorab gebuchter privater Transfer nach Negombo, Colombo, Waskaduwa oder zum ersten Hotel nimmt die Unsicherheit von Taxametern und Nachtangebotenbesonders nach einem Nachtflug mit Gepäck oder Kindern.',
     heroAlt: 'Privates Transferfahrzeug am Bandaranaike International Airport Colombo',
     sections: [
       {
         title: 'Warum einen privaten Flughafentransfer buchen',
-        body: 'Taxameter und informelle Angebote am CMB unterscheiden sich stark in der Preisklarheit. Ein vorab gebuchter Fahrer erwartet Sie mit Namensschild (oder WhatsApp Standort), hilft mit dem Gepack und fahrt Sie zum vereinbarten Preis ohne Umwege uber Geschafte direkt zum Hotel.\n\nDas ist der Standardstart unserer mehrtagigen Privattouren und auch einzeln buchbar. Fahrerkontakt und Fahrzeugtyp erhalten Sie vor dem Flug.',
+        body: 'Taxameter und informelle Angebote am CMB unterscheiden sich stark in der Preisklarheit. Ein vorab gebuchter Fahrer erwartet Sie mit Namensschild (oder WhatsApp Standort), hilft mit dem Gepäck und fahrt Sie zum vereinbarten Preis ohne Umwege über Geschäfte direkt zum Hotel.\n\nDas ist der Standardstart unserer mehrtägigen Privattouren und auch einzeln buchbar. Fahrerkontakt und Fahrzeugtyp erhalten Sie vor dem Flug.',
       },
       {
-        title: 'Fahrzeiten ab CMB (typisch, verkehrsabhangig)',
-        body: 'Negombo Strandhotels: 20 to 40 minuten. Colombo Stadt:  45 to 90 minuten je nach Uhrzeit. Waskaduwa / Kalutara (Westkuste, inkl. Sundown Beach Restaurant): etwa 1,5 to 2 Stunden. Kandy: 3 to 4 Stunden. Dambulla / Sigiriya: 4 to 5 Stunden. Galle Fort: 2,5 to 3,5 Stunden uber die Southern Expressway.\n\nElla, Yala oder die Ostkuste am selben Tag nach einem Langstreckenflug sind selten sinnvoll. Nachtankunfte ubernachten meist in Negombo oder an der Westkuste und starten am nachsten Morgen ins Inland.',
+        title: 'Fahrzeiten ab CMB (typisch, verkehrsabhängig)',
+        body: 'Negombo Strandhotels: 20 bis 40 minuten. Colombo Stadt:  45 bis 90 minuten je nach Uhrzeit. Waskaduwa / Kalutara (Westküste, inkl. Sundown Beach Restaurant): etwa 1,5 bis 2 Stunden. Kandy: 3 bis 4 Stunden. Dambulla / Sigiriya: 4 bis 5 Stunden. Galle Fort: 2,5 bis 3,5 Stunden über die Southern Expressway.\n\nElla, Yala oder die Ostküste am selben Tag nach einem Langstreckenflug sind selten sinnvoll. Nachtankunfte übernachten meist in Negombo oder an der Westküste und starten am nächsten Morgen ins Inland.',
       },
       {
         title: 'Nachtankunfte und erstes Hotel',
-        body: 'Viele Europafluge landen zwischen 22:00 und 06:00. Immigration, Gepack und der Weg zum Treffpunkt konnen  45 to 90 minuten nach der Landung dauern. Ein 40 Minuten Hop nach Negombo oder 90 Minuten an die Westkuste ist schonender als vier Stunden Cultural Triangle bei Nacht.\n\nSagen Sie uns, wenn Sie die erste Nacht ruhig am Meer verbringen mochten. Die Rundreise kann am nachsten Morgen von Waskaduwa oder Negombo starten.',
+        body: 'Viele Europaflüge landen zwischen 22:00 und 06:00. Immigration, Gepäck und der Weg zum Treffpunkt können  45 bis 90 minuten nach der Landung dauern. Ein 40 Minuten Hop nach Negombo oder 90 Minuten an die Westküste ist schonender als vier Stunden Cultural Triangle bei Nacht.\n\nSagen Sie uns, wenn Sie die erste Nacht ruhig am Meer verbringen möchten. Die Rundreise kann am nächsten Morgen von Waskaduwa oder Negombo starten.',
       },
       {
-        title: 'Flugverspatungen, Treffpunkt und WhatsApp',
-        body: 'Teilen Sie Ihre Flugnummer, damit wir Verspatungen verfolgen konnen. Die Treffpunktregeln im CMB folgen den aktuellen Flughafenvorgabendie Bestatigung erklart genau, wo Sie den Fahrer finden.\n\nHalten Sie WhatsApp bei Ankunft bereit. Wenn Sie den Fahrer nicht finden, schreiben Sie uns, bevor Sie ein inoffizielles Taxi annehmen.',
+        title: 'Flugverspätungen, Treffpunkt und WhatsApp',
+        body: 'Teilen Sie Ihre Flugnummer, damit wir Verspätungen verfolgen können. Die Treffpunktregeln im CMB folgen den aktuellen Flughafenvorgabendie Bestätigung erklärt genau, wo Sie den Fahrer finden.\n\nHalten Sie WhatsApp bei Ankunft bereit. Wenn Sie den Fahrer nicht finden, schreiben Sie uns, bevor Sie ein inoffizielles Taxi annehmen.',
       },
       {
-        title: 'Fahrzeuge, Gepack und Kindersitze',
-        body: 'Wir passen Pkw oder Van an Personen und Gepackzahl an. Weiche Taschen passen in kleinere Autos besser als starre Ubergrossennennen Sie die Kofferzahl bei der Buchung. Eine vierkopfige Familie mit zwei grossen Hartschalenkoffern braucht meist einen Van.\n\nKindersitze und Sitzerhohungen auf Anfrage, je nach Verfugbarkeit. Dasselbe Fahrzeug kann nach dem Transfer als Tourwagen weiterfahren.',
+        title: 'Fahrzeuge, Gepäck und Kindersitze',
+        body: 'Wir passen Pkw oder Van an Personen und Gepäckzahl an. Weiche Taschen passen in kleinere Autos besser als starre Übergrossennennen Sie die Kofferzähl bei der Buchung. Eine vierköpfige Familie mit zwei grossen Hartschalenkoffern braucht meist einen Van.\n\nKindersitze und Sitzerhöhungen auf Anfrage, je nach Verfügbarkeit. Dasselbe Fahrzeug kann nach dem Transfer als Tourwagen weiterfahren.',
       },
       {
         title: 'Mattala (HRI) und Abflugtransfers',
-        body: 'Mattala Rajapaksa International (HRI) bei Hambantota ist ein zweites Gateway, sinnvoll wenn eine Sud- oder Yala Route dort endet. Die meisten Gaste kommen weiter uber CMB. Abflugtransfers planen wir mit Puffer fur check in, Expressway und Terminalweg.\n\nVom Suden oder Hochland holen wir meist 4 to 5 Stunden vor einem internationalen Flug ab, von Westkustenhotels etwa 3 Stunden vorher.',
+        body: 'Mattala Rajapaksa International (HRI) bei Hambantota ist ein zweites Gateway, sinnvoll wenn eine Süd- oder Yala Route dort endet. Die meisten Gäste kommen weiter über CMB. Abflugtransfers planen wir mit Puffer für check in, Expressway und Terminalweg.\n\nVom Süden oder Hochland holen wir meist 4 bis 5 Stunden vor einem internationalen Flug ab, von Westküstenhotels etwa 3 Stunden vorher.',
       },
       {
         title: 'Mit Sundown Tours buchen',
-        body: 'Senden Sie Flugnummer, Ankunftszeit, Hoteladresse und Personenzahl. Sie erhalten ein klares Transferangebot und den Fahrerkontakt vor der Reise. Preise gelten vorab fur Route und Fahrzeug; Wartezeitregeln nach langen Verspatungen stehen in der Bestatigung.\n\nTransfers gibt es einzeln oder als Start einer kompletten privaten Inselroute mit demselben Fahrer Guide.',
+        body: 'Senden Sie Flugnummer, Ankunftszeit, Hoteladresse und Personenzahl. Sie erhalten ein klares Transferangebot und den Fahrerkontakt vor der Reise. Preise gelten vorab für Route und Fahrzeug; Wartezeitregeln nach langen Verspätungen stehen in der Bestätigung.\n\nTransfers gibt es einzeln oder als Start einer kompletten privaten Inselroute mit demselben Fahrer Guide.',
       },
     ],
     faq: [
       {
         q: 'Wie lange dauert der Transfer vom CMB nach Negombo?',
-        a: 'Typisch 20 to 40 minuten je nach Verkehr und Hotel. Das ist die kurzeste Option fur die erste Nacht nach spater Europaankunft.',
+        a: 'Typisch 20 bis 40 minuten je nach Verkehr und Hotel. Das ist die kürzeste Option für die erste Nacht nach später Europaankunft.',
       },
       {
         q: 'Wie lange nach Waskaduwa, Kalutara oder Galle?',
-        a: 'Waskaduwa/Kalutara etwa 1,5 to 2 Stunden. Galle Fort meist 2,5 to 3,5 Stunden uber die Southern Expressway. Colombo Stadt  45 to 90 minuten.',
+        a: 'Waskaduwa/Kalutara etwa 1,5 bis 2 Stunden. Galle Fort meist 2,5 bis 3,5 Stunden über die Southern Expressway. Colombo Stadt  45 bis 90 minuten.',
       },
       {
-        q: 'Konnen Sie uns direkt nach Sigiriya bringen?',
-        a: 'Ja, wenn Sie das mochtendie Fahrt dauert 4 to 5 Stunden. Viele Gaste ruhen sich zuerst an der Westkuste aus und starten das Cultural Triangle am nachsten Morgen.',
+        q: 'Können Sie uns direkt nach Sigiriya bringen?',
+        a: 'Ja, wenn Sie das möchtendie Fahrt dauert 4 bis 5 Stunden. Viele Gäste ruhen sich zuerst an der Westküste aus und starten das Cultural Triangle am nächsten Morgen.',
       },
       {
         q: 'Ist der Transferpreis fest?',
-        a: 'Javorab fur Route und Fahrzeug angeboten, mit klaren Wartezeitregeln nach Verspatungen in der Bestatigung.',
+        a: 'Javorab für Route und Fahrzeug angeboten, mit klaren Wartezeitregeln nach Verspätungen in der Bestätigung.',
       },
       {
         q: 'Gibt es auch Abflugtransfers?',
-        a: 'Ja. Abholung vom letzten Hotel mit Puffer fur CMB Check in, Expressway Verkehr und Weg zum Terminal.',
+        a: 'Ja. Abholung vom letzten Hotel mit Puffer für CMB Check in, Expressway Verkehr und Weg zum Terminal.',
       },
     ],
     ctaTitle: 'Privaten CMB Transfer buchen',
-    ctaBody: 'Senden Sie Flugnummer, Hotel und Personenzahlwir bestatigen den Pickup mit klarem Preis und Fahrerkontakt vor dem Flug.',
+    ctaBody: 'Senden Sie Flugnummer, Hotel und Personenzahlwir bestätigen den Pickup mit klarem Preis und Fahrerkontakt vor dem Flug.',
     ctaLabel: 'Kontakt',
     relatedTours: [
-      { pageId: 'tour7', label: '7 tagige Sri Lanka Tour' },
-      { pageId: 'tour5', label: '5 tagige Sri Lanka Tour' },
+      { pageId: 'tour7', label: '7 tägige Sri Lanka Tour' },
+      { pageId: 'tour5', label: '5 tägige Sri Lanka Tour' },
     ],
     relatedDestinations: [
       { pageId: 'destGalle', label: 'Galle' },
@@ -159,64 +159,64 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
     ],
   },
   fr: {
-    h1: 'Transferts aeroport Sri Lanka : prise en charge privee depuis Colombo (CMB)',
+    h1: 'Transferts aéroport Sri Lanka : prise en charge privée depuis Colombo (CMB)',
     lead:
-      'L’aeroport international Bandaranaike (CMB) est la porte d’arrivee principale des vols europeens. Un transfert prive reserve vers Negombo, Colombo, Waskaduwa ou votre premier hotel evite taxis au compteur, rabatteurs et negociations de nuitsurtout apres un vol de nuit avec bagages ou enfants.',
-    heroAlt: 'Vehicule de transfert prive a l’aeroport international Bandaranaike de Colombo',
+      'L’aéroport international Bandaranaike (CMB) est la porte d’arrivée principale des vols européens. Un transfert privé réserve vers Negombo, Colombo, Waskaduwa ou votre premier hôtel évite taxis au compteur, rabatteurs et négociations de nuitsurtout après un vol de nuit avec bagages ou enfants.',
+    heroAlt: 'Véhicule de transfert privé à l’aéroport international Bandaranaike de Colombo',
     sections: [
       {
-        title: 'Pourquoi reserver un transfert aeroport prive',
-        body: 'Les taxis au compteur et les offres informelles a CMB varient beaucoup sur la clarte des prix. Un chauffeur reserve vous attend avec un panneau nominatif (ou un partage WhatsApp), aide avec les bagages et vous conduit directement a l’hotel au tarif convenu, sans detour shopping.\n\nC’est le debut standard de nos circuits prives de plusieurs jours, et le transfert se reserve aussi seul. Vous recevez le contact du chauffeur et le type de vehicule avant le vol.',
+        title: 'Pourquoi réserver un transfert aéroport privé',
+        body: 'Les taxis au compteur et les offres informelles a CMB varient beaucoup sur la clarté des prix. Un chauffeur réserve vous attend avec un panneau nominatif (ou un partage WhatsApp), aide avec les bagages et vous conduit directement à l’hôtel au tarif convenu, sans détour shopping.\n\nC’est le début standard de nos circuits privés de plusieurs jours, et le transfert se réserve aussi seul. Vous recevez le contact du chauffeur et le type de véhicule avant le vol.',
       },
       {
         title: 'Temps de route depuis CMB (typiques, selon le trafic)',
-        body: 'Hotels de plage a Negombo : 20 to 40 minutes. Hotels du centre de Colombo :  45 to 90 minutes selon l’heure. Waskaduwa / Kalutara (cote ouest, dont Sundown Beach Restaurant) : environ 1 h 30 to 2 h. Kandy : 3 to 4 h. Dambulla / Sigiriya : 4 to 5 h. Fort de Galle : 2 h 30 to 3 h 30 via la Southern Expressway.\n\nElla, Yala ou la cote est le jour meme d’un long courrier est rarement une bonne idee. Les arrivees de nuit dorment en general a Negombo ou sur la cote ouest et partent vers l’interieur le lendemain matin.',
+        body: 'Hôtels de plage à Negombo : 20 à 40 minutes. Hôtels du centre de Colombo :  45 à 90 minutes selon l’heure. Waskaduwa / Kalutara (côte ouest, dont Sundown Beach Restaurant) : environ 1 h 30 à 2 h. Kandy : 3 à 4 h. Dambulla / Sigiriya : 4 à 5 h. Fort de Galle : 2 h 30 à 3 h 30 via la Southern Expressway.\n\nElla, Yala ou la côte est le jour même d’un long courrier est rarement une bonne idée. Les arrivées de nuit dorment en général à Negombo ou sur la côte ouest et partent vers l’intérieur le lendemain matin.',
       },
       {
-        title: 'Arrivees de nuit et premier hotel',
-        body: 'Beaucoup de vols europeens atterrissent entre 22 h et 6 h. Immigration, bagages et marche jusqu’au point de rendez vous peuvent ajouter  45 to 90 minutes apres l’atterrissage. Un saut de 40 minutes vers Negombo ou 90 minutes vers la cote ouest est plus doux qu’un trajet de quatre heures vers le triangle culturel dans le noir.\n\nDites nous si vous preferez une premiere nuit calme au bord de mer. Le circuit peut demarrer le lendemain matin depuis Waskaduwa ou Negombo.',
+        title: 'Arrivées de nuit et premier hôtel',
+        body: 'Beaucoup de vols européens atterrissent entre 22 h et 6 h. Immigration, bagages et marche jusqu’au point de rendez vous peuvent ajouter  45 à 90 minutes après l’atterrissage. Un saut de 40 minutes vers Negombo ou 90 minutes vers la côte ouest est plus doux qu’un trajet de quatre heures vers le triangle culturel dans le noir.\n\nDites nous si vous préférez une première nuit calme au bord de mer. Le circuit peut démarrer le lendemain matin depuis Waskaduwa ou Negombo.',
       },
       {
         title: 'Retards, point de rendez vous et WhatsApp',
-        body: 'Indiquez votre numero de vol pour que nous suivions les retards. Les consignes de rendez vous a CMB suivent les regles actuelles de l’aeroportle message de confirmation explique exactement ou trouver le chauffeur.\n\nGardez WhatsApp disponible a l’arrivee (Wi Fi ou roaming). Si vous ne trouvez pas le chauffeur, ecrivez nous avant d’accepter un taxi non officiel.',
+        body: 'Indiquez votre numéro de vol pour que nous suivions les retards. Les consignes de rendez vous a CMB suivent les règles actuelles de l’aeroportle message de confirmation explique exactement ou trouver le chauffeur.\n\nGardez WhatsApp disponible à l’arrivée (Wi Fi ou roaming). Si vous ne trouvez pas le chauffeur, écrivez nous avant d’accepter un taxi non officiel.',
       },
       {
-        title: 'Vehicules, bagages et sieges enfant',
-        body: 'Nous adaptons voiture ou van au nombre de passagers et de bagages. Les sacs souples voyagent mieux que les grandes valises rigides dans une petite voitureindiquez le nombre de bagages a la reservation. Une famille de quatre avec deux grandes valises dures a generalement besoin d’un van.\n\nSieges enfant et rehausseurs sur demande, selon disponibilite. Le meme vehicule peut continuer comme voiture de circuit apres le transfert.',
+        title: 'Véhicules, bagages et sièges enfant',
+        body: 'Nous adaptons voiture ou van au nombre de passagers et de bagages. Les sacs souples voyagent mieux que les grandes valises rigides dans une petite voitureindiquez le nombre de bagages à la réservation. Une famille de quatre avec deux grandes valises dures a généralement besoin d’un van.\n\nSieges enfant et rehausseurs sur demande, selon disponibilité. Le même véhicule peut continuer comme voiture de circuit après le transfert.',
       },
       {
-        title: 'Mattala (HRI) et transferts depart',
-        body: 'L’aeroport Mattala Rajapaksa (HRI) pres de Hambantota est une porte secondaire, utile si un itineraire sud ou Yala s’y termine. La plupart des voyageurs arrivent toujours a CMB. Nous faisons aussi les transferts depart : prise en charge a l’hotel avec marge pour l’enregistrement CMB, l’autoroute et la marche jusqu’au terminal.\n\nDepuis le sud ou les collines, nous prenons generalement 4 to 5 heures avant un vol international ; depuis la cote ouest, environ 3 heures avant.',
+        title: 'Mattala (HRI) et transferts départ',
+        body: 'L’aéroport Mattala Rajapaksa (HRI) près de Hambantota est une porte secondaire, utile si un itinéraire sud ou Yala s’y termine. La plupart des voyageurs arrivent toujours a CMB. Nous faisons aussi les transferts départ : prise en charge à l’hôtel avec marge pour l’enregistrement CMB, l’autoroute et la marche jusqu’au terminal.\n\nDepuis le sud où les collines, nous prenons généralement 4 à 5 heures avant un vol international ; depuis la côte ouest, environ 3 heures avant.',
       },
       {
-        title: 'Reserver avec Sundown Tours',
-        body: 'Envoyez numero de vol, heure d’arrivee, adresse d’hotel et nombre de passagers. Vous recevez un devis clair et le contact du chauffeur avant le voyage. Les tarifs sont convenus a l’avance pour le trajet et le vehicule ; les regles d’attente apres un long retard figurent dans la confirmation.\n\nLes transferts se prennent seuls ou ouvrent un circuit prive complet avec le meme chauffeur guide.',
+        title: 'Réserver avec Sundown Tours',
+        body: 'Envoyez numéro de vol, heure d’arrivée, adresse d’hôtel et nombre de passagers. Vous recevez un devis clair et le contact du chauffeur avant le voyage. Les tarifs sont convenus à l’avance pour le trajet et le véhicule ; les règles d’attente après un long retard figurent dans la confirmation.\n\nLes transferts se prennent seuls ou ouvrent un circuit privé complet avec le même chauffeur guide.',
       },
     ],
     faq: [
       {
         q: 'Combien de temps pour Negombo depuis CMB ?',
-        a: 'En general 20 to 40 minutes selon le trafic et l’hotel. C’est l’option la plus courte pour la premiere nuit apres une arrivee europeenne tardive.',
+        a: 'En général 20 à 40 minutes selon le trafic et l’hôtel. C’est l’option la plus courte pour la première nuit après une arrivée européenne tardive.',
       },
       {
         q: 'Combien de temps pour Waskaduwa, Kalutara ou Galle ?',
-        a: 'Waskaduwa/Kalutara : environ 1 h 30 to 2 h. Fort de Galle : souvent 2 h 30 to 3 h 30 via la Southern Expressway. Colombo ville :  45 to 90 minutes.',
+        a: 'Waskaduwa/Kalutara : environ 1 h 30 à 2 h. Fort de Galle : souvent 2 h 30 à 3 h 30 via la Southern Expressway. Colombo ville :  45 à 90 minutes.',
       },
       {
-        q: 'Pouvez vous nous emmener directement a Sigiriya ?',
-        a: 'Oui si vous le souhaitezle trajet dure 4 to 5 heures. Beaucoup de voyageurs se reposent d’abord sur la cote ouest apres un long courrier.',
+        q: 'Pouvez vous nous emmener directement à Sigiriya ?',
+        a: 'Oui si vous le souhaitezle trajet dure 4 à 5 heures. Beaucoup de voyageurs se reposent d’abord sur la côte ouest après un long courrier.',
       },
       {
         q: 'Le prix du transfert est il fixe ?',
-        a: 'Ouidevis a l’avance pour le trajet et le vehicule, avec les regles d’attente apres retard indiquees dans la confirmation.',
+        a: 'Ouidevis à l’avance pour le trajet et le véhicule, avec les règles d’attente après retard indiquées dans la confirmation.',
       },
       {
-        q: 'Faites vous aussi les transferts depart ?',
-        a: 'Oui. Prise en charge a l’hotel avec marge pour l’enregistrement CMB, le trafic autoroutier et le chemin jusqu’au terminal.',
+        q: 'Faites vous aussi les transferts départ ?',
+        a: 'Oui. Prise en charge à l’hôtel avec marge pour l’enregistrement CMB, le trafic autoroutier et le chemin jusqu’au terminal.',
       },
     ],
-    ctaTitle: 'Reserver un transfert prive CMB',
-    ctaBody: 'Envoyez numero de vol, hotel et nombre de passagersnous confirmons la prise en charge avec prix clair et contact chauffeur avant le vol.',
+    ctaTitle: 'Réserver un transfert privé CMB',
+    ctaBody: 'Envoyez numéro de vol, hôtel et nombre de passagersnous confirmons la prise en charge avec prix clair et contact chauffeur avant le vol.',
     ctaLabel: 'Nous contacter',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit 7 jours au Sri Lanka' },
@@ -227,9 +227,9 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
-      { pageId: 'guidePrivateDriver', label: 'Guide chauffeur prive' },
+      { pageId: 'guidePrivateDriver', label: 'Guide chauffeur privé' },
       { pageId: 'guideVisa', label: 'Guide visa et ETA' },
-      { pageId: 'guideBestTime', label: 'Meilleure periode' },
+      { pageId: 'guideBestTime', label: 'Meilleure période' },
     ],
   },
   it: {
@@ -239,16 +239,16 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
     heroAlt: 'Veicolo di transfer privato all’aeroporto internazionale Bandaranaike di Colombo',
     sections: [
       {
-        title: 'Perche prenotare un transfer aeroportuale privato',
-        body: 'Tassametri e offerte informali a CMB variano molto sulla chiarezza dei prezzi. Un autista prenotato vi aspetta con cartello nominativo (o posizione WhatsApp), aiuta con i bagagli e vi porta direttamente in hotel al tariffario concordato, senza deviazioni shopping.\n\nE l’inizio standard dei nostri tour privati di piu giorni ed e disponibile anche da solo. Ricevete contatto autista e tipo di veicolo prima del volo.',
+        title: 'Perché prenotare un transfer aeroportuale privato',
+        body: 'Tassametri e offerte informali a CMB variano molto sulla chiarezza dei prezzi. Un autista prenotato vi aspetta con cartello nominativo (o posizione WhatsApp), aiuta con i bagagli e vi porta direttamente in hotel al tariffario concordato, senza deviazioni shopping.\n\nE l’inizio standard dei nostri tour privati di più giorni ed è disponibile anche da solo. Ricevete contatto autista e tipo di veicolo prima del volo.',
       },
       {
         title: 'Tempi di percorrenza da CMB (tipici, traffico permettendo)',
-        body: 'Hotel sulla spiaggia a Negombo: 20 to 40 minuti. Hotel in citta a Colombo:  45 to 90 minuti secondo l’ora. Waskaduwa / Kalutara (costa ovest, incluso Sundown Beach Restaurant): circa 1,5 to 2 ore. Kandy: 3 to 4 ore. Dambulla / Sigiriya: 4 to 5 ore. Galle Fort: 2,5 to 3,5 ore via Southern Expressway.\n\nElla, Yala o la costa est lo stesso giorno di un long haul raramente e una buona idea. Gli arrivi notturni di solito dormono a Negombo o sulla costa ovest e partono verso l’interno la mattina dopo.',
+        body: 'Hotel sulla spiaggia a Negombo: 20 a 40 minuti. Hotel in città a Colombo:  45 a 90 minuti secondo l’ora. Waskaduwa / Kalutara (costa ovest, incluso Sundown Beach Restaurant): circa 1,5 a 2 ore. Kandy: 3 a 4 ore. Dambulla / Sigiriya: 4 a 5 ore. Galle Fort: 2,5 a 3,5 ore via Southern Expressway.\n\nElla, Yala o la costa est lo stesso giorno di un long haul raramente e una buona idea. Gli arrivi notturni di solito dormono a Negombo o sulla costa ovest e partono verso l’interno la mattina dopo.',
       },
       {
         title: 'Arrivi notturni e primo hotel',
-        body: 'Molti voli europei atterrano tra le 22:00 e le 06:00. Immigrazione, bagagli e camminata fino al punto di incontro possono aggiungere  45 to 90 minuti. Un salto di 40 minuti a Negombo o 90 minuti sulla costa ovest e piu gentile di quattro ore verso il Triangolo Culturale al buio.\n\nDiteci se preferite una prima notte tranquilla sul mare. Il tour puo partire la mattina dopo da Waskaduwa o Negombo.',
+        body: 'Molti voli europei atterrano tra le 22:00 e le 06:00. Immigrazione, bagagli e camminata fino al punto di incontro possono aggiungere  45 a 90 minuti. Un salto di 40 minuti a Negombo o 90 minuti sulla costa ovest e più gentile di quattro ore verso il Triangolo Culturale al buio.\n\nDiteci se preferite una prima notte tranquilla sul mare. Il tour può partire la mattina dopo da Waskaduwa o Negombo.',
       },
       {
         title: 'Ritardi, punto d’incontro e WhatsApp',
@@ -256,11 +256,11 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
       },
       {
         title: 'Veicoli, bagagli e seggiolini',
-        body: 'Adattiamo auto o van a passeggeri e bagagli. Le borse morbide viaggiano meglio delle valigie rigide oversizedindicate il numero di bagagli in prenotazione. Una famiglia di quattro con due valigie dure grandi di solito ha bisogno di un van.\n\nSeggiolini e rialzi su richiesta, soggetti a disponibilita. Lo stesso veicolo puo continuare come auto del tour dopo il transfer.',
+        body: 'Adattiamo auto o van a passeggeri e bagagli. Le borse morbide viaggiano meglio delle valigie rigide oversizedindicate il numero di bagagli in prenotazione. Una famiglia di quattro con due valigie dure grandi di solito ha bisogno di un van.\n\nSeggiolini e rialzi su richiesta, soggetti a disponibilità. Lo stesso veicolo può continuare come auto del tour dopo il transfer.',
       },
       {
         title: 'Mattala (HRI) e transfer in partenza',
-        body: 'Mattala Rajapaksa International (HRI) vicino a Hambantota e un secondo scalo, utile se un itinerario sud o Yala finisce li. La maggior parte degli ospiti arriva ancora a CMB. Facciamo anche i transfer in partenza: ritiro dall’ultimo hotel con margine per check in CMB, expressway e cammino al terminal.\n\nDal sud o dalle colline raccogliamo di solito 4 to 5 ore prima di un volo internazionale; dalla costa ovest circa 3 ore prima.',
+        body: 'Mattala Rajapaksa International (HRI) vicino a Hambantota e un secondo scalo, utile se un itinerario sud o Yala finisce li. La maggior parte degli ospiti arriva ancora a CMB. Facciamo anche i transfer in partenza: ritiro dall’ultimo hotel con margine per check in CMB, expressway e cammino al terminal.\n\nDal sud o dalle colline raccogliamo di solito 4 a 5 ore prima di un volo internazionale; dalla costa ovest circa 3 ore prima.',
       },
       {
         title: 'Prenotare con Sundown Tours',
@@ -270,15 +270,15 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
     faq: [
       {
         q: 'Quanto dura il transfer da CMB a Negombo?',
-        a: 'Di solito 20 to 40 minuti a seconda del traffico e dell’hotel. E l’opzione piu breve per la prima notte dopo un arrivo europeo tardivo.',
+        a: 'Di solito 20 a 40 minuti a seconda del traffico e dell’hotel. E l’opzione più breve per la prima notte dopo un arrivo europeo tardivo.',
       },
       {
         q: 'Quanto per Waskaduwa, Kalutara o Galle?',
-        a: 'Waskaduwa/Kalutara circa 1,5 to 2 ore. Galle Fort di solito 2,5 to 3,5 ore via Southern Expressway. Colombo citta  45 to 90 minuti.',
+        a: 'Waskaduwa/Kalutara circa 1,5 a 2 ore. Galle Fort di solito 2,5 a 3,5 ore via Southern Expressway. Colombo città  45 a 90 minuti.',
       },
       {
         q: 'Potete portarci dritti a Sigiriya?',
-        a: 'Si se preferiteil viaggio dura 4 to 5 ore. Molti ospiti si riposano prima sulla costa ovest dopo un long haul.',
+        a: 'Si se preferiteil viaggio dura 4 a 5 ore. Molti ospiti si riposano prima sulla costa ovest dopo un long haul.',
       },
       {
         q: 'Il prezzo del transfer e fisso?',
@@ -309,136 +309,136 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
   es: {
     h1: 'Traslados aeropuerto Sri Lanka: recogida privada desde Colombo (CMB)',
     lead:
-      'El aeropuerto internacional Bandaranaike (CMB) es la puerta de llegada principal de los vuelos europeos. Un traslado privado reservado a Negombo, Colombo, Waskaduwa o su primer hotel evita taximetros, intermediarios y negociaciones nocturnassobre todo tras un vuelo nocturno con maletas o ninos.',
-    heroAlt: 'Vehiculo de traslado privado en el aeropuerto internacional Bandaranaike de Colombo',
+      'El aeropuerto internacional Bandaranaike (CMB) es la puerta de llegada principal de los vuelos europeos. Un traslado privado reservado a Negombo, Colombo, Waskaduwa o su primer hotel evita taximetros, intermediarios y negociaciones nocturnassobre todo tras un vuelo nocturno con maletas o niños.',
+    heroAlt: 'Vehículo de traslado privado en el aeropuerto internacional Bandaranaike de Colombo',
     sections: [
       {
         title: 'Por que reservar un traslado privado de aeropuerto',
-        body: 'Los taxis con taximetro y las ofertas informales en CMB varian mucho en claridad de precio. Un chofer reservado le espera con cartel con su nombre (o ubicacion de WhatsApp), ayuda con el equipaje y le lleva directo al hotel a tarifa acordada, sin desvios de compras.\n\nEs el inicio habitual de nuestros circuitos privados de varios dias y tambien se reserva suelto. Recibe el contacto del chofer y el tipo de vehiculo antes de volar.',
+        body: 'Los taxis con taxímetro y las ofertas informales en CMB varían mucho en claridad de precio. Un chofer reservado le espera con cartel con su nombre (o ubicación de WhatsApp), ayuda con el equipaje y le lleva directo al hotel a tarifa acordada, sin desvíos de compras.\n\nEs el inicio habitual de nuestros circuitos privados de varios días y también se reserva suelto. Recibe el contacto del chofer y el tipo de vehículo antes de volar.',
       },
       {
-        title: 'Tiempos de viaje desde CMB (tipicos, segun trafico)',
-        body: 'Hoteles de playa en Negombo: 20 to 40 minutos. Hoteles en Colombo ciudad:  45 to 90 minutos segun la hora. Waskaduwa / Kalutara (costa oeste, incluido Sundown Beach Restaurant): unas 1,5 to 2 horas. Kandy: 3 to 4 horas. Dambulla / Sigiriya: 4 to 5 horas. Fuerte de Galle: 2,5 to 3,5 horas por la Southern Expressway.\n\nElla, Yala o la costa este el mismo dia de un vuelo largo rara vez es buena idea. Las llegadas nocturnas suelen dormir en Negombo o en la costa oeste y arrancar hacia el interior a la manana siguiente.',
+        title: 'Tiempos de viaje desde CMB (típicos, según tráfico)',
+        body: 'Hoteles de playa en Negombo: 20 a 40 minutos. Hoteles en Colombo ciudad:  45 a 90 minutos según la hora. Waskaduwa / Kalutara (costa oeste, incluido Sundown Beach Restaurant): unas 1,5 a 2 horas. Kandy: 3 a 4 horas. Dambulla / Sigiriya: 4 a 5 horas. Fuerte de Galle: 2,5 a 3,5 horas por la Southern Expressway.\n\nElla, Yala o la costa este el mismo día de un vuelo largo rara vez es buena idea. Las llegadas nocturnas suelen dormir en Negombo o en la costa oeste y arrancar hacia el interior a la mañana siguiente.',
       },
       {
         title: 'Llegadas nocturnas y primer hotel',
-        body: 'Muchos vuelos europeos aterrizan entre las 22:00 y las 06:00. Inmigracion, equipaje y el paseo hasta el punto de encuentro pueden sumar  45 to 90 minutos. Un salto de 40 minutos a Negombo o 90 minutos a la costa oeste es mas amable que cuatro horas al Triangulo Cultural de noche.\n\nDiganos si prefiere una primera noche tranquila junto al mar. El circuito puede empezar a la manana siguiente desde Waskaduwa o Negombo.',
+        body: 'Muchos vuelos europeos aterrizan entre las 22:00 y las 06:00. Inmigración, equipaje y el paseo hasta el punto de encuentro pueden sumar  45 a 90 minutos. Un salto de 40 minutos a Negombo o 90 minutos a la costa oeste es más amable que cuatro horas al Triángulo Cultural de noche.\n\nDiganos si prefiere una primera noche tranquila junto al mar. El circuito puede empezar a la mañana siguiente desde Waskaduwa o Negombo.',
       },
       {
         title: 'Retrasos, punto de encuentro y WhatsApp',
-        body: 'Comparta el numero de vuelo para seguir retrasos. El encuentro en CMB sigue las normas actuales del aeropuerto: el mensaje de confirmacion explica exactamente donde hallar al chofer.\n\nTenga WhatsApp listo a la llegada. Si no encuentra al chofer, escribanos antes de aceptar un taxi no oficial.',
+        body: 'Comparta el número de vuelo para seguir retrasos. El encuentro en CMB sigue las normas actuales del aeropuerto: el mensaje de confirmación explica exactamente donde hallar al chofer.\n\nTenga WhatsApp listo a la llegada. Si no encuentra al chofer, escribanos antes de aceptar un taxi no oficial.',
       },
       {
-        title: 'Vehiculos, equipaje y sillas infantiles',
-        body: 'Ajustamos coche o furgoneta a pasajeros y maletas. Las bolsas blandas viajan mejor que maletas rigidas enormes en un coche pequeno: indique el numero de bultos al reservar. Una familia de cuatro con dos maletas duras grandes suele necesitar furgoneta.\n\nSillas infantiles y alzadores bajo peticion, segun disponibilidad. El mismo vehiculo puede seguir como coche del tour tras el traslado.',
+        title: 'Vehículos, equipaje y sillas infantiles',
+        body: 'Ajustamos coche o furgoneta a pasajeros y maletas. Las bolsas blandas viajan mejor que maletas rígidas enormes en un coche pequeño: indique el número de bultos al reservar. Una familia de cuatro con dos maletas duras grandes suele necesitar furgoneta.\n\nSillas infantiles y alzadores bajo petición, según disponibilidad. El mismo vehículo puede seguir como coche del tour tras el traslado.',
       },
       {
         title: 'Mattala (HRI) y traslados de salida',
-        body: 'Mattala Rajapaksa International (HRI) cerca de Hambantota es una segunda puerta, util si un itinerario sur o Yala termina alli. La mayoria sigue llegando a CMB. Tambien hacemos traslados de salida: recogida en el ultimo hotel con margen para facturacion CMB, autopista y camino al terminal.\n\nDesde el sur o las colinas solemos recoger 4 to 5 horas antes de un vuelo internacional; desde la costa oeste, unas 3 horas antes.',
+        body: 'Mattala Rajapaksa International (HRI) cerca de Hambantota es una segunda puerta, útil si un itinerario sur o Yala termina allí. La mayoría sigue llegando a CMB. También hacemos traslados de salida: recogida en el último hotel con margen para facturación CMB, autopista y camino al terminal.\n\nDesde el sur o las colinas solemos recoger 4 a 5 horas antes de un vuelo internacional; desde la costa oeste, unas 3 horas antes.',
       },
       {
         title: 'Reservar con Sundown Tours',
-        body: 'Envie numero de vuelo, hora de llegada, direccion del hotel y numero de pasajeros. Recibe un presupuesto claro y el contacto del chofer antes del viaje. Tarifas acordadas de antemano para ruta y vehiculo; las reglas de espera tras un retraso largo constan en la confirmacion.\n\nLos traslados pueden ir solos o abrir un itinerario privado completo con el mismo chofer guia.',
+        body: 'Envie número de vuelo, hora de llegada, dirección del hotel y número de pasajeros. Recibe un presupuesto claro y el contacto del chofer antes del viaje. Tarifas acordadas de antemano para ruta y vehículo; las reglas de espera tras un retraso largo constan en la confirmación.\n\nLos traslados pueden ir solos o abrir un itinerario privado completo con el mismo chofer guía.',
       },
     ],
     faq: [
       {
         q: 'Cuanto tarda el traslado de CMB a Negombo?',
-        a: 'Suele ser 20 to 40 minutos segun trafico y hotel. Es la opcion mas corta para la primera noche tras una llegada europea tardia.',
+        a: 'Suele ser 20 a 40 minutos según tráfico y hotel. Es la opción más corta para la primera noche tras una llegada europea tardía.',
       },
       {
         q: 'Cuanto a Waskaduwa, Kalutara o Galle?',
-        a: 'Waskaduwa/Kalutara unas 1,5 to 2 horas. Fuerte de Galle normalmente 2,5 to 3,5 horas por la Southern Expressway. Colombo ciudad  45 to 90 minutos.',
+        a: 'Waskaduwa/Kalutara unas 1,5 a 2 horas. Fuerte de Galle normalmente 2,5 a 3,5 horas por la Southern Expressway. Colombo ciudad  45 a 90 minutos.',
       },
       {
         q: 'Podeis llevarnos directo a Sigiriya?',
-        a: 'Si si lo prefiereel trayecto dura 4 to 5 horas. Muchos huespedes descansan primero en la costa oeste tras un vuelo largo.',
+        a: 'Si si lo prefiereel trayecto dura 4 a 5 horas. Muchos huéspedes descansan primero en la costa oeste tras un vuelo largo.',
       },
       {
         q: 'El precio del traslado es fijo?',
-        a: 'Sipresupuestado de antemano para ruta y vehiculo, con reglas de espera tras retrasos claras en la confirmacion.',
+        a: 'Sipresupuestado de antemano para ruta y vehículo, con reglas de espera tras retrasos claras en la confirmación.',
       },
       {
-        q: 'Tambien haceis traslados de salida?',
-        a: 'Si. Recogida en el ultimo hotel con margen para facturacion CMB, trafico en autopista y camino al terminal.',
+        q: 'También haceis traslados de salida?',
+        a: 'Si. Recogida en el último hotel con margen para facturación CMB, tráfico en autopista y camino al terminal.',
       },
     ],
     ctaTitle: 'Reservar un traslado privado CMB',
-    ctaBody: 'Envie numero de vuelo, hotel y pasajeros: confirmamos la recogida con precio claro y contacto del chofer antes de volar.',
+    ctaBody: 'Envie número de vuelo, hotel y pasajeros: confirmamos la recogida con precio claro y contacto del chofer antes de volar.',
     ctaLabel: 'Contactar',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuito 7 dias por Sri Lanka' },
-      { pageId: 'tour5', label: 'Circuito 5 dias por Sri Lanka' },
+      { pageId: 'tour7', label: 'Circuito 7 días por Sri Lanka' },
+      { pageId: 'tour5', label: 'Circuito 5 días por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destGalle', label: 'Galle' },
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
-      { pageId: 'guidePrivateDriver', label: 'Guia de chofer privado' },
-      { pageId: 'guideVisa', label: 'Guia de visado y ETA' },
-      { pageId: 'guideBestTime', label: 'Mejor epoca' },
+      { pageId: 'guidePrivateDriver', label: 'Guía de chofer privado' },
+      { pageId: 'guideVisa', label: 'Guía de visado y ETA' },
+      { pageId: 'guideBestTime', label: 'Mejor época' },
     ],
   },
   pl: {
-    h1: 'Transfer z lotniska Sri Lanka: prywatny odbior z Colombo (CMB)',
+    h1: 'Transfer z lotniska Sri Lanka: prywatny odbiór z Colombo (CMB)',
     lead:
-      'Miedzynarodowy port Bandaranaike (CMB) to glowna brama przylotow z Europy. Zarezerwowany prywatny transfer do Negombo, Colombo, Waskaduwa lub pierwszego hotelu unika taksowek na licznik, naciagaczy i nocnych negocjacjizwlaszcza po nocnym locie z bagazem lub dziecmi.',
+      'Międzynarodowy port Bandaranaike (CMB) to główną brama przylotow z Europy. Zarezerwowany prywatny transfer do Negombo, Colombo, Waskaduwa lub pierwszego hotelu unika taksówek na licznik, naciągaczy i nocnych negocjacjizwlaszcza po nocnym locie z bagażem lub dziećmi.',
     heroAlt: 'Prywatny pojazd transferowy na lotnisku Bandaranaike w Colombo',
     sections: [
       {
-        title: 'Dlaczego warto zarezerwowac prywatny transfer',
-        body: 'Taksowki na licznik i nieoficjalne oferty na CMB bardzo roznia sie jasnoscia ceny. Zarezerwowany kierowca czeka z tabliczka (lub lokalizacja WhatsApp), pomaga z bagazem i jedzie prosto do hotelu w uzgodnionej stawce, bez objazdow po sklepach.\n\nTo standardowy poczatek naszych wielodniowych prywatnych tourow; transfer mozna tez kupic osobno. Kontakt do kierowcy i typ pojazdu dostajecie przed wylotem.',
+        title: 'Dlaczego warto zarezerwować prywatny transfer',
+        body: 'Taksówki na licznik i nieoficjalne oferty na CMB bardzo różnią się jasnością ceny. Zarezerwowany kierowca czeka z tabliczka (lub lokalizacja WhatsApp), pomaga z bagażem i jedzie prosto do hotelu w uzgodnionej stawce, bez objazdow po sklepach.\n\nTo standardowy początek naszych wielodniowych prywatnych tourow; transfer można też kupić osobno. Kontakt do kierowcy i typ pojazdu dostajecie przed wylotem.',
       },
       {
-        title: 'Czasy przejazdu z CMB (typowo, zaleznie od ruchu)',
-        body: 'Hotele plazowe w Negombo: 20 to 40 minut. Hotele w Colombo:  45 to 90 minut w zaleznosci od godziny. Waskaduwa / Kalutara (zachodnie wybrzeze, w tym Sundown Beach Restaurant): ok. 1,5 to 2 godz. Kandy: 3 to 4 godz. Dambulla / Sigiriya: 4 to 5 godz. Fort Galle: 2,5 to 3,5 godz. Southern Expressway.\n\nElla, Yala lub wschodnie wybrzeze tego samego dnia co dlugi lot rzadko ma sens. Nocne przyloty zwykle spia w Negombo lub na zachodnim wybrzezu i ruszaja w glab ladu rano.',
+        title: 'Czasy przejazdu z CMB (typowo, zależnie od ruchu)',
+        body: 'Hotele plażowe w Negombo: 20 do 40 minut. Hotele w Colombo:  45 do 90 minut w zależności od godziny. Waskaduwa / Kalutara (zachodnie wybrzeże, w tym Sundown Beach Restaurant): ok. 1,5 do 2 godz. Kandy: 3 do 4 godz. Dambulla / Sigiriya: 4 do 5 godz. Fort Galle: 2,5 do 3,5 godz. Southern Expressway.\n\nElla, Yala lub wschodnie wybrzeże tego samego dnia co długi lot rzadko ma sens. Nocne przyloty zwykle śpią w Negombo lub na zachodnim wybrzeżu i ruszają w głąb lądu rano.',
       },
       {
         title: 'Nocne przyloty i pierwszy hotel',
-        body: 'Wiele lotow z Europy laduje miedzy 22:00 a 6:00. Imigracja, bagaz i dojscie do punktu spotkania moga dodac  45 to 90 minut. Skok 40 minut do Negombo lub 90 minut na zachodnie wybrzeze jest lagodniejszy niz cztery godziny do Trojkata Kulturowego w nocy.\n\nNapiszcie, jesli wolicie spokojna pierwsza noc nad morzem. Tour moze ruszyc nastepnego ranka z Waskaduwa lub Negombo.',
+        body: 'Wiele lotów z Europy ląduje między 22:00 a 6:00. Imigracja, bagaż i dojście do punktu spotkania mogą dodać  45 do 90 minut. Skok 40 minut do Negombo lub 90 minut na zachodnie wybrzeże jest łagodniejszy niż cztery godziny do Trójkąta Kulturowego w nocy.\n\nNapiszcie, jeśli wolicie spokojna pierwsza noc nad morzem. Tour może ruszyć następnego ranka z Waskaduwa lub Negombo.',
       },
       {
-        title: 'Opoznienia, punkt spotkania i WhatsApp',
-        body: 'Podajcie numer lotu, zebysmy sledzili opoznienia. Procedury spotkania na CMB wynikaja z aktualnych zasad lotniskapotwierdzenie mowi dokladnie, gdzie znalezc kierowce.\n\nMiejcie WhatsApp przy przylocie. Jesli nie znajdziecie kierowcy, napiszcie zanim wezmiecie nieoficjalna taksowke.',
+        title: 'Opóźnienia, punkt spotkania i WhatsApp',
+        body: 'Podajcie numer lotu, żebyśmy śledzili opóźnienia. Procedury spotkania na CMB wynikają z aktualnych zasad lotniskapotwierdzenie mówi dokładnie, gdzie znaleźć kierowcę.\n\nMiejcie WhatsApp przy przylocie. Jeśli nie znajdziecie kierowcy, napiszcie zanim weźmiecie nieoficjalna taksówkę.',
       },
       {
-        title: 'Pojazdy, bagaz i foteliki',
-        body: 'Dobieramy samochod lub vana do liczby osob i bagazu. Miekkie torby mieszcza sie lepiej niz sztywne wielkie walizki w malym auciepodajcie liczbe sztuk przy rezerwacji. Rodzina czteroosobowa z dwiema duzymi twardymi walizkami zwykle potrzebuje vana.\n\nFoteliki i podstawki na zyczenie, w miare dostepnosci. Ten sam pojazd moze jechac dalej jako auto touru po transferze.',
+        title: 'Pojazdy, bagaż i foteliki',
+        body: 'Dobieramy samochód lub vana do liczby osób i bagażu. Miękkie torby mieszczą się lepiej niż sztywne wielkie walizki w małym auciepodajcie liczbę sztuk przy rezerwacji. Rodzina czteroosobowa z dwiema dużymi twardymi walizkami zwykle potrzebuje vana.\n\nFoteliki i podstawki na życzenie, w miarę dostępności. Ten sam pojazd może jechać dalej jako auto touru po transferze.',
       },
       {
         title: 'Mattala (HRI) i transfery na wylot',
-        body: 'Mattala Rajapaksa International (HRI) kolo Hambantoty to drugie lotnisko, przydatne gdy trasa poludniowa lub Yala tam sie konczy. Wiekszosc gosci nadal przylatuje na CMB. Robimy tez transfery na wylot: odbior z ostatniego hotelu z zapasem na check in CMB, expressway i dojscie do terminalu.\n\nZ poludnia lub wyzyn zwykle odbieramy 4 to 5 godzin przed lotem miedzynarodowym; z zachodniego wybrzeza ok. 3 godziny wczesniej.',
+        body: 'Mattala Rajapaksa International (HRI) koło Hambantoty to drugie lotnisko, przydatne gdy trasa południowa lub Yala tam się kończy. Większość gości nadal przylatuje na CMB. Robimy też transfery na wylot: odbiór z ostatniego hotelu z zapasem na check in CMB, expressway i dojście do terminalu.\n\nZ południa lub wyżyn zwykle odbieramy 4 do 5 godzin przed lotem międzynarodowym; z zachodniego wybrzeża ok. 3 godziny wcześniej.',
       },
       {
         title: 'Rezerwacja z Sundown Tours',
-        body: 'Wyslijcie numer lotu, godzine przylotu, adres hotelu i liczbe osob. Dostaniecie jasna wycene i kontakt do kierowcy przed podroza. Stawki ustalone z gory za trase i pojazd; zasady oczekiwania po dlugim opoznieniu sa w potwierdzeniu.\n\nTransfery moga byc osobno albo otworzyc pelny prywatny itinerariusz z tym samym kierowca przewodnikiem.',
+        body: 'Wyślijcie numer lotu, godzinę przylotu, adres hotelu i liczbę osób. Dostaniecie jasna wycenę i kontakt do kierowcy przed podróżą. Stawki ustalone z góry za trasę i pojazd; zasady oczekiwania po długim opóźnieniu są w potwierdzeniu.\n\nTransfery mogą być osobno albo otworzyć pełny prywatny itinerariusz z tym samym kierowca przewodnikiem.',
       },
     ],
     faq: [
       {
         q: 'Ile trwa transfer z CMB do Negombo?',
-        a: 'Zazwyczaj 20 to 40 minut w zaleznosci od ruchu i hotelu. To najkrotsza opcja na pierwsza noc po poznym przylocie z Europy.',
+        a: 'Zazwyczaj 20 do 40 minut w zależności od ruchu i hotelu. To najkrótsza opcja na pierwsza noc po późnym przylocie z Europy.',
       },
       {
         q: 'Ile do Waskaduwa, Kalutary lub Galle?',
-        a: 'Waskaduwa/Kalutara ok. 1,5 to 2 godz. Fort Galle zwykle 2,5 to 3,5 godz. Southern Expressway. Colombo miasto  45 to 90 minut.',
+        a: 'Waskaduwa/Kalutara ok. 1,5 do 2 godz. Fort Galle zwykle 2,5 do 3,5 godz. Southern Expressway. Colombo miasto  45 do 90 minut.',
       },
       {
-        q: 'Czy mozecie zawiezc nas od razu do Sigiriyi?',
-        a: 'Tak, jesli woliciejazda trwa 4 to 5 godzin. Wielu gosci najpierw odpoczywa na zachodnim wybrzezu po dlugim locie.',
+        q: 'Czy możecie zawieźć nas od razu do Sigiriyi?',
+        a: 'Tak, jeśli woliciejazda trwa 4 do 5 godzin. Wielu gości najpierw odpoczywa na zachodnim wybrzeżu po długim locie.',
       },
       {
-        q: 'Czy cena transferu jest stala?',
-        a: 'Takwyceniona z gory za trase i pojazd, z jasnymi zasadami oczekiwania po opoznieniach w potwierdzeniu.',
+        q: 'Czy cena transferu jest stała?',
+        a: 'Takwyceniona z góry za trasę i pojazd, z jasnymi zasadami oczekiwania po opoznieniach w potwierdzeniu.',
       },
       {
-        q: 'Czy robicie tez transfery na wylot?',
-        a: 'Tak. Odbior z ostatniego hotelu z zapasem na check in CMB, ruch na expressway i dojscie do terminalu.',
+        q: 'Czy robicie też transfery na wylot?',
+        a: 'Tak. Odbiór z ostatniego hotelu z zapasem na check in CMB, ruch na expressway i dojście do terminalu.',
       },
     ],
     ctaTitle: 'Zarezerwuj prywatny transfer CMB',
-    ctaBody: 'Wyslijcie numer lotu, hotel i liczbe osobpotwierdzimy odbior z jasna cena i kontaktem do kierowcy przed wylotem.',
+    ctaBody: 'Wyślijcie numer lotu, hotel i liczbę osobpotwierdzimy odbiór z jasna cena i kontaktem do kierowcy przed wylotem.',
     ctaLabel: 'Kontakt',
     relatedTours: [
       { pageId: 'tour7', label: '7 dniowa wycieczka po Sri Lance' },
@@ -451,7 +451,7 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
     relatedGuides: [
       { pageId: 'guidePrivateDriver', label: 'Przewodnik prywatnego kierowcy' },
       { pageId: 'guideVisa', label: 'Przewodnik wizowy i ETA' },
-      { pageId: 'guideBestTime', label: 'Najlepszy czas na podroz' },
+      { pageId: 'guideBestTime', label: 'Najlepszy czas na podróż' },
     ],
   },
   ru: {

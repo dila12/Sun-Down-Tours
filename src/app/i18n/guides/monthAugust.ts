@@ -67,44 +67,44 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
     ],
   },
   de: {
-    h1: 'Sri Lanka im August: Wetter, Ostkuste und Kulturdreieck',
+    h1: 'Sri Lanka im August: Wetter, Ostküste und Kulturdreieck',
     lead:
-      'August ist nicht das klassische Wintersonnen Fenster fur Galle und Mirissa. Der Sudwestmonsun bedeutet oft Regen und raue See an West und Sudkuste, wahrend Ostkuste, Kulturdreieck und viele Safariparks starker sind. Die Insel um diese Teilung herum planen  nicht um ein einziges Strandfoto.',
+      'August ist nicht das klassische Wintersonnen Fenster für Galle und Mirissa. Der Südwestmonsun bedeutet oft Regen und raue See an West und Südküste, während Ostküste, Kulturdreieck und viele Safariparks starker sind. Die Insel um diese Teilung herum planen  nicht um ein einziges Strandfoto.',
     heroAlt: 'Sri Lanka Landschaft in der August Reisesaison',
     sections: [
       {
         title: 'Wetter in Sri Lanka im August',
-        body: 'Der Sudwestmonsun trifft Colombo, Westkuste, Galle, Mirissa und grosse Teile des Berglands etwa von Mai bis September. August kann schwule Tage, Nachmittagsgewitter und unruhiges Baden auf dieser Inselseite bringen. Nicht jeder Tag ist durchregnet, aber eine Woche Sudkusten Sonnenbaden zu erzwingen ist der falsche Plan.\n\nDie Ostkuste (Trincomalee, Arugam Bay) ist in diesem Zeitraum oft trockener. Das Kulturdreieck (Sigiriya Lion Rock, Dambulla, Polonnaruwa) bleibt ein starkes Sightseeing Ziel. Ein privater Fahrer kann den Tag umplanen, wenn eine Regenfront uber einer Region liegt.',
+        body: 'Der Südwestmonsun trifft Colombo, Westküste, Galle, Mirissa und grosse Teile des Berglands etwa von Mai bis September. August kann schwule Tage, Nachmittagsgewitter und unruhiges Baden auf dieser Inselseite bringen. Nicht jeder Tag ist durchregnet, aber eine Woche Sudkusten Sonnenbaden zu erzwingen ist der falsche Plan.\n\nDie Ostküste (Trincomalee, Arugam Bay) ist in diesem Zeitraum oft trockener. Das Kulturdreieck (Sigiriya Lion Rock, Dambulla, Polonnaruwa) bleibt ein starkes Sightseeing Ziel. Ein privater Fahrer kann den Tag umplanen, wenn eine Regenfront über einer Region liegt.',
       },
       {
         title: 'Wohin im August',
-        body: 'Sigiriya, Dambulla, Kandy (Esala Perahera oft Juli oder August  Mondkalender prufen, Zimmer fruh buchen) und Ostkustenstrande, wenn Sie schwimmen wollen. Yalas Trockenzeit konzentriert Wildtiere oft um Wasserlocher; Parksperrzeiten bestatigen (Yala schliesst meist um September herum fur Habitatpflege).\n\nEin starres Finale Galle to Mirissa nur mit gemischtem Strandwetter. Suden kurz halten und Ostkuste oder Kulturdreieck als Alternative haben.',
+        body: 'Sigiriya, Dambulla, Kandy (Esala Perahera oft Juli oder August  Mondkalender prüfen, Zimmer früh buchen) und Ostküstenstrande, wenn Sie schwimmen wollen. Yalas Trockenzeit konzentriert Wildtiere oft um Wasserlocher; Parksperrzeiten bestätigen (Yala schliesst meist um September herum für Habitatpflege).\n\nEin starres Finale Galle bis Mirissa nur mit gemischtem Strandwetter. Süden kurz halten und Ostküste oder Kulturdreieck als Alternative haben.',
       },
       {
         title: 'Kandy Esala Perahera und Andrang',
-        body: 'Die Esala Perahera ist eine der grossen Prozessionen Asiens und fallt oft in Juli oder August. Hotels in Kandy sind Monate vorher voll. Wenn die Perahera der Reisegrund ist, die Tour um diese Nachte bauen.\n\nAugust ist ausserdem europaische Schulferien: beliebte Hotels brauchen Vorlauf, auch wenn die Sudkuste nasser ist.',
+        body: 'Die Esala Perahera ist eine der grossen Prozessionen Asiens und fällt oft in Juli oder August. Hotels in Kandy sind Monate vorher voll. Wenn die Perahera der Reisegrund ist, die Tour um diese Nächte bauen.\n\nAugust ist ausserdem europäische Schulferien: beliebte Hotels brauchen Vorlauf, auch wenn die Südküste nasser ist.',
       },
       {
         title: 'Packliste August',
-        body: 'Leichte Regenjacke, schnell trocknende Kleidung, Tempelbedeckung, Schuhe fur nassen Stein in Sigiriya. Ostkusten Badezeug, wenn das der Strandplan ist. UV Schutz trotz Wolken.',
+        body: 'Leichte Regenjacke, schnell trocknende Kleidung, Tempelbedeckung, Schuhe für nassen Stein in Sigiriya. Ostkusten Badezeug, wenn das der Strandplan ist. UV Schutz trotz Wolken.',
       },
     ],
     faq: [
       {
-        q: 'Ist August eine gute Reisezeit fur Sri Lanka?',
-        a: 'Ja fur Kulturdreieck, Kandy (Perahera Jahre) und die Ostkuste. Schwach fur Strandurlaub an West und Sudkuste.',
+        q: 'Ist August eine gute Reisezeit für Sri Lanka?',
+        a: 'Ja für Kulturdreieck, Kandy (Perahera Jahre) und die Ostküste. Schwach für Strandurlaub an West und Südküste.',
       },
       {
         q: 'Kann man im August in Mirissa baden?',
-        a: 'Manchmal an ruhigeren Tagen, der Sudwestmonsun bedeutet aber oft raue See und Regen. Die ganze Reise nicht auf diese Buchten legen.',
+        a: 'Manchmal an ruhigeren Tagen, der Südwestmonsun bedeutet aber oft raue See und Regen. Die ganze Reise nicht auf diese Buchten legen.',
       },
       {
         q: 'Ist Yala im August gut?',
-        a: 'Trockenzeit Safari ist zur Jahresmitte oft gunstig. Jahrliche Schliesszeiten vor der Jeep Buchung prufen.',
+        a: 'Trockenzeit Safari ist zur Jahresmitte oft günstig. Jährliche Schliesszeiten vor der Jeep Buchung prüfen.',
       },
     ],
     ctaTitle: 'August Route auf die trockene Inselseite legen',
-    ctaBody: 'August Daten schicken. Wir fuhren eine Privatreise ins Kulturdreieck, an die Ostkuste oder in Safariparks  nicht in eine Sudkustenwoche gegen den Monsun.',
+    ctaBody: 'August Daten schicken. Wir führen eine Privatreise ins Kulturdreieck, an die Ostküste oder in Safariparks  nicht in eine Sudkustenwoche gegen den Monsun.',
     ctaLabel: 'August planen',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Rundreise' },
@@ -123,45 +123,45 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
     ],
   },
   fr: {
-    h1: 'Sri Lanka en aout : meteo, cote est et Triangle Culturel',
+    h1: 'Sri Lanka en août : météo, côte est et Triangle Culturel',
     lead:
-      'Aout n’est pas la fenetre classique de soleil d’hiver pour Galle et Mirissa. La mousson du sud ouest mouille souvent l’ouest et le sud, tandis que l’est, le Triangle Culturel et plusieurs parcs safari sont plus favorables. Planifiez l’ile autour de cette coupure.',
-    heroAlt: 'Paysage du Sri Lanka en saison de voyage d’aout',
+      'Août n’est pas la fenêtre classique de soleil d’hiver pour Galle et Mirissa. La mousson du sud ouest mouille souvent l’ouest et le sud, tandis que l’est, le Triangle Culturel et plusieurs parcs safari sont plus favorables. Planifiez l’ile autour de cette coupure.',
+    heroAlt: 'Paysage du Sri Lanka en saison de voyage d’août',
     sections: [
       {
-        title: 'Meteo au Sri Lanka en aout',
-        body: 'La mousson de Yala (sud ouest) touche en general Colombo, la cote ouest, Galle, Mirissa, Hiriketiya et une partie des collines de mai a septembre. Aout peut etre humide, avec averses l’apres midi et mer agitee de ce cote. Ce n’est pas forcement une lessive toute la journee, mais ce n’est pas le mois pour une semaine de bronzage au sud.\n\nLa cote est (Trincomalee, Arugam Bay) est en general plus seche. Le Triangle Culturel (rocher du lion de Sigiriya, Dambulla, Polonnaruwa) reste un bon choix de visites.',
+        title: 'Météo au Sri Lanka en août',
+        body: 'La mousson de Yala (sud ouest) touche en général Colombo, la côte ouest, Galle, Mirissa, Hiriketiya et une partie des collines de mai à septembre. Août peut être humide, avec averses l’après midi et mer agitée de ce côte. Ce n’est pas forcément une lessive toute la journée, mais ce n’est pas le mois pour une semaine de bronzage au sud.\n\nLa côte est (Trincomalee, Arugam Bay) est en général plus sèche. Le Triangle Culturel (rocher du lion de Sigiriya, Dambulla, Polonnaruwa) reste un bon choix de visites.',
       },
       {
-        title: 'Ou aller en aout',
-        body: 'Priorisez Sigiriya, Dambulla, Kandy (l’Esala Perahera tombe souvent en juillet ou aoutverifiez le calendrier lunaire) et les plages de l’est si vous voulez nager. La saison seche de Yala concentre souvent la faune autour des points d’eau en milieu d’annee ; confirmez les fermetures du parc.\n\nEvitez une finale rigide « Galle puis Mirissa » sauf si vous acceptez une mer irreguliere.',
+        title: 'Ou aller en août',
+        body: 'Priorisez Sigiriya, Dambulla, Kandy (l’Esala Perahera tombe souvent en juillet ou aoutverifiez le calendrier lunaire) et les plages de l’est si vous voulez nager. La saison sèche de Yala concentre souvent la faune autour des points d’eau en milieu d’année ; confirmez les fermetures du parc.\n\nEvitez une finale rigide « Galle puis Mirissa » sauf si vous acceptez une mer irrégulière.',
       },
       {
         title: 'Perahera de Kandy et affluence',
-        body: 'L’Esala Perahera est l’une des grandes processions d’Asie. Les hotels de Kandy se remplissent des mois a l’avance. Si c’est votre motif de voyage, construisez le sejour autour de ces nuits.',
+        body: 'L’Esala Perahera est l’une des grandes processions d’Asie. Les hôtels de Kandy se remplissent des mois à l’avance. Si c’est votre motif de voyage, construisez le séjour autour de ces nuits.',
       },
       {
-        title: 'Que mettre dans sa valise en aout',
-        body: 'Emportez une veste de pluie legere, des vetements qui sechent vite, une tenue couvrante pour les temples et des chaussures adaptees aux marches parfois humides de Sigiriya. Si vous allez sur la cote est, prevoyez aussi maillot de bain, protection solaire et repulsif contre les insectes.',
+        title: 'Que mettre dans sa valise en août',
+        body: 'Emportez une veste de pluie légère, des vêtements qui sèchent vite, une tenue couvrante pour les temples et des chaussures adaptées aux marches parfois humides de Sigiriya. Si vous allez sur la côte est, prévoyez aussi maillot de bain, protection solaire et répulsif contre les insectes.',
       },
     ],
     faq: [
       {
-        q: 'Aout est il une bonne periode pour le Sri Lanka ?',
-        a: 'Oui pour le Triangle Culturel, Kandy (annees Perahera) et la cote est. Plus faible pour un sejour plage ouest/sud.',
+        q: 'Août est il une bonne période pour le Sri Lanka ?',
+        a: 'Oui pour le Triangle Culturel, Kandy (années Perahera) et la côte est. Plus faible pour un séjour plage ouest/sud.',
       },
       {
-        q: 'Peut on se baigner a Mirissa en aout ?',
-        a: 'Parfois par mer calme, mais la mousson du sud ouest signifie souvent mer agitee et pluie. Ne misez pas tout le voyage sur ces baies.',
+        q: 'Peut on se baigner à Mirissa en août ?',
+        a: 'Parfois par mer calme, mais la mousson du sud ouest signifie souvent mer agitée et pluie. Ne misez pas tout le voyage sur ces baies.',
       },
       {
-        q: 'Yala est il interessant en aout ?',
-        a: 'Les conditions de safari de saison seche sont souvent favorables au milieu de l’annee. Verifiez les dates de fermeture annuelle du parc avant de bloquer un jeep.',
+        q: 'Yala est il intéressant en août ?',
+        a: 'Les conditions de safari de saison sèche sont souvent favorables au milieu de l’année. Vérifiez les dates de fermeture annuelle du parc avant de bloquer un jeep.',
       },
     ],
-    ctaTitle: 'Construire un itineraire d’aout du cote sec',
-    ctaBody: 'Envoyez vos dates d’aout. Nous orientons un circuit prive vers le Triangle Culturel, l’est ou les parcs safaripas une semaine sud contre la mousson.',
-    ctaLabel: 'Planifier aout',
+    ctaTitle: 'Construire un itinéraire d’août du côte sec',
+    ctaBody: 'Envoyez vos dates d’août. Nous orientons un circuit privé vers le Triangle Culturel, l’est où les parcs safaripas une semaine sud contre la mousson.',
+    ctaLabel: 'Planifier août',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit 7 jours' },
       { pageId: 'tour8', label: 'Circuit 8 jours' },
@@ -179,48 +179,48 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
     ],
   },
   es: {
-    h1: 'Sri Lanka en agosto: tiempo, costa este y Triangulo Cultural',
+    h1: 'Sri Lanka en agosto: tiempo, costa este y Triángulo Cultural',
     lead:
-      'Agosto no es la ventana clasica de sol de invierno para Galle y Mirissa. El monzon del suroeste suele mojar oeste y sur, mientras el este, el Triangulo Cultural y varios parques de safari van mejor. Planificad la isla alrededor de esa division.',
+      'Agosto no es la ventana clásica de sol de invierno para Galle y Mirissa. El monzón del suroeste suele mojar oeste y sur, mientras el este, el Triángulo Cultural y varios parques de safari van mejor. Planificad la isla alrededor de esa división.',
     heroAlt: 'Paisaje de Sri Lanka en la temporada de viaje de agosto',
     sections: [
       {
         title: 'Tiempo en Sri Lanka en agosto',
-        body: 'El monzon de Yala (suroeste) suele afectar Colombo, la costa oeste, Galle, Mirissa y parte de las colinas de mayo a septiembre. Agosto puede ser humedo, con chubascos de tarde y mar bravio de ese lado.\n\nLa costa este (Trincomalee, Arugam Bay) suele estar mas seca. El Triangulo Cultural (Lion Rock de Sigiriya, Dambulla) sigue siendo una buena opcion de visitas.',
+        body: 'El monzón de Yala (suroeste) suele afectar Colombo, la costa oeste, Galle, Mirissa y parte de las colinas de mayo a septiembre. Agosto puede ser húmedo, con chubascos de tarde y mar bravio de ese lado.\n\nLa costa este (Trincomalee, Arugam Bay) suele estar más seca. El Triángulo Cultural (Lion Rock de Sigiriya, Dambulla) sigue siendo una buena opción de visitas.',
       },
       {
         title: 'Donde ir en agosto',
-        body: 'Priorizad Sigiriya, Dambulla, Kandy (el Esala Perahera suele caer en julio o agosto) y playas del este si quereis nadar. Confirmad cierres de Yala. Evitad un final rigido «Galle luego Mirissa» salvo que acepteis mar irregular.',
+        body: 'Priorizad Sigiriya, Dambulla, Kandy (el Esala Perahera suele caer en julio o agosto) y playas del este si quereis nadar. Confirmad cierres de Yala. Evitad un final rígido «Galle luego Mirissa» salvo que acepteis mar irregular.',
       },
       {
         title: 'Esala Perahera y afluencia en Kandy',
-        body: 'La procesion Esala Perahera suele celebrarse en julio o agosto y es uno de los grandes festivales de la region. Los hoteles de Kandy se reservan con meses de antelacion. Si viajais para verla, organizad el itinerario alrededor de esas noches.',
+        body: 'La procesión Esala Perahera suele celebrarse en julio o agosto y es uno de los grandes festivales de la región. Los hoteles de Kandy se reservan con meses de antelación. Si viajais para verla, organizad el itinerario alrededor de esas noches.',
       },
       {
         title: 'Que llevar en agosto',
-        body: 'Llevad una chaqueta ligera para la lluvia, ropa de secado rapido, prendas que cubran hombros y rodillas para los templos y calzado con buen agarre para las piedras humedas de Sigiriya. Para la costa este, anadid traje de bano, protector solar y repelente de insectos.',
+        body: 'Llevad una chaqueta ligera para la lluvia, ropa de secado rápido, prendas que cubran hombros y rodillas para los templos y calzado con buen agarre para las piedras húmedas de Sigiriya. Para la costa este, anadid traje de baño, protector solar y repelente de insectos.',
       },
     ],
     faq: [
       {
-        q: 'Es agosto una buena epoca para Sri Lanka?',
-        a: 'Si para Triangulo Cultural, Kandy y costa este. Mas debil para una semana de playa oeste/sur.',
+        q: 'Es agosto una buena época para Sri Lanka?',
+        a: 'Si para Triángulo Cultural, Kandy y costa este. Más débil para una semana de playa oeste/sur.',
       },
       {
-        q: 'Se puede banar uno en Mirissa o Hiriketiya en agosto?',
-        a: 'A veces en dias mas calmados, pero el monzon del suroeste suele traer mar gruesa y lluvia. No organiceis todo el viaje alrededor de esas bahias en agosto.',
+        q: 'Se puede bañar uno en Mirissa o Hiriketiya en agosto?',
+        a: 'A veces en días más calmados, pero el monzón del suroeste suele traer mar gruesa y lluvia. No organiceis todo el viaje alrededor de esas bahías en agosto.',
       },
       {
-        q: 'Yala es buena opcion en agosto?',
-        a: 'Las condiciones de safari de temporada seca suelen ser favorables a mitad de ano. Confirmad las fechas de cierre anual del parque antes de reservar un jeep.',
+        q: 'Yala es buena opción en agosto?',
+        a: 'Las condiciones de safari de temporada seca suelen ser favorables a mitad de año. Confirmad las fechas de cierre anual del parque antes de reservar un jeep.',
       },
     ],
     ctaTitle: 'Construir un itinerario de agosto del lado seco',
-    ctaBody: 'Enviad fechas de agosto. Orientamos un circuito privado hacia el Triangulo Cultural, el este o parques de safari.',
+    ctaBody: 'Enviad fechas de agosto. Orientamos un circuito privado hacia el Triángulo Cultural, el este o parques de safari.',
     ctaLabel: 'Planificar agosto',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuito 7 dias' },
-      { pageId: 'tour8', label: 'Circuito 8 dias' },
+      { pageId: 'tour7', label: 'Circuito 7 días' },
+      { pageId: 'tour8', label: 'Circuito 8 días' },
     ],
     relatedDestinations: [
       { pageId: 'destSigiriya', label: 'Lion Rock (Sigiriya)' },
@@ -229,51 +229,51 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
       { pageId: 'destTrincomalee', label: 'Trincomalee' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Mejor epoca' },
-      { pageId: 'guideBeaches', label: 'Playas segun la temporada' },
-      { pageId: 'marketSpain', label: 'Viajar desde Espana' },
+      { pageId: 'guideBestTime', label: 'Mejor época' },
+      { pageId: 'guideBeaches', label: 'Playas según la temporada' },
+      { pageId: 'marketSpain', label: 'Viajar desde España' },
     ],
   },
   pl: {
-    h1: 'Sri Lanka w sierpniu: pogoda, wschod i Trojkat Kulturowy',
+    h1: 'Sri Lanka w sierpniu: pogoda, wschód i Trójkąt Kulturowy',
     lead:
-      'Sierpien to nie klasyczne zimowe slonce dla Galle i Mirissy. Monsun poludniowo zachodni czesto moczy zachod i poludnie, a wschod, Trojkat Kulturowy i parki safari wypadaja lepiej. Planujcie wyspe wokol tego podzialu.',
-    heroAlt: 'Krajobraz Sri Lanki w sezonie podrozy w sierpniu',
+      'Sierpień to nie klasyczne zimowe słońce dla Galle i Mirissy. Monsun południowo zachodni często moczy zachód i południe, a wschód, Trójkąt Kulturowy i parki safari wypadają lepiej. Planujcie wyspę wokół tego podziału.',
+    heroAlt: 'Krajobraz Sri Lanki w sezonie podróży w sierpniu',
     sections: [
       {
         title: 'Pogoda na Sri Lance w sierpniu',
-        body: 'Monsun Yala (poludniowo zachodni) zwykle obejmuje Kolombo, zachodnie wybrzeze, Galle, Mirisse i czesc gor od maja do wrzesnia. Sierpien bywa wilgotny, z popoludniowymi burzami i fala po tej stronie.\n\nWschod (Trincomalee) bywa suchszy. Trojkat Kulturowy (Lion Rock w Sigiriya, Dambulla) pozostaje dobrym wyborem zwiedzania.',
+        body: 'Monsun Yala (południowo zachodni) zwykle obejmuje Kolombo, zachodnie wybrzeże, Galle, Mirisse i część gór od maja do września. Sierpień bywa wilgotny, z popoludniowymi burzami i fala po tej stronie.\n\nWschod (Trincomalee) bywa suchszy. Trójkąt Kulturowy (Lion Rock w Sigiriya, Dambulla) pozostaje dobrym wyborem zwiedzania.',
       },
       {
-        title: 'Gdzie jechac w sierpniu',
-        body: 'Warto zaplanowac Sigiriye, Dambulle i Kandy, a jesli chcecie plywac, takze plaze wschodniego wybrzeza. Festiwal Esala Perahera w Kandy czesto odbywa sie w lipcu lub sierpniu, wiec sprawdzcie daty i zarezerwujcie noclegi z wyprzedzeniem. Przed safari potwierdzcie terminy zamkniecia parku Yala.',
+        title: 'Gdzie jechać w sierpniu',
+        body: 'Warto zaplanować Sigiriye, Dambulle i Kandy, a jeśli chcecie pływać, także plażę wschodniego wybrzeża. Festiwal Esala Perahera w Kandy często odbywa się w lipcu lub sierpniu, więc sprawdźcie daty i zarezerwujcie noclegi z wyprzedzeniem. Przed safari potwierdzcie terminy zamknięcia parku Yala.',
       },
       {
         title: 'Esala Perahera i sezon turystyczny',
-        body: 'Procesja Esala Perahera to jedno z najwazniejszych wydarzen w Kandy. Hotele szybko sie zapelniaja, dlatego jesli festiwal jest glownym celem podrozy, ulozcie trase wokol jego dat. Sierpien przypada tez na europejskie wakacje szkolne, wiec popularne noclegi warto rezerwowac wczesniej.',
+        body: 'Procesja Esala Perahera to jedno z najważniejszych wydarzeń w Kandy. Hotele szybko się zapelniaja, dlatego jeśli festiwal jest głównym celem podróży, ulozcie trasę wokół jego dat. Sierpień przypada też na europejskie wakacje szkolne, więc popularne noclegi warto rezerwować wcześniej.',
       },
       {
-        title: 'Co spakowac na sierpien',
-        body: 'Zabierzcie lekka kurtke przeciwdeszczowa, szybko schnace ubrania, odziez zakrywajaca ramiona i kolana do swiatyn oraz buty z dobra przyczepnoscia na mokre kamienie w Sigiriyi. Na wschodnie wybrzeze przyda sie stroj kapielowy, krem z filtrem i srodek przeciw owadom.',
+        title: 'Co spakować na sierpień',
+        body: 'Zabierzcie lekka kurtkę przeciwdeszczowa, szybko schnace ubrania, odzież zakrywajaca ramiona i kolana do świątyń oraz buty z dobra przyczepnoscia na mokre kamienie w Sigiriyi. Na wschodnie wybrzeże przyda się strój kąpielowy, krem z filtrem i środek przeciw owadom.',
       },
     ],
     faq: [
       {
-        q: 'Czy sierpien to dobry czas na Sri Lanke?',
-        a: 'Tak dla Trojkata Kulturowego, Kandy i wschodu. Slabiej na tydzien plazy zachod/poludnie.',
+        q: 'Czy sierpień to dobry czas na Sri Lanke?',
+        a: 'Tak dla Trójkąta Kulturowego, Kandy i wschodu. Słabiej na tydzień plaży zachód/południe.',
       },
       {
-        q: 'Czy w sierpniu da sie kapac w Mirissie lub Hiriketiyi?',
-        a: 'Czasem w spokojniejsze dni, ale monsun poludniowo zachodni czesto oznacza wzburzone morze i deszcz. Nie opierajcie calej podrozy na tych zatokach w sierpniu.',
+        q: 'Czy w sierpniu da się kąpać w Mirissie lub Hiriketiyi?',
+        a: 'Czasem w spokojniejsze dni, ale monsun południowo zachodni często oznacza wzburzone morze i deszcz. Nie opierajcie całej podróży na tych zatokach w sierpniu.',
       },
       {
-        q: 'Czy Yala w sierpniu to dobry wybor?',
-        a: 'Warunki safari w porze suchej sa czesto korzystne w srodku roku. Sprawdzcie roczne daty zamkniecia parku, zanim zarezerwujecie jeepa.',
+        q: 'Czy Yala w sierpniu to dobry wybór?',
+        a: 'Warunki safari w porze suchej są często korzystne w środku roku. Sprawdźcie roczne daty zamknięcia parku, zanim zarezerwujecie jeepa.',
       },
     ],
-    ctaTitle: 'Zbudowac sierpniowa trase po suchej stronie',
-    ctaBody: 'Wyslijcie daty sierpnia. Skierujemy prywatny objazd do Trojkata Kulturowego, na wschod lub do parkow safari.',
-    ctaLabel: 'Zaplanuj sierpien',
+    ctaTitle: 'Zbudować sierpniowa trasę po suchej stronie',
+    ctaBody: 'Wyślijcie daty sierpnia. Skierujemy prywatny objazd do Trójkąta Kulturowego, na wschód lub do parków safari.',
+    ctaLabel: 'Zaplanuj sierpień',
     relatedTours: [
       { pageId: 'tour7', label: 'Wycieczka 7 dni' },
       { pageId: 'tour8', label: 'Wycieczka 8 dni' },
@@ -285,8 +285,8 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
       { pageId: 'destTrincomalee', label: 'Trincomalee' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Pogoda / kiedy jechac' },
-      { pageId: 'guideBeaches', label: 'Plaze wedlug sezonu' },
+      { pageId: 'guideBestTime', label: 'Pogoda / kiedy jechać' },
+      { pageId: 'guideBeaches', label: 'Plażę według sezonu' },
       { pageId: 'marketPoland', label: 'Wakacje z Polski' },
     ],
   },
@@ -298,15 +298,15 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Meteo in Sri Lanka ad agosto',
-        body: 'Il monsone di Yala (sud ovest) colpisce in genere Colombo, la costa ovest, Galle, Mirissa e parte delle colline da maggio a settembre. Agosto puo essere umido, con acquazzoni pomeridiani e mare mosso da quel lato.\n\nL’est (Trincomalee, Arugam Bay) e in genere piu secco. Il Triangolo Culturale (Lion Rock di Sigiriya, Dambulla) resta una buona scelta di visite.',
+        body: 'Il monsone di Yala (sud ovest) colpisce in genere Colombo, la costa ovest, Galle, Mirissa è parte delle colline da maggio a settembre. Agosto può essere umido, con acquazzoni pomeridiani e mare mosso da quel lato.\n\nL’est (Trincomalee, Arugam Bay) e in genere più secco. Il Triangolo Culturale (Lion Rock di Sigiriya, Dambulla) resta una buona scelta di visite.',
       },
       {
         title: 'Dove andare ad agosto',
-        body: 'Dai priorita a Sigiriya, Dambulla e Kandy; se vuoi nuotare, considera le spiagge della costa est. L’Esala Perahera a Kandy si svolge spesso tra luglio e agosto: controlla il calendario lunare e prenota l’hotel per tempo. Verifica anche le date di eventuale chiusura di Yala prima di confermare un safari.',
+        body: 'Dai priorità a Sigiriya, Dambulla e Kandy; se vuoi nuotare, considera le spiagge della costa est. L’Esala Perahera a Kandy si svolge spesso tra luglio e agosto: controlla il calendario lunare e prenota l’hotel per tempo. Verifica anche le date di eventuale chiusura di Yala prima di confermare un safari.',
       },
       {
         title: 'Esala Perahera e affluenza',
-        body: 'L’Esala Perahera e una delle processioni piu importanti dell’Asia e spesso cade tra luglio e agosto. Gli hotel di Kandy si riempiono con mesi di anticipo. Se il festival e il motivo del viaggio, organizza il soggiorno intorno alle date; agosto coincide inoltre con le vacanze scolastiche europee.',
+        body: 'L’Esala Perahera è una delle processioni più importanti dell’Asia e spesso cade tra luglio e agosto. Gli hotel di Kandy si riempiono con mesi di anticipo. Se il festival e il motivo del viaggio, organizza il soggiorno intorno alle date; agosto coincide inoltre con le vacanze scolastiche europee.',
       },
       {
         title: 'Cosa mettere in valigia ad agosto',
@@ -316,11 +316,11 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
     faq: [
       {
         q: 'Agosto e un buon periodo per lo Sri Lanka?',
-        a: 'Si per Triangolo Culturale, Kandy e costa est. Piu debole per una settimana di spiaggia ovest/sud.',
+        a: 'Si per Triangolo Culturale, Kandy e costa est. Più debole per una settimana di spiaggia ovest/sud.',
       },
       {
-        q: 'Si puo nuotare a Mirissa o Hiriketiya in agosto?',
-        a: 'A volte nei giorni piu calmi, ma il monsone di sud ovest porta spesso mare mosso e pioggia. Non costruite l’intero viaggio su queste baie in agosto.',
+        q: 'Si può nuotare a Mirissa o Hiriketiya in agosto?',
+        a: 'A volte nei giorni più calmi, ma il monsone di sud ovest porta spesso mare mosso e pioggia. Non costruite l’intero viaggio su queste baie in agosto.',
       },
       {
         q: 'Yala e una buona scelta in agosto?',

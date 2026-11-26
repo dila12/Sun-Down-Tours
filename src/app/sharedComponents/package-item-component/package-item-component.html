@@ -23,8 +23,8 @@
 
         <div class="overlay"></div>
 
-        <div class="price-badge">
-            $ {{ ((tour.price ?? 0) / 2) | number:'1.0-0' }}
+        <div class="price-badge" *ngIf="perPersonPrice > 0">
+            $ {{ perPersonPrice | number:'1.0-0' }}
             <span>{{ 'common.card.perPerson' | t }}</span>
         </div>
 

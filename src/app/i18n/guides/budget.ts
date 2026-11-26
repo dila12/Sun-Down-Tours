@@ -87,42 +87,42 @@ export const BUDGET_GUIDE: ArticleContent = {
 
   de: {
     h1: 'Euro in Sri Lanka Rupien wechseln: Kurs und Reisekosten',
-    lead: 'Euro in sri lanka rupien wechseln und 1 euro in sri lanka rupees: grober Uberblick, kein Live Kurs. Private Rundreise Preise rechnen wir klar, Devisen verkaufen wir nicht.',
-    heroAlt: 'Notizen und Karte zur Budgetplanung fur eine Sri Lanka Reise',
+    lead: 'Euro in sri lanka rupien wechseln und 1 euro in sri lanka rupees: grober Überblick, kein Live Kurs. Private Rundreise Preise rechnen wir klar, Devisen verkaufen wir nicht.',
+    heroAlt: 'Notizen und Karte zur Budgetplanung für eine Sri Lanka Reise',
     sections: [
       {
         title: 'Was ein Tag in Sri Lanka wirklich kostet',
-        body: 'Eine private Reise der Mittelklasse liegt typischerweise bei etwa 80 to 150 USD pro Person und Tag, wenn Unterkunft, Mahlzeiten, ein geteilter Privatfahrer und wichtige Eintritte uber eine Woche gemittelt werden. Budgetreisende mit lokaler Kuche und einfachen Gastehausern halten Essen und Ubernachtung oft unter 40 to 50 USD taglich  Transport und Parktickets summieren sich dennoch.\n\nLuxuslodges, Spa Hotels im Bergland und exklusive Safaricamps treiben die Tageskosten deutlich uber 250 USD. Entscheidend ist nicht ein einzelner „Durchschnitt“, sondern die Mischung aus Transportart, Hotelstandard und der Zahl kostenpflichtiger Sehenswurdigkeiten.',
+        body: 'Eine private Reise der Mittelklasse liegt typischerweise bei etwa 80 bis 150 USD pro Person und Tag, wenn Unterkunft, Mahlzeiten, ein geteilter Privatfahrer und wichtige Eintritte über eine Woche gemittelt werden. Budgetreisende mit lokaler Küche und einfachen Gastehäusern halten Essen und Übernachtung oft unter 40 bis 50 USD täglich  Transport und Parktickets summieren sich dennoch.\n\nLuxuslodges, Spa Hotels im Bergland und exklusive Safaricamps treiben die Tageskosten deutlich über 250 USD. Entscheidend ist nicht ein einzelner „Durchschnitt“, sondern die Mischung aus Transportart, Hotelstandard und der Zahl kostenpflichtiger Sehenswürdigkeiten.',
       },
       {
-        title: 'Transport: der Posten, der das Budget pragt',
-        body: 'Offentliche Busse und Zuge sind gunstig, kosten aber Zeit und begrenzen, wie viel Insel Sie in einer Woche entspannt sehen. Ein privates Klimafahrzeug mit englischsprachigem Fahrer Guide kostet mehr pro Tag, rechnet sich aber oft sinnvoll bei zwei bis vier Personen  inklusive direkter Verbindungen, flexibler Stopps und ohne Gepackstress.\n\nKraftstoff, Fahrermahlzeiten und Ubernachtung des Fahrers sind meist in Tourangeboten enthalten; klaren Sie die Leistungen, damit Sie keinen „nur Auto“-Tarif mit einem Komplettpaket vergleichen.',
+        title: 'Transport: der Posten, der das Budget prägt',
+        body: 'Öffentliche Busse und Zuge sind günstig, kosten aber Zeit und begrenzen, wie viel Insel Sie in einer Woche entspannt sehen. Ein privates Klimafahrzeug mit englischsprachigem Fahrer Guide kostet mehr pro Tag, rechnet sich aber oft sinnvoll bei zwei bis vier Personen  inklusive direkter Verbindungen, flexibler Stopps und ohne Gepäckstress.\n\nKraftstoff, Fahrermahlzeiten und Übernachtung des Fahrers sind meist in Tourangeboten enthalten; klaren Sie die Leistungen, damit Sie keinen „nur Auto“-Tarif mit einem Komplettpaket vergleichen.',
       },
       {
-        title: 'Essen und Unterkunft im Uberblick',
-        body: 'Ein sattigendes Rice and Curry Mittagessen kostet lokal oft nur wenige Dollar; touristische Restaurants in Galle, Ella und Strandorten verlangen mehr, besonders fur Meeresfruchte und westliche Gerichte. Fruhstuck ist in Gastehausern und Hotels haufig inklusive.\n\nSaubere Doppelzimmer sind ausserhalb der Hochsaison sehr erschwinglich; Boutique Villen und Heritage Hotels in Galle Fort oder Teeplantagen liegen am anderen Ende. Dezember bis Marz an Sud und Westkuste steigen die Preise am schnellsten  fruh buchen oder Termine verschieben, wenn moglich.',
+        title: 'Essen und Unterkunft im Überblick',
+        body: 'Ein sattigendes Rice and Curry Mittagessen kostet lokal oft nur wenige Dollar; touristische Restaurants in Galle, Ella und Strandorten verlangen mehr, besonders für Meeresfrüchte und westliche Gerichte. Frühstück ist in Gastehäusern und Hotels häufig inklusive.\n\nSaubere Doppelzimmer sind ausserhalb der Hochsaison sehr erschwinglich; Boutique Villen und Heritage Hotels in Galle Fort oder Teeplantagen liegen am anderen Ende. Dezember bis März an Süd und Westküste steigen die Preise am schnellsten  früh buchen oder Termine verschieben, wenn möglich.',
       },
       {
         title: 'Eintritte und Erlebnisse, die sich summieren',
-        body: 'Auslandertickets fur Sigiriya, den Zahntempel, die Hohlen von Dambulla und grosse Nationalparks sind getrennt von Einheimischenpreisen und gehoren zu den spurbarsten Ausgaben einer Kultur- oder Wildtierreise. In Yala und ahnlichen Parks kommt zur Parkgebuhr oft noch die Jeepmiete.\n\nWalbeobachtung, Kochkurse, Sitzplatzreservierungen im Panoramazug und optionale Aktivitaten gehoren in Ihr Reisebudget, damit der Tagesdurchschnitt ehrlich bleibt.',
+        body: 'Ausländertickets für Sigiriya, den Zahntempel, die Hohlen von Dambulla und grosse Nationalparks sind getrennt von Einheimischenpreisen und gehören zu den spürbarsten Ausgaben einer Kultur- oder Wildtierreise. In Yala und ähnlichen Parks kommt zur Parkgebuhr oft noch die Jeepmiete.\n\nWalbeobachtung, Kochkurse, Sitzplatzreservierungen im Panoramazug und optionale Aktivitäten gehören in Ihr Reisebudget, damit der Tagesdurchschnitt ehrlich bleibt.',
       },
       {
         title: 'Bargeld, Karten und Euro Sri Lanka Rupie',
-        body: 'Suchen wie sri lanka euro, euro sri lanka rupie und euro sri lanka rupees wollen den groben Kurs, keinen Live Ticker. Zahlen Sie vor Ort in sri lankischen Rupien. Geldautomaten sind in Stadten verbreitet; kleinere Dorfer und manche Landhotels bevorzugen Bargeld.\n\nNehmen Sie Karte plus etwas Reserve fur Trinkgeld und Tempel. Grosse Betraege nicht zum schlechtesten Flughafen Kurs wechseln, wenn Sie auf Colombo oder Negombo warten konnen.',
+        body: 'Suchen wie sri lanka euro, euro sri lanka rupie und euro sri lanka rupees wollen den groben Kurs, keinen Live Ticker. Zahlen Sie vor Ort in sri lankischen Rupien. Geldautomaten sind in Städten verbreitet; kleinere Dörfer und manche Landhotels bevorzugen Bargeld.\n\nNehmen Sie Karte plus etwas Reserve für Trinkgeld und Tempel. Grosse Betraege nicht zum schlechtesten Flughafen Kurs wechseln, wenn Sie auf Colombo oder Negombo warten können.',
       },
       {
         title: 'Wo mehr (oder weniger) Ausgeben wirklich hilft',
-        body: 'Geld fur einen zuverlassigen Privatfahrer und Mittelklasse Hotels mit guten Bewertungen verbessert die Reise meist mehr als jedes Essen aufzuwerten. Bei der Safari Jeep Qualitat oder dem Hetzen durch UNESCO Statten zu sparen kostet oft mehr Enttauschung als Bargeld.\n\nReisen in der Zwischensaison, ein Fahrzeug zu dritt oder viert teilen und nahe gelegene Sehenswurdigkeiten an einem Tag kombinieren (etwa Sigiriya mit Dambulla) sind die saubersten Wege, Wert zu halten, ohne die Route auszudunnen.',
+        body: 'Geld für einen zuverlässigen Privatfahrer und Mittelklasse Hotels mit guten Bewertungen verbessert die Reise meist mehr als jedes Essen aufzuwerten. Bei der Safari Jeep Qualität oder dem Hetzen durch UNESCO Statten zu sparen kostet oft mehr Enttäuschung als Bargeld.\n\nReisen in der Zwischensaison, ein Fahrzeug zu dritt oder viert teilen und nahe gelegene Sehenswürdigkeiten an einem Tag kombinieren (etwa Sigiriya mit Dambulla) sind die saubersten Wege, Wert zu halten, ohne die Route auszudunnen.',
       },
     ],
     faq: [
       {
-        q: 'Ist Sri Lanka teuer fur Touristen?',
-        a: 'Im sudasiatischen Vergleich mittel: lokales Essen und einfache Unterkunfte sind gunstig, Auslandereintritte, Privattransport und Strandhotels in der Hochsaison treiben die Summe. Ein klares Reiseangebot verhindert die meisten Preisschocks.',
+        q: 'Ist Sri Lanka teuer für Touristen?',
+        a: 'Im sudasiatischen Vergleich mittel: lokales Essen und einfache Unterkünfte sind günstig, Ausländereintritte, Privattransport und Strandhotels in der Hochsaison treiben die Summe. Ein klares Reiseangebot verhindert die meisten Preisschocks.',
       },
       {
         q: 'Wie ist Euro Sri Lanka zum Rupie Kurs?',
-        a: 'Der Kurs sri lanka rupie euro andert sich. Heben Sie Rupien am Automaten ab oder wechseln Sie in Colombo. Wir sind Reiseveranstalter, keine Bank. Private Touren rechnen wir vorab klar.',
+        a: 'Der Kurs sri lanka rupie euro ändert sich. Heben Sie Rupien am Automaten ab oder wechseln Sie in Colombo. Wir sind Reiseveranstalter, keine Bank. Private Touren rechnen wir vorab klar.',
       },
       {
         q: 'Kann ich Euro in Sri Lanka Rupien wechseln?',
@@ -130,31 +130,31 @@ export const BUDGET_GUIDE: ArticleContent = {
       },
       {
         q: 'Was kosten urlaub sri lanka und sri lanka urlaub kosten?',
-        a: 'Urlaub sri lanka kosten hangen von Gruppe, Hotel und Saison ab. Wir nennen Fahrer, Auto und optionale sri lanka hotel Naechte klar. Kein Dumpingpreis aus einem Katalog.',
+        a: 'Urlaub sri lanka kosten hängen von Gruppe, Hotel und Saison ab. Wir nennen Fahrer, Auto und optionale sri lanka hotel Naechte klar. Kein Dumpingpreis aus einem Katalog.',
       },
       {
         q: 'Wie viel Bargeld sollte ich nach Sri Lanka mitnehmen?',
-        a: 'Viele Reisende heben bei Bedarf Rupien am Automaten ab und behalten eine bescheidene USD- oder Kartenreserve. Planen Sie Bargeld fur Trinkgelder, kleine Restaurants, Markte und manche Eintrittskassen; Hotels nehmen oft Karten.',
+        a: 'Viele Reisende heben bei Bedarf Rupien am Automaten ab und behalten eine bescheidene USD- oder Kartenreserve. Planen Sie Bargeld für Trinkgelder, kleine Restaurants, Märkte und manche Eintrittskassen; Hotels nehmen oft Karten.',
       },
       {
         q: 'Lohnt sich ein Privatfahrer auch im Budget?',
-        a: 'Fur Paare oder kleine Gruppen, die in einer Woche mehrere Regionen bereisen, kostet ein geteiltes Privatfahrzeug oft weniger pro Person als Zeit und Taxi Hops des offentlichen Verkehrs  bei deutlich mehr Flexibilitat.',
+        a: 'Für Paare oder kleine Gruppen, die in einer Woche mehrere Regionen bereisen, kostet ein geteiltes Privatfahrzeug oft weniger pro Person als Zeit und Taxi Hops des öffentlichen Verkehrs  bei deutlich mehr Flexibilität.',
       },
       {
-        q: 'Was ist die grosste unerwartete Kostenstelle?',
-        a: 'Auslandereintritte an grossen Kulturstatten und Nationalparks sowie Safari Jeepmiete unterschatzen Besucher am haufigsten, wenn sie nur Hotels und Essen kalkulieren.',
+        q: 'Was ist die grösste unerwartete Kostenstelle?',
+        a: 'Ausländereintritte an grossen Kulturstatten und Nationalparks sowie Safari Jeepmiete unterschätzen Besucher am häufigsten, wenn sie nur Hotels und Essen kalkulieren.',
       },
       {
-        q: 'Wann sind Hotels in Sri Lanka am gunstigsten?',
-        a: 'Ausserhalb von Dezember to Marz an Sud und Westkuste und abseits grosser Feiertage sinken die Preise. Die Ostkusten Hochsaison liegt anders  passen Sie Strandregion und Saison fur besseren Wert an.',
+        q: 'Wann sind Hotels in Sri Lanka am günstigsten?',
+        a: 'Ausserhalb von Dezember bis März an Süd und Westküste und abseits grosser Feiertage sinken die Preise. Die Ostkusten Hochsaison liegt anders  passen Sie Strandregion und Saison für besseren Wert an.',
       },
     ],
-    ctaTitle: 'Holen Sie ein klares Angebot fur Ihre Termine',
-    ctaBody: 'Nennen Sie uns Reisezeitraum, Gruppengrosse und Tempo  wir skizzieren eine private Route mit transparenten Leistungen, damit Sie vor der Buchung wissen, wofur Sie zahlen.',
+    ctaTitle: 'Holen Sie ein klares Angebot für Ihre Termine',
+    ctaBody: 'Nennen Sie uns Reisezeitraum, Gruppengrösse und Tempo  wir skizzieren eine private Route mit transparenten Leistungen, damit Sie vor der Buchung wissen, wofür Sie zahlen.',
     ctaLabel: 'Reiseangebot anfragen',
     relatedTours: [
-      { pageId: 'tour5', label: '5 tagige Sri Lanka Rundreise' },
-      { pageId: 'tour7', label: '7 tagige private Sri Lanka Rundreise' },
+      { pageId: 'tour5', label: '5 tägige Sri Lanka Rundreise' },
+      { pageId: 'tour7', label: '7 tägige private Sri Lanka Rundreise' },
     ],
     relatedDestinations: [
       { pageId: 'destElla', label: 'Ella' },
@@ -167,110 +167,110 @@ export const BUDGET_GUIDE: ArticleContent = {
   },
 
   fr: {
-    h1: 'Budget et monnaie Sri Lanka : couts realistes d’un voyage prive',
-    lead: 'Le Sri Lanka reste l’une des destinations les plus abordables d’Asie, mais « pas cher » depend entierement de votre facon de voyagern circuit prive avec chauffeur n’est pas dans la meme fourchette qu’un trajet en bus de backpacker, et savoir ou va vraiment l’argent evite les mauvaises surprises.',
+    h1: 'Budget et monnaie Sri Lanka : coûts réalistes d’un voyage privé',
+    lead: 'Le Sri Lanka reste l’une des destinations les plus abordables d’Asie, mais « pas cher » dépend entièrement de votre façon de voyagern circuit privé avec chauffeur n’est pas dans la même fourchette qu’un trajet en bus de backpacker, et savoir ou va vraiment l’argent évite les mauvaises surprises.',
     heroAlt: 'Notes et carte pour planifier un voyage au Sri Lanka avec un budget',
     sections: [
       {
-        title: 'Ce que coute vraiment une journee au Sri Lanka',
-        body: 'Un voyage prive de standing moyen tourne souvent autour de 80 a 150 USD par personne et par jour lorsque l’hebergement, les repas, un chauffeur prive partage et les principaux droits d’entree sont moyennes sur une semaine. Les voyageurs economiques mangeant local et dormant en maisons d’hotes simples peuvent garder nourriture et logement sous 40 to 50 USD par jour, mais transport et billets de parc s’additionnent.\n\nLodges de luxe, hotels spa dans les hautes terres et camps safari exclusifs poussent le quotidien bien au dela de 250 USD. Le chiffre utile n’est pas une seule « moyenne » c’est le melange style de transport, standing d’hotel et nombre de sites payants.',
+        title: 'Ce que coûte vraiment une journée au Sri Lanka',
+        body: 'Un voyage privé de standing moyen tourne souvent autour de 80 à 150 USD par personne et par jour lorsque l’hébergement, les repas, un chauffeur privé partage et les principaux droits d’entrée sont moyennes sur une semaine. Les voyageurs économiques mangeant local et dormant en maisons d’hôtes simples peuvent garder nourriture et logement sous 40 à 50 USD par jour, mais transport et billets de parc s’additionnent.\n\nLodges de luxe, hôtels spa dans les hautes terres et camps safari exclusifs poussent le quotidien bien au delà de 250 USD. Le chiffre utile n’est pas une seule « moyenne » c’est le mélange style de transport, standing d’hôtel et nombre de sites payants.',
       },
       {
         title: 'Transport : la ligne qui redessine le budget',
-        body: 'Bus et trains publics sont peu couteux, mais chronophages et limitent ce que vous voyez confortablement en une semaine. Une voiture climatisee privee avec chauffeur guide anglophone coute plus cher au jour, mais revient souvent raisonnable a deux a quatre personnes, avec horaires porte a porte, arrets flexibles et sans bagages a porter.\n\nCarburant, repas du chauffeur et son hebergement sont souvent inclus dans un devis de circuit ; verifiez ce qui est compris pour ne pas comparer un tarif « voiture seule » a un forfait complet.',
+        body: 'Bus et trains publics sont peu coûteux, mais chronophages et limitent ce que vous voyez confortablement en une semaine. Une voiture climatisee privée avec chauffeur guide anglophone coûte plus cher au jour, mais revient souvent raisonnable à deux à quatre personnes, avec horaires porte a porte, arrêts flexibles et sans bagages à porter.\n\nCarburant, repas du chauffeur et son hébergement sont souvent inclus dans un devis de circuit ; vérifiez ce qui est compris pour ne pas comparer un tarif « voiture seule » a un forfait complet.',
       },
       {
-        title: 'Fourchettes nourriture et hebergement',
-        body: 'Un dejeuner rice and curry copieux dans un etablissement local coute souvent quelques dollars ; les restaurants touristiques a Galle, Ella et sur les plages facturent plus, surtout fruits de mer et plats occidentaux. Le petit dejeuner est frequemment inclus.\n\nLes chambres doubles propres restent tres abordables hors haute saison ; villas boutique et hotels patrimoniaux a Galle Fort ou dans les domaines de the sont a l’autre extremite. Decembre a mars sur les cotes sud et ouest fait monter les prix le plus vite reservez tot ou decalez les dates si possible.',
+        title: 'Fourchettes nourriture et hébergement',
+        body: 'Un déjeuner rice and curry copieux dans un établissement local coûte souvent quelques dollars ; les restaurants touristiques à Galle, Ella et sur les plages facturent plus, surtout fruits de mer et plats occidentaux. Le petit déjeuner est fréquemment inclus.\n\nLes chambres doubles propres restent très abordables hors haute saison ; villas boutique et hôtels patrimoniaux à Galle Fort ou dans les domaines de the sont à l’autre extrémité. Décembre a mars sur les côtes sud et ouest fait monter les prix le plus vite réservez tôt ou decalez les dates si possible.',
       },
       {
-        title: 'Billets et experiences qui s’additionnent',
-        body: 'Les tarifs visiteurs etrangers a Sigiriya, au Temple de la Dent, aux grottes de Dambulla et dans les grands parcs nationaux sont distincts des tarifs locaux et figurent parmi les sorties d’argent les plus visibles d’un circuit culturel ou nature. Yala et parcs similaires impliquent aussi la location de jeep en plus du droit d’entree.\n\nObservation des baleines, cours de cuisine, reservations de train panoramique et activites optionnelles doivent figurer au budget pour garder une moyenne quotidienne honnete.',
+        title: 'Billets et expériences qui s’additionnent',
+        body: 'Les tarifs visiteurs étrangers à Sigiriya, au Temple de la Dent, aux grottes de Dambulla et dans les grands parcs nationaux sont distincts des tarifs locaux et figurent parmi les sorties d’argent les plus visibles d’un circuit culturel ou nature. Yala et parcs similaires impliquent aussi la location de jeep en plus du droit d’entrée.\n\nObservation des baleines, cours de cuisine, réservations de train panoramique et activités optionnelles doivent figurer au budget pour garder une moyenne quotidienne honnête.',
       },
       {
-        title: 'Especes, cartes et monnaie (roupie sri lankaise)',
-        body: 'La monnaie Sri Lanka est la roupie sri lankaise (LKR). Les distributeurs sont repandus en ville et zones touristiques ; villages plus petits et certains hotels ruraux preferent encore les roupies en liquide. Les cartes majeures marchent dans beaucoup d’hotels et grands restaurants, rarement dans les petites cantines et pour les pourboires.\n\nSri lanka euro, euro sri lanka, euro to lkr, euro rupee sri lanka et euro to sri lanka rupee changent chaque jour. Voyage au sri lanka prix : nous chiffrons le circuit, pas un cours euro rate in sri lanka today. Emportez un mix especes/carte, gardez une petite reserve pour pourboires et dons aux temples, et evitez de changer de gros montants aux pires taux d’aeroport si vous pouvez attendre une banque ou un changeur serieux a Colombo ou Negombo.',
+        title: 'Espèces, cartes et monnaie (roupie sri lankaise)',
+        body: 'La monnaie Sri Lanka est la roupie sri lankaise (LKR). Les distributeurs sont répandus en ville et zones touristiques ; villages plus petits et certains hôtels ruraux préfèrent encore les roupies en liquide. Les cartes majeures marchent dans beaucoup d’hôtels et grands restaurants, rarement dans les petites cantines et pour les pourboires.\n\nSri lanka euro, euro sri lanka, euro à lkr, euro rupee sri lanka et euro à sri lanka rupee changent chaque jour. Voyage au sri lanka prix : nous chiffrons le circuit, pas un cours euro rate in sri lanka today. Emportez un mix espèces/carte, gardez une petite réserve pour pourboires et dons aux temples, et evitez de changer de gros montants aux pires taux d’aéroport si vous pouvez attendre une banque ou un changeur sérieux à Colombo ou Negombo.',
       },
       {
-        title: 'Ou depenser plus (ou moins) aide vraiment',
-        body: 'Investir dans un chauffeur fiable et des hotels milieu de gamme bien notes ameliore souvent plus le voyage que d’upgrader chaque repas. Economiser sur la qualite du jeep safari ou bacler les sites UNESCO pour gagner une journee coute souvent plus en deception qu’en argent.\n\nVoyager en intersaison, partager un vehicule a trois ou quatre, et combiner des sites proches le meme jour (Sigiriya et Dambulla, par exemple) sont les moyens les plus propres de preserver la valeur sans vider l’itineraire.',
+        title: 'Ou dépenser plus (ou moins) aide vraiment',
+        body: 'Investir dans un chauffeur fiable et des hôtels milieu de gamme bien notes améliore souvent plus le voyage que d’upgrader chaque repas. Économiser sur la qualité du jeep safari ou bacler les sites UNESCO pour gagner une journée coûte souvent plus en déception qu’en argent.\n\nVoyager en intersaison, partager un véhicule à trois ou quatre, et combiner des sites proches le même jour (Sigiriya et Dambulla, par exemple) sont les moyens les plus propres de préserver la valeur sans vider l’itinéraire.',
       },
     ],
     faq: [
       {
         q: 'Le Sri Lanka est il cher pour les touristes ?',
-        a: 'C’est du milieu de gamme en Asie du Sud : nourriture locale et hebergement simple sont abordables, tandis que droits d’entree etrangers, transport prive et hotels de plage en haute saison font monter le total. Un devis clair evite la plupart des surprises.',
+        a: 'C’est du milieu de gamme en Asie du Sud : nourriture locale et hébergement simple sont abordables, tandis que droits d’entrée étrangers, transport privé et hôtels de plage en haute saison font monter le total. Un devis clair évite la plupart des surprises.',
       },
       {
-        q: 'Combien d’especes emporter au Sri Lanka ?',
-        a: 'Beaucoup retirent des roupies aux distributeurs selon les besoins et gardent une reserve modeste en USD ou carte. Prevoyez du liquide pour pourboires, petits restaurants, marches et certains guichets ; les hotels prennent souvent la carte.',
+        q: 'Combien d’espèces emporter au Sri Lanka ?',
+        a: 'Beaucoup retirent des roupies aux distributeurs selon les besoins et gardent une réserve modeste en USD ou carte. Prévoyez du liquide pour pourboires, petits restaurants, marches et certains guichets ; les hôtels prennent souvent la carte.',
       },
       {
-        q: 'Un chauffeur prive vaut il le cout en mode budget ?',
-        a: 'Pour un couple ou un petit groupe couvrant plusieurs regions en une semaine, une voiture privee partagee coute souvent moins par personne que le temps et les taxis du transport public, avec bien plus de flexibilite.',
+        q: 'Un chauffeur privé vaut il le coût en mode budget ?',
+        a: 'Pour un couple ou un petit groupe couvrant plusieurs régions en une semaine, une voiture privée partagée coûte souvent moins par personne que le temps et les taxis du transport public, avec bien plus de flexibilité.',
       },
       {
-        q: 'Quelle est la plus grande depense imprevue ?',
-        a: 'Les droits d’entree etrangers sur les grands sites culturels et parcs nationaux, plus la location de jeep safari, sont ce que les visiteurs sous estiment le plus en ne budgetant que hotels et repas.',
+        q: 'Quelle est la plus grande dépense imprévue ?',
+        a: 'Les droits d’entrée étrangers sur les grands sites culturels et parcs nationaux, plus la location de jeep safari, sont ce que les visiteurs sous estiment le plus en ne budgetant que hôtels et repas.',
       },
       {
-        q: 'Quand les hotels sont ils les moins chers ?',
-        a: 'Hors decembre to mars sur les cotes sud et ouest, et hors grandes fetes, les tarifs baissent. Le pic de la cote est differe alignez region balneaire et saison pour un meilleur rapport qualite prix.',
+        q: 'Quand les hôtels sont ils les moins chers ?',
+        a: 'Hors décembre à mars sur les côtes sud et ouest, et hors grandes fêtes, les tarifs baissent. Le pic de la côte est diffère alignez région balnéaire et saison pour un meilleur rapport qualité prix.',
       },
       {
         q: 'Quel est le cours euro sri lanka ?',
-        a: 'Sri lanka euro et euro sri lanka rupee varient chaque jour. Payez en LKR. Hotel sri lanka dans nos devis. Nous ne sommes pas un ticker euro to lkr.',
+        a: 'Sri lanka euro et euro sri lanka rupee varient chaque jour. Payez en LKR. Hôtel sri lanka dans nos devis. Nous ne sommes pas un ticker euro à lkr.',
       },
       {
-        q: 'Combien coute un voyage au sri lanka ?',
-        a: 'Voyage au sri lanka prix depend des personnes, hotels et saison. Un circuit sri lanka prive avec chauffeur est souvent plus clair qu’un collage Booking plus taxis.',
+        q: 'Combien coûte un voyage au sri lanka ?',
+        a: 'Voyage au sri lanka prix dépend des personnes, hôtels et saison. Un circuit sri lanka privé avec chauffeur est souvent plus clair qu’un collage Booking plus taxis.',
       },
     ],
     ctaTitle: 'Obtenez un devis clair pour vos dates',
-    ctaBody: 'Indiquez nous votre periode, la taille du groupe et le rythme souhaite nous tracerons un itineraire prive avec inclusions transparentes avant toute reservation.',
+    ctaBody: 'Indiquez nous votre période, la taille du groupe et le rythme souhaite nous tracerons un itinéraire privé avec inclusions transparentes avant toute réservation.',
     ctaLabel: 'Demander un devis',
     relatedTours: [
       { pageId: 'tour5', label: 'Circuit de 5 jours au Sri Lanka' },
-      { pageId: 'tour7', label: 'Circuit prive de 7 jours au Sri Lanka' },
+      { pageId: 'tour7', label: 'Circuit privé de 7 jours au Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destElla', label: 'Ella' },
       { pageId: 'destGalle', label: 'Galle' },
     ],
     relatedGuides: [
-      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur prive' },
+      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur privé' },
       { pageId: 'guideFood', label: 'Guide gastronomique du Sri Lanka' },
     ],
   },
 
   it: {
     h1: 'Budget e cambio euro Sri Lanka: costi reali di un viaggio privato',
-    lead: 'Lo Sri Lanka resta una delle destinazioni asiatiche dal miglior rapporto qualita prezzo, ma “economico” dipende del tutto da come viaggiate un tour privato con autista non e nella stessa fascia dei bus da backpacker, e sapere dove finiscono davvero i soldi evita sorprese.',
+    lead: 'Lo Sri Lanka resta una delle destinazioni asiatiche dal miglior rapporto qualità prezzo, ma “economico” dipende del tutto da come viaggiate un tour privato con autista non e nella stessa fascia dei bus da backpacker, e sapere dove finiscono davvero i soldi evita sorprese.',
     heroAlt: 'Appunti e mappa per pianificare un viaggio in Sri Lanka con budget',
     sections: [
       {
         title: 'Quanto costa davvero un giorno in Sri Lanka',
-        body: 'Un viaggio privato di fascia media si aggira tipicamente sui 80 to 150 USD a persona al giorno quando alloggio, pasti, autista privato condiviso e principali biglietti d’ingresso sono medi su una settimana. Chi viaggia low cost mangiando locale e dormendo in guest house semplici puo tenere cibo e letto sotto i 40 to 50 USD al giorno, ma trasporti e ticket dei parchi si sommano.\n\nLodge di lusso, hotel spa nell’entroterra collinare e camp safari esclusivi spingono il quotidiano ben oltre i 250 USD. La cifra utile non e una sola “media” e il mix di stile di trasporto, standard alberghiero e quanti siti a pagamento visitate.',
+        body: 'Un viaggio privato di fascia media si aggira tipicamente sui 80 a 150 USD a persona al giorno quando alloggio, pasti, autista privato condiviso e principali biglietti d’ingresso sono medi su una settimana. Chi viaggia low cost mangiando locale e dormendo in guest house semplici può tenere cibo e letto sotto i 40 a 50 USD al giorno, ma trasporti e ticket dei parchi si sommano.\n\nLodge di lusso, hotel spa nell’entroterra collinare e camp safari esclusivi spingono il quotidiano ben oltre i 250 USD. La cifra utile non e una sola “media” e il mix di stile di trasporto, standard alberghiero e quanti siti a pagamento visitate.',
       },
       {
         title: 'Trasporti: la voce che ridisegna il budget',
-        body: 'Bus e treni pubblici costano poco, ma consumano tempo e limitano quanto dell’isola vedete con agio in una settimana. Un’auto privata climatizzata con autista guida anglofono costa di piu al giorno, ma spesso conviene a due quattro persone, con tempi porta a porta, soste flessibili e senza bagagli da gestire.\n\nCarburante, pasti dell’autista e suo pernottamento di solito sono nel preventivo del tour; verificate cosa e incluso per non confrontare una tariffa “solo auto” con un pacchetto completo.',
+        body: 'Bus e treni pubblici costano poco, ma consumano tempo e limitano quanto dell’isola vedete con agio in una settimana. Un’auto privata climatizzata con autista guida anglofono costa di più al giorno, ma spesso conviene a due quattro persone, con tempi porta a porta, soste flessibili e senza bagagli da gestire.\n\nCarburante, pasti dell’autista e suo pernottamento di solito sono nel preventivo del tour; verificate cosa è incluso per non confrontare una tariffa “solo auto” con un pacchetto completo.',
       },
       {
         title: 'Fasce cibo e alloggio',
-        body: 'Un pranzo rice and curry sostanzioso in un locale tipico costa spesso pochi dollari; i ristoranti turistici a Galle, Ella e nelle localita balneari chiedono di piu, soprattutto per seafood e piatti occidentali. La colazione e spesso inclusa.\n\nCamere doppie pulite restano molto accessibili fuori alta stagione; ville boutique e hotel heritage a Galle Fort o nelle piantagioni di te sono all’altro estremo. Dicembre to marzo sulle coste sud e ovest e quando i prezzi salgono piu in fretta prenotate presto o spostate le date se potete.',
+        body: 'Un pranzo rice and curry sostanzioso in un locale tipico costa spesso pochi dollari; i ristoranti turistici a Galle, Ella e nelle località balneari chiedono di più, soprattutto per seafood e piatti occidentali. La colazione e spesso inclusa.\n\nCamere doppie pulite restano molto accessibili fuori alta stagione; ville boutique e hotel heritage a Galle Fort o nelle piantagioni di te sono all’altro estremo. Dicembre a marzo sulle coste sud e ovest e quando i prezzi salgono più in fretta prenotate presto o spostate le date se potete.',
       },
       {
         title: 'Biglietti ed esperienze che si accumulano',
-        body: 'I ticket per stranieri a Sigiriya, al Tempio del Dente, alle grotte di Dambulla e nei grandi parchi nazionali sono distinti dai tariffe locali e tra le uscite di cassa piu evidenti di un itinerario culturale o wildlife. Yala e parchi simili richiedono anche il noleggio del jeep oltre al biglietto del parco.\n\nWhale watching, corsi di cucina, prenotazioni sul treno panoramico e attivita opzionali vanno nel budget di viaggio perche la media giornaliera resti onesta.',
+        body: 'I ticket per stranieri a Sigiriya, al Tempio del Dente, alle grotte di Dambulla e nei grandi parchi nazionali sono distinti dai tariffe locali e tra le uscite di cassa più evidenti di un itinerario culturale o wildlife. Yala e parchi simili richiedono anche il noleggio del jeep oltre al biglietto del parco.\n\nWhale watching, corsi di cucina, prenotazioni sul treno panoramico e attività opzionali vanno nel budget di viaggio perché la media giornaliera resti onesta.',
       },
       {
         title: 'Contanti, carte e cambio euro (rupia srilankese)',
-        body: 'La valuta e la rupia srilankese (LKR). Non pubblichiamo un euro rate in tempo reale: il cambio varia ogni giorno. Gli ATM sono diffusi in citta e zone turistiche; villaggi piu piccoli e alcuni hotel rurali preferiscono ancora contanti in rupie. Le principali carte funzionano in molti hotel e ristoranti grandi, raramente nelle piccole trattorie e per le mance.\n\nPortate un mix contanti/carta, tenete una piccola scorta per mance e offerte ai templi, ed evitate di cambiare grosse somme ai peggiori tassi aeroportuali se potete aspettare una banca o un cambio affidabile a Colombo o Negombo.',
+        body: 'La valuta e la rupia srilankese (LKR). Non pubblichiamo un euro rate in tempo reale: il cambio varia ogni giorno. Gli ATM sono diffusi in città e zone turistiche; villaggi più piccoli e alcuni hotel rurali preferiscono ancora contanti in rupie. Le principali carte funzionano in molti hotel e ristoranti grandi, raramente nelle piccole trattorie e per le mance.\n\nPortate un mix contanti/carta, tenete una piccola scorta per mance e offerte ai templi, ed evitate di cambiare grosse somme ai peggiori tassi aeroportuali se potete aspettare una banca o un cambio affidabile a Colombo o Negombo.',
       },
       {
-        title: 'Dove spendere di piu (o di meno) aiuta davvero',
-        body: 'Investire in un autista affidabile e hotel mid range con buone recensioni migliora di solito il viaggio piu che alzare ogni pasto. Risparmiare sulla qualita del jeep safari o correre i siti UNESCO per guadagnare un giorno costa spesso piu delusione che denaro.\n\nViaggiare in mezza stagione, condividere il veicolo in tre o quattro e combinare siti vicini in un giorno (Sigiriya con Dambulla, ad esempio) sono i modi piu puliti per tutelare il valore senza svuotare l’itinerario.',
+        title: 'Dove spendere di più (o di meno) aiuta davvero',
+        body: 'Investire in un autista affidabile e hotel mid range con buone recensioni migliora di solito il viaggio più che alzare ogni pasto. Risparmiare sulla qualità del jeep safari o correre i siti UNESCO per guadagnare un giorno costa spesso più delusione che denaro.\n\nViaggiare in mezza stagione, condividere il veicolo in tre o quattro e combinare siti vicini in un giorno (Sigiriya con Dambulla, ad esempio) sono i modi più puliti per tutelare il valore senza svuotare l’itinerario.',
       },
     ],
     faq: [
@@ -280,19 +280,19 @@ export const BUDGET_GUIDE: ArticleContent = {
       },
       {
         q: 'Quanti contanti portare in Sri Lanka?',
-        a: 'Molti prelevano rupie dagli ATM secondo necessita e tengono una riserva modesta in USD o carta. Prevedete contanti per mance, piccoli ristoranti, mercati e alcuni sportelli; gli hotel spesso accettano carte.',
+        a: 'Molti prelevano rupie dagli ATM secondo necessità e tengono una riserva modesta in USD o carta. Prevedete contanti per mance, piccoli ristoranti, mercati e alcuni sportelli; gli hotel spesso accettano carte.',
       },
       {
         q: 'Un autista privato conviene anche in budget?',
-        a: 'Per coppie o piccoli gruppi che coprono piu regioni in una settimana, un’auto privata condivisa costa spesso meno a persona del tempo e dei taxi del trasporto pubblico, con molta piu flessibilita.',
+        a: 'Per coppie o piccoli gruppi che coprono più regioni in una settimana, un’auto privata condivisa costa spesso meno a persona del tempo e dei taxi del trasporto pubblico, con molta più flessibilità.',
       },
       {
-        q: 'Qual e il costo imprevisto piu grande?',
-        a: 'I biglietti per stranieri nei grandi siti culturali e parchi nazionali, piu il noleggio del jeep safari, sono cio che i visitatori sottostimano di piu se calcolano solo hotel e pasti.',
+        q: 'Qual e il costo imprevisto più grande?',
+        a: 'I biglietti per stranieri nei grandi siti culturali e parchi nazionali, più il noleggio del jeep safari, sono ciò che i visitatori sottostimano di più se calcolano solo hotel e pasti.',
       },
       {
-        q: 'Quando gli hotel sono piu economici?',
-        a: 'Fuori da dicembre to marzo sulle coste sud e ovest, e lontano dalle grandi festivita, le tariffe scendono. Il picco della costa est e diverso allineate regione balneare e stagione per un miglior valore.',
+        q: 'Quando gli hotel sono più economici?',
+        a: 'Fuori da dicembre a marzo sulle coste sud e ovest, e lontano dalle grandi festività, le tariffe scendono. Il picco della costa est e diverso allineate regione balneare e stagione per un miglior valore.',
       },
       {
         q: 'Pubblicate il cambio sterlina rupia di oggi?',
@@ -318,136 +318,136 @@ export const BUDGET_GUIDE: ArticleContent = {
 
   es: {
     h1: 'Presupuesto y moneda Sri Lanka: costes reales de un viaje privado',
-    lead: 'Sri Lanka sigue siendo uno de los destinos asiaticos con mejor relacion calidad precio, pero “barato” depende por completo de como viajen un circuito privado con chofer no esta en el mismo tramo que los buses de mochilero, y saber adonde va el dinero evita sorpresas.',
+    lead: 'Sri Lanka sigue siendo uno de los destinos asiáticos con mejor relación calidad precio, pero “barato” depende por completo de como viajen un circuito privado con chofer no está en el mismo tramo que los buses de mochilero, y saber adonde va el dinero evita sorpresas.',
     heroAlt: 'Notas y mapa para planificar un viaje a Sri Lanka con presupuesto',
     sections: [
       {
-        title: 'Lo que cuesta de verdad un dia en Sri Lanka',
-        body: 'Un viaje privado de gama media suele situarse en torno a 80 to 150 USD por persona y dia cuando alojamiento, comidas, chofer privado compartido y las principales entradas se promedian en una semana. Quien viaja con presupuesto comiendo local y en pensiones sencillas puede mantener comida y cama bajo 40 to 50 USD al dia, pero transporte y tickets de parque suman.\n\nLodges de lujo, hoteles spa en la zona de te y campamentos safari exclusivos empujan el diario muy por encima de 250 USD. La cifra util no es un solo “promedio” es la mezcla de transporte, estandar hotelero y cuantos sitios de pago visitan.',
+        title: 'Lo que cuesta de verdad un día en Sri Lanka',
+        body: 'Un viaje privado de gama media suele situarse en torno a 80 a 150 USD por persona y día cuando alojamiento, comidas, chofer privado compartido y las principales entradas se promedian en una semana. Quien viaja con presupuesto comiendo local y en pensiones sencillas puede mantener comida y cama bajo 40 a 50 USD al día, pero transporte y tickets de parque suman.\n\nLodges de lujo, hoteles spa en la zona de te y campamentos safari exclusivos empujan el diario muy por encima de 250 USD. La cifra útil no es un solo “promedio” es la mezcla de transporte, estándar hotelero y cuantos sitios de pago visitan.',
       },
       {
         title: 'Transporte: la partida que redefine el presupuesto',
-        body: 'Autobuses y trenes publicos son baratos, pero consumen tiempo y limitan cuanto ven con comodidad en una semana. Un coche privado con aire y chofer guia anglofono cuesta mas al dia, pero a menudo sale razonable entre dos y cuatro personas, con tiempos puerta a puerta, paradas flexibles y sin lios de maletas.\n\nCombustible, comidas del chofer y su alojamiento suelen ir en el presupuesto del tour; confirmen que esta incluido para no comparar una tarifa “solo coche” con un paquete completo.',
+        body: 'Autobuses y trenes públicos son baratos, pero consumen tiempo y limitan cuanto ven con comodidad en una semana. Un coche privado con aire y chofer guía anglofono cuesta más al día, pero a menudo sale razonable entre dos y cuatro personas, con tiempos puerta a puerta, paradas flexibles y sin lios de maletas.\n\nCombustible, comidas del chofer y su alojamiento suelen ir en el presupuesto del tour; confirmen que está incluido para no comparar una tarifa “solo coche” con un paquete completo.',
       },
       {
         title: 'Rangos de comida y alojamiento',
-        body: 'Un almuerzo rice and curry abundante en un local tipico suele costar pocos dolares; los restaurantes turisticos en Galle, Ella y pueblos de playa cobran mas, sobre todo marisco y platos occidentales. El desayuno suele estar incluido.\n\nHabitaciones dobles limpias siguen siendo muy asequibles fuera de temporada alta; villas boutique y hoteles patrimoniales en Galle Fort o fincas de te estan en el otro extremo. Diciembre a marzo en las costas sur y oeste es cuando mas suben los precios reserven pronto o muevan fechas si pueden.',
+        body: 'Un almuerzo rice and curry abundante en un local típico suele costar pocos dólares; los restaurantes turísticos en Galle, Ella y pueblos de playa cobran más, sobre todo marisco y platos occidentales. El desayuno suele estar incluido.\n\nHabitaciones dobles limpias siguen siendo muy asequibles fuera de temporada alta; villas boutique y hoteles patrimoniales en Galle Fort o fincas de te están en el otro extremo. Diciembre a marzo en las costas sur y oeste es cuando más suben los precios reserven pronto o muevan fechas si pueden.',
       },
       {
         title: 'Entradas y experiencias que suman',
-        body: 'Los tickets para extranjeros en Sigiriya, el Templo del Diente, las cuevas de Dambulla y los grandes parques nacionales van aparte de las tarifas locales y son de los gastos mas notables de un itinerario cultural o de fauna. Yala y parques similares tambien implican alquiler de jeep ademas de la entrada al parque.\n\nAvistamiento de ballenas, clases de cocina, reservas del tren panoramico y actividades opcionales deben entrar en el presupuesto para que el promedio diario sea honesto.',
+        body: 'Los tickets para extranjeros en Sigiriya, el Templo del Diente, las cuevas de Dambulla y los grandes parques nacionales van aparte de las tarifas locales y son de los gastos más notables de un itinerario cultural o de fauna. Yala y parques similares también implican alquiler de jeep además de la entrada al parque.\n\nAvistamiento de ballenas, clases de cocina, reservas del tren panorámico y actividades opcionales deben entrar en el presupuesto para que el promedio diario sea honesto.',
       },
       {
         title: 'Efectivo, tarjetas y moneda (rupia de Sri Lanka)',
-        body: 'La moneda de Sri Lanka es la rupia (LKR). Hay cajeros en ciudades y zonas turisticas; pueblos pequenos y algunos hoteles rurales siguen prefiriendo efectivo en rupias. Las tarjetas principales funcionan en muchos hoteles y restaurantes grandes; en comedores pequenos y propinas, a menudo no.\n\nRupia sri lanka euro y rupias sri lanka a euros cambian cada dia. Cotizamos el viaje a sri lanka, no un ticker. Lleven mezcla de efectivo y tarjeta, una pequena reserva para propinas y donativos en templos, y eviten cambiar grandes sumas a los peores tipos del aeropuerto si pueden esperar a un banco o casa de cambio seria en Colombo o Negombo.',
+        body: 'La moneda de Sri Lanka es la rupia (LKR). Hay cajeros en ciudades y zonas turísticas; pueblos pequeños y algunos hoteles rurales siguen prefiriendo efectivo en rupias. Las tarjetas principales funcionan en muchos hoteles y restaurantes grandes; en comedores pequeños y propinas, a menudo no.\n\nRupia sri lanka euro y rupias sri lanka a euros cambian cada día. Cotizamos el viaje a sri lanka, no un ticker. Lleven mezcla de efectivo y tarjeta, una pequeña reserva para propinas y donativos en templos, y eviten cambiar grandes sumas a los peores tipos del aeropuerto si pueden esperar a un banco o casa de cambio seria en Colombo o Negombo.',
       },
       {
-        title: 'Donde gastar mas (o menos) ayuda de verdad',
-        body: 'Invertir en un chofer fiable y hoteles de gama media con buenas resenas suele mejorar el viaje mas que subir cada comida. Ahorrar en la calidad del jeep de safari o precipitar sitios UNESCO para ganar un dia suele costar mas decepcion que dinero.\n\nViajar en temporada intermedia, compartir vehiculo entre tres o cuatro y combinar sitios cercanos el mismo dia (Sigiriya con Dambulla, por ejemplo) son las formas mas limpias de proteger el valor sin vaciar el itinerario.',
+        title: 'Donde gastar más (o menos) ayuda de verdad',
+        body: 'Invertir en un chofer fiable y hoteles de gama media con buenas reseñas suele mejorar el viaje más que subir cada comida. Ahorrar en la calidad del jeep de safari o precipitar sitios UNESCO para ganar un día suele costar más decepción que dinero.\n\nViajar en temporada intermedia, compartir vehículo entre tres o cuatro y combinar sitios cercanos el mismo día (Sigiriya con Dambulla, por ejemplo) son las formas más limpias de proteger el valor sin vaciar el itinerario.',
       },
     ],
     faq: [
       {
         q: 'Es caro Sri Lanka para turistas?',
-        a: 'Es de gama media en el sur de Asia: comida local y alojamiento sencillo son baratos; entradas para extranjeros, transporte privado y hoteles de playa en temporada alta suben el total. Un presupuesto claro evita la mayoria de sorpresas.',
+        a: 'Es de gama media en el sur de Asia: comida local y alojamiento sencillo son baratos; entradas para extranjeros, transporte privado y hoteles de playa en temporada alta suben el total. Un presupuesto claro evita la mayoría de sorpresas.',
       },
       {
         q: 'Cuanto efectivo llevar a Sri Lanka?',
-        a: 'Muchos sacan rupias en cajeros segun necesidad y guardan una reserva modesta en USD o tarjeta. Planifiquen efectivo para propinas, restaurantes pequenos, mercados y algunas taquillas; los hoteles suelen aceptar tarjeta.',
+        a: 'Muchos sacan rupias en cajeros según necesidad y guardan una reserva modesta en USD o tarjeta. Planifiquen efectivo para propinas, restaurantes pequeños, mercados y algunas taquillas; los hoteles suelen aceptar tarjeta.',
       },
       {
         q: 'Compensa un chofer privado con presupuesto ajustado?',
-        a: 'Para parejas o grupos pequenos que cubren varias regiones en una semana, un coche privado compartido suele costar menos por persona que el tiempo y los taxis del transporte publico, con mucha mas flexibilidad.',
+        a: 'Para parejas o grupos pequeños que cubren varias regiones en una semana, un coche privado compartido suele costar menos por persona que el tiempo y los taxis del transporte público, con mucha más flexibilidad.',
       },
       {
-        q: 'Cual es el gasto imprevisto mas grande?',
-        a: 'Las entradas para extranjeros en grandes sitios culturales y parques nacionales, mas el alquiler del jeep de safari, son lo que mas subestiman quienes solo presupuestan hoteles y comidas.',
+        q: 'Cual es el gasto imprevisto más grande?',
+        a: 'Las entradas para extranjeros en grandes sitios culturales y parques nacionales, más el alquiler del jeep de safari, son lo que más subestiman quienes solo presupuestan hoteles y comidas.',
       },
       {
-        q: 'Cuando estan mas baratos los hoteles?',
-        a: 'Fuera de diciembre to marzo en las costas sur y oeste, y lejos de fiestas importantes, bajan las tarifas. El pico de la costa este es distinto alineen region de playa y temporada para mejor valor.',
+        q: 'Cuando están más baratos los hoteles?',
+        a: 'Fuera de diciembre a marzo en las costas sur y oeste, y lejos de fiestas importantes, bajan las tarifas. El pico de la costa este es distinto alineen región de playa y temporada para mejor valor.',
       },
       {
         q: 'Como va rupia sri lanka euro?',
-        a: 'Rupias sri lanka a euros y rupia sri lanka euro varian cada dia. Pagad en LKR. No publicamos un tipo en vivo.',
+        a: 'Rupias sri lanka a euros y rupia sri lanka euro varían cada día. Pagad en LKR. No publicamos un tipo en vivo.',
       },
     ],
     ctaTitle: 'Consigan un presupuesto claro para sus fechas',
-    ctaBody: 'Cuentenos ventana de viaje, tamano del grupo y ritmo esbozaremos un itinerario privado con inclusiones transparentes antes de reservar.',
+    ctaBody: 'Cuéntenos ventana de viaje, tamaño del grupo y ritmo esbozaremos un itinerario privado con inclusiones transparentes antes de reservar.',
     ctaLabel: 'Solicitar presupuesto',
     relatedTours: [
-      { pageId: 'tour5', label: 'Tour de 5 dias por Sri Lanka' },
-      { pageId: 'tour7', label: 'Tour privado de 7 dias por Sri Lanka' },
+      { pageId: 'tour5', label: 'Tour de 5 días por Sri Lanka' },
+      { pageId: 'tour7', label: 'Tour privado de 7 días por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destElla', label: 'Ella' },
       { pageId: 'destGalle', label: 'Galle' },
     ],
     relatedGuides: [
-      { pageId: 'guidePrivateDriver', label: 'Guia del chofer privado' },
-      { pageId: 'guideFood', label: 'Guia gastronomica de Sri Lanka' },
+      { pageId: 'guidePrivateDriver', label: 'Guía del chofer privado' },
+      { pageId: 'guideFood', label: 'Guía gastronómica de Sri Lanka' },
     ],
   },
 
   pl: {
-    h1: 'Budzet i waluta Sri Lanka: realne koszty prywatnej podrozy',
-    lead: 'Sri Lanka nadal nalezy do atrakcyjniejszych cenowo destynacji Azji, ale „tanio” zalezy wylacznie od sposobu podrozowania prywatny tour z kierowca to inny przedzial kosztow niz autobusy dla backpackerow, a wiedza, dokad ida pieniadze, pozwala planowac bez niespodzianek.',
-    heroAlt: 'Notatki i mapa do planowania budzetu podrozy na Sri Lanke',
+    h1: 'Budżet i waluta Sri Lanka: realne koszty prywatnej podróży',
+    lead: 'Sri Lanka nadal należy do atrakcyjniejszych cenowo destynacji Azji, ale „tanio” zależy wyłącznie od sposobu podróżowania prywatny tour z kierowca to inny przedział kosztów niż autobusy dla backpackerow, a wiedza, dokąd idą pieniądze, pozwala planować bez niespodzianek.',
+    heroAlt: 'Notatki i mapa do planowania budżetu podróży na Sri Lanke',
     sections: [
       {
-        title: 'Ile naprawde kosztuje dzien na Sri Lance',
-        body: 'Prywatna podroz w srednim standardzie to zwykle ok. 80 to 150 USD na osobe dziennie, gdy noclegi, posilki, wspolny prywatny kierowca i glowne bilety wstepu usredni sie w tygodniu. Podrozujacy budzetowo, jedzacy lokalnie i nocujacy w prostych guesthouse’ach, czesto utrzymuja jedzenie i nocleg ponizej 40 to 50 USD dziennie transport i bilety do parkow i tak sie sumuja.\n\nLuksusowe lodge’e, hotele spa w kraju herbaty i ekskluzywne obozy safari winduja dzien wyraznie powyzej 250 USD. Przydatna nie jest jedna „srednia”, lecz mix stylu transportu, standardu hoteli i liczby platnych atrakcji.',
+        title: 'Ile naprawdę kosztuje dzień na Sri Lance',
+        body: 'Prywatna podróż w średnim standardzie to zwykle ok. 80 do 150 USD na osobę dziennie, gdy noclegi, posiłki, wspólny prywatny kierowca i główne bilety wstępu usredni się w tygodniu. Podróżujący budzetowo, jedzący lokalnie i nocujacy w prostych guesthouse’ach, często utrzymują jedzenie i nocleg poniżej 40 do 50 USD dziennie transport i bilety do parków i tak się sumują.\n\nLuksusowe lodge’e, hotele spa w kraju herbaty i ekskluzywne obozy safari winduja dzień wyraźnie powyżej 250 USD. Przydatna nie jest jedna „średnia”, lecz mix stylu transportu, standardu hoteli i liczby płatnych atrakcji.',
       },
       {
-        title: 'Transport: pozycja, ktora zmienia budzet',
-        body: 'Autobusy i pociagi publiczne sa tanie, ale zjadaja czas i ograniczaja, ile wyspy zobaczycie wygodnie w tydzien. Prywatny klimatyzowany samochod z anglojezycznym kierowca przewodnikiem kosztuje wiecej dziennie, lecz przy dwoch to czterech osobach czesto wychodzi rozsadnie z dojazdami door to door, elastycznymi postojami i bez kombinowania z bagazem.\n\nPaliwo, posilki kierowcy i jego nocleg zwykle sa w ofercie touru; upewnijcie sie, co jest wliczone, by nie porownywac stawki „sam samochod” z pelnym pakietem.',
+        title: 'Transport: pozycja, która zmienia budżet',
+        body: 'Autobusy i pociągi publiczne są tanie, ale zjadają czas i ograniczają, ile wyspy zobaczycie wygodnie w tydzień. Prywatny klimatyzowany samochód z anglojęzycznym kierowca przewodnikiem kosztuje więcej dziennie, lecz przy dwóch to czterech osobach często wychodzi rozsądnie z dojazdami door to door, elastycznymi postojami i bez kombinowania z bagażem.\n\nPaliwo, posiłki kierowcy i jego nocleg zwykle są w ofercie touru; upewnijcie się, co jest wliczone, by nie porównywać stawki „sam samochód” z pełnym pakietem.',
       },
       {
-        title: 'Zakresy cen jedzenia i noclegow',
-        body: 'Sycacy lunch rice and curry w lokalnym miejscu czesto kosztuje kilka dolarow; restauracje turystyczne w Galle, Ella i nad plazami biora wiecej, zwlaszcza za owoce morza i dania zachodnie. Sniadanie bywa wliczone.\n\nCzyste pokoje dwuosobowe poza szczytem sezonu sa bardzo przystepne; boutique’owe wille i hotele heritage w Galle Fort lub na herbacianych plantacjach to drugi biegun. Grudzien–marzec na poludniu i zachodzie to najszybszy wzrost cen rezerwujcie wczesnie lub przesuncie terminy, jesli mozecie.',
+        title: 'Zakresy cen jedzenia i noclegów',
+        body: 'Sycacy lunch rice and curry w lokalnym miejscu często kosztuje kilka dolarów; restauracje turystyczne w Galle, Ella i nad plażami biorą więcej, zwłaszcza za owoce morza i dania zachodnie. Śniadanie bywa wliczone.\n\nCzyste pokoje dwuosobowe poza szczytem sezonu są bardzo przystępne; boutique’owe wille i hotele heritage w Galle Fort lub na herbacianych plantacjach to drugi biegun. Grudzień–marzec na południu i zachodzie to najszybszy wzrost cen rezerwujcie wcześnie lub przesuncie terminy, jeśli możecie.',
       },
       {
-        title: 'Bilety i atrakcje, ktore sie sumuja',
-        body: 'Bilety dla cudzoziemcow do Sigiriya, Swiatyni Zeba, jaskin Dambulli i duzych parkow narodowych sa osobne od stawek lokalnych i naleza do najbardziej odczuwalnych wydatkow trasy kulturowej lub przyrodniczej. Yala i podobne parki wymagaja tez wynajmu jeepa ponad oplate wstepu.\n\nWhale watching, kursy gotowania, rezerwacje miejsc w panoramicznym pociagu i atrakcje opcjonalne powinny znalezc sie w budzecie, by srednia dzienna byla uczciwa.',
+        title: 'Bilety i atrakcje, które się sumują',
+        body: 'Bilety dla cudzoziemców do Sigiriya, Świątyni Zęba, jaskiń Dambulli i dużych parków narodowych są osobne od stawek lokalnych i należą do najbardziej odczuwalnych wydatków trasy kulturowej lub przyrodniczej. Yala i podobne parki wymagają też wynajmu jeepa ponad opłatę wstępu.\n\nWhale watching, kursy gotowania, rezerwacje miejsc w panoramicznym pociągu i atrakcje opcjonalne powinny znaleźć się w budżecie, by średnia dzienna była uczciwa.',
       },
       {
-        title: 'Gotowka, karty i waluta (rupia lankijska)',
-        body: 'Waluta Sri Lanki to rupia lankijska (LKR). Bankomaty sa powszechne w miastach i miejscowosciach turystycznych; mniejsze wsie i niektore hotele wiejskie wciaz wola gotowke w rupiach. Glowne karty dzialaja w wielu hotelach i wiekszych restauracjach; w malych barach i przy napiwkach czesto nie.\n\nNoscie mix gotowki i karty, trzymajcie drobna rezerwe na napiwki i datki w swiatyniach, i unikajcie wymiany duzych kwot po najgorszych kursach na lotnisku, jesli mozecie poczekac na bank lub rzetelna kantor w Colombo albo Negombo.',
+        title: 'Gotówką, karty i waluta (rupia lankijska)',
+        body: 'Waluta Sri Lanki to rupia lankijska (LKR). Bankomaty są powszechne w miastach i miejscowościach turystycznych; mniejsze wsie i niektóre hotele wiejskie wciąż wola gotówkę w rupiach. Główne karty działają w wielu hotelach i większych restauracjach; w małych barach i przy napiwkach często nie.\n\nNoscie mix gotówki i karty, trzymajcie drobna rezerwę na napiwki i datki w świątyniach, i unikajcie wymiany dużych kwot po najgorszych kursach na lotnisku, jeśli możecie poczekać na bank lub rzetelna kantor w Colombo albo Negombo.',
       },
       {
-        title: 'Gdzie wydawac wiecej (lub mniej) naprawde pomaga',
-        body: 'Wydatki na rzetelnego prywatnego kierowce i hotele mid range z dobrymi opiniami zwykle poprawiaja podroz bardziej niz podnoszenie kazdego posilku. Oszczedzanie na jakosci jeepa safari lub pedzenie przez obiekty UNESCO, by „zaoszczedzic dzien”, czesto kosztuje wiecej rozczarowania niz gotowki.\n\nPodroz w sezonie przejsciowym, dzielenie auta na trzy to cztery osoby i laczenie bliskich atrakcji jednego dnia (np. Sigiriya z Dambulla) to najczystsze sposoby chronic wartosc bez ogolacania trasy.',
+        title: 'Gdzie wydawać więcej (lub mniej) naprawdę pomaga',
+        body: 'Wydatki na rzetelnego prywatnego kierowcę i hotele mid range z dobrymi opiniami zwykle poprawiają podróż bardziej niż podnoszenie każdego posiłku. Oszczędzanie na jakości jeepa safari lub pedzenie przez obiekty UNESCO, by „zaoszczędzić dzień”, często kosztuje więcej rozczarowania niż gotówki.\n\nPodroz w sezonie przejściowym, dzielenie auta na trzy to cztery osoby i łączenie bliskich atrakcji jednego dnia (np. Sigiriya z Dambulla) to najczystsze sposoby chronić wartość bez ogolacania trasy.',
       },
     ],
     faq: [
       {
-        q: 'Czy Sri Lanka jest droga dla turystow?',
-        a: 'To srednia polka w Azji Poludniowej: lokalne jedzenie i proste noclegi sa tanie, a bilety dla cudzoziemcow, prywatny transport i hotele plazowe w szczycie sezonu podnosza sume. Jasna wycena ogranicza niespodzianki.',
+        q: 'Czy Sri Lanka jest droga dla turystów?',
+        a: 'To średnia polka w Azji Południowej: lokalne jedzenie i proste noclegi są tanie, a bilety dla cudzoziemców, prywatny transport i hotele plażowe w szczycie sezonu podnoszą sumę. Jasna wycena ogranicza niespodzianki.',
       },
       {
-        q: 'Ile gotowki zabrac na Sri Lanke?',
-        a: 'Wielu wyplaca rupie z bankomatow w miare potrzeb i trzyma skromna rezerwe w USD lub na karcie. Zaplanujcie gotowke na napiwki, male restauracje, targi i niektore kasy; hotele czesto biora karty.',
+        q: 'Ile gotówki zabrać na Sri Lanke?',
+        a: 'Wielu wypłaca rupie z bankomatów w miarę potrzeb i trzyma skromna rezerwę w USD lub na karcie. Zaplanujcie gotówkę na napiwki, małe restauracje, targi i niektóre kasy; hotele często biorą karty.',
       },
       {
-        q: 'Czy prywatny kierowca ma sens przy budzecie?',
-        a: 'Dla par lub malych grup obejmujacych kilka regionow w tydzien wspolne prywatne auto czesto wychodzi taniej na osobe niz czas i taksowki przy transporcie publicznym przy znacznie wiekszej elastycznosci.',
+        q: 'Czy prywatny kierowca ma sens przy budżecie?',
+        a: 'Dla par lub małych grup obejmujących kilka regionów w tydzień wspólne prywatne auto często wychodzi taniej na osobę niż czas i taksówki przy transporcie publicznym przy znacznie większej elastyczności.',
       },
       {
-        q: 'Jaki jest najwiekszy nieoczekiwany koszt?',
-        a: 'Bilety dla cudzoziemcow do duzych obiektow kulturowych i parkow narodowych oraz wynajem jeepa safari to koszty, ktore turysci najczesciej zanizaja, liczac tylko hotele i posilki.',
+        q: 'Jaki jest największy nieoczekiwany koszt?',
+        a: 'Bilety dla cudzoziemców do dużych obiektów kulturowych i parków narodowych oraz wynajem jeepa safari to koszty, które turyści najczęściej zanizaja, licząc tylko hotele i posiłki.',
       },
       {
-        q: 'Kiedy hotele na Sri Lance sa najtansze?',
-        a: 'Poza grudniem to marcem na poludniu i zachodzie oraz z dala od duzych swiat ceny spadaja. Szczyt na wschodnim wybrzezu wypada inaczej dopasujcie region plazowy do sezonu.',
+        q: 'Kiedy hotele na Sri Lance są najtańsze?',
+        a: 'Poza grudniem to marcem na południu i zachodzie oraz z dala od dużych świat ceny spadają. Szczyt na wschodnim wybrzeżu wypada inaczej dopasujcie region plażowy do sezonu.',
       },
       {
         q: 'Czy publikujecie dzisiejszy kurs funta do rupii?',
-        a: 'Kurs funta do rupii sri lankijskiej zmienia sie codziennie. Na wyspie placi sie w rupiach. Wyceniamy wakacje, nie przesylamy pieniedzy z Wielkiej Brytanii.',
+        a: 'Kurs funta do rupii sri lankijskiej zmienia się codziennie. Na wyspie płaci się w rupiach. Wyceniamy wakacje, nie przesyłamy pieniędzy z Wielkiej Brytanii.',
       },
     ],
-    ctaTitle: 'Uzyskajcie jasna wycene na Wasze terminy',
-    ctaBody: 'Podajcie okno podrozy, liczbe osob i tempo naszkicujemy prywatna trase z przejrzystymi skladowymi przed rezerwacja.',
-    ctaLabel: 'Popros o wycene',
+    ctaTitle: 'Uzyskajcie jasna wycenę na Wasze terminy',
+    ctaBody: 'Podajcie okno podróży, liczbę osób i tempo naszkicujemy prywatna trasę z przejrzystymi składowymi przed rezerwacja.',
+    ctaLabel: 'Poproś o wycenę',
     relatedTours: [
       { pageId: 'tour5', label: '5 dniowa wycieczka po Sri Lance' },
       { pageId: 'tour7', label: '7 dniowa prywatna wycieczka po Sri Lance' },

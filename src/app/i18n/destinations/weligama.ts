@@ -52,28 +52,28 @@ export const WELIGAMA_DEST: ArticleContent = {
     ],
   },
   de: {
-    h1: 'Weligama, Sri Lanka: Anfanger Surf und Sudkustenbucht',
+    h1: 'Weligama, Sri Lanka: Anfänger Surf und Sudkustenbucht',
     lead:
-      'Weligama liegt an der Sudkuste zwischen Galle und Mirissa. Das deutsche Suchinteresse steigt, weil die Bucht zu den zuverlassigsten Anfanger Surfstranden der Insel zahlt  Fischerstadt Feeling und kurzer Weg zur Walbeobachtung in Mirissa und zum Galle Fort.',
-    heroAlt: 'Bucht und Surfstrand von Weligama an Sri Lankas Sudkuste',
+      'Weligama liegt an der Südküste zwischen Galle und Mirissa. Das deutsche Suchinteresse steigt, weil die Bucht zu den zuverlässigsten Anfänger Surfstranden der Insel zahlt  Fischerstadt Feeling und kurzer Weg zur Walbeobachtung in Mirissa und zum Galle Fort.',
+    heroAlt: 'Bucht und Surfstrand von Weligama an Sri Lankas Südküste',
     sections: [
       {
         title: 'Warum Surfer und Einsteiger Weligama wahlen',
-        body: 'Der lange, vergleichsweise sanfte Beachbreak eignet sich fur Kurse und Longboard, wenn der Sudwestmonsun ruht (etwa November to April). Weniger hufeisenformig als Hiriketiya, weniger Walhafen als Mirissa  eine Arbeitsbucht mit Stelzenfischern in der Nahe und Gastehausern hinter dem Sand.',
+        body: 'Der lange, vergleichsweise sanfte Beachbreak eignet sich für Kurse und Longboard, wenn der Südwestmonsun ruht (etwa November bis April). Weniger hufeisenformig als Hiriketiya, weniger Walhafen als Mirissa  eine Arbeitsbucht mit Stelzenfischern in der Nahe und Gastehäusern hinter dem Sand.',
       },
       {
         title: 'Mit Mirissa und Galle kombinieren',
-        body: 'Mirissa ist 10 to 15 Minuten die Kuste entlang fur Boote in der Walsaison. Galle Fort ist ein entspannter halber Tag. Viele Privatreisen nutzen Weligama als einzige Strandbasis, statt Nachte auf drei Sudkustenorte zu verteilen.',
+        body: 'Mirissa ist 10 bis 15 Minuten die Küste entlang für Boote in der Walsaison. Galle Fort ist ein entspannter halber Tag. Viele Privatreisen nutzen Weligama als einzige Strandbasis, statt Nächte auf drei Sudkustenorte zu verteilen.',
       },
       {
         title: 'Saison',
-        body: 'Am besten im trockenen Sudkustenfenster. Im Sudwestmonsun kann die Brandung harter und der Regen haufiger sein  dann Ostkuste oder Weligama kurz halten.',
+        body: 'Am besten im trockenen Sudkustenfenster. Im Südwestmonsun kann die Brandung harter und der Regen häufiger sein  dann Ostküste oder Weligama kurz halten.',
       },
     ],
     faq: [
       {
         q: 'Weligama oder Mirissa?',
-        a: 'Weligama fur Anfanger Surf und eine breitere Bucht. Mirissa fur den Haupt Walhafen und die kompaktere Restaurantmeile.',
+        a: 'Weligama für Anfänger Surf und eine breitere Bucht. Mirissa für den Haupt Walhafen und die kompaktere Restaurantmeile.',
       },
       {
         q: 'Kann eine 7 Tage Reise Weligama enthalten?',
@@ -82,7 +82,7 @@ export const WELIGAMA_DEST: ArticleContent = {
     ],
     ctaTitle: 'Private Rundreise in Weligama ausklingen lassen',
     ctaBody: 'Sagen Sie uns, ob Surfkurse, ruhiges Baden oder Mix mit Galle und Mirissa.',
-    ctaLabel: 'Sudkuste planen',
+    ctaLabel: 'Südküste planen',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Rundreise' },
       { pageId: 'galleDay', label: 'Galle Tagestour' },
@@ -98,37 +98,37 @@ export const WELIGAMA_DEST: ArticleContent = {
     ],
   },
   fr: {
-    h1: 'Weligama Sri Lanka : surf debutant et baie du sud',
+    h1: 'Weligama Sri Lanka : surf débutant et baie du sud',
     lead:
-      'Weligama se situe entre Galle et Mirissa. La baie est l’une des plages de surf debutant les plus fiables de l’ile, avec un village de pecheurs et un saut facile vers les baleines de Mirissa et le fort de Galle.',
-    heroAlt: 'Baie et plage de surf de Weligama, cote sud du Sri Lanka',
+      'Weligama se situe entre Galle et Mirissa. La baie est l’une des plages de surf débutant les plus fiables de l’ile, avec un village de pêcheurs et un saut facile vers les baleines de Mirissa et le fort de Galle.',
+    heroAlt: 'Baie et plage de surf de Weligama, côte sud du Sri Lanka',
     sections: [
       {
         title: 'Pourquoi Weligama pour le surf',
-        body: 'La longue vague de plage, relativement douce, convient aux cours et au longboard quand la mousson du sud ouest est absente (environ novembre to avril). Moins intime qu’Hiriketiya, moins « port baleines » que Mirissa : une baie travaillee, pecheurs sur echasses a proximite, guesthouses derriere le sable.',
+        body: 'La longue vague de plage, relativement douce, convient aux cours et au longboard quand la mousson du sud ouest est absente (environ novembre à avril). Moins intime qu’Hiriketiya, moins « port baleines » que Mirissa : une baie travaillée, pêcheurs sur échasses à proximité, guesthouses derrière le sable.',
       },
       {
         title: 'Combiner avec Mirissa et Galle',
-        body: 'Mirissa est a 10 to 15 minutes pour les bateaux en saison des baleines. Le fort de Galle se fait en demi journee. Beaucoup de circuits prives utilisent Weligama comme seule base plage plutot que d’eparpiller les nuits sur trois villes du sud.',
+        body: 'Mirissa est à 10 à 15 minutes pour les bateaux en saison des baleines. Le fort de Galle se fait en demi journée. Beaucoup de circuits privés utilisent Weligama comme seule base plage plutôt que d’éparpiller les nuits sur trois villes du sud.',
       },
       {
-        title: 'Dans un circuit prive',
-        body: 'Apres Ella ou Yala, Weligama est une finale sud logique en saison seche. En aout, la mer peut etre agitee : verifiez la meteo ou basculez vers l’est.',
+        title: 'Dans un circuit privé',
+        body: 'Après Ella ou Yala, Weligama est une finale sud logique en saison sèche. En août, la mer peut être agitée : vérifiez la météo ou basculez vers l’est.',
       },
     ],
     faq: [
       {
-        q: 'Weligama convient elle aux debutants en surf ?',
-        a: 'Oui, c’est l’une des baies les plus adaptees aux cours, surtout de novembre a avril. Les ecoles et locations de planches sont nombreuses le long de la plage.',
+        q: 'Weligama convient elle aux débutants en surf ?',
+        a: 'Oui, c’est l’une des baies les plus adaptées aux cours, surtout de novembre a avril. Les écoles et locations de planches sont nombreuses le long de la plage.',
       },
       {
         q: 'Weligama ou Mirissa pour dormir ?',
-        a: 'Weligama pour le surf et un rythme un peu plus village. Mirissa pour les bateaux baleines et une ambiance plus nocturne. Les deux sont a quelques minutes.',
+        a: 'Weligama pour le surf et un rythme un peu plus village. Mirissa pour les bateaux baleines et une ambiance plus nocturne. Les deux sont à quelques minutes.',
       },
     ],
-    ctaTitle: 'Finir le circuit a Weligama',
+    ctaTitle: 'Finir le circuit à Weligama',
     ctaBody: 'Nous calons Galle, le train et le safari pour arriver sur la baie aux bonnes dates de mer.',
-    ctaLabel: 'Planifier la cote sud',
+    ctaLabel: 'Planifier la côte sud',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit 7 jours' },
       { pageId: 'tour10', label: 'Circuit 10 jours' },
@@ -144,40 +144,40 @@ export const WELIGAMA_DEST: ArticleContent = {
     ],
   },
   es: {
-    h1: 'Weligama Sri Lanka: surf para principiantes y bahia del sur',
+    h1: 'Weligama Sri Lanka: surf para principiantes y bahía del sur',
     lead:
-      'Weligama esta entre Galle y Mirissa. La bahia es una de las playas de surf para principiantes mas fiables de la isla, con pueblo pesquero y salto facil a las ballenas de Mirissa y al Fuerte de Galle.',
-    heroAlt: 'Bahia y playa de surf de Weligama, costa sur de Sri Lanka',
+      'Weligama esta entre Galle y Mirissa. La bahía es una de las playas de surf para principiantes más fiables de la isla, con pueblo pesquero y salto fácil a las ballenas de Mirissa y al Fuerte de Galle.',
+    heroAlt: 'Bahía y playa de surf de Weligama, costa sur de Sri Lanka',
     sections: [
       {
         title: 'Por que Weligama para surf',
-        body: 'La ola larga de playa, relativamente suave, encaja con clases y longboard cuando el monzon del suroeste no aprieta (aprox. noviembre to abril). Menos intima que Hiriketiya, menos «puerto de ballenas» que Mirissa.',
+        body: 'La ola larga de playa, relativamente suave, encaja con clases y longboard cuando el monzón del suroeste no aprieta (aprox. noviembre a abril). Menos íntima que Hiriketiya, menos «puerto de ballenas» que Mirissa.',
       },
       {
         title: 'Combinar con Mirissa y Galle',
-        body: 'Mirissa queda a 10 to 15 minutos para los barcos en temporada de ballenas. El Fuerte de Galle se hace en media jornada. Muchos circuitos privados usan Weligama como unica base de playa.',
+        body: 'Mirissa queda a 10 a 15 minutos para los barcos en temporada de ballenas. El Fuerte de Galle se hace en media jornada. Muchos circuitos privados usan Weligama como única base de playa.',
       },
       {
         title: 'La temporada en Weligama',
-        body: 'La mejor epoca suele coincidir con la temporada seca de la costa sur, de noviembre a abril. Durante el monzon del suroeste puede llover mas y el mar estar agitado; en esos meses conviene comprobar las condiciones o acortar la estancia.',
+        body: 'La mejor época suele coincidir con la temporada seca de la costa sur, de noviembre a abril. Durante el monzón del suroeste puede llover más y el mar estar agitado; en esos meses conviene comprobar las condiciones o acortar la estancia.',
       },
     ],
     faq: [
       {
         q: 'Weligama o Mirissa para dormir?',
-        a: 'Weligama para surf y ritmo de pueblo. Mirissa para barcos de ballenas y mas ambiente nocturno. Estan a unos minutos.',
+        a: 'Weligama para surf y ritmo de pueblo. Mirissa para barcos de ballenas y más ambiente nocturno. Están a unos minutos.',
       },
       {
-        q: 'Un circuito de 7 dias puede incluir Weligama?',
-        a: 'Si como final de playa despues de Sigiriya, Kandy, Ella y un safari, no como primera noche tras CMB.',
+        q: 'Un circuito de 7 días puede incluir Weligama?',
+        a: 'Si como final de playa después de Sigiriya, Kandy, Ella y un safari, no como primera noche tras CMB.',
       },
     ],
     ctaTitle: 'Terminar el circuito en Weligama',
-    ctaBody: 'Calzamos Galle, el tren y el safari para llegar a la bahia con mar a favor.',
+    ctaBody: 'Calzamos Galle, el tren y el safari para llegar a la bahía con mar a favor.',
     ctaLabel: 'Planificar la costa sur',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuito 7 dias' },
-      { pageId: 'tour10', label: 'Circuito 10 dias' },
+      { pageId: 'tour7', label: 'Circuito 7 días' },
+      { pageId: 'tour10', label: 'Circuito 10 días' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Mirissa' },
@@ -186,41 +186,41 @@ export const WELIGAMA_DEST: ArticleContent = {
     ],
     relatedGuides: [
       { pageId: 'guideBeaches', label: 'Playas' },
-      { pageId: 'marketSpain', label: 'Desde Espana' },
+      { pageId: 'marketSpain', label: 'Desde España' },
     ],
   },
   pl: {
-    h1: 'Weligama Sri Lanka: surf dla poczatkujacych i zatoka poludnia',
+    h1: 'Weligama Sri Lanka: surf dla początkujących i zatoka południa',
     lead:
-      'Weligama lezy miedzy Galle a Mirissa. Zatoka to jedna z pewniejszych plaz do nauki surfingu, z rybackim miasteczkiem i krotkim skokiem do wielorybow w Mirissie oraz Fortu Galle.',
-    heroAlt: 'Zatoka i plaza surfingowa Weligama, poludnie Sri Lanki',
+      'Weligama leży między Galle a Mirissa. Zatoka to jedna z pewniejszych plaż do nauki surfingu, z rybackim miasteczkiem i krótkim skokiem do wielorybów w Mirissie oraz Fortu Galle.',
+    heroAlt: 'Zatoka i plaża surfingowa Weligama, południe Sri Lanki',
     sections: [
       {
         title: 'Dlaczego Weligama na surf',
-        body: 'Dluga, wzglednie lagodna fala plazowa pasuje do lekcji i longboardu, gdy monsun poludniowo zachodni nie dokucza (ok. listopad to kwiecien).',
+        body: 'Długa, względnie łagodna fala plażowa pasuje do lekcji i longboardu, gdy monsun południowo zachodni nie dokucza (ok. od listopada do kwietnia).',
       },
       {
-        title: 'Laczenie z Mirissa i Tangalle',
-        body: 'Mirissa to 10 to 15 minut na lodzie w sezonie wielorybow. Tangalle i Hiriketiya sa dalej na wschod, spokojniejsze. Wiele prywatnych tras uzywa Weligamy jako jednej bazy plazowej.',
+        title: 'Łączenie z Mirissa i Tangalle',
+        body: 'Mirissa to 10 do 15 minut na lodzie w sezonie wielorybów. Tangalle i Hiriketiya są dalej na wschód, spokojniejsze. Wiele prywatnych tras używa Weligamy jako jednej bazy plażowej.',
       },
       {
         title: 'Sezon w Weligamie',
-        body: 'Najlepsze warunki zwykle panuja w suchej porze na poludniu, od listopada do kwietnia. Podczas monsunu poludniowo-zachodniego czesciej pada, a morze bywa wzburzone. Przed rezerwacja lekcji surfingu sprawdzcie lokalne warunki.',
+        body: 'Najlepsze warunki zwykle panują w suchej porze na południu, od listopada do kwietnia. Podczas monsunu południowo-zachodniego częściej pada, a morze bywa wzburzone. Przed rezerwacja lekcji surfingu sprawdźcie lokalne warunki.',
       },
     ],
     faq: [
       {
         q: 'Weligama czy Mirissa na nocleg?',
-        a: 'Weligama na surf i rytm miasteczka. Mirissa na lodzie wielorybow i wiecej wieczornego zycia. Sa kilka minut od siebie.',
+        a: 'Weligama na surf i rytm miasteczka. Mirissa na lodzie wielorybów i więcej wieczornego życia. Są kilka minut od siebie.',
       },
       {
-        q: 'Czy 7 dniowa wycieczka moze obejmowac Welgame?',
-        a: 'Tak jako plazowe zakonczenie po Sigiriyi, Kandy, Elli i safari, a nie jako pierwsza noc po CMB.',
+        q: 'Czy 7 dniowa wycieczka może obejmować Welgame?',
+        a: 'Tak jako plażowe zakończenie po Sigiriyi, Kandy, Elli i safari, a nie jako pierwsza noc po CMB.',
       },
     ],
-    ctaTitle: 'Skonczyc objazd w Weligamie',
-    ctaBody: 'Dopasujemy Galle, pociag i safari, by dojechac do zatoki przy dobrym morzu.',
-    ctaLabel: 'Zaplanuj poludnie',
+    ctaTitle: 'Skończyć objazd w Weligamie',
+    ctaBody: 'Dopasujemy Galle, pociąg i safari, by dojechać do zatoki przy dobrym morzu.',
+    ctaLabel: 'Zaplanuj południe',
     relatedTours: [
       { pageId: 'tour7', label: 'Wycieczka 7 dni' },
       { pageId: 'tour10', label: 'Wycieczka 10 dni' },
@@ -231,19 +231,19 @@ export const WELIGAMA_DEST: ArticleContent = {
       { pageId: 'destHiriketiya', label: 'Hiriketiya' },
     ],
     relatedGuides: [
-      { pageId: 'guideBeaches', label: 'Plaze' },
+      { pageId: 'guideBeaches', label: 'Plażę' },
       { pageId: 'marketPoland', label: 'Z Polski' },
     ],
   },
   it: {
     h1: 'Weligama Sri Lanka: surf per principianti e baia del sud',
     lead:
-      'Weligama e tra Galle e Mirissa. La baia e una delle spiagge da surf per principianti piu affidabili dell’isola, con villaggio di pescatori e salto breve alle balene di Mirissa e al Forte di Galle.',
+      'Weligama e tra Galle e Mirissa. La baia è una delle spiagge da surf per principianti più affidabili dell’isola, con villaggio di pescatori e salto breve alle balene di Mirissa e al Forte di Galle.',
     heroAlt: 'Baia e spiaggia da surf di Weligama, costa sud dello Sri Lanka',
     sections: [
       {
-        title: 'Perche Weligama per il surf',
-        body: 'L’onda lunga di spiaggia, relativamente dolce, va bene per lezioni e longboard quando il monsone sud ovest e assente (circa novembre to aprile).',
+        title: 'Perché Weligama per il surf',
+        body: 'L’onda lunga di spiaggia, relativamente dolce, va bene per lezioni e longboard quando il monsone sud ovest e assente (circa novembre a aprile).',
       },
       {
         title: 'Unire Weligama a Mirissa e Galle',
@@ -251,16 +251,16 @@ export const WELIGAMA_DEST: ArticleContent = {
       },
       {
         title: 'La stagione a Weligama',
-        body: 'Il periodo migliore coincide di solito con la stagione secca della costa sud, da novembre ad aprile. Durante il monsone sud ovest le onde possono essere piu forti e le piogge piu frequenti; controllate le condizioni locali prima di prenotare una lezione.',
+        body: 'Il periodo migliore coincide di solito con la stagione secca della costa sud, da novembre ad aprile. Durante il monsone sud ovest le onde possono essere più forti e le piogge più frequenti; controllate le condizioni locali prima di prenotare una lezione.',
       },
     ],
     faq: [
       {
         q: 'Weligama o Mirissa per dormire?',
-        a: 'Weligama per il surf e un ritmo da villaggio. Mirissa per le barche delle balene e piu vita serale. Sono a pochi minuti.',
+        a: 'Weligama per il surf e un ritmo da villaggio. Mirissa per le barche delle balene e più vita serale. Sono a pochi minuti.',
       },
       {
-        q: 'Un tour di 7 giorni puo includere Weligama?',
+        q: 'Un tour di 7 giorni può includere Weligama?',
         a: 'Si come finale al mare dopo Sigiriya, Kandy, Ella e un safari, non come prima notte dopo CMB.',
       },
     ],

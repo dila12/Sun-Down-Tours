@@ -18,7 +18,7 @@ export const it: Dict = {
       loading: 'Caricamento...',
       planTour: 'Pianifica il tuo viaggio in Sri Lanka',
       bookNow: 'Prenota ora',
-      readMore: 'Scopri di piu',
+      readMore: 'Scopri di più',
       signUp: 'Iscriviti',
       sendMessage: 'Invia messaggio',
       viewTour: 'Vedi il tour',
@@ -34,7 +34,7 @@ export const it: Dict = {
       emailPlaceholder: 'La tua e mail',
       rights: 'Tutti i diritti riservati.',
       dayTours: 'Escursioni giornaliere',
-      multiDayTours: 'Tour di piu giorni',
+      multiDayTours: 'Tour di più giorni',
       destination: 'Destinazioni',
       packages: 'Tour',
       travelGuides: 'Guide di viaggio',
@@ -69,7 +69,7 @@ export const it: Dict = {
       jobConsultant: 'Consulente senior',
     },
     consent: {
-      title: 'La tua privacy e importante',
+      title: 'La tua privacy è importante',
       subtitle: 'Preferenze di analisi',
       message:
         "Utilizziamo cookie di analisi facoltativi per capire come i visitatori usano il nostro sito e migliorare i nostri tour e servizi. Puoi accettare o rifiutare i cookie di analisi in qualsiasi momento.",
@@ -93,14 +93,14 @@ export const it: Dict = {
       tourType: 'Tipo di tour',
       overview: 'Panoramica del tour',
       highlights: 'Punti salienti del tour',
-      whoIsFor: 'A chi e adatto questo tour',
+      whoIsFor: 'A chi è adatto questo tour',
       bestTimeNote: 'Periodo migliore',
       plan: 'Programma del tour',
       day: 'Giorno',
       included: 'Incluso',
       excluded: 'Non incluso',
       relatedEyebrow: 'Potrebbe interessarti anche...',
-      relatedTitle: 'Tour piu apprezzati',
+      relatedTitle: 'Tour più apprezzati',
       exploreGraphTitle: 'Pianifica questo viaggio',
       exploreGraphLead: 'Continua con destinazioni, guide e ristoranti collegati a questo tour.',
       exploreDestinations: 'Destinazioni di questo itinerario',
@@ -136,7 +136,7 @@ export const it: Dict = {
       dateRequired: 'Data obbligatoria',
       groupTitle: 'Prenotazione di gruppo',
       groupText:
-        'Per gruppi di 7 o piu viaggiatori i prezzi online non sono disponibili. Il nostro team preparera un itinerario su misura e vi offrira la migliore tariffa di gruppo.',
+        'Per gruppi di 7 o più viaggiatori i prezzi online non sono disponibili. Il nostro team preparerà un itinerario su misura e vi offrirà la migliore tariffa di gruppo.',
       groupHintPre: 'Prenotazione immediata? Seleziona',
       groupHintPost: 'viaggiatori o meno qui sopra.',
       emailTeam: 'Scrivi al nostro team',
@@ -196,25 +196,25 @@ export const it: Dict = {
       almostFullLead: 'Quasi al completo',
       almostFullDetail: 'Questa data si sta riempiendo in frettacompleta ora per bloccarla. Ancora disponibile online.',
       demandBookSoon: 'Ancora prenotabile onlineassicura questa data ora.',
-      softUrgencyLead: 'Le date piu richieste finiscono in fretta',
-      softUrgencyDetail: 'I tour privati si esauriscono presto nei giorni piu richiesti.',
+      softUrgencyLead: 'Le date più richieste finiscono in fretta',
+      softUrgencyDetail: 'I tour privati si esauriscono presto nei giorni più richiesti.',
       popularDates: 'Date popolari',
       blockedTitle: 'Al completo',
       blockedText:
         'Questa data di partenza e al completo. Contattaci per una lista d’attesa o un’altra data.',
       peakTitle: 'Alta richiesta',
       peakText:
-        'I sabati sono spesso al completo per i tour privati multi giorno. Scrivici per verificare la disponibilita.',
+        'I sabati sono spesso al completo per i tour privati multi giorno. Scrivici per verificare la disponibilità.',
       confirmLead: 'Soggetto a conferma',
       confirmDetail: 'Confermeremo il tuo autista privato entro 24 ore dalla prenotazione.',
       tryAnotherDate: 'Oppure scegli un’altra data sopra per prenotare online.',
       processing: 'Elaborazione in corso...',
       toastProcessing: 'Elaborazione della prenotazione...',
       toastPleaseWait: 'Attendere prego',
-      toastSuccess: 'La tua prenotazione e stata completata con successo!',
+      toastSuccess: 'La tua prenotazione è stata completata con successo!',
       toastConfirmed: 'Prenotazione confermata',
       toastErrorMsg:
-        'Si e verificato un errore durante l’elaborazione della prenotazione. Riprova piu tardi.',
+        'Si e verificato un errore durante l’elaborazione della prenotazione. Riprova più tardi.',
       toastFailed: 'Prenotazione non riuscita',
     },
   },
@@ -248,9 +248,9 @@ export const it: Dict = {
       whereQ: 'Dove inizia un tour privato dello Sri Lanka?',
       whereA:
         'La maggior parte dei tour privati inizia con il ritiro all aeroporto Bandaranaike (CMB) di Katunayake, oppure in hotel a Colombo o Negombo. L autista guida vi aspetta li. Sundown Tours ha sede a Waskaduwa, Kalutara, sulla costa ovest. Non dovete guidare.',
-      whenQ: 'Qual e il periodo migliore per visitare lo Sri Lanka?',
+      whenQ: 'Qual è il periodo migliore per visitare lo Sri Lanka?',
       whenA:
-        'Da dicembre ad aprile e il periodo migliore per il sud e l ovest, tra cui Galle, Mirissa e Bentota. Da maggio a settembre e di solito meglio la costa est, incluso Trincomalee. Triangolo culturale e colline si visitano tutto l anno, e adattiamo il percorso al mese del viaggio.',
+        'Da dicembre ad aprile è il periodo migliore per il sud e l ovest, tra cui Galle, Mirissa e Bentota. Da maggio a settembre e di solito meglio la costa est, incluso Trincomalee. Triangolo culturale e colline si visitano tutto l anno, e adattiamo il percorso al mese del viaggio.',
       bookQ: 'Come prenoto un tour privato dello Sri Lanka?',
       bookA:
         'Inviate date, numero di viaggiatori e interessi su WhatsApp. Sundown Tours risponde entro 24 ore con itinerario, tempi di guida e un prezzo chiaro per il tour privato con autista guida. Potete usare anche il modulo di contatto in questa pagina.',
@@ -271,7 +271,7 @@ export const it: Dict = {
       yala: 'Safari a Yala',
       yalaAlt: 'Safari nel Parco Nazionale di Yala',
       kandy: 'Kandy',
-      kandyAlt: 'Citta culturale di Kandy in Sri Lanka',
+      kandyAlt: 'Città culturale di Kandy in Sri Lanka',
       dambulla: 'Dambulla',
       dambullaAlt: 'Tempio rupestre di Dambulla',
       galle: 'Galle',
@@ -279,7 +279,7 @@ export const it: Dict = {
     },
 
     popular: {
-      title: 'Tour Sri Lanka piu richiesti',
+      title: 'Tour Sri Lanka più richiesti',
       tour7: 'Tour Sri Lanka 7 giorni',
       tour8: 'Tour privato 8 giorni',
       ellaDay: 'Escursione giornaliera Ella',
@@ -288,8 +288,8 @@ export const it: Dict = {
     packages: {
       tag: 'TOUR',
       title: 'Scopri i nostri migliori tour',
-      subtitle: 'Scegli tra i nostri tour piu venduti in Sri Lanka o personalizza la tua esperienza privata.',
-      multiDay: 'Tour di piu giorni',
+      subtitle: 'Scegli tra i nostri tour più venduti in Sri Lanka o personalizza la tua esperienza privata.',
+      multiDay: 'Tour di più giorni',
       day: 'Escursioni giornaliere',
     },
     about: {
@@ -354,11 +354,11 @@ export const it: Dict = {
         a: 'Si. Tutti i tour sono su misura. Dicci date, ritmo e interessi (safari, colline del te, spiagge, famiglia) e costruiamo l’itinerario intorno a te.',
       },
       {
-        q: 'Qual e il periodo migliore per un viaggio in Sri Lanka dall’Europa?',
+        q: 'Qual è il periodo migliore per un viaggio in Sri Lanka dall’Europa?',
         a: 'Lo Sri Lanka e visitabile tutto l’anno. Coste sud e ovest: da dicembre ad aprile; costa est: di solito da maggio a settembre. Adattiamo il tour privato al monsone del tuo mese di viaggio.',
       },
       {
-        q: 'Quale pacchetto e meglio per una prima visita?',
+        q: 'Quale pacchetto è meglio per una prima visita?',
         a: 'La maggior parte dei viaggiatori italiani sceglie 7, 8 o 10 giorni: Triangolo Culturale (Sigiriya, Kandy), colline (Ella, Nuwara Eliya), safari e spiaggia.',
       },
       {
@@ -371,7 +371,7 @@ export const it: Dict = {
       },
       {
         q: 'Quanti giorni servono per un tour in Sri Lanka?',
-        a: 'Sette, otto o dieci giorni coprono il Triangolo Culturale, le colline, un safari e la spiaggia. Quattordici giorni lasciano piu tempo al nord o alla costa est.',
+        a: 'Sette, otto o dieci giorni coprono il Triangolo Culturale, le colline, un safari e la spiaggia. Quattordici giorni lasciano più tempo al nord o alla costa est.',
       },
       {
         q: 'Fate tour di gruppo o tour privati?',
@@ -395,7 +395,7 @@ export const it: Dict = {
     features: {
       f1Title: 'Pacchetti tour Sri Lanka a prezzi accessibili',
       f1Desc:
-        'Offriamo tour privati, pacchetti su misura e viaggi con autista accessibili per ogni budget, senza compromessi su comfort, sicurezza e qualita.',
+        'Offriamo tour privati, pacchetti su misura e viaggi con autista accessibili per ogni budget, senza compromessi su comfort, sicurezza e qualità.',
       f2Title: 'Autisti guida professionali e servizio personalizzato',
       f2Desc:
         'I nostri esperti autisti guida garantiscono un\u2019esperienza sicura, comoda e personalizzata, coprendo Sigiriya, Kandy, Ella, Yala e Galle.',
@@ -428,7 +428,7 @@ export const it: Dict = {
     lead: "Dai tour privati e le escursioni giornaliere alle prenotazioni alberghiere e ai biglietti del treno, gestiamo ogni dettaglio della tua vacanza in Sri Lanka.",
     items: {
       s1Title: 'Tour privati in Sri Lanka',
-      s1Desc: 'Tour privati di piu giorni con autista guida dedicato: cultura, fauna, montagne e spiagge.',
+      s1Desc: 'Tour privati di più giorni con autista guida dedicato: cultura, fauna, montagne e spiagge.',
       s2Title: 'Servizio autista privato',
       s2Desc: "Veicoli climatizzati confortevoli con autista autorizzato che parla inglese per l'intero viaggio.",
       s3Title: 'Pacchetti vacanza su misura',
@@ -458,12 +458,12 @@ export const it: Dict = {
     breadcrumb: 'Tour',
     eyebrow: 'Tour privati',
     title: 'Pacchetti tour Sri Lanka e vacanze private',
-    lead: 'Confronta pacchetti di 7, 8 e 10 giorni e tour piu brevi. Ogni vacanza e privata, su misura e con autista guida localeniente pullman di gruppo.',
+    lead: 'Confronta pacchetti di 7, 8 e 10 giorni e tour più brevi. Ogni vacanza e privata, su misura e con autista guida localeniente pullman di gruppo.',
     faqTitle: 'Domande frequenti',
     faq: [
       {
         q: 'Questi tour in Sri Lanka sono privati?',
-        a: 'Si, ogni tour e 100% privato. Viaggi solo con il tuo gruppo, il tuo autista guida e il tuo veicolo, con la liberta di modificare l\u2019itinerario.',
+        a: 'Si, ogni tour e 100% privato. Viaggi solo con il tuo gruppo, il tuo autista guida e il tuo veicolo, con la libertà di modificare l\u2019itinerario.',
       },
       {
         q: 'Quanto costa un tour privato in Sri Lanka?',
@@ -471,7 +471,7 @@ export const it: Dict = {
       },
       {
         q: 'Quale tour e il migliore per chi visita per la prima volta?',
-        a: 'I nostri tour da 7 a 10 giorni sono ideali per la prima visita perche combinano cultura, fauna, montagne e spiagge in un itinerario equilibrato.',
+        a: 'I nostri tour da 7 a 10 giorni sono ideali per la prima visita perché combinano cultura, fauna, montagne e spiagge in un itinerario equilibrato.',
       },
       {
         q: 'Posso prenotare solo un autista privato, senza pacchetto hotel?',
@@ -485,7 +485,7 @@ export const it: Dict = {
     breadcrumb: 'Contatti',
     eyebrow: 'Contattaci',
     title: 'Pianifica il tuo viaggio in Sri Lanka',
-    lead: 'Raccontaci la tua vacanza da sogno in Sri Lanka e il nostro team locale ti rispondera entro 24 ore con un itinerario su misura.',
+    lead: 'Raccontaci la tua vacanza da sogno in Sri Lanka e il nostro team locale ti risponderà entro 24 ore con un itinerario su misura.',
     form: {
       name: 'Il tuo nome',
       email: 'La tua e mail',
@@ -495,9 +495,9 @@ export const it: Dict = {
       message: 'Il tuo messaggio',
       submit: 'Invia messaggio',
       sending: 'Invio in corso…',
-      success: 'Il tuo messaggio e stato inviato con successo!',
+      success: 'Il tuo messaggio è stato inviato con successo!',
       successToast: 'Messaggio inviato con successo!',
-      error: "Si e verificato un errore durante l'invio. Riprova piu tardi.",
+      error: "Si e verificato un errore durante l'invio. Riprova più tardi.",
       errorToast: 'Invio del messaggio non riuscito',
       nameRequired: 'Inserisci il tuo nome',
       emailRequired: 'Inserisci un’e mail valida',
@@ -509,7 +509,7 @@ export const it: Dict = {
     infoTitle: 'Informazioni di contatto',
     infoSubtitle: 'Parla direttamente con il nostro team di pianificazione in Sri Lanka.',
     address: 'No 302, Mahawaskaduwa, Waskaduwa, Kalutara North, Sri Lanka',
-    responseTime: 'Entro 24 ore di solito piu veloce su WhatsApp',
+    responseTime: 'Entro 24 ore di solito più veloce su WhatsApp',
     labels: {
       headquarters: 'Sede',
       phone: 'Telefono',
@@ -523,7 +523,7 @@ export const it: Dict = {
       tripadvisor: 'Leggi le recensioni TripAdvisor',
       maps: 'Apri Google Maps',
     },
-    trustTitle: 'Perche i viaggiatori ci scelgono',
+    trustTitle: 'Perché i viaggiatori ci scelgono',
     trust: {
       experts: 'Esperti locali dello Sri Lanka',
       tailored: 'Tour su misura',
@@ -534,11 +534,11 @@ export const it: Dict = {
     faq: [
       {
         q: 'Quanto velocemente rispondete alla mia richiesta?',
-        a: 'Rispondiamo a tutte le richieste entro 24 ore, di solito molto piu velocemente via WhatsApp.',
+        a: 'Rispondiamo a tutte le richieste entro 24 ore, di solito molto più velocemente via WhatsApp.',
       },
       {
         q: 'Posso contattarvi su WhatsApp?',
-        a: 'Si, WhatsApp e il modo piu rapido per contattarci. Scrivici in qualsiasi momento e il nostro team locale ti aiutera a pianificare il viaggio.',
+        a: 'Si, WhatsApp e il modo più rapido per contattarci. Scrivici in qualsiasi momento e il nostro team locale ti aiuterà a pianificare il viaggio.',
       },
     ],
   },
@@ -547,7 +547,7 @@ export const it: Dict = {
     header: 'Tour Sri Lanka 7 giorni',
     breadcrumb: 'Tour Sri Lanka 7 giorni',
     title: 'Tour privato in Sri Lanka di 7 giorni',
-    lead: "Vivi il meglio dello Sri Lanka in sette giorni: la fortezza rocciosa di Sigiriya, la citta sacra di Kandy, i paesaggi di Ella e un safari indimenticabile a Yala, il tutto con il tuo autista guida privato.",
+    lead: "Vivi il meglio dello Sri Lanka in sette giorni: la fortezza rocciosa di Sigiriya, la città sacra di Kandy, i paesaggi di Ella e un safari indimenticabile a Yala, il tutto con il tuo autista guida privato.",
     faqTitle: 'Domande frequenti',
     faq: [
       {
@@ -570,7 +570,7 @@ export const it: Dict = {
     title: 'Pagina non trovata',
     breadcrumb: '404',
     heading: 'Non abbiamo trovato questa pagina',
-    body: 'Il link puo essere vecchio, scritto male o la pagina e stata spostata. Usa i link qui sotto per continuare a pianificare il tuo tour privato in Sri Lanka.',
+    body: 'Il link può essere vecchio, scritto male o la pagina è stata spostata. Usa i link qui sotto per continuare a pianificare il tuo tour privato in Sri Lanka.',
     ctaHome: 'Torna alla home',
     ctaTours: 'Vedi i pacchetti tour',
     ctaContact: 'Contattaci',
@@ -593,26 +593,26 @@ export const it: Dict = {
     sec1P1:
       "Inviare una richiesta o ricevere un preventivo non ti impegna a viaggiare. Puoi ritirarti in qualsiasi momento prima del versamento di un acconto, senza costi.",
     sec1P2:
-      "Confermeremo per iscritto la disponibilita, i dettagli dell'itinerario e il prezzo totale prima di richiedere qualsiasi pagamento.",
+      "Confermeremo per iscritto la disponibilità, i dettagli dell'itinerario e il prezzo totale prima di richiedere qualsiasi pagamento.",
     sec2Title: '2. Acconti e conferma',
     sec2P1:
       "Per garantire le date, il veicolo e l'autista preferiti, potremmo richiedere un acconto. L'importo e la data di scadenza saranno indicati chiaramente nella conferma di prenotazione.",
     sec2P2:
-      "Il tour e considerato confermato una volta ricevuto l'acconto concordato e inviata la conferma scritta. Il saldo rimanente e generalmente dovuto prima o all'inizio del tour, come indicato nella conferma.",
+      "Il tour è considerato confermato una volta ricevuto l'acconto concordato e inviata la conferma scritta. Il saldo rimanente e generalmente dovuto prima o all'inizio del tour, come indicato nella conferma.",
     sec3Title: '3. Cancellazione da parte tua',
     sec3Intro:
       "Se devi cancellare una prenotazione confermata, contattaci il prima possibile. I rimborsi dipendono da quanto tempo prima cancelli:",
-    tier1Label: '14 giorni o piu prima della data di inizio del tour:',
+    tier1Label: '14 giorni o più prima della data di inizio del tour:',
     tier1Text: "rimborso completo di eventuali acconti versati",
     tier2Label: '7\u201313 giorni prima della data di inizio del tour:',
     tier2Text: "rimborso del 50% dell'acconto",
     tier3Label: 'Meno di 7 giorni prima della data di inizio, o mancata presentazione:',
     tier3Text: "l'acconto non e rimborsabile",
     sec3Note:
-      "Le commissioni bancarie o del fornitore di pagamento gia sostenute potranno essere dedotte da qualsiasi rimborso. I costi di terzi prepagati per tuo conto (biglietti dei parchi, acconti hotel, jeep safari, ecc.) vengono rimborsati solo se questi fornitori lo consentono.",
+      "Le commissioni bancarie o del fornitore di pagamento già sostenute potranno essere dedotte da qualsiasi rimborso. I costi di terzi prepagati per tuo conto (biglietti dei parchi, acconti hotel, jeep safari, ecc.) vengono rimborsati solo se questi fornitori lo consentono.",
     sec4Title: '4. Modifiche alla prenotazione',
     sec4P1:
-      "Cambi di data, adeguamenti del percorso e modifiche alla dimensione del gruppo sono spesso possibili con un preavviso e una disponibilita sufficienti. Le modifiche minori effettuate piu di 7 giorni prima del viaggio sono generalmente gestite senza costi aggiuntivi.",
+      "Cambi di data, adeguamenti del percorso e modifiche alla dimensione del gruppo sono spesso possibili con un preavviso e una disponibilità sufficienti. Le modifiche minori effettuate più di 7 giorni prima del viaggio sono generalmente gestite senza costi aggiuntivi.",
     sec4P2:
       "Modifiche importanti vicino alla data di partenza, o modifiche che richiedono la riprenotazione di servizi prepagati, possono comportare costi aggiuntivi. Spiegheremo sempre eventuali costi prima che tu confermi la modifica.",
     sec5Title: '5. Cancellazione o modifiche da parte di Sundown Tours',
@@ -620,15 +620,15 @@ export const it: Dict = {
       "Cancelliamo raramente tour confermati. Se dovessimo farlo per guasto del veicolo, malattia dell'autista o altro problema sotto il nostro controllo, offriremo un autista o veicolo alternativo, riprogrammeremo le date o rimborseremo integralmente gli importi versati per servizi non erogati.",
     sec6Title: '6. Causa di forza maggiore',
     sec6P1:
-      "Eventi che vanno oltre il nostro ragionevole controllo \u2014 come condizioni meteo estreme, disastri naturali, disordini civili, restrizioni sanitarie o divieti di viaggio governativi \u2014 possono influire sul tuo tour o sulla nostra capacita di operare su determinati percorsi.",
+      "Eventi che vanno oltre il nostro ragionevole controllo \u2014 come condizioni meteo estreme, disastri naturali, disordini civili, restrizioni sanitarie o divieti di viaggio governativi \u2014 possono influire sul tuo tour o sulla nostra capacità di operare su determinati percorsi.",
     sec6P2:
-      "In tali casi, collaboreremo in buona fede per riprogrammare il viaggio quando possibile. Se il viaggio non e praticabile, i rimborsi saranno gestiti in modo equo in base ai servizi gia forniti e ai costi non recuperabili dai fornitori.",
+      "In tali casi, collaboreremo in buona fede per riprogrammare il viaggio quando possibile. Se il viaggio non e praticabile, i rimborsi saranno gestiti in modo equo in base ai servizi già forniti e ai costi non recuperabili dai fornitori.",
     sec7Title: '7. Assicurazione di viaggio',
     sec7P1:
       "Raccomandiamo un'assicurazione di viaggio che copra cancellazione, spese mediche e interruzione del viaggio. I reclami assicurativi vengono gestiti direttamente tra te e il tuo assicuratore; possiamo fornire documentazione a supporto della richiesta, se necessario.",
     sec8Title: '8. Come richiedere una modifica o una cancellazione',
     sec8P1:
-      "Contattaci non appena i tuoi piani cambiano. Il modo piu rapido per raggiungerci e WhatsApp; l'e mail e indicata per registrazioni scritte.",
+      "Contattaci non appena i tuoi piani cambiano. Il modo più rapido per raggiungerci e WhatsApp; l'e mail e indicata per registrazioni scritte.",
     whatsappLabel: 'WhatsApp:',
     emailLabel: 'E mail:',
     locationLabel: 'Posizione:',
@@ -644,7 +644,7 @@ export const it: Dict = {
     intro:
       'Leggi i feedback recenti di viaggiatori che hanno prenotato tour privati con autista da noi. Le recensioni sotto arrivano dal nostro widget live e dal profilo TripAdvisor non inventiamo testimonianze ne valutazioni a stelle in questa pagina.',
     attribution:
-      'Ogni recensione e attribuita alla piattaforma in cui e stata pubblicata. Se lo schema delle recensioni compare nei risultati di ricerca, deve corrispondere alle recensioni visibili sulla piattaforma.',
+      'Ogni recensione e attribuita alla piattaforma in cui è stata pubblicata. Se lo schema delle recensioni compare nei risultati di ricerca, deve corrispondere alle recensioni visibili sulla piattaforma.',
     ctaTripadvisor: 'Apri le recensioni TripAdvisor',
     ctaWhatsapp: 'Scrivici su WhatsApp',
     ctaTours: 'Sfoglia i tour privati',
@@ -653,7 +653,7 @@ export const it: Dict = {
     widgetLoading: 'Caricamento recensioni…',
     topics: {
       toursTitle: 'Recensioni sui pacchetti tour',
-      toursBody: 'Itinerari privati di piu giorni che gli ospiti prenotano spesso dopo aver letto le recensioni.',
+      toursBody: 'Itinerari privati di più giorni che gli ospiti prenotano spesso dopo aver letto le recensioni.',
       toursLink: 'Vedi i pacchetti tour',
       safariTitle: 'Esperienze safari',
       safariBody: 'Pianifica Yala e le giornate wildlife con la nostra guida safari, poi conferma su WhatsApp.',
@@ -696,23 +696,23 @@ export const it: Dict = {
     h1: 'Dove mangiare in Sri Lanka: costa, Galle Fort e Sundown Beach Restaurant',
     breadcrumb: 'Ristoranti',
     intro:
-      'Mangiare bene in Sri Lanka non e una classifica unica dei «migliori ristoranti», ma abbinare il pasto alla costa, all’ora e a quanto volete ancora spostarvi dopo cena. Il riso e curry è il piatto quotidiano nell’entroterra; il pesce alla griglia definisce le coste sud e ovest; Galle Fort mescola sale coloniali e buon caffe. Questa pagina spiega dove i viaggiatori in tour privato mangiano davvero, poi elenca il menu completo del Sundown Beach Restaurant a Waskaduwala nostra cucina costiera tra Colombo e Galle.',
+      'Mangiare bene in Sri Lanka non e una classifica unica dei «migliori ristoranti», ma abbinare il pasto alla costa, all’ora e a quanto volete ancora spostarvi dopo cena. Il riso e curry è il piatto quotidiano nell’entroterra; il pesce alla griglia definisce le coste sud e ovest; Galle Fort mescola sale coloniali e buon caffè. Questa pagina spiega dove i viaggiatori in tour privato mangiano davvero, poi elenca il menu completo del Sundown Beach Restaurant a Waskaduwala nostra cucina costiera tra Colombo e Galle.',
     aroundTitle: 'Come si mangia durante un tour',
     aroundBody:
-      'In un tour con autista guida, il pranzo e di solito un riso e curry scelto per pulizia e ritmo, non una lunga sosta gourmet. La cena e la vera scelta: ristorante dell’hotel, grill in spiaggia o la citta in cui dormite. Prima di ordinare pesce intero o granchio, confermate se il prezzo e al chilo o a porzionela sorpresa piu comune sulla costa sud.\n\nI vegetariani se la cavano chiedendo curry di verdure senza pesce delle Maldive; i vegani devono dirlo chiaramente. Bevete acqua sigillata. Una mancia dal 5 al 10% basta se il servizio non e gia incluso.',
+      'In un tour con autista guida, il pranzo e di solito un riso e curry scelto per pulizia e ritmo, non una lunga sosta gourmet. La cena e la vera scelta: ristorante dell’hotel, grill in spiaggia o la città in cui dormite. Prima di ordinare pesce intero o granchio, confermate se il prezzo e al chilo o a porzionela sorpresa più comune sulla costa sud.\n\nI vegetariani se la cavano chiedendo curry di verdure senza pesce delle Maldive; i vegani devono dirlo chiaramente. Bevete acqua sigillata. Una mancia dal 5 al 10% basta se il servizio non e già incluso.',
     westTitle: 'Costa ovest: Negombo, Kalutara e Waskaduwa',
     westBody:
-      'La costa ovest e dove atterrano la maggior parte dei voli europei: il primo e l’ultimo pasto del viaggio accadono spesso qui. Negombo ha grill turistici vicino alla spiaggia; Colombo offre ristorazione in hotel e qualche buona sala di riso e curry. Tra Kalutara e Waskaduwa il pescato e localetonno, seer, gamberi e granchiocucinato in giornata.\n\nIl Sundown Beach Restaurant e su questo tratto (n. 302, Mahawaskaduwa, Waskaduwa). Gli ospiti dei nostri tour privati si fermano spesso per un pranzo di mare o un’ultima cena prima della partenza da CMB. Aperto tutti i giorni dalle 8:00 alle 22:00; prenotate al +94 70 629 3585.',
+      'La costa ovest è dove atterrano la maggior parte dei voli europei: il primo e l’ultimo pasto del viaggio accadono spesso qui. Negombo ha grill turistici vicino alla spiaggia; Colombo offre ristorazione in hotel e qualche buona sala di riso e curry. Tra Kalutara e Waskaduwa il pescato e localetonno, seer, gamberi e granchiocucinato in giornata.\n\nIl Sundown Beach Restaurant e su questo tratto (n. 302, Mahawaskaduwa, Waskaduwa). Gli ospiti dei nostri tour privati si fermano spesso per un pranzo di mare o un’ultima cena prima della partenza da CMB. Aperto tutti i giorni dalle 8:00 alle 22:00; prenotate al +94 70 629 3585.',
     southTitle: 'Costa sud e Galle Fort',
     southBody:
-      'Unawatuna, Mirissa e Tangalle sono i piu forti per il pesce semplicemente grigliato con lime, peperoncino e burro all’aglio. Dentro Galle Fort, antiche case olandesi uniscono spezie sri lankesi e tecnica internazionale; i prezzi salgono dentro le mura, la qualita e di solito affidabile. Combinate una mattina sui bastioni con il pranzo nel fort, o un pasto piu tardi sulla costa da Kalutara a Waskaduwa se risalite a nord.\n\nPer un’introduzione più ampia a hoppers, kottu e livelli di spezie leggete la nostra guida gastronomica. Il menu sotto e quello del Sundown Beach Restaurant, non un elenco generico di tutta l’isola.',
+      'Unawatuna, Mirissa e Tangalle sono i più forti per il pesce semplicemente grigliato con lime, peperoncino e burro all’aglio. Dentro Galle Fort, antiche case olandesi uniscono spezie sri lankesi e tecnica internazionale; i prezzi salgono dentro le mura, la qualità e di solito affidabile. Combinate una mattina sui bastioni con il pranzo nel fort, o un pasto più tardi sulla costa da Kalutara a Waskaduwa se risalite a nord.\n\nPer un’introduzione più ampia a hoppers, kottu e livelli di spezie leggete la nostra guida gastronomica. Il menu sotto e quello del Sundown Beach Restaurant, non un elenco generico di tutta l’isola.',
     title: 'Destinazioni e tour nelle vicinanze',
     lead: 'Il Sundown Beach Restaurant a Waskaduwa si abbina facilmente alle tappe della costa sud ovest e ai tour giornalieriGalle Fort, spiagge e itinerari privati.',
     contactCta: 'Pianifica un tour privato',
     faqTitle: 'FAQ ristoranti e Sundown Beach',
     faq: [
       {
-        q: 'Il Sundown Beach Restaurant e aperto anche a chi non e in hotel?',
+        q: 'Il Sundown Beach Restaurant è aperto anche a chi non e in hotel?',
         a: 'Si. E un ristorante sulla costa a Waskaduwa, aperto tutti i giorni dalle 8:00 alle 22:00. Non serve essere in un pacchetto Sundown Tours per prenotare un tavolo.',
       },
       {
@@ -725,7 +725,7 @@ export const it: Dict = {
       },
       {
         q: 'Potete includere soste al ristorante in un tour privato?',
-        a: 'Si. Indicate le esigenze alimentari in prenotazione. I pranzi seguono i tempi di guida; la cena puo essere al Sundown Beach Restaurant se dormite sulla costa ovest, o a Galle Fort / in una localita balneare sulla costa sud.',
+        a: 'Si. Indicate le esigenze alimentari in prenotazione. I pranzi seguono i tempi di guida; la cena può essere al Sundown Beach Restaurant se dormite sulla costa ovest, o a Galle Fort / in una località balneare sulla costa sud.',
       },
     ],
   },
@@ -733,7 +733,7 @@ export const it: Dict = {
   bookingSuccess: {
     heroTitle: 'Prenotazione confermata!',
     thankYouPrefix: 'Grazie,',
-    emailSentTo: "Un'e mail di conferma e stata inviata a",
+    emailSentTo: "Un'e mail di conferma è stata inviata a",
     tagline: 'Tour privati nello Sri Lanka',
     confirmedBadge: 'CONFERMATO',
     issued: 'Emesso il',
@@ -764,7 +764,7 @@ export const it: Dict = {
     amountPaid: 'Importo pagato',
     amountDue: 'Importo dovuto',
     presentInvoice:
-      "Presenta questa fattura all'arrivo. Il nostro team ti contattera se servono altri dettagli.",
+      "Presenta questa fattura all'arrivo. Il nostro team ti contatterà se servono altri dettagli.",
     thanks: 'Grazie per la prenotazione buon viaggio nello Sri Lanka!',
     printInvoice: 'Stampa fattura',
     backHome: 'Torna alla home',
@@ -998,7 +998,7 @@ export const it: Dict = {
     restaurants: {
       title: 'Dove mangiare in Sri Lanka | Costa e tour tips',
       description:
-        'Dove mangiano i viaggiatori in tour privato: frutti di mare in costa, riso e curry, piu Sundown Beach Restaurant a Waskaduwa. Richiedi un preventivo.',
+        'Dove mangiano i viaggiatori in tour privato: frutti di mare in costa, riso e curry, più Sundown Beach Restaurant a Waskaduwa. Richiedi un preventivo.',
       keywords: 'ristoranti Sri Lanka, Sundown Beach Restaurant, mangiare in tour',
     },
     testimonials: {
@@ -1013,7 +1013,7 @@ export const it: Dict = {
       keywords: 'informativa privacy',
     },
     destColombo: {
-      title: 'Colombo Sri Lanka | Capitale, citta e aeroporto CMB',
+      title: 'Colombo Sri Lanka | Capitale, città e aeroporto CMB',
       description:
         'Colombo Sri Lanka: hub di arrivo, Sri Jayawardenepura Kotte vs Colombo, tempi dall’aeroporto e tour privato.',
       keywords: 'colombo, colombo Sri Lanka, capitale Sri Lanka, sri lanka capitale, aeroporto Sri Lanka',
@@ -1044,7 +1044,7 @@ export const it: Dict = {
     },
     destHiriketiya: {
       title: 'Hiriketiya Sri Lanka | Baia per il surf sulla costa sud',
-      description: 'Hiriketiya, vicino a Dikwella, offre una baia riparata, lezioni di surf, caffe e un soggiorno rilassato al mare.',
+      description: 'Hiriketiya, vicino a Dikwella, offre una baia riparata, lezioni di surf, caffè e un soggiorno rilassato al mare.',
       keywords: 'Hiriketiya Sri Lanka, baia Hiriketiya, surf Sri Lanka',
     },
     destNuwaraEliya: {
@@ -1242,7 +1242,7 @@ export const it: Dict = {
     },
     bookingSuccess: {
       title: 'Prenotazione ricevuta | Sundown Tours Sri Lanka',
-      description: 'Grazie per la tua richiesta di tour in Sri Lanka. Il nostro team ti contattera a breve.',
+      description: 'Grazie per la tua richiesta di tour in Sri Lanka. Il nostro team ti contatterà a breve.',
       keywords: '',
     },
   },

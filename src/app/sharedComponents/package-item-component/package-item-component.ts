@@ -20,6 +20,7 @@ import {
   resolveDemandTourKey,
   type CardDemandBadge,
 } from '../../utils/booking-demand.util';
+import { TOUR_PRICE_2P_USD } from '../../utils/tour-prices.static';
 
 const CARD_IMAGE_MAX_WIDTH = 400;
 const CARD_SRCSET_MAX = 400;
@@ -64,6 +65,17 @@ export class PackageItemComponent {
     }
     // Legacy fallback (should not be used once all cards carry pageId).
     return this.tour.routerLink ?? '/';
+  }
+
+  /** Per person price; falls back to the static price table so cards never show $0. */
+  get perPersonPrice(): number {
+    const total =
+      (this.tour.price ?? 0) > 0
+        ? (this.tour.price as number)
+        : this.tour.pageId
+          ? (TOUR_PRICE_2P_USD[this.tour.pageId] ?? 0)
+          : 0;
+    return total > 0 ? total / 2 : 0;
   }
 
   get imagePath(): string {

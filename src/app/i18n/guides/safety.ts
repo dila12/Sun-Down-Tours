@@ -94,72 +94,72 @@ export const SAFETY_GUIDE: ArticleContent = {
   },
 
   de: {
-    h1: 'Sri Lanka aktuelle Lage: Sicherheit fur Reisende aus Deutschland',
-    lead: 'Sri lanka aktuelle lage: die Insel ist fur Urlaubsrouten in der Regel sicher und gastfreundlich. Wie uberall zahlen Vorsicht im Verkehr, bei Betrug und Wildtieren. Dieser Ratgeber zeigt, worauf Sie achten, nicht wovor Sie Angst haben.',
+    h1: 'Sri Lanka aktuelle Lage: Sicherheit für Reisende aus Deutschland',
+    lead: 'Sri lanka aktuelle lage: die Insel ist für Urlaubsrouten in der Regel sicher und gastfreundlich. Wie überall zahlen Vorsicht im Verkehr, bei Betrug und Wildtieren. Dieser Ratgeber zeigt, worauf Sie achten, nicht wovor Sie Angst haben.',
     heroAlt: 'Reisender bereitet sich sicher auf eine Sri Lanka Roadtrip mit Privatfahrer vor',
     sections: [
       {
         title: 'Sri Lanka aktuelle Lage: was Besucher erwarten sollten',
-        body: 'Kleine Diebstahle gibt es auf belebten Markten, Busbahnhofen und vollen Stranden Handy und Geldborse in Vorder- oder Umhangetasche, nicht uber dem Stuhl im Cafe hangen. Gewalttaten gegen Touristen sind selten; Streit geht eher um Geld, Fahrpreise oder missverstandene „Fuhrer“ an Sehenswurdigkeiten.\n\nPolitische Demonstrationen kommen gelegentlich in Colombo vor; grosse Ansammlungen meiden, lokale Nachrichten verfolgen und Ihrem Fahrer Guide vertrauen, wenn Umleitung notig ist. Sri Lanker sind uberwiegend gastfreundlich Hotel oder Fahrer nach lokalen Bedingungen fragen schlagt veraltete Forenbeitrage.',
+        body: 'Kleine Diebstähle gibt es auf belebten Märkten, Busbahnhofen und vollen Stranden Handy und Geldbörse in Vorder- oder Umhängetasche, nicht über dem Stuhl im Cafe hängen. Gewalttaten gegen Touristen sind selten; Streit geht eher um Geld, Fahrpreise oder missverstandene „Führer“ an Sehenswürdigkeiten.\n\nPolitische Demonstrationen kommen gelegentlich in Colombo vor; grosse Ansammlungen meiden, lokale Nachrichten verfolgen und Ihrem Fahrer Guide vertrauen, wenn Umleitung nötig ist. Sri Lanker sind überwiegend gastfreundlich Hotel oder Fahrer nach lokalen Bedingungen fragen schlägt veraltete Forenbeiträge.',
       },
       {
-        title: 'Haufige Betrugereien und wie man sie umgeht',
-        body: 'An Sigiriya, Dambulla und am Zahntempel behaupten inoffizielle „Fuhrer“ manchmal, man brauche sie zum Eintritt, oder locken zu Edelstein und Gewurzshops mit hohem Provisionsdruck offizielle Tickets gibt es an klaren Schaltern; ungebetene Begleiter hoflich ablehnen. Tuk tuk Fahrer mit „kostenlosen“ Tempeltouren enden oft in uberteuerten Laden.\n\nEdelstein und Gewurzkaufe sind optionales Sightseeing, keine Pflicht. Tuk tuk und Taxipreise vor Fahrtantritt vereinbaren oder Fahr Apps in Colombo nutzen. Ihr Privatfahrer Guide nimmt bei gebuchter Rundreise den Grossteil dieser Reibung.',
+        title: 'Häufige Betrügereien und wie man sie umgeht',
+        body: 'An Sigiriya, Dambulla und am Zahntempel behaupten inoffizielle „Führer“ manchmal, man brauche sie zum Eintritt, oder locken zu Edelstein und Gewürzshops mit hohem Provisionsdruck offizielle Tickets gibt es an klaren Schaltern; ungebetene Begleiter höflich ablehnen. Tuk tuk Fahrer mit „kostenlosen“ Tempeltouren enden oft in überteuerten Laden.\n\nEdelstein und Gewürzkaufe sind optionales Sightseeing, keine Pflicht. Tuk tuk und Taxipreise vor Fahrtantritt vereinbaren oder Fahr Apps in Colombo nutzen. Ihr Privatfahrer Guide nimmt bei gebuchter Rundreise den Grossteil dieser Reibung.',
       },
       {
         title: 'Strassenverkehr, Tuk tuks und Privatfahrer',
-        body: 'Srilankisches Fahren wirkt nach westlichem Mass assertiv enge Strassen, Busse in Kurven, Fussganger am Fahrbahnrand sind normal. Als Passagier Anschnallgurte nutzen, wenn vorhanden, und Nachtfahrten auf unbekannten Bergstrassen beim Selbstfahren meiden.\n\nDie meisten Rundreisenden fahren mit lizenziertem Fahrer Guide in versichertem Fahrzeug der sicherste und entspannteste Weg uber Distanzen. Bei lokalen Tuk tuks Fahrer mit verkehrstuchtigen Fahrzeugen wahlen und auf belebten Strecken Helm tragen.',
+        body: 'Srilankisches Fahren wirkt nach westlichem Mass assertiv enge Strassen, Busse in Kurven, Fussgänger am Fahrbahnrand sind normal. Als Passagier Anschnallgurte nutzen, wenn vorhanden, und Nachtfahrten auf unbekannten Bergstrassen beim Selbstfahren meiden.\n\nDie meisten Rundreisenden fahren mit lizenziertem Fahrer Guide in versichertem Fahrzeug der sicherste und entspannteste Weg über Distanzen. Bei lokalen Tuk tuks Fahrer mit verkehrstuchtigen Fahrzeugen wahlen und auf belebten Strecken Helm tragen.',
       },
       {
         title: 'Tempel, kultureller Respekt und Fotografie',
-        body: 'Religiose Statten verlangen dezente Kleidung, ruhiges Verhalten und keine Selfies mit dem Rucken zu Buddha Statuen ein ernsthafter kultureller Fehler. Fotoregeln variieren: innere Schreine verbieten Kameras; vor Fotos von Monchen oder Betenden fragen.\n\nSchuhe vor dem Betreten der Schreinboden ausziehen; Socken helfen auf heissem Stein. Kleine Spenden willkommen, nie Pflicht ignorieren Sie feste „Eintrittsgebuhren“ jenseits des offiziellen Schalters.',
+        body: 'Religiöse Statten verlangen dezente Kleidung, ruhiges Verhalten und keine Selfies mit dem Rücken zu Buddha Statuen ein ernsthafter kultureller Fehler. Fotoregeln variieren: innere Schreine verbieten Kameras; vor Fotos von Mönchen oder Betenden fragen.\n\nSchuhe vor dem Betreten der Schreinboden ausziehen; Socken helfen auf heissem Stein. Kleine Spenden willkommen, nie Pflicht ignorieren Sie feste „Eintrittsgebühren“ jenseits des offiziellen Schalters.',
       },
       {
         title: 'Wildtiere, Nationalparks und Abstand halten',
-        body: 'Yala, Udawalawe und Minneriya sind keine Zoos Elefanten, Buffel und Leoparden sind wild. In Safari Jeeps bleiben, sofern Guides nichts anderes anweisen; Elefanten nie zu Fuss nahern, besonders Einzelmanner oder Herden mit Kalbern. Affen an Tempeln und Strassen futtern erzeugt Aggression und Bissrisiko.\n\nMeeresstromungen an der Sudkuste konnen stark sein Flaggen und Rettungsschwimmer beachten. Schnorchel und Tauchbetreiber sollten lizenziert sein; Korallen und Meeresleben nicht anfassen.',
+        body: 'Yala, Udawalawe und Minneriya sind keine Zoos Elefanten, Büffel und Leoparden sind wild. In Safari Jeeps bleiben, sofern Guides nichts anderes anweisen; Elefanten nie zu Fuss nähern, besonders Einzelmänner oder Herden mit Kälbern. Affen an Tempeln und Strassen futtern erzeugt Aggression und Bissrisiko.\n\nmeeresströmungen an der Südküste können stark sein Flaggen und Rettungsschwimmer beachten. Schnorchel und Tauchbetreiber sollten lizenziert sein; Korallen und Meeresleben nicht anfassen.',
       },
       {
-        title: 'Wasser, Essen, Notfalle und alleinreisende Frauen',
-        body: 'Versiegeltes Flaschen- oder gefiltertes Wasser trinken; Leitungswasser zum Zahneputzen ausserhalb vertrauenswurdiger Hotels meiden. Frisch gekochtes Essen und selbst geschaltes Obst siehe unseren Kulinarik Ratgeber fur Street Food Nuancen. Reiseversicherung mit medizinischer Evakuierung dringend empfohlen.\n\nNotrufnummern: Polizei 119, Rettungsdienst 1990, Touristenpolizei 1912 (oft Englisch). Alleinreisende Frauen berichten selten ernsthafte Probleme; registrierten Transport nachts nutzen, in Tempeln dezent kleiden und Instinkte in leeren Gegenden vertrauen dieselben praktischen Regeln wie in weiten Teilen Asiens.',
+        title: 'Wasser, Essen, Notfälle und alleinreisende Frauen',
+        body: 'Versiegeltes Flaschen- oder gefiltertes Wasser trinken; Leitungswasser zum Zähneputzen ausserhalb vertrauenswürdiger Hotels meiden. Frisch gekochtes Essen und selbst geschaltes Obst siehe unseren Kulinarik Ratgeber für Street Food Nuancen. Reiseversicherung mit medizinischer Evakuierung dringend empfohlen.\n\nNotrufnummern: Polizei 119, Rettungsdienst 1990, Touristenpolizei 1912 (oft Englisch). Alleinreisende Frauen berichten selten ernsthafte Probleme; registrierten Transport nachts nutzen, in Tempeln dezent kleiden und Instinkte in leeren Gegenden vertrauen dieselben praktischen Regeln wie in weiten Teilen Asiens.',
       },
     ],
     faq: [
       {
-        q: 'Ist Sri Lanka fur Touristen sicher?',
-        a: 'Ja, auf typischen Urlaubsrouten Colombo, Kulturdreieck, Bergland und Sudkuste bei Standardvorsicht. Lokale Nachrichten verfolgen, seriosen Transport nutzen und Wertsachen in Menschenmengen sichern.',
+        q: 'Ist Sri Lanka für Touristen sicher?',
+        a: 'Ja, auf typischen Urlaubsrouten Colombo, Kulturdreieck, Bergland und Südküste bei Standardvorsicht. Lokale Nachrichten verfolgen, seriösen Transport nutzen und Wertsachen in Menschenmengen sichern.',
       },
       {
-        q: 'Was ist der haufigste Touristenbetrug?',
-        a: 'Inoffizielle „Fuhrer“ an grossen Tempeln und Felsstatten plus Tuk tuk Umwege zu Provisions Edelstein- oder Gewurzshops. Vorgebuchte Tickets und Privatfahrer reduzieren das deutlich.',
+        q: 'Was ist der häufigste Touristenbetrug?',
+        a: 'Inoffizielle „Führer“ an grossen Tempeln und Felsstatten plus Tuk tuk Umwege zu Provisions Edelstein- oder Gewürzshops. Vorgebuchte Tickets und Privatfahrer reduzieren das deutlich.',
       },
       {
         q: 'Ist Selbstfahren in Sri Lanka sicher?',
-        a: 'Legal, aber anspruchsvoll chaotischer Verkehr und begrenzte Beschilderung abseits Hauptrouten. Die meisten Besucher bevorzugen lizenzierte Fahrer Guides, die Strassen und Parkplatze kennen.',
+        a: 'Legal, aber anspruchsvoll chaotischer Verkehr und begrenzte Beschilderung abseits Hauptrouten. Die meisten Besucher bevorzugen lizenzierte Fahrer Guides, die Strassen und Parkplätze kennen.',
       },
       {
         q: 'Sind Yala Safaris sicher?',
-        a: 'Ja in zugelassenen Jeeps mit lizenzierten Parkfuhrern und Abstandsregeln zu Elefanten und anderer Wildnis. Fahrzeug im Park nicht verlassen, ausser ausdrucklich erlaubt.',
+        a: 'Ja in zugelassenen Jeeps mit lizenzierten Parkführern und Abstandsregeln zu Elefanten und anderer Wildnis. Fahrzeug im Park nicht verlassen, ausser ausdrücklich erlaubt.',
       },
       {
-        q: 'Ist Sri Lanka sicher fur Reisende aus Deutschland?',
-        a: 'Ja auf den ublichen Urlaubsrouten bei seriosem Transport und normaler Vorsicht. Hinweise des Auswartigen Amts vor dem Flug prufen. Ein lizenzierter Fahrer Guide ist fur die meisten Gaste aus DE, AT und CH die Standardlosung.',
+        q: 'Ist Sri Lanka sicher für Reisende aus Deutschland?',
+        a: 'Ja auf den üblichen Urlaubsrouten bei seriosem Transport und normaler Vorsicht. Hinweise des Auswärtigen Amts vor dem Flug prüfen. Ein lizenzierter Fahrer Guide ist für die meisten Gäste aus DE, AT und CH die Standardlosung.',
       },
       {
         q: 'Wie ist die sri lanka aktuelle lage?',
-        a: 'Sri lanka aktuelle lage fur Rundreisen: in der Regel gut bereisbar. Vor dem Flug Auswartiges Amt lesen. Wir sind Reiseveranstalter, kein Nachrichtenportal.',
+        a: 'Sri lanka aktuelle lage für Rundreisen: in der Regel gut bereisbar. Vor dem Flug Auswärtiges Amt lesen. Wir sind Reiseveranstalter, kein Nachrichtenportal.',
       },
       {
         q: 'Welche Notrufnummern sollte ich speichern?',
         a: '119 Polizei, 1990 Rettungsdienst, 1912 Touristenpolizei. Botschaftskontakt und Notfallnummer der Reiseversicherung ebenfalls im Telefon speichern.',
       },
     ],
-    ctaTitle: 'Reisen Sie mit einem vertrauenswurdigen Fahrer Guide',
-    ctaBody: 'Unsere versicherten Privatreisen verbinden Sie mit lizenzierten Fahrer Guides, die Navigation, Logistik an Sehenswurdigkeiten und geprufte Mittagsstopps ubernehmen Sie konzentrieren sich auf das Erlebnis, nicht auf Fallstricke.',
+    ctaTitle: 'Reisen Sie mit einem vertrauenswürdigen Fahrer Guide',
+    ctaBody: 'Unsere versicherten Privatreisen verbinden Sie mit lizenzierten Fahrer Guides, die Navigation, Logistik an Sehenswürdigkeiten und geprüfte Mittagsstopps übernehmen Sie konzentrieren sich auf das Erlebnis, nicht auf Fallstricke.',
     ctaLabel: 'Sichere Privatreise buchen',
     relatedTours: [
-      { pageId: 'tour7', label: '7 tagige private Sri Lanka Rundreise' },
-      { pageId: 'tour8', label: '8 tagige Sri Lanka Rundreise' },
-      { pageId: 'tour5', label: '5 tagige Sri Lanka Rundreise' },
+      { pageId: 'tour7', label: '7 tägige private Sri Lanka Rundreise' },
+      { pageId: 'tour8', label: '8 tägige Sri Lanka Rundreise' },
+      { pageId: 'tour5', label: '5 tägige Sri Lanka Rundreise' },
     ],
     relatedDestinations: [
       { pageId: 'destYala', label: 'Yala Nationalpark' },
@@ -175,70 +175,70 @@ export const SAFETY_GUIDE: ArticleContent = {
   },
 
   fr: {
-    h1: 'Guide securite Sri Lanka : conseils pratiques pour voyager sereinement',
-    lead: 'Le Sri Lanka est generalement une destination sure et accueillante pour les visiteurs internationaux, avec des taux de criminalite violente plus bas que dans de nombreux pays mais comme partout, des habitudes sensees sur la route, les arnaques, la faune et la sante font la difference entre des vacances fluides et des tracas evitables. Ce guide indique ce qu’il faut surveiller, pas ce qu’il faut craindre.',
-    heroAlt: 'Voyageur se preparant en toute securite pour un road trip au Sri Lanka avec chauffeur prive',
+    h1: 'Guide sécurité Sri Lanka : conseils pratiques pour voyager sereinement',
+    lead: 'Le Sri Lanka est généralement une destination sure et accueillante pour les visiteurs internationaux, avec des taux de criminalité violente plus bas que dans de nombreux pays mais comme partout, des habitudes sensées sur la route, les arnaques, la faune et la santé font la différence entre des vacances fluides et des tracas évitables. Ce guide indique ce qu’il faut surveiller, pas ce qu’il faut craindre.',
+    heroAlt: 'Voyageur se préparant en toute sécurité pour un road trip au Sri Lanka avec chauffeur privé',
     sections: [
       {
-        title: 'Securite generale : ce que les visiteurs doivent reellement attendre',
-        body: 'Les petits vols existent sur les marches animes, gares routieres et plages bondees telephone et portefeuille en poche avant ou sac bandouliere, pas pendus au dossier d’une chaise. La criminalite violente visant les touristes est rare ; les disputes portent plutot sur l’argent, les tarifs ou des « guides » mal compris sur les sites.\n\nDes manifestations politiques surviennent parfois a Colombo ; evitez les grandes foules, suivez l’actualite locale et faites confiance a votre chauffeur guide pour devier si besoin. Les Sri Lankais sont globalement hospitaliers demander a l’hotel ou au chauffeur vaut mieux que d’anciens posts de forum.',
+        title: 'Sécurité générale : ce que les visiteurs doivent réellement attendre',
+        body: 'Les petits vols existent sur les marches animés, gares routières et plages bondées téléphone et portefeuille en poche avant ou sac bandoulière, pas pendus au dossier d’une chaise. La criminalité violente visant les touristes est rare ; les disputes portent plutôt sur l’argent, les tarifs ou des « guides » mal compris sur les sites.\n\nDes manifestations politiques surviennent parfois à Colombo ; evitez les grandes foules, suivez l’actualité locale et faites confiance à votre chauffeur guide pour dévier si besoin. Les Sri Lankais sont globalement hospitaliers demander à l’hôtel ou au chauffeur vaut mieux que d’anciens posts de forum.',
       },
       {
-        title: 'Arnaques courantes et comment les eviter',
-        body: 'A Sigiriya, Dambulla et au Temple de la Dent, des « guides » non officiels pretendent parfois qu’ils sont necessaires pour entrer ou proposent des detours gemmes et epices a forte commission les billets officiels se vendent a des guichets clairs ; refusez poliment les escortes non sollicitees. Les tuk tuk « gratuits » vers les temples finissent souvent en boutiques hors de prix.\n\nAchats de gemmes et epices : sightseeing optionnel, pas obligation. Convenez du tarif tuk tuk ou taxi avant le depart, ou utilisez les apps a Colombo. Votre chauffeur prive pre reserve supprime la plupart de ces frictions.',
+        title: 'Arnaques courantes et comment les éviter',
+        body: 'À Sigiriya, Dambulla et au Temple de la Dent, des « guides » non officiels prétendent parfois qu’ils sont nécessaires pour entrer ou proposent des détours gemmes et épices a forte commission les billets officiels se vendent a des guichets clairs ; refusez poliment les escortes non sollicitées. Les tuk tuk « gratuits » vers les temples finissent souvent en boutiques hors de prix.\n\nAchats de gemmes et épices : sightseeing optionnel, pas obligation. Convenez du tarif tuk tuk ou taxi avant le départ, ou utilisez les apps à Colombo. Votre chauffeur privé pré réserve supprime la plupart de ces frictions.',
       },
       {
-        title: 'Route, tuk tuks et chauffeurs prives',
-        body: 'La conduite sri lankaise est assertive aux yeux occidentauxoutes etroites, bus qui doublent dans les virages, pietons au bord des voies. En passager, ceinture quand disponible ; evitez la nuit sur routes de montagne inconnues en conduite autonome.\n\nLa plupart des visiteurs en circuit voyagent avec chauffeur guide licencie en vehicule assuree moyen le plus sur et serein de couvrir les distances. En tuk tuk local, choisissez des vehicules en bon etat et portez un casque sur routes chargees.',
+        title: 'Route, tuk tuks et chauffeurs privés',
+        body: 'La conduite sri lankaise est assertive aux yeux occidentauxoutes étroites, bus qui doublent dans les virages, piétons au bord des voies. En passager, ceinture quand disponible ; evitez la nuit sur routes de montagne inconnues en conduite autonome.\n\nLa plupart des visiteurs en circuit voyagent avec chauffeur guide licencié en véhicule assurée moyen le plus sur et serein de couvrir les distances. En tuk tuk local, choisissez des véhicules en bon etat et portez un casque sur routes chargées.',
       },
       {
         title: 'Temples, respect culturel et photographie',
-        body: 'Les sites religieux exigent tenue modeste, comportement calme et pas de selfies dos tourne aux statues de Bouddhaffense culturelle serieuse. Regles photo variables : certains sanctuaires interieurs interdisent les appareils ; demandez avant de photographier moines ou fideles en priere.\n\nRetirez chaussures avant les sols de sanctuaire ; chaussettes utiles sur pierre chaude. Petites donations bienvenues, jamais obligatoiresez les « droits d’entree » fixes hors guichet officiel.',
+        body: 'Les sites religieux exigent tenue modeste, comportement calme et pas de selfies dos tourne aux statues de Bouddhaffense culturelle sérieuse. Règles photo variables : certains sanctuaires intérieurs interdisent les appareils ; demandez avant de photographier moines ou fidèles en prière.\n\nRetirez chaussures avant les sols de sanctuaire ; chaussettes utiles sur pierre chaude. Petites donations bienvenues, jamais obligatoiresez les « droits d’entrée » fixes hors guichet officiel.',
       },
       {
-        title: 'Faune, parcs nationaux et distance a respecter',
-        body: 'Yala, Udawalawe et Minneriya ne sont pas des zooslephants, buffles et leopards sont sauvages. Restez dans les jeeps safari sauf consigne contraire ; n’approchez jamais les elephants a pied, surtout males solitaires ou troupeaux avec petits. Nourrir les singes aux temples cree agressivite et risque de morsure.\n\nCourants marins sur la cote sud parfois fortsespectez drapeaux et consignes des maitres nageurs. Operateurs snorkel et plongee licencies ; ne touchez pas coraux ni vie marine.',
+        title: 'Faune, parcs nationaux et distance à respecter',
+        body: 'Yala, Udawalawe et Minneriya ne sont pas des zooslephants, buffles et léopards sont sauvages. Restez dans les jeeps safari sauf consigne contraire ; n’approchez jamais les éléphants à pied, surtout mâles solitaires ou troupeaux avec petits. Nourrir les singes aux temples créé agressivité et risque de morsure.\n\nCourants marins sur la côte sud parfois fortsespectez drapeaux et consignes des maîtres nageurs. Opérateurs snorkel et plongée licenciés ; ne touchez pas coraux ni vie marine.',
       },
       {
         title: 'Eau, nourriture, urgences et voyageuses solo',
-        body: 'Buvez eau en bouteille scellee ou filtree ; evitez le robinet pour les dents hors hotels de confiance. Mangez cuit chaud et epluchez les fruits voir notre guide gastronomique pour la street food. Assurance voyage avec evacuation medicale fortement recommandee.\n\nNumeros d’urgence : police 119, ambulance 1990, police touristique 1912 (souvent anglais). Les voyageuses solo signalent rarement des problemes graves ; transport enregistre la nuit, tenue modeste aux sites religieux, instincts dans zones vides memes regles pratiques que dans une grande partie de l’Asie.',
+        body: 'Buvez eau en bouteille scellée ou filtrée ; evitez le robinet pour les dents hors hôtels de confiance. Mangez cuit chaud et epluchez les fruits voir notre guide gastronomique pour la street food. Assurance voyage avec évacuation médicale fortement recommandée.\n\nNumeros d’urgence : police 119, ambulance 1990, police touristique 1912 (souvent anglais). Les voyageuses solo signalent rarement des problèmes graves ; transport enregistre la nuit, tenue modeste aux sites religieux, instincts dans zones vides mêmes règles pratiques que dans une grande partie de l’Asie.',
       },
     ],
     faq: [
       {
         q: 'Le Sri Lanka est il sur pour les touristes ?',
-        a: 'Oui, sur les itineraires classiques Colombo, Triangle Culturel, hautes terres et cote sud avec precautions standard. Restez informe, utilisez un transport repute et securisez vos objets de valeur dans la foule.',
+        a: 'Oui, sur les itinéraires classiques Colombo, Triangle Culturel, hautes terres et côte sud avec précautions standard. Restez informe, utilisez un transport réputé et sécurisez vos objets de valeur dans la foule.',
       },
       {
-        q: 'Is sri lanka safe to travel from France?',
-        a: 'Is sri lanka safe to travel : oui sur les routes classiques avec chauffeur prive. Sri lanka travel advice : France Diplomatie avant le vol. Nous ne couvrons pas le cricket ni sri lanka news.',
+        q: 'Is sri lanka safe à travel from France?',
+        a: 'Is sri lanka safe à travel : oui sur les routes classiques avec chauffeur privé. Sri lanka travel advice : France Diplomatie avant le vol. Nous ne couvrons pas le cricket ni sri lanka news.',
       },
       {
         q: 'Quelle est l’arnaque touristique la plus courante ?',
-        a: '« Guides » non officiels aux grands temples et sites rocheux, plus detours tuk tuk vers boutiques gemmes ou epices a commission. Billets pre reserves et chauffeur prive reduisent fortement l’exposition.',
+        a: '« Guides » non officiels aux grands temples et sites rocheux, plus détours tuk tuk vers boutiques gemmes ou épices a commission. Billets pré réserves et chauffeur privé réduisent fortement l’exposition.',
       },
       {
-        q: 'Est il sur de conduire soi meme au Sri Lanka ?',
-        a: 'Legal mais exigeant trafic chaotique et signalisation limitee hors routes principales. La plupart des visiteurs preferent un chauffeur guide licencie connaissant routes et stationnement.',
+        q: 'Est il sur de conduire soi même au Sri Lanka ?',
+        a: 'Légal mais exigeant trafic chaotique et signalisation limitée hors routes principales. La plupart des visiteurs préfèrent un chauffeur guide licencié connaissant routes et stationnement.',
       },
       {
-        q: 'Les safaris a Yala sont ils surs ?',
-        a: 'Oui dans les jeeps approuves avec guides licencies et regles de distance autour des elephants et de la faune. Ne sortez pas du vehicule dans le parc sauf autorisation explicite.',
+        q: 'Les safaris à Yala sont ils sûrs ?',
+        a: 'Oui dans les jeeps approuvés avec guides licenciés et règles de distance autour des éléphants et de la faune. Ne sortez pas du véhicule dans le parc sauf autorisation explicite.',
       },
       {
-        q: 'Quels numeros d’urgence enregistrer ?',
+        q: 'Quels numéros d’urgence enregistrer ?',
         a: '119 police, 1990 ambulance, 1912 police touristique. Gardez aussi l’ambassade et la ligne d’urgence de votre assurance voyage.',
       },
       {
         q: 'Le Sri Lanka est il sur par rapport aux informations ?',
-        a: 'Sur les itineraires de vacances habituels, oui en general avec un chauffeur prive. Nous ne sommes pas une redaction d’actualite et nous ne couvrons pas les scores de cricket.',
+        a: 'Sur les itinéraires de vacances habituels, oui en général avec un chauffeur privé. Nous ne sommes pas une rédaction d’actualité et nous ne couvrons pas les scores de cricket.',
       },
     ],
     ctaTitle: 'Voyagez avec un chauffeur guide local de confiance',
-    ctaBody: 'Nos circuits prives assures vous associent a des chauffeur guides licencies qui gerent navigation, logistique sur les sites et arrets dejeuner verifiesous profitez de l’experience, pas des pieges.',
-    ctaLabel: 'Reserver un circuit prive sur',
+    ctaBody: 'Nos circuits privés assurés vous associent a des chauffeur guides licenciés qui gèrent navigation, logistique sur les sites et arrêts déjeuner verifiesous profitez de l’expérience, pas des pièges.',
+    ctaLabel: 'Réserver un circuit privé sur',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuit prive de 7 jours au Sri Lanka' },
+      { pageId: 'tour7', label: 'Circuit privé de 7 jours au Sri Lanka' },
       { pageId: 'tour8', label: 'Circuit de 8 jours au Sri Lanka' },
       { pageId: 'tour5', label: 'Circuit de 5 jours au Sri Lanka' },
     ],
@@ -248,7 +248,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
-      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur prive' },
+      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur privé' },
       { pageId: 'guideFood', label: 'Guide gastronomique du Sri Lanka' },
       { pageId: 'guidePacking', label: 'Guide des bagages pour le Sri Lanka' },
     ],
@@ -256,12 +256,12 @@ export const SAFETY_GUIDE: ArticleContent = {
 
   it: {
     h1: 'Viaggiare sicuri in Sri Lanka: consigli pratici, non allarmi',
-    lead: 'Lo Sri Lanka e in generale una destinazione sicura e accogliente per i visitatori internazionali, con tassi di criminalita violenta piu bassi di molti paesi ma come ovunque, abitudini sensate su strada, truffe, fauna e salute fanno la differenza tra vacanza fluida e grattacapi evitabili. Integrate gli avvisi MAECI «Viaggiare Sicuri»; questa guida e pratica, non un clone del sito governativo.',
+    lead: 'Lo Sri Lanka e in generale una destinazione sicura e accogliente per i visitatori internazionali, con tassi di criminalità violenta più bassi di molti paesi ma come ovunque, abitudini sensate su strada, truffe, fauna e salute fanno la differenza tra vacanza fluida e grattacapi evitabili. Integrate gli avvisi MAECI «Viaggiare Sicuri»; questa guida e pratica, non un clone del sito governativo.',
     heroAlt: 'Viaggiatore che si prepara in sicurezza per un road trip in Sri Lanka con autista privato',
     sections: [
       {
         title: 'Sicurezza generale: cosa aspettarsi davvero',
-        body: 'Furti di piccola entita capitano in mercati affollati, stazioni degli autobus e spiagge piene. Tenete telefono e portafoglio in tasca anteriore o borsa a tracolla, non appesi allo schienale al bar. Crimini violenti contro turisti sono rari; le dispute riguardano piu spesso soldi, tariffe o «guide» fraintese ai siti.\n\nPer gli avvisi ufficiali italiani usate MAECI Viaggiare Sicuri: noi non copiamo quel sito. Manifestazioni politiche occasionali a Colombo; evitate folle numerose, seguite notizie locali e fidatevi dell’autista guida per deviare se serve.',
+        body: 'Furti di piccola entità capitano in mercati affollati, stazioni degli autobus e spiagge piene. Tenete telefono e portafoglio in tasca anteriore o borsa a tracolla, non appesi allo schienale al bar. Crimini violenti contro turisti sono rari; le dispute riguardano più spesso soldi, tariffe o «guide» fraintese ai siti.\n\nPer gli avvisi ufficiali italiani usate MAECI Viaggiare Sicuri: noi non copiamo quel sito. Manifestazioni politiche occasionali a Colombo; evitate folle numerose, seguite notizie locali e fidatevi dell’autista guida per deviare se serve.',
       },
       {
         title: 'Truffe comuni e come evitarle',
@@ -269,7 +269,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'Viaggio su strada, tuk tuk e autisti privati',
-        body: 'La guida sri lankese e assertiva agli standard occidentali: strade strette, bus in curva, pedoni sul ciglio. Come passeggero, cinture quando disponibili; evitate guida notturna su strade di montagna sconosciute se guidate da soli.\n\nLa maggior parte dei visitatori in tour viaggia con autista guida licenziato in veicolo assicuratoil modo piu sicuro e rilassato per coprire distanze. Con tuk tuk locali, scegliete veicoli in buono stato e casco su strade trafficate.',
+        body: 'La guida sri lankese e assertiva agli standard occidentali: strade strette, bus in curva, pedoni sul ciglio. Come passeggero, cinture quando disponibili; evitate guida notturna su strade di montagna sconosciute se guidate da soli.\n\nLa maggior parte dei visitatori in tour viaggia con autista guida licenziato in veicolo assicuratoil modo più sicuro e rilassato per coprire distanze. Con tuk tuk locali, scegliete veicoli in buono stato e casco su strade trafficate.',
       },
       {
         title: 'Templi, rispetto culturale e fotografia',
@@ -277,7 +277,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'Fauna, parchi nazionali e distanza da mantenere',
-        body: 'Yala, Udawalawe e Minneriya non sono zoo elefanti, bufali e leopardi sono selvatici. Restate nei jeep safari salvo diversa istruzione; non avvicinatevi agli elefanti a piedi, soprattutto maschi solitari o branchi con piccoli. Dare cibo alle scimmie ai templi crea aggressivita e rischio morsi.\n\nCorrenti marine sulla costa sud possono essere forti: rispettate bandiere e bagnini. Operatori snorkel e immersioni licenziati; non toccate coralli o vita marina.',
+        body: 'Yala, Udawalawe e Minneriya non sono zoo elefanti, bufali e leopardi sono selvatici. Restate nei jeep safari salvo diversa istruzione; non avvicinatevi agli elefanti a piedi, soprattutto maschi solitari o branchi con piccoli. Dare cibo alle scimmie ai templi crea aggressività e rischio morsi.\n\nCorrenti marine sulla costa sud possono essere forti: rispettate bandiere e bagnini. Operatori snorkel e immersioni licenziati; non toccate coralli o vita marina.',
       },
       {
         title: 'Acqua, cibo, emergenze e viaggiatrici sole',
@@ -286,15 +286,15 @@ export const SAFETY_GUIDE: ArticleContent = {
     ],
     faq: [
       {
-        q: 'Lo Sri Lanka e sicuro per i turisti?',
+        q: 'Lo Sri Lanka è sicuro per i turisti?',
         a: 'Si, sulle rotte tipiche Colombo, Triangolo Culturale, entroterra collinare e costa sud con precauzioni standard. Restate informati, usate trasporti affidabili e tenete al sicuro oggetti di valore nella folla.',
       },
       {
-        q: 'Qual e la truffa turistica piu comune?',
-        a: '«Guide» non ufficiali ai grandi templi e siti rocciosi, piu deviazioni tuk tuk a negozi gemme o spezie a commissione. Biglietti prenotati e autista privato riducono molto l’esposizione.',
+        q: 'Qual e la truffa turistica più comune?',
+        a: '«Guide» non ufficiali ai grandi templi e siti rocciosi, più deviazioni tuk tuk a negozi gemme o spezie a commissione. Biglietti prenotati e autista privato riducono molto l’esposizione.',
       },
       {
-        q: 'E sicuro guidare da soli in Sri Lanka?',
+        q: 'È sicuro guidare da soli in Sri Lanka?',
         a: 'Legale ma impegnativo traffico caotico e segnaletica limitata fuori dalle rotte principali. La maggior parte preferisce autista guida licenziato che conosce strade e parcheggi.',
       },
       {
@@ -306,11 +306,11 @@ export const SAFETY_GUIDE: ArticleContent = {
         a: '119 polizia, 1990 ambulanza, 1912 polizia turistica. Tenete anche ambasciata e linea emergenze assicurazione viaggio.',
       },
       {
-        q: 'E sicuro viaggiare in Sri Lanka dall’Europa?',
+        q: 'È sicuro viaggiare in Sri Lanka dall’Europa?',
         a: 'Si sulle rotte turistiche abituali, con trasporti affidabili, oggetti di valore al sicuro tra la folla e il rispetto delle regole nei templi. Controllate gli avvisi del vostro ministero degli esteri prima del volo.',
       },
       {
-        q: 'Lo Sri Lanka e sicuro rispetto alle notizie?',
+        q: 'Lo Sri Lanka è sicuro rispetto alle notizie?',
         a: 'Sulle rotte di vacanza standard in genere si, con un autista privato. Non siamo una redazione di notizie e non seguiamo i risultati di cricket.',
       },
     ],
@@ -336,72 +336,72 @@ export const SAFETY_GUIDE: ArticleContent = {
   },
 
   es: {
-    h1: 'Guia de seguridad en Sri Lanka: consejos practicos para viajar con confianza',
-    lead: 'Sri Lanka es en general un destino seguro y acogedor para visitantes internacionales, con tasas de delitos violentos mas bajas que en muchos paises pero como en cualquier lugar, habitos sensatos en carretera, estafas, fauna y salud marcan la diferencia entre unas vacaciones fluidas y un dolor de cabeza evitable. Esta guia cubre que vigilar, no que temer.',
-    heroAlt: 'Viajero preparandose con seguridad para un road trip en Sri Lanka con chofer privado',
+    h1: 'Guía de seguridad en Sri Lanka: consejos prácticos para viajar con confianza',
+    lead: 'Sri Lanka es en general un destino seguro y acogedor para visitantes internacionales, con tasas de delitos violentos más bajas que en muchos países pero como en cualquier lugar, hábitos sensatos en carretera, estafas, fauna y salud marcan la diferencia entre unas vacaciones fluidas y un dolor de cabeza evitable. Esta guía cubre que vigilar, no que temer.',
+    heroAlt: 'Viajero preparándose con seguridad para un road trip en Sri Lanka con chofer privado',
     sections: [
       {
         title: 'Seguridad general: que deben esperar realmente los visitantes',
-        body: 'Existen hurtos menores en mercados concurridos, estaciones de autobus y playas llenaselefono y cartera en bolsillo delantero o bolso cruzado, no colgados de la silla en un cafe. La delincuencia violenta contra turistas es rara; las disputas suelen ser por dinero, tarifas o «guias» mal entendidos en los sitios.\n\nOcasionalmente hay manifestaciones politicas en Colombo; evite grandes aglomeraciones, siga noticias locales y confie en su chofer guia para desviarse si hace falta. Los sri lankeses son en general hospitalariosguntar al hotel o al chofer supera posts antiguos de foros.',
+        body: 'Existen hurtos menores en mercados concurridos, estaciones de autobús y playas llenaselefono y cartera en bolsillo delantero o bolso cruzado, no colgados de la silla en un café. La delincuencia violenta contra turistas es rara; las disputas suelen ser por dinero, tarifas o «guías» mal entendidos en los sitios.\n\nOcasionalmente hay manifestaciones políticas en Colombo; evite grandes aglomeraciones, siga noticias locales y confie en su chofer guía para desviarse si hace falta. Los sri lankeses son en general hospitalariosguntar al hotel o al chofer supera posts antiguos de foros.',
       },
       {
         title: 'Estafas comunes y como evitarlas',
-        body: 'En Sigiriya, Dambulla y el Templo del Diente, «guias» no oficiales pueden decir que son necesarios para entrar o proponer desvios a tiendas de gemas y especias con fuerte comisionos tickets oficiales se venden en mostradores claros; decline cortesmente acompanantes no solicitados. Tuk tuk con tours «gratis» a templos suelen terminar en tiendas caras.\n\nCompras de gemas y especias: turismo opcional, no obligacion. Acuerde tarifas de tuk tuk o taxi antes de salir, o use apps en Colombo. Su chofer privado reservado elimina gran parte de esta friccion.',
+        body: 'En Sigiriya, Dambulla y el Templo del Diente, «guías» no oficiales pueden decir que son necesarios para entrar o proponer desvíos a tiendas de gemas y especias con fuerte comisionos tickets oficiales se venden en mostradores claros; decline cortésmente acompañantes no solicitados. Tuk tuk con tours «gratis» a templos suelen terminar en tiendas caras.\n\nCompras de gemas y especias: turismo opcional, no obligación. Acuerde tarifas de tuk tuk o taxi antes de salir, o use apps en Colombo. Su chofer privado reservado elimina gran parte de esta fricción.',
       },
       {
         title: 'Viajes por carretera, tuk tuk y choferes privados',
-        body: 'La conduccion sri lankesa es assertiva segun estandares occidentalesreteras estrechas, autobuses adelantando en curvas, peatones al borde. Como pasajero, cinturon cuando haya; evite conducir de noche por carreteras de montana desconocidas si conduce usted.\n\nLa mayoria de visitantes en circuito viajan con chofer guia licenciado en vehiculo aseguradoforma mas segura y tranquila de cubrir distancias. Con tuk tuk locales, elija vehiculos en buen estado y casco en rutas concurridas.',
+        body: 'La conducción sri lankesa es assertiva según estándares occidentalesreteras estrechas, autobuses adelantando en curvas, peatones al borde. Como pasajero, cinturón cuando haya; evite conducir de noche por carreteras de montaña desconocidas si conduce usted.\n\nLa mayoría de visitantes en circuito viajan con chofer guía licenciado en vehículo aseguradoforma más segura y tranquila de cubrir distancias. Con tuk tuk locales, elija vehículos en buen estado y casco en rutas concurridas.',
       },
       {
-        title: 'Templos, respeto cultural y fotografia',
-        body: 'Los sitios religiosos exigen ropa modesta, comportamiento tranquilo y no selfies de espaldas a estatuas de Buda ofensa cultural seria. Reglas de foto variables: algunos santuarios interiores prohiben camaras; pregunte antes de fotografiar monjes o fieles en oracion.\n\nQuitese zapatos antes de los suelos del santuario; calcetines ayudan sobre piedra caliente. Donaciones pequenas bienvenidas, nunca obligatorias ignore «tasas de entrada» fijas mas alla del mostrador oficial.',
+        title: 'Templos, respeto cultural y fotografía',
+        body: 'Los sitios religiosos exigen ropa modesta, comportamiento tranquilo y no selfies de espaldas a estatuas de Buda ofensa cultural seria. Reglas de foto variables: algunos santuarios interiores prohiben cámaras; pregunte antes de fotografiar monjes o fieles en oración.\n\nQuitese zapatos antes de los suelos del santuario; calcetines ayudan sobre piedra caliente. Donaciones pequeñas bienvenidas, nunca obligatorias ignore «tasas de entrada» fijas más allá del mostrador oficial.',
       },
       {
         title: 'Fauna, parques nacionales y mantener distancia',
-        body: 'Yala, Udawalawe y Minneriya no son zoos elefantes, bufalos y leopardos son salvajes. Permanezca en jeeps safari salvo instruccion contraria; nunca se acerque a elefantes a pie, especialmente machos solitarios o manadas con crias. Alimentar monos en templos crea agresividad y riesgo de mordeduras.\n\nCorrientes marinas en la costa sur pueden ser fuertes respete banderas y socorristas. Operadores de snorkel y buceo licenciados; no toque coral ni vida marina.',
+        body: 'Yala, Udawalawe y Minneriya no son zoos elefantes, búfalos y leopardos son salvajes. Permanezca en jeeps safari salvo instrucción contraria; nunca se acerque a elefantes a pie, especialmente machos solitarios o manadas con crías. Alimentar monos en templos crea agresividad y riesgo de mordeduras.\n\nCorrientes marinas en la costa sur pueden ser fuertes respete banderas y socorristas. Operadores de snorkel y buceo licenciados; no toque coral ni vida marina.',
       },
       {
         title: 'Agua, comida, emergencias y mujeres que viajan solas',
-        body: 'Beba agua embotellada sellada o filtrada; evite grifo para cepillarse fuera de hoteles de confianza. Coma recien cocinado y pela fruta usted mismo vea nuestra guia gastronomica para matices de comida callejera. Seguro de viaje con evacuacion medica muy recomendable.\n\nNumeros de emergencia: policia 119, ambulancia 1990, policia turistica 1912 (a menudo ingles). Mujeres solas reportan raramente problemas graves; transporte registrado de noche, ropa modesta en sitios religiosos, instinto en zonas vacias mismas reglas practicas que en gran parte de Asia.',
+        body: 'Beba agua embotellada sellada o filtrada; evite grifo para cepillarse fuera de hoteles de confianza. Coma recién cocinado y pela fruta usted mismo vea nuestra guía gastronómica para matices de comida callejera. Seguro de viaje con evacuación médica muy recomendable.\n\nNumeros de emergencia: policía 119, ambulancia 1990, policía turística 1912 (a menudo inglés). Mujeres solas reportan raramente problemas graves; transporte registrado de noche, ropa modesta en sitios religiosos, instinto en zonas vacías mismas reglas prácticas que en gran parte de Asia.',
       },
     ],
     faq: [
       {
         q: 'Es seguro Sri Lanka para turistas?',
-        a: 'Si, en rutas tipicas Colombo, Triangulo Cultural, tierras altas y costa sur con precauciones estandar. Mantengase informado, use transporte reputado y asegure objetos de valor en multitudes.',
+        a: 'Si, en rutas típicas Colombo, Triángulo Cultural, tierras altas y costa sur con precauciones estándar. Manténgase informado, use transporte reputado y asegure objetos de valor en multitudes.',
       },
       {
         q: 'Sri Lanka news o cricket cambian el viaje?',
         a: 'Planificamos viaje a sri lanka, no sri lanka news ni partidos. Consultad el MAE antes de volar. El circuito sigue siendo cultura, safari sri lanka y playas.',
       },
       {
-        q: 'Cual es la estafa turistica mas comun?',
-        a: '«Guias» no oficiales en grandes templos y sitios rocosos, mas desvios en tuk tuk a tiendas de gemas o especias con comision. Tickets reservados y chofer privado reducen mucho la exposicion.',
+        q: 'Cual es la estafa turística más común?',
+        a: '«Guías» no oficiales en grandes templos y sitios rocosos, más desvíos en tuk tuk a tiendas de gemas o especias con comisión. Tickets reservados y chofer privado reducen mucho la exposición.',
       },
       {
         q: 'Es seguro conducir por uno mismo en Sri Lanka?',
-        a: 'Legal pero exigente trafico caotico y senalizacion limitada fuera de rutas principales. La mayoria prefiere chofer guia licenciado que conoce carreteras y aparcamiento.',
+        a: 'Legal pero exigente tráfico caótico y señalización limitada fuera de rutas principales. La mayoría prefiere chofer guía licenciado que conoce carreteras y aparcamiento.',
       },
       {
         q: 'Son seguros los safaris en Yala?',
-        a: 'Si en jeeps aprobados con guias licenciados y reglas de distancia con elefantes y fauna. No salga del vehiculo dentro del parque salvo permiso explicito.',
+        a: 'Si en jeeps aprobados con guías licenciados y reglas de distancia con elefantes y fauna. No salga del vehículo dentro del parque salvo permiso explícito.',
       },
       {
-        q: 'Que numeros de emergencia guardar?',
-        a: '119 policia, 1990 ambulancia, 1912 policia turistica. Guarde tambien embajada y linea de emergencia del seguro de viaje.',
+        q: 'Que números de emergencia guardar?',
+        a: '119 policía, 1990 ambulancia, 1912 policía turística. Guarde también embajada y línea de emergencia del seguro de viaje.',
       },
       {
         q: 'Es seguro viajar a Sri Lanka desde Europa?',
-        a: 'Si en las rutas turisticas habituales, con transporte de confianza, los objetos de valor bien guardados en las aglomeraciones y respeto de las normas en los templos. Consultad el aviso de vuestro ministerio de exteriores antes de volar.',
+        a: 'Si en las rutas turísticas habituales, con transporte de confianza, los objetos de valor bien guardados en las aglomeraciones y respeto de las normas en los templos. Consultad el aviso de vuestro ministerio de exteriores antes de volar.',
       },
     ],
-    ctaTitle: 'Viaje con un chofer guia local de confianza',
-    ctaBody: 'Nuestros tours privados asegurados le emparejan con choferes guia licenciados que gestionan navegacion, logistica en sitios y paradas de almuerzo verificadas usted se centra en la experiencia, no en evitar trampas.',
+    ctaTitle: 'Viaje con un chofer guía local de confianza',
+    ctaBody: 'Nuestros tours privados asegurados le emparejan con choferes guía licenciados que gestionan navegación, logística en sitios y paradas de almuerzo verificadas usted se centra en la experiencia, no en evitar trampas.',
     ctaLabel: 'Reservar un tour privado seguro',
     relatedTours: [
-      { pageId: 'tour7', label: 'Tour privado de 7 dias por Sri Lanka' },
-      { pageId: 'tour8', label: 'Tour de 8 dias por Sri Lanka' },
-      { pageId: 'tour5', label: 'Tour de 5 dias por Sri Lanka' },
+      { pageId: 'tour7', label: 'Tour privado de 7 días por Sri Lanka' },
+      { pageId: 'tour8', label: 'Tour de 8 días por Sri Lanka' },
+      { pageId: 'tour5', label: 'Tour de 5 días por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destYala', label: 'Parque Nacional de Yala' },
@@ -409,75 +409,75 @@ export const SAFETY_GUIDE: ArticleContent = {
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
-      { pageId: 'guidePrivateDriver', label: 'Guia del chofer privado' },
-      { pageId: 'guideFood', label: 'Guia gastronomica de Sri Lanka' },
-      { pageId: 'guidePacking', label: 'Guia de equipaje para Sri Lanka' },
+      { pageId: 'guidePrivateDriver', label: 'Guía del chofer privado' },
+      { pageId: 'guideFood', label: 'Guía gastronómica de Sri Lanka' },
+      { pageId: 'guidePacking', label: 'Guía de equipaje para Sri Lanka' },
     ],
   },
 
   pl: {
-    h1: 'Przewodnik bezpieczenstwa na Sri Lance: praktyczne wskazowki na pewny wyjazd',
-    lead: 'Sri Lanka jest ogolnie bezpiecznym i goscinnym celem dla turystow z zagranicy, z nizszym poziomem przestepczosci z uzyciem przemocy niz w wielu krajach lecz jak wszedzie, rozsadne nawyki na drodze, wobec oszustw, dzikiej przyrody i zdrowia decyduja o plynnym urlopie albo uniknietych klopotach. Ten przewodnik mowi, na co uwazac, nie czego sie bac.',
-    heroAlt: 'Podrozny bezpiecznie przygotowujacy sie do trasy po Sri Lance z prywatnym kierowca',
+    h1: 'Przewodnik bezpieczeństwa na Sri Lance: praktyczne wskazówki na pewny wyjazd',
+    lead: 'Sri Lanka jest ogólnie bezpiecznym i gościnnym celem dla turystów z zagranicy, z niższym poziomem przestępczości z użyciem przemocy niż w wielu krajach lecz jak wszędzie, rozsądne nawyki na drodze, wobec oszustw, dzikiej przyrody i zdrowia decydują o płynnym urlopie albo uniknietych kłopotach. Ten przewodnik mówi, na co uważać, nie czego się bać.',
+    heroAlt: 'Podróżny bezpiecznie przygotowujący się do trasy po Sri Lance z prywatnym kierowca',
     sections: [
       {
-        title: 'Bezpieczenstwo ogolne: czego naprawde oczekiwac',
-        body: 'Drobne kradzieze zdarzaja sie na tlocznych targach, dworcach autobusowych i zatloczonych plazach telefon i portfel w przedniej kieszeni lub torbie przez ramie, nie na oparciu krzesla w kawiarni. Przestepczosc z uzyciem przemocy wobec turystow jest rzadka; spory dotycza raczej pieniedzy, taryf lub „przewodnikow” przy atrakcjach.\n\nDemonstracje polityczne zdarzaja sie czasem w Colombo; unikaj tlumow, sledz lokalne wiadomosci i ufaj kierowcy przewodnikowi przy omijaniu tras. Srilankijczycy sa w wiekszosci goscinni pytanie hotelu lub kierowcy o lokalne warunki bije przestarzale posty na forach.',
+        title: 'Bezpieczeństwo ogólne: czego naprawdę oczekiwać',
+        body: 'Drobne kradzieże zdarzają się na tlocznych targach, dworcach autobusowych i zatłoczonych plażach telefon i portfel w przedniej kieszeni lub torbie przez ramie, nie na oparciu krzesła w kawiarni. Przestępczość z użyciem przemocy wobec turystów jest rzadka; spory dotyczą raczej pieniędzy, taryf lub „przewodników” przy atrakcjach.\n\nDemonstracje polityczne zdarzają się czasem w Colombo; unikaj tłumów, śledź lokalne wiadomości i ufaj kierowcy przewodnikowi przy omijaniu tras. Srilankijczycy są w większości goscinni pytanie hotelu lub kierowcy o lokalne warunki bije przestarzałe posty na forach.',
       },
       {
-        title: 'Typowe oszustwa i jak ich unikac',
-        body: 'W Sigiriya, Dambulli i przy Swiatyni Zeba nieoficjalni „przewodnicy” twierdza czasem, ze sa konieczni do wejscia, lub ciagna do sklepow z kamieniami i przyprawami z wysoka prowizja oficjalne bilety sa przy jasnych kasach; grzecznie odmawiaj nieproszonych towarzyszy. Tuk tuk z „darmowymi” wycieczkami po swiatyniach czesto konczy sie w drogich sklepach.\n\nZakupy kamieni i przypraw traktuj jako opcjonalne zwiedzanie, nie obowiazek. Ustal taryfe tuk tuk lub taxi przed jazda albo uzywaj aplikacji w Colombo. Prywatny kierowca w zarezerwowanej wycieczce usuwa wiekszosc tych tarc.',
+        title: 'Typowe oszustwa i jak ich unikać',
+        body: 'W Sigiriya, Dambulli i przy Świątyni Zęba nieoficjalni „przewodnicy” twierdza czasem, ze są konieczni do wejścia, lub ciągną do sklepów z kamieniami i przyprawami z wysoka prowizja oficjalne bilety są przy jasnych kasach; grzecznie odmawiaj nieproszonych towarzyszy. Tuk tuk z „darmowymi” wycieczkami po świątyniach często kończy się w drogich sklepach.\n\nZakupy kamieni i przypraw traktuj jako opcjonalne zwiedzanie, nie obowiązek. Ustal taryfę tuk tuk lub taxi przed jazda albo używaj aplikacji w Colombo. Prywatny kierowca w zarezerwowanej wycieczce usuwa większość tych tarć.',
       },
       {
-        title: 'Podroz droga, tuk tuk i prywatni kierowcy',
-        body: 'Jazda na Sri Lance jest asertywna wedlug zachodnich standardow waskie drogi, autobusy wyprzedzajace na zakretach, piesi przy krawedzi. Jako pasazer zapinaj pasy, gdy sa; unikaj nocnej jazdy po nieznanych gorskich drogach przy samodzielnej jezdzie.\n\nWiekszosc turystow na trasach okreznych jedzie z licencjonowanym kierowca przewodnikiem w ubezpieczonym aucie najbezpieczniej i najspokojniej na dystansie. Przy lokalnych tuk tuk wybieraj sprawne pojazdy i nos kask na ruchliwych trasach.',
+        title: 'Podróż droga, tuk tuk i prywatni kierowcy',
+        body: 'Jazda na Sri Lance jest asertywna według zachodnich standardów wąskie drogi, autobusy wyprzedzajace na zakrętach, piesi przy krawędzi. Jako pasażer zapinaj pasy, gdy są; unikaj nocnej jazdy po nieznanych górskich drogach przy samodzielnej jeździe.\n\nWiekszosc turystów na trasach okreznych jedzie z licencjonowanym kierowca przewodnikiem w ubezpieczonym aucie najbezpieczniej i najspokojniej na dystansie. Przy lokalnych tuk tuk wybieraj sprawne pojazdy i nos kask na ruchliwych trasach.',
       },
       {
-        title: 'Swiatynie, szacunek kulturowy i fotografia',
-        body: 'Miejsca religijne wymagaja skromnej odziezy, spokojnego zachowania i braku selfie tylem do posagow Buddy powazne obrazenie kulturowe. Zasady fotografii rozne: niektore wewnetrzne kaplice zabraniaja aparatow; pytaj przed fotografowaniem mnichow lub modlacych sie.\n\nZdejmuj buty przed posadzka kaplicy; skarpetki pomagaja na goracym kamieniu. Drobne datki mile widziane, nigdy obowiazkowe ignoruj stale „oplaty wejscia” poza oficjalna kasa.',
+        title: 'Świątynię, szacunek kulturowy i fotografia',
+        body: 'Miejsca religijne wymagają skromnej odzieży, spokojnego zachowania i braku selfie tyłem do posągów Buddy poważne obrażenie kulturowe. Zasady fotografii różne: niektóre wewnętrzne kaplice zabraniają aparatów; pytaj przed fotografowaniem mnichów lub modlących się.\n\nZdejmuj buty przed posadzka kaplicy; skarpetki pomagają na gorącym kamieniu. Drobne datki mile widziane, nigdy obowiązkowe ignoruj stale „opłaty wejścia” poza oficjalna kasa.',
       },
       {
         title: 'Dzika przyroda, parki narodowe i zachowanie dystansu',
-        body: 'Yala, Udawalawe i Minneriya to nie zoo slonie, bawoly i lamparty sa dzikie. Zostan w jeepach safari, chyba ze przewodnik kaze inaczej; nie podchodz do sloni pieszo, zwlaszcza samotnych samcow czy stad z mlodymi. Karmienie malp przy swiatyniach prowokuje agresje i ugryzienia.\n\nPrady morskie na poludniowym wybrzezu bywaja silne sluchaj flag i ratownikow. Operatorzy snorkelingu i nurkowania powinni byc licencjonowani; nie dotykaj korali ani zycia morskiego.',
+        body: 'Yala, Udawalawe i Minneriya to nie zoo słonie, bawoły i lamparty są dzikie. Zostań w jeepach safari, chyba ze przewodnik każe inaczej; nie podchodź do słoni pieszo, zwłaszcza samotnych samców czy stąd z młodymi. Karmienie małp przy świątyniach prowokuje agresję i ugryzienia.\n\nPrady morskie na południowym wybrzeżu bywają silne słuchaj flag i ratowników. Operatorzy snorkelingu i nurkowania powinni być licencjonowani; nie dotykaj korali ani życia morskiego.',
       },
       {
         title: 'Woda, jedzenie, nagle wypadki i kobiety podrozujace solo',
-        body: 'Pij wode butelkowana z plomba lub filtrowana; unikaj kranu do mycia zebow poza zaufanymi hotelami. Jedz swiezo ugotowane i obieraj owoce sam zobacz przewodnik kulinarny o street foodzie. Ubezpieczenie podrozne z ewakuacja medyczna mocno zalecane.\n\nNumery alarmowe: policja 119, pogotowie 1990, policja turystyczna 1912 (czesto po angielsku). Kobiety podrozujace same rzadko zglaszaja powazne problemy; zarejestrowany transport noca, skromny stroj w miejscach religijnych, instynkt w pustych miejscach te same praktyczne zasady co w wiekszosci Azji.',
+        body: 'Pij wodę butelkowana z plomba lub filtrowana; unikaj kranu do mycia zębów poza zaufanymi hotelami. Jedz świeżo ugotowane i obieraj owoce sam zobacz przewodnik kulinarny o street foodzie. Ubezpieczenie podróżne z ewakuacja medyczna mocno zalecane.\n\nNumery alarmowe: policja 119, pogotowie 1990, policja turystyczna 1912 (często po angielsku). Kobiety podrozujace same rzadko zgłaszają poważne problemy; zarejestrowany transport nocą, skromny strój w miejscach religijnych, instynkt w pustych miejscach te same praktyczne zasady co w większości Azji.',
       },
     ],
     faq: [
       {
-        q: 'Czy Sri Lanka jest bezpieczna dla turystow?',
-        a: 'Tak, na typowych trasach Colombo, Trojkat Kulturowy, gory i poludniowe wybrzeze przy standardowych srodkach ostroznosci. Badz na biezaco z wiadomosciami, korzystaj z renomowanego transportu i zabezpiecz wartosciowe rzeczy w tlumie.',
+        q: 'Czy Sri Lanka jest bezpieczna dla turystów?',
+        a: 'Tak, na typowych trasach Colombo, Trójkąt Kulturowy, góry i południowe wybrzeże przy standardowych środkach ostrożności. Bądź na bieżąco z wiadomościami, korzystaj z renomowanego transportu i zabezpiecz wartościowe rzeczy w tłumie.',
       },
       {
-        q: 'Jakie jest najczestsze oszustwo turystyczne?',
-        a: 'Nieoficjalni „przewodnicy” przy duzych swiatyniach i skalach oraz objazdy tuk tuk do sklepow z kamieniami lub przyprawami za prowizje. Wczesniej kupione bilety i prywatny kierowca mocno to ograniczaja.',
+        q: 'Jakie jest najczęstsze oszustwo turystyczne?',
+        a: 'Nieoficjalni „przewodnicy” przy dużych świątyniach i skalach oraz objazdy tuk tuk do sklepów z kamieniami lub przyprawami za prowizje. Wcześniej kupione bilety i prywatny kierowca mocno to ograniczają.',
       },
       {
-        q: 'Czy bezpiecznie jest jezdzic samemu po Sri Lance?',
-        a: 'Legalne, lecz wymagajace chaotyczny ruch i ograniczone oznakowanie poza glownymi trasami. Wiekszosc woli licencjonowanego kierowce przewodnika znajacego drogi i parkingi.',
+        q: 'Czy bezpiecznie jest jeździć samemu po Sri Lance?',
+        a: 'Legalne, lecz wymagające chaotyczny ruch i ograniczone oznakowanie poza głównymi trasami. Większość woli licencjonowanego kierowcę przewodnika znającego drogi i parkingi.',
       },
       {
-        q: 'Czy safari w Yali sa bezpieczne?',
-        a: 'Tak w zatwierdzonych jeepach z licencjonowanymi przewodnikami parku i zasadami dystansu wobec sloni i innej dzikiej przyrody. Nie wychodz z pojazdu w parku, chyba ze wyraznie dozwolone.',
+        q: 'Czy safari w Yali są bezpieczne?',
+        a: 'Tak w zatwierdzonych jeepach z licencjonowanymi przewodnikami parku i zasadami dystansu wobec słoni i innej dzikiej przyrody. Nie wychodz z pojazdu w parku, chyba ze wyraźnie dozwolone.',
       },
       {
-        q: 'Jakie numery alarmowe zapisac?',
-        a: '119 policja, 1990 pogotowie, 1912 policja turystyczna. Zapisz tez kontakt ambasady i numer alarmowy ubezpieczenia podroznego.',
+        q: 'Jakie numery alarmowe zapisać?',
+        a: '119 policja, 1990 pogotowie, 1912 policja turystyczna. Zapisz też kontakt ambasady i numer alarmowy ubezpieczenia podroznego.',
       },
       {
-        q: 'Czy bezpiecznie jechac na Sri Lanke z Europy?',
-        a: 'Tak na typowych trasach wakacyjnych, z rzetelnym transportem, kosztownosciami schowanymi w tlumie i z szacunkiem dla zasad w swiatyniach. Przed wylotem sprawdzcie komunikaty swojego MSZ.',
+        q: 'Czy bezpiecznie jechać na Sri Lanke z Europy?',
+        a: 'Tak na typowych trasach wakacyjnych, z rzetelnym transportem, kosztownosciami schowanymi w tłumie i z szacunkiem dla zasad w świątyniach. Przed wylotem sprawdźcie komunikaty swojego MSZ.',
       },
       {
-        q: 'Czy Sri Lanka jest bezpieczna w porownaniu z wiadomosciami?',
-        a: 'Na standardowych trasach wakacyjnych zwykle tak, z prywatnym kierowca. Nie jestesmy redakcja wiadomosci i nie relacjonujemy wynikow krykieta.',
+        q: 'Czy Sri Lanka jest bezpieczna w porównaniu z wiadomościami?',
+        a: 'Na standardowych trasach wakacyjnych zwykle tak, z prywatnym kierowca. Nie jesteśmy redakcja wiadomości i nie relacjonujemy wyników krykieta.',
       },
     ],
     ctaTitle: 'Podrozuj z zaufanym lokalnym kierowca przewodnikiem',
-    ctaBody: 'Nasze ubezpieczone prywatne wycieczki lacza Cie z licencjonowanymi kierowcami przewodnikami, ktorzy ogarniaja nawigacje, logistyke na miejscach i sprawdzone przystanki obiadowe Ty skupiasz sie na doswiadczeniu, nie na pulapkach.',
-    ctaLabel: 'Zarezerwuj bezpieczna prywatna wycieczke',
+    ctaBody: 'Nasze ubezpieczone prywatne wycieczki łączą Cię z licencjonowanymi kierowcami przewodnikami, którzy ogarniają nawigację, logistykę na miejscach i sprawdzone przystanki obiadowe Ty skupiasz się na doświadczeniu, nie na pulapkach.',
+    ctaLabel: 'Zarezerwuj bezpieczna prywatna wycieczkę',
     relatedTours: [
       { pageId: 'tour7', label: '7 dniowa prywatna wycieczka po Sri Lance' },
       { pageId: 'tour8', label: '8 dniowa wycieczka po Sri Lance' },

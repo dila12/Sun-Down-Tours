@@ -93,71 +93,71 @@ export const BEST_TIME_GUIDE: ArticleContent = {
   },
 
   de: {
-    h1: 'Beste Reisezeit Sri Lanka: Wetter und Monat fur Monat',
-    lead: 'Wetter sri lanka und sri lanka reisezeit: zwei Monsune treffen gegensatzliche Kusten. Fast immer ist irgendwo Sonne. Die Kunst ist die Route, nicht ein einziger bester Monat.',
-    heroAlt: 'Sonniger Strand mit Palmen an der srilankischen Kuste',
+    h1: 'Beste Reisezeit Sri Lanka: Wetter und Monat für Monat',
+    lead: 'Wetter sri lanka und sri lanka reisezeit: zwei Monsune treffen gegensätzliche Küsten. Fast immer ist irgendwo Sonne. Die Kunst ist die Route, nicht ein einziger bester Monat.',
+    heroAlt: 'Sonniger Strand mit Palmen an der srilankischen Küste',
     sections: [
       {
         title: 'Warum Sri Lanka zwei Trockenzeiten hat, nicht nur eine',
-        body: 'Der Yala Monsun bringt der Sudwestkuste und dem Bergland etwa von Mai bis September Regen, wahrend der Maha Monsun dem Nordosten und dem Kulturdreieck etwa von Oktober bis Januar Regen bringt. Das bedeutet, dass Westkuste, Sudkuste, Bergland und Kulturdreieck selten gleichzeitig Regenzeit haben.\n\nFur einen Strandurlaub in einer einzigen Region ist das enorm wichtig; fur eine mehrtagige Rundreise durch verschiedene Regionen weniger, da sich die Route um die jeweils trockensten Gebiete wahrend Ihrer Reisedaten herum planen lasst.',
+        body: 'Der Yala Monsun bringt der Sudwestkuste und dem Bergland etwa von Mai bis September Regen, während der Maha Monsun dem Nordosten und dem Kulturdreieck etwa von Oktober bis Januar Regen bringt. Das bedeutet, dass Westküste, Südküste, Bergland und Kulturdreieck selten gleichzeitig Regenzeit haben.\n\nFur einen Strandurlaub in einer einzigen Region ist das enorm wichtig; für eine mehrtägige Rundreise durch verschiedene Regionen weniger, da sich die Route um die jeweils trockensten Gebiete während Ihrer Reisedaten herum planen lässt.',
       },
       {
-        title: 'Dezember bis Marz: Hochsaison fur Westen und Suden',
-        body: 'Dies ist das trockenste, sonnigste Fenster fur Colombo, die Sudwestkuste Strande (Bentota, Mirissa, Unawatuna), Galle und das Bergland  und damit die geschaftigste und teuerste Reisezeit. Auch die Walbeobachtung vor Mirissa erreicht in diesem Zeitraum ihren Hohepunkt.\n\nBuchen Sie Unterkunfte und Platze im malerischen Zug rechtzeitig, wenn Sie in diesem Zeitraum reisen, besonders rund um Weihnachten, Neujahr und das singhalesisch tamilische Neujahr im April.',
+        title: 'Dezember bis März: Hochsaison für Westen und Süden',
+        body: 'Dies ist das trockenste, sonnigste Fenster für Colombo, die Sudwestkuste Strande (Bentota, Mirissa, Unawatuna), Galle und das Bergland  und damit die geschäftigste und teuerste Reisezeit. Auch die Walbeobachtung vor Mirissa erreicht in diesem Zeitraum ihren Höhepunkt.\n\nBuchen Sie Unterkünfte und Plätze im malerischen Zug rechtzeitig, wenn Sie in diesem Zeitraum reisen, besonders rund um Weihnachten, Neujahr und das singhalesisch tamilische Neujahr im April.',
       },
       {
-        title: 'April bis September: die Ostkuste kommt zum Zug',
-        body: 'Wenn der Sudwestmonsun eintrifft, trocknet die Ostkuste rund um Trincomalee und Arugam Bay ab und wird zur besseren Strandwahl; Surfer bevorzugen besonders die Wellen von Arugam Bay etwa von April bis Oktober.\n\nDiese Zeit bietet auch ausgezeichnete Bedingungen fur Besichtigungen im Kulturdreieck (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), da diese Region weitgehend ausserhalb beider Monsungurtel liegt und angenehm trocken bleibt.',
+        title: 'April bis September: die Ostküste kommt zum Zug',
+        body: 'Wenn der Südwestmonsun eintrifft, trocknet die Ostküste rund um Trincomalee und Arugam Bay ab und wird zur besseren Strandwahl; Surfer bevorzugen besonders die Wellen von Arugam Bay etwa von April bis Oktober.\n\nDiese Zeit bietet auch ausgezeichnete Bedingungen für Besichtigungen im Kulturdreieck (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), da diese Region weitgehend ausserhalb beider Monsungürtel liegt und angenehm trocken bleibt.',
       },
       {
-        title: 'Timing fur Wildtier und Safari Reisen',
-        body: 'Der Yala Nationalpark ist allgemein von Mai bis September am besten, wenn die Trockenzeit Tiere um verbleibende Wasserlocher konzentriert; der Park schliesst ausserdem etwa einen Monat, meist im September, fur die Habitatpflege. Das Elefanten-„Gathering“ in Minneriya und Kaudulla erreicht von Juli bis Oktober seinen Hohepunkt.\n\nDie Walbeobachtung von Mirissa lauft etwa von November bis April und uberlappt sich genau mit der Trockenzeit der Sudkuste.',
+        title: 'Timing für Wildtier und Safari Reisen',
+        body: 'Der Yala Nationalpark ist allgemein von Mai bis September am besten, wenn die Trockenzeit Tiere um verbleibende Wasserlocher konzentriert; der Park schliesst ausserdem etwa einen Monat, meist im September, für die Habitatpflege. Das Elefanten-„Gathering“ in Minneriya und Kaudulla erreicht von Juli bis Oktober seinen Höhepunkt.\n\nDie Walbeobachtung von Mirissa läuft etwa von November bis April und uberlappt sich genau mit der Trockenzeit der Südküste.',
       },
       {
         title: 'Festivals, um die sich eine Reise lohnt',
-        body: 'Kandys Esala Perahera, eine der grossen religiosen Prozessionen Asiens, dauert zehn Nachte im Juli oder August nach dem Mondkalender; buchen Sie Unterkunfte Monate im Voraus, wenn dies fur Sie wichtig ist. Das singhalesisch tamilische Neujahr Mitte April ist ein bedeutender nationaler Feiertag mit weitverbreiteten Schliessungen  planen Sie eher darum als hindurch.\n\nVesak Poya im Mai, das Geburt, Erleuchtung und Tod Buddhas markiert, bringt landesweite Laternenschauspiele und kostenlose Essensstande (Dansal), die eine Erfahrung wert sind, wenn Ihre Termine passen.',
+        body: 'Kandys Esala Perahera, eine der grossen religiösen Prozessionen Asiens, dauert zehn Nächte im Juli oder August nach dem Mondkalender; buchen Sie Unterkünfte Monate im Voraus, wenn dies für Sie wichtig ist. Das singhalesisch tamilische Neujahr Mitte April ist ein bedeutender nationaler Feiertag mit weitverbreiteten Schliessungen  planen Sie eher darum als hindurch.\n\nVesak Poya im Mai, das Geburt, Erleuchtung und Tod Buddhas markiert, bringt landesweite Laternenschauspiele und kostenlose Essensstande (Dansal), die eine Erfahrung wert sind, wenn Ihre Termine passen.',
       },
       {
         title: 'Warum sich die Zwischensaison lohnt',
-        body: 'Ende April bis Anfang Juni und September bis Anfang November liegen zwischen den beiden Monsunhohepunkten und bieten oft eine gute Mischung aus uberschaubarem Regen, niedrigeren Preisen und weniger Andrang an grossen Sehenswurdigkeiten wie Sigiriya und dem Zahntempel. Kurze, intensive Nachmittagsschauer statt tagelangem Regen sind in diesen Zeitraumen typisch.\n\nEin privater Fahrer Guide, der den Tagesplan in Echtzeit ans Wetter anpassen kann, ist in der Zwischensaison besonders wertvoll, wenn sich die Bedingungen innerhalb derselben Woche von Region zu Region andern konnen.',
+        body: 'Ende April bis Anfang Juni und September bis Anfang November liegen zwischen den beiden Monsunhohepunkten und bieten oft eine gute Mischung aus überschaubarem Regen, niedrigeren Preisen und weniger Andrang an grossen Sehenswürdigkeiten wie Sigiriya und dem Zahntempel. Kurze, intensive Nachmittagsschauer statt tagelangem Regen sind in diesen Zeiträumen typisch.\n\nEin privater Fahrer Guide, der den Tagesplan in Echtzeit ans Wetter anpassen kann, ist in der Zwischensaison besonders wertvoll, wenn sich die Bedingungen innerhalb derselben Woche von Region zu Region ändern können.',
       },
     ],
     faq: [
       {
         q: 'Was ist der eine beste Monat, um Sri Lanka zu besuchen?',
-        a: 'Es gibt keinen  es hangt ganz davon ab, welche Regionen Sie besuchen mochten. Februar ist eine relativ sichere Rundum Wahl, da er sowohl fur die West-/Sudkuste als auch fur das Kulturdreieck in die Trockenzeit fallt, aber eine gut geplante Route funktioniert in fast jedem Monat.',
+        a: 'Es gibt keinen  es hängt ganz davon ab, welche Regionen Sie besuchen möchten. Februar ist eine relativ sichere Rundum Wahl, da er sowohl für die West-/Südküste als auch für das Kulturdreieck in die Trockenzeit fällt, aber eine gut geplante Route funktioniert in fast jedem Monat.',
       },
       {
         q: 'Wann ist die Regenzeit in Sri Lanka?',
-        a: 'Sri lanka regenzeit: Sudwestmonsun etwa Mai bis September (West, Sud, Bergland); Nordostmonsun etwa Oktober bis Januar (Ostkuste). Beide uberlappen sich selten.',
+        a: 'Sri lanka regenzeit: Südwestmonsun etwa Mai bis September (West, Süd, Bergland); Nordostmonsun etwa Oktober bis Januar (Ostküste). Beide überlappen sich selten.',
       },
       {
         q: 'Wie ist sri lanka wetter november und dezember?',
-        a: 'Sri lanka wetter november: Sud und Westkuste werden oft trockener. Sri lanka wetter dezember ist Hochsaison dort. Die Ostkuste kann nasser sein. Eine Rundreise wechselt die Kuste.',
+        a: 'Sri lanka wetter november: Süd und Westküste werden oft trockener. Sri lanka wetter dezember ist Hochsaison dort. Die Ostküste kann nasser sein. Eine Rundreise wechselt die Küste.',
       },
       {
         q: 'Was ist die beste reisezeit sri lanka rundreise?',
-        a: 'Beste reisezeit sri lanka rundreise: Dezember bis Marz fur Klassiker plus Baden im Suden; Mai bis September oft Ostkuste und Kulturdreieck. Wir legen die Route auf Ihre Daten.',
+        a: 'Beste reisezeit sri lanka rundreise: Dezember bis März für Klassiker plus Baden im Süden; Mai bis September oft Ostküste und Kulturdreieck. Wir legen die Route auf Ihre Daten.',
       },
       {
         q: 'Lohnt sich Sri Lanka in der Nebensaison?',
-        a: 'Ja, besonders preislich und wegen weniger Andrang  Regen in den Tropen ist meist ein kraftiger Nachmittagsschauer, kein Regentag durchgehend, und eine flexible Route mit privatem Fahrer kann die feuchtesten Regionen an jedem Tag umgehen.',
+        a: 'Ja, besonders preislich und wegen weniger Andrang  Regen in den Tropen ist meist ein kräftiger Nachmittagsschauer, kein Regentag durchgehend, und eine flexible Route mit privatem Fahrer kann die feuchtesten Regionen an jedem Tag umgehen.',
       },
       {
-        q: 'Wann sollte ich eine Yala Safari fur die besten Sichtungschancen buchen?',
-        a: 'Mai bis September bietet allgemein die besten Chancen, da die Trockenzeit Wildtiere um weniger Wasserlocher konzentriert. Der Park schliesst jedes Jahr fur etwa einen Monat, meist im September, wegen Habitatpflege.',
+        q: 'Wann sollte ich eine Yala Safari für die besten Sichtungschancen buchen?',
+        a: 'Mai bis September bietet allgemein die besten Chancen, da die Trockenzeit Wildtiere um weniger Wasserlocher konzentriert. Der Park schliesst jedes Jahr für etwa einen Monat, meist im September, wegen Habitatpflege.',
       },
       {
         q: 'Gibt es in Sri Lanka eine Hurrikan- oder Zyklonsaison?',
-        a: 'Sri Lanka liegt sudlich des Hauptzyklongurtels und wird selten direkt getroffen, obwohl Monsuntiefs vor allem der Ostkuste um November starken, anhaltenden Regen bringen konnen.',
+        a: 'Sri Lanka liegt südlich des Hauptzyklongurtels und wird selten direkt getroffen, obwohl Monsuntiefs vor allem der Ostküste um November starken, anhaltenden Regen bringen können.',
       },
     ],
     ctaTitle: 'Lassen Sie uns Ihre Route ums Wetter herum planen',
-    ctaBody: 'Unsere privaten Rundreisen mit Fahrer werden monatsgenau um Sri Lankas zwei Monsune geplant und fuhren Sie zu den Regionen, die an Ihren Reisedaten am trockensten sind.',
+    ctaBody: 'Unsere privaten Rundreisen mit Fahrer werden monatsgenau um Sri Lankas zwei Monsune geplant und führen Sie zu den Regionen, die an Ihren Reisedaten am trockensten sind.',
     ctaLabel: 'Reise nach Saison planen',
     relatedTours: [
-      { pageId: 'tour7', label: '7 tagige private Sri Lanka Rundreise' },
-      { pageId: 'tour5', label: '5 tagige Sri Lanka Rundreise' },
+      { pageId: 'tour7', label: '7 tägige private Sri Lanka Rundreise' },
+      { pageId: 'tour5', label: '5 tägige Sri Lanka Rundreise' },
     ],
     relatedDestinations: [
       { pageId: 'destSigiriya', label: 'Sigiriya' },
@@ -173,70 +173,70 @@ export const BEST_TIME_GUIDE: ArticleContent = {
   },
 
   fr: {
-    h1: 'Quand partir au Sri Lanka : meteo, saisons et meilleure periode',
-    lead: 'Le Sri Lanka connait deux moussons qui touchent des cotes opposees a des periodes differentes de l’annee, ce qui signifie qu’il y a presque toujours une region seche et ensoleillee quelque part sur l’ilessentiel est d’adapter son itineraire a la saison plutot que de chercher un seul « meilleur » mois.',
-    heroAlt: 'Plage ensoleillee bordee de palmiers sur la cote du Sri Lanka',
+    h1: 'Quand partir au Sri Lanka : météo, saisons et meilleure période',
+    lead: 'Le Sri Lanka connait deux moussons qui touchent des côtes opposées a des périodes différentes de l’année, ce qui signifie qu’il y a presque toujours une région sèche et ensoleillée quelque part sur l’ilessentiel est d’adapter son itinéraire à la saison plutôt que de chercher un seul « meilleur » mois.',
+    heroAlt: 'Plage ensoleillée bordée de palmiers sur la côte du Sri Lanka',
     sections: [
       {
-        title: 'Pourquoi le Sri Lanka a deux saisons seches, pas une',
-        body: 'La mousson de Yala apporte la pluie a la cote sud ouest et aux hautes terres environ de mai a septembre, tandis que la mousson de Maha apporte la pluie au nord est et au Triangle Culturel environ d’octobre a janvier. Cela signifie que la cote ouest, la cote sud, les hautes terres et le Triangle Culturel connaissent rarement leur saison des pluies simultanement.\n\nPour des vacances a la plage dans une seule region, cela compte enormement ; pour un circuit de plusieurs jours entre differentes regions, cela compte moins, car l’itineraire peut s’organiser autour des zones les plus seches a vos dates de voyage.',
+        title: 'Pourquoi le Sri Lanka à deux saisons sèches, pas une',
+        body: 'La mousson de Yala apporte la pluie à la côte sud ouest et aux hautes terres environ de mai à septembre, tandis que la mousson de Maha apporte la pluie au nord est et au Triangle Culturel environ d’octobre à janvier. Cela signifie que la côte ouest, la côte sud, les hautes terres et le Triangle Culturel connaissent rarement leur saison des pluies simultanément.\n\nPour des vacances à la plage dans une seule région, cela compte énormément ; pour un circuit de plusieurs jours entre différentes régions, cela compte moins, car l’itinéraire peut s’organiser autour des zones les plus sèches à vos dates de voyage.',
       },
       {
-        title: 'Decembre a mars : haute saison pour l’ouest et le sud',
-        body: 'C’est la periode la plus seche et la plus ensoleillee pour Colombo, les plages du sud ouest (Bentota, Mirissa, Unawatuna), Galle et les hautes terres, et donc la periode la plus frequentee et la plus chere pour voyager. L’observation des baleines depuis Mirissa atteint aussi son pic durant cette fenetre.\n\nReservez hebergements et places de train panoramique bien a l’avance si vous voyagez durant cette periode, en particulier autour de Noel, du Nouvel An et du Nouvel An cinghalais et tamoul en avril.',
+        title: 'Décembre a mars : haute saison pour l’ouest et le sud',
+        body: 'C’est la période la plus sèche et la plus ensoleillée pour Colombo, les plages du sud ouest (Bentota, Mirissa, Unawatuna), Galle et les hautes terres, et donc la période la plus fréquentée et la plus chère pour voyager. L’observation des baleines depuis Mirissa atteint aussi son pic durant cette fenêtre.\n\nReservez hébergements et places de train panoramique bien à l’avance si vous voyagez durant cette période, en particulier autour de Noël, du Nouvel An et du Nouvel An cinghalais et tamoul en avril.',
       },
       {
-        title: 'Avril a septembre : le tour de la cote est',
-        body: 'A l’arrivee de la mousson du sud ouest, la cote est autour de Trincomalee et d’Arugam Bay s’asseche et devient le meilleur choix balneaire, les surfeurs privilegiant particulierement les vagues d’Arugam Bay d’environ avril a octobre.\n\nCette periode offre aussi d’excellentes conditions pour visiter le Triangle Culturel (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), cette region se trouvant largement hors des deux ceintures de mousson et restant agreablement seche.',
+        title: 'Avril à septembre : le tour de la côte est',
+        body: 'À l’arrivée de la mousson du sud ouest, la côte est autour de Trincomalee et d’Arugam Bay s’assèche et devient le meilleur choix balnéaire, les surfeurs privilégiant particulièrement les vagues d’Arugam Bay d’environ avril a octobre.\n\nCette période offre aussi d’excellentes conditions pour visiter le Triangle Culturel (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), cette région se trouvant largement hors des deux ceintures de mousson et restant agréablement sèche.',
       },
       {
         title: 'Programmer les sorties safari et faune',
-        body: 'Le parc national de Yala est generalement meilleur de mai a septembre, quand la saison seche concentre les animaux autour des points d’eau restants ; le parc ferme aussi environ un mois, generalement en septembre, pour la gestion de l’habitat. Le « rassemblement » d’elephants a Minneriya et Kaudulla atteint son pic de juillet a octobre.\n\nL’observation des baleines depuis Mirissa se deroule environ de novembre a avril, se superposant idealement a la saison seche de la cote sud.',
+        body: 'Le parc national de Yala est généralement meilleur de mai à septembre, quand la saison sèche concentre les animaux autour des points d’eau restants ; le parc ferme aussi environ un mois, généralement en septembre, pour la gestion de l’habitat. Le « rassemblement » d’éléphants à Minneriya et Kaudulla atteint son pic de juillet a octobre.\n\nL’observation des baleines depuis Mirissa se déroule environ de novembre a avril, se superposant idéalement à la saison sèche de la côte sud.',
       },
       {
-        title: 'Des festivals qui meritent qu’on organise un voyage autour',
-        body: 'L’Esala Perahera de Kandy, l’une des grandes processions religieuses d’Asie, dure dix nuits en juillet ou aout selon le calendrier lunaire ; reservez un hebergement des mois a l’avance si c’est une priorite. Le Nouvel An cinghalais et tamoul a la mi avril est une fete nationale majeure avec de nombreuses fermeturesieux vaut organiser son voyage autour que pendant.\n\nVesak Poya en mai, marquant la naissance, l’eveil et la mort du Bouddha, apporte des lanternes dans toute la ville et des stands de nourriture gratuite (dansal) qui meritent d’etre vecus si vos dates coincident.',
+        title: 'Des festivals qui méritent qu’on organise un voyage autour',
+        body: 'L’Esala Perahera de Kandy, l’une des grandes processions religieuses d’Asie, dure dix nuits en juillet ou août selon le calendrier lunaire ; réservez un hébergement des mois à l’avance si c’est une priorité. Le Nouvel An cinghalais et tamoul à la mi avril est une fête nationale majeure avec de nombreuses fermeturesieux vaut organiser son voyage autour que pendant.\n\nVesak Poya en mai, marquant la naissance, l’éveil et la mort du Bouddha, apporte des lanternes dans toute la ville et des stands de nourriture gratuite (dansal) qui méritent d’être vécus si vos dates coïncident.',
       },
       {
         title: 'Pourquoi voyager en intersaison',
-        body: 'Fin avril a debut juin et septembre a debut novembre se situent entre les deux pics de mousson et offrent souvent un bon compromis entre pluie maitrisable, prix plus bas et foules plus clairsemees sur les grands sites comme Sigiriya et le temple de la Dent. De courtes averses intenses l’apres midi, plutot qu’une pluie continue toute la journee, sont typiques de ces periodes.\n\nUn chauffeur guide prive capable d’ajuster le programme du jour en fonction de la meteo en temps reel est particulierement precieux en intersaison, ou les conditions peuvent changer de region a region au sein d’une meme semaine.',
+        body: 'Fin avril a début juin et septembre a début novembre se situent entre les deux pics de mousson et offrent souvent un bon compromis entre pluie maitrisable, prix plus bas et foules plus clairsemees sur les grands sites comme Sigiriya et le temple de la Dent. De courtes averses intenses l’après midi, plutôt qu’une pluie continue toute la journée, sont typiques de ces périodes.\n\nUn chauffeur guide privé capable d’ajuster le programme du jour en fonction de la météo en temps réel est particulièrement précieux en intersaison, où les conditions peuvent changer de région a région au sein d’une même semaine.',
       },
     ],
     faq: [
       {
         q: 'Quel est le meilleur mois unique pour visiter le Sri Lanka ?',
-        a: 'Il n’y en a pasout depend des regions que vous prevoyez de visiter. Fevrier est un choix globalement sur, car il tombe en saison seche a la fois pour la cote ouest/sud et le Triangle Culturel, mais un itineraire bien concu peut fonctionner presque tous les mois.',
+        a: 'Il n’y en a pasout dépend des régions que vous prévoyez de visiter. Février est un choix globalement sur, car il tombe en saison sèche à la fois pour la côte ouest/sud et le Triangle Culturel, mais un itinéraire bien conçu peut fonctionner presque tous les mois.',
       },
       {
         q: 'Quand est la saison des pluies au Sri Lanka ?',
-        a: 'La mousson du sud ouest dure environ de mai a septembre et touche la cote ouest, la cote sud et les hautes terres ; la mousson du nord est dure environ d’octobre a janvier et touche la cote est et certaines parties du Triangle Culturel. Les deux se superposent rarement.',
+        a: 'La mousson du sud ouest dure environ de mai à septembre et touche la côte ouest, la côte sud et les hautes terres ; la mousson du nord est dure environ d’octobre à janvier et touche la côte est et certaines parties du Triangle Culturel. Les deux se superposent rarement.',
       },
       {
         q: 'Le Sri Lanka vaut il le voyage en basse saison ?',
-        a: 'Oui, surtout pour le rapport qualite prix et des foules plus reduites la pluie tropicale est generalement une forte averse d’apres midi plutot qu’une journee entiere sous la pluie, et un itineraire flexible avec chauffeur prive peut contourner les regions les plus humides a n’importe quelle date.',
+        a: 'Oui, surtout pour le rapport qualité prix et des foules plus réduites la pluie tropicale est généralement une forte averse d’après midi plutôt qu’une journée entière sous la pluie, et un itinéraire flexible avec chauffeur privé peut contourner les régions les plus humides a n’importe quelle date.',
       },
       {
-        q: 'Quand reserver un safari a Yala pour les meilleures chances d’observation ?',
-        a: 'Mai a septembre offre generalement les meilleures chances, la saison seche concentrant la faune autour de moins de points d’eau. Le parc ferme environ un mois chaque annee, generalement en septembre, pour la gestion de l’habitat.',
+        q: 'Quand réserver un safari à Yala pour les meilleures chances d’observation ?',
+        a: 'Mai à septembre offre généralement les meilleures chances, la saison sèche concentrant la faune autour de moins de points d’eau. Le parc ferme environ un mois chaque année, généralement en septembre, pour la gestion de l’habitat.',
       },
       {
         q: 'Le Sri Lanka connait il une saison des ouragans ou cyclones ?',
-        a: 'Le Sri Lanka se trouve au sud de la principale ceinture cyclonique et est rarement touche directement, bien que des depressions de mousson puissent apporter des pluies fortes et soutenues, notamment sur la cote est vers novembre.',
+        a: 'Le Sri Lanka se trouve au sud de la principale ceinture cyclonique et est rarement touche directement, bien que des dépressions de mousson puissent apporter des pluies fortes et soutenues, notamment sur la côte est vers novembre.',
       },
       {
         q: 'Quand partir au Sri Lanka et quand aller ?',
-        a: 'Quand partir sri lanka, quand partir au sri lanka, sri lanka quand partir et quand aller au sri lanka : sud et ouest de decembre a mars ; est souvent de mai a septembre. Meteo sri lanka / sri lanka meteo selon la cote, pas un seul mois.',
+        a: 'Quand partir sri lanka, quand partir au sri lanka, sri lanka quand partir et quand aller au sri lanka : sud et ouest de décembre a mars ; est souvent de mai à septembre. Météo sri lanka / sri lanka météo selon la côte, pas un seul mois.',
       },
       {
-        q: 'Le Sri Lanka en aout est il une bonne idee ?',
-        a: 'Oui pour le Triangle culturel, Kandy (selon les dates de la Perahera) et la cote est. C’est un mois plus faible pour les plages de Galle, Mirissa et Hiriketiya a cause de la mousson du sud ouest.',
+        q: 'Le Sri Lanka en août est il une bonne idée ?',
+        a: 'Oui pour le Triangle culturel, Kandy (selon les dates de la Perahera) et la côte est. C’est un mois plus faible pour les plages de Galle, Mirissa et Hiriketiya a cause de la mousson du sud ouest.',
       },
     ],
-    ctaTitle: 'Laissez nous organiser votre itineraire autour de la meteo',
-    ctaBody: 'Nos circuits prives avec chauffeur sont planifies mois par mois en fonction des deux moussons du Sri Lanka, vous orientant vers les regions les plus seches a vos dates de voyage.',
+    ctaTitle: 'Laissez nous organiser votre itinéraire autour de la météo',
+    ctaBody: 'Nos circuits privés avec chauffeur sont planifiés mois par mois en fonction des deux moussons du Sri Lanka, vous orientant vers les régions les plus sèches à vos dates de voyage.',
     ctaLabel: 'Planifier votre voyage par saison',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuit prive de 7 jours au Sri Lanka' },
+      { pageId: 'tour7', label: 'Circuit privé de 7 jours au Sri Lanka' },
       { pageId: 'tour5', label: 'Circuit de 5 jours au Sri Lanka' },
     ],
     relatedDestinations: [
@@ -247,27 +247,27 @@ export const BEST_TIME_GUIDE: ArticleContent = {
     relatedGuides: [
       { pageId: 'guideWildlife', label: 'Guide de la faune du Sri Lanka' },
       { pageId: 'guidePacking', label: 'Guide des bagages pour le Sri Lanka' },
-      { pageId: 'monthAugust', label: 'Sri Lanka en aout' },
+      { pageId: 'monthAugust', label: 'Sri Lanka en août' },
       { pageId: 'marketFrance', label: 'Voyage depuis la France' },
     ],
   },
 
   it: {
     h1: 'Quando andare in Sri Lanka: meteo, periodo migliore e mesi',
-    lead: 'Lo Sri Lanka ha due monsoni che colpiscono coste opposte in periodi diversi dell’anno, il che significa che c’e quasi sempre una regione secca e soleggiata da qualche parte sull’isola l’abilita vera sta nell’adattare l’itinerario alla stagione, non nel trovare un singolo mese “migliore”.',
+    lead: 'Lo Sri Lanka ha due monsoni che colpiscono coste opposte in periodi diversi dell’anno, il che significa che c’e quasi sempre una regione secca e soleggiata da qualche parte sull’isola l’abilità vera sta nell’adattare l’itinerario alla stagione, non nel trovare un singolo mese “migliore”.',
     heroAlt: 'Spiaggia soleggiata con palme sulla costa dello Sri Lanka',
     sections: [
       {
-        title: 'Perche lo Sri Lanka ha due stagioni secche, non una',
-        body: 'Il monsone di Yala porta pioggia alla costa sud occidentale e all’entroterra collinare circa da maggio a settembre, mentre il monsone di Maha porta pioggia al nord est e al Triangolo Culturale circa da ottobre a gennaio. Cio significa che costa ovest, costa sud, entroterra collinare e Triangolo Culturale raramente hanno la stagione delle piogge nello stesso periodo.\n\nPer una vacanza al mare in una sola regione questo conta moltissimo; per un tour di piu giorni che si sposta tra le regioni conta meno, poiche l’itinerario puo essere costruito attorno alle aree piu secche nelle date del vostro viaggio.',
+        title: 'Perché lo Sri Lanka ha due stagioni secche, non una',
+        body: 'Il monsone di Yala porta pioggia alla costa sud occidentale e all’entroterra collinare circa da maggio a settembre, mentre il monsone di Maha porta pioggia al nord est e al Triangolo Culturale circa da ottobre a gennaio. Ciò significa che costa ovest, costa sud, entroterra collinare e Triangolo Culturale raramente hanno la stagione delle piogge nello stesso periodo.\n\nPer una vacanza al mare in una sola regione questo conta moltissimo; per un tour di più giorni che si sposta tra le regioni conta meno, poiché l’itinerario può essere costruito attorno alle aree più secche nelle date del vostro viaggio.',
       },
       {
         title: 'Da dicembre a marzo: alta stagione per ovest e sud',
-        body: 'Questo e il periodo piu secco e soleggiato per Colombo, le spiagge sud occidentali (Bentota, Mirissa, Unawatuna), Galle e l’entroterra collinare, e quindi il periodo piu affollato e costoso per viaggiare. Anche l’osservazione delle balene al largo di Mirissa raggiunge il picco in questo periodo.\n\nPrenotate alloggio e posti sul treno panoramico con largo anticipo se viaggiate in questo periodo, in particolare intorno a Natale, Capodanno e il Capodanno singalese e tamil di aprile.',
+        body: 'Questo è il periodo più secco e soleggiato per Colombo, le spiagge sud occidentali (Bentota, Mirissa, Unawatuna), Galle e l’entroterra collinare, e quindi il periodo più affollato e costoso per viaggiare. Anche l’osservazione delle balene al largo di Mirissa raggiunge il picco in questo periodo.\n\nPrenotate alloggio e posti sul treno panoramico con largo anticipo se viaggiate in questo periodo, in particolare intorno a Natale, Capodanno e il Capodanno singalese e tamil di aprile.',
       },
       {
         title: 'Da aprile a settembre: il turno della costa orientale',
-        body: 'Con l’arrivo del monsone sud occidentale, la costa orientale intorno a Trincomalee e Arugam Bay si asciuga e diventa la scelta migliore per il mare, mentre i surfisti preferiscono in particolare le onde di Arugam Bay da circa aprile a ottobre.\n\nQuesto periodo offre anche ottime condizioni per visitare il Triangolo Culturale (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), poiche questa regione si trova in gran parte fuori da entrambe le fasce monsoniche e resta comodamente secca.',
+        body: 'Con l’arrivo del monsone sud occidentale, la costa orientale intorno a Trincomalee e Arugam Bay si asciuga e diventa la scelta migliore per il mare, mentre i surfisti preferiscono in particolare le onde di Arugam Bay da circa aprile a ottobre.\n\nQuesto periodo offre anche ottime condizioni per visitare il Triangolo Culturale (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), poiché questa regione si trova in gran parte fuori da entrambe le fasce monsoniche e resta comodamente secca.',
       },
       {
         title: 'Pianificare i viaggi di fauna e safari',
@@ -275,29 +275,29 @@ export const BEST_TIME_GUIDE: ArticleContent = {
       },
       {
         title: 'Festival attorno ai quali vale la pena pianificare un viaggio',
-        body: 'L’Esala Perahera di Kandy, una delle grandi processioni religiose dell’Asia, dura dieci notti a luglio o agosto secondo il calendario lunare; prenotate l’alloggio con mesi di anticipo se questo e una priorita. Il Capodanno singalese e tamil a meta aprile e una festivita nazionale importante con chiusure diffuse meglio pianificare un viaggio attorno che durante.\n\nVesak Poya a maggio, che segna la nascita, l’illuminazione e la morte del Buddha, porta lanterne in tutta la citta e bancarelle di cibo gratuito (dansal) che vale la pena vivere se le date coincidono.',
+        body: 'L’Esala Perahera di Kandy, una delle grandi processioni religiose dell’Asia, dura dieci notti a luglio o agosto secondo il calendario lunare; prenotate l’alloggio con mesi di anticipo se questo e una priorità. Il Capodanno singalese e tamil a meta aprile e una festività nazionale importante con chiusure diffuse meglio pianificare un viaggio attorno che durante.\n\nVesak Poya a maggio, che segna la nascita, l’illuminazione e la morte del Buddha, porta lanterne in tutta la città e bancarelle di cibo gratuito (dansal) che vale la pena vivere se le date coincidono.',
       },
       {
-        title: 'Perche viaggiare in bassa stagione intermedia',
-        body: 'Da fine aprile a inizio giugno e da settembre a inizio novembre si trovano tra i due picchi monsonici e spesso offrono un buon equilibrio tra pioggia gestibile, prezzi piu bassi e minore folla nei siti principali come Sigiriya e il Tempio del Dente. Brevi e intensi temporali pomeridiani, piuttosto che pioggia per tutto il giorno, sono tipici in questi periodi.\n\nUn autista guida privato in grado di adattare il programma della giornata al meteo in tempo reale e particolarmente utile nella bassa stagione intermedia, quando le condizioni possono cambiare da regione a regione nella stessa settimana.',
+        title: 'Perché viaggiare in bassa stagione intermedia',
+        body: 'Da fine aprile a inizio giugno e da settembre a inizio novembre si trovano tra i due picchi monsonici e spesso offrono un buon equilibrio tra pioggia gestibile, prezzi più bassi e minore folla nei siti principali come Sigiriya e il Tempio del Dente. Brevi e intensi temporali pomeridiani, piuttosto che pioggia per tutto il giorno, sono tipici in questi periodi.\n\nUn autista guida privato in grado di adattare il programma della giornata al meteo in tempo reale e particolarmente utile nella bassa stagione intermedia, quando le condizioni possono cambiare da regione a regione nella stessa settimana.',
       },
     ],
     faq: [
       {
         q: 'Qual e il singolo mese migliore per visitare lo Sri Lanka?',
-        a: 'Non ce n’e uno dipende interamente da quali regioni intendete visitare. Febbraio e una scelta ragionevolmente sicura per tutto il paese, poiche cade nella stagione secca sia per la costa ovest/sud che per il Triangolo Culturale, ma un itinerario ben pianificato puo funzionare quasi in ogni mese.',
+        a: 'Non ce n’e uno dipende interamente da quali regioni intendete visitare. Febbraio e una scelta ragionevolmente sicura per tutto il paese, poiché cade nella stagione secca sia per la costa ovest/sud che per il Triangolo Culturale, ma un itinerario ben pianificato può funzionare quasi in ogni mese.',
       },
       {
-        q: 'Quando e la stagione delle piogge in Sri Lanka?',
+        q: 'Quando è la stagione delle piogge in Sri Lanka?',
         a: 'Il monsone sud occidentale dura circa da maggio a settembre e colpisce la costa ovest, la costa sud e l’entroterra collinare; il monsone nord orientale dura circa da ottobre a gennaio e colpisce la costa orientale e parti del Triangolo Culturale. I due raramente si sovrappongono.',
       },
       {
         q: 'Vale la pena visitare lo Sri Lanka in bassa stagione?',
-        a: 'Si, specialmente per il rapporto qualita prezzo e folle piu ridotte la pioggia tropicale e di solito un forte temporale pomeridiano piuttosto che una giornata intera di pioggia, e un itinerario flessibile con autista privato puo evitare le regioni piu piovose in qualsiasi data.',
+        a: 'Si, specialmente per il rapporto qualità prezzo e folle più ridotte la pioggia tropicale e di solito un forte temporale pomeridiano piuttosto che una giornata intera di pioggia, e un itinerario flessibile con autista privato può evitare le regioni più piovose in qualsiasi data.',
       },
       {
-        q: 'Quando prenotare un safari a Yala per le migliori probabilita di avvistamento?',
-        a: 'Maggio settembre offre generalmente le migliori probabilita, poiche la stagione secca concentra la fauna intorno a meno punti d’acqua. Il parco chiude circa un mese ogni anno, di solito a settembre, per la gestione dell’habitat.',
+        q: 'Quando prenotare un safari a Yala per le migliori probabilità di avvistamento?',
+        a: 'Maggio settembre offre generalmente le migliori probabilità, poiché la stagione secca concentra la fauna intorno a meno punti d’acqua. Il parco chiude circa un mese ogni anno, di solito a settembre, per la gestione dell’habitat.',
       },
       {
         q: 'Lo Sri Lanka ha una stagione di uragani o cicloni?',
@@ -305,15 +305,15 @@ export const BEST_TIME_GUIDE: ArticleContent = {
       },
       {
         q: 'Com’e il meteo in Sri Lanka?',
-        a: 'Dipende dalla costa. Due monsoni: ovest e sud sono di solito piu asciutti da dicembre a marzo, l’est spesso meglio da aprile a settembre. Il Triangolo Culturale si visita quasi tutto l’anno.',
+        a: 'Dipende dalla costa. Due monsoni: ovest e sud sono di solito più asciutti da dicembre a marzo, l’est spesso meglio da aprile a settembre. Il Triangolo Culturale si visita quasi tutto l’anno.',
       },
       {
         q: 'Lo Sri Lanka ad agosto e una buona idea?',
-        a: 'Si per il Triangolo Culturale, Kandy (se le date della Perahera coincidono) e la costa est. E un mese piu debole per le spiagge di Galle, Mirissa e Hiriketiya a causa del monsone di sud ovest.',
+        a: 'Si per il Triangolo Culturale, Kandy (se le date della Perahera coincidono) e la costa est. E un mese più debole per le spiagge di Galle, Mirissa e Hiriketiya a causa del monsone di sud ovest.',
       },
     ],
     ctaTitle: 'Lasciate che pianifichiamo il vostro itinerario in base al meteo',
-    ctaBody: 'I nostri tour privati con autista sono pianificati mese per mese in base ai due monsoni dello Sri Lanka, indirizzandovi verso le regioni piu secche nelle vostre date di viaggio.',
+    ctaBody: 'I nostri tour privati con autista sono pianificati mese per mese in base ai due monsoni dello Sri Lanka, indirizzandovi verso le regioni più secche nelle vostre date di viaggio.',
     ctaLabel: 'Pianifica il tuo viaggio per stagione',
     relatedTours: [
       { pageId: 'tour7', label: 'Tour privato di 7 giorni in Sri Lanka' },
@@ -333,71 +333,71 @@ export const BEST_TIME_GUIDE: ArticleContent = {
   },
 
   es: {
-    h1: 'Mejor epoca para viajar a Sri Lanka: tiempo, monzones y mes a mes',
-    lead: 'Sri Lanka tiene dos monzones que afectan a costas opuestas en distintos momentos del ano, lo que significa que casi siempre hay una region seca y soleada en algun lugar de la isla: la habilidad real esta en ajustar el itinerario a la temporada, no en buscar un unico mes «mejor».',
+    h1: 'Mejor época para viajar a Sri Lanka: tiempo, monzones y mes a mes',
+    lead: 'Sri Lanka tiene dos monzones que afectan a costas opuestas en distintos momentos del año, lo que significa que casi siempre hay una región seca y soleada en algún lugar de la isla: la habilidad real está en ajustar el itinerario a la temporada, no en buscar un único mes «mejor».',
     heroAlt: 'Playa soleada con palmeras en la costa de Sri Lanka',
     sections: [
       {
         title: 'Por que Sri Lanka tiene dos temporadas secas, no una',
-        body: 'El monzon de Yala trae lluvias a la costa suroeste y las tierras altas aproximadamente de mayo a septiembre, mientras que el monzon de Maha trae lluvias al noreste y al Triangulo Cultural aproximadamente de octubre a enero. Esto significa que la costa oeste, la costa sur, las tierras altas y el Triangulo Cultural rara vez tienen su temporada de lluvias al mismo tiempo.\n\nPara unas vacaciones de playa en una sola region esto importa enormemente; para un recorrido de varios dias que se mueve entre regiones importa menos, ya que el itinerario puede disenarse en torno a las zonas mas secas en sus fechas de viaje.',
+        body: 'El monzón de Yala trae lluvias a la costa suroeste y las tierras altas aproximadamente de mayo a septiembre, mientras que el monzón de Maha trae lluvias al noreste y al Triángulo Cultural aproximadamente de octubre a enero. Esto significa que la costa oeste, la costa sur, las tierras altas y el Triángulo Cultural rara vez tienen su temporada de lluvias al mismo tiempo.\n\nPara unas vacaciones de playa en una sola región esto importa enormemente; para un recorrido de varios días que se mueve entre regiones importa menos, ya que el itinerario puede disenarse en torno a las zonas más secas en sus fechas de viaje.',
       },
       {
         title: 'De diciembre a marzo: temporada alta para el oeste y el sur',
-        body: 'Esta es la ventana mas seca y soleada para Colombo, las playas del suroeste (Bentota, Mirissa, Unawatuna), Galle y las tierras altas, y por tanto la epoca mas concurrida y cara para viajar. El avistamiento de ballenas frente a Mirissa tambien alcanza su punto maximo en este periodo.\n\nReserve alojamiento y asientos en el tren panoramico con bastante antelacion si viaja en este periodo, especialmente en torno a Navidad, Ano Nuevo y el Ano Nuevo cingales y tamil de abril.',
+        body: 'Esta es la ventana más seca y soleada para Colombo, las playas del suroeste (Bentota, Mirissa, Unawatuna), Galle y las tierras altas, y por tanto la época más concurrida y cara para viajar. El avistamiento de ballenas frente a Mirissa también alcanza su punto máximo en este periodo.\n\nReserve alojamiento y asientos en el tren panorámico con bastante antelación si viaja en este periodo, especialmente en torno a Navidad, Año Nuevo y el Año Nuevo cingales y tamil de abril.',
       },
       {
         title: 'De abril a septiembre: el turno de la costa este',
-        body: 'A medida que llega el monzon del suroeste, la costa este alrededor de Trincomalee y Arugam Bay se seca y se convierte en la mejor opcion de playa, mientras que los surfistas prefieren especialmente las olas de Arugam Bay entre abril y octubre aproximadamente.\n\nEste periodo tambien ofrece excelentes condiciones para visitar el Triangulo Cultural (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), ya que esta region queda en gran parte fuera de ambos cinturones monzonicos y se mantiene agradablemente seca.',
+        body: 'A medida que llega el monzón del suroeste, la costa este alrededor de Trincomalee y Arugam Bay se seca y se convierte en la mejor opción de playa, mientras que los surfistas prefieren especialmente las olas de Arugam Bay entre abril y octubre aproximadamente.\n\nEste periodo también ofrece excelentes condiciones para visitar el Triángulo Cultural (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), ya que esta región queda en gran parte fuera de ambos cinturones monzonicos y se mantiene agradablemente seca.',
       },
       {
         title: 'Como planificar los viajes de fauna y safari',
-        body: 'El Parque Nacional de Yala suele ser mejor de mayo a septiembre, cuando la temporada seca concentra a los animales alrededor de las charcas restantes; el parque tambien cierra unas cuatro semanas, normalmente en septiembre, para la gestion del habitat. La «concentracion» de elefantes en Minneriya y Kaudulla alcanza su punto maximo de julio a octubre.\n\nEl avistamiento de ballenas desde Mirissa se desarrolla aproximadamente de noviembre a abril, coincidiendo perfectamente con la temporada seca de la costa sur.',
+        body: 'El Parque Nacional de Yala suele ser mejor de mayo a septiembre, cuando la temporada seca concentra a los animales alrededor de las charcas restantes; el parque también cierra unas cuatro semanas, normalmente en septiembre, para la gestión del habitat. La «concentración» de elefantes en Minneriya y Kaudulla alcanza su punto máximo de julio a octubre.\n\nEl avistamiento de ballenas desde Mirissa se desarrolla aproximadamente de noviembre a abril, coincidiendo perfectamente con la temporada seca de la costa sur.',
       },
       {
         title: 'Festivales que merecen planificar un viaje alrededor',
-        body: 'El Esala Perahera de Kandy, una de las grandes procesiones religiosas de Asia, dura diez noches en julio o agosto segun el calendario lunar; reserve alojamiento con meses de antelacion si esto es una prioridad. El Ano Nuevo cingales y tamil a mediados de abril es una festividad nacional importante con muchos cierres, mejor planificar el viaje alrededor que durante.\n\nVesak Poya en mayo, que conmemora el nacimiento, la iluminacion y la muerte de Buda, trae exhibiciones de faroles por toda la ciudad y puestos de comida gratuita (dansal) que merece la pena vivir si sus fechas coinciden.',
+        body: 'El Esala Perahera de Kandy, una de las grandes procesiones religiosas de Asia, dura diez noches en julio o agosto según el calendario lunar; reserve alojamiento con meses de antelación si esto es una prioridad. El Año Nuevo cingales y tamil a mediados de abril es una festividad nacional importante con muchos cierres, mejor planificar el viaje alrededor que durante.\n\nVesak Poya en mayo, que conmemora el nacimiento, la iluminación y la muerte de Buda, trae exhibiciones de faroles por toda la ciudad y puestos de comida gratuita (dansal) que merece la pena vivir si sus fechas coinciden.',
       },
       {
         title: 'El argumento a favor de viajar en temporada media',
-        body: 'De finales de abril a principios de junio y de septiembre a principios de noviembre se situan entre los dos picos monzonicos y a menudo ofrecen una buena combinacion de lluvia manejable, precios mas bajos y menos aglomeraciones en lugares importantes como Sigiriya y el Templo del Diente. Chubascos cortos e intensos por la tarde, en lugar de lluvia durante todo el dia, son tipicos en estos periodos.\n\nUn chofer guia privado que pueda ajustar el plan del dia segun el clima en tiempo real resulta especialmente valioso en temporada media, cuando las condiciones pueden cambiar de una region a otra en la misma semana.',
+        body: 'De finales de abril a principios de junio y de septiembre a principios de noviembre se sitúan entre los dos picos monzonicos y a menudo ofrecen una buena combinación de lluvia manejable, precios más bajos y menos aglomeraciones en lugares importantes como Sigiriya y el Templo del Diente. Chubascos cortos e intensos por la tarde, en lugar de lluvia durante todo el día, son típicos en estos periodos.\n\nUn chofer guía privado que pueda ajustar el plan del día según el clima en tiempo real resulta especialmente valioso en temporada media, cuando las condiciones pueden cambiar de una región a otra en la misma semana.',
       },
     ],
     faq: [
       {
-        q: 'Cual es el unico mejor mes para visitar Sri Lanka?',
-        a: 'No existe uno: depende totalmente de que regiones planee visitar. Febrero es una opcion razonablemente segura en general, ya que cae en temporada seca tanto para la costa oeste/sur como para el Triangulo Cultural, pero un itinerario bien planificado puede funcionar casi cualquier mes.',
+        q: 'Cual es el único mejor mes para visitar Sri Lanka?',
+        a: 'No existe uno: depende totalmente de que regiones planee visitar. Febrero es una opción razonablemente segura en general, ya que cae en temporada seca tanto para la costa oeste/sur como para el Triángulo Cultural, pero un itinerario bien planificado puede funcionar casi cualquier mes.',
       },
       {
         q: 'Cuando es la temporada de lluvias en Sri Lanka?',
-        a: 'El monzon del suroeste dura aproximadamente de mayo a septiembre y afecta a la costa oeste, la costa sur y las tierras altas; el monzon del noreste dura aproximadamente de octubre a enero y afecta a la costa este y partes del Triangulo Cultural. Ambos rara vez se superponen.',
+        a: 'El monzón del suroeste dura aproximadamente de mayo a septiembre y afecta a la costa oeste, la costa sur y las tierras altas; el monzón del noreste dura aproximadamente de octubre a enero y afecta a la costa este y partes del Triángulo Cultural. Ambos rara vez se superponen.',
       },
       {
         q: 'Merece la pena visitar Sri Lanka en temporada baja?',
-        a: 'Si, especialmente por el valor y las menores aglomeraciones: la lluvia tropical suele ser un fuerte chubasco de tarde en lugar de un dia entero encapotado, y un itinerario flexible con chofer privado puede evitar las regiones mas lluviosas en cualquier fecha.',
+        a: 'Si, especialmente por el valor y las menores aglomeraciones: la lluvia tropical suele ser un fuerte chubasco de tarde en lugar de un día entero encapotado, y un itinerario flexible con chofer privado puede evitar las regiones más lluviosas en cualquier fecha.',
       },
       {
-        q: 'Cuando deberia reservar un safari en Yala para tener mas posibilidades de avistamientos?',
-        a: 'De mayo a septiembre suele ofrecer las mejores probabilidades, ya que la temporada seca concentra la fauna alrededor de menos charcas. El parque cierra alrededor de un mes cada ano, normalmente en septiembre, para la gestion del habitat.',
+        q: 'Cuando debería reservar un safari en Yala para tener más posibilidades de avistamientos?',
+        a: 'De mayo a septiembre suele ofrecer las mejores probabilidades, ya que la temporada seca concentra la fauna alrededor de menos charcas. El parque cierra alrededor de un mes cada año, normalmente en septiembre, para la gestión del habitat.',
       },
       {
         q: 'Tiene Sri Lanka temporada de huracanes o ciclones?',
-        a: 'Sri Lanka se encuentra al sur del principal cinturon de ciclones y rara vez se ve afectada directamente, aunque las depresiones monzonicas pueden traer lluvias intensas y prolongadas, especialmente en la costa este alrededor de noviembre.',
+        a: 'Sri Lanka se encuentra al sur del principal cinturón de ciclones y rara vez se ve afectada directamente, aunque las depresiones monzonicas pueden traer lluvias intensas y prolongadas, especialmente en la costa este alrededor de noviembre.',
       },
       {
-        q: 'Cual es la mejor epoca para viajar a Sri Lanka?',
-        a: 'Mejor epoca para viajar a sri lanka: sur y oeste de diciembre a marzo; este a menudo de mayo a septiembre. Tiempo sri lanka, tiempo en sri lanka y sri lanka weather segun la costa, no un solo mes.',
+        q: 'Cual es la mejor época para viajar a Sri Lanka?',
+        a: 'Mejor época para viajar a sri lanka: sur y oeste de diciembre a marzo; este a menudo de mayo a septiembre. Tiempo sri lanka, tiempo en sri lanka y sri lanka weather según la costa, no un solo mes.',
       },
       {
         q: 'Sri Lanka en agosto es una buena idea?',
-        a: 'Si para el Triangulo Cultural, Kandy (si coinciden las fechas de la Perahera) y la costa este. Es un mes mas debil para las playas de Galle, Mirissa y Hiriketiya por el monzon del suroeste.',
+        a: 'Si para el Triángulo Cultural, Kandy (si coinciden las fechas de la Perahera) y la costa este. Es un mes más débil para las playas de Galle, Mirissa y Hiriketiya por el monzón del suroeste.',
       },
     ],
-    ctaTitle: 'Dejenos organizar su itinerario segun el clima',
-    ctaBody: 'Nuestros tours privados con chofer se planifican mes a mes segun los dos monzones de Sri Lanka, dirigiendole hacia las regiones mas secas en sus fechas de viaje.',
+    ctaTitle: 'Dejenos organizar su itinerario según el clima',
+    ctaBody: 'Nuestros tours privados con chofer se planifican mes a mes según los dos monzones de Sri Lanka, dirigiendole hacia las regiones más secas en sus fechas de viaje.',
     ctaLabel: 'Planifique su viaje por temporada',
     relatedTours: [
-      { pageId: 'tour7', label: 'Tour privado de 7 dias por Sri Lanka' },
-      { pageId: 'tour5', label: 'Tour de 5 dias por Sri Lanka' },
+      { pageId: 'tour7', label: 'Tour privado de 7 días por Sri Lanka' },
+      { pageId: 'tour5', label: 'Tour de 5 días por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destSigiriya', label: 'Sigiriya' },
@@ -405,76 +405,76 @@ export const BEST_TIME_GUIDE: ArticleContent = {
       { pageId: 'destYala', label: 'Parque Nacional de Yala' },
     ],
     relatedGuides: [
-      { pageId: 'guideWildlife', label: 'Guia de fauna de Sri Lanka' },
-      { pageId: 'guidePacking', label: 'Guia de equipaje para Sri Lanka' },
+      { pageId: 'guideWildlife', label: 'Guía de fauna de Sri Lanka' },
+      { pageId: 'guidePacking', label: 'Guía de equipaje para Sri Lanka' },
       { pageId: 'monthAugust', label: 'Sri Lanka en agosto' },
-      { pageId: 'marketSpain', label: 'Viajar desde Espana' },
+      { pageId: 'marketSpain', label: 'Viajar desde España' },
     ],
   },
 
   pl: {
-    h1: 'Pogoda Sri Lanka i kiedy jechac: pory deszczowe i miesiace',
-    lead: 'Sri Lanka ma dwa monsuny uderzajace w przeciwne wybrzeza w roznych porach roku, co oznacza, ze na wyspie zawsze gdzies jest sucho i slonecznie  prawdziwa sztuka polega na dopasowaniu trasy do sezonu, a nie na szukaniu jednego „najlepszego” miesiaca.',
-    heroAlt: 'Sloneczna plaza z palmami na wybrzezu Sri Lanki',
+    h1: 'Pogoda Sri Lanka i kiedy jechać: pory deszczowe i miesiące',
+    lead: 'Sri Lanka ma dwa monsuny uderzające w przeciwne wybrzeża w różnych porach roku, co oznacza, ze na wyspie zawsze gdzieś jest sucho i słonecznie  prawdziwa sztuka polega na dopasowaniu trasy do sezonu, a nie na szukaniu jednego „najlepszego” miesiąca.',
+    heroAlt: 'Słoneczna plaża z palmami na wybrzeżu Sri Lanki',
     sections: [
       {
         title: 'Czemu Sri Lanka ma dwa sezony suche, nie jeden',
-        body: 'Monsun Yala przynosi deszcz na poludniowo zachodnie wybrzeze i w gory od maja do wrzesnia, a monsun Maha przynosi deszcz na polnocny wschod i do Trojkata Kulturowego od pazdziernika do stycznia. To oznacza, ze wybrzeze zachodnie, poludniowe, gory i Trojkat Kulturowy rzadko maja sezon deszczowy w tym samym czasie.\n\nDla urlopu plazowego w jednym regionie ma to olbrzymie znaczenie; dla wielodniowej trasy miedzy regionami znaczenie mniejsze, bo plan mozna zbudowac wokol najbardziej suchych obszarow w danym terminie.',
+        body: 'Monsun Yala przynosi deszcz na południowo zachodnie wybrzeże i w góry od maja do września, a monsun Maha przynosi deszcz na północny wschód i do Trójkąta Kulturowego od października do stycznia. To oznacza, ze wybrzeże zachodnie, południowe, góry i Trójkąt Kulturowy rzadko maja sezon deszczowy w tym samym czasie.\n\nDla urlopu plazowego w jednym regionie ma to olbrzymie znaczenie; dla wielodniowej trasy między regionami znaczenie mniejsze, bo plan można zbudować wokół najbardziej suchych obszarów w danym terminie.',
       },
       {
-        title: 'Grudzien–marzec: szczyt sezonu dla zachodu i poludnia',
-        body: 'To najsuchszy, najbardziej sloneczny okres dla Colombo, plaz poludniowo zachodnich (Bentota, Mirissa, Unawatuna), Galle i gorzystego interioru, a wiec tez najbardziej zatloczony i najdrozszy czas na podroz. Obserwacja wielorybow przy Mirissie rowniez szczytuje w tym okresie.\n\nZarezerwuj zakwaterowanie i miejsca w widokowym pociagu z wyprzedzeniem, jesli podrozujesz w tym czasie, szczegolnie wokol Bozego Narodzenia, Nowego Roku i syngalesko tamilskiego Nowego Roku w kwietniu.',
+        title: 'Grudzień–marzec: szczyt sezonu dla zachodu i południa',
+        body: 'To najsuchszy, najbardziej słoneczny okres dla Colombo, plaż południowo zachodnich (Bentota, Mirissa, Unawatuna), Galle i gorzystego interioru, a więc też najbardziej zatloczony i najdroższy czas na podróż. Obserwacja wielorybów przy Mirissie również szczytuje w tym okresie.\n\nZarezerwuj zakwaterowanie i miejsca w widokowym pociągu z wyprzedzeniem, jeśli podróżujesz w tym czasie, szczególnie wokół Bożego Narodzenia, Nowego Roku i syngalesko tamilskiego Nowego Roku w kwietniu.',
       },
       {
-        title: 'Kwiecien–wrzesien: kolej na wschodnie wybrzeze',
-        body: 'Gdy przychodzi monsun poludniowo zachodni, wschodnie wybrzeze wokol Trinkomali i Arugam Bay wysycha i staje sie lepszym wyborem plazowym, a surferzy szczegolnie cenia fale w Arugam Bay od okolo kwietnia do pazdziernika.\n\nTen okres to tez doskonale warunki na zwiedzanie Trojkata Kulturowego (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), gdyz ten region lezy w duzej mierze poza obydwoma pasami monsunowymi i pozostaje wygodnie suchy.',
+        title: 'Kwiecień–wrzesień: kolej na wschodnie wybrzeże',
+        body: 'Gdy przychodzi monsun południowo zachodni, wschodnie wybrzeże wokół Trinkomali i Arugam Bay wysycha i staje się lepszym wyborem plazowym, a surferzy szczególnie cenią fale w Arugam Bay od około kwietnia do października.\n\nTen okres to też doskonale warunki na zwiedzanie Trójkąta Kulturowego (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), gdyż ten region leży w dużej mierze poza obydwoma pasami monsunowymi i pozostaje wygodnie suchy.',
       },
       {
-        title: 'Planowanie wyjazdow safari i obserwacji dzikiej przyrody',
-        body: 'Park Narodowy Yala jest zwykle najlepszy od maja do wrzesnia, gdy sezon suchy skupia zwierzeta wokol pozostalych wodopojow; park zamyka sie tez na okolo miesiac, zwykle w wrzesniu, na potrzeby zarzadzania siedliskiem. „Zbiorka” sloni w Minneriya i Kaudulli szczytuje od lipca do pazdziernika.\n\nObserwacja wielorybow z Mirissy trwa od listopada do kwietnia, dokladnie pokrywajac sie z sezonem suchym poludniowego wybrzeza.',
+        title: 'Planowanie wyjazdów safari i obserwacji dzikiej przyrody',
+        body: 'Park Narodowy Yala jest zwykle najlepszy od maja do września, gdy sezon suchy skupia zwierzęta wokół pozostałych wodopojow; park zamyka się też na około miesiąc, zwykle w wrześniu, na potrzeby zarządzania siedliskiem. „Zbiórka” słoni w Minneriya i Kaudulli szczytuje od lipca do października.\n\nObserwacja wielorybów z Mirissy trwa od listopada do kwietnia, dokładnie pokrywając się z sezonem suchym południowego wybrzeża.',
       },
       {
-        title: 'Festiwale, wokol ktorych warto zaplanowac podroz',
-        body: 'Esala Perahera w Kandy, jedna z wielkich religijnych procesji Azji, trwa dziesiec nocy w lipcu lub sierpniu wedlug kalendarza ksiezycowego; zarezerwuj nocleg z miesiecznym wyprzedzeniem, jesli to dla Ciebie priorytet. Syngalesko tamilski Nowy Rok w polowie kwietnia to wazne swieto narodowe z licznymi zamknieciami  lepiej zaplanowac podroz wokol niego, niz w jego trakcie.\n\nVesak Poya w maju, obchodzone na pamiatke narodzin, oswiecenia i smierci Buddy, przynosi ogolnomiejskie wystawy lampionow i darmowe stragany z jedzeniem (dansal), warte przezycia, jesli terminy sie zgadzaja.',
+        title: 'Festiwale, wokół których warto zaplanować podróż',
+        body: 'Esala Perahera w Kandy, jedna z wielkich religijnych procesji Azji, trwa dziesięć nocy w lipcu lub sierpniu według kalendarza księżycowego; zarezerwuj nocleg z miesięcznym wyprzedzeniem, jeśli to dla Ciebie priorytet. Syngalesko tamilski Nowy Rok w połowie kwietnia to ważne święto narodowe z licznymi zamknieciami  lepiej zaplanować podróż wokół niego, niż w jego trakcie.\n\nVesak Poya w maju, obchodzone na pamiątkę narodzin, oświecenia i śmierci Buddy, przynosi ogolnomiejskie wystawy lampionów i darmowe stragany z jedzeniem (dansal), warte przeżycia, jeśli terminy się zgadzają.',
       },
       {
-        title: 'Argumenty za podroza w sezonie przejsciowym',
-        body: 'Koniec kwietnia do poczatku czerwca oraz wrzesien do poczatku listopada leza miedzy dwoma szczytami monsunowymi i czesto daja dobra mieszanke umiarkowanego deszczu, nizszych cen i mniejszych tlumow w glownych miejscach jak Sigiriya i Swiatynia Zeba. Krotkie, intensywne popoludniowe burze, a nie calodniowy deszcz, sa typowe w tych okresach.\n\nPrywatny kierowca przewodnik, ktory moze w czasie rzeczywistym dostosowac plan dnia do pogody, jest szczegolnie wartosciowy w sezonie przejsciowym, gdy warunki moga zmieniac sie z regionu na region w ciagu tego samego tygodnia.',
+        title: 'Argumenty za podróżą w sezonie przejściowym',
+        body: 'Koniec kwietnia do początku czerwca oraz wrzesień do początku listopada leżą między dwoma szczytami monsunowymi i często dają dobra mieszankę umiarkowanego deszczu, niższych cen i mniejszych tłumów w głównych miejscach jak Sigiriya i Świątynia Zęba. Krótkie, intensywne popołudniowe burze, a nie calodniowy deszcz, są typowe w tych okresach.\n\nPrywatny kierowca przewodnik, który może w czasie rzeczywistym dostosować plan dnia do pogody, jest szczególnie wartościowy w sezonie przejściowym, gdy warunki mogą zmieniać się z regionu na region w ciągu tego samego tygodnia.',
       },
     ],
     faq: [
       {
-        q: 'Jaki jest jeden najlepszy miesiac na wizyte na Sri Lance?',
-        a: 'Nie ma takiego  zalezy w calosci od tego, jakie regiony planujesz odwiedzic. Luty jest rozsadnie bezpiecznym uniwersalnym wyborem, bo przypada w sezon suchy zarowno dla wybrzeza zachodniego/poludniowego, jak i Trojkata Kulturowego, ale dobrze zaplanowana trasa moze dzialac w prawie kazdym miesiacu.',
+        q: 'Jaki jest jeden najlepszy miesiąc na wizytę na Sri Lance?',
+        a: 'Nie ma takiego  zależy w całości od tego, jakie regiony planujesz odwiedzić. Luty jest rozsądnie bezpiecznym uniwersalnym wyborem, bo przypada w sezon suchy zarówno dla wybrzeża zachodniego/południowego, jak i Trójkąta Kulturowego, ale dobrze zaplanowana trasa może działać w prawie każdym miesiącu.',
       },
       {
         q: 'Kiedy jest sezon deszczowy na Sri Lance?',
-        a: 'Monsun poludniowo zachodni trwa od maja do wrzesnia i dotyczy wybrzeza zachodniego, poludniowego i gorskiego interioru; monsun polnocno wschodni trwa od pazdziernika do stycznia i dotyczy wschodniego wybrzeza oraz czesci Trojkata Kulturowego. Rzadko sie nakladaja.',
+        a: 'Monsun południowo zachodni trwa od maja do września i dotyczy wybrzeża zachodniego, południowego i górskiego interioru; monsun północno wschodni trwa od października do stycznia i dotyczy wschodniego wybrzeża oraz części Trójkąta Kulturowego. Rzadko się nakładają.',
       },
       {
-        q: 'Czy warto jechac na Sri Lanke w sezonie niskim?',
-        a: 'Tak, szczegolnie dla wartosci i mniejszych tlumow  deszcz w tropikach to zwykle intensywna popoludniowa ulewa, a nie calodniowa niepogoda, a elastyczna trasa z prywatnym kierowca pozwala obchodzic najbardziej mokre regiony w danym terminie.',
+        q: 'Czy warto jechać na Sri Lanke w sezonie niskim?',
+        a: 'Tak, szczególnie dla wartości i mniejszych tłumów  deszcz w tropikach to zwykle intensywna popołudniową ulewa, a nie calodniowa niepogoda, a elastyczna trasa z prywatnym kierowca pozwala obchodzić najbardziej mokre regiony w danym terminie.',
       },
       {
-        q: 'Kiedy zarezerwowac safari w Yali dla najlepszych szans na obserwacje?',
-        a: 'Maj to wrzesien zwykle daje najlepsze szanse, bo sezon suchy skupia dzika przyrode wokol mniejszej liczby wodopojow. Park zamyka sie na okolo miesiac rocznie, zwykle w wrzesniu, w celu zarzadzania siedliskiem.',
+        q: 'Kiedy zarezerwować safari w Yali dla najlepszych szans na obserwacje?',
+        a: 'od Maja do września zwykle daje najlepsze szanse, bo sezon suchy skupia dzika przyrodę wokół mniejszej liczby wodopojow. Park zamyka się na około miesiąc rocznie, zwykle w wrześniu, w celu zarządzania siedliskiem.',
       },
       {
-        q: 'Czy Sri Lanka ma sezon huraganow lub cyklonow?',
-        a: 'Sri Lanka lezy na poludnie od glownego pasa cyklonowego i rzadko jest bezposrednio dotykana, choc nize monsunowe moga przyniesc silne, dlugotrwale deszcze, szczegolnie na wschodnim wybrzezu wokol listopada.',
+        q: 'Czy Sri Lanka ma sezon huraganów lub cyklonow?',
+        a: 'Sri Lanka leży na południe od głównego pasa cyklonowego i rzadko jest bezpośrednio dotykana, choć nize monsunowe mogą przynieść silne, długotrwałe deszcze, szczególnie na wschodnim wybrzeżu wokół listopada.',
       },
       {
         q: 'Jaka jest pogoda na Sri Lance?',
-        a: 'Zalezy od wybrzeza. Dwa monsuny: zachod i poludnie sa zwykle najsuchsze od grudnia do marca, wschod czesto lepszy od kwietnia do wrzesnia. Trojkat Kulturowy da sie zwiedzac przez wiekszosc roku.',
+        a: 'Zależy od wybrzeża. Dwa monsuny: zachód i południe są zwykle najsuchsze od grudnia do marca, wschód często lepszy od kwietnia do września. Trójkąt Kulturowy da się zwiedzać przez większość roku.',
       },
       {
-        q: 'Czy Sri Lanka w sierpniu to dobry pomysl?',
-        a: 'Tak dla Trojkata Kulturowego, Kandy (jesli wypadnie Perahera) i wschodniego wybrzeza. To slabszy miesiac na plaze w Galle, Mirissie i Hiriketiyi przez monsun poludniowo zachodni.',
+        q: 'Czy Sri Lanka w sierpniu to dobry pomysł?',
+        a: 'Tak dla Trójkąta Kulturowego, Kandy (jeśli wypadnie Perahera) i wschodniego wybrzeża. To słabszy miesiąc na plażę w Galle, Mirissie i Hiriketiyi przez monsun południowo zachodni.',
       },
     ],
-    ctaTitle: 'Zaplanujemy Twoja trase wokol pogody',
-    ctaBody: 'Nasze prywatne wycieczki z kierowca sa planowane miesiac po miesiacu wokol dwoch monsunow Sri Lanki, prowadzac Cie do regionow najbardziej suchych w Twoich terminach podrozy.',
-    ctaLabel: 'Zaplanuj podroz wedlug sezonu',
+    ctaTitle: 'Zaplanujemy Twoja trasę wokół pogody',
+    ctaBody: 'Nasze prywatne wycieczki z kierowca są planowane miesiąc po miesiącu wokół dwóch monsunow Sri Lanki, prowadząc Cię do regionów najbardziej suchych w Twoich terminach podróży.',
+    ctaLabel: 'Zaplanuj podróż według sezonu',
     relatedTours: [
       { pageId: 'tour7', label: '7 dniowa prywatna wycieczka po Sri Lance' },
       { pageId: 'tour5', label: '5 dniowa wycieczka po Sri Lance' },

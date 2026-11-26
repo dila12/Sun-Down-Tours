@@ -54,34 +54,34 @@ export const NEGOMBO_DEST: ArticleContent = {
   de: {
     h1: 'Negombo, Sri Lanka: Strandort direkt am Flughafen Colombo',
     lead:
-      'Negombo ist die praktische erste Nacht nach einem Langstreckenflug nach CMB: Fischerstadt an der Westkuste mit Lagune, Strandstreifen und 20 to 40 minuten Transfer vom Terminal  naher als die Innenstadt von Colombo.',
+      'Negombo ist die praktische erste Nacht nach einem Langstreckenflug nach CMB: Fischerstadt an der Westküste mit Lagune, Strandstreifen und 20 bis 40 minuten Transfer vom Terminal  näher als die Innenstadt von Colombo.',
     heroAlt: 'Strand und Lagune von Negombo nahe dem Flughafen Colombo',
     sections: [
       {
         title: 'Warum zuerst Negombo',
-        body: 'Die meisten Fluge aus Deutschland landen spat. Einreise und Gepack kosten Zeit. Ein kurzer Hop nach Negombo schlagt eine vierstundige Nachtfahrt nach Sigiriya. Am nachsten Morgen startet Ihr Fahrer Guide zivilisiert ins Kulturdreieck oder an die Westkuste.\n\nNegombo ist nicht der schonste Strand Sri Lankas. Es ist der freundlichste Ankunftspuffer.',
+        body: 'Die meisten Flüge aus Deutschland landen spät. Einreise und Gepäck kosten Zeit. Ein kurzer Hop nach Negombo schlägt eine vierstundige Nachtfahrt nach Sigiriya. Am nächsten Morgen startet Ihr Fahrer Guide zivilisiert ins Kulturdreieck oder an die Westküste.\n\nNegombo ist nicht der schönste Strand Sri Lankas. Es ist der freundlichste Ankunftspuffer.',
       },
       {
         title: 'Was man mit einem halben Tag macht',
-        body: 'Lagune und Reste des hollandischen Kanals, St. Mary’s, morgens der Fischmarkt, wenn Sie Arbeitshafen mogen, und Baden wenn die Flaggen es erlauben. Viele Gaste schlafen, essen Meeresfruchte und stellen die Uhr um (UTC+5:30).',
+        body: 'Lagune und Reste des holländischen Kanals, St. Mary’s, morgens der Fischmarkt, wenn Sie Arbeitshafen mögen, und Baden wenn die Flaggen es erlauben. Viele Gäste schlafen, essen Meeresfrüchte und stellen die Uhr um (UTC+5:30).',
       },
       {
-        title: 'Wohin die Rundreise danach fuhrt',
-        body: 'Klassische Privatreisen verlassen Negombo Richtung Dambulla/Sigiriya oder sudwarts uber Bentota, Galle und Mirissa. Negombo konnen Sie auslassen, wenn Sie noch in der Ankunftsnacht an die Westkuste mochten und die Uhrzeit das zulasst.',
+        title: 'Wohin die Rundreise danach führt',
+        body: 'Klassische Privatreisen verlassen Negombo Richtung Dambulla/Sigiriya oder südwärts über Bentota, Galle und Mirissa. Negombo können Sie auslassen, wenn Sie noch in der Ankunftsnacht an die Westküste möchten und die Uhrzeit das zulässt.',
       },
     ],
     faq: [
       {
         q: 'Wie weit ist Negombo vom Flughafen Colombo?',
-        a: 'Typischerweise 20 to 40 minuten, je nach Verkehr und Hotel. Die kurzeste erste Nacht nach CMB.',
+        a: 'Typischerweise 20 bis 40 minuten, je nach Verkehr und Hotel. Die kürzeste erste Nacht nach CMB.',
       },
       {
-        q: 'Ist Negombo besser als Colombo fur die erste Nacht?',
-        a: 'Bei spater Landung meist ja: kurzerer Transfer und Strandhotel. Colombo Stadt wahlen, wenn Sie Museen und einen vollen Stadttag wollen.',
+        q: 'Ist Negombo besser als Colombo für die erste Nacht?',
+        a: 'Bei später Landung meist ja: kürzerer Transfer und Strandhotel. Colombo Stadt wahlen, wenn Sie Museen und einen vollen Stadttag wollen.',
       },
     ],
-    ctaTitle: 'Mit privatem CMB to Negombo Transfer starten',
-    ctaBody: 'Flugnummer schicken. Wir holen Sie ab und fahren am nachsten Tag als Rundreise Chauffeur weiter.',
+    ctaTitle: 'Mit privatem CMB bis Negombo Transfer starten',
+    ctaBody: 'Flugnummer schicken. Wir holen Sie ab und fahren am nächsten Tag als Rundreise Chauffeur weiter.',
     ctaLabel: 'Abholung planen',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Rundreise' },
@@ -98,36 +98,36 @@ export const NEGOMBO_DEST: ArticleContent = {
     ],
   },
   fr: {
-    h1: 'Negombo Sri Lanka : plage a cote de l’aeroport de Colombo',
+    h1: 'Negombo Sri Lanka : plage a côte de l’aéroport de Colombo',
     lead:
-      'Negombo est la premiere nuit pratique apres un vol long courrier vers CMB : ville de pecheurs de la cote ouest, lagune, bande de plage et 20 to 40 minutes de transfert depuis le terminalplus proche que le centre de Colombo.',
-    heroAlt: 'Plage et lagune de Negombo pres de l’aeroport de Colombo',
+      'Negombo est la première nuit pratique après un vol long courrier vers CMB : ville de pêcheurs de la côte ouest, lagune, bande de plage et 20 à 40 minutes de transfert depuis le terminalplus proche que le centre de Colombo.',
+    heroAlt: 'Plage et lagune de Negombo près de l’aéroport de Colombo',
     sections: [
       {
-        title: 'Pourquoi Negombo en premiere nuit',
-        body: 'La plupart des vols depuis Paris atterrissent tard. Immigration et bagages prennent du temps. Un court trajet vers Negombo vaut mieux qu’une route de quatre heures vers Sigiriya dans le noir. Le lendemain, le chauffeur demarre le Triangle Culturel ou la cote ouest a une heure civile.\n\nNegombo n’est pas la plus belle plage du Sri Lanka. C’est le tampon d’arrivee le plus simple.',
+        title: 'Pourquoi Negombo en première nuit',
+        body: 'La plupart des vols depuis Paris atterrissent tard. Immigration et bagages prennent du temps. Un court trajet vers Negombo vaut mieux qu’une route de quatre heures vers Sigiriya dans le noir. Le lendemain, le chauffeur démarre le Triangle Culturel ou la côte ouest a une heure civile.\n\nNegombo n’est pas la plus belle plage du Sri Lanka. C’est le tampon d’arrivée le plus simple.',
       },
       {
-        title: 'Que faire avec une demi journee',
-        body: 'Lagune et restes du canal hollandais, eglise Sainte Marie, marche aux poissons le matin, baignade si les drapeaux l’autorisent. Beaucoup de voyageurs dorment, mangent des fruits de mer et reglent leur montre (UTC+5:30).',
+        title: 'Que faire avec une demi journée',
+        body: 'Lagune et restes du canal hollandais, église Sainte Marie, marche aux poissons le matin, baignade si les drapeaux l’autorisent. Beaucoup de voyageurs dorment, mangent des fruits de mer et règlent leur montre (UTC+5:30).',
       },
       {
         title: 'La suite du circuit',
-        body: 'Les itineraires prives quittent Negombo vers Dambulla/Sigiriya, ou vers le sud (Bentota, Galle, Mirissa). On peut sauter Negombo si vous preferez un hotel de la cote ouest des l’arrivee et que l’horaire le permet.',
+        body: 'Les itinéraires privés quittent Negombo vers Dambulla/Sigiriya, ou vers le sud (Bentota, Galle, Mirissa). On peut sauter Negombo si vous préférez un hôtel de la côte ouest des l’arrivée et que l’horaire le permet.',
       },
     ],
     faq: [
       {
-        q: 'A quelle distance Negombo est elle de l’aeroport de Colombo ?',
-        a: 'En general 20 to 40 minutes selon le trafic et l’hotel. C’est l’option de premiere nuit la plus courte apres CMB.',
+        q: 'A quelle distance Negombo est elle de l’aéroport de Colombo ?',
+        a: 'En général 20 à 40 minutes selon le trafic et l’hôtel. C’est l’option de première nuit la plus courte après CMB.',
       },
       {
-        q: 'Negombo ou Colombo pour la premiere nuit ?',
-        a: 'Pour un atterrissage tardif, Negombo : transfert plus court et hotel de plage. Colombo ville si vous voulez musees et une journee urbaine.',
+        q: 'Negombo ou Colombo pour la première nuit ?',
+        a: 'Pour un atterrissage tardif, Negombo : transfert plus court et hôtel de plage. Colombo ville si vous voulez musées et une journée urbaine.',
       },
     ],
-    ctaTitle: 'Demarrer avec un transfert prive CMB to Negombo',
-    ctaBody: 'Indiquez votre numero de vol. Nous vous accueillons et continuons le lendemain comme chauffeur de circuit.',
+    ctaTitle: 'Démarrer avec un transfert privé CMB à Negombo',
+    ctaBody: 'Indiquez votre numéro de vol. Nous vous accueillons et continuons le lendemain comme chauffeur de circuit.',
     ctaLabel: 'Planifier la prise en charge',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit 7 jours' },
@@ -139,45 +139,45 @@ export const NEGOMBO_DEST: ArticleContent = {
       { pageId: 'destBentota', label: 'Bentota' },
     ],
     relatedGuides: [
-      { pageId: 'guideAirportTransfers', label: 'Transfert aeroport' },
+      { pageId: 'guideAirportTransfers', label: 'Transfert aéroport' },
       { pageId: 'marketFrance', label: 'Voyage depuis la France' },
     ],
   },
   es: {
     h1: 'Negombo Sri Lanka: playa junto al aeropuerto de Colombo',
     lead:
-      'Negombo es la primera noche practica tras un vuelo largo a CMB: pueblo pesquero de la costa oeste, laguna, franja de playa y 20 to 40 minutos desde la terminalmas cerca que el centro de Colombo.',
+      'Negombo es la primera noche práctica tras un vuelo largo a CMB: pueblo pesquero de la costa oeste, laguna, franja de playa y 20 a 40 minutos desde la terminalmas cerca que el centro de Colombo.',
     heroAlt: 'Playa y laguna de Negombo cerca del aeropuerto de Colombo',
     sections: [
       {
         title: 'Por que Negombo la primera noche',
-        body: 'La mayoria de vuelos desde Espana aterrizan tarde. Inmigracion y maletas llevan tiempo. Un salto corto a Negombo gana a cuatro horas de noche hacia Sigiriya. Al dia siguiente el chofer sale al Triangulo Cultural o a la costa oeste a hora civil.\n\nNegombo no es la playa mas bonita de Sri Lanka. Es el mejor colchon de llegada.',
+        body: 'La mayoría de vuelos desde España aterrizan tarde. Inmigración y maletas llevan tiempo. Un salto corto a Negombo gana a cuatro horas de noche hacia Sigiriya. Al día siguiente el chofer sale al Triángulo Cultural o a la costa oeste a hora civil.\n\nNegombo no es la playa más bonita de Sri Lanka. Es el mejor colchón de llegada.',
       },
       {
-        title: 'Que hacer con medio dia',
-        body: 'Laguna y restos del canal holandes, iglesia de Santa Maria, mercado de pescado por la manana, bano si las banderas lo permiten. Muchos viajeros duermen, comen marisco y ajustan el reloj (UTC+5:30).',
+        title: 'Que hacer con medio día',
+        body: 'Laguna y restos del canal holandés, iglesia de Santa Maria, mercado de pescado por la mañana, baño si las banderas lo permiten. Muchos viajeros duermen, comen marisco y ajustan el reloj (UTC+5:30).',
       },
       {
-        title: 'La continuacion del circuito',
+        title: 'La continuación del circuito',
         body: 'Los itinerarios privados salen de Negombo hacia Dambulla/Sigiriya, o al sur (Bentota, Galle, Mirissa). Se puede saltar Negombo si preferis hotel de costa oeste la misma noche y el horario lo permite.',
       },
     ],
     faq: [
       {
         q: 'A que distancia esta Negombo del aeropuerto de Colombo?',
-        a: 'Suele ser 20 to 40 minutos segun trafico y hotel. Es la primera noche mas corta tras CMB.',
+        a: 'Suele ser 20 a 40 minutos según tráfico y hotel. Es la primera noche más corta tras CMB.',
       },
       {
         q: 'Negombo o Colombo para la primera noche?',
-        a: 'Con llegada tardia, Negombo: traslado mas corto y hotel de playa. Colombo ciudad si quereis museos y un dia urbano.',
+        a: 'Con llegada tardía, Negombo: traslado más corto y hotel de playa. Colombo ciudad si quereis museos y un día urbano.',
       },
     ],
-    ctaTitle: 'Empezar con un traslado privado CMB to Negombo',
-    ctaBody: 'Dad el numero de vuelo. Os recogemos y al dia siguiente seguimos como chofer de circuito.',
+    ctaTitle: 'Empezar con un traslado privado CMB a Negombo',
+    ctaBody: 'Dad el número de vuelo. Os recogemos y al día siguiente seguimos como chofer de circuito.',
     ctaLabel: 'Planificar la recogida',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuito 7 dias' },
-      { pageId: 'tour5', label: 'Circuito 5 dias' },
+      { pageId: 'tour7', label: 'Circuito 7 días' },
+      { pageId: 'tour5', label: 'Circuito 5 días' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Colombo' },
@@ -186,41 +186,41 @@ export const NEGOMBO_DEST: ArticleContent = {
     ],
     relatedGuides: [
       { pageId: 'guideAirportTransfers', label: 'Traslado aeropuerto' },
-      { pageId: 'marketSpain', label: 'Viajar desde Espana' },
+      { pageId: 'marketSpain', label: 'Viajar desde España' },
     ],
   },
   pl: {
-    h1: 'Negombo Sri Lanka: plaza przy lotnisku Colombo',
+    h1: 'Negombo Sri Lanka: plaża przy lotnisku Colombo',
     lead:
-      'Negombo to praktyczna pierwsza noc po dlugim locie na CMB: rybackie miasteczko zachodniego wybrzeza, laguna, pas plazy i 20 to 40 minut od terminalublizej niz centrum Kolombo.',
-    heroAlt: 'Plaza i laguna Negombo przy lotnisku Colombo',
+      'Negombo to praktyczna pierwsza noc po długim locie na CMB: rybackie miasteczko zachodniego wybrzeża, laguna, pas plaży i 20 do 40 minut od terminalublizej niż centrum Kolombo.',
+    heroAlt: 'Plaża i laguna Negombo przy lotnisku Colombo',
     sections: [
       {
         title: 'Dlaczego Negombo na pierwsza noc',
-        body: 'Wiekszosc lotow z Warszawy laduje pozno. Krotki skok do Negombo bije cztery godziny nocy do Sigiriyi. Nastepnego dnia kierowca rusza do Trojkata Kulturowego albo na zachodnie wybrzeze o cywilnej godzinie.',
+        body: 'Większość lotów z Warszawy ląduje późno. Krótki skok do Negombo bije cztery godziny nocy do Sigiriyi. Następnego dnia kierowca rusza do Trójkąta Kulturowego albo na zachodnie wybrzeże o cywilnej godzinie.',
       },
       {
-        title: 'Co robic przez pol dnia',
-        body: 'Laguna, kosciol sw. Marii, targ rybny rano, kapiel jesli flagi pozwalaja. Wielu gosci spi, je owoce morza i przestawia zegarek (UTC+5:30).',
+        title: 'Co robić przez pol dnia',
+        body: 'Laguna, kościół św. Marii, targ rybny rano, kąpiel jeśli flagi pozwalają. Wielu gości śpi, je owoce morza i przestawia zegarek (UTC+5:30).',
       },
       {
         title: 'Dalsza trasa po pierwszej nocy',
-        body: 'Prywatne objazdy ruszaja z Negombo do Dambulli i Sigiriyi albo na poludnie przez Bentote w strone Galle i Mirissy. Mozemy pominac Negombo, jesli godzina przylotu pozwala dotrzec tego samego wieczoru do hotelu na zachodnim wybrzezu.',
+        body: 'Prywatne objazdy ruszają z Negombo do Dambulli i Sigiriyi albo na południe przez Bentote w stronę Galle i Mirissy. Możemy pominąć Negombo, jeśli godzina przylotu pozwala dotrzeć tego samego wieczoru do hotelu na zachodnim wybrzeżu.',
       },
     ],
     faq: [
       {
         q: 'Jak daleko Negombo jest od lotniska Colombo?',
-        a: 'Zwykle 20 to 40 minut. To najkrotsza pierwsza noc po CMB.',
+        a: 'Zwykle 20 do 40 minut. To najkrótsza pierwsza noc po CMB.',
       },
       {
-        q: 'Czy Negombo jest lepsze niz Kolombo na pierwsza noc?',
-        a: 'Przy poznych przylotach zwykle tak: krotszy transfer i hotel przy plazy. Kolombo wybierzcie, jesli chcecie muzea i caly dzien w miescie.',
+        q: 'Czy Negombo jest lepsze niż Kolombo na pierwsza noc?',
+        a: 'Przy późnych przylotach zwykle tak: krótszy transfer i hotel przy plaży. Kolombo wybierzcie, jeśli chcecie muzea i cały dzień w mieście.',
       },
     ],
-    ctaTitle: 'Zaczac od prywatnego transferu CMB to Negombo',
-    ctaBody: 'Podajcie numer lotu. Odbieramy i nastepnego dnia jedziemy jako kierowca objazdu.',
-    ctaLabel: 'Zaplanuj odbior',
+    ctaTitle: 'Zacząć od prywatnego transferu CMB to Negombo',
+    ctaBody: 'Podajcie numer lotu. Odbieramy i następnego dnia jedziemy jako kierowca objazdu.',
+    ctaLabel: 'Zaplanuj odbiór',
     relatedTours: [
       { pageId: 'tour7', label: 'Wycieczka 7 dni' },
       { pageId: 'tour5', label: 'Wycieczka 5 dni' },
@@ -238,16 +238,16 @@ export const NEGOMBO_DEST: ArticleContent = {
   it: {
     h1: 'Negombo Sri Lanka: spiaggia accanto all’aeroporto di Colombo',
     lead:
-      'Negombo e la prima notte pratica dopo un volo lungo su CMB: paese di pescatori della costa ovest, laguna, fascia di spiaggia e 20 to 40 minuti dal terminalpiu vicina del centro di Colombo.',
+      'Negombo e la prima notte pratica dopo un volo lungo su CMB: paese di pescatori della costa ovest, laguna, fascia di spiaggia e 20 a 40 minuti dal terminalpiu vicina del centro di Colombo.',
     heroAlt: 'Spiaggia e laguna di Negombo vicino all’aeroporto di Colombo',
     sections: [
       {
-        title: 'Perche Negombo la prima notte',
+        title: 'Perché Negombo la prima notte',
         body: 'La maggior parte dei voli da Milano atterra tardi. Un salto corto a Negombo batte quattro ore di notte verso Sigiriya. Il giorno dopo l’autista parte per il Triangolo Culturale o la costa ovest a un’ora civile.',
       },
       {
         title: 'Cosa fare in mezza giornata',
-        body: 'Puoi visitare la laguna, vedere i resti del canale olandese, entrare nella chiesa di Santa Maria e fare un salto al mercato del pesce al mattino. Se il mare lo consente, c’e anche tempo per un bagno. Molti viaggiatori preferiscono riposare, cenare con pesce fresco e abituarsi all’ora locale (UTC+5:30).',
+        body: 'Puoi visitare la laguna, vedere i resti del canale olandese, entrare nella chiesa di Santa Maria e fare un salto al mercato del pesce al mattino. Se il mare lo consente, c’è anche tempo per un bagno. Molti viaggiatori preferiscono riposare, cenare con pesce fresco e abituarsi all’ora locale (UTC+5:30).',
       },
       {
         title: 'La tappa successiva del tour',
@@ -257,14 +257,14 @@ export const NEGOMBO_DEST: ArticleContent = {
     faq: [
       {
         q: 'Quanto e lontana Negombo dall’aeroporto di Colombo?',
-        a: 'Di solito 20 to 40 minuti. E la prima notte piu corta dopo CMB.',
+        a: 'Di solito 20 a 40 minuti. E la prima notte più corta dopo CMB.',
       },
       {
-        q: 'Negombo e meglio di Colombo per la prima notte?',
-        a: 'Per gli arrivi tardivi di solito si: trasferimento piu corto e hotel sulla spiaggia. Scegliete Colombo se volete musei e un’intera giornata in citta.',
+        q: 'Negombo è meglio di Colombo per la prima notte?',
+        a: 'Per gli arrivi tardivi di solito si: trasferimento più corto e hotel sulla spiaggia. Scegliete Colombo se volete musei e un’intera giornata in città.',
       },
     ],
-    ctaTitle: 'Iniziare con un transfer privato CMB to Negombo',
+    ctaTitle: 'Iniziare con un transfer privato CMB a Negombo',
     ctaBody: 'Date il numero di volo. Vi aspettiamo e il giorno dopo proseguiamo come autista del tour.',
     ctaLabel: 'Pianificare il prelievo',
     relatedTours: [

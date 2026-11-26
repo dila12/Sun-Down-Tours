@@ -97,81 +97,81 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     ],
   },
   es: {
-    h1: 'Viajar a Sri Lanka desde Espana: viaje, que ver y circuito privado',
+    h1: 'Viajar a Sri Lanka desde España: viaje, que ver y circuito privado',
     lead:
-      'Quien busca viajar a Sri Lanka desde Espana suele querer tres respuestas: duracion del vuelo desde Madrid o Barcelona, mejor epoca (tiempo) y que ver sin un paquete de autobus. Esta pagina cubre el aeropuerto CMB, ETA, playas, Lion Rock, safari, tren y como funciona un circuito privado con chofer al aterrizar.',
-    heroAlt: 'Circuito privado por Sri Lanka con chofer guia para viajeros desde Espana',
+      'Quien busca viajar a Sri Lanka desde España suele querer tres respuestas: duración del vuelo desde Madrid o Barcelona, mejor época (tiempo) y que ver sin un paquete de autobús. Esta página cubre el aeropuerto CMB, ETA, playas, Lion Rock, safari, tren y como funciona un circuito privado con chofer al aterrizar.',
+    heroAlt: 'Circuito privado por Sri Lanka con chofer guía para viajeros desde España',
     sections: [
       {
         title: 'Viaje a Sri Lanka desde Espanacircuito privado, no un folleto de mayorista',
-        body: 'Sundown Tours esta en Sri Lanka. No vendemos sri lanka vuelos ni billetes Etihad o Turkish Airlines. Os recogemos en colombo sri lanka (CMB) con un chofer guia autorizado y montamos viaje sri lanka a medida: Triangulo Cultural, kandy sri lanka, ella sri lanka, safari sri lanka y playas sri lanka.\n\nLas busquedas vuelos sri lanka o vuelos a sri lanka buscan asiento. Viajar a sri lanka, viaje a sri lanka, viaje sri lanka, que ver en sri lanka y que hacer en sri lanka es lo que organizamos desde 1992.',
+        body: 'Sundown Tours está en Sri Lanka. No vendemos sri lanka vuelos ni billetes Etihad o Turkish Airlines. Os recogemos en colombo sri lanka (CMB) con un chofer guía autorizado y montamos viaje sri lanka a medida: Triángulo Cultural, kandy sri lanka, ella sri lanka, safari sri lanka y playas sri lanka.\n\nLas búsquedas vuelos sri lanka o vuelos a sri lanka buscan asiento. Viajar a sri lanka, viaje a sri lanka, viaje sri lanka, que ver en sri lanka y que hacer en sri lanka es lo que organizamos desde 1992.',
       },
       {
         title: 'Donde esta Sri Lanka?',
-        body: 'Donde esta sri lanka: isla en el oceano Indico, al sur de la India. Sri lanka pertenece a la india? No: es un pais independiente. India sri lanka en busquedas de viaje suele ser geografia o un segundo destino; nosotros hacemos el circuito de la isla, no cricket ni sri lanka news.\n\nSri lanka maldivas y sri lanka y maldivas: otro vuelo desde CMB, no una etapa en coche. Sri lanka mapa y sri lanka maps: trazamos el circuito privado. Capital sri lanka, sri lanka capital y capital de sri lanka: administrativa Sri Jayawardenepura Kotte; aterrizais en colombo sri lanka.',
+        body: 'Donde esta sri lanka: isla en el océano Indicó, al sur de la India. Sri lanka pertenece a la india? No: es un país independiente. India sri lanka en búsquedas de viaje suele ser geografía o un segundo destino; nosotros hacemos el circuito de la isla, no cricket ni sri lanka news.\n\nSri lanka maldivas y sri lanka y maldivas: otro vuelo desde CMB, no una etapa en coche. Sri lanka mapa y sri lanka maps: trazamos el circuito privado. Capital sri lanka, sri lanka capital y capital de sri lanka: administrativa Sri Jayawardenepura Kotte; aterrizais en colombo sri lanka.',
       },
       {
-        title: 'Vuelos de Espana a Sri Lanka',
-        body: 'Casi nunca hay un directo util desde Madrid o Barcelona. El tiempo en el aire suele ser unas 11 to 14 horas mas una conexion en el Golfo o Estambul (Doha, Abu Dabi, Dubai aparecen en las busquedas porque son escalas habituales). No cotizamos tarifas aereas ni vendemos billetes.\n\nCon fechas cerradas, cotizamos el circuito en tierra y calzamos la primera noche de hotel con la llegada real a CMB, incluidas las madrugadas.',
+        title: 'Vuelos de España a Sri Lanka',
+        body: 'Casi nunca hay un directo útil desde Madrid o Barcelona. El tiempo en el aire suele ser unas 11 a 14 horas más una conexión en el Golfo o Estambul (Doha, Abu Dabi, Dubai aparecen en las búsquedas porque son escalas habituales). No cotizamos tarifas aéreas ni vendemos billetes.\n\nCon fechas cerradas, cotizamos el circuito en tierra y calzamos la primera noche de hotel con la llegada real a CMB, incluidas las madrugadas.',
       },
       {
         title: 'Aeropuerto de Sri Lanka (CMB) y Colombo',
-        body: 'El aeropuerto internacional Bandaranaike esta en Katunayake, no en el centro. Negombo queda a 20 to 40 minutos de la terminal y encaja con llegadas tardias desde Espana. Colombo ciudad suele llevar  45 to 90 minutos. Evitad Sigiriya la misma noche tras un vuelo largo, salvo que insistais.',
+        body: 'El aeropuerto internacional Bandaranaike está en Katunayake, no en el centro. Negombo queda a 20 a 40 minutos de la terminal y encaja con llegadas tardías desde España. Colombo ciudad suele llevar  45 a 90 minutos. Evitad Sigiriya la misma noche tras un vuelo largo, salvo que insistais.',
       },
       {
-        title: 'Visado y ETA para pasaporte espanol',
-        body: 'Los nacionales espanoles necesitan una Electronic Travel Authorisation (ETA) antes de embarcar. Desde el 25 de mayo de 2026 la ETA turistica es gratuita para 40 paises, incluida Espana, 30 dias con doble entrada: hay que solicitarla igual por adelantado en eta.gov.lk.\n\nPasaporte con unos seis meses de validez. Solo el sitio oficial.',
+        title: 'Visado y ETA para pasaporte español',
+        body: 'Los nacionales españoles necesitan una Electronic Travel Authorisation (ETA) antes de embarcar. Desde el 25 de mayo de 2026 la ETA turística es gratuita para 40 países, incluida España, 30 días con doble entrada: hay que solicitarla igual por adelantado en eta.gov.lk.\n\nPasaporte con unos seis meses de validez. Solo el sitio oficial.',
       },
       {
-        title: 'Mejor epoca, tiempo y hora en Sri Lanka',
-        body: 'Diciembre to marzo es alta para playas sri lanka del oeste y sur (Negombo, Mirissa, Weligama, Galle). Mayo to septiembre suele favorecer el este (Trincomalee, Pigeon Island) y el safari sri lanka de estacion seca (Yala, Wilpattu, Minneriya, Udawalawe).\n\nMejor epoca para viajar a sri lanka depende de la costa. Tiempo sri lanka, tiempo en sri lanka y sri lanka weather: dos monzones.\n\nHora sri lanka, sri lanka hora, que hora es en sri lanka, hora en sri lanka, hora sri lanka ahora, sri lanka time y time in sri lanka: UTC+5:30. Diferencia con Espana: 4 h 30 en invierno, 3 h 30 en verano. Rupia sri lanka euro y rupias sri lanka a euros cambian cada dia; no somos un ticker.',
+        title: 'Mejor época, tiempo y hora en Sri Lanka',
+        body: 'Diciembre a marzo es alta para playas sri lanka del oeste y sur (Negombo, Mirissa, Weligama, Galle). Mayo a septiembre suele favorecer el este (Trincomalee, Pigeon Island) y el safari sri lanka de estación seca (Yala, Wilpattu, Minneriya, Udawalawe).\n\nMejor época para viajar a sri lanka depende de la costa. Tiempo sri lanka, tiempo en sri lanka y sri lanka weather: dos monzones.\n\nHora sri lanka, sri lanka hora, que hora es en sri lanka, hora en sri lanka, hora sri lanka ahora, sri lanka time y time in sri lanka: UTC+5:30. Diferencia con España: 4 h 30 en invierno, 3 h 30 en verano. Rupia sri lanka euro y rupias sri lanka a euros cambian cada día; no somos un ticker.',
       },
       {
         title: 'Que ver y que hacer: Lion Rock, tren, safari, playas',
-        body: 'Un primer viaje suele incluir Sigiriya, Dambulla, kandy sri lanka (Templo del Diente), ella sri lanka (tren), safari sri lanka en Yala (o Wilpattu/Minneriya) y sri lanka playas en Mirissa, Weligama o Galle. El budismo es mayoritario; vestid modestos en templos.\n\nSri lanka language: cingales y tamil oficiales, ingles en turismo. Siete dias cubren lo esencial. Diez dias van mas holgados. Enchufe sri lanka: tipo D y G, ver guia de maleta.',
+        body: 'Un primer viaje suele incluir Sigiriya, Dambulla, kandy sri lanka (Templo del Diente), ella sri lanka (tren), safari sri lanka en Yala (o Wilpattu/Minneriya) y sri lanka playas en Mirissa, Weligama o Galle. El budismo es mayoritario; vestid modestos en templos.\n\nSri lanka language: cingales y tamil oficiales, inglés en turismo. Siete días cubren lo esencial. Diez días van más holgados. Enchufe sri lanka: tipo D y G, ver guía de maleta.',
       },
     ],
     faq: [
       {
-        q: 'Cuanto dura el vuelo de Espana a Sri Lanka?',
-        a: 'Unas 11 to 14 horas en el aire mas una escala. No vendemos billetes; calzamos la primera noche con la llegada real a CMB.',
+        q: 'Cuanto dura el vuelo de España a Sri Lanka?',
+        a: 'Unas 11 a 14 horas en el aire más una escala. No vendemos billetes; calzamos la primera noche con la llegada real a CMB.',
       },
       {
-        q: 'Que hora es en Sri Lanka respecto a Espana?',
-        a: 'Sri Lanka esta en UTC+5:30: 4 h 30 de adelanto en invierno y 3 h 30 durante el horario de verano espanol.',
+        q: 'Que hora es en Sri Lanka respecto a España?',
+        a: 'Sri Lanka está en UTC+5:30: 4 h 30 de adelanto en invierno y 3 h 30 durante el horario de verano español.',
       },
       {
-        q: 'Cual es la mejor epoca para viajar a Sri Lanka?',
-        a: 'Depende de la costa. Diciembre to marzo para sur y oeste; mayo to septiembre suele ir mejor para el este, el Triangulo Cultural y el safari de estacion seca.',
+        q: 'Cual es la mejor época para viajar a Sri Lanka?',
+        a: 'Depende de la costa. Diciembre a marzo para sur y oeste; mayo a septiembre suele ir mejor para el este, el Triángulo Cultural y el safari de estación seca.',
       },
       {
         q: 'Que ver en Sri Lanka en una primera visita?',
-        a: 'Que ver en sri lanka y sri lanka que ver: Sigiriya, Dambulla, kandy sri lanka, tren a ella sri lanka, safari sri lanka y playas sri lanka. Siete a diez dias privados. Que hacer en sri lanka es el mismo circuito, no un paquete de autobus.',
+        a: 'Que ver en sri lanka y sri lanka que ver: Sigiriya, Dambulla, kandy sri lanka, tren a ella sri lanka, safari sri lanka y playas sri lanka. Siete a diez días privados. Que hacer en sri lanka es el mismo circuito, no un paquete de autobús.',
       },
       {
         q: 'Donde esta Sri Lanka y cual es la capital?',
-        a: 'Donde esta sri lanka: al sur de la India, oceano Indico. Sri lanka pertenece a la india? No. Capital de sri lanka / sri lanka capital: Kotte administrativo; colombo sri lanka es la llegada. Sri lanka mapa: el circuito lo dibujamos nosotros.',
+        a: 'Donde esta sri lanka: al sur de la India, océano Indicó. Sri lanka pertenece a la india? No. Capital de sri lanka / sri lanka capital: Kotte administrativo; colombo sri lanka es la llegada. Sri lanka mapa: el circuito lo dibujamos nosotros.',
       },
       {
         q: 'Que hora es en Sri Lanka y que idioma se habla?',
-        a: 'Que hora es en sri lanka, hora sri lanka ahora y sri lanka hora: UTC+5:30. Sri lanka language: cingales y tamil; ingles en el circuito. Planificacion en espanol por WhatsApp.',
+        a: 'Que hora es en sri lanka, hora sri lanka ahora y sri lanka hora: UTC+5:30. Sri lanka language: cingales y tamil; inglés en el circuito. Planificación en español por WhatsApp.',
       },
       {
         q: 'Como va el cambio rupia sri lanka euro?',
-        a: 'Rupias sri lanka a euros y rupia sri lanka euro varian cada dia. Pagad en LKR. Cotizamos el viaje a sri lanka en tierra, no un tipo de cambio en vivo.',
+        a: 'Rupias sri lanka a euros y rupia sri lanka euro varían cada día. Pagad en LKR. Cotizamos el viaje a sri lanka en tierra, no un tipo de cambio en vivo.',
       },
       {
         q: 'Vendeis vuelos sri lanka o Etihad?',
-        a: 'No. Sri lanka vuelos, vuelos sri lanka y vuelos a sri lanka los compra la aerolinea. Visado sri lanka / visa sri lanka: ETA en eta.gov.lk. Luego chofer en CMB.',
+        a: 'No. Sri lanka vuelos, vuelos sri lanka y vuelos a sri lanka los compra la aerolínea. Visado sri lanka / visa sri lanka: ETA en eta.gov.lk. Luego chofer en CMB.',
       },
     ],
-    ctaTitle: 'Planificar un viaje privado a Sri Lanka desde Espana',
+    ctaTitle: 'Planificar un viaje privado a Sri Lanka desde España',
     ctaBody: 'Enviad fechas de vuelo desde Madrid o Barcelona y que quereis ver. Respondemos con un circuito de chofer a medida.',
     ctaLabel: 'Contactar con Sundown Tours',
     relatedTours: [
-      { pageId: 'tour7', label: 'Circuito 7 dias' },
-      { pageId: 'tour10', label: 'Circuito 10 dias' },
-      { pageId: 'tour8', label: 'Circuito 8 dias (Wilpattu)' },
+      { pageId: 'tour7', label: 'Circuito 7 días' },
+      { pageId: 'tour10', label: 'Circuito 10 días' },
+      { pageId: 'tour8', label: 'Circuito 8 días (Wilpattu)' },
     ],
     relatedDestinations: [
       { pageId: 'destSigiriya', label: 'Lion Rock (Sigiriya)' },
@@ -188,7 +188,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     ],
     relatedGuides: [
       { pageId: 'guideVisa', label: 'Visado / ETA' },
-      { pageId: 'guideBestTime', label: 'Mejor epoca' },
+      { pageId: 'guideBestTime', label: 'Mejor época' },
       { pageId: 'guideSafari', label: 'Safari' },
       { pageId: 'guideTrainJourneys', label: 'Tren' },
       { pageId: 'guideBeaches', label: 'Playas' },
