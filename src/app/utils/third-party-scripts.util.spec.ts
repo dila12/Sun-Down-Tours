@@ -25,6 +25,16 @@ function dataLayerEventsNamed(name: string): Record<string, unknown>[] {
   ) as Record<string, unknown>[];
 }
 
+/** gtag('event', name, params) calls, which arrive in dataLayer as Arguments objects. */
+function gtagEventsNamed(name: string): Record<string, unknown>[] {
+  return (window.dataLayer || [])
+    .filter(
+      (entry) =>
+        entry && typeof entry === 'object' && 'length' in entry && entry[0] === 'event' && entry[1] === name,
+    )
+    .map((entry) => (entry[2] ?? {}) as Record<string, unknown>);
+}
+
 describe('trackTourBookingSuccess', () => {
   beforeEach(() => {
     window.dataLayer = [];
@@ -37,7 +47,7 @@ describe('trackTourBookingSuccess', () => {
     localStorage.removeItem(CONSENT_KEY);
   });
 
-  it('pushes tour_booking_success once after a successful booking id', () => {
+  it('sends tour_booking_success to GA4 once after a successful booking id', () => {
     trackTourBookingSuccess({
       orderNumber: '#261115-000001',
       value: 788,
@@ -46,7 +56,7 @@ describe('trackTourBookingSuccess', () => {
       travelers: 2,
     });
 
-    const events = dataLayerEventsNamed('tour_booking_success');
+    const events = gtagEventsNamed('tour_booking_success');
     expect(events.length).toBe(1);
     expect(events[0]['transaction_id']).toBe('#261115-000001');
     expect(events[0]['value']).toBe(788);
@@ -59,23 +69,28 @@ describe('trackTourBookingSuccess', () => {
     trackTourBookingSuccess({ orderNumber: '#261115-000002', value: 100, currency: 'USD' });
     trackTourBookingSuccess({ orderNumber: '#261115-000002', value: 100, currency: 'USD' });
 
-    expect(dataLayerEventsNamed('tour_booking_success').length).toBe(1);
+    expect(gtagEventsNamed('tour_booking_success').length).toBe(1);
   });
 
   it('does not fire without an orderNumber', () => {
     trackTourBookingSuccess({ orderNumber: '', value: 50, currency: 'USD' });
-    expect(dataLayerEventsNamed('tour_booking_success').length).toBe(0);
+    expect(gtagEventsNamed('tour_booking_success').length).toBe(0);
   });
 
-  it('does not fire when analytics consent is denied', () => {
+  it('still sends the event when consent is denied (Consent Mode sends a cookieless ping)', () => {
     localStorage.setItem(CONSENT_KEY, JSON.stringify(DENIED_CONSENT));
     trackTourBookingSuccess({ orderNumber: '#261115-000003', value: 50, currency: 'USD' });
+    expect(gtagEventsNamed('tour_booking_success').length).toBe(1);
+  });
+
+  it('does not push a GTM custom event (the Ads conversion fires on /booking-success only)', () => {
+    trackTourBookingSuccess({ orderNumber: '#261115-000005', value: 50, currency: 'USD' });
     expect(dataLayerEventsNamed('tour_booking_success').length).toBe(0);
   });
 
   it('omits value when it is not positive (does not invent booking value)', () => {
     trackTourBookingSuccess({ orderNumber: '#261115-000004', value: 0, currency: 'USD' });
-    const events = dataLayerEventsNamed('tour_booking_success');
+    const events = gtagEventsNamed('tour_booking_success');
     expect(events.length).toBe(1);
     expect(events[0]['value']).toBeUndefined();
   });
@@ -97,5 +112,21 @@ describe('trackBookingConversion', () => {
     trackBookingConversion('#261115-000010', 500, 'USD');
     expect(dataLayerEventsNamed('conversion_event_submit_lead_form').length).toBe(1);
     expect(dataLayerEventsNamed('tour_booking_success').length).toBe(0);
+  });
+
+  it('sends the Google Ads Tour Booking Complete conversion with value and order id', () => {
+    trackBookingConversion('#261115-000011', 788, 'USD');
+    const conv = gtagEventsNamed('conversion');
+    expect(conv.length).toBe(1);
+    expect(conv[0]['send_to']).toBe('AW-18380114797/eBUhCMfsrbodEO2WqbxE');
+    expect(conv[0]['value']).toBe(788);
+    expect(conv[0]['currency']).toBe('USD');
+    expect(conv[0]['transaction_id']).toBe('#261115-000011');
+  });
+
+  it('sends the Ads conversion once per order, even after a page refresh', () => {
+    trackBookingConversion('#261115-000012', 300, 'USD');
+    trackBookingConversion('#261115-000012', 300, 'USD');
+    expect(gtagEventsNamed('conversion').length).toBe(1);
   });
 });

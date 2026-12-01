@@ -152,11 +152,10 @@ export function initializeGoogleAnalytics(): void {
     return;
   }
 
-  // Do not fetch 185KB gtag.js until analytics is actually allowed (PSI + first paint).
-  if (!analyticsAllowed(getStoredConsent())) {
-    return;
-  }
-
+  // Consent Mode v2 (advanced): gtag.js loads for every visitor. Until they
+  // accept, Google receives cookieless pings only (gcs=G100), which feed
+  // modelled conversions. The script waits for browser idle time so it does
+  // not compete with first paint (protects PageSpeed).
   gaLoading = true;
   ensureGtag();
   const existingScript = document.querySelector(
@@ -171,24 +170,33 @@ export function initializeGoogleAnalytics(): void {
     return;
   }
 
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
-  script.onload = () => {
-    window.gtag?.('js', new Date());
-    const consent = getStoredConsent() ?? DENIED_CONSENT;
-    window.gtag?.('consent', 'update', consent);
-    configureGoogleTags();
-    gaReady = true;
-    gaLoading = false;
-    if (analyticsAllowed(consent)) {
+  const loadScript = () => {
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+    script.onload = () => {
+      window.gtag?.('js', new Date());
+      const consent = getStoredConsent() ?? DENIED_CONSENT;
+      window.gtag?.('consent', 'update', consent);
+      configureGoogleTags();
+      gaReady = true;
+      gaLoading = false;
       trackPageView();
-    }
+    };
+    script.onerror = () => {
+      gaLoading = false;
+    };
+    document.head.appendChild(script);
   };
-  script.onerror = () => {
-    gaLoading = false;
-  };
-  document.head.appendChild(script);
+
+  const idle = (window as any).requestIdleCallback as
+    | ((cb: () => void, opts?: { timeout: number }) => number)
+    | undefined;
+  if (idle) {
+    idle(loadScript, { timeout: 4000 });
+  } else {
+    setTimeout(loadScript, 2000);
+  }
 }
 
 function configureGoogleTags(): void {
@@ -391,10 +399,9 @@ export function initializeSpeedInsights(): void {
 }
 
 export function trackPageView(): void {
-  if (!isBrowser()) {
-    return;
-  }
-  if (!analyticsAllowed(getStoredConsent())) {
+  // Sent for every visitor once gtag.js is ready; Consent Mode decides whether
+  // it is a full hit or a cookieless ping.
+  if (!isBrowser() || !gaReady) {
     return;
   }
 
