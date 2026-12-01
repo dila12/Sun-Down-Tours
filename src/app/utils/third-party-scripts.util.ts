@@ -40,6 +40,7 @@ let gaLoading = false;
 let gaReady = false;
 let speedInsightsInjected = false;
 let consentDefaultsApplied = false;
+let lastPageViewLocation = '';
 
 declare global {
   interface Window {
@@ -411,7 +412,17 @@ export function trackPageView(): void {
     page_path: window.location.pathname + window.location.search,
   };
 
-  window.gtag?.('config', GA_MEASUREMENT_ID, {
+  // Startup can call this twice for the same page (gtag.js onload plus the
+  // first NavigationEnd). Count each page once.
+  if (pageData.page_location === lastPageViewLocation) {
+    return;
+  }
+  lastPageViewLocation = pageData.page_location;
+
+  // Explicit page_view event: config() is set with send_page_view: false above,
+  // so a config() call here did not reliably record the landing page.
+  window.gtag?.('event', 'page_view', {
+    send_to: GA_MEASUREMENT_ID,
     page_title: pageData.page_title,
     page_location: pageData.page_location,
     page_path: pageData.page_path,
