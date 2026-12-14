@@ -23,7 +23,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       {
         id: 'planningItinerary',
         title: 'Planning your route with a private driver',
-        body: 'A good driver guide will adjust the day’s plan around road conditions, weather and how the group is feeling, rather than sticking rigidly to a printed schedule. This flexibility is one of the main advantages over a fixed group touryou want to stop for twenty extra minutes at a spice garden or skip a stop that does not interest you, a private trip allows it.\n\nShare your interests and pace preferences before the trip so your driver guide can shape stops accordingly, whether that means more wildlife time or more time relaxing at the coast.',
+        body: 'A good driver guide will adjust the day’s plan around road conditions, weather and how the group is feeling, rather than sticking rigidly to a printed schedule. This flexibility is one of the main advantages over a fixed group tour. If you want to stop for twenty extra minutes at a spice garden or skip a stop that does not interest you, a private trip allows it.\n\nShare your interests and pace preferences before the trip so your driver guide can shape stops accordingly, whether that means more wildlife time or more time relaxing at the coast.',
       },
       {
         id: 'costsTipping',
@@ -44,7 +44,11 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     faq: [
       {
         q: 'Is a private driver in Sri Lanka expensive?',
-        a: 'Costs vary by vehicle and trip length. A Sri Lanka private driver for multi day tours is usually better value than self drive plus fuel once you count comfort and local knowledge. Ask for a written daily rate that includes fuel and driver expenses.',
+        a: 'It is usually better value than people expect. Our private round tours with a chauffeur guide start at USD 1,300 for two people on a 4 day tour and run to USD 2,200 for two people on a 10 day full island tour, with the air conditioned car, fuel and driver expenses included. Day tours start at USD 190 for two people. Always ask for a written price that includes fuel, the driver’s meals and accommodation, and highway tolls.',
+      },
+      {
+        q: 'What languages do private drivers in Sri Lanka speak?',
+        a: 'Almost all licensed chauffeur guides speak good English. Drivers who speak German, French, Italian or Spanish exist but are fewer, so request them early. We plan trips with guests on WhatsApp in English, German, Polish and Russian.',
       },
       {
         q: 'Do I need to tip my driver guide?',
@@ -52,7 +56,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'Can I change my itinerary once the trip has started?',
-        a: 'Yes, one of the main benefits of a private driver guide is flexibilityost will happily adjust stops, pacing or timing based on how you are feeling and what interests you as the trip unfolds.',
+        a: 'Yes, one of the main benefits of a private driver guide is flexibility. Most will happily adjust stops, pacing or timing based on how you are feeling and what interests you as the trip unfolds.',
       },
       {
         q: 'Is it safe to self drive in Sri Lanka instead?',

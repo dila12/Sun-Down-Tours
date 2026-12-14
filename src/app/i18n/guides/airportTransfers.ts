@@ -26,12 +26,12 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
       {
         id: 'timing',
         title: 'Flight delays, meeting points and WhatsApp',
-        body: 'Share your flight number so we can track delays. Meeting procedures inside CMB follow current airport rulesyour confirmation message explains exactly where to find the driver (arrivals hall, name board, or a stated exit).\n\nKeep WhatsApp available on arrival Wi Fi or roaming for last metre coordination. If you cannot find the driver, message before accepting an unofficial taxi offer.',
+        body: 'Share your flight number so we can track delays. Meeting procedures inside CMB follow current airport rules. Your confirmation message explains exactly where to find the driver (arrivals hall, name board, or a stated exit).\n\nKeep WhatsApp available on arrival Wi Fi or roaming for last metre coordination. If you cannot find the driver, message before accepting an unofficial taxi offer.',
       },
       {
         id: 'vehicles',
         title: 'Vehicles, luggage and child seats',
-        body: 'We match car or van size to passengers and luggage. Soft bags travel easier than rigid oversized cases in smaller carstell us bag count when booking. A family of four with two large hard cases usually needs a van, not a saloon.\n\nChild seats and boosters can be requested in advance, subject to availability. The same vehicle and driver can continue as your private tour car after the transfer if you have booked a multi day itinerary.',
+        body: 'We match car or van size to passengers and luggage. Soft bags travel easier than rigid oversized cases in smaller cars. Tell us bag count when booking. A family of four with two large hard cases usually needs a van, not a saloon.\n\nChild seats and boosters can be requested in advance, subject to availability. The same vehicle and driver can continue as your private tour car after the transfer if you have booked a multi day itinerary.',
       },
       {
         id: 'mattala',
@@ -59,7 +59,7 @@ export const AIRPORT_TRANSFERS_GUIDE: ArticleContent = {
       },
       {
         q: 'Is the transfer price fixed?',
-        a: 'Yesquoted in advance for the agreed route and vehicle, with any waiting time rules after delays stated clearly in your confirmation.',
+        a: 'Yes, quoted in advance for the agreed route and vehicle, with any waiting time rules after delays stated clearly in your confirmation.',
       },
       {
         q: 'Do you offer departure transfers too?',

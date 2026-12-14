@@ -16,12 +16,12 @@ export const TRAIN_JOURNEYS_GUIDE: ArticleContent = {
       {
         id: 'bestSegment',
         title: 'Best segments for visitors',
-        body: 'Popular choices are Kandy to Ella (full scenic day) or Nanu Oya to Ella (shorter, still dramatic). Early trains usually offer cooler air and better light for photography.\n\nYour chauffeur can drop you at the departure station with tickets arranged in advance, then drive ahead with larger bags and meet you at Ellathe most comfortable pattern for multi day private tours.',
+        body: 'Popular choices are Kandy to Ella (full scenic day) or Nanu Oya to Ella (shorter, still dramatic). Early trains usually offer cooler air and better light for photography.\n\nYour chauffeur can drop you at the departure station with tickets arranged in advance, then drive ahead with larger bags and meet you at Ella, the most comfortable pattern for multi day private tours.',
       },
       {
         id: 'tickets',
         title: 'Tickets, classes and booking tips',
-        body: 'Reserved seats in observation or first/second class sell out on peak dates. Book as soon as your tour dates are firm, and keep confirmation details offline for station staff.\n\nAvoid last minute platform purchases for the most scenic trains if you are travelling with children or limited mobilitystanding for hours on busy carriages is tiring in the heat.',
+        body: 'Reserved seats in observation or first/second class sell out on peak dates. Book as soon as your tour dates are firm, and keep confirmation details offline for station staff.\n\nAvoid last minute platform purchases for the most scenic trains if you are travelling with children or limited mobility. Standing for hours on busy carriages is tiring in the heat.',
       },
       {
         id: 'withDriver',
@@ -31,7 +31,7 @@ export const TRAIN_JOURNEYS_GUIDE: ArticleContent = {
       {
         id: 'withSundown',
         title: 'How Sundown Tours arranges train days',
-        body: 'Tell us whether you want the full Kandy to Ella experience or a shorter Nanu Oya to Ella hop. We build it into 7 to 10 day private itineraries with realistic hotel nights in Kandy, Nuwara Eliya or Ella.\n\nWhatsApp us your preferred monthpeak European winter holidays need earlier seat reservations.',
+        body: 'Tell us whether you want the full Kandy to Ella experience or a shorter Nanu Oya to Ella hop. We build it into 7 to 10 day private itineraries with realistic hotel nights in Kandy, Nuwara Eliya or Ella.\n\nWhatsApp us your preferred month. Peak European winter holidays need earlier seat reservations.',
       },
     ],
     faq: [
@@ -49,7 +49,7 @@ export const TRAIN_JOURNEYS_GUIDE: ArticleContent = {
       },
       {
         q: 'Can you book train tickets for us?',
-        a: 'Yestickets can be arranged as part of your private tour quote once dates are confirmed.',
+        a: 'Yes, tickets can be arranged as part of your private tour quote once dates are confirmed.',
       },
     ],
     ctaTitle: 'Add a scenic train day to your private tour',

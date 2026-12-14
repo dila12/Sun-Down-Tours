@@ -8,13 +8,13 @@ export const ITALY_FROM_IT_GUIDE: ArticleContent = {
   en: {
     h1: 'Sri Lanka Travel from Italy: When to Go, Milan Flights and Private Tours',
     lead:
-      'Italian travellers searching for a Sri Lanka viaggio usually want when to go, flight time from Milan, what to see and how a private tour worksnot a WeRoad group departure. This page covers CMB airport, ETA, August vs December weather, Lion Rock, safari and chauffeur itineraries after you land.',
+      'Italian travellers searching for a Sri Lanka viaggio usually want when to go, flight time from Milan, what to see and how a private tour works, not a WeRoad group departure. This page covers CMB airport, ETA, August vs December weather, Lion Rock, safari and chauffeur itineraries after you land.',
     heroImage: 'assets/img/tour-galleries/seven-day/01.webp',
     heroAlt: 'Private Sri Lanka tour with chauffeur guide for travellers from Italy',
     sections: [
       {
         id: 'who',
-        title: 'A Sri Lanka trip from Italyprivate tour, not a group brochure',
+        title: 'A Sri Lanka trip from Italy: private tour, not a group brochure',
         body: 'Sundown Tours is based in Sri Lanka. We do not sell airline tickets and we are not WeRoad or Avventure nel Mondo. We meet you at Colombo (CMB) with a licensed chauffeur guide and run a tailor made itinerary: Cultural Triangle, hill country, safari and beach.\n\nSearches such as “voli Sri Lanka”, Etihad or Flydubai are shopping for seats. Searches such as “viaggio Sri Lanka”, “quando andare”, “cosa vedere” and “tour Sri Lanka” are what we organise. The island’s older name is Ceylon; that is history, not a separate destination.',
       },
       {
@@ -35,7 +35,7 @@ export const ITALY_FROM_IT_GUIDE: ArticleContent = {
       {
         id: 'entry',
         title: 'Visa and ETA for Italian passports',
-        body: 'Italian nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Italy, for 30 days with double entryyou still apply in advance at eta.gov.lk.\n\nKeep about six months’ passport validity. Apply only on the official site.',
+        body: 'Italian nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Italy, for 30 days with double entry, but you still apply in advance at eta.gov.lk.\n\nKeep about six months’ passport validity. Apply only on the official site.',
       },
       {
         id: 'when',

@@ -8,13 +8,13 @@ export const POLAND_FROM_PL_GUIDE: ArticleContent = {
   en: {
     h1: 'Sri Lanka Holidays from Poland: Weather, Flights from Warsaw and Private Tours',
     lead:
-      'Polish travellers searching for Sri Lanka wakacje usually want weather, flight time from Warsaw, visa rules and how a private wycieczka worksnot an Itaka or TUI coach package. This page covers CMB airport, ETA (eta.gov.lk), monsoon seasons, Lion Rock, safari and chauffeur tours after you land.',
+      'Polish travellers searching for Sri Lanka wakacje usually want weather, flight time from Warsaw, visa rules and how a private wycieczka works, not an Itaka or TUI coach package. This page covers CMB airport, ETA (eta.gov.lk), monsoon seasons, Lion Rock, safari and chauffeur tours after you land.',
     heroImage: 'assets/img/5daysTours/4.webp',
     heroAlt: 'Private Sri Lanka tour with chauffeur guide for travellers from Poland',
     sections: [
       {
         id: 'who',
-        title: 'Sri Lanka holidays from Polandprivate tour, not a tour operator brochure',
+        title: 'Sri Lanka holidays from Poland: private tour, not a tour operator brochure',
         body: 'Sundown Tours is based in Sri Lanka. We do not sell airline tickets and we are not Itaka, Rainbow or TUI. We meet you at Colombo (CMB) with a licensed chauffeur guide and run a tailor made itinerary: Cultural Triangle, hill country, safari and beach.\n\nSearches such as “loty Sri Lanka”, Flydubai or Air Arabia are shopping for seats. Searches such as “wakacje Sri Lanka”, “wycieczka Sri Lanka”, “co zobaczyc” and “atrakcje” are what we organise. All inclusive hotel brands (RIU, Club Bentota and similar) are hotel products; we can book a west coast resort with meals if you want, but the core offer is a private island circuit.',
       },
       {
@@ -30,7 +30,7 @@ export const POLAND_FROM_PL_GUIDE: ArticleContent = {
       {
         id: 'entry',
         title: 'Visa (wiza) and official government ETA',
-        body: 'Polish nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Poland, for 30 days with double entryyou still apply in advance at eta.gov.lk (the official sri lanka gov portal for entry, not a lookalike site).\n\nKeep about six months’ passport validity. Apply only on the official site.',
+        body: 'Polish nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Poland, for 30 days with double entry, but you still apply in advance at eta.gov.lk (the official sri lanka gov portal for entry, not a lookalike site).\n\nKeep about six months’ passport validity. Apply only on the official site.',
       },
       {
         id: 'weather',

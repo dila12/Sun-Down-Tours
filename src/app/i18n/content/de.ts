@@ -985,7 +985,7 @@ export const de: Dict = {
       keywords: 'Sri Lanka Visum, Sri Lanka ETA, Einreise Europa, Reisedokumente',
     },
     guidePrivateDriver: {
-      title: 'Privater Fahrer Sri Lanka | Chauffeur Guide',
+      title: 'Privater Fahrer Sri Lanka | Rundreise mit Fahrer: Tipps',
       description:
         'Was ein privater Fahrer auf Sri Lanka umfasst: Fahrzeug, Tempo, Hotelstops und typische Abläufe für Europa-Gäste. Jetzt anfragen. Lokales Team vor Ort.',
       keywords: 'privater Fahrer Sri Lanka, Chauffeur Guide, Privatreise mit Fahrer',

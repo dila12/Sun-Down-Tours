@@ -14,13 +14,13 @@ export const FRANCE_FROM_FR_GUIDE: ArticleContent = {
     sections: [
       {
         id: 'who',
-        title: 'A Sri Lanka trip from Franceprivate circuit, not a package brochure',
+        title: 'A Sri Lanka trip from France: private circuit, not a package brochure',
         body: 'Sundown Tours is based in Sri Lanka. We do not sell airline tickets, we are not Jet Tours, Fram or Booking.com, and we are not Le Routard. We meet you at Colombo (CMB) with a licensed chauffeur guide and run a tailor made circuit: Cultural Triangle, kandy sri lanka, hill country, safari and beach.\n\nSearches such as SriLankan Airlines, Air France, Skyscanner or vol paris sri lanka are shopping for seats. Searches such as voyage sri lanka, partir au sri lanka, voyager au sri lanka, circuit sri lanka, circuit au sri lanka and que faire au sri lanka are what we serve.',
       },
       {
         id: 'flight',
         title: 'Paris to Sri Lanka flight time and direct flights',
-        body: 'A Paris to Colombo (CMB) flight is typically about 10 to 12 hours in the air, longer with a Gulf or Istanbul connection. Direct flights exist on some days and seasonsconfirm the current timetable with the airline (SriLankan Airlines and partners). We do not quote airfares.\n\nOnce you have dates, we quote the ground tour and plan the first hotel night around your actual landing, including overnight arrivals from CDG.',
+        body: 'A Paris to Colombo (CMB) flight is typically about 10 to 12 hours in the air, longer with a Gulf or Istanbul connection. Direct flights exist on some days and seasons. Confirm the current timetable with the airline (SriLankan Airlines and partners). We do not quote airfares.\n\nOnce you have dates, we quote the ground tour and plan the first hotel night around your actual landing, including overnight arrivals from CDG.',
       },
       {
         id: 'airport',
@@ -30,7 +30,7 @@ export const FRANCE_FROM_FR_GUIDE: ArticleContent = {
       {
         id: 'entry',
         title: 'Visa, ETA and arrival card for French passports',
-        body: 'French nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including France, for 30 days with double entryyou still apply in advance at eta.gov.lk. Searches for “arrival card Sri Lanka” refer to the same official pre arrival process, not a paper form at a kiosk that replaces the ETA.\n\nKeep about six months’ passport validity. Apply only on the official site.',
+        body: 'French nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including France, for 30 days with double entry, but you still apply in advance at eta.gov.lk. Searches for “arrival card Sri Lanka” refer to the same official pre arrival process, not a paper form at a kiosk that replaces the ETA.\n\nKeep about six months’ passport validity. Apply only on the official site.',
       },
       {
         id: 'when',
@@ -50,7 +50,7 @@ export const FRANCE_FROM_FR_GUIDE: ArticleContent = {
       },
       {
         q: 'Do I need a visa or arrival card for Sri Lanka from France?',
-        a: 'Apply for an ETA at eta.gov.lk before you fly. From 25 May 2026 the tourist ETA is free for French passports for 30 days with double entry. That official process is what “arrival card” searches usually meannot a substitute third party website.',
+        a: 'Apply for an ETA at eta.gov.lk before you fly. From 25 May 2026 the tourist ETA is free for French passports for 30 days with double entry. That official process is what “arrival card” searches usually mean, not a substitute third party website.',
       },
       {
         q: 'When is the best time to visit Sri Lanka from France?',

@@ -19,7 +19,7 @@ export const YALA_DEST: ArticleContent = {
       {
         id: 'culture',
         title: 'Ancient ruins hidden inside the park',
-        body: 'Yala is not only wilderness: Sithulpahuwa, a working forest monastery inside the park boundaries, dates back over two thousand years and once housed thousands of monks, with dagobas and meditation caves still visited by pilgrims today. Magul Maha Viharaya, a smaller ruined temple complex, points to the same long Buddhist history layered underneath the jungle.\n\nFor centuries the area also sat within the ancient Ruhuna kingdom, whose irrigation tankseral now used as wildlife watering reservoirs inside the parkhydraulic engineering that shaped Sri Lanka’s dry zone civilisations.',
+        body: 'Yala is not only wilderness: Sithulpahuwa, a working forest monastery inside the park boundaries, dates back over two thousand years and once housed thousands of monks, with dagobas and meditation caves still visited by pilgrims today. Magul Maha Viharaya, a smaller ruined temple complex, points to the same long Buddhist history layered underneath the jungle.\n\nFor centuries the area also sat within the ancient Ruhuna kingdom, whose irrigation tanks, several now used as wildlife watering holes inside the park, are reminders of the hydraulic engineering that shaped Sri Lanka’s dry zone civilisations.',
       },
       {
         id: 'thingsToDo',
@@ -59,7 +59,7 @@ export const YALA_DEST: ArticleContent = {
       },
       {
         q: 'How many safaris should I book in Yala?',
-        a: 'Two drivesng, one afternoonbly improve your odds of a good sighting compared with a single session, since animal activity and light change significantly between the two. A single morning drive is still worthwhile if time is limited.',
+        a: 'Two drives, one morning and one afternoon, noticeably improve your odds of a good sighting compared with a single session, since animal activity and light change significantly between the two. A single morning drive is still worthwhile if time is limited.',
       },
       {
         q: 'Is a Yala safari guaranteed to include a leopard sighting?',
@@ -68,6 +68,10 @@ export const YALA_DEST: ArticleContent = {
       {
         q: 'How do I get to Yala from Colombo or the south coast?',
         a: 'Yala is roughly 4 to 5 hours by road from Colombo and about 2 hours from the south coast beaches around Mirissa, making it a natural stop on a beach and safari itinerary rather than a standalone day trip from the capital.',
+      },
+      {
+        q: 'How much does a Yala safari cost?',
+        a: 'Expect two parts: the jeep, usually around USD 30 to 70 for a half day private jeep that seats up to 6, and the foreign visitor park ticket of roughly USD 35 to 45 per adult including taxes and fees. Full day safaris cost more. On our private tours we book the jeep, tracker and entry time for you, so there is nothing to arrange at the gate.',
       },
       {
         q: 'What should I wear and bring on a Yala safari?',

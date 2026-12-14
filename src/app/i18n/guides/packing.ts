@@ -19,12 +19,12 @@ export const PACKING_GUIDE: ArticleContent = {
       {
         id: 'templeDress',
         title: 'Temple dress code and modest clothing',
-        body: 'Buddhist and Hindu temples require shoulders and knees coveredhis applies to men and women at sites like the Temple of the Tooth in Kandy, Dambulla cave temple and smaller village shrines. Carry a sarong or lightweight scarf in your day bag; it doubles as a shoulder cover and is easier than changing full outfits at every stop.\n\nRemove hats and shoes before entering shrine rooms (socks are usually fine). Bright, respectful clothing is welcome; beachwear belongs at the beach, not at religious sites.',
+        body: 'Buddhist and Hindu temples require shoulders and knees covered. This applies to men and women at sites like the Temple of the Tooth in Kandy, Dambulla cave temple and smaller village shrines. Carry a sarong or lightweight scarf in your day bag; it doubles as a shoulder cover and is easier than changing full outfits at every stop.\n\nRemove hats and shoes before entering shrine rooms (socks are usually fine). Bright, respectful clothing is welcome; beachwear belongs at the beach, not at religious sites.',
       },
       {
         id: 'rainAndSun',
         title: 'Rain gear, sun protection and the two monsoons',
-        body: 'Rain arrives differently depending on coast and seasonhe southwest monsoon (roughly May to September) wets the west coast and hill country, while the north east monsoon (roughly October to January) affects the east. A compact umbrella or foldable rain jacket handles short tropical downpours better than assuming “dry season” means no rain at all.\n\nSun is intense at Sigiriya, on safari jeep rides and at open beachesack high SPF sunscreen, a wide brim hat and UV protective sunglasses. Reef safe sunscreen is considerate if you plan to snorkel.',
+        body: 'Rain arrives differently depending on coast and seasonhe southwest monsoon (roughly May to September) wets the west coast and hill country, while the north east monsoon (roughly October to January) affects the east. A compact umbrella or foldable rain jacket handles short tropical downpours better than assuming “dry season” means no rain at all.\n\nSun is intense at Sigiriya, on safari jeep rides and at open beaches. Pack high SPF sunscreen, a wide brim hat and UV protective sunglasses. Reef safe sunscreen is considerate if you plan to snorkel.',
       },
       {
         id: 'footwear',

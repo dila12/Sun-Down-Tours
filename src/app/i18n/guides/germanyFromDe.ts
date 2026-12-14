@@ -14,13 +14,13 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     sections: [
       {
         id: 'who',
-        title: 'Sri Lanka holidays from Germanyprivate, not a coach tour',
+        title: 'Sri Lanka holidays from Germany: private, not a coach tour',
         body: 'Sundown Tours is a Sri Lanka based operator. We do not sell airline tickets. We collect you at Colombo (CMB) with a licensed chauffeur guide and run a tailor made round trip: Cultural Triangle, hill country, safari and beach.\n\nThe present name of Ceylon is Sri Lanka. Ceylon land, sri lanka ceylon and ceylon sri lanka are the same island. Ceylon tea and true cinnamon still use the historic name; we run tours, not a grocery shop.\n\nSearches such as “gunstige Fluge nach Sri Lanka” or “SriLankan Airlines” are shopping for seats. Searches such as “Sri Lanka Rundreise”, “Urlaub Sri Lanka” and “Rundreise 2 Wochen” are what we serve: independent travel with a local team since 1992.',
       },
       {
         id: 'flight',
         title: 'Flight time from Frankfurt and direct flights to Sri Lanka',
-        body: 'A typical Frankfurt to Colombo (CMB) flight is about 9.5 to 11 hours in the air on a direct or one stop routing. Direct flights exist seasonally or on selected daysalways confirm the current timetable with the airline. Many guests connect via Dubai, Doha, Abu Dhabi, Istanbul or via SriLankan Airlines.\n\nMunich, Dusseldorf, Berlin and Hamburg usually involve a connection. We do not quote airfares. Once you have dates, we quote the ground tour and plan the first hotel night around your actual landing, including overnight arrivals.',
+        body: 'A typical Frankfurt to Colombo (CMB) flight is about 9.5 to 11 hours in the air on a direct or one stop routing. Direct flights exist seasonally or on selected days. Always confirm the current timetable with the airline. Many guests connect via Dubai, Doha, Abu Dhabi, Istanbul or via SriLankan Airlines.\n\nMunich, Dusseldorf, Berlin and Hamburg usually involve a connection. We do not quote airfares. Once you have dates, we quote the ground tour and plan the first hotel night around your actual landing, including overnight arrivals.',
       },
       {
         id: 'airport',
@@ -30,7 +30,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       {
         id: 'entry',
         title: 'Entry requirements for German passport holders',
-        body: 'German nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Germany, for 30 days with double entryyou still apply in advance at eta.gov.lk. Free does not mean visa on arrival without paperwork.\n\nKeep about six months’ passport validity and proof of onward travel. Apply only on the official site. See our visa guide for extensions and unofficial lookalike websites.',
+        body: 'German nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Germany, for 30 days with double entry, but you still apply in advance at eta.gov.lk. Free does not mean visa on arrival without paperwork.\n\nKeep about six months’ passport validity and proof of onward travel. Apply only on the official site. See our visa guide for extensions and unofficial lookalike websites.',
       },
       {
         id: 'when',

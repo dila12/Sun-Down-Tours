@@ -7,14 +7,14 @@ import type { ArticleContent } from '../articles/types';
 export const VISA_GUIDE: ArticleContent = {
   en: {
     h1: 'Sri Lanka Entry Requirements: ETA, Visa and How to Apply',
-    lead: 'Almost every visitor to Sri Lanka still needs an Electronic Travel Authorisation (ETA) before boardingincluding UK nationals and the 40 countries that receive a free 30 day tourist ETA from 25 May 2026. The process is straightforward on the official site, but validity, double entry rules and unofficial lookalike websites still catch first time travellers out.',
+    lead: 'Almost every visitor to Sri Lanka still needs an Electronic Travel Authorisation (ETA) before boarding, including UK nationals and the 40 countries that receive a free 30 day tourist ETA from 25 May 2026. The process is straightforward on the official site, but validity, double entry rules and unofficial lookalike websites still catch first time travellers out.',
     heroImage: 'assets/img/mainpage/2.webp',
     heroAlt: 'Passport and travel documents prepared for a Sri Lanka trip',
     sections: [
       {
         id: 'etaBasics',
         title: 'What the ETA is and who needs one',
-        body: 'The Electronic Travel Authorisation (ETA) is Sri Lanka’s online pre arrival permission for tourism, business or transit. All foreign nationals must obtain an ETA before arrival, including countries that now receive it free of charge. Apply only at the official portal eta.gov.lk (or eta.gov.lk/slvisa). Third party sites that charge inflated “service fees” for the same form are a common trap.\n\nFrom 25 May 2026, nationals of 40 countriesincluding the United Kingdom, Germany, France, Italy, Spain, Poland, the Netherlands, Russia, the United States, Canada, India, Australia and Chinacan obtain a tourist ETA free of charge for 30 days with double entry. Maldives, Seychelles and Singapore continue to receive free processing (Maldivian nationals: 90 days). Fees paid before 25 May 2026 are not refunded. Other passports follow the standard paid ETA rules. Always re check the official list for your passport before you fly.',
+        body: 'The Electronic Travel Authorisation (ETA) is Sri Lanka’s online pre arrival permission for tourism, business or transit. All foreign nationals must obtain an ETA before arrival, including countries that now receive it free of charge. Apply only at the official portal eta.gov.lk (or eta.gov.lk/slvisa). Third party sites that charge inflated “service fees” for the same form are a common trap.\n\nFrom 25 May 2026, nationals of 40 countries, including the United Kingdom, Germany, France, Italy, Spain, Poland, the Netherlands, Russia, the United States, Canada, India, Australia and China can obtain a tourist ETA free of charge for 30 days with double entry. Maldives, Seychelles and Singapore continue to receive free processing (Maldivian nationals: 90 days). Fees paid before 25 May 2026 are not refunded. Other passports follow the standard paid ETA rules. Always re check the official list for your passport before you fly.',
       },
       {
         id: 'howToApply',
@@ -24,7 +24,7 @@ export const VISA_GUIDE: ArticleContent = {
       {
         id: 'validityStay',
         title: 'Validity and length of stay',
-        body: 'The standard tourist ETAincluding the free scheme for the 40 listed countriespermits an initial stay of up to 30 days from first arrival, with double entry allowed inside that window (useful for a short Maldives or India side trip). Avoid applying many months ahead of a flexible trip; use the approval window stated on the official site.\n\nCheck the exact current validity period and permitted stay on eta.gov.lk before booking flights. Rules are updated by gazette and the portal text is the source of truth, not blog posts or airline rumours.',
+        body: 'The standard tourist ETA, including the free scheme for the 40 listed countries, permits an initial stay of up to 30 days from first arrival, with double entry allowed inside that window (useful for a short Maldives or India side trip). Avoid applying many months ahead of a flexible trip; use the approval window stated on the official site.\n\nCheck the exact current validity period and permitted stay on eta.gov.lk before booking flights. Rules are updated by gazette and the portal text is the source of truth, not blog posts or airline rumours.',
       },
       {
         id: 'extensions',

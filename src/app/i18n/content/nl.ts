@@ -795,7 +795,7 @@ export const nl: Dict = {
   },
   seo: {
     home: {
-      title: 'Privé rondreis Sri Lanka met chauffeur | 5-10 dagen',
+      title: 'Individuele privé rondreis Sri Lanka met chauffeur',
       description:
         'Privé rondreizen Sri Lanka met chauffeur voor Europese reizigers. Routes van 5 tot 10 dagen. Team sinds 1992. Vraag vandaag een gratis offerte.',
       keywords: 'privé rondreis Sri Lanka, rondreis met chauffeur, Sri Lanka vakantie',
@@ -957,7 +957,7 @@ export const nl: Dict = {
       keywords: 'visa Sri Lanka, ETA Sri Lanka, inreis Europa, reisdocumenten',
     },
     guidePrivateDriver: {
-      title: 'Privechauffeur Sri Lanka | Praktische gids',
+      title: 'Privé chauffeur Sri Lanka | Rondreis met chauffeur: gids',
       description:
         'Wat een privéchauffeur op Sri Lanka omvat: auto, tempo, hotels en gewoonten van Europese gasten. Vraag een gratis offerte. Lokaal team ter plaatse.',
       keywords: 'privéchauffeur Sri Lanka, chauffeur gids, rondreis met chauffeur',

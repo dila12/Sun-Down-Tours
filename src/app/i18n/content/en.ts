@@ -187,21 +187,21 @@ export const en: Dict = {
       acceptTermsError: 'You must accept terms',
       complete: 'Confirm Reservation',
       bookAheadLead: 'Dates fill fast',
-      bookAheadDetail: 'Private tours are limitedsecure your preferred date now.',
+      bookAheadDetail: 'Private tours are limited. Secure your preferred date now.',
       demandWarningLead: 'High demand',
-      demandWarningDetail: 'This day books fastreserve soon to keep your preferred date. Still available online.',
+      demandWarningDetail: 'This day books fast. Reserve soon to keep your preferred date. Still available online.',
       oneBookingLeftLead: 'Only 1 booking left',
-      oneBookingLeftDetail: 'This date is almost gonecomplete booking now to secure your spot.',
+      oneBookingLeftDetail: 'This date is almost gone. Complete booking now to secure your spot.',
       bookingsLeftLead1: 'Only 1 booking left',
       bookingsLeftLead2: 'Only 2 bookings left',
       bookingsLeftLead3: 'Only 3 bookings left',
-      bookingsLeftDetail1: 'This date is almost gonecomplete booking now to secure your spot.',
-      bookingsLeftDetail2: 'Only a couple of bookings left for this datereserve soon to keep it.',
-      bookingsLeftDetail3: 'Just a few bookings left for this datereserve soon to keep it.',
+      bookingsLeftDetail1: 'This date is almost gone. Complete booking now to secure your spot.',
+      bookingsLeftDetail2: 'Only a couple of bookings left for this date. Reserve soon to keep it.',
+      bookingsLeftDetail3: 'Just a few bookings left for this date. Reserve soon to keep it.',
       fewSpotsLeft: 'Few spots left',
       almostFullLead: 'Almost full',
-      almostFullDetail: 'This date is filling fastcomplete your booking now to secure it. Still available online.',
-      demandBookSoon: 'Still bookable onlinesecure this date before it goes.',
+      almostFullDetail: 'This date is filling fast. Complete your booking now to secure it. Still available online.',
+      demandBookSoon: 'Still bookable online. Secure this date before it goes.',
       softUrgencyLead: 'Popular dates fill fast',
       softUrgencyDetail: 'Private tours book out early on busy weekdays.',
       popularDates: 'Popular dates',
@@ -418,10 +418,10 @@ export const en: Dict = {
     title: 'Trusted Sri Lanka Tour Company Since 1992',
     p1: 'Sundown Tours Sri Lanka is a locally registered tour operator based in Waskaduwa on the west coast. Since 1992 we have planned private chauffeur driven tours for travellers from Germany, the UK, France, Italy, Spain, Poland and beyond, focusing on clear communication, licensed guides and itineraries that match your pace rather than a fixed group schedule.',
     p2: 'Our routes cover the Cultural Triangle (Sigiriya, Dambulla, Anuradhapura), Kandy and the hill country (Ella, Nuwara Eliya), wildlife parks such as Yala and Udawalawe, and the southwest coast around Galle and Hikkaduwa. Every package includes a private air conditioned vehicle, an English speaking chauffeur guide, fuel and driver expenses hotels, entrance tickets and safaris can be arranged with transparent pricing.',
-    p3: 'Whether you need a one day Sigiriya excursion or a ten day island circuit finishing at the beach, you speak directly with our planning team on WhatsApp or email. We reply within 24 hours with a proposed route, realistic driving times and a clear quoteo call centres, no hard sell.',
+    p3: 'Whether you need a one day Sigiriya excursion or a ten day island circuit finishing at the beach, you speak directly with our planning team on WhatsApp or email. We reply within 24 hours with a proposed route, realistic driving times and a clear quote, no call centres, no hard sell.',
     whyTitle: 'Why Choose Sundown Tours',
     whyIntro:
-      'We are a Waskaduwa based family tour company. You speak with the same local planners who build your route call centreravel with a private chauffeur guide who knows the roads, timings and seasonal conditions.',
+      'We are a Waskaduwa based family tour company. You speak with the same local planners who build your route, not a call centre. Travel with a private chauffeur guide who knows the roads, timings and seasonal conditions.',
     why1Title: 'Local expertise since 1992',
     why1Body:
       'Three decades of private chauffeur driven tours for travellers from Germany, the UK, France, Italy, Spain, Poland and beyond, with realistic driving times and transparent quotes.',
@@ -765,13 +765,13 @@ export const en: Dict = {
       'Eating well in Sri Lanka is less about a single “best restaurant” list and more about matching the meal to the coast, the time of day and how far you want to travel after dinner. Rice and curry is the everyday staple inland; grilled seafood defines the south and west coasts; Galle Fort mixes colonial dining rooms with serious coffee. This page explains where travellers actually eat on a private tour, then lists the full menu at Sundown Beach Restaurant in Waskaduwaour own coastal kitchen between Colombo and Galle.',
     aroundTitle: 'How dining works on a Sri Lanka tour',
     aroundBody:
-      'On a chauffeur guided round tour, lunch is usually a set rice and curry house chosen for cleanliness and pace, not a long restaurant stop. Dinner is where you choose: hotel restaurant, a beach grill, or a town you are already sleeping in. Confirm whether seafood is priced per kilo before ordering whole fish or crabthe most common bill surprise on the south coast.\n\nVegetarians eat easily if you ask for vegetable curries without Maldive fish; vegans should say so clearly. Drink sealed water. Tip 5 to 10% only when service is not already included.',
+      'On a chauffeur guided round tour, lunch is usually a set rice and curry house chosen for cleanliness and pace, not a long restaurant stop. Dinner is where you choose: hotel restaurant, a beach grill, or a town you are already sleeping in. Confirm whether seafood is priced per kilo before ordering whole fish or crab, the most common bill surprise on the south coast.\n\nVegetarians eat easily if you ask for vegetable curries without Maldive fish; vegans should say so clearly. Drink sealed water. Tip 5 to 10% only when service is not already included.',
     westTitle: 'West coast: Negombo, Kalutara and Waskaduwa',
     westBody:
-      'The west coast is where most European flights land, so the first and last meals of a trip often happen here. Negombo has tourist grills near the beach; Colombo has hotel dining and a few strong local rice and curry rooms. Between Kalutara and Waskaduwa the catch is localtuna, seer, prawns and crabcooked the same day.\n\nSundown Beach Restaurant sits on this stretch (No 302, Mahawaskaduwa, Waskaduwa). Guests on our private tours often stop for a seafood lunch or a last dinner before a CMB departure. Opening hours are 8:00 to 22:00 daily; call +94 70 629 3585 to reserve a table.',
+      'The west coast is where most European flights land, so the first and last meals of a trip often happen here. Negombo has tourist grills near the beach; Colombo has hotel dining and a few strong local rice and curry rooms. Between Kalutara and Waskaduwa the catch is local: tuna, seer, prawns and crab, cooked the same day.\n\nSundown Beach Restaurant sits on this stretch (No 302, Mahawaskaduwa, Waskaduwa). Guests on our private tours often stop for a seafood lunch or a last dinner before a CMB departure. Opening hours are 8:00 to 22:00 daily; call +94 70 629 3585 to reserve a table.',
     southTitle: 'South coast and Galle Fort',
     southBody:
-      'Unawatuna, Mirissa and Tangalle are strongest for simply grilled fish with lime, chilli and garlic butter. Inside Galle Fort, converted Dutch houses serve Sri Lankan spice with international technique; prices rise inside the walls, quality is usually reliable. Combine a morning on the ramparts with lunch in the fort or a later meal back on the Kalutara to Waskaduwa coast if you are heading north.\n\nFor a wider food primerhoppers, kottu, hoppers vs string hoppers, and spice levelsread our Sri Lanka food guide. The menu below is the working card at Sundown Beach Restaurant, not a generic island wide list.',
+      'Unawatuna, Mirissa and Tangalle are strongest for simply grilled fish with lime, chilli and garlic butter. Inside Galle Fort, converted Dutch houses serve Sri Lankan spice with international technique; prices rise inside the walls, quality is usually reliable. Combine a morning on the ramparts with lunch in the fort or a later meal back on the Kalutara to Waskaduwa coast if you are heading north.\n\nFor a wider food primer (hoppers, kottu, hoppers vs string hoppers, and spice levels), read our Sri Lanka food guide. The menu below is the working card at Sundown Beach Restaurant, not a generic island wide list.',
     title: 'Explore nearby destinations & tours',
     lead: 'Sundown Beach Restaurant in Waskaduwa pairs easily with southwest coast stops and day toursGalle Fort, west coast beaches and private chauffeur itineraries.',
     contactCta: 'Plan a private tour',
@@ -840,13 +840,13 @@ export const en: Dict = {
 
   seo: {
     home: {
-      title: 'Private Sri Lanka Tours with Driver | 5-10 Day Itineraries',
+      title: 'Sri Lanka Private Tours with Driver | 5 to 10 Day Itineraries',
       description:
         'Private chauffeur Sri Lanka tours for European travellers. Choose 5-10 day itineraries with a local driver. Licensed since 1992. Get a free quote.',
       keywords: 'private Sri Lanka tours, Sri Lanka with driver, chauffeur tour Sri Lanka, 7 day Sri Lanka itinerary, private driver Sri Lanka',
     },
     tours: {
-      title: 'Sri Lanka Private Tour Packages | 4-10 Days with Driver',
+      title: 'Sri Lanka Private Tour Packages | 4 to 10 Days with Driver',
       description:
         'Compare private Sri Lanka tour packages from 4 to 10 days with chauffeur guide, safari and beach time. Tailor-made, not group coaches. Get a free quote.',
       keywords: 'Sri Lanka tour packages, private Sri Lanka tour, round tour with driver, 7 day Sri Lanka tour, 10 day itinerary',
@@ -870,49 +870,49 @@ export const en: Dict = {
       keywords: 'contact Sri Lanka tour, free quote Sri Lanka tour, book private chauffeur Sri Lanka',
     },
     tour7: {
-      title: '7-Day Private Sri Lanka Tour | Wilpattu & Mirissa',
+      title: '7 Day Private Sri Lanka Tour | Wilpattu & Mirissa',
       description:
         'Wilpattu safari, Sigiriya, Kandy, Ella and Mirissa beach with optional whale watching. 4-star hotels. From $788 per person. Get a free quote.',
       keywords: '7 day Sri Lanka tour, Wilpattu Mirissa itinerary, private chauffeur tour',
     },
     tour10: {
-      title: '10-Day Private Sri Lanka Tour | Full Island Circuit',
+      title: '10 Day Private Sri Lanka Tour | Full Island Circuit',
       description:
         'Full-island highlights: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella and Hikkaduwa beach days. From $1100 per person. Get a free quote today.',
       keywords: '10 day Sri Lanka tour, full island private circuit, Hikkaduwa beach itinerary',
     },
     tour8: {
-      title: '8-Day Private Sri Lanka Tour | Yala & Mirissa Beach',
+      title: '8 Day Private Sri Lanka Tour | Yala & Mirissa Beach',
       description:
         'Pidurangala, Sigiriya, Kandy, tea country, Ella, Yala safari and Mirissa beach nights. From $995 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '8 day Sri Lanka tour, Yala and Mirissa beach, private island itinerary',
     },
     tour6: {
-      title: '6-Day Private Sri Lanka Tour | Yala Safari & Beach',
+      title: '6 Day Private Sri Lanka Tour | Yala Safari & Beach',
       description:
         'Sigiriya, Kandy, tea hills, Yala safari and south-west beach time with 4-star hotels. From $750 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '6 day Sri Lanka tour, Yala safari and beach, private tour with driver',
     },
     tour5: {
-      title: '5-Day Private Sri Lanka Tour | Tea Country & Coast',
+      title: '5 Day Private Sri Lanka Tour | Tea Country & Coast',
       description:
         'Sigiriya, Kandy, Nuwara Eliya tea country, Ella and a south-coast finish with Madu River. 4-star hotels. From $700 per person. Get a free quote.',
       keywords: '5 day Sri Lanka tour, Nuwara Eliya tea country, private chauffeur itinerary',
     },
     tour4: {
-      title: '4-Day Private Sri Lanka Tour | Kandy, Ella & Yala',
+      title: '4 Day Private Sri Lanka Tour | Kandy, Ella & Yala',
       description:
         'Kandy culture, Ella hills and Yala safari, then Galle or Bentota south coast. From $650 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '4 day Sri Lanka tour, Kandy Ella Yala, private safari tour with driver',
     },
     tour2ek: {
-      title: '2-Day Private Sri Lanka Tour | Ella & Kandy',
+      title: '2 Day Private Sri Lanka Tour | Ella & Kandy',
       description:
         'Short hill-country trip: Udawalawa, Ella highlights, then Kandy Temple of the Tooth with private driver. From $285 per person. Get a free quote today.',
       keywords: '2 day Ella Kandy tour, private hill country Sri Lanka, Temple of the Tooth tour',
     },
     tour2ey: {
-      title: '2-Day Private Sri Lanka Tour | Ella & Yala Safari',
+      title: '2 Day Private Sri Lanka Tour | Ella & Yala Safari',
       description:
         'Ella hills plus a private Yala jeep safari weekend with chauffeur and 4-star hotel stay. From $275 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '2 day Ella Yala safari, private Yala tour, Ella safari weekend Sri Lanka',
@@ -966,7 +966,7 @@ export const en: Dict = {
       keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adams Peak, Ella private tour',
     },
     destYala: {
-      title: 'Yala National Park | Private Safari Tips',
+      title: 'Yala National Park Safari | Jeep Times, Leopards & Tips',
       description:
         'Plan a Yala jeep safari on a private Sri Lanka tour: leopard odds, gate timing and how we pair safari with Ella or the coast. Get a free quote.',
       keywords: 'Yala National Park, Yala safari, leopard safari Sri Lanka, private safari tour',
@@ -1002,10 +1002,10 @@ export const en: Dict = {
       keywords: 'Sri Lanka visa, Sri Lanka ETA, entry requirements Europe, travel documents',
     },
     guidePrivateDriver: {
-      title: 'Private Driver Sri Lanka | Chauffeur Guide',
+      title: 'Private Driver Sri Lanka | Private Chauffeur Guide & Tips',
       description:
         'What a private chauffeur in Sri Lanka includes: vehicle, pacing, hotel drops and how European guests usually travel. Get a free quote. Private chauffeur.',
-      keywords: 'private driver Sri Lanka, chauffeur guide Sri Lanka, private tour with driver',
+      keywords: 'private driver Sri Lanka, private chauffeur Sri Lanka, Sri Lanka driver per day, chauffeur guide Sri Lanka, private tour with driver',
     },
     guideBudget: {
       title: 'Sri Lanka Budget Travel Guide | Costs & Money Tips',
@@ -1020,10 +1020,10 @@ export const en: Dict = {
       keywords: 'Sri Lanka wildlife, elephants Sri Lanka, leopard safari, whale watching Sri Lanka',
     },
     guideSafari: {
-      title: 'Sri Lanka Safari Guide | Yala, Udawalawe & Jeep Tips',
+      title: 'Sri Lanka Safari Guide | Yala, Wilpattu & Udawalawe Jeep Tips',
       description:
         'Plan a jeep safari in Sri Lanka: Yala vs Udawalawe, booking tips, park fees and what to expect on a morning or afternoon game drive.',
-      keywords: 'Sri Lanka safari, Yala safari, Udawalawe jeep safari, safari booking tips',
+      keywords: 'Sri Lanka safari, safari in Sri Lanka, Yala safari, Wilpattu safari, Udawalawe jeep safari, Sri Lanka safari cost',
     },
     guideBeaches: {
       title: 'Sri Lanka Beaches | Mirissa, Hiriketiya & East Coast',
@@ -1275,10 +1275,10 @@ export const en: Dict = {
       keywords: "Sri Lanka in July, July Sri Lanka weather",
     },
     monthAugust: {
-      title: 'Sri Lanka in August | Weather, East Coast & Triangle',
+      title: 'Sri Lanka Weather in August | Where to Go & What to Expect',
       description:
         'Sri Lanka in August: southwest monsoon vs east coast, Sigiriya and Kandy Perahera timing, Yala safari notes and private itinerary ideas for European travellers.',
-      keywords: 'sri lanka in august, weather in Sri Lanka August, August Sri Lanka holiday',
+      keywords: 'sri lanka weather august, sri lanka in august, August Sri Lanka holiday, east coast Sri Lanka August',
     },
     monthSeptember: {
       title: "Sri Lanka in September | Weather and Travel Tips",

@@ -20,7 +20,7 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
       {
         id: 'whereToGo',
         title: 'Where to go in August',
-        body: 'Prioritise Sigiriya, Dambulla, Kandy (Esala Perahera often falls in July or Augustcheck the lunar dates and book rooms early), and east coast beaches if you want swimming. Yala’s dry season often concentrates wildlife around waterholes in the middle of the year; confirm park opening dates (Yala usually closes for a habitat month, often around September).\n\nSkip a rigid “Galle then Mirissa then Hiriketiya” finale unless you accept mixed beach weather. If you still want the south, keep it short and have an east coast or Cultural Triangle alternative.',
+        body: 'Prioritise Sigiriya, Dambulla, Kandy (Esala Perahera often falls in July or August, so check the lunar dates and book rooms early), and east coast beaches if you want swimming. Yala’s dry season often concentrates wildlife around waterholes in the middle of the year; confirm park opening dates (Yala usually closes for a habitat month, often around September).\n\nSkip a rigid “Galle then Mirissa then Hiriketiya” finale unless you accept mixed beach weather. If you still want the south, keep it short and have an east coast or Cultural Triangle alternative.',
       },
       {
         id: 'festivals',
@@ -30,7 +30,7 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
       {
         id: 'packing',
         title: 'What to pack for August',
-        body: 'Light rain jacket, quick dry clothing, modest temple cover ups, and footwear that copes with wet stone at Sigiriya. east coast swimming kit if that is your beach plan. Insect repellent and sun protection still mattercloud cover does not mean no UV.',
+        body: 'Light rain jacket, quick dry clothing, modest temple cover ups, and footwear that copes with wet stone at Sigiriya. East coast swimming kit if that is your beach plan. Insect repellent and sun protection still matter, because cloud cover does not mean no UV.',
       },
     ],
     faq: [
@@ -48,7 +48,7 @@ export const MONTH_AUGUST_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Build an August itinerary around the dry side of the island',
-    ctaBody: 'Share your August dates. We will route a private tour toward the Cultural Triangle, east coast or safari parks that fit the monsoonnot a south coast beach week that fights the weather.',
+    ctaBody: 'Share your August dates. We will route a private tour toward the Cultural Triangle, east coast or safari parks that fit the monsoon, not a south coast beach week that fights the weather.',
     ctaLabel: 'Plan August travel',
     relatedTours: [
       { pageId: 'tour7', label: '7 day Sri Lanka tour' },

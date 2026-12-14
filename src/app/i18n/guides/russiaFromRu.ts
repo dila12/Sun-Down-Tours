@@ -30,12 +30,12 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
       {
         id: 'entry',
         title: 'ETA, arrival card and Russian passports',
-        body: 'Russian nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Russia, for 30 days with double entryyou still apply in advance at eta.gov.lk only.\n\nAn “arrival card” does not replace ETA. Immigration may still collect arrival details; follow the official process. Keep about six months’ passport validity.',
+        body: 'Russian nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Russia, for 30 days with double entry, but you still apply in advance at eta.gov.lk only.\n\nAn “arrival card” does not replace ETA. Immigration may still collect arrival details; follow the official process. Keep about six months’ passport validity.',
       },
       {
         id: 'driver',
-        title: 'Car rental with drivernot self drive',
-        body: '“Rent car Sri Lanka” and “car rental with driver” are two different products. Self drive is legal but stressful on unfamiliar roads. Our product is a licensed chauffeur guide with an insured vehicle for the full tour: airport pickup, daily sightseeing, jeep safari bookings and the beach finale.\n\nPackage prices depend on days, vehicle type and hotels. We send a written quote after your datesnot a fake last minute all inclusive from a foreign brochure.',
+        title: 'Car rental with driver, not self drive',
+        body: '“Rent car Sri Lanka” and “car rental with driver” are two different products. Self drive is legal but stressful on unfamiliar roads. Our product is a licensed chauffeur guide with an insured vehicle for the full tour: airport pickup, daily sightseeing, jeep safari bookings and the beach finale.\n\nPackage prices depend on days, vehicle type and hotels. We send a written quote after your dates, not a fake last minute all inclusive from a foreign brochure.',
       },
       {
         id: 'whatToDo',
@@ -54,7 +54,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
       },
       {
         q: 'Is this car rental or a guided tour?',
-        a: 'A licensed driver guide with the vehiclenot a self drive hire desk. You do not navigate Sri Lankan traffic yourself.',
+        a: 'A licensed driver guide with the vehicle, not a self drive hire desk. You do not navigate Sri Lankan traffic yourself.',
       },
       {
         q: 'How much does a Sri Lanka tour package cost?',

@@ -914,7 +914,7 @@ export const es: Dict = {
       keywords: 'visado Sri Lanka, ETA Sri Lanka, entrada Europa, documentos viaje',
     },
     guidePrivateDriver: {
-      title: 'Chofer privado Sri Lanka | Guía práctica',
+      title: 'Conductor privado Sri Lanka | Chófer guía y consejos',
       description:
         'Que incluye un chofer privado en Sri Lanka: vehículo, ritmo, hoteles y hábitos de viajeros europeos. Pide un presupuesto gratis. Chofer privado.',
       keywords: 'chofer privado Sri Lanka, guía con chofer, circuito con chofer',

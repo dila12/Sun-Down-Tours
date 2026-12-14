@@ -24,7 +24,7 @@ export const MIRISSA_DEST: ArticleContent = {
       {
         id: 'beaches',
         title: 'Mirissa’s beaches and Coconut Tree Hill',
-        body: 'The main beach is a sheltered crescent bay, calm enough for swimming on most days outside the monsoon and lined with sunbeds, beach bars and simple seafood restaurants that fill up around sunset. At its eastern tip, Parrot Rock is reachable on foot across a rocky causeway at low tide and makes a good sunset viewpoint over the bay.\n\nA short walk or tuk tuk ride inland, Coconut Tree Hill (also called the Mirissa viewpoint) is a headland planted with leaning coconut palms above the oceanone of the most photographed spots on the south coast, and best visited early morning or late afternoon when both the light and the crowds are easier.',
+        body: 'The main beach is a sheltered crescent bay, calm enough for swimming on most days outside the monsoon and lined with sunbeds, beach bars and simple seafood restaurants that fill up around sunset. At its eastern tip, Parrot Rock is reachable on foot across a rocky causeway at low tide and makes a good sunset viewpoint over the bay.\n\nA short walk or tuk tuk ride inland, Coconut Tree Hill (also called the Mirissa viewpoint) is a headland planted with leaning coconut palms above the ocean, one of the most photographed spots on the south coast, and best visited early morning or late afternoon when both the light and the crowds are easier.',
       },
       {
         id: 'thingsToDo',
@@ -34,7 +34,7 @@ export const MIRISSA_DEST: ArticleContent = {
       {
         id: 'travelTips',
         title: 'Practical tips for visiting Mirissa',
-        body: 'Swimming conditions are generally calm inside the main bay, but currents and undertow can strengthen quickly, especially towards the shoulder months around the monsoon changesome sections are better supervised than others, so ask locally before swimming off the beaten path. Choose a whale watching operator carefully: smaller boats, a stated limit on numbers near whales and a realistic attitude toward sightings are better signs than a guaranteed encounter.\n\nRooms with a sea view or easy beach access book out well ahead in the December to March peak, so reserving early matters more here than in many inland destinations. Sun protection is worth taking seriouslythe beach offers little natural shade in the middle of the day.',
+        body: 'Swimming conditions are generally calm inside the main bay, but currents and undertow can strengthen quickly, especially towards the shoulder months around the monsoon change. Some sections are better supervised than others, so ask locally before swimming off the beaten path. Choose a whale watching operator carefully: smaller boats, a stated limit on numbers near whales and a realistic attitude toward sightings are better signs than a guaranteed encounter.\n\nRooms with a sea view or easy beach access book out well ahead in the December to March peak, so reserving early matters more here than in many inland destinations. Sun protection is worth taking seriously. The beach offers little natural shade in the middle of the day.',
       },
       {
         id: 'weather',

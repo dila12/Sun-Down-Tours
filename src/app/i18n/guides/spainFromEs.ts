@@ -14,7 +14,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     sections: [
       {
         id: 'who',
-        title: 'A Sri Lanka trip from Spainprivate tour, not a brochure package',
+        title: 'A Sri Lanka trip from Spain: private tour, not a brochure package',
         body: 'Sundown Tours is based in Sri Lanka. We do not sell airline tickets (not Etihad, not Turkish Airlines) and we are not a Spanish wholesaler. We meet you at Colombo (CMB) with a licensed chauffeur guide and run a tailor made itinerary: Cultural Triangle, kandy sri lanka, ella sri lanka, safari and beach.\n\nSearches such as sri lanka vuelos, vuelos sri lanka or vuelos a sri lanka are shopping for seats. Viajar a sri lanka, viaje sri lanka, viaje a sri lanka, que ver en sri lanka and que hacer en sri lanka are what we organise.',
       },
       {
@@ -35,7 +35,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
       {
         id: 'entry',
         title: 'Visa and ETA for Spanish passports',
-        body: 'Spanish nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Spain, for 30 days with double entryyou still apply in advance at eta.gov.lk.\n\nKeep about six months’ passport validity. Apply only on the official site.',
+        body: 'Spanish nationals need an Electronic Travel Authorisation (ETA) before boarding. From 25 May 2026 the tourist ETA is free for 40 listed countries including Spain, for 30 days with double entry, but you still apply in advance at eta.gov.lk.\n\nKeep about six months’ passport validity. Apply only on the official site.',
       },
       {
         id: 'when',

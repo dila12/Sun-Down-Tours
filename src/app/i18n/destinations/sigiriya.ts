@@ -49,7 +49,7 @@ export const SIGIRIYA_DEST: ArticleContent = {
       {
         id: 'restaurants',
         title: 'Eating around Sigiriya',
-        body: 'Rice and curry remains the honest, reliable choice almost everywhere hereect a mountain of rice with five or six small curries, from dhal and beetroot to jungle chicken, plus papadam and a squeeze of lime. Several restaurants along the road between Dambulla and Sigiriya serve buffet style lunches aimed at day tour groups, which are convenient but rarely the most memorable meal in the area.\n\nFor something quieter, a handful of lodges in Habarana run open air dinners overlooking paddy fields, sometimes with traditional drumming, and are worth booking ahead in high season.',
+        body: 'Rice and curry remains the honest, reliable choice almost everywhere here. Expect a mountain of rice with five or six small curries, from dhal and beetroot to jungle chicken, plus papadam and a squeeze of lime. Several restaurants along the road between Dambulla and Sigiriya serve buffet style lunches aimed at day tour groups, which are convenient but rarely the most memorable meal in the area.\n\nFor something quieter, a handful of lodges in Habarana run open air dinners overlooking paddy fields, sometimes with traditional drumming, and are worth booking ahead in high season.',
       },
     ],
     faq: [

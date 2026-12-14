@@ -51,7 +51,7 @@ export const UK_FROM_UK_GUIDE: ArticleContent = {
       {
         id: 'maldives',
         title: 'Sri Lanka and the Maldives, or Colombo as a hub',
-        body: '“Sri Lanka to Maldives” and “Sri Lanka and Maldives” appear often in UK related searches. A short Maldives add on is possible on a double entry ETA window; it is a separate flight from CMB, not a road trip. We handle the Sri Lanka land portion and CMB pickup; you book the island hop with an airline or Maldives operator.\n\nColombo itself is a practical first or last nightmarkets, museums and Indian Ocean coastlinenot a full holiday destination for most UK visitors.',
+        body: '“Sri Lanka to Maldives” and “Sri Lanka and Maldives” appear often in UK related searches. A short Maldives add on is possible on a double entry ETA window; it is a separate flight from CMB, not a road trip. We handle the Sri Lanka land portion and CMB pickup; you book the island hop with an airline or Maldives operator.\n\nColombo itself is a practical first or last night, with markets, museums and Indian Ocean coastline, not a full holiday destination for most UK visitors.',
       },
     ],
     faq: [
@@ -90,7 +90,7 @@ export const UK_FROM_UK_GUIDE: ArticleContent = {
     ],
     ctaTitle: 'Plan a private Sri Lanka holiday from the UK',
     ctaBody:
-      'Share your London or Manchester flight dates and what you want to see. We reply with a tailor made driver guide itinerarynot a fixed coach departure.',
+      'Share your London or Manchester flight dates and what you want to see. We reply with a tailor made driver guide itinerary, not a fixed coach departure.',
     ctaLabel: 'Contact Sundown Tours',
     relatedTours: [
       { pageId: 'tour7', label: '7 day Sri Lanka private tour' },

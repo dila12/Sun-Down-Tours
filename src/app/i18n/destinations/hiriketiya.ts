@@ -15,12 +15,12 @@ export const HIRIKETIYA_DEST: ArticleContent = {
       {
         id: 'overview',
         title: 'A compact bay, not a resort strip',
-        body: 'Hiriketiya (often shortened to “Hiri”) sits on the south coast east of Mirissa and west of Tangalle. The beach is a sheltered cove with a rocky point that holds a friendly surf break in season, a handful of guesthouses stacked on the hillside, and a cafe scene that grew quickly in the 2010s. It is still small: most visitors walk the bay rather than taking tuk tuks between every meal.\n\nIt is not wilderness. Popularity on social media means peak season rooms book out, and the village can feel busy in December to March. Compared with Mirissa’s longer crescent and whale watching harbour, Hiriketiya stays more containedbetter if you want one beach base rather than nightlife sprawl.',
+        body: 'Hiriketiya (often shortened to “Hiri”) sits on the south coast east of Mirissa and west of Tangalle. The beach is a sheltered cove with a rocky point that holds a friendly surf break in season, a handful of guesthouses stacked on the hillside, and a cafe scene that grew quickly in the 2010s. It is still small: most visitors walk the bay rather than taking tuk tuks between every meal.\n\nIt is not wilderness. Popularity on social media means peak season rooms book out, and the village can feel busy in December to March. Compared with Mirissa’s longer crescent and whale watching harbour, Hiriketiya stays more contained. Better if you want one beach base rather than nightlife sprawl.',
       },
       {
         id: 'whenToGo',
         title: 'When to visit Hiriketiya',
-        body: 'The southwest monsoon (roughly May to September) brings rain and choppier seas to this coast. The reliable window for swimming and beginner friendly surf is approximately November to April, overlapping UK winter sun holidays. Shoulder months can still work with a flexible private driver who can shift you west or east if a swell or storm sits on the bay.\n\nMorning is calmer for swimming; afternoon onshore winds pick up. As on other Sri Lankan beaches, rips can appearswim where locals swim and respect flags if they are flying.',
+        body: 'The southwest monsoon (roughly May to September) brings rain and choppier seas to this coast. The reliable window for swimming and beginner friendly surf is approximately November to April, overlapping UK winter sun holidays. Shoulder months can still work with a flexible private driver who can shift you west or east if a swell or storm sits on the bay.\n\nMorning is calmer for swimming; afternoon onshore winds pick up. As on other Sri Lankan beaches, rips can appear. Swim where locals swim and respect flags if they are flying.',
       },
       {
         id: 'thingsToDo',

@@ -4,7 +4,7 @@ export const HONEYMOON_GUIDE: ArticleContent = {
   en: {
     h1: 'Sri Lanka Honeymoon Tours: Private Routes for Couples',
     lead:
-      'Sri Lanka suits honeymoons that want culture, tea country and beach time without group tour pace. A private vehicle, flexible hotel nights and realistic driving days keep the trip romantic rather than rushedfrom Sigiriya sunrises to south coast evenings.',
+      'Sri Lanka suits honeymoons that want culture, tea country and beach time without group tour pace. A private vehicle, flexible hotel nights and realistic driving days keep the trip romantic rather than rushed, from Sigiriya sunrises to south coast evenings.',
     heroImage: 'assets/img/package-2.webp',
     heroAlt: 'Private Sri Lanka honeymoon journey with chauffeur guided touring',
     sections: [
@@ -16,7 +16,7 @@ export const HONEYMOON_GUIDE: ArticleContent = {
       {
         id: 'route',
         title: 'A classic honeymoon route shape',
-        body: 'Many couples start with Sigiriya and Dambulla, continue to Kandy, cross tea country toward Ella, optionally add a gentle safari morning, then finish on the southwest coast. Luxury travellers often choose boutique hotels and fewer hotel changes.\n\nWe keep daily driving honestromantic trips fail when every day is a five hour transfer.',
+        body: 'Many couples start with Sigiriya and Dambulla, continue to Kandy, cross tea country toward Ella, optionally add a gentle safari morning, then finish on the southwest coast. Luxury travellers often choose boutique hotels and fewer hotel changes.\n\nWe keep daily driving honest. Romantic trips fail when every day is a five hour transfer.',
       },
       {
         id: 'pacing',
@@ -45,7 +45,7 @@ export const HONEYMOON_GUIDE: ArticleContent = {
       },
       {
         q: 'Can you arrange a safari on a honeymoon?',
-        a: 'Yesoften a half day jeep in Yala or Udawalawe placed carefully so the rest of the day stays relaxed.',
+        a: 'Yes, often a half day jeep in Yala or Udawalawe placed carefully so the rest of the day stays relaxed.',
       },
       {
         q: 'Do you offer airport pickup?',

@@ -19,7 +19,7 @@ export const KANDY_DEST: ArticleContent = {
       {
         id: 'culture',
         title: 'Home to the Temple of the Sacred Tooth Relic',
-        body: 'The Sri Dalada Maligawa houses what Buddhists believe is a tooth relic of the Buddha, brought to Sri Lanka in the 4th century and moved to Kandy when the kingdom relocated its capital here. The relic itself is rarely shown, but the twice daily drumming ceremonies and the flow of devotees are reason enough to visit.\n\nEach August, the Esala Perahera festival parades a replica casket through the streets on a decorated elephant, accompanied by fire dancers, drummers and Kandyan dancers in full costumene of Asia’s great religious processions and worth planning a trip around if your dates align.',
+        body: 'The Sri Dalada Maligawa houses what Buddhists believe is a tooth relic of the Buddha, brought to Sri Lanka in the 4th century and moved to Kandy when the kingdom relocated its capital here. The relic itself is rarely shown, but the twice daily drumming ceremonies and the flow of devotees are reason enough to visit.\n\nEach August, the Esala Perahera festival parades a replica casket through the streets on a decorated elephant, accompanied by fire dancers, drummers and Kandyan dancers in full costume. It is one of Asia’s great religious processions and worth planning a trip around if your dates align.',
       },
       {
         id: 'thingsToDo',

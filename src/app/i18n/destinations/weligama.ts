@@ -21,7 +21,7 @@ export const WELIGAMA_DEST: ArticleContent = {
       {
         id: 'when',
         title: 'Season',
-        body: 'Best with the south coast dry window. In the southwest monsoon, surf can be punchier and rain more frequentthen consider the east coast or keep Weligama short.',
+        body: 'Best with the south coast dry window. In the southwest monsoon, surf can be punchier and rain more frequent. Then consider the east coast or keep Weligama short.',
       },
     ],
     faq: [

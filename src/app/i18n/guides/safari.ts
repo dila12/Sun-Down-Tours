@@ -49,7 +49,11 @@ export const SAFARI_GUIDE: ArticleContent = {
       },
       {
         q: 'How much does a safari jeep cost in Sri Lanka?',
-        a: 'Prices vary by park and season; expect the jeep package plus a separate foreign visitor park ticket. Shared jeeps cost less per seat; private jeeps give full control of timing and stops.',
+        a: 'A half day private jeep at Yala, Wilpattu or Udawalawe usually costs about USD 30 to 70 per jeep (up to 6 guests), plus the foreign visitor park ticket of roughly USD 35 to 45 per adult once taxes and service fees are added. Full day safaris and premium jeeps cost more. Shared jeeps are cheaper per seat; a private jeep gives you full control of timing and stops. On our private tours the jeep and park entry are booked for you as part of the itinerary.',
+      },
+      {
+        q: 'Which is the best national park for a safari in Sri Lanka?',
+        a: 'Yala is best for leopards and the classic safari experience, Wilpattu is quieter with fewer jeeps and good leopard and sloth bear odds, Udawalawe is the most reliable park for elephants, and Minneriya or Kaudulla are best for the large elephant gatherings from roughly July to September. Most first visits include one park, chosen to fit the route.',
       },
       {
         q: 'Is Yala or Udawalawe better?',
