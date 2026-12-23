@@ -17,6 +17,7 @@ import { HttpClient } from '@angular/common/http';
 import { RouterModule } from '@angular/router';
 import { TourBookingCardComponent } from '../tour-booking-card/tour-booking-card';
 import { SocialIconComponent } from '../social-icon/social-icon';
+import { GuestReviewsComponent } from '../guest-reviews/guest-reviews';
 import { TranslatePipe } from '../../i18n/t.pipe';
 import { LocaleService } from '../../i18n/locale.service';
 import { getTourRelatedGraph, type TourRelatedGraph } from '../../i18n/tours/tour-related-graph';
@@ -91,7 +92,7 @@ export interface ItineraryGalleryItem {
 @Component({
   selector: 'app-tour-details-component',
   standalone: true,
-  imports: [CommonModule, RouterModule, TourBookingCardComponent, SocialIconComponent, TranslatePipe],
+  imports: [GuestReviewsComponent, CommonModule, RouterModule, TourBookingCardComponent, SocialIconComponent, TranslatePipe],
   templateUrl: './tour-details-component.html',
   styleUrl: './tour-details-component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -146,6 +147,36 @@ export class TourDetailsComponent implements OnInit, OnDestroy {
     @Inject(DOCUMENT) private doc: Document,
   ) {
     this.isBrowser = isPlatformBrowser(this.platformId);
+  }
+
+  private readonly heroLabels: Record<string, { quote: string; wa: string }> = {
+    en: { quote: 'Get a free quote', wa: 'Chat on WhatsApp' },
+    de: { quote: 'Kostenloses Angebot', wa: 'Per WhatsApp chatten' },
+    fr: { quote: 'Devis gratuit', wa: 'Écrire sur WhatsApp' },
+    it: { quote: 'Preventivo gratuito', wa: 'Scrivi su WhatsApp' },
+    es: { quote: 'Presupuesto gratis', wa: 'Escribir por WhatsApp' },
+    pl: { quote: 'Bezpłatna wycena', wa: 'Napisz na WhatsApp' },
+    ru: { quote: 'Бесплатный расчёт', wa: 'Написать в WhatsApp' },
+    nl: { quote: 'Gratis offerte', wa: 'Chat via WhatsApp' },
+  };
+
+  get heroQuoteLabel(): string {
+    return (this.heroLabels[this.i18n.locale()] ?? this.heroLabels['en']).quote;
+  }
+
+  get heroWhatsAppLabel(): string {
+    return (this.heroLabels[this.i18n.locale()] ?? this.heroLabels['en']).wa;
+  }
+
+  onHeroQuote(): void {
+    if (!this.isBrowser) {
+      return;
+    }
+    if (this.doc.defaultView && this.doc.defaultView.innerWidth < 992) {
+      this.openMobileBooking();
+      return;
+    }
+    this.doc.getElementById('tour-booking-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   get showBooking(): boolean {

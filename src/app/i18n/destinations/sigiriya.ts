@@ -7,24 +7,24 @@ import type { ArticleContent } from '../articles/types';
 export const SIGIRIYA_DEST: ArticleContent = {
   en: {
     h1: 'Sigiriya Sri Lanka: Lion Rock, Climb and Cultural Triangle Day Tours',
-    lead: 'Sigiriya Rock Fortress is a 200-metre granite monolith crowned by a fifth-century royal palace the most photographed sight in Sri Lanka, and one of the few places on earth where you climb through a lion’s mouth to a throne room in the clouds.',
+    lead: 'Sigiriya Rock Fortress is a 200 metre granite monolith crowned by a fifth century royal palace. It is the most photographed sight in Sri Lanka, and one of the few places on earth where you climb through a lion’s mouth to a throne room in the clouds.',
     heroImage: 'assets/img/destination-1.webp',
     heroAlt: 'Lion paw terrace and stairway at the base of Sigiriya Rock',
     sections: [
       {
         id: 'history',
         title: 'A palace built on fear and ambition',
-        body: 'King Kashyapa I chose this outcrop for his capital in 477 AD, after seizing the throne from his father and fleeing the wrath of his half  brother Moggallana. In just eleven years his engineers turned a sheer rock into a fortified pleasure palace, ringed by moats, ramparts and gardens that still work exactly as designed 1,500 years later.\n\nKashyapa never got to enjoy it for long. Moggallana returned with an army in 495 AD, and rather than face capture, Kashyapa is said to have taken his own life on the battlefield below. Sigiriya was later handed to Buddhist monks and slowly swallowed by the forest, until British surveyor archaeologists rediscovered it in the 1800s.',
+        body: 'King Kashyapa I chose this outcrop for his capital in 477 AD, after seizing the throne from his father and fleeing the wrath of his half brother Moggallana. In just eleven years his engineers turned a sheer rock into a fortified pleasure palace, ringed by moats, ramparts and gardens that still work exactly as designed 1,500 years later.\n\nKashyapa never got to enjoy it for long. Moggallana returned with an army in 495 AD, and rather than face capture, Kashyapa is said to have taken his own life on the battlefield below. Sigiriya was later handed to Buddhist monks and slowly swallowed by the forest, until British surveyors and archaeologists rediscovered it in the 1800s.',
       },
       {
         id: 'culture',
         title: 'Frescoes, graffiti and the mirror wall',
-        body: 'Midway up the rock, a sheltered pocket in the cliff still holds several of the original "Sigiriya Damsels" are chested apsara like maidens painted in mineral pigment, remarkable for how fresh their colour remains after fifteen centuries. Only a fraction of the original gallery survives; most of it was destroyed or removed long before conservation began.\n\nJust past the frescoes runs the Mirror Wall, once polished smooth enough to reflect a passer by. Visitors between the seventh and thirteenth centuries scratched short verses onto it Lanka’s oldest surviving graffiti praising the frescoes or simply recording that they had been there. A handful of these inscriptions are still legible today.',
+        body: 'Midway up the rock, a sheltered pocket in the cliff still holds several of the original "Sigiriya Damsels", apsara like maidens painted in mineral pigment, remarkable for how fresh their colour remains after fifteen centuries. Only a fraction of the original gallery survives; most of it was destroyed or removed long before conservation began.\n\nJust past the frescoes runs the Mirror Wall, once polished smooth enough to reflect a passerby. Visitors between the seventh and thirteenth centuries scratched short verses onto it, some of Sri Lanka’s oldest surviving graffiti, praising the frescoes or simply recording that they had been there. A handful of these inscriptions are still legible today.',
       },
       {
         id: 'thingsToDo',
         title: 'What to do at Sigiriya',
-        body: 'Climbing the rock itself takes most visitors 60 to 90 minutes each way up a mix of stone steps and metal staircases, including the famous spiral stairway bolted onto the cliff face beside the giant lion’s paws that once flanked the entrance. What to do in sigiriya: water gardens at the base, fresco gallery, summit palace foundations, then optional pidurangala rock at sunset.\n\nWhere is sigiriya located: Cultural Triangle, inland north of Colombo. Colombo to sigiriya is about four to five hours by road; kandy to sigiriya about two hours; negombo to sigiriya is similar to the Colombo drive after a first night near the airport. Colombo airport to sigiriya the same evening after a long haul landing is rarely kind.',
+        body: 'Climbing the rock itself takes most visitors 60 to 90 minutes each way up a mix of stone steps and metal staircases, including the famous spiral stairway bolted onto the cliff face beside the giant lion’s paws that once flanked the entrance. Beyond the climb, the water gardens at the base, the fresco gallery and the summit palace foundations fill a morning, and Pidurangala Rock at sunset is a popular optional extra.\n\nSigiriya is in the Cultural Triangle, inland and north of Colombo. Colombo to Sigiriya is about four to five hours by road, Kandy to Sigiriya about two hours, and Negombo to Sigiriya is similar to the Colombo drive after a first night near the airport. Driving from Colombo airport to Sigiriya the same evening after a long haul landing is rarely kind.',
       },
       {
         id: 'travelTips',
@@ -34,22 +34,22 @@ export const SIGIRIYA_DEST: ArticleContent = {
       {
         id: 'weather',
         title: 'Weather and best time to climb',
-        body: 'Sigiriya sits in Sri Lanka’s dry zone, so it is climbable comfortably almost year round, with January to April generally the driest and hottest stretch. Weather sigiriya / sigiriya weather: afternoon thunderstorms are common from October to December; the rock steps become slippery in rain and the summit is occasionally closed during lightning.\n\nWhatever the season, mornings are calmer and cooler than afternoons, and the light on the rock face at sunrise is the best of the day for photography.',
+        body: 'Sigiriya sits in Sri Lanka’s dry zone, so it is climbable comfortably almost year round, with January to April generally the driest and hottest stretch. Afternoon thunderstorms are common from October to December; the rock steps become slippery in rain and the summit is occasionally closed during lightning.\n\nWhatever the season, mornings are calmer and cooler than afternoons, and the light on the rock face at sunrise is the best of the day for photography.',
       },
       {
         id: 'nearby',
         title: 'Nearby attractions worth combining',
-        body: 'Dambulla sri lanka cave temple is a twenty minute drive (dambulla to sigiriya). Pidurangala rock, directly opposite, offers a rougher scramble and the best view of the fortress, especially at sunset. Polonnaruwa ancient city is a longer Cultural Triangle day if you have extra time. Mihintale sits nearer Anuradhapura on extended circuits.\n\nMinneriya and Kaudulla, roughly 30 to 45 minutes north, are known for wild elephants. Kandy is about two hours south if you continue toward the kandy to ella train. Sigiriya to trincomalee is an east coast option in the May to September window. Ambuluwawa tower is a Kandy area add on on some two day hill routes, not a Sigiriya climb substitute.',
+        body: 'The Dambulla cave temple is a twenty minute drive away. Pidurangala rock, directly opposite, offers a rougher scramble and the best view of the fortress, especially at sunset. The Polonnaruwa ancient city is a longer Cultural Triangle day if you have extra time. Mihintale sits nearer Anuradhapura on extended circuits.\n\nMinneriya and Kaudulla, roughly 30 to 45 minutes north, are known for wild elephants. Kandy is about two hours south if you continue toward the Kandy to Ella train. Trincomalee is an east coast option from Sigiriya in the May to September window. Ambuluwawa tower is a Kandy area add on on some two day hill routes, not a substitute for the Sigiriya climb.',
       },
       {
         id: 'hotels',
         title: 'Where to stay',
-        body: 'The town of Sigiriya and the nearby villages of Habarana and Dambulla cover every budget, from simple family run guesthouses to boutique jungle lodges with rock facing pools and safari style tented rooms. Several properties in Habarana are built specifically around views of Sigiriya rock from breakfast tables and rooftop decks.\n\nBooking a room with a Sigiriya facing balcony is worth the small premium if you plan to be back at the hotel by late afternoonhe rock changes colour dramatically as the sun drops.',
+        body: 'The town of Sigiriya and the nearby villages of Habarana and Dambulla cover every budget, from simple family run guesthouses to boutique jungle lodges with rock facing pools and safari style tented rooms. Several properties in Habarana are built specifically around views of Sigiriya rock from breakfast tables and rooftop decks.\n\nBooking a room with a Sigiriya facing balcony is worth the small premium if you plan to be back at the hotel by late afternoon, when the rock changes colour dramatically as the sun drops.',
       },
       {
         id: 'restaurants',
         title: 'Eating around Sigiriya',
-        body: 'Rice and curry remains the honest, reliable choice almost everywhere hereect a mountain of rice with five or six small curries, from dhal and beetroot to jungle chicken, plus papadam and a squeeze of lime. Several restaurants along the road between Dambulla and Sigiriya serve buffet style lunches aimed at day tour groups, which are convenient but rarely the most memorable meal in the area.\n\nFor something quieter, a handful of lodges in Habarana run open air dinners overlooking paddy fields, sometimes with traditional drumming, and are worth booking ahead in high season.',
+        body: 'Rice and curry remains the honest, reliable choice almost everywhere here. Expect a mountain of rice with five or six small curries, from dhal and beetroot to jungle chicken, plus papadam and a squeeze of lime. Several restaurants along the road between Dambulla and Sigiriya serve buffet style lunches aimed at day tour groups, which are convenient but rarely the most memorable meal in the area.\n\nFor something quieter, a handful of lodges in Habarana run open air dinners overlooking paddy fields, sometimes with traditional drumming, and are worth booking ahead in high season.',
       },
     ],
     faq: [
@@ -75,20 +75,21 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         q: 'Where is Sigiriya located?',
-        a: 'Where is sigiriya located: Cultural Triangle of sri lanka, inland north of Colombo. Colombo to sigiriya and colombo airport to sigiriya are typically four to five hours by private car. Kandy to sigiriya is about two hours. We do not use the Colombo to sigiriya train as the main transfer.',
+        a: 'Sigiriya is in the Cultural Triangle of Sri Lanka, inland and north of Colombo. Colombo to Sigiriya, and Colombo airport to Sigiriya, are typically four to five hours by private car. Kandy to Sigiriya is about two hours. We use a private car, not the train, as the main transfer.',
       },
       {
         q: 'Is Sigiriya the lion rock?',
-        a: 'Yes. Lion rock, lions rock, the lion rock, sri lanka lion rock and lions rock sigiriya all mean Sigiriya rock fortress. Sigiriya things to do: climb, water gardens, optional pidurangala.',
+        a: 'Yes. Sigiriya Rock Fortress is also known as Lion Rock. The main things to do are the climb to the summit palace, the water gardens at the base and, as an optional extra, Pidurangala Rock at sunset.',
       },
     ],
-    ctaTitle: 'Ready to climb Sigiriya?',
-    ctaBody: 'Our private, air conditioned day tours combine Sigiriya with Dambulla’s cave temple and an optional wild elephant safari with an English speaking chauffeur guide handling the driving, timing and tickets so you can focus on the climb.',
-    ctaLabel: 'Plan your Sigiriya tour',
+    ctaTitle: 'Book your private Sigiriya tour direct',
+    ctaBody: 'Our private, air conditioned day tours combine Sigiriya with Dambulla’s cave temple and an optional wild elephant safari. Your English speaking chauffeur guide handles the driving, timing and tickets so you can focus on the climb. Book direct and get a free quote.',
+    ctaLabel: 'Get a free quote',
     relatedTours: [
       { pageId: 'sigiriyaDay', label: 'Sigiriya Day Tour' },
       { pageId: 'tour7', label: '7 Day Sri Lanka Private Tour' },
       { pageId: 'tour5', label: '5 Day Sri Lanka Tour' },
+      { pageId: 'tours', label: 'All private Sri Lanka tour packages' },
     ],
     relatedDestinations: [
       { pageId: 'destDambulla', label: 'Dambulla Cave Temple' },
@@ -102,20 +103,20 @@ export const SIGIRIYA_DEST: ArticleContent = {
 
   de: {
     h1: 'Sigiriya Lion Rock, Sri Lanka: Die Felsenfestung im Kulturdreieck',
-    lead: 'Ein 200 Meter hoher Granitfelsen, gekrönt von einem Königspalast aus dem 5. Jahrhundert  Sigiriya ist das meistfotografierte Wahrzeichen Sri Lankas und einer der wenigen Orte weltweit, an denen man durch das Maul eines steinernen Löwen zu einem Thronsaal über den Wolken emporsteigt.',
-    heroAlt: 'Löwentatzen und Treppe am Fuss des Sigiriya Felsens',
+    lead: 'Ein 200 Meter hoher Granitfelsen, gekrönt von einem Königspalast aus dem 5. Jahrhundert. Sigiriya ist das meistfotografierte Wahrzeichen Sri Lankas und einer der wenigen Orte weltweit, an denen man durch das Maul eines steinernen Löwen zu einem Thronsaal über den Wolken emporsteigt.',
+    heroAlt: 'Löwentatzen und Treppe am Fuß des Sigiriya Felsens',
     sections: [
       {
         title: 'Ein Palast aus Angst und Ehrgeiz',
-        body: 'König Kashyapa I. wählte diesen Felsen 477 n. Chr. als Hauptstadt, nachdem er seinen Vater vom Thron gestürzt hatte und vor der Rache seines Halbbruders Moggallana floh. In nur elf Jahren verwandelten seine Baumeister den kahlen Fels in einen befestigten Lustpalast, umgeben von Wassergraben, Wallen und Garten, die noch heute exakt so funktionieren wie vor 1.500 Jahren geplant.\n\nDen Palast konnte Kashyapa nicht lange geniessen. Moggallana kehrte 495 n. Chr. mit einem Heer zurück, und der Legende nach nahm sich Kashyapa auf dem Schlachtfeld unterhalb der Festung selbst das Leben, statt in Gefangenschaft zu geraten. Sigiriya ging danach an buddhistische Mönche und wurde vom Dschungel verschluckt, bis britische Vermessungsingenieure die Ruinen im 19. Jahrhundert wiederentdeckten.',
+        body: 'König Kashyapa I. wählte diesen Felsen 477 n. Chr. als Hauptstadt, nachdem er seinen Vater vom Thron gestürzt hatte und vor der Rache seines Halbbruders Moggallana floh. In nur elf Jahren verwandelten seine Baumeister den kahlen Fels in einen befestigten Lustpalast, umgeben von Wassergraben, Wallen und Garten, die noch heute exakt so funktionieren wie vor 1.500 Jahren geplant.\n\nDen Palast konnte Kashyapa nicht lange genießen. Moggallana kehrte 495 n. Chr. mit einem Heer zurück, und der Legende nach nahm sich Kashyapa auf dem Schlachtfeld unterhalb der Festung selbst das Leben, statt in Gefangenschaft zu geraten. Sigiriya ging danach an buddhistische Mönche und wurde vom Dschungel verschluckt, bis britische Vermessungsingenieure die Ruinen im 19. Jahrhundert wiederentdeckten.',
       },
       {
         title: 'Fresken, Graffiti und die Spiegelwand',
-        body: 'Auf halber Hohe schützt eine Felsnische einige der originalen „Sigiriya Jungfrauen“  halbnackte, apsaraähnliche Gestalten in Mineralfarben, deren Farbintensitat nach fünfzehn Jahrhunderten erstaunlich frisch wirkt. Nur ein Bruchteil der ursprünglichen Galerie ist erhalten; das meiste ging schon lange vor Beginn der Restaurierung verloren.\n\nGleich hinter den Fresken verläuft die Spiegelwand, einst so glatt poliert, dass sie Passanten spiegelte. Besucher zwischen dem 7. und 13. Jahrhundert ritzten kurze Verse in den Stein  Sri Lankas älteste erhaltene Graffiti , die die Fresken lobten oder schlicht ihren Besuch festhielten. Einige dieser Inschriften sind bis heute lesbar.',
+        body: 'Auf halber Höhe schützt eine Felsnische einige der originalen „Jungfrauen von Sigiriya“, oberkörperfreie, apsaraähnliche Gestalten in Mineralfarben, deren Farbintensität nach fünfzehn Jahrhunderten erstaunlich frisch wirkt. Nur ein Bruchteil der ursprünglichen Galerie ist erhalten; das meiste ging schon lange vor Beginn der Restaurierung verloren.\n\nGleich hinter den Fresken verläuft die Spiegelwand, einst so glatt poliert, dass sie Passanten spiegelte. Besucher zwischen dem 7. und 13. Jahrhundert ritzten kurze Verse in den Stein. Sri Lankas älteste erhaltene Graffiti, die die Fresken lobten oder schlicht ihren Besuch festhielten. Einige dieser Inschriften sind bis heute lesbar.',
       },
       {
         title: 'Was man in Sigiriya erleben sollte',
-        body: 'Der Aufstieg dauert für die meisten Besucher 60 bis 90 Minuten pro Richtung, über Steinstufen und Metalltreppen, darunter die berühmte Wendeltreppe, die direkt an der Felswand neben den riesigen Löwenpranken befestigt ist, die einst den Eingang flankierten. Auf dem Gipfel finden sich die Grundmauern von Kashyapas Palast, ein in den Fels gehauenes königliches Becken und ein Panoramablick über die Ebene.\n\nAm Fuss des Felsens sind die Wassergarten für sich genommen eine technische Meisterleistung: symmetrische Becken, Springbrunnen, die allein durch Schwerkraft nach Regenfällen wieder sprudeln, und ein Felsgarten, der schon vor Kashyapa von Mönchen zur Meditation genutzt wurde. Viele Reisende verbinden den Aufstieg mit einer Dorftour per Ochsenkarren und Katamaran oder mit einer Wildelefanten Safari in der Nahe.',
+        body: 'Der Aufstieg dauert für die meisten Besucher 60 bis 90 Minuten pro Richtung, über Steinstufen und Metalltreppen, darunter die berühmte Wendeltreppe, die direkt an der Felswand neben den riesigen Löwenpranken befestigt ist, die einst den Eingang flankierten. Auf dem Gipfel finden sich die Grundmauern von Kashyapas Palast, ein in den Fels gehauenes königliches Becken und ein Panoramablick über die Ebene.\n\nAm Fuß des Felsens sind die Wassergarten für sich genommen eine technische Meisterleistung: symmetrische Becken, Springbrunnen, die allein durch Schwerkraft nach Regenfällen wieder sprudeln, und ein Felsgarten, der schon vor Kashyapa von Mönchen zur Meditation genutzt wurde. Viele Reisende verbinden den Aufstieg mit einer Dorftour per Ochsenkarren und Katamaran oder mit einer Wildelefantensafari in der Nahe.',
       },
       {
         title: 'Praktische Tipps für den Besuch',
@@ -123,41 +124,41 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         title: 'Wetter und beste Reisezeit für den Aufstieg',
-        body: 'Sigiriya liegt in Sri Lankas Trockenzone und ist praktisch das ganze Jahr über gut besteigbar; Januar bis April sind meist die trockensten und heissesten Monate. Von Oktober bis Dezember sind Nachmittagsgewitter häufig; die Felsstufen werden bei Regen rutschig, und der Gipfel wird bei Blitzgefahr gelegentlich für Kletterer gesperrt.\n\nUnabhangig von der Saison sind die Morgenstunden ruhiger und kühler als der Nachmittag, und das Licht auf der Felswand beim Sonnenaufgang ist für Fotos unschlagbar.',
+        body: 'Sigiriya liegt in Sri Lankas Trockenzone und ist praktisch das ganze Jahr über gut besteigbar; Januar bis April sind meist die trockensten und heißesten Monate. Von Oktober bis Dezember sind Nachmittagsgewitter häufig; die Felsstufen werden bei Regen rutschig, und der Gipfel wird bei Blitzgefahr gelegentlich für Kletterer gesperrt.\n\nUnabhängig von der Saison sind die Morgenstunden ruhiger und kühler als der Nachmittag, und das Licht auf der Felswand beim Sonnenaufgang ist für Fotos unschlagbar.',
       },
       {
         title: 'Sehenswertes in der Umgebung',
-        body: 'Der Hohlentempel von Dambulla liegt nur zwanzig Autominuten entfernt und lässt sich problemlos mit Sigiriya an einem Tag verbinden. Der Pidurangala Felsen direkt gegenüber bietet eine unwegsamere Kletterpartie, dafür aber wohl den besten Blick auf die Festung selbst, besonders zum Sonnenuntergang.\n\nDie Nationalparks Minneriya und Kaudulla, etwa 30 bis 45 minuten nördlich, sind bekannt für „the gathering“  grosse Herden wilder Elefanten an ihren Uferzonen, vor allem von Juli bis Oktober , während Kandy für Reisende Richtung Bergland bequem zwei Stunden südlich liegt.',
+        body: 'Der Höhlentempel von Dambulla liegt nur zwanzig Autominuten entfernt und lässt sich problemlos mit Sigiriya an einem Tag verbinden. Der Pidurangala Felsen direkt gegenüber bietet eine unwegsamere Kletterpartie, dafür aber wohl den besten Blick auf die Festung selbst, besonders zum Sonnenuntergang.\n\nDie Nationalparks Minneriya und Kaudulla, etwa 30 bis 45 Minuten nördlich, sind bekannt für das jährliche Elefantentreffen, bei dem sich große Herden wilder Elefanten an den Ufern versammeln, vor allem von Juli bis Oktober. Kandy für Reisende Richtung Bergland bequem zwei Stunden südlich liegt.',
       },
       {
         title: 'Wo man übernachten kann',
-        body: 'Die Stadt Sigiriya sowie die nahen Orte Habarana und Dambulla decken jedes Budget ab, von einfachen familiengeführten Gastehäusern bis zu Boutique Lodges im Dschungel mit Pools mit Felsblick und Zeltzimmern im Safari Stil. Mehrere Unterkünfte in Habarana sind gezielt auf den Blick auf den Sigiriya Felsen vom Frühstückstisch oder der Dachterrasse ausgerichtet.\n\nEin Zimmer mit Balkon Richtung Sigiriya lohnt den kleinen Aufpreis, wenn Sie am späten Nachmittag zurück im Hotel sind  der Felsen verändert seine Farbe bei Sonnenuntergang dramatisch.',
+        body: 'Die Stadt Sigiriya sowie die nahen Orte Habarana und Dambulla decken jedes Budget ab, von einfachen familiengeführten Gästehäusern bis zu Boutique Lodges im Dschungel mit Pools mit Felsblick und Zeltzimmern im Safari Stil. Mehrere Unterkünfte in Habarana sind gezielt auf den Blick auf den Sigiriya Felsen vom Frühstückstisch oder der Dachterrasse ausgerichtet.\n\nEin Zimmer mit Balkon Richtung Sigiriya lohnt den kleinen Aufpreis, wenn Sie am späten Nachmittag zurück im Hotel sind, der Felsen verändert seine Farbe bei Sonnenuntergang dramatisch.',
       },
       {
         title: 'Essen rund um Sigiriya',
-        body: 'Rice and Curry bleibt hier fast überall die ehrliche, verlässliche Wahl  ein Berg Reis mit fünf oder sechs kleinen Currys, von Dhal und Roter Bete bis zu Jungle Chicken, dazu Papadam und etwas Limette. Mehrere Restaurants an der Strasse zwischen Dambulla und Sigiriya bieten Buffet Mittagessen für Tagesausflugsgruppen  praktisch, aber selten das eindrucklichste Essen der Region.\n\nWer es ruhiger mag, findet in Habarana einige Lodges mit Abendessen im Freien mit Blick auf Reisfelder, mitunter begleitet von traditionellem Trommelspiel  in der Hochsaison lohnt sich eine Vorabreservierung.',
+        body: 'Reis und Curry bleibt hier fast überall die ehrliche, verlässliche Wahl, ein Berg Reis mit fünf oder sechs kleinen Currys, von Dhal und Roter Bete bis zu Jungle Chicken, dazu Papadam und etwas Limette. Mehrere Restaurants an der Straße zwischen Dambulla und Sigiriya bieten Buffet Mittagessen für Tagesausflugsgruppen, praktisch, aber selten das eindrücklichste Essen der Region.\n\nWer es ruhiger mag, findet in Habarana einige Lodges mit Abendessen im Freien mit Blick auf Reisfelder, mitunter begleitet von traditionellem Trommelspiel, in der Hochsaison lohnt sich eine Vorabreservierung.',
       },
     ],
     faq: [
       {
         q: 'Wie lange dauert der Aufstieg auf den Sigiriya Felsen?',
-        a: 'Die meisten Besucher benötigen 60 bis 90 Minuten zum Gipfel und ähnlich lange für den Abstieg, zuzüglich Zeit für die Wassergarten am Fuss des Felsens. Planen Sie insgesamt einen halben Tag ein, wenn Sie die Garten auch in Ruhe erkunden möchten.',
+        a: 'Die meisten Besucher benötigen 60 bis 90 Minuten zum Gipfel und ähnlich lange für den Abstieg, zuzüglich Zeit für die Wassergarten am Fuß des Felsens. Planen Sie insgesamt einen halben Tag ein, wenn Sie die Garten auch in Ruhe erkunden möchten.',
       },
       {
         q: 'Ist der Aufstieg auf Sigiriya schwierig?',
-        a: 'Es ist ein gleichmässiger, teils steiler Aufstieg über Steinstufen und Metalltreppen, keine technische Kletterei, und für die meisten leidlich fitten Reisenden gut zu bewältigen. Die letzte offene Wendeltreppe und die exponierten Gipfelabschnitte sind die Stellen, die Besucher mit Höhenangst am meisten fordern.',
+        a: 'Es ist ein gleichmäßiger, teils steiler Aufstieg über Steinstufen und Metalltreppen, keine technische Kletterei, und für die meisten leidlich fitten Reisenden gut zu bewältigen. Die letzte offene Wendeltreppe und die exponierten Gipfelabschnitte sind die Stellen, die Besucher mit Höhenangst am meisten fordern.',
       },
       {
-        q: 'Sigiriya oder Pidurangala  was sollte ich besteigen?',
+        q: 'Sigiriya oder Pidurangala, was sollte ich besteigen?',
         a: 'Sigiriya bietet die Fresken, die Löwenpranken und die Palastruinen; Pidurangala ist eine kürzere, unwegsamere Kletterpartie mit dem besten Foto auf den Sigiriya Felsen selbst, besonders zum Sonnenuntergang. Wer zwei Tage Zeit hat, kombiniert oft beides.',
       },
       {
         q: 'Wie hoch ist der Eintritt für Sigiriya?',
-        a: 'Ausländische Besucher zahlen einen separaten, höheren Eintrittspreis als Einheimische, zahlbar in USD oder LKR am Ticketschalter. Die Preise werden vom Central Cultural Fund regelmässig angepasst  der aktuelle Betrag lässt sich am besten vorab bei Ihrem Fahrer Guide erfragen.',
+        a: 'Ausländische Besucher zahlen einen separaten, höheren Eintrittspreis als Einheimische, zahlbar in USD oder LKR am Ticketschalter. Die Preise werden vom Central Cultural Fund regelmäßig angepasst, der aktuelle Betrag lässt sich am besten vorab bei Ihrem Fahrer und Guide erfragen.',
       },
       {
         q: 'Lässt sich Sigiriya als Tagesausflug besuchen?',
-        a: 'Ja  Sigiriya ist ein beliebter privater Tagesausflug von Kandy, Habarana, Dambulla oder sogar Negombo aus, meist kombiniert mit dem Hohlentempel von Dambulla und, je nach Programm, einer Wildelefanten Safari in Minneriya oder Kaudulla.',
+        a: 'Ja. Sigiriya ist ein beliebter privater Tagesausflug von Kandy, Habarana, Dambulla oder sogar Negombo aus, meist kombiniert mit dem Höhlentempel von Dambulla und, je nach Programm, einer Wildelefantensafari in Minneriya oder Kaudulla.',
       },
       {
         q: 'Wo liegt Sigiriya?',
@@ -167,17 +168,22 @@ export const SIGIRIYA_DEST: ArticleContent = {
         q: 'Ist Sigiriya der Lion Rock?',
         a: 'Ja. Lion Rock, Löwenfelsen und Sigiriya bezeichnen dieselbe Felsenfestung. Zum Besuch gehören der Aufstieg, die Wassergärten und optional Pidurangala.',
       },
+      {
+        q: 'Wie buche ich eine private Tour mit Sigiriya direkt?',
+        a: 'Schreiben Sie uns Ihre Reisedaten über das Formular oder per WhatsApp. Unser lokales Team in Sri Lanka plant Route, Fahrer und Hotels und schickt Ihnen ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
+      },
     ],
-    ctaTitle: 'Bereit, Sigiriya zu besteigen?',
-    ctaBody: 'Unsere privaten, klimatisierten Tagestouren verbinden Sigiriya mit dem Hohlentempel von Dambulla und optional einer Wildelefanten Safari  mit einem englischsprachigen Fahrer Guide, der Fahrt, Zeitplan und Tickets übernimmt, damit Sie sich auf den Aufstieg konzentrieren können.',
-    ctaLabel: 'Sigiriya Tour planen',
+    ctaTitle: 'Sigiriya in Ihrer privaten Sri Lanka Tour direkt buchen',
+    ctaBody: 'Unsere privaten, klimatisierten Tagestouren verbinden Sigiriya mit dem Höhlentempel von Dambulla und optional einer Wildelefantensafari, mit einem englischsprachigen Fahrer und Guide, der Fahrt, Zeitplan und Tickets übernimmt, damit Sie sich auf den Aufstieg konzentrieren können. Direkt beim lokalen Team buchen: kostenloses Angebot, Chauffeur und Guide ohne Zwischenhändler.',
+    ctaLabel: 'Kostenloses Angebot anfordern',
     relatedTours: [
       { pageId: 'sigiriyaDay', label: 'Sigiriya Tagestour' },
-      { pageId: 'tour7', label: '7 tägige private Sri Lanka Rundreise' },
-      { pageId: 'tour5', label: '5 tägige Sri Lanka Rundreise' },
+      { pageId: 'tour7', label: '7 Tage private Sri Lanka Rundreise' },
+      { pageId: 'tour5', label: '5 Tage Sri Lanka Rundreise' },
+      { pageId: 'tours', label: 'Alle privaten Sri Lanka Rundreisen' },
     ],
     relatedDestinations: [
-      { pageId: 'destDambulla', label: 'Hohlentempel von Dambulla' },
+      { pageId: 'destDambulla', label: 'Höhlentempel von Dambulla' },
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
@@ -188,50 +194,50 @@ export const SIGIRIYA_DEST: ArticleContent = {
 
   fr: {
     h1: 'Rocher du lion Sri Lanka : Sigiriya, forteresse du Triangle Culturel',
-    lead: 'Un monolithe de granit de 200 mètres couronne par un palais royal du Ve siècle : Sigiriya est le site le plus photographie du Sri Lanka, et l’un des rares endroits au monde où l’on grimpe à travers la gueule d’un lion pour atteindre une salle du trône perchée dans les nuages.',
+    lead: 'Un monolithe de granit de 200 mètres couronné par un palais royal du Ve siècle : Sigiriya est le site le plus photographié du Sri Lanka, et l’un des rares endroits au monde où l’on grimpe à travers la gueule d’un lion pour atteindre une salle du trône perchée dans les nuages.',
     heroAlt: 'Terrasse des pattes de lion et escalier au pied du rocher de Sigiriya',
     sections: [
       {
         title: 'Un palais ne de la peur et de l’ambition',
-        body: 'Le roi Kashyapa Ier choisit ce rocher comme capitale en 477, après avoir renverse son père et fui la colère de son demi frère Moggallana. En seulement onze ans, ses bâtisseurs transformèrent la roche nue en un palais de plaisance fortifie, entoure de fosses, de remparts et de jardins qui fonctionnent encore exactement comme prévu, 1 500 ans plus tard.\n\nKashyapa n’eut guère le temps d’en profiter. Moggallana revint avec une armée en 495, et selon la légende, Kashyapa se donna la mort sur le champ de bataille plutôt que d’être capture. Sigiriya fut ensuite confie a des moines bouddhistes puis progressivement englouti par la foret, jusqu’à ce que des géomètres britanniques redecouvrent le site au XIXe siècle.',
+        body: 'Le roi Kashyapa Ier choisit ce rocher comme capitale en 477, après avoir renversé son père et fui la colère de son demi frère Moggallana. En seulement onze ans, ses bâtisseurs transformèrent la roche nue en un palais de plaisance fortifié, entouré de fosses, de remparts et de jardins qui fonctionnent encore exactement comme prévu, 1 500 ans plus tard.\n\nKashyapa n’eut guère le temps d’en profiter. Moggallana revint avec une armée en 495, et selon la légende, Kashyapa se donna la mort sur le champ de bataille plutôt que d’être capturé. Sigiriya fut ensuite confié à des moines bouddhistes puis progressivement englouti par la forêt, jusqu’à ce que des géomètres britanniques redécouvrirent le site au XIXe siècle.',
       },
       {
         title: 'Fresques, graffitis et le mur des miroirs',
-        body: 'A mi hauteur du rocher, une anfractuosite abritée conserve encore plusieurs des « demoiselles de Sigiriya » originales des figures à la poitrine dénudée, proches des apsaras, peintes avec des pigments minéraux dont la fraîcheur des couleurs surprend encore après quinze siècles. Seule une fraction de la galerie originale a survécu ; le reste a disparu bien avant le début des travaux de conservation.\n\nJuste après les fresques s’étend le mur des miroirs, autrefois poli au point de refléter le visage des passants. Entre le VIIe et le XIIIe siècle, les visiteurs y gravaient de courts poèmes les plus anciens graffitis connus du Sri Lanka, louant les fresques ou attestant simplement de leur passage. Certaines de ces inscriptions restent lisibles aujourd’hui.',
+        body: 'À mi hauteur du rocher, une anfractuosite abritée conserve encore plusieurs des « demoiselles de Sigiriya » originales : des figures à la poitrine dénudée, proches des apsaras, peintes avec des pigments minéraux dont la fraîcheur des couleurs surprend encore après quinze siècles. Seule une fraction de la galerie originale a survécu ; le reste a disparu bien avant le début des travaux de conservation.\n\nJuste après les fresques s’étend le mur des miroirs, autrefois poli au point de refléter le visage des passants. Entre le VIIe et le XIIIe siècle, les visiteurs y gravaient de courts poèmes, les plus anciens graffitis connus du Sri Lanka, louant les fresques ou attestant simplement de leur passage. Certaines de ces inscriptions restent lisibles aujourd’hui.',
       },
       {
         title: 'Que faire à Sigiriya',
-        body: 'L’ascension du rocher demande à la plupart des visiteurs 60 à 90 minutes dans chaque sens, sur un enchaînement de marches en pierre et d’escaliers métalliques, dont le fameux escalier en spirale fixe a même la falaise, juste après les immenses pattes de lion qui encadraient jadis l’entrée. Le sommet conserve les fondations du palais de Kashyapa, un bassin royal taille dans le roc et une vue qui porte sur des kilomètres dans toutes les directions.\n\nAu pied du rocher, les jardins aquatiques sont une prouesse technique a part entière : bassins symétriques, fontaines qui rejaillissent après la pluie par la seule force de la gravité, et un jardin de rochers utilise pour la méditation par des moines bien avant l’arrivée de Kashyapa. Beaucoup de voyageurs combinent l’ascension avec une visite de village en charrette a boeufs et catamaran, ou un safari aux éléphants sauvages à proximité.',
+        body: 'L’ascension du rocher demande à la plupart des visiteurs 60 à 90 minutes dans chaque sens, sur un enchaînement de marches en pierre et d’escaliers métalliques, dont le fameux escalier en spirale fixe à même la falaise, juste après les immenses pattes de lion qui encadraient jadis l’entrée. Le sommet conserve les fondations du palais de Kashyapa, un bassin royal taillé dans le roc et une vue qui porte sur des kilomètres dans toutes les directions.\n\nAu pied du rocher, les jardins aquatiques sont une prouesse technique à part entière : bassins symétriques, fontaines qui rejaillissent après la pluie par la seule force de la gravité, et un jardin de rochers utilisé pour la méditation par des moines bien avant l’arrivée de Kashyapa. Beaucoup de voyageurs combinent l’ascension avec une visite de village en charrette à bœufs et catamaran, ou un safari aux éléphants sauvages à proximité.',
       },
       {
         title: 'Conseils pratiques pour la visite',
-        body: 'Arrivez si possible entre 6h30 et 7h00. Les portes ouvrent tôt, les escaliers sont bien moins fréquentes, et vous evitez à la fois la chaleur de la mi journée et l’afflux des bus touristiques vers 10h-11h. La dernière partie de l’ascension ne comporte aucune ombre, donc chapeau, eau et bonnes chaussures comptent plus ici que sur presque tout autre site du Sri Lanka.\n\nL’ascension n’est pas techniquement difficile, mais elle est exposée : des escaliers étroits a claire voie fixes a une paroi rocheuse ne conviennent pas a qui craint le vide, ni aux jeunes enfants sans surveillance. Les billets des visiteurs étrangers sont contrôles a un guichet en retrait du rocher, et un guide agréé à l’entrée apporte un vrai contexte historique que les rares panneaux sur place ne fournissent pas.',
+        body: 'Arrivez si possible entre 6 h 30 et 7 h 00. Les portes ouvrent tôt, les escaliers sont bien moins fréquentés, et vous évitez à la fois la chaleur de la mi journée et l’afflux des bus touristiques vers 10 h à 11 h. La dernière partie de l’ascension ne comporte aucune ombre, donc chapeau, eau et bonnes chaussures comptent plus ici que sur presque tout autre site du Sri Lanka.\n\nL’ascension n’est pas techniquement difficile, mais elle est exposée : des escaliers étroits à claire voie fixes à une paroi rocheuse ne conviennent pas à qui craint le vide, ni aux jeunes enfants sans surveillance. Les billets des visiteurs étrangers sont contrôlés à un guichet en retrait du rocher, et un guide agréé à l’entrée apporte un vrai contexte historique que les rares panneaux sur place ne fournissent pas.',
       },
       {
         title: 'Météo et meilleure période pour grimper',
-        body: 'Sigiriya se trouve dans la zone sèche du Sri Lanka, ce qui rend l’ascension confortable presque toute l’année, avec janvier a avril généralement comme période la plus sèche et la plus chaude. Les orages d’après midi sont fréquents d’octobre a décembre ; les marches deviennent alors glissantes et le sommet est parfois ferme aux grimpeurs en cas de risque de foudre.\n\nQuelle que soit la saison, les matinées sont plus calmes et plus fraîches que les après midis, et la lumière sur la paroi rocheuse au lever du soleil est la plus belle de la journée pour les photographes.',
+        body: 'Sigiriya se trouve dans la zone sèche du Sri Lanka, ce qui rend l’ascension confortable presque toute l’année, avec janvier à avril généralement comme période la plus sèche et la plus chaude. Les orages d’après midi sont fréquents d’octobre à décembre ; les marches deviennent alors glissantes et le sommet est parfois fermé aux grimpeurs en cas de risque de foudre.\n\nQuelle que soit la saison, les matinées sont plus calmes et plus fraîches que les après midis, et la lumière sur la paroi rocheuse au lever du soleil est la plus belle de la journée pour les photographes.',
       },
       {
         title: 'Sites à combiner aux alentours',
-        body: 'Le temple des grottes de Dambulla n’est qu’a vingt minutes de route et se combine naturellement avec Sigiriya en une seule journée. Le rocher de Pidurangala, juste en face, offre une escalade plus rudimentaire mais sans doute la plus belle vue sur la forteresse elle même, surtout au coucher du soleil.\n\nLes parcs nationaux de Minneriya et Kaudulla, à 30-45 minutes au nord, sont réputés pour « le rassemblement » de grands troupeaux d’éléphants sauvages le long de leurs rives, surtout de juillet a octobre, tandis que Kandy se trouve à deux heures de route confortables au sud pour ceux qui poursuivent vers les hautes terres.',
+        body: 'Le temple des grottes de Dambulla n’est qu’à vingt minutes de route et se combine naturellement avec Sigiriya en une seule journée. Le rocher de Pidurangala, juste en face, offre une escalade plus rudimentaire mais sans doute la plus belle vue sur la forteresse elle même, surtout au coucher du soleil.\n\nLes parcs nationaux de Minneriya et Kaudulla, à 30 à 45 minutes au nord, sont réputés pour « le rassemblement » de grands troupeaux d’éléphants sauvages le long de leurs rives, surtout de juillet à octobre, tandis que Kandy se trouve à deux heures de route confortables au sud pour ceux qui poursuivent vers les hautes terres.',
       },
       {
         title: 'Ou loger',
-        body: 'La ville de Sigiriya et les villages voisins d’Habarana et de Dambulla couvrent tous les budgets, des simples pensions familiales aux lodges de charme en pleine jungle, avec piscines face au rocher et chambres façon tente de safari. Plusieurs établissements d’Habarana sont conçus spécifiquement pour offrir une vue sur le rocher de Sigiriya des le petit déjeuner ou depuis leur terrasse en hauteur.\n\nReserver une chambre avec balcon oriente vers Sigiriya vaut le léger surcoût si vous comptez être de retour à l’hôtel en fin d’après midi le rocher change radicalement de couleur au coucher du soleil.',
+        body: 'La ville de Sigiriya et les villages voisins d’Habarana et de Dambulla couvrent tous les budgets, des simples pensions familiales aux lodges de charme en pleine jungle, avec piscines face au rocher et chambres façon tente de safari. Plusieurs établissements d’Habarana sont conçus spécifiquement pour offrir une vue sur le rocher de Sigiriya dès le petit déjeuner ou depuis leur terrasse en hauteur.\n\nRéserver une chambre avec balcon orienté vers Sigiriya vaut le léger surcoût si vous comptez être de retour à l’hôtel en fin d’après midi : le rocher change radicalement de couleur au coucher du soleil.',
       },
       {
         title: 'Se restaurer autour de Sigiriya',
-        body: 'Le rice and curry reste presque partout le choix honnête et fiable : une montagne de riz accompagnée de cinq ou six petits currys, du dhal à la betterave en passant par le « jungle chicken », avec papadam et un trait de citron vert. Plusieurs restaurants le long de la route entre Dambulla et Sigiriya proposent des buffets penses pour les groupes en excursion d’une journée pratiques, mais rarement le repas le plus mémorable du secteur.\n\nPour plus de calme, quelques lodges d’Habarana organisent des diners en plein air avec vue sur les rizières, parfois accompagnés de percussions traditionnelles mieux vaut réserver à l’avance en haute saison.',
+        body: 'Le riz et curry reste presque partout le choix honnête et fiable : une montagne de riz accompagnée de cinq ou six petits currys, du dhal à la betterave en passant par le « jungle chicken », avec papadam et un trait de citron vert. Plusieurs restaurants le long de la route entre Dambulla et Sigiriya proposent des buffets pensés pour les groupes en excursion d’une journée, pratiques, mais rarement le repas le plus mémorable du secteur.\n\nPour plus de calme, quelques lodges d’Habarana organisent des dîners en plein air avec vue sur les rizières, parfois accompagnés de percussions traditionnelles : mieux vaut réserver à l’avance en haute saison.',
       },
     ],
     faq: [
       {
-        q: 'Combien de temps faut il pour grimper le rocher de Sigiriya ?',
+        q: 'Quelle durée pour grimper le rocher de Sigiriya ?',
         a: 'La plupart des visiteurs mettent 60 à 90 minutes pour atteindre le sommet, et un temps similaire pour redescendre, sans compter la visite des jardins aquatiques au pied du rocher. Prévoyez une demi journée en tout si vous souhaitez aussi explorer les jardins tranquillement.',
       },
       {
-        q: 'L’ascension de Sigiriya est elle difficile ?',
-        a: 'C’est une montée régulière, parfois raide, sur des marches en pierre et des escaliers métalliques, plutôt qu’une randonnée technique, accessible à la plupart des voyageurs en forme raisonnable. Le dernier escalier en spirale a claire voie et les passages exposés du sommet sont ce qui affecte le plus les personnes sujettes au vertige.',
+        q: 'L’ascension de Sigiriya est difficile ?',
+        a: 'C’est une montée régulière, parfois raide, sur des marches en pierre et des escaliers métalliques, plutôt qu’une randonnée technique, accessible à la plupart des voyageurs en forme raisonnable. Le dernier escalier en spirale à claire voie et les passages exposés du sommet sont ce qui affecte le plus les personnes sujettes au vertige.',
       },
       {
         q: 'Sigiriya ou Pidurangala : lequel grimper ?',
@@ -242,25 +248,30 @@ export const SIGIRIYA_DEST: ArticleContent = {
         a: 'Les visiteurs étrangers paient un tarif d’entrée distinct, plus élevé que celui des visiteurs locaux, réglable en USD ou en LKR au guichet. Les tarifs sont révisés périodiquement par le Central Cultural Fund ; il vaut mieux confirmer le montant actuel avec votre chauffeur guide avant d’arriver.',
       },
       {
-        q: 'Peut on visiter Sigiriya en excursion d’une journée ?',
-        a: 'Ouiigiriya est une excursion privée d’une journée très prisée depuis Kandy, Habarana, Dambulla ou même Negombo, généralement combinée avec le temple des grottes de Dambulla et, selon l’itinéraire, un safari aux éléphants sauvages à Minneriya ou Kaudulla.',
+        q: 'Sigiriya se visite en excursion d’une journée ?',
+        a: 'Oui. Sigiriya est une excursion privée d’une journée très prisée depuis Kandy, Habarana, Dambulla ou même Negombo, généralement combinée avec le temple des grottes de Dambulla et, selon l’itinéraire, un safari aux éléphants sauvages à Minneriya ou Kaudulla.',
       },
       {
         q: 'Ou se trouve Sigiriya ?',
-        a: 'Sigiriya se trouve dans le Triangle culturel, à l’intérieur des terres au nord de Colombo. Le trajet depuis Colombo où l’aéroport dure en général quatre à cinq heures en voiture privée, et environ deux heures depuis Kandy. Nous n’utilisons pas le train comme transfert principal.',
+        a: 'Sigiriya se trouve dans le Triangle culturel, à l’intérieur des terres au nord de Colombo. Le trajet depuis Colombo ou l’aéroport dure en général quatre à cinq heures en voiture privée, et environ deux heures depuis Kandy. Nous n’utilisons pas le train comme transfert principal.',
       },
       {
-        q: 'Sigiriya est il le Lion Rock ?',
+        q: 'Sigiriya et Lion Rock, même site ?',
         a: 'Oui. Lion Rock, le rocher du lion et Sigiriya désignent la même forteresse. La visite comprend l’ascension, les jardins d’eau et, en option, Pidurangala.',
       },
+      {
+        q: 'Comment réserver directement un circuit privé avec Sigiriya ?',
+        a: 'Envoyez vos dates par le formulaire ou par WhatsApp. Notre équipe locale au Sri Lanka prépare l’itinéraire, le chauffeur et les hôtels, puis vous envoie un devis gratuit. Vous réservez directement chez nous, sans intermédiaire.',
+      },
     ],
-    ctaTitle: 'Prêt à grimper Sigiriya ?',
-    ctaBody: 'Nos excursions privées et climatisees combinent Sigiriya avec le temple des grottes de Dambulla et, en option, un safari aux éléphants sauvages avec un chauffeur guide francophone ou anglophone qui gère la conduite, le timing et les billets pour que vous puissiez vous concentrer sur l’ascension.',
-    ctaLabel: 'Organiser votre excursion à Sigiriya',
+    ctaTitle: 'Réservez directement votre circuit privé : Sigiriya',
+    ctaBody: 'Nos excursions privées et climatisées combinent Sigiriya avec le temple des grottes de Dambulla et, en option, un safari aux éléphants sauvages avec un chauffeur guide francophone ou anglophone qui gère la conduite, le timing et les billets pour que vous puissiez vous concentrer sur l’ascension. Réservez directement auprès de notre équipe locale : devis gratuit, chauffeur et guide, sans intermédiaire.',
+    ctaLabel: 'Demander un devis gratuit',
     relatedTours: [
       { pageId: 'sigiriyaDay', label: 'Excursion d’une journée à Sigiriya' },
       { pageId: 'tour7', label: 'Circuit privé de 7 jours au Sri Lanka' },
       { pageId: 'tour5', label: 'Circuit de 5 jours au Sri Lanka' },
+      { pageId: 'tours', label: 'Tous nos circuits privés au Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destDambulla', label: 'Temple des grottes de Dambulla' },
@@ -274,32 +285,32 @@ export const SIGIRIYA_DEST: ArticleContent = {
 
   it: {
     h1: 'Lion Rock Sri Lanka: Sigiriya, fortezza del Triangolo Culturale',
-    lead: 'Un monolite di granito alto 200 metri, coronato da un palazzo reale del V secolo: Sigiriya e il luogo più fotografato dello Sri Lanka è uno dei pochi posti al mondo dove si sale attraverso la bocca di un leone per raggiungere una sala del trono tra le nuvole.',
+    lead: 'Un monolite di granito alto 200 metri, coronato da un palazzo reale del V secolo: Sigiriya è il luogo più fotografato dello Sri Lanka e uno dei pochi posti al mondo dove si sale attraverso la bocca di un leone per raggiungere una sala del trono tra le nuvole.',
     heroAlt: 'Terrazza delle zampe di leone e scalinata alla base di Sigiriya',
     sections: [
       {
         title: 'Un palazzo nato dalla paura e dall’ambizione',
-        body: 'Il re Kashyapa I scelse questo sperone di roccia come capitale nel 477 d.C., dopo aver usurpato il trono al padre ed essere fuggito dall’ira del fratellastro Moggallana. In appena undici anni i suoi architetti trasformarono la roccia nuda in un palazzo del piacere fortificato, circondato da fossati, bastioni e giardini che funzionano ancora esattamente come progettati 1.500 anni fa.\n\nKashyapa non ebbe molto tempo per goderselo. Moggallana torno con un esercito nel 495 d.C. e, secondo la leggenda, Kashyapa si tolse la vita sul campo di battaglia ai piedi della fortezza piuttosto che essere catturato. Sigiriya passo poi ai monaci buddhisti e fu lentamente inghiottita dalla foresta, finché non venne riscoperta nell’Ottocento da topografi britannici.',
+        body: 'Il re Kashyapa I scelse questo sperone di roccia come capitale nel 477 d.C., dopo aver usurpato il trono al padre ed essere fuggito dall’ira del fratellastro Moggallana. In appena undici anni i suoi architetti trasformarono la roccia nuda in un palazzo del piacere fortificato, circondato da fossati, bastioni e giardini che funzionano ancora esattamente come progettati 1.500 anni fa.\n\nKashyapa non ebbe molto tempo per goderselo. Moggallana tornò con un esercito nel 495 d.C. e, secondo la leggenda, Kashyapa si tolse la vita sul campo di battaglia ai piedi della fortezza piuttosto che essere catturato. Sigiriya passò poi ai monaci buddhisti e fu lentamente inghiottita dalla foresta, finché non venne riscoperta nell’Ottocento da topografi britannici.',
       },
       {
         title: 'Affreschi, graffiti e il muro degli specchi',
-        body: 'A meta altezza, una nicchia riparata nella roccia conserva ancora alcune delle originali “damigelle di Sigiriya”igure a seno scoperto, simili ad apsara, dipinte con pigmenti minerali la cui vivacità cromatica sorprende ancora dopo quindici secoli. Solo una parte della galleria originale e sopravvissuta; il resto e andato perduto molto prima dell’inizio dei restauri.\n\nSubito dopo gli affreschi si estende il Muro degli Specchi, un tempo levigato al punto da riflettere l’immagine dei passanti. Tra il VII e il XIII secolo i visitatori vi incisero brevi versi i più antichi graffiti conosciuti dello Sri Lanka per elogiare gli affreschi o semplicemente per ricordare il proprio passaggio. Alcune di queste iscrizioni sono ancora leggibili oggi.',
+        body: 'A metà altezza, una nicchia riparata nella roccia conserva ancora alcune delle originali “damigelle di Sigiriya”, figure a seno scoperto, simili ad apsara, dipinte con pigmenti minerali la cui vivacità cromatica sorprende ancora dopo quindici secoli. Solo una parte della galleria originale è sopravvissuta; il resto è andato perduto molto prima dell’inizio dei restauri.\n\nSubito dopo gli affreschi si estende il Muro degli Specchi, un tempo levigato al punto da riflettere l’immagine dei passanti. Tra il VII e il XIII secolo i visitatori vi incisero brevi versi, i più antichi graffiti conosciuti dello Sri Lanka, per elogiare gli affreschi o semplicemente per ricordare il proprio passaggio. Alcune di queste iscrizioni sono ancora leggibili oggi.',
       },
       {
         title: 'Cosa fare a Sigiriya',
-        body: 'La salita alla roccia richiede alla maggior parte dei visitatori 60-90 minuti in ciascuna direzione, tra gradini in pietra e scale metalliche, incluse le celebri scale a chiocciola fissate direttamente alla parete rocciosa, appena dopo le enormi zampe di leone che una volta affiancavano l’ingresso. In cima si trovano le fondamenta del palazzo di Kashyapa, una vasca reale scavata nella roccia e una vista che si estende per chilometri in ogni direzione.\n\nAi piedi della roccia, i giardini d’acqua sono di per se un’opera di ingegneria: vasche simmetriche, fontane che tornano a zampillare dopo la pioggia sfruttando solo la gravità, e un giardino di massi usato per la meditazione dai monaci molto prima dell’arrivo di Kashyapa. Molti viaggiatori abbinano la salita a un tour del villaggio in carro trainato da buoi e catamarano, o a un safari tra gli elefanti selvatici nelle vicinanze.',
+        body: 'La salita alla roccia richiede alla maggior parte dei visitatori 60 a 90 minuti in ciascuna direzione, tra gradini in pietra e scale metalliche, incluse le celebri scale a chiocciola fissate direttamente alla parete rocciosa, appena dopo le enormi zampe di leone che una volta affiancavano l’ingresso. In cima si trovano le fondamenta del palazzo di Kashyapa, una vasca reale scavata nella roccia e una vista che si estende per chilometri in ogni direzione.\n\nAi piedi della roccia, i giardini d’acqua sono di per sé un’opera di ingegneria: vasche simmetriche, fontane che tornano a zampillare dopo la pioggia sfruttando solo la gravità, e un giardino di massi usato per la meditazione dai monaci molto prima dell’arrivo di Kashyapa. Molti viaggiatori abbinano la salita a un tour del villaggio in carro trainato da buoi e catamarano, o a un safari tra gli elefanti selvatici nelle vicinanze.',
       },
       {
         title: 'Consigli pratici per la visita',
-        body: 'Se possibile, arrivate tra le 6:30 e le 7:00. I cancelli aprono presto, le scale sono molto meno affollate e si evitano sia il caldo di mezzogiorno che l’afflusso dei bus turistici intorno alle 10-11. L’ultimo tratto della salita non offre alcuna ombra, quindi cappello, acqua e scarpe adeguate contano qui più che in quasi ogni altro sito dello Sri Lanka.\n\nLa salita non e tecnicamente difficile, ma e esposta: scalinate strette e a grigliato fissate a una parete rocciosa non sono l’ideale per chi soffre di vertigini o per bambini piccoli senza supervisione. I biglietti dei visitatori stranieri vengono controllati a una biglietteria arretrata rispetto alla roccia, e una guida autorizzata all’ingresso offre un contesto storico che la scarsa segnaletica in loco non fornisce.',
+        body: 'Se possibile, arrivate tra le 6:30 e le 7:00. I cancelli aprono presto, le scale sono molto meno affollate e si evitano sia il caldo di mezzogiorno che l’afflusso dei bus turistici intorno alle 10 a 11. L’ultimo tratto della salita non offre alcuna ombra, quindi cappello, acqua e scarpe adeguate contano qui più che in quasi ogni altro sito dello Sri Lanka.\n\nLa salita non è tecnicamente difficile, ma è esposta: scalinate strette e a grigliato fissate a una parete rocciosa non sono l’ideale per chi soffre di vertigini o per bambini piccoli senza supervisione. I biglietti dei visitatori stranieri vengono controllati a una biglietteria arretrata rispetto alla roccia, e una guida autorizzata all’ingresso offre un contesto storico che la scarsa segnaletica in loco non fornisce.',
       },
       {
         title: 'Clima e periodo migliore per la salita',
-        body: 'Sigiriya si trova nella zona secca dello Sri Lanka, quindi e scalabile comodamente quasi tutto l’anno, con gennaio aprile generalmente il periodo più secco è caldo. I temporali pomeridiani sono frequenti da ottobre a dicembre; i gradini di roccia diventano scivolosi sotto la pioggia e la vetta viene occasionalmente chiusa agli scalatori in caso di fulmini.\n\nIn qualsiasi stagione, le mattine sono più calme e fresche dei pomeriggi, e la luce sulla parete rocciosa all’alba e la migliore della giornata per le fotografie.',
+        body: 'Sigiriya si trova nella zona secca dello Sri Lanka, quindi è scalabile comodamente quasi tutto l’anno, con il periodo da gennaio ad aprile generalmente il più secco e caldo. I temporali pomeridiani sono frequenti da ottobre a dicembre; i gradini di roccia diventano scivolosi sotto la pioggia e la vetta viene occasionalmente chiusa agli scalatori in caso di fulmini.\n\nIn qualsiasi stagione, le mattine sono più calme e fresche dei pomeriggi, e la luce sulla parete rocciosa all’alba è la migliore della giornata per le fotografie.',
       },
       {
         title: 'Attrazioni nei dintorni da abbinare',
-        body: 'Il tempio delle grotte di Dambulla e a venti minuti di auto e si abbina naturalmente a Sigiriya in un’unica giornata. La roccia di Pidurangala, proprio di fronte, offre una scalata più rustica ma probabilmente la vista migliore sulla fortezza stessa, specialmente al tramonto.\n\nI parchi nazionali di Minneriya e Kaudulla, a circa 30-45 minuti a nord, sono noti per “the gathering” grandi mandrie di elefanti selvatici lungo le rive dei loro bacini, soprattutto da luglio a ottobre mentre Kandy si trova a due comode ore di auto verso sud per chi prosegue verso l’entroterra collinare.',
+        body: 'Il tempio delle grotte di Dambulla è a venti minuti di auto e si abbina naturalmente a Sigiriya in un’unica giornata. La roccia di Pidurangala, proprio di fronte, offre una scalata più rustica ma probabilmente la vista migliore sulla fortezza stessa, specialmente al tramonto.\n\nI parchi nazionali di Minneriya e Kaudulla, a circa 30 a 45 minuti a nord, sono noti per il grande raduno: mandrie di elefanti selvatici lungo le rive dei loro bacini, soprattutto da luglio a ottobre. Kandy si trova a due comode ore di auto verso sud per chi prosegue verso l’entroterra collinare.',
       },
       {
         title: 'Dove alloggiare',
@@ -307,46 +318,51 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         title: 'Dove mangiare vicino a Sigiriya',
-        body: 'Il rice and curry resta quasi ovunque la scelta onesta è sicura una montagna di riso con cinque o sei piccoli curry, dal dhal alla barbabietola fino al “jungle chicken”, accompagnati da papadam e una spruzzata di lime. Diversi ristoranti lungo la strada tra Dambulla e Sigiriya offrono pranzi a buffet pensati per i gruppi in gita giornalieraomodi, ma raramente il pasto più memorabile della zona.\n\nPer qualcosa di più tranquillo, alcuni lodge di Habarana organizzano cene all’aperto con vista sulle risaie, a volte accompagnate da percussioni tradizionalie la pena prenotare in anticipo nell’alta stagione.',
+        body: 'Il riso e curry resta quasi ovunque la scelta onesta e sicura: una montagna di riso con cinque o sei piccoli curry, dal dhal alla barbabietola fino al “jungle chicken”, accompagnati da papadam e una spruzzata di lime. Diversi ristoranti lungo la strada tra Dambulla e Sigiriya offrono pranzi a buffet pensati per i gruppi in gita giornaliera, comodi, ma raramente il pasto più memorabile della zona.\n\nPer qualcosa di più tranquillo, alcuni lodge di Habarana organizzano cene all’aperto con vista sulle risaie, a volte accompagnate da percussioni tradizionali. Vale la pena prenotare in anticipo nell’alta stagione.',
       },
     ],
     faq: [
       {
         q: 'Quanto tempo ci vuole per salire sulla roccia di Sigiriya?',
-        a: 'La maggior parte dei visitatori impiega 60-90 minuti per raggiungere la cima e un tempo simile per scendere, oltre al tempo per visitare i giardini d’acqua alla base. Calcolate mezza giornata in totale se volete esplorare bene anche i giardini.',
+        a: 'La maggior parte dei visitatori impiega 60 a 90 minuti per raggiungere la cima e un tempo simile per scendere, oltre al tempo per visitare i giardini d’acqua alla base. Calcolate mezza giornata in totale se volete esplorare bene anche i giardini.',
       },
       {
-        q: 'La salita a Sigiriya e difficile?',
-        a: 'E una salita costante, a tratti impegnativa, su gradini in pietra e scale metalliche, più che un’escursione tecnica, gestibile dalla maggior parte dei viaggiatori in discrete condizioni fisiche. L’ultima scala a chiocciola a grigliato aperta e i tratti esposti in cima sono ciò che più influisce su chi soffre di vertigini.',
+        q: 'La salita a Sigiriya è difficile?',
+        a: 'È una salita costante, a tratti impegnativa, su gradini in pietra e scale metalliche, più che un’escursione tecnica, gestibile dalla maggior parte dei viaggiatori in discrete condizioni fisiche. L’ultima scala a chiocciola a grigliato aperta e i tratti esposti in cima sono ciò che più influisce su chi soffre di vertigini.',
       },
       {
         q: 'Sigiriya o Pidurangala: quale scalare?',
-        a: 'Sigiriya offre gli affreschi, le zampe di leone e le rovine del palazzo; Pidurangala e una scalata più breve e rustica che regala la migliore fotografia della roccia di Sigiriya stessa, specialmente al tramonto. Molti viaggiatori con due giorni a disposizione fanno entrambe.',
+        a: 'Sigiriya offre gli affreschi, le zampe di leone e le rovine del palazzo; Pidurangala è una scalata più breve e rustica che regala la migliore fotografia della roccia di Sigiriya stessa, specialmente al tramonto. Molti viaggiatori con due giorni a disposizione fanno entrambe.',
       },
       {
-        q: 'Qual e il prezzo del biglietto d’ingresso a Sigiriya?',
+        q: 'Qual è il prezzo del biglietto d’ingresso a Sigiriya?',
         a: 'I visitatori stranieri pagano una tariffa d’ingresso separata, più alta rispetto ai visitatori locali, saldabile in USD o LKR alla biglietteria. Le tariffe vengono aggiornate periodicamente dal Central Cultural Fund, quindi conviene confermare l’importo attuale con il proprio autista guida prima dell’arrivo.',
       },
       {
         q: 'Si può visitare Sigiriya in una gita di un giorno?',
-        a: 'Si Sigiriya e una gita privata di un giorno molto richiesta da Kandy, Habarana, Dambulla o anche Negombo, solitamente combinata con il tempio delle grotte di Dambulla e, in alcuni itinerari, con un safari tra gli elefanti selvatici a Minneriya o Kaudulla.',
+        a: 'Sì, Sigiriya è una gita privata di un giorno molto richiesta da Kandy, Habarana, Dambulla o anche Negombo, solitamente combinata con il tempio delle grotte di Dambulla e, in alcuni itinerari, con un safari tra gli elefanti selvatici a Minneriya o Kaudulla.',
       },
       {
         q: 'Dove si trova Sigiriya?',
         a: 'Sigiriya si trova nel Triangolo Culturale, nell’entroterra a nord di Colombo. In auto privata servono di solito quattro o cinque ore da Colombo o dall’aeroporto, e circa due ore da Kandy. Non usiamo il treno come trasferimento principale.',
       },
       {
-        q: 'Sigiriya e il Lion Rock?',
-        a: 'Si. Lion Rock, la roccia del leone e Sigiriya indicano la stessa fortezza. La visita comprende la salita, i giardini d’acqua e, se volete, Pidurangala.',
+        q: 'Sigiriya è il Lion Rock?',
+        a: 'Sì. Lion Rock, la roccia del leone e Sigiriya indicano la stessa fortezza. La visita comprende la salita, i giardini d’acqua e, se volete, Pidurangala.',
+      },
+      {
+        q: 'Come posso prenotare direttamente un tour privato che include Sigiriya?',
+        a: 'Inviateci le date dal modulo o su WhatsApp. Il nostro team locale in Sri Lanka prepara itinerario, autista e hotel e vi manda un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
       },
     ],
-    ctaTitle: 'Pronti a scalare Sigiriya?',
-    ctaBody: 'I nostri tour privati con auto climatizzata abbinano Sigiriya al tempio delle grotte di Dambulla e, come opzione, a un safari tra gli elefanti selvaticion un autista guida che si occupa di guida, tempistiche e biglietti, lasciandovi liberi di concentrarvi sulla salita.',
-    ctaLabel: 'Organizza il tuo tour a Sigiriya',
+    ctaTitle: 'Prenotate direttamente il vostro tour privato: Sigiriya',
+    ctaBody: 'I nostri tour privati con auto climatizzata abbinano Sigiriya al tempio delle grotte di Dambulla e, come opzione, a un safari tra gli elefanti selvatici. Con un autista guida che si occupa di guida, tempistiche e biglietti, lasciandovi liberi di concentrarvi sulla salita. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista e guida, senza intermediari.',
+    ctaLabel: 'Richiedi un preventivo gratuito',
     relatedTours: [
       { pageId: 'sigiriyaDay', label: 'Tour di un giorno a Sigiriya' },
       { pageId: 'tour7', label: 'Tour privato di 7 giorni in Sri Lanka' },
       { pageId: 'tour5', label: 'Tour di 5 giorni in Sri Lanka' },
+      { pageId: 'tours', label: 'Tutti i nostri tour privati in Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destDambulla', label: 'Tempio delle grotte di Dambulla' },
@@ -360,24 +376,24 @@ export const SIGIRIYA_DEST: ArticleContent = {
 
   es: {
     h1: 'Lion Rock Sri Lanka: Sigiriya, fortaleza del Triángulo Cultural',
-    lead: 'Un monolito de granito de 200 metros coronado por un palacio real del siglo V: Sigiriya es el lugar más fotografiado de Sri Lanka y uno de los pocos sitios del mundo donde se sube atravesando la boca de un leon para llegar a una sala del trono entre las nubes.',
-    heroAlt: 'Terraza de las patas del leon y escalera al pie de Sigiriya',
+    lead: 'Un monolito de granito de 200 metros coronado por un palacio real del siglo V: Sigiriya es el lugar más fotografiado de Sri Lanka y uno de los pocos sitios del mundo donde se sube atravesando la boca de un león para llegar a una sala del trono entre las nubes.',
+    heroAlt: 'Terraza de las patas del león y escalera al pie de Sigiriya',
     sections: [
       {
         title: 'Un palacio nacido del miedo y la ambición',
-        body: 'El rey Kashyapa I eligió esta roca como capital en el año 477, tras usurpar el trono a su padre y huir de la ira de su hermanastro Moggallana. En solo once años, sus constructores convirtieron la roca desnuda en un palacio de placer fortificado, rodeado de fosos, murallas y jardines que aun funcionan exactamente como fueron diseñados hace 1.500 años.\n\nKashyapa apenas tuvo tiempo de disfrutarlo. Moggallana regreso con un ejército en el año 495 y, según la leyenda, Kashyapa se quito la vida en el campo de batalla al pie de la fortaleza antes que ser capturado. Sigiriya paso después a manos de monjes budistas y fue engullida poco a poco por la selva, hasta que topografos británicos la redescubrieron en el siglo XIX.',
+        body: 'El rey Kashyapa I eligió esta roca como capital en el año 477, tras usurpar el trono a su padre y huir de la ira de su hermanastro Moggallana. En solo once años, sus constructores convirtieron la roca desnuda en un palacio de placer fortificado, rodeado de fosos, murallas y jardines que aun funcionan exactamente como fueron diseñados hace 1.500 años.\n\nKashyapa apenas tuvo tiempo de disfrutarlo. Moggallana regresó con un ejército en el año 495 y, según la leyenda, Kashyapa se quitó la vida en el campo de batalla al pie de la fortaleza antes que ser capturado. Sigiriya pasó después a manos de monjes budistas y fue engullida poco a poco por la selva, hasta que topógrafos británicos la redescubrieron en el siglo XIX.',
       },
       {
         title: 'Frescos, grafitis y el muro de los espejos',
-        body: 'A media altura, un hueco resguardado en la roca conserva todavía varias de las «damiselas de Sigiriya» originales: figuras de pecho descubierto, similares a apsaras, pintadas con pigmentos minerales cuya viveza aun sorprende quince siglos después. Solo una fracción de la galería original ha sobrevivido; el resto se perdió mucho antes de que comenzara la conservación.\n\nJusto después de los frescos se extiende el Muro de los Espejos, en su día pulido hasta reflejar el rostro de quien pasaba junto a el. Entre los siglos VII y XIII, los visitantes grababan breves versos en ellos grafitis más antiguos conocidos de Sri Lanka— alabando los frescos o simplemente dejando constancia de su visita. Algunas de estas inscripciones aun pueden leerse hoy.',
+        body: 'A media altura, un hueco resguardado en la roca conserva todavía varias de las «damiselas de Sigiriya» originales: figuras de pecho descubierto, similares a apsaras, pintadas con pigmentos minerales cuya viveza aun sorprende quince siglos después. Solo una fracción de la galería original ha sobrevivido; el resto se perdió mucho antes de que comenzara la conservación.\n\nJusto después de los frescos se extiende el Muro de los Espejos, en su día pulido hasta reflejar el rostro de quien pasaba junto a él. Entre los siglos VII y XIII, los visitantes grababan breves versos (los grafitis más antiguos conocidos de Sri Lanka) alabando los frescos o simplemente dejando constancia de su visita. Algunas de estas inscripciones aun pueden leerse hoy.',
       },
       {
-        title: 'Que hacer en Sigiriya',
-        body: 'Subir la roca requiere a la mayoría de los visitantes entre 60 y 90 minutos en cada sentido, por una combinación de escalones de piedra y escaleras metálicas, incluida la famosa escalera de caracol atornillada a la ladera junto a las enormes garras de leon que antaño flanqueaban la entrada. En la cima se conservan los cimientos del palacio de Kashyapa, una piscina real excavada en la roca y vistas que alcanzan varios kilómetros en todas direcciones.\n\nEn la base, los jardines de agua son en si mismos una obra de ingeniería: estanques simétricos, fuentes que vuelven a brotar tras la lluvia solo por gravedad, y un jardín de rocas usado para la meditación por monjes mucho antes de la llegada de Kashyapa. Muchos viajeros combinan la subida con un recorrido por la aldea en carro de bueyes y catamaran, o con un safari de elefantes salvajes cercano.',
+        title: 'Qué hacer en Sigiriya',
+        body: 'Subir la roca requiere a la mayoría de los visitantes entre 60 y 90 minutos en cada sentido, por una combinación de escalones de piedra y escaleras metálicas, incluida la famosa escalera de caracol atornillada a la ladera junto a las enormes garras de león que antaño flanqueaban la entrada. En la cima se conservan los cimientos del palacio de Kashyapa, una piscina real excavada en la roca y vistas que alcanzan varios kilómetros en todas direcciones.\n\nEn la base, los jardines de agua son en sí mismos una obra de ingeniería: estanques simétricos, fuentes que vuelven a brotar tras la lluvia solo por gravedad, y un jardín de rocas usado para la meditación por monjes mucho antes de la llegada de Kashyapa. Muchos viajeros combinan la subida con un recorrido por la aldea en carro de bueyes y catamarán, o con un safari de elefantes salvajes cercano.',
       },
       {
         title: 'Consejos prácticos para la visita',
-        body: 'Llegue, si puede, entre las 6:30 y las 7:00 de la mañana. Las puertas abren temprano, las escaleras están mucho menos concurridas y se evita tanto el calor del mediodía como la avalancha de autobuses turísticos, que llega hacia las 10-11. El tramo final no ofrece nada de sombra, así que sombrero, agua y calzado adecuado importan aqui más que en casi cualquier otro lugar de Sri Lanka.\n\nLa subida no es técnicamente difícil, pero si expuesta: las escaleras estrechas de rejilla atornilladas a la roca no son el lugar ideal para quien teme las alturas ni para niños pequeños sin supervisión. Las entradas de los visitantes extranjeros se revisan en una taquilla algo alejada de la roca, y un guía licenciado en la entrada aporta un contexto histórico que la escasa señalización del lugar no ofrece.',
+        body: 'Llegue, si puede, entre las 6:30 y las 7:00 de la mañana. Las puertas abren temprano, las escaleras están mucho menos concurridas y se evita tanto el calor del mediodía como la avalancha de autobuses turísticos, que llega hacia las 10 a 11. El tramo final no ofrece nada de sombra, así que sombrero, agua y calzado adecuado importan aquí más que en casi cualquier otro lugar de Sri Lanka.\n\nLa subida no es técnicamente difícil, pero sí expuesta: las escaleras estrechas de rejilla atornilladas a la roca no son el lugar ideal para quien teme las alturas ni para niños pequeños sin supervisión. Las entradas de los visitantes extranjeros se revisan en una taquilla algo alejada de la roca, y un guía licenciado en la entrada aporta un contexto histórico que la escasa señalización del lugar no ofrece.',
       },
       {
         title: 'Clima y mejor época para subir',
@@ -385,54 +401,59 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         title: 'Atracciones cercanas para combinar',
-        body: 'El templo de las cuevas de Dambulla está a solo veinte minutos en coche y combina de forma natural con Sigiriya en un mismo día. La roca de Pidurangala, justo enfrente, ofrece una escalada más rústica, pero probablemente la mejor vista de la propia fortaleza, sobre todo al atardecer.\n\nLos parques nacionales de Minneriya y Kaudulla, a unos 30-45 minutos al norte, son conocidos por «the gathering»: grandes manadas de elefantes salvajes junto a sus embalses, especialmente entre julio y octubre, mientras que Kandy queda a dos horas cómodas en coche hacia el sur para quienes continúan hacia las tierras altas.',
+        body: 'El templo de las cuevas de Dambulla está a solo veinte minutos en coche y combina de forma natural con Sigiriya en un mismo día. La roca de Pidurangala, justo enfrente, ofrece una escalada más rústica, pero probablemente la mejor vista de la propia fortaleza, sobre todo al atardecer.\n\nLos parques nacionales de Minneriya y Kaudulla, a unos 30 a 45 minutos al norte, son conocidos por la gran concentración de elefantes: grandes manadas de elefantes salvajes junto a sus embalses, especialmente entre julio y octubre, mientras que Kandy queda a dos horas cómodas en coche hacia el sur para quienes continúan hacia las tierras altas.',
       },
       {
-        title: 'Donde alojarse',
+        title: 'Dónde alojarse',
         body: 'La localidad de Sigiriya y los cercanos pueblos de Habarana y Dambulla cubren todos los presupuestos, desde sencillas casas de huéspedes familiares hasta lodges boutique en plena selva con piscinas frente a la roca y habitaciones al estilo tienda de safari. Varios alojamientos en Habarana están diseñados específicamente para ofrecer vistas a la roca de Sigiriya desde el desayuno o desde la terraza.\n\nReservar una habitación con balcón orientado a Sigiriya merece el pequeño coste adicional si piensa estar de vuelta en el hotel a última hora de la tarde: la roca cambia de color de forma espectacular con la puesta de sol.',
       },
       {
-        title: 'Donde comer cerca de Sigiriya',
-        body: 'El rice and curry sigue siendo casi en todas partes la opción honesta y fiable: una montaña de arroz con cinco o seis currys pequeños, desde dhal y remolacha hasta «jungle chicken», con papadam y un toque de lima. Varios restaurantes en la carretera entre Dambulla y Sigiriya ofrecen bufes de mediodía pensados para grupos de excursión de un día: prácticos, aunque rara vez la comida más memorable de la zona.\n\nPara algo más tranquilo, algunos lodges de Habarana organizan cenas al aire libre con vistas a los arrozales, a veces con percusión tradicional; conviene reservar con antelación en temporada alta.',
+        title: 'Dónde comer cerca de Sigiriya',
+        body: 'El arroz con curry sigue siendo casi en todas partes la opción honesta y fiable: una montaña de arroz con cinco o seis currys pequeños, desde dhal y remolacha hasta pollo de la selva, con papadam y un toque de lima. Varios restaurantes en la carretera entre Dambulla y Sigiriya ofrecen bufes de mediodía pensados para grupos de excursión de un día: prácticos, aunque rara vez la comida más memorable de la zona.\n\nPara algo más tranquilo, algunos lodges de Habarana organizan cenas al aire libre con vistas a los arrozales, a veces con percusión tradicional; conviene reservar con antelación en temporada alta.',
       },
     ],
     faq: [
       {
-        q: 'Cuanto se tarda en subir a la roca de Sigiriya?',
+        q: '¿Cuánto se tarda en subir a la roca de Sigiriya?',
         a: 'La mayoría de los visitantes necesita entre 60 y 90 minutos para llegar a la cima y un tiempo similar para bajar, además del tiempo para recorrer los jardines de agua en la base. Reserve medio día en total si también quiere explorar bien los jardines.',
       },
       {
-        q: 'Es difícil subir a Sigiriya?',
+        q: '¿Es difícil subir a Sigiriya?',
         a: 'Es una subida constante, en tramos empinada, por escalones de piedra y escaleras metálicas, más que una caminata técnica, y resulta manejable para la mayoría de los viajeros con una forma física razonable. La última escalera de caracol abierta y los tramos expuestos de la cima son lo que más afecta a quienes tienen miedo a las alturas.',
       },
       {
-        q: 'Sigiriya o Pidurangala? Cual escalar?',
-        a: 'Sigiriya ofrece los frescos, las garras de leon y las ruinas del palacio; Pidurangala es una escalada más corta y rústica que regala la mejor fotografía de la propia roca de Sigiriya, especialmente al atardecer. Muchos viajeros con dos días hacen ambas.',
+        q: '¿Sigiriya o Pidurangala: cuál escalar?',
+        a: 'Sigiriya ofrece los frescos, las garras de león y las ruinas del palacio; Pidurangala es una escalada más corta y rústica que regala la mejor fotografía de la propia roca de Sigiriya, especialmente al atardecer. Muchos viajeros con dos días hacen ambas.',
       },
       {
-        q: 'Cual es el precio de la entrada a Sigiriya?',
+        q: '¿Cuál es el precio de la entrada a Sigiriya?',
         a: 'Los visitantes extranjeros pagan una entrada aparte, más elevada que la de los visitantes locales, que se paga en USD o LKR en la taquilla. Las tarifas las revisa periódicamente el Central Cultural Fund, así que conviene confirmar el precio actual con su chofer guía antes de llegar.',
       },
       {
-        q: 'Se puede visitar Sigiriya en una excursión de un día?',
-        a: 'Si: Sigiriya es una excursión privada de un día muy popular desde Kandy, Habarana, Dambulla o incluso Negombo, normalmente combinada con el templo de las cuevas de Dambulla y, en algunos itinerarios, un safari de elefantes salvajes en Minneriya o Kaudulla.',
+        q: '¿Se puede visitar Sigiriya en una excursión de un día?',
+        a: 'Sí: Sigiriya es una excursión privada de un día muy popular desde Kandy, Habarana, Dambulla o incluso Negombo, normalmente combinada con el templo de las cuevas de Dambulla y, en algunos itinerarios, un safari de elefantes salvajes en Minneriya o Kaudulla.',
       },
       {
-        q: 'Donde esta Sigiriya?',
+        q: '¿Dónde está Sigiriya?',
         a: 'Sigiriya está en el Triángulo Cultural, en el interior al norte de Colombo. En coche privado el trayecto desde Colombo o el aeropuerto suele durar de cuatro a cinco horas, y unas dos horas desde Kandy. No usamos el tren como traslado principal.',
       },
       {
-        q: 'Sigiriya es el Lion Rock?',
-        a: 'Si. Lion Rock, la roca del leon y Sigiriya son la misma fortaleza. La visita incluye la subida, los jardines de agua y, si se desea, Pidurangala.',
+        q: '¿Sigiriya es el Lion Rock?',
+        a: 'Sí. Lion Rock, la roca del león y Sigiriya son la misma fortaleza. La visita incluye la subida, los jardines de agua y, si se desea, Pidurangala.',
+      },
+      {
+        q: '¿Cómo reservo directamente un circuito privado que incluya Sigiriya?',
+        a: 'Envíenos sus fechas desde el formulario o por WhatsApp. Nuestro equipo local en Sri Lanka prepara itinerario, chófer y hoteles y le envía un presupuesto gratuito. Reserve directamente con nosotros, sin intermediarios.',
       },
     ],
-    ctaTitle: 'Listo para subir a Sigiriya?',
-    ctaBody: 'Nuestros tours privados con vehículo con aire acondicionado combinan Sigiriya con el templo de las cuevas de Dambulla y, opcionalmente, un safari de elefantes salvajes, con un chofer guía de habla inglesa que se encarga de la conducción, los horarios y las entradas para que usted solo tenga que concentrarse en la subida.',
-    ctaLabel: 'Planifique su tour a Sigiriya',
+    ctaTitle: 'Reserve directamente su circuito privado: Sigiriya',
+    ctaBody: 'Nuestros tours privados con vehículo con aire acondicionado combinan Sigiriya con el templo de las cuevas de Dambulla y, opcionalmente, un safari de elefantes salvajes, con un chofer guía de habla inglesa que se encarga de la conducción, los horarios y las entradas para que usted solo tenga que concentrarse en la subida. Reserve directamente con nuestro equipo local: presupuesto gratuito, chófer y guía, sin intermediarios.',
+    ctaLabel: 'Solicitar presupuesto gratuito',
     relatedTours: [
       { pageId: 'sigiriyaDay', label: 'Tour de un día a Sigiriya' },
       { pageId: 'tour7', label: 'Tour privado de 7 días por Sri Lanka' },
       { pageId: 'tour5', label: 'Tour de 5 días por Sri Lanka' },
+      { pageId: 'tours', label: 'Todos nuestros circuitos privados por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destDambulla', label: 'Templo de las cuevas de Dambulla' },
@@ -446,24 +467,24 @@ export const SIGIRIYA_DEST: ArticleContent = {
 
   pl: {
     h1: 'Lion Rock Sri Lanka: Sigiriya, skalna forteca Trójkąta Kulturowego',
-    lead: '200 metrowy granitowy monolit zwieńczony pałacem królewskim z V wieku  Sigiriya to najczęściej fotografowany zabytek Sri Lanki i jedno z niewielu miejsc na świecie, gdzie wchodzi się przez paszcze lwa, by dotrzeć do sali tronowej ukrytej w obłokach.',
+    lead: '200 metrowy granitowy monolit zwieńczony pałacem królewskim z V wieku: Sigiriya to najczęściej fotografowany zabytek Sri Lanki i jedno z niewielu miejsc na świecie, gdzie wchodzi się przez paszczę lwa, by dotrzeć do sali tronowej ukrytej w obłokach.',
     heroAlt: 'Taras lwich łap i schody u podstawy skały Sigiriya',
     sections: [
       {
         title: 'Pałac zbudowany na strachu i ambicji',
-        body: 'Król Kasjapa I wybrał te skale jako stolice w 477 roku n.e., po obaleniu ojca i ucieczce przed gniewem przyrodniego brata Moggalliany. W ciągu jedenastu lat jego budowniczowie zamienili naga skale w ufortyfikowany pałac przyjemności, otoczony fosami, murami i ogrodami, które wciąż działają tak, jak zaprojektowano je 1500 lat temu.\n\nKasjapa niedługo się nim radowal. W 495 roku Moggalliana wrócił z wojskiem, a według legendy Kasjapa odebrał sobie życie na polu bitwy u stop fortecy, nie chcąc dostać się do niewoli. Sigiriya trafiła później w ręce buddyjskich mnichów, a potem powoli pochłonął ja las, aż w XIX wieku odkryli ja na nowo brytyjscy geodeci.',
+        body: 'Król Kasjapa I wybrał tę skałę jako stolicę w 477 roku n.e., po obaleniu ojca i ucieczce przed gniewem przyrodniego brata Moggalliany. W ciągu jedenastu lat jego budowniczowie zamienili nagą skałę w ufortyfikowany pałac przyjemności, otoczony fosami, murami i ogrodami, które wciąż działają tak, jak zaprojektowano je 1500 lat temu.\n\nKasjapa niedługo się nim radował. W 495 roku Moggalliana wrócił z wojskiem, a według legendy Kasjapa odebrał sobie życie na polu bitwy u stop fortecy, nie chcąc dostać się do niewoli. Sigiriya trafiła później w ręce buddyjskich mnichów, a potem powoli pochłonął ją las, aż w XIX wieku odkryli ją na nowo brytyjscy geodeci.',
       },
       {
         title: 'Freski, graffiti i mur zwierciadlany',
-        body: 'W połowie wysokości skały oslonieta wnęka wciąż skrywa kilka z oryginalnych „dziewic z Sigiriyi”  polnagich postaci przypominających apsary, namalowanych mineralnymi pigmentami, których zywosc barw zaskakuje nawet po piętnastu wiekach. Zachował się tylko fragment pierwotnej galerii; resztę utracono na długo przed rozpoczęciem prac konserwatorskich.\n\nTuz za freskami ciągnie się Mur Zwierciadlany, kiedyś wypolerowany na tyle, by odbijać twarze przechodzących. Między VII a XIII wiekiem odwiedzający wyryli na nim krótkie wersy  najstarsze znane graffiti Sri Lanki  wychwalajac freski lub po prostu zaznaczając swoją obecność. Część tych inskrypcji można odczytać do dziś.',
+        body: 'W połowie wysokości skały osłonięta wnęka wciąż skrywa kilka z oryginalnych „dziewic z Sigiriyi”, półnagich postaci przypominających apsary, namalowanych mineralnymi pigmentami, których żywość barw zaskakuje nawet po piętnastu wiekach. Zachował się tylko fragment pierwotnej galerii; resztę utracono na długo przed rozpoczęciem prac konserwatorskich.\n\nTuż za freskami ciągnie się Mur Zwierciadlany, kiedyś wypolerowany na tyle, by odbijać twarze przechodzących. Między VII a XIII wiekiem odwiedzający wyryli na nim krótkie wersy (najstarsze znane graffiti Sri Lanki), wychwalając freski lub po prostu zaznaczając swoją obecność. Część tych inskrypcji można odczytać do dziś.',
       },
       {
         title: 'Co robić w Sigiriyi',
-        body: 'Wejście na szczyt zajmuje większości zwiedzających 60 do 90 minut w każda stronę, po kombinacji kamiennych schodów i metalowych konstrukcji, w tym słynnych spiralnych schodów przykreconych do skalnej ściany, tuż za ogromnymi lwimi łapami, które kiedyś flankowaly wejście. Na szczycie zachowały się fundamenty pałacu Kasjapy, wykuty w skale królewski basen oraz widoki rozciągające się na wiele kilometrów w każda stronę.\n\nU podstawy skały ogrody wodne są samodzielnym cudem inżynierii: symetryczne stawy, fontanny, które po deszczu tryskaja wyłącznie za sprawa grawitacji, oraz ogród skalny wykorzystywany do medytacji przez mnichów jeszcze przed przybyciem Kasjapy. Wielu podróżnych łączy wejście z popołudniową wycieczka do wioski wozem zaprzezonym w woły i katamaranem, albo z safari po dzikie słonie w okolicy.',
+        body: 'Wejście na szczyt zajmuje większości zwiedzających 60 do 90 minut w każdą stronę, po kombinacji kamiennych schodów i metalowych konstrukcji, w tym słynnych spiralnych schodów przykręconych do skalnej ściany, tuż za ogromnymi lwimi łapami, które kiedyś flankowały wejście. Na szczycie zachowały się fundamenty pałacu Kasjapy, wykuty w skale królewski basen oraz widoki rozciągające się na wiele kilometrów w każdą stronę.\n\nU podstawy skały ogrody wodne są samodzielnym cudem inżynierii: symetryczne stawy, fontanny, które po deszczu tryskają wyłącznie za sprawą grawitacji, oraz ogród skalny wykorzystywany do medytacji przez mnichów jeszcze przed przybyciem Kasjapy. Wielu podróżnych łączy wejście z popołudniową wycieczką do wioski wozem zaprzężonym w woły i katamaranem, albo z safari po dzikie słonie w okolicy.',
       },
       {
         title: 'Praktyczne wskazówki dla zwiedzających',
-        body: 'Jeśli można, przyjedź na 6:30 do 7:00 rano. Brama otwiera się wcześnie, schody są dużo mniej zatłoczone, a Ty unikasz zarówno południowego upału, jak i szczytu ruchu autokarów wycieczkowych około 10 do 11. Ostatni odcinek podejścia jest całkowicie odsłonięty, więc kapelusz, woda i solidne buty liczą się tu bardziej niż w prawie każdym innym miejscu Sri Lanki.\n\nWejscie nie jest technicznie trudne, ale jest eksponowane: wąskie, siatkowe schody przymocowane do skalnej ściany to nie miejsce dla osób z lekiem wysokości ani dla dzieci bez nadzoru. Bilety zagranicznych zwiedzających sprawdzane są w kasie oddalonej od skały, a licencjonowany przewodnik przy wejściu wnosi kontekst historyczny, którego skromne tablice informacyjne na miejscu nie dają.',
+        body: 'Jeśli można, przyjedź między 6:30 a 7:00 rano. Brama otwiera się wcześnie, schody są dużo mniej zatłoczone, a Ty unikasz zarówno południowego upału, jak i szczytu ruchu autokarów wycieczkowych około 10 do 11. Ostatni odcinek podejścia jest całkowicie odsłonięty, więc kapelusz, woda i solidne buty liczą się tu bardziej niż w prawie każdym innym miejscu Sri Lanki.\n\nWejście nie jest technicznie trudne, ale jest eksponowane: wąskie, siatkowe schody przymocowane do skalnej ściany to nie miejsce dla osób z lękiem wysokości ani dla dzieci bez nadzoru. Bilety zagranicznych zwiedzających sprawdzane są w kasie oddalonej od skały, a licencjonowany przewodnik przy wejściu wnosi kontekst historyczny, którego skromne tablice informacyjne na miejscu nie dają.',
       },
       {
         title: 'Pogoda i najlepszy czas na wejście',
@@ -471,37 +492,37 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         title: 'Atrakcje w okolicy warte połączenia',
-        body: 'Świątynia jaskiniowa w Dambulli jest dwadzieścia minut jazdy stąd i naturalnie łączy się z Sigiriya w jeden dzień wycieczki. Skala Pidurangala, tuż po drugiej stronie, oferuje bardziej surowe wspinanie, ale zapewne najlepszy widok na sama fortece, szczególnie o zachodzie słońca.\n\nParki narodowe Minneriya i Kaudulla, około 30 do 45 minut na północ, znane są z „the gathering”  dużych stąd dzikich słoni wzdłuż brzegów zbiorników, zwłaszcza od lipca do października  natomiast Kandy leży w wygodnej dwugodzinnej odległości na południe dla podróżnych kontynuujacych trasę w góry.',
+        body: 'Świątynia jaskiniowa w Dambulli jest dwadzieścia minut jazdy stąd i naturalnie łączy się z Sigiriyą w jeden dzień wycieczki. Skała Pidurangala, tuż po drugiej stronie, oferuje bardziej surowe wspinanie, ale zapewne najlepszy widok na samą fortecę, szczególnie o zachodzie słońca.\n\nParki narodowe Minneriya i Kaudulla, około 30 do 45 minut na północ, znane są ze zgromadzeń słoni: dużych stad dzikich słoni wzdłuż brzegów zbiorników, zwłaszcza od lipca do października, natomiast Kandy leży w wygodnej dwugodzinnej odległości na południe dla podróżnych kontynuujących trasę w góry.',
       },
       {
         title: 'Gdzie się zatrzymać',
-        body: 'Miasteczko Sigiriya oraz pobliskie Habarana i Dambulla oferują noclegi na każda kieszeń, od prostych rodzinnych pensjonatów do butikowych lodzy w dżungli z basenami z widokiem na skale i pokojami w stylu safari namiotowego. Kilka obiektów w Habaranie zaprojektowano specjalnie z myślą o widoku na skale Sigiriya już przy śniadaniu lub z tarasu na dachu.\n\nWarto dopłacić za pokój z balkonem zwroconym w stronę Sigiriyi, jeśli planujesz wrócić do hotelu późnym popołudniem  skala dramatycznie zmienia kolor przy zachodzie słońca.',
+        body: 'Miasteczko Sigiriya oraz pobliskie Habarana i Dambulla oferują noclegi na każda kieszeń, od prostych rodzinnych pensjonatów do butikowych hoteli w dżungli z basenami z widokiem na skale i pokojami w stylu safari namiotowego. Kilka obiektów w Habaranie zaprojektowano specjalnie z myślą o widoku na skałę Sigiriya już przy śniadaniu lub z tarasu na dachu.\n\nWarto dopłacić za pokój z balkonem zwróconym w stronę Sigiriyi, jeśli planujesz wrócić do hotelu późnym popołudniem, skała dramatycznie zmienia kolor przy zachodzie słońca.',
       },
       {
         title: 'Gdzie zjeść w okolicy Sigiriyi',
-        body: 'Rice and curry to wciąż niemal wszędzie uczciwy, pewny wybór  góra ryżu z pięcioma lub sześcioma małymi curry, od dhalu i buraka po „jungle chicken”, plus papadam i odrobina limonki. Kilka restauracji na trasie między Dambulla a Sigiriya serwuje obiady w formie bufetu dla grup wycieczkowych  wygodne, choć rzadko najbardziej pamiętne posiłki w regionie.\n\nDla większego spokoju kilka lodzy w Habaranie organizuje kolacje na świeżym powietrzu z widokiem na ryżowe pola, czasem z tradycyjna muzyka bębnów  w wysokim sezonie warto zarezerwować z wyprzedzeniem.',
+        body: 'Ryż z curry to wciąż niemal wszędzie uczciwy, pewny wybór, góra ryżu z pięcioma lub sześcioma małymi curry, od dhalu i buraka po „kurczaka z dżungli”, plus papadam i odrobina limonki. Kilka restauracji na trasie między Dambullą a Sigiriyą serwuje obiady w formie bufetu dla grup wycieczkowych, wygodne, choć rzadko najbardziej pamiętne posiłki w regionie.\n\nDla większego spokoju kilka hoteli w Habaranie organizuje kolacje na świeżym powietrzu z widokiem na ryżowe pola, czasem z tradycyjną muzyką bębnów, w wysokim sezonie warto zarezerwować z wyprzedzeniem.',
       },
     ],
     faq: [
       {
-        q: 'Jak długo trwa wejście na skale Sigiriya?',
-        a: 'Większości zwiedzających zajmuje to 60 do 90 minut na dotarcie na szczyt i podobny czas na zejście, plus czas na ogrody wodne u podstawy. Zaplanuj pol dnia w sumie, jeśli chcesz też spokojnie zobaczyć ogrody.',
+        q: 'Jak długo trwa wejście na skałę Sigiriya?',
+        a: 'Większości zwiedzających zajmuje to 60 do 90 minut na dotarcie na szczyt i podobny czas na zejście, plus czas na ogrody wodne u podstawy. Zaplanuj pół dnia w sumie, jeśli chcesz też spokojnie zobaczyć ogrody.',
       },
       {
-        q: 'Czy wejście na Sigiriye jest trudne?',
-        a: 'To stale, miejscami strome podejście po kamiennych stopniach i metalowych schodach, a nie techniczna wspinaczka, dostępne dla większości podróżnych w rozsądnej formie. Ostatnie otwarte spiralne schody i eksponowane fragmenty szczytu to elementy najbardziej dotykajace osoby z lekiem wysokości.',
+        q: 'Czy wejście na Sigiriyę jest trudne?',
+        a: 'To stałe, miejscami strome podejście po kamiennych stopniach i metalowych schodach, a nie techniczna wspinaczka, dostępne dla większości podróżnych w rozsądnej formie. Ostatnie otwarte spiralne schody i eksponowane fragmenty szczytu to elementy najbardziej dotykające osoby z lękiem wysokości.',
       },
       {
-        q: 'Sigiriya czy Pidurangala  na która wejść?',
-        a: 'Sigiriya oferuje freski, lwie łapy i ruiny pałacu; Pidurangala to krótsza, bardziej surowa wspinaczka dającą najlepsze zdjęcie samej skały Sigiriya, zwłaszcza o zachodzie słońca. Wielu podróżnych mających dwa dni robi obie.',
+        q: 'Sigiriya czy Pidurangala, na którą wejść?',
+        a: 'Sigiriya oferuje freski, lwie łapy i ruiny pałacu; Pidurangala to krótsza, bardziej surowa wspinaczka dająca najlepsze zdjęcie samej skały Sigiriya, zwłaszcza o zachodzie słońca. Wielu podróżnych mających dwa dni robi obie.',
       },
       {
         q: 'Ile kosztuje bilet wstępu do Sigiriyi?',
-        a: 'Zagraniczni zwiedzający płacą osobna, wyższa opłatę wstępu niż mieszkańcy Sri Lanki, płatna w USD lub LKR w kasie biletowej. Ceny są okresowo aktualizowane przez Central Cultural Fund, warto więc potwierdzić aktualna kwotę u swojego kierowcy przewodnika przed przyjazdem.',
+        a: 'Zagraniczni zwiedzający płacą osobna, wyższą opłatę wstępu niż mieszkańcy Sri Lanki, płatną w USD lub LKR w kasie biletowej. Ceny są okresowo aktualizowane przez Central Cultural Fund, warto więc potwierdzić aktualną kwotę u swojego kierowcy przewodnika przed przyjazdem.',
       },
       {
-        q: 'Czy Sigiriye można odwiedzić w ramach jednodniowej wycieczki?',
-        a: 'Tak  Sigiriya to popularna prywatna jednodniowa wycieczka z Kandy, Habarany, Dambulli, a nawet Negombo, zwykle połączona ze świątynia jaskiniowa w Dambulli i, w niektórych planach, safari po dzikie słonie w Minneriya lub Kaudulla.',
+        q: 'Czy Sigiriyę można odwiedzić w ramach jednodniowej wycieczki?',
+        a: 'Tak, Sigiriya to popularna prywatna jednodniowa wycieczka z Kandy, Habarany, Dambulli, a nawet Negombo, zwykle połączona ze świątynią jaskiniową w Dambulli i, w niektórych planach, safari po dzikie słonie w Minneriya lub Kaudulla.',
       },
       {
         q: 'Gdzie leży Sigiriya?',
@@ -509,16 +530,21 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         q: 'Czy Sigiriya to Lion Rock?',
-        a: 'Tak. Lion Rock, Lwiej Skały i Sigiriya oznaczają te sama fortece. Wizyta obejmuje wejście, ogrody wodne i opcjonalnie Pidurangale.',
+        a: 'Tak. Lion Rock, Lwia Skała i Sigiriya to ta sama forteca. Wizyta obejmuje wejście, ogrody wodne i opcjonalnie Pidurangalę.',
+      },
+      {
+        q: 'Jak bezpośrednio zarezerwować prywatną wycieczkę, która obejmuje Sigiriyę?',
+        a: 'Wyślij nam terminy przez formularz lub WhatsApp. Nasz lokalny zespół na Sri Lance przygotuje trasę, kierowcę i hotele oraz wyśle bezpłatną wycenę. Rezerwujesz bezpośrednio z nami, bez pośredników.',
       },
     ],
-    ctaTitle: 'Gotów wejść na Sigiriye?',
-    ctaBody: 'Nasze prywatne, klimatyzowane wycieczki jednodniowe łączą Sigiriye ze świątynia jaskiniowa w Dambulli i opcjonalnym safari po dzikie słonie  z anglojęzycznym kierowca przewodnikiem, który zajmuje się jazda, harmonogramem i biletami, żebyś mógł skupić się na wejściu.',
-    ctaLabel: 'Zaplanuj wycieczkę do Sigiriyi',
+    ctaTitle: 'Zarezerwuj bezpośrednio prywatną wycieczkę: Sigiriya',
+    ctaBody: 'Nasze prywatne, klimatyzowane wycieczki jednodniowe łączą Sigiriyę ze świątynią jaskiniową w Dambulli i opcjonalnym safari po dzikie słonie, z anglojęzycznym kierowcą przewodnikiem, który zajmuje się jazda, harmonogramem i biletami, żebyś mógł skupić się na wejściu. Rezerwuj bezpośrednio z naszym lokalnym zespołem: bezpłatna wycena, kierowca i przewodnik, bez pośredników.',
+    ctaLabel: 'Poproś o bezpłatną wycenę',
     relatedTours: [
       { pageId: 'sigiriyaDay', label: 'Jednodniowa wycieczka do Sigiriyi' },
       { pageId: 'tour7', label: '7 dniowa prywatna wycieczka po Sri Lance' },
       { pageId: 'tour5', label: '5 dniowa wycieczka po Sri Lance' },
+      { pageId: 'tours', label: 'Wszystkie nasze prywatne wycieczki po Sri Lance' },
     ],
     relatedDestinations: [
       { pageId: 'destDambulla', label: 'Świątynia jaskiniowa w Dambulli' },
@@ -531,8 +557,8 @@ export const SIGIRIYA_DEST: ArticleContent = {
   },
 
   ru: {
-    h1: 'Львиная скала Шри Ланка: Сигирия, крепость Культурного треугольника',
-    lead: 'Гранитный монолит высотой 200 метров, увенчанный королевским дворцом V века. Сигирия — самая фотографируемая достопримечательность Шри Ланки и одно из немногих мест на земле, где вы поднимаетесь через пасть льва, чтобы добраться до тронного зала в облаках.',
+    h1: 'Сигирия, Шри Ланка: подъём на Львиную скалу, билеты и частный тур',
+    lead: 'Гранитный монолит высотой 200 метров, увенчанный королевским дворцом V века. Сигирия это самая фотографируемая достопримечательность Шри Ланки и одно из немногих мест на земле, где вы поднимаетесь мимо гигантских лап льва к тронному залу в облаках.',
     heroAlt: 'Терраса львиных лап и лестница у подножия скалы Сигирия',
     sections: [
       {
@@ -541,15 +567,15 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         title: 'Фрески, граффити и Зеркальная стена',
-        body: 'На середине подъёма защищённая ниша в скале до сих пор хранит несколько подлинных «дев Сигирии» полуобнажённых фигур в духе апсар, написанных минеральными пигментами, чья свежесть красок поражает даже через пятнадцать веков. Сохранилась лишь малая часть первоначальной галереи; остальное было утрачено задолго до начала реставрации.\n\nСразу за фресками тянется Зеркальная стена, когда-то отполированная настолько, что отражала лица прохожих. С VII по XIII век посетители царапали на ней короткие стихи древнейшие известные граффити Шри Ланки восхваляя фрески или просто отмечая своё присутствие. Некоторые из этих надписей читаемы до сих пор.',
+        body: 'На середине подъёма защищённая ниша в скале до сих пор хранит несколько подлинных «дев Сигирии»: полуобнажённых фигур в духе апсар, написанных минеральными пигментами, чья свежесть красок поражает даже через пятнадцать веков. Сохранилась лишь малая часть первоначальной галереи; остальное было утрачено задолго до начала реставрации.\n\nСразу за фресками тянется Зеркальная стена, некогда отполированная настолько, что отражала лица прохожих. С VII по XIII век посетители царапали на ней короткие стихи, древнейшие известные граффити Шри Ланки, восхваляя фрески или просто отмечая своё присутствие. Некоторые из этих надписей читаемы до сих пор.',
       },
       {
         title: 'Что посмотреть и сделать в Сигирии',
-        body: 'Подъём на скалу занимает у большинства посетителей 60–90 минут в каждую сторону по каменным ступеням и металлическим лестницам, включая знаменитую спиральную лестницу, закреплённую прямо на скале рядом с гигантскими лапами льва, которые когда-то обрамляли вход. На вершине сохранились фундаменты дворца Кашьяпы, вырубленный в скале царский бассейн и виды, простирающиеся на многие километры во все стороны.\n\nУ подножия водные сады сами по себе являются инженерным чудом: симметричные пруды, фонтаны, вновь бьющие после дождя только за счёт силы тяжести, и каменный сад, использовавшийся монахами для медитации ещё до прихода Кашьяпы. Многие путешественники совмещают подъём с послеобеденной поездкой в деревню на воловьей повозке и катамаране или с сафари к диким слонам поблизости.',
+        body: 'Подъём на скалу занимает у большинства посетителей от 60 до 90 минут в каждую сторону по каменным ступеням и металлическим лестницам, включая знаменитую спиральную лестницу, закреплённую прямо на скале рядом с гигантскими лапами льва, которые некогда обрамляли вход. На вершине сохранились фундаменты дворца Кашьяпы, вырубленный в скале царский бассейн и виды, простирающиеся на многие километры во все стороны.\n\nУ подножия водные сады сами по себе являются инженерным чудом: симметричные пруды, фонтаны, вновь бьющие после дождя только за счёт силы тяжести, и каменный сад, использовавшийся монахами для медитации ещё до прихода Кашьяпы. Многие путешественники совмещают подъём с послеобеденной поездкой в деревню на воловьей повозке и катамаране или с сафари к диким слонам поблизости.',
       },
       {
         title: 'Практические советы для посещения',
-        body: 'Если можете, приезжайте к 6:30–7:00 утра. Ворота открываются рано, лестницы гораздо менее людные, и вы избежите как полуденной жары, так и наплыва туристических автобусов около 10–11 часов. На последнем отрезке подъёма совсем нет тени, поэтому шляпа, вода и удобная обувь важны здесь больше, чем почти в любом другом месте Шри Ланки.\n\nПодъём технически несложен, но проходит по открытым участкам: узкие сетчатые лестницы, закреплённые на отвесной скале, не лучшее место для людей с боязнью высоты или для детей без присмотра. Билеты иностранных туристов проверяют в кассе, расположенной в стороне от скалы, а лицензированный гид у входа даёт исторический контекст, которого не хватает на скромных информационных табличках.',
+        body: 'Если можете, приезжайте с 6:30 до 7:00 утра. Ворота открываются рано, лестницы гораздо менее людные, и вы избежите как полуденной жары, так и наплыва туристических автобусов около 10 или 11 часов утра. На последнем отрезке подъёма совсем нет тени, поэтому шляпа, вода и удобная обувь важны здесь больше, чем почти в любом другом месте Шри Ланки.\n\nПодъём технически несложен, но проходит по открытым участкам: узкие сетчатые лестницы, закреплённые на отвесной скале, не лучшее место для людей с боязнью высоты или для детей без присмотра. Билеты иностранных туристов проверяют в кассе, расположенной в стороне от скалы, а лицензированный гид у входа даёт исторический контекст, которого не хватает на скромных информационных табличках.',
       },
       {
         title: 'Погода и лучшее время для подъёма',
@@ -557,54 +583,59 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         title: 'Что посмотреть в окрестностях',
-        body: 'Пещерный храм Дамбуллы находится всего в двадцати минутах езды и естественно сочетается с Сигирией в рамках одного дня. Скала Пидурангала прямо напротив предлагает более грубый подъём, но, возможно, лучший вид на саму крепость, особенно на закате.\n\nНациональные парки Миннерия и Каудулла, примерно в 30–45 минутах на север, известны «сбором» большими стадами диких слонов вдоль берегов водоёмов, особенно с июля по октябрь, а Канди находится в удобных двух часах езды на юг для тех, кто продолжает путь в горную местность.',
+        body: 'Пещерный храм Дамбуллы находится всего в двадцати минутах езды и естественно сочетается с Сигирией в рамках одного дня. Скала Пидурангала прямо напротив предлагает более грубый подъём, но, возможно, лучший вид на саму крепость, особенно на закате.\n\nНациональные парки Миннерия и Каудулла, в пределах от 30 до 45 минут езды к северу, известны «сбором» больших стад диких слонов вдоль берегов водоёмов, особенно с июля по октябрь, а Канди находится в удобных двух часах езды на юг для тех, кто продолжает путь в горную местность.',
       },
       {
         title: 'Где остановиться',
-        body: 'Городок Сигирия и соседние Хабарана и Дамбулла охватывают любой бюджетт простых семейных гостевых домов до бутик лоджей в джунглях с бассейнами с видом на скалу и номерами в стиле сафари палаток. Несколько отелей в Хабаране специально спроектированы так, чтобы вид на скалу Сигирия открывался уже за завтраком или с крыши террасы.\n\nСтоит заплатить немного больше за номер с балконом в сторону Сигирии, если вы планируете вернуться в отель к позднему вечерула эффектно меняет цвет на закате.',
+        body: 'Городок Сигирия и соседние Хабарана и Дамбулла охватывают любой бюджет: от простых семейных гостевых домов до небольших отелей в джунглях с бассейнами с видом на скалу и номерами в стиле палаток сафари. Несколько отелей в Хабаране специально спроектированы так, чтобы вид на скалу Сигирия открывался уже за завтраком или с крыши террасы.\n\nСтоит заплатить немного больше за номер с балконом в сторону Сигирии, если вы планируете вернуться в отель к позднему вечеру: скала эффектно меняет цвет на закате.',
       },
       {
         title: 'Где поесть в районе Сигирии',
-        body: 'Rice and curry остаётся почти повсюду честным и надёжным выбором гора риса с пятью шестью небольшими карри, от дала и свёклы до «джангл чикен», плюс пападам и капля лайма. Несколько ресторанов на дороге между Дамбуллой и Сигирией предлагают обеды буфеты для групповых однодневных туров удобно, но редко самое запоминающееся блюдо в округе.\n\nДля более спокойной атмосферы несколько лоджей в Хабаране устраивают ужины на открытом воздухе с видом на рисовые поля, иногда с традиционной барабанной музыкой в высокий сезон лучше бронировать заранее.',
+        body: 'Рис с карри остаётся почти повсюду честным и надёжным выбором: гора риса с пятью или шестью небольшими карри, от дала и свёклы до куриного карри «из джунглей», плюс пападам и капля лайма. Несколько ресторанов на дороге между Дамбуллой и Сигирией предлагают обеды в формате буфета для групповых однодневных туров: это удобно, но редко самое запоминающееся блюдо в округе.\n\nДля более спокойной атмосферы несколько небольших отелей в Хабаране устраивают ужины на открытом воздухе с видом на рисовые поля, иногда с традиционной барабанной музыкой; в высокий сезон лучше бронировать заранее.',
       },
     ],
     faq: [
       {
         q: 'Сколько времени нужно, чтобы подняться на скалу Сигирия?',
-        a: 'Большинству посетителей нужно 60–90 минут, чтобы добраться до вершины, и примерно столько же на спуск, плюс время на водные сады у подножия. В целом закладывайте полдня, если хотите как следует осмотреть и сады.',
+        a: 'Большинству посетителей нужно от 60 до 90 минут, чтобы добраться до вершины, и примерно столько же на спуск, плюс время на водные сады у подножия. В целом закладывайте полдня, если хотите как следует осмотреть и сады.',
       },
       {
         q: 'Трудно ли подниматься на Сигирию?',
         a: 'Это равномерный, местами крутой подъём по каменным ступеням и металлическим лестницам, а не техническое восхождение, доступное большинству путешественников в приемлемой физической форме. Последняя открытая спиральная лестница и открытые участки на вершине больше всего влияют на людей с боязнью высоты.',
       },
       {
-        q: 'Сигирия или Пидурангала куда подняться?',
-        a: 'На Сигирии фрески, лапы льва и руины дворца; Пидурангала более короткий и грубый подъём, дающий лучший снимок самой скалы Сигирия, особенно на закате. Многие путешественники с двумя днями в запасе поднимаются на обе.',
+        q: 'Сигирия или Пидурангала: куда подняться?',
+        a: 'На Сигирии вы увидите фрески, лапы льва и руины дворца; Пидурангала это более короткий и грубый подъём, дающий лучший снимок самой скалы Сигирия, особенно на закате. Многие путешественники с двумя днями в запасе поднимаются на обе.',
       },
       {
         q: 'Сколько стоит входной билет в Сигирию?',
-        a: 'Иностранные посетители платят отдельный, более высокий входной билет, чем местные жители, оплата возможна в USD или LKR в кассе. Цены периодически пересматриваются Центральным культурным фондом, поэтому актуальную сумму лучше уточнить у своего водителя гида перед поездкой.',
+        a: 'Иностранные посетители платят отдельный, более высокий входной билет, чем местные жители, оплата возможна в USD или LKR в кассе. Цены периодически пересматриваются Центральным культурным фондом, поэтому актуальную сумму лучше уточнить у своего водителя и гида перед поездкой.',
       },
       {
         q: 'Можно ли посетить Сигирию за один день?',
-        a: 'Да Сигирия популярна как частная однодневная поездка из Канди, Хабараны, Дамбуллы или даже Негомбо, обычно в сочетании с пещерным храмом Дамбуллы и, в некоторых маршрутах, сафари к диким слонам в Миннерии или Каудулле.',
+        a: 'Да, Сигирия популярна как частная однодневная поездка из Канди, Хабараны, Дамбуллы или даже Негомбо, обычно в сочетании с пещерным храмом Дамбуллы и, в некоторых маршрутах, сафари к диким слонам в Миннерии или Каудулле.',
       },
       {
         q: 'Где находится Сигирия?',
-        a: 'Сигирия находится в Культурном треугольнике, в глубине острова к северу от Коломбо. На частном автомобиле дорога из Коломбо или из аэропорта обычно занимает четыре–пять часов, из Канди около двух. Поезд мы не используем как основной трансфер.',
+        a: 'Сигирия находится в Культурном треугольнике, в глубине острова к северу от Коломбо. На частном автомобиле дорога из Коломбо или из аэропорта обычно занимает от четырёх до пяти часов, из Канди около двух. Поезд мы не используем как основной трансфер.',
       },
       {
         q: 'Сигирия и есть Львиная скала?',
-        a: 'Да. Lion Rock, Львиная скала и Сигирия — это одна и та же крепость. В программу входят подъём, водные сады и по желанию Пидурангала.',
+        a: 'Да. Lion Rock, Львиная скала и Сигирия это одна и та же крепость. В программу входят подъём, водные сады и по желанию Пидурангала.',
+      },
+      {
+        q: 'Как напрямую забронировать частный тур, включающий Сигирию?',
+        a: 'Отправьте нам даты через форму на сайте или в WhatsApp. Наша местная команда на Шри Ланке подготовит маршрут, водителя и отели и пришлёт бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
       },
     ],
-    ctaTitle: 'Готовы подняться на Сигирию?',
-    ctaBody: 'Наши частные туры на кондиционированном автомобиле объединяют Сигирию с пещерным храмом Дамбуллы и, по желанию, сафари к диким слонам англоговорящий водитель гид берёт на себя дорогу, расписание и билеты, а вы просто наслаждаетесь подъёмом.',
-    ctaLabel: 'Спланировать поездку в Сигирию',
+    ctaTitle: 'Забронируйте частный тур напрямую: Сигирия',
+    ctaBody: 'Наши частные туры на кондиционированном автомобиле объединяют Сигирию с пещерным храмом Дамбуллы и, по желанию, сафари к диким слонам. Англоговорящий водитель, он же гид, берёт на себя дорогу, расписание и билеты, а вы просто наслаждаетесь подъёмом. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель и гид, без посредников.',
+    ctaLabel: 'Получить бесплатный расчёт',
     relatedTours: [
       { pageId: 'sigiriyaDay', label: 'Однодневный тур в Сигирию' },
-      { pageId: 'tour7', label: '7 дневный частный тур по Шри Ланке' },
-      { pageId: 'tour5', label: '5 дневный тур по Шри Ланке' },
+      { pageId: 'tour7', label: 'Частный тур по Шри Ланке на 7 дней' },
+      { pageId: 'tour5', label: 'Тур по Шри Ланке на 5 дней' },
+      { pageId: 'tours', label: 'Все наши частные туры по Шри Ланке' },
     ],
     relatedDestinations: [
       { pageId: 'destDambulla', label: 'Пещерный храм Дамбуллы' },
@@ -618,7 +649,7 @@ export const SIGIRIYA_DEST: ArticleContent = {
   },
   nl: {
     h1: 'Sigiriya, Sri Lanka: de leeuwenrots, de beklimming en dagtochten door de Culturele Driehoek',
-    lead: 'De rotsvesting van Sigiriya is een granieten monoliet van 200 meter, bekroond door een koninklijk paleis uit de vijfde eeuw. Het is de meest gefotografeerde bezienswaardigheid van Sri Lanka, en een van de weinige plekken op aarde waar u door de muil van een leeuw omhoogklimt naar een troonzaal in de wolken.',
+    lead: 'De rotsvesting van Sigiriya is een granieten monoliet van 200 meter, bekroond door een koninklijk paleis uit de vijfde eeuw. Het is de meest gefotografeerde bezienswaardigheid van Sri Lanka, en een van de weinige plekken op aarde waar u door de muil van een leeuw omhoog klimt naar een troonzaal in de wolken.',
     heroAlt: 'Leeuwenpootterras en trap aan de voet van de Sigiriya rots',
     sections: [
       {
@@ -644,12 +675,12 @@ export const SIGIRIYA_DEST: ArticleContent = {
       {
         id: 'weather',
         title: 'Weer en het beste moment om te klimmen',
-        body: 'Sigiriya ligt in de droge zone van Sri Lanka en is bijna het hele jaar comfortabel te beklimmen. Januari tot april is doorgaans de droogste en heetste periode. Het weer in Sigiriya: onweersbuien in de middag zijn gebruikelijk van oktober tot december. De rotstreden worden glad bij regen, en de top gaat bij bliksem af en toe dicht.\n\nIn elk seizoen zijn de ochtenden rustiger en koeler dan de middagen, en het licht op de rotswand bij zonsopgang is het mooiste van de dag om te fotograferen.',
+        body: 'Sigiriya ligt in de droge zone van Sri Lanka en is bijna het hele jaar comfortabel te beklimmen. Januari tot april is doorgaans de droogste en heetste periode. Het weer in Sigiriya: onweersbuien in de middag zijn gebruikelijk van oktober tot december. De stenen treden worden glad bij regen, en de top gaat bij bliksem af en toe dicht.\n\nIn elk seizoen zijn de ochtenden rustiger en koeler dan de middagen, en het licht op de rotswand bij zonsopgang is het mooiste van de dag om te fotograferen.',
       },
       {
         id: 'nearby',
         title: 'Bezienswaardigheden in de buurt die u kunt combineren',
-        body: 'De grottentempel van Dambulla in Sri Lanka ligt op twintig minuten rijden van Sigiriya. De rots van Pidurangala, recht ertegenover, is een ruigere klauterpartij en geeft het beste zicht op de vesting, vooral bij zonsondergang. De oude stad Polonnaruwa is een langere dag in de Culturele Driehoek als u extra tijd hebt. Mihintale ligt dichter bij Anuradhapura, op uitgebreidere routes.\n\nMinneriya en Kaudulla, ongeveer 30 tot 45 minuten naar het noorden, staan bekend om wilde olifanten. Kandy ligt ongeveer twee uur naar het zuiden als u doorreist richting de trein van Kandy naar Ella. Van Sigiriya naar Trincomalee is een optie aan de oostkust in de periode van mei tot september. De toren van Ambuluwawa is een extra stop in de streek rond Kandy op sommige routes van twee dagen door het heuvelland, geen vervanging voor de beklimming van Sigiriya.',
+        body: 'De grottentempel van Dambulla ligt op twintig minuten rijden van Sigiriya. De rots van Pidurangala, recht ertegenover, is een ruigere klauterpartij en geeft het beste zicht op de vesting, vooral bij zonsondergang. De oude stad Polonnaruwa is een langere dag in de Culturele Driehoek als u extra tijd hebt. Mihintale ligt dichter bij Anuradhapura, op uitgebreidere routes.\n\nMinneriya en Kaudulla, ongeveer 30 tot 45 minuten naar het noorden, staan bekend om wilde olifanten. Kandy ligt ongeveer twee uur naar het zuiden als u doorreist richting de trein van Kandy naar Ella. Van Sigiriya naar Trincomalee is een optie aan de oostkust in de periode van mei tot september. De toren van Ambuluwawa is een extra stop in de streek rond Kandy op sommige routes van twee dagen door het heuvelland, geen vervanging voor de beklimming van Sigiriya.',
       },
       {
         id: 'hotels',
@@ -677,7 +708,7 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         q: 'Wat kost de toegang tot Sigiriya?',
-        a: 'Buitenlandse bezoekers betalen een aparte, hogere toegangsprijs dan lokale bezoekers, te betalen in USD of LKR aan het loket. Het Central Cultural Fund herziet de prijzen periodiek, dus het loont de actuele prijs voor aankomst bij uw chauffeurgids na te vragen.',
+        a: 'Buitenlandse bezoekers betalen een aparte, hogere toegangsprijs dan lokale bezoekers, te betalen in USD of LKR aan het loket. Het Central Cultural Fund herziet de prijzen periodiek, dus vraag de actuele prijs voor aankomst na bij uw chauffeurgids.',
       },
       {
         q: 'Kunt u Sigiriya als dagtocht bezoeken?',
@@ -689,16 +720,21 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         q: 'Is Sigiriya de leeuwenrots?',
-        a: 'Ja. De namen Lion Rock, Lions Rock, de leeuwenrots, de leeuwenrots van Sri Lanka en Lions Rock Sigiriya slaan allemaal op de rotsvesting van Sigiriya. Wat u er kunt doen: de beklimming, de watertuinen en optioneel Pidurangala.',
+        a: 'Ja. De namen Lion Rock, Lions Rock, leeuwenrots en de leeuwenrots van Sri Lanka verwijzen allemaal naar de rotsvesting van Sigiriya. Wat u er kunt doen: de beklimming, de watertuinen en optioneel Pidurangala.',
+      },
+      {
+        q: 'Hoe boek ik rechtstreeks een privétour met Sigiriya?',
+        a: 'Stuur ons uw reisdata via het formulier op de website of via WhatsApp. Ons lokale team in Sri Lanka stelt een route met chauffeur en hotels samen en stuurt u een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
       },
     ],
-    ctaTitle: 'Klaar om Sigiriya te beklimmen?',
-    ctaBody: 'Onze privédagtochten met airconditioning combineren Sigiriya met de grottentempel van Dambulla en een optionele safari met wilde olifanten. Een Engelssprekende chauffeurgids regelt het rijden, het tijdschema en de toegangskaarten, zodat u zich op de klim kunt richten.',
-    ctaLabel: 'Plan uw tocht naar Sigiriya',
+    ctaTitle: 'Boek rechtstreeks uw privétour: Sigiriya',
+    ctaBody: 'Onze privédagtochten met airconditioning combineren Sigiriya met de grottentempel van Dambulla en een optionele safari met wilde olifanten. Een Engelssprekende chauffeurgids regelt het rijden, het tijdschema en de toegangskaarten, zodat u zich op de klim kunt richten. Boek rechtstreeks bij ons lokale team: gratis offerte, chauffeur en gids, zonder tussenpersonen.',
+    ctaLabel: 'Vraag een gratis offerte aan',
     relatedTours: [
       { pageId: 'sigiriyaDay', label: 'Dagtocht naar Sigiriya' },
       { pageId: 'tour7', label: 'Privérondreis Sri Lanka van 7 dagen' },
       { pageId: 'tour5', label: 'Rondreis Sri Lanka van 5 dagen' },
+      { pageId: 'tours', label: 'Al onze privétours door Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destDambulla', label: 'Grottentempel van Dambulla' },

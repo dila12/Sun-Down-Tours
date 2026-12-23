@@ -15,7 +15,7 @@ export const COLOMBO_DEST: ArticleContent = {
       {
         id: 'gateway',
         title: 'Colombo airport vs Colombo city',
-        body: 'CMB (Bandaranaike International Airport) is in Katunayake, not downtown. Negombo beach hotels are 20 to 40 minutes from the terminal and suit late Heathrow arrivals. Colombo city hotels are typically  45 to 90 minutes depending on traffic. Mixing up “Colombo airport” and “Colombo city” is the most common first night planning mistake.\n\nA booked ahead private transfer beats informal taxi offers in the arrivals hall. Share your flight number so the driver can track delays.',
+        body: 'CMB (Bandaranaike International Airport) is in Katunayake, not downtown. Negombo beach hotels are 20 to 40 minutes from the terminal and suit late Heathrow arrivals. Colombo city hotels are typically 45 to 90 minutes depending on traffic. Mixing up “Colombo airport” and “Colombo city” is the most common first night planning mistake.\n\nA booked ahead private transfer beats informal taxi offers in the arrivals hall. Share your flight number so the driver can track delays.',
       },
       {
         id: 'whatToDo',
@@ -40,19 +40,28 @@ export const COLOMBO_DEST: ArticleContent = {
       },
       {
         q: 'How far is Colombo airport from the city?',
-        a: 'Typically  45 to 90 minutes by road, traffic dependent. Negombo is closer to CMB than downtown Colombo.',
+        a: 'Typically 45 to 90 minutes by road, traffic dependent. Negombo is closer to CMB than downtown Colombo.',
       },
       {
         q: 'Should I stay in Colombo after a London flight?',
         a: 'If you land late, Negombo or a west coast hotel is often easier than a city centre hotel. If you want a city dinner and museums, Colombo works as a first full day after sleep.',
       },
+      {
+        q: 'Which airport do I fly into for Sri Lanka?',
+        a: 'Most international flights land at Bandaranaike International Airport (CMB) in Katunayake, about 35 km north of Colombo city. Your private driver meets you there.',
+      },
+      {
+        q: 'Do I need a visa for Sri Lanka?',
+        a: 'Yes, you need an ETA (Electronic Travel Authorisation), which you apply for online at eta.gov.lk before you fly. Since 25 May 2026 the tourist ETA is free for 30 days with double entry for citizens of 40 countries, including the UK, Australia, the USA and most of Europe.',
+      },
     ],
-    ctaTitle: 'Start or finish in Colombo with a private driver',
-    ctaBody: 'We arrange CMB pickup, a sensible first night hotel and the onward route to the Cultural Triangle or the coast.',
-    ctaLabel: 'Plan airport pickup',
+    ctaTitle: 'Book a private Colombo airport pickup direct',
+    ctaBody: 'We arrange your CMB pickup, a sensible first night hotel and the onward route to the Cultural Triangle or the coast. Send your flight number and book direct with our local team.',
+    ctaLabel: 'Get a free quote',
     relatedTours: [
       { pageId: 'tour7', label: '7 day Sri Lanka tour' },
       { pageId: 'tour5', label: '5 day Sri Lanka tour' },
+      { pageId: 'tours', label: 'All private Sri Lanka tour packages' },
     ],
     relatedDestinations: [
       { pageId: 'destNegombo', label: 'Negombo' },
@@ -68,12 +77,12 @@ export const COLOMBO_DEST: ArticleContent = {
   de: {
     h1: 'Colombo, Sri Lanka: Flughafen, Stadtstopp und erste Nacht',
     lead:
-      'In Colombo landen fast alle Flüge aus Deutschland. Der Bandaranaike International Airport (CMB) liegt nördlich der Stadt in Katunayake; die Handelsmetropole selbst ist erste oder letzte Nacht mit Märkten, Kolonialstrassen, Tempeln und Galle Face  selten ein Wochenurlaub für sich.',
+      'In Colombo landen fast alle Flüge aus Deutschland. Der Bandaranaike International Airport (CMB) liegt nördlich der Stadt in Katunayake; die Handelsmetropole selbst ist erste oder letzte Nacht mit Märkten, Kolonialstraßen, Tempeln und Galle Face, selten ein Wochenurlaub für sich.',
     heroAlt: 'Colombo und die Indik Küste, Sri Lanka',
     sections: [
       {
         title: 'Flughafen Colombo vs. Colombo Stadt',
-        body: 'CMB liegt in Katunayake, nicht downtown. Strandhotels in Negombo sind 20 bis 40 minuten vom Terminal und passen zu späten Ankunften aus Frankfurt. Colombo Stadt dauert typischerweise  45 bis 90 minuten. „Flughafen Sri Lanka“ und „Colombo Stadt“ zu verwechseln ist der häufigste Fehler der ersten Nacht.\n\nEin vorab gebuchter privater Transfer schlägt informelle Taxi Angebote in der Ankunftshalle. Flugnummer nennen, dann verfolgt der Fahrer Verspätungen.',
+        body: 'CMB liegt in Katunayake, nicht in der Innenstadt. Strandhotels in Negombo sind 20 bis 40 Minuten vom Terminal und passen zu späten Ankünften aus Frankfurt. Colombo Stadt dauert typischerweise 45 bis 90 Minuten. „Flughafen Sri Lanka“ und „Colombo Stadt“ zu verwechseln ist der häufigste Fehler der ersten Nacht.\n\nEin vorab gebuchter privater Transfer schlägt informelle Taxi Angebote in der Ankunftshalle. Flugnummer nennen, dann verfolgt der Fahrer Verspätungen.',
       },
       {
         title: 'Was man mit einem Tag in Colombo macht',
@@ -85,7 +94,7 @@ export const COLOMBO_DEST: ArticleContent = {
       },
       {
         title: 'Praktische Tipps',
-        body: 'Berufsverkehr ist dicht. In der Stadt funktionieren Ride Apps; zwischen den Regionen bleibt der Fahrer Guide Standard. In Tempeln bedeckt kleiden. In Pettah Wertsachen sichern. Colombo ist ganzjährig heiss und feucht, mit mehr Regen im Südwestmonsun (Mai bis September).\n\nUhrzeit Sri Lanka: UTC+5:30. Zeitverschiebung zu Deutschland: 4,5 Stunden im Winter, 3,5 in der Sommerzeit.',
+        body: 'Berufsverkehr ist dicht. In der Stadt funktionieren Ride Apps; zwischen den Regionen bleibt der Fahrer und Guide Standard. In Tempeln bedeckt kleiden. In Pettah Wertsachen sichern. Colombo ist ganzjährig heiß und feucht, mit mehr Regen im Südwestmonsun (Mai bis September).\n\nUhrzeit Sri Lanka: UTC+5:30. Zeitverschiebung zu Deutschland: 4,5 Stunden im Winter, 3,5 in der Sommerzeit.',
       },
     ],
     faq: [
@@ -95,19 +104,28 @@ export const COLOMBO_DEST: ArticleContent = {
       },
       {
         q: 'Wie weit ist der Flughafen Sri Lanka von Colombo Stadt?',
-        a: 'Typischerweise  45 bis 90 minuten, verkehrsabhängig. Negombo liegt näher an CMB als die Innenstadt.',
+        a: 'Typischerweise 45 bis 90 Minuten, verkehrsabhängig. Negombo liegt näher an CMB als die Innenstadt.',
       },
       {
         q: 'Nach dem Flug aus Frankfurt in Colombo übernachten?',
-        a: 'Bei später Landung sind Negombo oder ein Westküstenhotel oft einfacher. Colombo wahlen, wenn Sie nach dem Schlafen Museen und Stadt wollen.',
+        a: 'Bei später Landung sind Negombo oder ein Westküstenhotel oft einfacher. Colombo wählen, wenn Sie nach dem Schlafen Museen und Stadt wollen.',
+      },
+      {
+        q: 'Brauche ich ein Visum für Sri Lanka?',
+        a: 'Ja, Sie brauchen eine ETA (elektronische Reisegenehmigung), die Sie vor dem Flug online auf eta.gov.lk beantragen. Seit dem 25. Mai 2026 ist die touristische ETA für Bürger von 40 Ländern, darunter Deutschland, Österreich und die Schweiz, für 30 Tage mit doppelter Einreise kostenlos. Prüfen Sie die Bedingungen vor der Reise auf der offiziellen Seite.',
+      },
+      {
+        q: 'Wie buche ich eine private Tour mit Colombo direkt?',
+        a: 'Schreiben Sie uns Ihre Reisedaten über das Formular oder per WhatsApp. Unser lokales Team in Sri Lanka plant Route, Fahrer und Hotels und schickt Ihnen ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
       },
     ],
-    ctaTitle: 'In Colombo mit privatem Fahrer starten oder enden',
-    ctaBody: 'Wir organisieren CMB Abholung, eine sinnvolle erste Nacht und die Weiterfahrt ins Kulturdreieck oder an die Küste.',
-    ctaLabel: 'Flughafenabholung planen',
+    ctaTitle: 'Colombo in Ihrer privaten Sri Lanka Tour direkt buchen',
+    ctaBody: 'Wir organisieren CMB Abholung, eine sinnvolle erste Nacht und die Weiterfahrt ins Kulturdreieck oder an die Küste. Direkt beim lokalen Team buchen: kostenloses Angebot, Chauffeur und Guide ohne Zwischenhändler.',
+    ctaLabel: 'Kostenloses Angebot anfordern',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Rundreise' },
       { pageId: 'tour5', label: '5 Tage Rundreise' },
+      { pageId: 'tours', label: 'Alle privaten Sri Lanka Rundreisen' },
     ],
     relatedDestinations: [
       { pageId: 'destNegombo', label: 'Negombo' },
@@ -123,20 +141,20 @@ export const COLOMBO_DEST: ArticleContent = {
   fr: {
     h1: 'Colombo Sri Lanka : aéroport CMB, capitale et première nuit',
     lead:
-      'Presque tous les vols depuis Paris atterrissent à Colombo. L’aéroport international Bandaranaike (CMB) est au nord, à Katunayake ; Colombo reste la porte d’entrée commerciale. La capitale administrative est Sri Jayawardenepura Kotte, juste a côte. Une nuit ou une journée en ville suffisent avant le circuit.',
+      'Presque tous les vols depuis Paris atterrissent à Colombo. L’aéroport international Bandaranaike (CMB) est au nord, à Katunayake ; Colombo reste la porte d’entrée commerciale. La capitale administrative est Sri Jayawardenepura Kotte, juste à côté. Une nuit ou une journée en ville suffisent avant le circuit.',
     heroAlt: 'Colombo et la côte de l’océan Indien, Sri Lanka',
     sections: [
       {
         title: 'Aéroport Sri Lanka vs Colombo ville',
-        body: 'CMB est à Katunayake, pas au centre. Negombo est à 20 à 40 minutes du terminal et convient aux arrivées tardives depuis Paris. Colombo ville prend en général 45 à 90 minutes. Confondre « aéroport Sri Lanka » et le centre ville est l’erreur classique de la première nuit.\n\nUn transfert privé réserve à l’avance vaut mieux que les taxis informels du hall. Donnez le numéro de vol : le chauffeur suit les retards.',
+        body: 'CMB est à Katunayake, pas au centre. Negombo est à 20 à 40 minutes du terminal et convient aux arrivées tardives depuis Paris. Colombo ville prend en général 45 à 90 minutes. Confondre « aéroport Sri Lanka » et le centre ville est l’erreur classique de la première nuit.\n\nUn transfert privé réservé à l’avance vaut mieux que les taxis informels du hall. Donnez le numéro de vol : le chauffeur suit les retards.',
       },
       {
         title: 'Que faire en un jour à Colombo',
-        body: 'Un circuit privé peut inclure Galle Face Green, le musée national ou Independence Memorial, le temple Gangaramaya, Pettah (avec guide, sacs surveilles) et les quartiers Fort / Cinnamon Gardens. Port City change la skyline ; le vieux port reste lisible.\n\nApres un vol de nuit, un hôtel calme, une courte promenade à Galle Face et un coucher tôt sont souvent plus sages qu’un programme musées charge.',
+        body: 'Un circuit privé peut inclure Galle Face Green, le musée national ou Independence Memorial, le temple Gangaramaya, Pettah (avec guide, sacs surveillés) et les quartiers Fort / Cinnamon Gardens. Port City change la skyline ; le vieux port reste lisible.\n\nAprès un vol de nuit, un hôtel calme, une courte promenade à Galle Face et un coucher tôt sont souvent plus sages qu’un programme musées chargé.',
       },
       {
         title: 'Colombo dans un voyage au Sri Lanka',
-        body: 'Les circuits privés quittent Colombo ou Negombo vers Sigiriya, puis le pays du the, un safari et la côte, avant de revenir a CMB. Trois nuits Colombo au début coûtent en général du temps plage et safari.\n\nUne dernière nuit en ville a du sens si le vol retour est tard et que vous refusez un départ à 3 h depuis Galle. Sinon Negombo ou la côte ouest raccourcissent le transfert.',
+        body: 'Les circuits privés quittent Colombo ou Negombo vers Sigiriya, puis le pays du thé, un safari et la côte, avant de revenir à CMB. Trois nuits Colombo au début coûtent en général du temps plage et safari.\n\nUne dernière nuit en ville a du sens si le vol retour est tard et que vous refusez un départ à 3 h depuis Galle. Sinon Negombo ou la côte ouest raccourcissent le transfert.',
       },
       {
         title: 'Heure, décalage et conseils pratiques',
@@ -149,20 +167,29 @@ export const COLOMBO_DEST: ArticleContent = {
         a: 'Sri Jayawardenepura Kotte est la capitale administrative. Colombo reste la ville d’arrivée des vols internationaux et le hub commercial que visent presque toutes les recherches « Colombo Sri Lanka ».',
       },
       {
-        q: 'A quelle distance l’aéroport Sri Lanka est il de Colombo ?',
-        a: 'Typiquement  45 à 90 minutes selon le trafic. Negombo est plus proche de CMB que le centre ville.',
+        q: 'Quelle est la distance entre l’aéroport du Sri Lanka et Colombo ville ?',
+        a: 'Typiquement 45 à 90 minutes selon le trafic. Negombo est plus proche de CMB que le centre ville.',
       },
       {
-        q: 'Faut il dormir à Colombo après un vol Paris ?',
+        q: 'Où dormir la première nuit après un vol depuis Paris ?',
         a: 'Si vous atterrissez tard, Negombo ou un hôtel de la côte ouest est souvent plus simple. Choisissez Colombo ville si vous voulez musées et urbanisme le lendemain.',
       },
+      {
+        q: 'Comment obtenir l’autorisation de voyage (ETA) pour le Sri Lanka ?',
+        a: 'Oui, une ETA (autorisation de voyage électronique) est nécessaire. Faites la demande en ligne sur eta.gov.lk avant le départ. Depuis le 25 mai 2026, l’ETA touristique est gratuite pour 30 jours avec double entrée pour les ressortissants de 40 pays, dont la France, la Belgique et la Suisse. Vérifiez les conditions sur le site officiel avant de partir.',
+      },
+      {
+        q: 'Comment réserver directement un circuit privé avec Colombo ?',
+        a: 'Envoyez vos dates par le formulaire ou par WhatsApp. Notre équipe locale au Sri Lanka prépare l’itinéraire, le chauffeur et les hôtels, puis vous envoie un devis gratuit. Vous réservez directement chez nous, sans intermédiaire.',
+      },
     ],
-    ctaTitle: 'Commencer ou finir à Colombo avec un chauffeur privé',
-    ctaBody: 'Nous organisons la prise en charge CMB, une première nuit utile et la suite vers le Triangle Culturel ou la côte.',
-    ctaLabel: 'Planifier le transfert aéroport',
+    ctaTitle: 'Réservez directement votre circuit privé : Colombo',
+    ctaBody: 'Nous organisons la prise en charge CMB, une première nuit utile et la suite vers le Triangle Culturel ou la côte. Réservez directement auprès de notre équipe locale : devis gratuit, chauffeur et guide, sans intermédiaire.',
+    ctaLabel: 'Demander un devis gratuit',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit 7 jours' },
       { pageId: 'tour5', label: 'Circuit 5 jours' },
+      { pageId: 'tours', label: 'Tous nos circuits privés au Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destNegombo', label: 'Negombo' },
@@ -178,46 +205,55 @@ export const COLOMBO_DEST: ArticleContent = {
   es: {
     h1: 'Colombo Sri Lanka: aeropuerto CMB, ciudad y primera noche',
     lead:
-      'Casi todos los vuelos desde España aterrizan en Colombo. El aeropuerto internacional Bandaranaike (CMB) esta al norte, en Katunayake; Colombo es la puerta comercial. Una noche o un día en la ciudad bastan antes del circuito.',
+      'Casi todos los vuelos desde España aterrizan en Colombo. El aeropuerto internacional Bandaranaike (CMB) está al norte, en Katunayake; Colombo es la puerta comercial. Una noche o un día en la ciudad bastan antes del circuito.',
     heroAlt: 'Colombo y la costa del océano Indicó, Sri Lanka',
     sections: [
       {
         title: 'Aeropuerto de Sri Lanka frente a Colombo ciudad',
-        body: 'CMB está en Katunayake, no en el centro. Negombo queda a 20 a 40 minutos de la terminal y encaja con llegadas tardías desde Madrid o Barcelona. Colombo ciudad suele llevar  45 a 90 minutos. Confundir «aeropuerto Sri Lanka» con el centro es el error clásico de la primera noche.\n\nUn traslado privado reservado supera a los taxis informales del hall. Dad el número de vuelo: el chofer sigue los retrasos.',
+        body: 'CMB está en Katunayake, no en el centro. Negombo queda de 20 a 40 minutos de la terminal y encaja con llegadas tardías desde Madrid o Barcelona. Colombo ciudad suele llevar de 45 a 90 minutos. Confundir «aeropuerto Sri Lanka» con el centro es el error clásico de la primera noche.\n\nUn traslado privado reservado supera a los taxis informales del hall. Indíquenos el número de vuelo: el chofer sigue los retrasos.',
       },
       {
-        title: 'Que ver en un día en Colombo',
-        body: 'Un circuito privado puede incluir Galle Face Green, el museo nacional o Independence Memorial, el templo Gangaramaya, Pettah (con guía, bolsos a la vista) y Fort / Cinnamon Gardens. Tras un vuelo nocturno, hotel tranquilo y una paseo corto suelen ser más sensatos que un día de museos cargado.',
+        title: 'Qué ver en un día en Colombo',
+        body: 'Un circuito privado puede incluir Galle Face Green, el museo nacional o Independence Memorial, el templo Gangaramaya, Pettah (con guía, bolsos a la vista) y Fort / Cinnamon Gardens. Tras un vuelo nocturno, hotel tranquilo y un paseo corto suelen ser más sensatos que un día de museos cargado.',
       },
       {
         title: 'Colombo en un viaje a Sri Lanka',
-        body: 'Los circuitos privados salen de Colombo o Negombo hacia Sigiriya, país del te, safari y costa, y vuelven a CMB. Tres noches en Colombo al inicio suelen restar playa y fauna.\n\nUna última noche en ciudad tiene sentido si el vuelo de vuelta es tarde. Si no, Negombo o la costa oeste acortan el traslado.',
+        body: 'Los circuitos privados salen de Colombo o Negombo hacia Sigiriya, país del té, safari y costa, y vuelven a CMB. Tres noches en Colombo al inicio suelen restar playa y fauna.\n\nUna última noche en ciudad tiene sentido si el vuelo de vuelta es tarde. Si no, Negombo o la costa oeste acortan el traslado.',
       },
       {
         title: 'Hora, diferencia horaria y consejos',
-        body: 'Hora en Sri Lanka: UTC+5:30. Respecto a España: 4 h 30 en invierno, 3 h 30 en verano. Tráfico denso. Vestid modestos en templos. Colombo es cálido y húmedo todo el año, más lluvioso en el monzón del suroeste (mayo a septiembre).',
+        body: 'Hora en Sri Lanka: UTC+5:30. Respecto a España: 4 h 30 en invierno, 3 h 30 en verano. Tráfico denso. Vístase con modestia en los templos. Colombo es cálido y húmedo todo el año, más lluvioso en el monzón del suroeste (mayo a septiembre).',
       },
     ],
     faq: [
       {
-        q: 'Donde esta el aeropuerto de Sri Lanka respecto a Colombo?',
-        a: 'En Katunayake, típicamente  45 a 90 minutos del centro. Negombo está más cerca de CMB que el casco urbano.',
+        q: '¿Dónde está el aeropuerto de Sri Lanka respecto a Colombo?',
+        a: 'En Katunayake, normalmente de 45 a 90 minutos del centro. Negombo está más cerca de CMB que el casco urbano.',
       },
       {
-        q: 'Dormir en Colombo tras un vuelo desde España?',
-        a: 'Si aterrizais tarde, Negombo o un hotel de la costa oeste suele ser más fácil. Elegid Colombo ciudad si quereis museos al día siguiente.',
+        q: '¿Conviene dormir en Colombo tras un vuelo desde España?',
+        a: 'Si aterriza tarde, Negombo o un hotel de la costa oeste suele ser más fácil. Elija Colombo ciudad si quiere museos al día siguiente.',
       },
       {
-        q: 'Merece la pena Colombo en un viaje a Sri Lanka?',
-        a: 'Si como puerta de entrada: una noche o un día de ciudad. La mayoría de los viajeros sigue después hacia Sigiriya, Kandy, Ella, Yala y la costa.',
+        q: '¿Merece la pena Colombo en un viaje a Sri Lanka?',
+        a: 'Sí, como puerta de entrada: una noche o un día de ciudad. La mayoría de los viajeros sigue después hacia Sigiriya, Kandy, Ella, Yala y la costa.',
+      },
+      {
+        q: '¿Necesito visado para viajar a Sri Lanka?',
+        a: 'Necesita una ETA, la autorización electrónica de viaje, que se solicita en línea en eta.gov.lk antes de la salida. Desde el 25 de mayo de 2026 la ETA turística es gratuita, válida 30 días y con doble entrada para los ciudadanos de 40 países, entre ellos España. Compruebe las condiciones en el sitio oficial antes de viajar.',
+      },
+      {
+        q: '¿Cómo reservo directamente un circuito privado que incluya Colombo?',
+        a: 'Envíenos sus fechas desde el formulario o por WhatsApp. Nuestro equipo local en Sri Lanka prepara itinerario, chófer y hoteles y le envía un presupuesto gratuito. Reserve directamente con nosotros, sin intermediarios.',
       },
     ],
-    ctaTitle: 'Empezar o terminar en Colombo con chofer privado',
-    ctaBody: 'Organizamos la recogida en CMB, una primera noche útil y la continuación hacia el Triángulo Cultural o la costa.',
-    ctaLabel: 'Planificar el traslado',
+    ctaTitle: 'Reserve directamente su circuito privado: Colombo',
+    ctaBody: 'Organizamos la recogida en CMB, una primera noche útil y la continuación hacia el Triángulo Cultural o la costa. Reserve directamente con nuestro equipo local: presupuesto gratuito, chófer y guía, sin intermediarios.',
+    ctaLabel: 'Solicitar presupuesto gratuito',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuito 7 días' },
       { pageId: 'tour5', label: 'Circuito 5 días' },
+      { pageId: 'tours', label: 'Todos nuestros circuitos privados por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destNegombo', label: 'Negombo' },
@@ -238,11 +274,11 @@ export const COLOMBO_DEST: ArticleContent = {
     sections: [
       {
         title: 'Lotnisko Sri Lanka a miasto Kolombo',
-        body: 'CMB jest w Katunayake, nie w centrum. Negombo to 20 do 40 minut od terminalu i pasuje do późnych przylotow z Warszawy. Miasto Colombo to zwykle  45 do 90 minut. Mylenie „lotnisko Sri Lanka” z centrum to klasyczny błąd pierwszej nocy.\n\nPrywatny transfer z rezerwacja bije taksówki z hali. Podajcie numer lotu: kierowca śledzi opóźnienia.',
+        body: 'CMB jest w Katunayake, nie w centrum. Negombo to 20 do 40 minut od terminalu i pasuje do późnych przylotów z Warszawy. Miasto Colombo to zwykle od 45 do 90 minut jazdy. Mylenie „lotnisko Sri Lanka” z centrum to klasyczny błąd pierwszej nocy.\n\nPrywatny transfer z rezerwacją jest pewniejszy niż taksówka z hali przylotów. Podaj numer lotu: kierowca śledzi opóźnienia.',
       },
       {
         title: 'Co zobaczyć w Kolombo w jeden dzień',
-        body: 'Prywatny objazd może objąć Galle Face Green, muzeum narodowe, świątynię Gangaramaya, Pettah (z przewodnikiem) i Fort. Po nocnym locie spokojny hotel i krótki spacer zwykle biją przeladowany dzień muzeów.',
+        body: 'Prywatny objazd może objąć Galle Face Green, muzeum narodowe, świątynię Gangaramaya, Pettah (z przewodnikiem) i Fort. Po nocnym locie spokojny hotel i krótki spacer zwykle sprawdzają się lepiej niż przeładowany dzień muzeów.',
       },
       {
         title: 'Kolombo na trasie objazdu',
@@ -250,29 +286,38 @@ export const COLOMBO_DEST: ArticleContent = {
       },
       {
         title: 'Praktyczne wskazówki',
-        body: 'W godzinach szczytu ruch jest intensywny. W mieście działają aplikacje przewozowe, a na dłuższych trasach wygodnym rozwiązaniem jest lokalny kierowca. Do świątyń załóż skromny strój, a w Pettah pilnuj bagażu. Przez cały rok jest gorąco i wilgotno; największe opady przynosi południowo-zachodni monsun od maja do września.\n\nNa Sri Lance obowiązuje czas UTC+5:30. Uwzglednij różnice czasu przy planowaniu porannych wycieczek i rozmów z kierowca.',
+        body: 'W godzinach szczytu ruch jest intensywny. W mieście działają aplikacje przewozowe, a na dłuższych trasach wygodnym rozwiązaniem jest lokalny kierowca. Do świątyń załóż skromny strój, a w Pettah pilnuj bagażu. Przez cały rok jest gorąco i wilgotno; największe opady przynosi południowo zachodni monsun od maja do września.\n\nNa Sri Lance obowiązuje czas UTC+5:30. Uwzględnij różnice czasu przy planowaniu porannych wycieczek i rozmów z kierowcą.',
       },
     ],
     faq: [
       {
         q: 'Jak daleko lotnisko Sri Lanka jest od Kolombo?',
-        a: 'Zwykle  45 do 90 minut. Negombo jest bliżej CMB niż centrum.',
+        a: 'Zwykle od 45 do 90 minut jazdy. Negombo jest bliżej CMB niż centrum.',
       },
       {
-        q: 'Czy Kolombo warto zobaczyć w trakcie wyjazdu na Sri Lanke?',
+        q: 'Czy Kolombo warto zobaczyć w trakcie wyjazdu na Sri Lankę?',
         a: 'Tak jako brama: jedna noc albo jeden dzień w mieście. Potem większość gości jedzie do Sigiriyi, Kandy, Elli, Yali i na wybrzeże.',
       },
       {
         q: 'Czy nocować w Kolombo po przylocie z Polski?',
-        a: 'Przy późnych ladowaniach Negombo albo hotel na zachodnim wybrzeżu jest zwykle prostszy. Kolombo ma sens, jeśli następnego dnia chcecie muzea i kolacje w mieście.',
+        a: 'Przy późnych lądowaniach Negombo albo hotel na zachodnim wybrzeżu jest zwykle prostszy. Kolombo ma sens, jeśli następnego dnia chcesz muzea i kolacje w mieście.',
+      },
+      {
+        q: 'Czy potrzebuję wizy na Sri Lankę?',
+        a: 'Potrzebujesz ETA, czyli elektronicznego zezwolenia na podróż, które składasz online na eta.gov.lk przed wyjazdem. Od 25 maja 2026 turystyczna ETA jest bezpłatna, ważna 30 dni i z podwójnym wjazdem dla obywateli 40 krajów, w tym Polski. Sprawdź warunki na oficjalnej stronie przed podróżą.',
+      },
+      {
+        q: 'Jak bezpośrednio zarezerwować prywatną wycieczkę, która obejmuje Kolombo?',
+        a: 'Wyślij nam terminy przez formularz lub WhatsApp. Nasz lokalny zespół na Sri Lance przygotuje trasę, kierowcę i hotele oraz wyśle bezpłatną wycenę. Rezerwujesz bezpośrednio z nami, bez pośredników.',
       },
     ],
-    ctaTitle: 'Zacząć lub skończyć w Kolombo z prywatnym kierowca',
-    ctaBody: 'Organizujemy odbiór z CMB, rozsądna pierwsza noc i wyjazd do Trójkąta Kulturowego lub na wybrzeże.',
-    ctaLabel: 'Zaplanuj transfer',
+    ctaTitle: 'Zarezerwuj bezpośrednio prywatną wycieczkę: Kolombo',
+    ctaBody: 'Organizujemy odbiór z CMB, rozsądną pierwszą noc i wyjazd do Trójkąta Kulturowego lub na wybrzeże. Rezerwuj bezpośrednio z naszym lokalnym zespołem: bezpłatna wycena, kierowca i przewodnik, bez pośredników.',
+    ctaLabel: 'Poproś o bezpłatną wycenę',
     relatedTours: [
       { pageId: 'tour7', label: 'Wycieczka 7 dni' },
       { pageId: 'tour5', label: 'Wycieczka 5 dni' },
+      { pageId: 'tours', label: 'Wszystkie nasze prywatne wycieczki po Sri Lance' },
     ],
     relatedDestinations: [
       { pageId: 'destNegombo', label: 'Negombo' },
@@ -288,12 +333,12 @@ export const COLOMBO_DEST: ArticleContent = {
   it: {
     h1: 'Colombo Sri Lanka: aeroporto CMB, capitale e prima notte',
     lead:
-      'Quasi tutti i voli dall’Italia atterrano a Colombo. L’aeroporto Bandaranaike (CMB) e a nord, a Katunayake. La capitale amministrativa e Sri Jayawardenepura Kotte; Colombo resta la porta commerciale. Una notte o un giorno in città bastano prima del tour.',
+      'Quasi tutti i voli dall’Italia atterrano a Colombo. L’aeroporto Bandaranaike (CMB) è a nord, a Katunayake. La capitale amministrativa è Sri Jayawardenepura Kotte; Colombo resta la porta commerciale. Una notte o un giorno in città bastano prima del tour.',
     heroAlt: 'Colombo e la costa dell’Oceano Indiano, Sri Lanka',
     sections: [
       {
         title: 'Aeroporto Sri Lanka e Colombo città',
-        body: 'CMB e a Katunayake, non in centro. Negombo e a 20 a 40 minuti dal terminal e va bene per arrivi tardi da Milano. Colombo città richiede in genere  45 a 90 minuti. Confondere «aeroporto Sri Lanka» con il centro e l’errore classico della prima notte.',
+        body: 'CMB è a Katunayake, non in centro. Negombo dista da 20 a 40 minuti dal terminal e va bene per arrivi tardi da Milano. Colombo città richiede in genere da 45 a 90 minuti. Confondere «aeroporto Sri Lanka» con il centro è l’errore classico della prima notte.',
       },
       {
         title: 'Cosa vedere in un giorno a Colombo',
@@ -301,33 +346,42 @@ export const COLOMBO_DEST: ArticleContent = {
       },
       {
         title: 'Colombo in un itinerario privato',
-        body: 'Un classico itinerario parte da Colombo o Negombo verso Sigiriya e il Triangolo Culturale, poi prosegue tra altopiani, parchi e costa meridionale prima di tornare a CMB. Fermarsi tre notti in città all’inizio lascia meno tempo per spiagge e safari.\n\nL’ultima notte a Colombo e comoda se il volo di ritorno parte tardi; altrimenti Negombo o un hotel sulla costa ovest riducono il trasferimento per l’aeroporto.',
+        body: 'Un classico itinerario parte da Colombo o Negombo verso Sigiriya e il Triangolo Culturale, poi prosegue tra altopiani, parchi e costa meridionale prima di tornare a CMB. Fermarsi tre notti in città all’inizio lascia meno tempo per spiagge e safari.\n\nL’ultima notte a Colombo è comoda se il volo di ritorno parte tardi; altrimenti Negombo o un hotel sulla costa ovest riducono il trasferimento per l’aeroporto.',
       },
       {
         title: 'Consigli pratici',
-        body: 'Il traffico e intenso nelle ore di punta. In città funzionano le app di trasporto; per gli spostamenti tra regioni e utile un autista locale. Nei templi vestite in modo rispettoso e a Pettah tenete d’occhio i bagagli. Il clima è caldo è umido tutto l’anno, con piogge più forti durante il monsone sud ovest, da maggio a settembre.\n\nL’ora locale e UTC+5:30. Consideratela per visite mattutine e appuntamenti con l’autista.',
+        body: 'Il traffico è intenso nelle ore di punta. In città funzionano le app di trasporto; per gli spostamenti tra regioni è utile un autista locale. Nei templi vestite in modo rispettoso e a Pettah tenete d’occhio i bagagli. Il clima è caldo e umido tutto l’anno, con piogge più forti durante il monsone sud ovest, da maggio a settembre.\n\nL’ora locale è UTC+5:30. Consideratela per visite mattutine e appuntamenti con l’autista.',
       },
     ],
     faq: [
       {
-        q: 'Qual e la capitale dello Sri Lanka?',
-        a: 'Sri Jayawardenepura Kotte e la capitale amministrativa. Colombo resta la città d’arrivo dei voli internazionali e l’hub commerciale.',
+        q: 'Qual è la capitale dello Sri Lanka?',
+        a: 'Sri Jayawardenepura Kotte è la capitale amministrativa. Colombo resta la città d’arrivo dei voli internazionali e il centro commerciale.',
       },
       {
         q: 'Quanto dista l’aeroporto di Colombo dalla città?',
-        a: 'Di solito da 45 a 90 minuti, secondo il traffico. Negombo e più vicina a CMB del centro di Colombo.',
+        a: 'Di solito da 45 a 90 minuti, secondo il traffico. Negombo è più vicina a CMB del centro di Colombo.',
       },
       {
         q: 'Conviene dormire a Colombo dopo un volo dall’Italia?',
-        a: 'Se atterrate tardi, Negombo o un hotel sulla costa ovest e spesso più semplice. Colombo città ha senso se il giorno dopo volete musei e una cena in città.',
+        a: 'Se atterrate tardi, Negombo o un hotel sulla costa ovest è spesso più semplice. Colombo città ha senso se il giorno dopo volete musei e una cena in città.',
+      },
+      {
+        q: 'Serve il visto per lo Sri Lanka?',
+        a: 'Serve un’ETA, l’autorizzazione elettronica di viaggio, da richiedere online su eta.gov.lk prima della partenza. Dal 25 maggio 2026 l’ETA turistica è gratuita per 30 giorni con doppio ingresso per i cittadini di 40 paesi, tra cui l’Italia. Controllate le condizioni sul sito ufficiale prima di partire.',
+      },
+      {
+        q: 'Come posso prenotare direttamente un tour privato che include Colombo?',
+        a: 'Inviateci le date dal modulo o su WhatsApp. Il nostro team locale in Sri Lanka prepara itinerario, autista e hotel e vi manda un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
       },
     ],
-    ctaTitle: 'Iniziare o finire a Colombo con autista privato',
-    ctaBody: 'Organizziamo il prelievo a CMB, una prima notte utile e la prosecuzione verso il Triangolo Culturale o la costa.',
-    ctaLabel: 'Pianificare il transfer',
+    ctaTitle: 'Prenotate direttamente il vostro tour privato: Colombo',
+    ctaBody: 'Organizziamo il prelievo a CMB, una prima notte utile e la prosecuzione verso il Triangolo Culturale o la costa. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista e guida, senza intermediari.',
+    ctaLabel: 'Richiedi un preventivo gratuito',
     relatedTours: [
       { pageId: 'tour7', label: 'Tour 7 giorni' },
       { pageId: 'tour5', label: 'Tour 5 giorni' },
+      { pageId: 'tours', label: 'Tutti i nostri tour privati in Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destNegombo', label: 'Negombo' },
@@ -341,14 +395,14 @@ export const COLOMBO_DEST: ArticleContent = {
     ],
   },
   ru: {
-    h1: 'Коломбо Шри Ланка: аэропорт CMB, столица и первая ночь',
+    h1: 'Коломбо, Шри Ланка: аэропорт CMB, что посмотреть и первая ночь',
     lead:
-      'Почти все рейсы из России садятся в Коломбо. Аэропорт Бандаранайке (CMB) севернее, в Катунаяке. Административная столица, Шри Джаяварденепура Котте; Коломбо остаётся коммерческими воротами. Одной ночи или дня в городе достаточно перед туром.',
+      'Почти все рейсы из России прилетают в аэропорт Бандаранайке (CMB) в Катунаяке, к северу от Коломбо. Административная столица страны Шри Джаяварденепура Котте, а Коломбо остаётся её коммерческими воротами. Одной ночи или одного дня в городе достаточно перед туром.',
     heroAlt: 'Коломбо и побережье Индийского океана, Шри Ланка',
     sections: [
       {
         title: 'Аэропорт Шри Ланки и город Коломбо',
-        body: 'Аэропорт CMB находится в Катунаяке, а не в центре Коломбо. Негомбо расположен примерно в 20–40 минутах езды от терминала и часто удобнее для первой ночи после позднего рейса. До отеля в центре города обычно ехать 45–90 минут, в зависимости от трафика.\n\nЗаранее заказанный трансфер избавит от поиска машины после прилёта. Передайте номер рейса, чтобы водитель мог проверить задержки.',
+        body: 'Аэропорт CMB находится в Катунаяке, а не в центре Коломбо. Негомбо расположен в пределах от 20 до 40 минут езды от терминала и часто удобнее для первой ночи после позднего рейса. До отеля в центре города обычно ехать от 45 до 90 минут, в зависимости от трафика.\n\nЗаранее заказанный трансфер избавит от поиска машины после прилёта. Передайте номер рейса, чтобы водитель мог проверить задержки.',
       },
       {
         title: 'Что успеть за день в Коломбо',
@@ -360,13 +414,13 @@ export const COLOMBO_DEST: ArticleContent = {
       },
       {
         title: 'Практические советы',
-        body: 'В будни движение особенно плотное в часы пик. Для поездок по городу доступны приложения такси, а для маршрутов между регионами удобно заранее договориться с водителем. В храмах принято закрывать плечи и колени; в районе Петтах следите за вещами. В Коломбо жарко и влажно круглый год, а самые сильные дожди обычно приходятся на юго западный муссон с мая по сентябрь.\n\nМестное время UTC+5:30. Учитывайте его при планировании утренних экскурсий и трансферов.',
+        body: 'В будни движение особенно плотное в часы пик. Для поездок по городу доступны приложения такси, а для маршрутов между регионами удобно заранее договориться с водителем. В храмах принято закрывать плечи и колени; в районе Петтах следите за вещами. В Коломбо жарко и влажно круглый год, а самые сильные дожди обычно приходятся на летний муссон с мая по сентябрь.\n\nМестное время UTC+5:30. Учитывайте его при планировании утренних экскурсий и трансферов.',
       },
     ],
     faq: [
       {
         q: 'Какой город является столицей Шри Ланки?',
-        a: 'Административная столица страны Шри Джаяварденепура Котте. Большинство международных рейсов прибывает в аэропорт рядом с Коломбо, крупнейшим коммерческим центром страны.',
+        a: 'Административная столица страны это Шри Джаяварденепура Котте. Большинство международных рейсов прибывает в аэропорт рядом с Коломбо, крупнейшим коммерческим центром страны.',
       },
       {
         q: 'Как далеко аэропорт от центра Коломбо?',
@@ -376,13 +430,22 @@ export const COLOMBO_DEST: ArticleContent = {
         q: 'Стоит ли ночевать в Коломбо после перелёта?',
         a: 'Если рейс прибывает поздно, Негомбо или отель на западном побережье часто удобнее. Коломбо подходит, если на следующий день нужны музеи и ужин в городе.',
       },
+      {
+        q: 'Нужна ли виза на Шри Ланку?',
+        a: 'Нужно электронное разрешение на поездку ETA, которое оформляется онлайн на eta.gov.lk до вылета. С 25 мая 2026 года туристическое ETA бесплатное, действует 30 дней и даёт двукратный въезд гражданам 40 стран, включая Россию. Перед поездкой проверьте условия на официальном сайте.',
+      },
+      {
+        q: 'Как напрямую забронировать частный тур, включающий Коломбо?',
+        a: 'Отправьте нам даты через форму на сайте или в WhatsApp. Наша местная команда на Шри Ланке подготовит маршрут, водителя и отели и пришлёт бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
+      },
     ],
-    ctaTitle: 'Начать или закончить в Коломбо с частным водителем',
-    ctaBody: 'Организуем встречу в CMB, разумную первую ночь и выезд в Культурный треугольник или на побережье.',
-    ctaLabel: 'Спланировать трансфер',
+    ctaTitle: 'Забронируйте частный тур напрямую: Коломбо',
+    ctaBody: 'Мы организуем встречу в CMB, разумную первую ночь и выезд в Культурный треугольник или на побережье. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель и гид, без посредников.',
+    ctaLabel: 'Получить бесплатный расчёт',
     relatedTours: [
-      { pageId: 'tour7', label: 'Тур 7 дней' },
-      { pageId: 'tour5', label: 'Тур 5 дней' },
+      { pageId: 'tour7', label: 'Тур на 7 дней' },
+      { pageId: 'tour5', label: 'Тур на 5 дней' },
+      { pageId: 'tours', label: 'Все наши частные туры по Шри Ланке' },
     ],
     relatedDestinations: [
       { pageId: 'destNegombo', label: 'Негомбо' },
@@ -396,48 +459,57 @@ export const COLOMBO_DEST: ArticleContent = {
     ],
   },
   nl: {
-    h1: 'Colombo Sri Lanka: luchthaven CMB, stad en eerste nacht',
+    h1: 'Colombo, Sri Lanka: luchthaven CMB, wat te doen en de eerste nacht',
     lead:
-      'Bijna alle vluchten vanuit Nederland landen in Colombo. Luchthaven colombo (CMB) ligt in Katunayake, niet in het centrum. Een nacht of een dag in de stad volstaat voor een privé-rondreis.',
+      'Bijna alle internationale vluchten landen op de luchthaven Bandaranaike (CMB) in Katunayake, ten noorden van Colombo en niet in het centrum. Een nacht of een dag in de stad volstaat voor een privérondreis.',
     heroAlt: 'Colombo en de Indische Oceaan, Sri Lanka',
     sections: [
       {
-        title: 'Luchthaven sri lanka versus Colombo stad',
-        body: 'CMB ligt in Katunayake. Negombo is 20 tot 40 minuten van de terminal na een late landing. Colombo stad is meestal 45 tot 90 minuten. Verwissel luchthaven colombo niet met het stadscentrum.',
+        title: 'De luchthaven CMB en de stad Colombo',
+        body: 'De luchthaven CMB ligt in Katunayake. Negombo ligt op 20 tot 40 minuten van de terminal en is na een late landing vaak handiger. Het centrum van Colombo is meestal 45 tot 90 minuten rijden. Verwar de luchthaven niet met het stadscentrum.',
       },
       {
         title: 'Wat te doen in een dag in Colombo',
-        body: 'Een privé-ronde kan Galle Face Green, het nationale museum, Gangaramaya, Pettah (met gids) en Fort omvatten. Na een nachtvlucht is een rustig hotel vaak beter dan een volle museumdag.',
+        body: 'Een privéronde kan Galle Face Green, het nationale museum, Gangaramaya, Pettah (met gids) en Fort omvatten. Na een nachtvlucht is een rustig hotel vaak beter dan een volle museumdag.',
       },
       {
         title: 'Colombo in een rondreis',
-        body: 'Veel privereizen vertrekken vanuit Colombo of Negombo naar Sigiriya en de Culturele Driehoek, en gaan daarna verder naar de hooglanden, nationale parken en de zuidkust. Drie nachten in de stad aan het begin laten meestal minder tijd over voor strand en safari.\n\nEen laatste nacht in Colombo is handig bij een late terugvlucht. Anders verkort een hotel in Negombo of aan de westkust de rit naar CMB.',
+        body: 'Veel privéreizen vertrekken vanuit Colombo of Negombo naar Sigiriya en de Culturele Driehoek, en gaan daarna verder naar de hooglanden, nationale parken en de zuidkust. Drie nachten in de stad aan het begin laten meestal minder tijd over voor strand en safari.\n\nEen laatste nacht in Colombo is handig bij een late terugvlucht. Anders verkort een hotel in Negombo of aan de westkust de rit naar CMB.',
       },
       {
         title: 'Praktische tips',
-        body: 'Tijdens de spits is het verkeer druk. In de stad zijn taxi apps beschikbaar; voor langere ritten is een lokale chauffeur praktisch. Draag gepaste kleding bij tempels en let in Pettah op uw spullen. Colombo is het hele jaar warm en vochtig, met meer regen tijdens de zuidwestmoesson van mei tot september.\n\nDe lokale tijd is UTC+5:30. Houd daar rekening mee bij vroege bezoeken en transfers.',
+        body: 'Tijdens de spits is het verkeer druk. In de stad zijn apps voor taxi’s beschikbaar; voor langere ritten is een lokale chauffeur praktisch. Draag gepaste kleding bij tempels en let in Pettah op uw spullen. Colombo is het hele jaar warm en vochtig, met meer regen tijdens de zuidwestmoesson van mei tot september.\n\nDe lokale tijd is UTC+5:30. Houd daar rekening mee bij vroege bezoeken en transfers.',
       },
     ],
     faq: [
       {
-        q: 'Waar is de luchthaven sri lanka ten opzichte van Colombo?',
+        q: 'Waar ligt de luchthaven ten opzichte van Colombo?',
         a: 'In Katunayake. Negombo is dichterbij CMB dan het centrum.',
       },
       {
         q: 'Is Colombo de moeite waard tijdens een reis door Sri Lanka?',
-        a: 'Ja als startpunt: een nacht of een gerichte stadsdag. De meeste reizigers gaan daarna door naar Sigiriya, Kandy, Ella, Yala en de kust.',
+        a: 'Ja, als startpunt: een nacht of een gerichte dag in de stad. De meeste reizigers gaan daarna door naar Sigiriya, Kandy, Ella, Yala en de kust.',
       },
       {
         q: 'Moet ik in Colombo overnachten na een vlucht uit Nederland?',
         a: 'Bij een late landing zijn Negombo of een hotel aan de westkust vaak eenvoudiger. Kies Colombo als u de volgende dag musea en een diner in de stad wilt.',
       },
+      {
+        q: 'Heb ik een visum nodig voor Sri Lanka?',
+        a: 'U heeft een elektronische reisautorisatie (ETA) nodig, die u voor vertrek online aanvraagt op eta.gov.lk. Sinds 25 mei 2026 is de toeristische ETA gratis, geldig voor 30 dagen en met dubbele toegang voor burgers van 40 landen, waaronder Nederland. Controleer de voorwaarden vóór uw reis op de officiële website.',
+      },
+      {
+        q: 'Hoe boek ik rechtstreeks een privétour met Colombo?',
+        a: 'Stuur ons uw reisdata via het formulier op de website of via WhatsApp. Ons lokale team in Sri Lanka stelt een route met chauffeur en hotels samen en stuurt u een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
     ],
-    ctaTitle: 'Begin of eindig in Colombo met een privé-chauffeur',
-    ctaBody: 'Wij regelen ophalen in CMB, een zinnige eerste nacht en vertrek naar de Culturele Driehoek of de kust.',
-    ctaLabel: 'Transfer plannen',
+    ctaTitle: 'Boek rechtstreeks uw privétour: Colombo',
+    ctaBody: 'Wij regelen de ontvangst op CMB, een verstandige eerste nacht en de rit naar de Culturele Driehoek of de kust. Boek rechtstreeks bij ons lokale team: gratis offerte, chauffeur en gids, zonder tussenpersonen.',
+    ctaLabel: 'Vraag een gratis offerte aan',
     relatedTours: [
       { pageId: 'tour7', label: 'Rondreis 7 dagen' },
       { pageId: 'tour5', label: 'Rondreis 5 dagen' },
+      { pageId: 'tours', label: 'Al onze privétours door Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destNegombo', label: 'Negombo' },
@@ -445,7 +517,7 @@ export const COLOMBO_DEST: ArticleContent = {
       { pageId: 'destKandy', label: 'Kandy' },
     ],
     relatedGuides: [
-      { pageId: 'guideAirportTransfers', label: 'Luchthaven transfer' },
+      { pageId: 'guideAirportTransfers', label: 'Luchthaventransfer' },
       { pageId: 'marketNetherlands', label: 'Vakantie vanuit Nederland' },
       { pageId: 'guideVisa', label: 'Visum / ETA' },
     ],

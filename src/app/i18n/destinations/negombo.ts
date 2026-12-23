@@ -4,14 +4,14 @@ export const NEGOMBO_DEST: ArticleContent = {
   en: {
     h1: 'Negombo, Sri Lanka: Beach Town Next to Colombo Airport',
     lead:
-      'Negombo is the practical first night after a long haul landing at CMB: a west coast fishing town with a lagoon, a beach strip and a 20 to 40 minute transfer from the terminalcloser than downtown Colombo.',
+      'Negombo is the practical first night after a long haul flight lands at Colombo airport (CMB): a west coast fishing town with a lagoon, a beach strip and a 20 to 40 minute transfer from the terminal, closer than downtown Colombo. Book a private airport pickup and start your Sri Lanka tour the next morning.',
     heroImage: 'assets/img/package-4.webp',
     heroAlt: 'Negombo beach and lagoon near Colombo airport, Sri Lanka',
     sections: [
       {
         id: 'why',
         title: 'Why stay in Negombo first',
-        body: 'Most European flights land late. Immigration and bags add time. A short hop to Negombo beats a four hour drive to Sigiriya in the dark. The next morning your chauffeur starts the Cultural Triangle or the west coast at a civilised hour.\n\nNegombo is not the prettiest beach in Sri Lanka. It is the kindest arrival buffer.',
+        body: 'Most European flights land late. Immigration and bags add time. A short hop to Negombo beats a four hour drive to Sigiriya in the dark. The next morning your chauffeur starts the Cultural Triangle or the west coast at a civilised hour.\n\nNegombo is not the prettiest beach in Sri Lanka. It is the kindest arrival buffer. We track your flight number, so a delayed landing never leaves you without a driver.',
       },
       {
         id: 'do',
@@ -21,7 +21,7 @@ export const NEGOMBO_DEST: ArticleContent = {
       {
         id: 'next',
         title: 'Where the tour goes next',
-        body: 'Classic private itineraries leave Negombo for Dambulla/Sigiriya, or south along the west coast toward Bentota, Galle and Mirissa. We can skip Negombo entirely if you prefer a west coast hotel the same night and your landing time allows it.',
+        body: 'Classic private itineraries leave Negombo for Dambulla and Sigiriya, or south along the west coast toward Bentota, Galle and Mirissa. We can skip Negombo entirely if you prefer a west coast hotel the same night and your landing time allows it.',
       },
     ],
     faq: [
@@ -33,13 +33,26 @@ export const NEGOMBO_DEST: ArticleContent = {
         q: 'Is Negombo better than Colombo for the first night?',
         a: 'For late landings, usually yes: shorter transfer and a beach hotel. Choose Colombo city if you want museums and a full urban day.',
       },
+      {
+        q: 'How do I get from Colombo airport to Negombo?',
+        a: 'Book a private transfer. Negombo is about 20 to 40 minutes from the terminal, depending on traffic and your hotel, and your driver meets you after immigration and baggage.',
+      },
+      {
+        q: 'Is Negombo worth visiting?',
+        a: 'As an arrival base, yes. It has a long beach, a lagoon with boat trips, a working fish market and good seafood. It is not the prettiest beach in Sri Lanka, so most guests stay one or two nights, then continue to the Cultural Triangle or the south coast.',
+      },
+      {
+        q: 'Can I start a private tour from Negombo?',
+        a: 'Yes. Classic private itineraries leave Negombo for Sigiriya and the Cultural Triangle, or head south along the west coast. Your chauffeur guide collects you from the hotel the next morning, so you begin rested instead of straight off the plane.',
+      },
     ],
-    ctaTitle: 'Start with a private CMB to Negombo transfer',
-    ctaBody: 'Share your flight number. We meet you and continue the next day as your round tour chauffeur.',
-    ctaLabel: 'Plan pickup',
+    ctaTitle: 'Book a private Colombo airport to Negombo transfer',
+    ctaBody: 'Send your flight number and dates. We meet you at the airport, take you to Negombo and continue the next day as your private chauffeur guide. Book direct with our local team.',
+    ctaLabel: 'Get a free quote',
     relatedTours: [
       { pageId: 'tour7', label: '7 day tour' },
       { pageId: 'tour5', label: '5 day tour' },
+      { pageId: 'tours', label: 'All private Sri Lanka tour packages' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Colombo' },
@@ -54,12 +67,12 @@ export const NEGOMBO_DEST: ArticleContent = {
   de: {
     h1: 'Negombo, Sri Lanka: Strandort direkt am Flughafen Colombo',
     lead:
-      'Negombo ist die praktische erste Nacht nach einem Langstreckenflug nach CMB: Fischerstadt an der Westküste mit Lagune, Strandstreifen und 20 bis 40 minuten Transfer vom Terminal  näher als die Innenstadt von Colombo.',
+      'Negombo ist die praktische erste Nacht nach einem Langstreckenflug nach CMB: Fischerstadt an der Westküste mit Lagune, Strandstreifen und 20 bis 40 Minuten Transfer vom Terminal, näher als die Innenstadt von Colombo.',
     heroAlt: 'Strand und Lagune von Negombo nahe dem Flughafen Colombo',
     sections: [
       {
         title: 'Warum zuerst Negombo',
-        body: 'Die meisten Flüge aus Deutschland landen spät. Einreise und Gepäck kosten Zeit. Ein kurzer Hop nach Negombo schlägt eine vierstundige Nachtfahrt nach Sigiriya. Am nächsten Morgen startet Ihr Fahrer Guide zivilisiert ins Kulturdreieck oder an die Westküste.\n\nNegombo ist nicht der schönste Strand Sri Lankas. Es ist der freundlichste Ankunftspuffer.',
+        body: 'Die meisten Flüge aus Deutschland landen spät. Einreise und Gepäck kosten Zeit. Ein kurzer Hop nach Negombo schlägt eine vierstündige Nachtfahrt nach Sigiriya. Am nächsten Morgen startet Ihr Fahrer und Guide zivilisiert ins Kulturdreieck oder an die Westküste.\n\nNegombo ist nicht der schönste Strand Sri Lankas. Es ist der freundlichste Ankunftspuffer.',
       },
       {
         title: 'Was man mit einem halben Tag macht',
@@ -73,19 +86,24 @@ export const NEGOMBO_DEST: ArticleContent = {
     faq: [
       {
         q: 'Wie weit ist Negombo vom Flughafen Colombo?',
-        a: 'Typischerweise 20 bis 40 minuten, je nach Verkehr und Hotel. Die kürzeste erste Nacht nach CMB.',
+        a: 'Typischerweise 20 bis 40 Minuten, je nach Verkehr und Hotel. Die kürzeste erste Nacht nach CMB.',
       },
       {
         q: 'Ist Negombo besser als Colombo für die erste Nacht?',
-        a: 'Bei später Landung meist ja: kürzerer Transfer und Strandhotel. Colombo Stadt wahlen, wenn Sie Museen und einen vollen Stadttag wollen.',
+        a: 'Bei später Landung meist ja: kürzerer Transfer und Strandhotel. Colombo Stadt wählen, wenn Sie Museen und einen vollen Stadttag wollen.',
+      },
+      {
+        q: 'Wie buche ich eine private Tour mit Negombo direkt?',
+        a: 'Schreiben Sie uns Ihre Reisedaten über das Formular oder per WhatsApp. Unser lokales Team in Sri Lanka plant Route, Fahrer und Hotels und schickt Ihnen ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
       },
     ],
-    ctaTitle: 'Mit privatem CMB bis Negombo Transfer starten',
-    ctaBody: 'Flugnummer schicken. Wir holen Sie ab und fahren am nächsten Tag als Rundreise Chauffeur weiter.',
-    ctaLabel: 'Abholung planen',
+    ctaTitle: 'Negombo in Ihrer privaten Sri Lanka Tour direkt buchen',
+    ctaBody: 'Flugnummer schicken. Wir holen Sie ab und fahren am nächsten Tag als Rundreise Chauffeur weiter. Direkt beim lokalen Team buchen: kostenloses Angebot, Chauffeur und Guide ohne Zwischenhändler.',
+    ctaLabel: 'Kostenloses Angebot anfordern',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Rundreise' },
       { pageId: 'tour5', label: '5 Tage Rundreise' },
+      { pageId: 'tours', label: 'Alle privaten Sri Lanka Rundreisen' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Colombo' },
@@ -98,40 +116,45 @@ export const NEGOMBO_DEST: ArticleContent = {
     ],
   },
   fr: {
-    h1: 'Negombo Sri Lanka : plage a côte de l’aéroport de Colombo',
+    h1: 'Negombo Sri Lanka : plage à côté de l’aéroport de Colombo',
     lead:
-      'Negombo est la première nuit pratique après un vol long courrier vers CMB : ville de pêcheurs de la côte ouest, lagune, bande de plage et 20 à 40 minutes de transfert depuis le terminalplus proche que le centre de Colombo.',
+      'Negombo est la première nuit pratique après un vol long courrier vers CMB : ville de pêcheurs de la côte ouest, lagune, bande de plage et 20 à 40 minutes de transfert depuis le terminal, plus proche que le centre de Colombo.',
     heroAlt: 'Plage et lagune de Negombo près de l’aéroport de Colombo',
     sections: [
       {
         title: 'Pourquoi Negombo en première nuit',
-        body: 'La plupart des vols depuis Paris atterrissent tard. Immigration et bagages prennent du temps. Un court trajet vers Negombo vaut mieux qu’une route de quatre heures vers Sigiriya dans le noir. Le lendemain, le chauffeur démarre le Triangle Culturel ou la côte ouest a une heure civile.\n\nNegombo n’est pas la plus belle plage du Sri Lanka. C’est le tampon d’arrivée le plus simple.',
+        body: 'La plupart des vols depuis Paris atterrissent tard. Immigration et bagages prennent du temps. Un court trajet vers Negombo vaut mieux qu’une route de quatre heures vers Sigiriya dans le noir. Le lendemain, le chauffeur démarre le Triangle Culturel ou la côte ouest à une heure civile.\n\nNegombo n’est pas la plus belle plage du Sri Lanka. C’est le tampon d’arrivée le plus simple.',
       },
       {
         title: 'Que faire avec une demi journée',
-        body: 'Lagune et restes du canal hollandais, église Sainte Marie, marche aux poissons le matin, baignade si les drapeaux l’autorisent. Beaucoup de voyageurs dorment, mangent des fruits de mer et règlent leur montre (UTC+5:30).',
+        body: 'Lagune et restes du canal hollandais, église Sainte Marie, marché aux poissons le matin, baignade si les drapeaux l’autorisent. Beaucoup de voyageurs dorment, mangent des fruits de mer et règlent leur montre (UTC+5:30).',
       },
       {
         title: 'La suite du circuit',
-        body: 'Les itinéraires privés quittent Negombo vers Dambulla/Sigiriya, ou vers le sud (Bentota, Galle, Mirissa). On peut sauter Negombo si vous préférez un hôtel de la côte ouest des l’arrivée et que l’horaire le permet.',
+        body: 'Les itinéraires privés quittent Negombo vers Dambulla/Sigiriya, ou vers le sud (Bentota, Galle, Mirissa). On peut sauter Negombo si vous préférez un hôtel de la côte ouest dès l’arrivée et que l’horaire le permet.',
       },
     ],
     faq: [
       {
-        q: 'A quelle distance Negombo est elle de l’aéroport de Colombo ?',
+        q: 'Quelle est la distance entre Negombo et l’aéroport de Colombo ?',
         a: 'En général 20 à 40 minutes selon le trafic et l’hôtel. C’est l’option de première nuit la plus courte après CMB.',
       },
       {
         q: 'Negombo ou Colombo pour la première nuit ?',
         a: 'Pour un atterrissage tardif, Negombo : transfert plus court et hôtel de plage. Colombo ville si vous voulez musées et une journée urbaine.',
       },
+      {
+        q: 'Comment réserver directement un circuit privé avec Negombo ?',
+        a: 'Envoyez vos dates par le formulaire ou par WhatsApp. Notre équipe locale au Sri Lanka prépare l’itinéraire, le chauffeur et les hôtels, puis vous envoie un devis gratuit. Vous réservez directement chez nous, sans intermédiaire.',
+      },
     ],
-    ctaTitle: 'Démarrer avec un transfert privé CMB à Negombo',
-    ctaBody: 'Indiquez votre numéro de vol. Nous vous accueillons et continuons le lendemain comme chauffeur de circuit.',
-    ctaLabel: 'Planifier la prise en charge',
+    ctaTitle: 'Réservez directement votre circuit privé : Negombo',
+    ctaBody: 'Indiquez votre numéro de vol. Nous vous accueillons et continuons le lendemain comme chauffeur de circuit. Réservez directement auprès de notre équipe locale : devis gratuit, chauffeur et guide, sans intermédiaire.',
+    ctaLabel: 'Demander un devis gratuit',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit 7 jours' },
       { pageId: 'tour5', label: 'Circuit 5 jours' },
+      { pageId: 'tours', label: 'Tous nos circuits privés au Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Colombo' },
@@ -146,38 +169,43 @@ export const NEGOMBO_DEST: ArticleContent = {
   es: {
     h1: 'Negombo Sri Lanka: playa junto al aeropuerto de Colombo',
     lead:
-      'Negombo es la primera noche práctica tras un vuelo largo a CMB: pueblo pesquero de la costa oeste, laguna, franja de playa y 20 a 40 minutos desde la terminalmas cerca que el centro de Colombo.',
+      'Negombo es la primera noche práctica tras un vuelo largo a CMB: pueblo pesquero de la costa oeste, laguna, franja de playa y entre 20 y 40 minutos desde la terminal, más cerca que el centro de Colombo.',
     heroAlt: 'Playa y laguna de Negombo cerca del aeropuerto de Colombo',
     sections: [
       {
-        title: 'Por que Negombo la primera noche',
+        title: 'Por qué Negombo la primera noche',
         body: 'La mayoría de vuelos desde España aterrizan tarde. Inmigración y maletas llevan tiempo. Un salto corto a Negombo gana a cuatro horas de noche hacia Sigiriya. Al día siguiente el chofer sale al Triángulo Cultural o a la costa oeste a hora civil.\n\nNegombo no es la playa más bonita de Sri Lanka. Es el mejor colchón de llegada.',
       },
       {
-        title: 'Que hacer con medio día',
+        title: 'Qué hacer con medio día',
         body: 'Laguna y restos del canal holandés, iglesia de Santa Maria, mercado de pescado por la mañana, baño si las banderas lo permiten. Muchos viajeros duermen, comen marisco y ajustan el reloj (UTC+5:30).',
       },
       {
         title: 'La continuación del circuito',
-        body: 'Los itinerarios privados salen de Negombo hacia Dambulla/Sigiriya, o al sur (Bentota, Galle, Mirissa). Se puede saltar Negombo si preferis hotel de costa oeste la misma noche y el horario lo permite.',
+        body: 'Los itinerarios privados salen de Negombo hacia Dambulla/Sigiriya, o al sur (Bentota, Galle, Mirissa). Se puede saltar Negombo si prefiere ir directamente a un hotel de la costa oeste esa misma noche y el horario lo permite.',
       },
     ],
     faq: [
       {
-        q: 'A que distancia esta Negombo del aeropuerto de Colombo?',
-        a: 'Suele ser 20 a 40 minutos según tráfico y hotel. Es la primera noche más corta tras CMB.',
+        q: '¿A qué distancia está Negombo del aeropuerto de Colombo?',
+        a: 'Suelen ser entre 20 y 40 minutos, según el tráfico y el hotel. Es la primera noche más corta tras CMB.',
       },
       {
-        q: 'Negombo o Colombo para la primera noche?',
-        a: 'Con llegada tardía, Negombo: traslado más corto y hotel de playa. Colombo ciudad si quereis museos y un día urbano.',
+        q: '¿Negombo o Colombo para la primera noche?',
+        a: 'Con llegada tardía, Negombo: traslado más corto y hotel de playa. Colombo ciudad si quiere museos y un día urbano.',
+      },
+      {
+        q: '¿Cómo reservo directamente un circuito privado que incluya Negombo?',
+        a: 'Envíenos sus fechas desde el formulario o por WhatsApp. Nuestro equipo local en Sri Lanka prepara itinerario, chófer y hoteles y le envía un presupuesto gratuito. Reserve directamente con nosotros, sin intermediarios.',
       },
     ],
-    ctaTitle: 'Empezar con un traslado privado CMB a Negombo',
-    ctaBody: 'Dad el número de vuelo. Os recogemos y al día siguiente seguimos como chofer de circuito.',
-    ctaLabel: 'Planificar la recogida',
+    ctaTitle: 'Reserve directamente su circuito privado: Negombo',
+    ctaBody: 'Indíquenos su número de vuelo. Le esperamos a la llegada y al día siguiente continuamos con el chófer del circuito. Reserve directamente con nuestro equipo local: presupuesto gratuito, chófer y guía, sin intermediarios.',
+    ctaLabel: 'Solicitar presupuesto gratuito',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuito 7 días' },
       { pageId: 'tour5', label: 'Circuito 5 días' },
+      { pageId: 'tours', label: 'Todos nuestros circuitos privados por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Colombo' },
@@ -192,20 +220,20 @@ export const NEGOMBO_DEST: ArticleContent = {
   pl: {
     h1: 'Negombo Sri Lanka: plaża przy lotnisku Colombo',
     lead:
-      'Negombo to praktyczna pierwsza noc po długim locie na CMB: rybackie miasteczko zachodniego wybrzeża, laguna, pas plaży i 20 do 40 minut od terminalublizej niż centrum Kolombo.',
+      'Negombo to praktyczna pierwsza noc po długim locie na CMB: rybackie miasteczko zachodniego wybrzeża, laguna, pas plaży i od 20 do 40 minut jazdy od terminalu, bliżej niż centrum Kolombo.',
     heroAlt: 'Plaża i laguna Negombo przy lotnisku Colombo',
     sections: [
       {
-        title: 'Dlaczego Negombo na pierwsza noc',
-        body: 'Większość lotów z Warszawy ląduje późno. Krótki skok do Negombo bije cztery godziny nocy do Sigiriyi. Następnego dnia kierowca rusza do Trójkąta Kulturowego albo na zachodnie wybrzeże o cywilnej godzinie.',
+        title: 'Dlaczego Negombo na pierwszą noc',
+        body: 'Większość lotów z Warszawy ląduje późno. Krótki skok do Negombo jest lepszy niż cztery godziny jazdy nocą do Sigiriyi. Następnego dnia kierowca rusza do Trójkąta Kulturowego albo na zachodnie wybrzeże o cywilnej godzinie.',
       },
       {
-        title: 'Co robić przez pol dnia',
+        title: 'Co robić przez pół dnia',
         body: 'Laguna, kościół św. Marii, targ rybny rano, kąpiel jeśli flagi pozwalają. Wielu gości śpi, je owoce morza i przestawia zegarek (UTC+5:30).',
       },
       {
         title: 'Dalsza trasa po pierwszej nocy',
-        body: 'Prywatne objazdy ruszają z Negombo do Dambulli i Sigiriyi albo na południe przez Bentote w stronę Galle i Mirissy. Możemy pominąć Negombo, jeśli godzina przylotu pozwala dotrzeć tego samego wieczoru do hotelu na zachodnim wybrzeżu.',
+        body: 'Prywatne objazdy ruszają z Negombo do Dambulli i Sigiriyi albo na południe przez Bentotę w stronę Galle i Mirissy. Możemy pominąć Negombo, jeśli godzina przylotu pozwala dotrzeć tego samego wieczoru do hotelu na zachodnim wybrzeżu.',
       },
     ],
     faq: [
@@ -214,16 +242,21 @@ export const NEGOMBO_DEST: ArticleContent = {
         a: 'Zwykle 20 do 40 minut. To najkrótsza pierwsza noc po CMB.',
       },
       {
-        q: 'Czy Negombo jest lepsze niż Kolombo na pierwsza noc?',
-        a: 'Przy późnych przylotach zwykle tak: krótszy transfer i hotel przy plaży. Kolombo wybierzcie, jeśli chcecie muzea i cały dzień w mieście.',
+        q: 'Czy Negombo jest lepsze niż Kolombo na pierwszą noc?',
+        a: 'Przy późnych przylotach zwykle tak: krótszy transfer i hotel przy plaży. Kolombo wybierz, jeśli chcesz muzea i cały dzień w mieście.',
+      },
+      {
+        q: 'Jak bezpośrednio zarezerwować prywatną wycieczkę, która obejmuje Negombo?',
+        a: 'Wyślij nam terminy przez formularz lub WhatsApp. Nasz lokalny zespół na Sri Lance przygotuje trasę, kierowcę i hotele oraz wyśle bezpłatną wycenę. Rezerwujesz bezpośrednio z nami, bez pośredników.',
       },
     ],
-    ctaTitle: 'Zacząć od prywatnego transferu CMB to Negombo',
-    ctaBody: 'Podajcie numer lotu. Odbieramy i następnego dnia jedziemy jako kierowca objazdu.',
-    ctaLabel: 'Zaplanuj odbiór',
+    ctaTitle: 'Zarezerwuj bezpośrednio prywatną wycieczkę: Negombo',
+    ctaBody: 'Podaj numer lotu. Odbieramy Cię po przylocie, a następnego dnia ruszamy dalej z kierowcą wycieczki. Rezerwuj bezpośrednio z naszym lokalnym zespołem: bezpłatna wycena, kierowca i przewodnik, bez pośredników.',
+    ctaLabel: 'Poproś o bezpłatną wycenę',
     relatedTours: [
       { pageId: 'tour7', label: 'Wycieczka 7 dni' },
       { pageId: 'tour5', label: 'Wycieczka 5 dni' },
+      { pageId: 'tours', label: 'Wszystkie nasze prywatne wycieczki po Sri Lance' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Kolombo' },
@@ -238,7 +271,7 @@ export const NEGOMBO_DEST: ArticleContent = {
   it: {
     h1: 'Negombo Sri Lanka: spiaggia accanto all’aeroporto di Colombo',
     lead:
-      'Negombo e la prima notte pratica dopo un volo lungo su CMB: paese di pescatori della costa ovest, laguna, fascia di spiaggia e 20 a 40 minuti dal terminalpiu vicina del centro di Colombo.',
+      'Negombo è la prima notte pratica dopo un volo lungo su CMB: paese di pescatori della costa ovest, laguna, fascia di spiaggia, a 20 o 40 minuti dal terminal e più vicina del centro di Colombo.',
     heroAlt: 'Spiaggia e laguna di Negombo vicino all’aeroporto di Colombo',
     sections: [
       {
@@ -247,7 +280,7 @@ export const NEGOMBO_DEST: ArticleContent = {
       },
       {
         title: 'Cosa fare in mezza giornata',
-        body: 'Puoi visitare la laguna, vedere i resti del canale olandese, entrare nella chiesa di Santa Maria e fare un salto al mercato del pesce al mattino. Se il mare lo consente, c’è anche tempo per un bagno. Molti viaggiatori preferiscono riposare, cenare con pesce fresco e abituarsi all’ora locale (UTC+5:30).',
+        body: 'Potete visitare la laguna, vedere i resti del canale olandese, entrare nella chiesa di Santa Maria e fare un salto al mercato del pesce al mattino. Se il mare lo consente, c’è anche tempo per un bagno. Molti viaggiatori preferiscono riposare, cenare con pesce fresco e abituarsi all’ora locale (UTC+5:30).',
       },
       {
         title: 'La tappa successiva del tour',
@@ -256,20 +289,25 @@ export const NEGOMBO_DEST: ArticleContent = {
     ],
     faq: [
       {
-        q: 'Quanto e lontana Negombo dall’aeroporto di Colombo?',
-        a: 'Di solito 20 a 40 minuti. E la prima notte più corta dopo CMB.',
+        q: 'Quanto è lontana Negombo dall’aeroporto di Colombo?',
+        a: 'Di solito da 20 a 40 minuti. È la prima notte più corta dopo CMB.',
       },
       {
         q: 'Negombo è meglio di Colombo per la prima notte?',
-        a: 'Per gli arrivi tardivi di solito si: trasferimento più corto e hotel sulla spiaggia. Scegliete Colombo se volete musei e un’intera giornata in città.',
+        a: 'Per gli arrivi tardivi di solito sì: trasferimento più corto e hotel sulla spiaggia. Scegliete Colombo se volete musei e un’intera giornata in città.',
+      },
+      {
+        q: 'Come posso prenotare direttamente un tour privato che include Negombo?',
+        a: 'Inviateci le date dal modulo o su WhatsApp. Il nostro team locale in Sri Lanka prepara itinerario, autista e hotel e vi manda un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
       },
     ],
-    ctaTitle: 'Iniziare con un transfer privato CMB a Negombo',
-    ctaBody: 'Date il numero di volo. Vi aspettiamo e il giorno dopo proseguiamo come autista del tour.',
-    ctaLabel: 'Pianificare il prelievo',
+    ctaTitle: 'Prenotate direttamente il vostro tour privato: Negombo',
+    ctaBody: 'Indicateci il numero di volo. Vi aspettiamo all’arrivo e il giorno dopo proseguiamo con l’autista del tour. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista e guida, senza intermediari.',
+    ctaLabel: 'Richiedi un preventivo gratuito',
     relatedTours: [
       { pageId: 'tour7', label: 'Tour 7 giorni' },
       { pageId: 'tour5', label: 'Tour 5 giorni' },
+      { pageId: 'tours', label: 'Tutti i nostri tour privati in Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Colombo' },
@@ -282,14 +320,14 @@ export const NEGOMBO_DEST: ArticleContent = {
     ],
   },
   ru: {
-    h1: 'Негомбо Шри Ланка: пляж у аэропорта Коломбо',
+    h1: 'Негомбо, Шри Ланка: пляж рядом с аэропортом Коломбо и первая ночь',
     lead:
-      'Негомбо — практичная первая ночь после длинного рейса на CMB: рыбацкий город западного побережья, лагуна, полоса пляжа и 20–40 минут от терминала, ближе, чем центр Коломбо.',
+      'Негомбо это практичная первая ночь после длинного рейса в аэропорт CMB: рыбацкий город на западном побережье с лагуной и полосой пляжа, до которого от 20 до 40 минут езды от терминала, то есть ближе, чем до центра Коломбо.',
     heroAlt: 'Пляж и лагуна Негомбо рядом с аэропортом Коломбо',
     sections: [
       {
         title: 'Почему Негомбо в первую ночь',
-        body: 'Большинство рейсов из Москвы прилетает поздно. Короткий заезд в Негомбо лучше четырёх часов ночью до Сигирии. На следующий день водитель выезжает в Культурный треугольник или на западное побережье в человеческое время.',
+        body: 'Многие рейсы из России прилетают поздно. Короткий заезд в Негомбо лучше, чем четыре часа дороги ночью до Сигирии. На следующий день водитель выезжает в Культурный треугольник или на западное побережье в человеческое время.',
       },
       {
         title: 'Чем заняться за полдня',
@@ -303,19 +341,24 @@ export const NEGOMBO_DEST: ArticleContent = {
     faq: [
       {
         q: 'Как далеко Негомбо от аэропорта Коломбо?',
-        a: 'Обычно 20–40 минут. Это самая короткая первая ночь после CMB.',
+        a: 'Обычно от 20 до 40 минут. Это самая короткая первая ночь после CMB.',
       },
       {
         q: 'Негомбо лучше Коломбо для первой ночи?',
         a: 'При позднем прилёте обычно да: короче трансфер и отель у пляжа. Коломбо выбирайте, если нужны музеи и полный день в городе.',
       },
+      {
+        q: 'Как напрямую забронировать частный тур, включающий Негомбо?',
+        a: 'Отправьте нам даты через форму на сайте или в WhatsApp. Наша местная команда на Шри Ланке подготовит маршрут, водителя и отели и пришлёт бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
+      },
     ],
-    ctaTitle: 'Начать с частного трансфера CMB–Негомбо',
-    ctaBody: 'Дайте номер рейса. Встретим и на следующий день продолжим как водитель тура.',
-    ctaLabel: 'Спланировать встречу',
+    ctaTitle: 'Забронируйте частный тур напрямую: Негомбо',
+    ctaBody: 'Напишите номер рейса. Мы встретим вас после прилёта, а на следующий день продолжим маршрут с водителем. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель и гид, без посредников.',
+    ctaLabel: 'Получить бесплатный расчёт',
     relatedTours: [
-      { pageId: 'tour7', label: 'Тур 7 дней' },
-      { pageId: 'tour5', label: 'Тур 5 дней' },
+      { pageId: 'tour7', label: 'Тур на 7 дней' },
+      { pageId: 'tour5', label: 'Тур на 5 дней' },
+      { pageId: 'tours', label: 'Все наши частные туры по Шри Ланке' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Коломбо' },
@@ -328,7 +371,7 @@ export const NEGOMBO_DEST: ArticleContent = {
     ],
   },
   nl: {
-    h1: 'Negombo, Sri Lanka: badplaats bij de luchthaven van Colombo',
+    h1: 'Negombo, Sri Lanka: strand bij de luchthaven van Colombo en de eerste nacht',
     lead: 'Negombo is een praktische plek voor de eerste nacht na een lange vlucht naar CMB. Het vissersstadje aan de westkust heeft een lagune, een strandstrook en ligt op ongeveer 20 tot 40 minuten rijden van de terminal, dichterbij dan het centrum van Colombo.',
     heroAlt: 'Strand en lagune van Negombo bij de luchthaven van Colombo',
     sections: [
@@ -348,13 +391,18 @@ export const NEGOMBO_DEST: ArticleContent = {
     faq: [
       { q: 'Hoe ver ligt Negombo van de luchthaven van Colombo?', a: 'Meestal 20 tot 40 minuten rijden, afhankelijk van het verkeer en de locatie van uw hotel. Het is een van de kortste transfers na aankomst op CMB.' },
       { q: 'Is Negombo beter dan Colombo voor de eerste nacht?', a: 'Bij een late aankomst is Negombo vaak handiger door de kortere rit en de hotels aan het strand. Kies Colombo als u de volgende dag musea en de stad wilt verkennen.' },
+      {
+        q: 'Hoe boek ik rechtstreeks een privétour met Negombo?',
+        a: 'Stuur ons uw reisdata via het formulier op de website of via WhatsApp. Ons lokale team in Sri Lanka stelt een route met chauffeur en hotels samen en stuurt u een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
     ],
-    ctaTitle: 'Begin met een privétransfer van CMB naar Negombo',
-    ctaBody: 'Deel uw vluchtnummer. We halen u op en zetten de rondreis de volgende dag voort.',
-    ctaLabel: 'Ophaalservice plannen',
+    ctaTitle: 'Boek rechtstreeks uw privétour: Negombo',
+    ctaBody: 'Deel uw vluchtnummer. We halen u op en zetten de rondreis de volgende dag voort. Boek rechtstreeks bij ons lokale team: gratis offerte, chauffeur en gids, zonder tussenpersonen.',
+    ctaLabel: 'Vraag een gratis offerte aan',
     relatedTours: [
       { pageId: 'tour7', label: 'Rondreis van 7 dagen' },
       { pageId: 'tour5', label: 'Rondreis van 5 dagen' },
+      { pageId: 'tours', label: 'Al onze privétours door Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destColombo', label: 'Colombo' },

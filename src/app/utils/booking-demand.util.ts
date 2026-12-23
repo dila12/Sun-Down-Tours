@@ -2,6 +2,9 @@ import { getTourMetaByFilecode } from '../i18n/tours/catalog';
 
 /** Shared per-tour demand / scarcity helpers for booking card + listing cards. */
 
+/** Keep false: never show invented demand or bookings left messages. */
+export const SCARCITY_ENABLED: boolean = false;
+
 export type DemandStatus = 'open' | 'blocked' | 'demand' | 'lastSpot';
 export type CardDemandBadge = 'demand' | 'lastSpot' | null;
 export type SpotsLeft = 1 | 2 | 3;
@@ -126,6 +129,12 @@ export function dayDemandFor(
   date: Date,
   now = new Date(),
 ): DayDemandInfo {
+  // Scarcity labels were generated from a hash, not from real availability.
+  // They are switched off so the site never shows invented urgency.
+  // Real blocked dates still come from booking-availability.json.
+  if (SCARCITY_ENABLED === false) {
+    return { status: 'open', spotsLeft: 0 };
+  }
   const key = tourKey || 'tour';
   const today = startOfDay(now);
   const offset = daysFrom(today, date);

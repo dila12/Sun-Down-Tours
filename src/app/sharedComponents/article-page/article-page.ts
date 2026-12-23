@@ -65,16 +65,24 @@ export class ArticlePageComponent implements OnInit {
       this.cdr.markForCheck();
     } else if (this.pageId === 'destinations') {
       this.kind = 'content';
-      void this.articles.destinationHubCards(locale).then((cards) => {
-        this.hubCards = cards;
-        this.cdr.markForCheck();
-      });
+      // Cards are already in the cache after the route resolver ran, so they
+      // render in the server HTML. The async call stays as a fallback.
+      this.hubCards = this.articles.destinationHubCardsSync(locale);
+      if (!this.hubCards.length) {
+        void this.articles.destinationHubCards(locale).then((cards) => {
+          this.hubCards = cards;
+          this.cdr.markForCheck();
+        });
+      }
     } else if (this.pageId === 'guides') {
       this.kind = 'content';
-      void this.articles.guideHubCards(locale).then((cards) => {
-        this.hubCards = cards;
-        this.cdr.markForCheck();
-      });
+      this.hubCards = this.articles.guideHubCardsSync(locale);
+      if (!this.hubCards.length) {
+        void this.articles.guideHubCards(locale).then((cards) => {
+          this.hubCards = cards;
+          this.cdr.markForCheck();
+        });
+      }
     }
 
     if (isPlatformBrowser(this.platformId)) {

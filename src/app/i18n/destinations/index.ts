@@ -12,6 +12,11 @@ import { NEGOMBO_DEST } from './negombo';
 import { BENTOTA_DEST } from './bentota';
 import { TRINCOMALEE_DEST } from './trincomalee';
 import { WELIGAMA_DEST } from './weligama';
+import { NUWARA_ELIYA_DEST } from './nuwaraEliya';
+import { ANURADHAPURA_DEST } from './anuradhapura';
+import { POLONNARUWA_DEST } from './polonnaruwa';
+import { ARUGAM_BAY_DEST } from './arugamBay';
+import { KALPITIYA_DEST } from './kalpitiya';
 
 export { DEST_PAGE_IDS, DEST_HUB_CARDS, getDestHubCardMeta } from './catalog';
 export type { DestHubCardMeta, DestPageId } from './catalog';
@@ -34,6 +39,11 @@ export const DESTINATION_CONTENT: Record<string, ArticleContent> = {
   destBentota: BENTOTA_DEST,
   destTrincomalee: TRINCOMALEE_DEST,
   destWeligama: WELIGAMA_DEST,
+  destNuwaraEliya: NUWARA_ELIYA_DEST,
+  destAnuradhapura: ANURADHAPURA_DEST,
+  destPolonnaruwa: POLONNARUWA_DEST,
+  destArugamBay: ARUGAM_BAY_DEST,
+  destKalpitiya: KALPITIYA_DEST,
 };
 
 /** Look up the full localized content registry entry for a destination page id. */

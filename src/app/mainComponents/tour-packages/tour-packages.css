@@ -24,52 +24,217 @@
 }
 
 
-/* Package card hover */
-.package-card {
-  transition: transform 0.4s, box-shadow 0.4s;
-}
-.package-card:hover {
-  transform: translateY(-10px) scale(1.03);
-  box-shadow: 0 20px 35px #c05305;
-}
-
-/* Optional: fade in animation for cards */
-.row > .col-lg-4 {
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeInUp 0.6s forwards;
-  animation-delay: calc(var(--i) * 0.1s); /* stagger effect */
-}
-
-
+/* Package cards: quick, calm entrance (was 2.9s with a 1.5s stagger) */
 .package-card-wrapper {
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeInUp 2.9s forwards; /* slower animation */
-  animation-delay: calc(var(--i) * 1.5s); /* stagger each card */
   display: flex;
+  opacity: 0;
+  transform: translateY(14px);
+  animation: fadeInUp 0.5s ease forwards;
+  animation-delay: calc(var(--i) * 0.07s);
 }
-
 .package-card-wrapper > * {
   width: 100%;
   height: 100%;
 }
-
-
+.package-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.package-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.14);
+}
 @keyframes fadeInUp {
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
-
-/* Optional: add hover effects on the card */
-.package-card {
-  transition: transform 0.4s, box-shadow 0.4s;
-}
-.package-card:hover {
-  transform: translateY(-10px) scale(1.03);
-  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.15);
+@media (prefers-reduced-motion: reduce) {
+  .package-card-wrapper {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
 }
 
-
+/* Guide section below the cards */
+.hub-guide {
+  background: #f6f3ee;
+  padding: 56px 0 64px;
+}
+.hub-guide__intro {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.hub-card {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 28px 28px;
+  box-shadow: 0 4px 18px rgba(20, 30, 40, 0.07);
+  border-top: 4px solid #c05305;
+}
+.hub-card--wide {
+  margin-top: 40px;
+}
+.hub-card__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fbe9dc;
+  color: #c05305;
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+}
+.hub-card__title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0b2b3b;
+  margin: 0 0 10px;
+}
+.hub-card__text {
+  margin: 0;
+  color: #4a5560;
+  line-height: 1.7;
+}
+.hub-guide__heading {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #0b2b3b;
+  margin: 48px 0 20px;
+  text-align: center;
+}
+.hub-guide__heading::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 4px;
+  border-radius: 2px;
+  background: #c05305;
+  margin: 12px auto 0;
+}
+.hub-tile-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+.hub-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e8e1d8;
+  text-decoration: none;
+  color: #0b2b3b;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.hub-tile:hover {
+  transform: translateY(-3px);
+  border-color: #c05305;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+  color: #0b2b3b;
+  text-decoration: none;
+}
+.hub-tile__days {
+  align-self: flex-start;
+  background: #fbe9dc;
+  color: #c05305;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.hub-tile__title {
+  font-weight: 600;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.hub-tile__meta {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #4a5560;
+  font-size: 0.95rem;
+}
+.hub-tile__price {
+  font-weight: 700;
+  color: #0b2b3b;
+}
+.hub-tile__go {
+  color: #c05305;
+  font-size: 1.25rem;
+}
+.hub-cta {
+  margin-top: 48px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 32px 36px;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #0b2b3b 0%, #12465f 100%);
+  color: #fff;
+}
+.hub-cta__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+  color: #fff;
+}
+.hub-cta__text {
+  margin: 0;
+  color: #d6e4ec;
+  max-width: 560px;
+}
+.hub-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hub-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fff;
+}
+.hub-cta__btn--quote {
+  background: #f57c00;
+}
+.hub-cta__btn--wa {
+  background: #25d366;
+}
+.hub-cta__btn:hover {
+  filter: brightness(0.93);
+  color: #fff;
+  text-decoration: none;
+}
+@media (max-width: 575px) {
+  .hub-guide {
+    padding: 40px 0 48px;
+  }
+  .hub-cta {
+    padding: 24px 20px;
+  }
+  .hub-cta__actions,
+  .hub-cta__btn {
+    width: 100%;
+  }
+}

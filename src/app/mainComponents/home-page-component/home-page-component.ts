@@ -18,7 +18,6 @@ import { onImageError, toWebpSrc, buildCappedSrcSet, buildCappedAvifSrcSet, buil
 import { HomeContactSectionComponent } from './sections/home-contact-section/home-contact-section';
 import { HomeTeamSectionComponent } from './sections/home-team-section/home-team-section';
 import { HomeVehiclesSectionComponent } from './sections/home-vehicles-section/home-vehicles-section';
-import { HomeElfsightWidgetComponent } from './sections/home-elfsight-widget/home-elfsight-widget';
 import { HomePopularToursComponent } from './sections/home-popular-tours/home-popular-tours';
 import { HeroLcpImageComponent } from './sections/hero-lcp-image';
 import { LocaleService } from '../../i18n/locale.service';
@@ -45,17 +44,19 @@ interface Destination {
   pageId: string;
 }
 
+import { GuestReviewsComponent } from '../../sharedComponents/guest-reviews/guest-reviews';
+
 @Component({
   selector: 'app-home-page-component',
   standalone: true,
   imports: [
+    GuestReviewsComponent,
     CommonModule,
     PackageItemComponent,
     RouterModule,
     HomeContactSectionComponent,
     HomeTeamSectionComponent,
     HomeVehiclesSectionComponent,
-    HomeElfsightWidgetComponent,
     HomePopularToursComponent,
     HeroLcpImageComponent,
     TranslatePipe,

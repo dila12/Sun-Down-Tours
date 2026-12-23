@@ -221,20 +221,20 @@ export const es: Dict = {
 
   home: {
     hero: {
-      title: 'Viajes a Sri Lanka, paquetes vacacionales y conductor privado',
+      title: 'Circuito privado por Sri Lanka con chofer guía y viajes a medida',
       subtitle:
-        'Circuitos privados y paquetes vacacionales por Sri Lanka con chofer guía local. Sigiriya, Ella, safari en Yala, Kandy, Nuwara Eliya, Mirissa y Gallepara viajeros de España y Europa.',
-      slide2: 'Viajes inolvidables por Sri Lanka',
-      slide3: 'Circuitos privados por el hermoso Sri Lanka',
-      slide4: 'Descubre Sigiriya, Ella y lo mejor de Sri Lanka',
-      slide5: 'Safaris y circuitos de aventura en Sri Lanka',
+        'Reserva un circuito privado o unas vacaciones a medida por Sri Lanka con tu chofer guía. Sigiriya, Kandy, Ella, Nuwara Eliya, Yala, Mirissa y Galle a tu ritmo. Expertos locales desde 1992, para viajeros de España y de toda Europa.',
+      slide2: 'Circuitos por Sri Lanka con chofer privado',
+      slide3: 'Circuitos privados por toda la isla',
+      slide4: 'Sigiriya, Kandy, Ella y lo mejor de Sri Lanka',
+      slide5: 'Safari en Yala y fauna de Sri Lanka',
       slideGuestSigiriya: 'Huéspedes reales con Sundown Tours en Sri Lanka',
       slideGuestSigiriyaAlt:
         'Huéspedes de Sundown Tours celebrando con el equipo, con pancarta en Sigiriya y nuestro vehículo privado',
     },
     intro: {
-      title: 'Viajes a Sri Lanka y paquetes vacacionales con expertos locales',
-      subtitle: 'Circuitos privados, chofer guía e itinerarios de 7, 8 y 10 días por toda la isla.',
+      title: 'Circuitos y vacaciones en Sri Lanka con expertos locales',
+      subtitle: 'Circuitos privados con chofer guía e itinerarios de 7, 8 y 10 días por toda la isla.',
       feature1: 'Circuitos privados',
       feature2: 'Conductores privados',
       feature3: 'Paquetes a medida',
@@ -242,26 +242,26 @@ export const es: Dict = {
     },
     aeo: {
       heading: 'Circuito por Sri Lanka: lugares, temporada y reserva',
-      whoQ: 'Que lugares ver en un circuito por Sri Lanka?',
+      whoQ: '¿Qué lugares ver en un circuito por Sri Lanka?',
       whoA:
-        'Un primer circuito por Sri Lanka suele incluir la roca de Sigiriya, el templo de Dambulla, el Templo del Diente en Kandy, el tren de Ella y el Nine Arch Bridge, un safari en Yala o Udawalawe y playa en Galle, Mirissa o Bentota. Sundown Tours, en Waskaduwa desde 1992, prepara esa ruta como circuito privado con su chofer guía.',
-      whereQ: 'Donde empieza un circuito privado por Sri Lanka?',
+        'Un primer circuito por Sri Lanka suele incluir la roca de Sigiriya, los templos rupestres de Dambulla, el Templo del Diente en Kandy, el tren a Ella y el Nine Arch Bridge, un safari en Yala o Udawalawe y una parada en la playa en Galle, Mirissa o Bentota. Sundown Tours, en Waskaduwa desde 1992, prepara esa ruta como circuito privado con su chofer guía.',
+      whereQ: '¿Dónde empieza un circuito privado por Sri Lanka?',
       whereA:
-        'La mayoría de los circuitos privados empiezan con la recogida en el aeropuerto Bandaranaike (CMB) de Katunayake, o en el hotel de Colombo o Negombo. Su chofer guía le espera allí. Sundown Tours está en Waskaduwa, Kalutara, en la costa oeste. No tiene que conducir.',
-      whenQ: 'Cual es la mejor época para visitar Sri Lanka?',
+        'La mayoría de los circuitos privados empiezan con la recogida en el aeropuerto Bandaranaike (CMB) de Katunayake, o en el hotel de Colombo o Negombo. Tu chofer guía te espera allí. Sundown Tours está en Waskaduwa, Kalutara, en la costa oeste. No tienes que conducir.',
+      whenQ: '¿Cuál es la mejor época para visitar Sri Lanka?',
       whenA:
-        'De diciembre a abril es la mejor época para el sur y el oeste, incluidos Galle, Mirissa y Bentota. De mayo a septiembre suele ser mejor la costa este, incluido Trincomalee. El Triángulo Cultural y la montaña se visitan todo el año, y ajustamos la ruta a su mes de viaje.',
-      bookQ: 'Como reservo un circuito privado por Sri Lanka?',
+        'De diciembre a abril es la mejor época para el sur y el oeste, incluidos Galle, Mirissa y Bentota. De mayo a septiembre suele ser mejor la costa este, incluido Trincomalee. El Triángulo Cultural y la montaña se visitan todo el año, y ajustamos la ruta a tu mes de viaje.',
+      bookQ: '¿Cómo reservo un circuito privado por Sri Lanka?',
       bookA:
-        'Envie fechas, número de viajeros e intereses por WhatsApp. Sundown Tours responde en 24 horas con la ruta, los tiempos de conducción y un precio claro del circuito privado con chofer guía. También puede usar el formulario de esta página.',
-      howTitle: 'Como reservar un circuito privado por Sri Lanka',
+        'Envíanos fechas, número de viajeros e intereses por WhatsApp. Sundown Tours responde en 24 horas con la ruta, los tiempos de conducción y un precio claro del circuito privado con chofer guía. También puedes usar el formulario de esta página.',
+      howTitle: 'Cómo reservar un circuito privado por Sri Lanka',
       how1: 'Indica fechas, viajeros e intereses por WhatsApp o el formulario.',
       how2: 'Enviamos ruta, tiempos de conducción y un precio transparente en 24 horas.',
       how3: 'Confirmas las fechas. Asignamos un chofer guía y te recogemos en el aeropuerto de Colombo o en el hotel.',
     },
     destinations: {
       title: 'Los mejores destinos de Sri Lanka',
-      subtitle: 'Descubre destinos seleccionados y experiencias de lujo por todo Sri Lanka.',
+      subtitle: 'Destinos elegidos con cuidado, fáciles de recorrer en circuito privado con tu chofer guía.',
       explore: 'Descubrir circuitos',
       exploreAria: 'Descubrir circuitos de',
       sigiriya: 'Sigiriya',
@@ -280,15 +280,15 @@ export const es: Dict = {
 
     popular: {
       title: 'Circuitos Sri Lanka populares',
-      tour7: 'Circuito Sri Lanka 7 días',
-      tour8: 'Circuito privado 8 días',
-      ellaDay: 'Excursión Ella un día',
-      sigiriyaDay: 'Excursión Sigiriya un día',
+      tour7: 'Circuito privado de 7 días por Sri Lanka',
+      tour8: 'Circuito privado de 8 días por Sri Lanka',
+      ellaDay: 'Excursión de un día a Ella',
+      sigiriyaDay: 'Excursión de un día a Sigiriya',
     },
     packages: {
       tag: 'CIRCUITOS',
       title: 'Descubre nuestros mejores circuitos',
-      subtitle: 'Elige entre nuestros circuitos más vendidos por Sri Lanka o personaliza tu experiencia privada.',
+      subtitle: 'Elige uno de nuestros circuitos más pedidos por Sri Lanka o pide una ruta privada a medida.',
       multiDay: 'Circuitos de varios días',
       day: 'Excursiones de un día',
     },
@@ -296,7 +296,7 @@ export const es: Dict = {
       tag: 'SOBRE NOSOTROS',
       title: 'Agencia de viajes de confianza en Sri Lanka',
       p1: 'Sundown Tours Sri Lanka ofrece experiencias de viaje fiables desde 1992. Con más de tres décadas de experiencia, nos especializamos en circuitos privados, viajes a medida y rutas con conductor diseñadas según las necesidades de cada viajero.',
-      p2: 'Desde el patrimonio cultural de Sigiriya y Kandy hasta la belleza paisajística de Ella y Nuwara Eliya, y la fauna del Parque Nacional de Yala, creamos viajes inolvidables por Sri Lanka.',
+      p2: 'Desde el patrimonio cultural de Sigiriya y Kandy hasta las colinas de té de Ella y Nuwara Eliya, y los leopardos del Parque Nacional de Yala, organizamos viajes privados por toda la isla.',
       gallery1Alt: 'Circuito privado por Sri Lanka con Sundown Tours',
       gallery2Alt: 'Circuitos por Sri Lanka con chofer guía',
       gallery3Alt: 'Dos huéspedes con una pancarta Sundown Tours frente a Sigiriya',
@@ -315,8 +315,8 @@ export const es: Dict = {
       eyebrow: 'Servicios de viaje en Sri Lanka',
       title: 'Circuitos, viajes y servicios de conductor premium en Sri Lanka',
       lead: 'Soluciones de viaje completas en Sri Lanka: circuitos privados, circuitos con conductor, reservas de hotel, billetes de tren y paquetes de vacaciones a medida.',
-      s1Title: 'Conductores guía privados multilingues en Sri Lanka',
-      s1Desc: 'Conductores guía multilingues profesionales para circuitos privados personalizados.',
+      s1Title: 'Conductores guía privados multilingües en Sri Lanka',
+      s1Desc: 'Conductores guía multilingües profesionales para circuitos privados personalizados.',
       s2Title: 'Billetes de tren y entradas a atracciones',
       s2Desc: 'Billetes de tren a Ella, reservas de safari y entradas gestionadas para ti.',
       s3Title: 'Reserva de hoteles y alojamiento a medida',
@@ -337,47 +337,51 @@ export const es: Dict = {
       kdhWhiteAlt: 'Furgoneta Toyota techo alto blanca para viajes en familia en Sri Lanka',
       kdhSilver: 'Furgoneta techo alto plateada',
       kdhSilverAlt: 'Furgoneta Toyota techo alto plateada para grupos en Sri Lanka',
-      note: 'Aire acondicionado · Chofer con licencia · Matriculas difuminadas por privacidad',
+      note: 'Aire acondicionado · Chofer con licencia · Matrículas difuminadas por privacidad',
     },
     faqTitle: 'Preguntas frecuentes',
     faq: [
       {
-        q: 'Como reservo un circuito privado por Sri Lanka?',
+        q: '¿Cómo reservo un circuito privado por Sri Lanka?',
         a: 'Puedes reservar directamente por WhatsApp o mediante nuestro formulario de contacto. Respondemos en un plazo de 24 horas con un itinerario a medida y un presupuesto transparente.',
       },
       {
-        q: 'Los paquetes vacacionales incluyen conductor privado?',
-        a: 'Si. Cada paquete privado incluye un chofer guía autorizado de habla inglesa, un vehículo con aire acondicionado, combustible y todos los gastos del conductor. No compartes el coche con otros grupos.',
+        q: '¿Los paquetes vacacionales incluyen conductor privado?',
+        a: 'Sí. Cada paquete privado incluye un chofer guía autorizado de habla inglesa, un vehículo con aire acondicionado, combustible y todos los gastos del conductor. No compartes el coche con otros grupos.',
       },
       {
-        q: 'Puedo personalizar mis vacaciones en Sri Lanka?',
-        a: 'Si. Todos los circuitos son a medida. Dinos fechas, ritmo e intereses (safari, plantaciones de te, playas, familia) y diseñamos la ruta a tu alrededor.',
+        q: '¿Puedo personalizar mis vacaciones en Sri Lanka?',
+        a: 'Sí. Todos los circuitos son a medida. Dinos fechas, ritmo e intereses (safari, plantaciones de té, playas, familia) y diseñamos la ruta a tu alrededor.',
       },
       {
-        q: 'Cual es la mejor época para un viaje a Sri Lanka desde Europa?',
-        a: 'Sri Lanka se visita todo el año. Costas sur y oeste: de diciembre a abril; costa este: suele ser de mayo a septiembre. Adaptamos el circuito privado al monzón de tu mes de viaje.',
+        q: '¿Cuál es la mejor época para un viaje a Sri Lanka desde Europa?',
+        a: 'Sri Lanka se visita todo el año. Costas sur y oeste: de diciembre a abril. Costa este: normalmente de mayo a septiembre. Adaptamos el circuito privado al monzón de tu mes de viaje.',
       },
       {
-        q: 'Que paquete es mejor para una primera visita?',
+        q: '¿Qué circuito elegir para una primera visita?',
         a: 'La mayoría de los viajeros españoles eligen 7, 8 o 10 días: Triángulo Cultural (Sigiriya, Kandy), montaña (Ella, Nuwara Eliya), safari y playa.',
       },
       {
-        q: 'Organizais viajes a Sri Lanka para viajeros de Europa?',
-        a: 'Si. Preparamos circuitos privados con chofer para huéspedes de España y de Europa, con chofer guía en inglés y planificación por WhatsApp antes del vuelo.',
+        q: '¿Organizáis viajes a Sri Lanka para viajeros de Europa?',
+        a: 'Sí. Preparamos circuitos privados con chofer para huéspedes de España y de Europa, con chofer guía en inglés y planificación por WhatsApp antes del vuelo.',
       },
       {
-        q: 'Donde esta Sri Lanka y cual es la capital?',
-        a: 'Donde esta sri lanka: isla al sur de la India. Sri lanka pertenece a la india? No. Capital de sri lanka: Kotte administrativo; aterrizais en colombo sri lanka.',
+        q: '¿Dónde está Sri Lanka y cuál es su capital?',
+        a: 'Sri Lanka es una isla al sur de la India y no forma parte de ella. Su capital administrativa es Sri Jayawardenepura Kotte, y la mayoría de los viajeros aterriza en Colombo.',
       },
       {
-        q: 'Que hora es en Sri Lanka?',
-        a: 'Que hora es en sri lanka, hora sri lanka y sri lanka time: UTC+5:30. 4 h 30 de adelanto en invierno, 3 h 30 en verano español.',
+        q: '¿Qué hora es en Sri Lanka?',
+        a: 'La hora de Sri Lanka es UTC+5:30. Son 4 h 30 más que en España en invierno y 3 h 30 más en verano.',
       },
       {
-        q: 'Que ver y que hacer en Sri Lanka?',
-        a: 'Que ver en sri lanka y que hacer en sri lanka: kandy sri lanka, ella sri lanka, safari sri lanka y playas sri lanka. Visado sri lanka (ETA) antes del vuelo.',
+        q: '¿Qué ver y qué hacer en Sri Lanka?',
+        a: 'Sigiriya, Kandy, Ella, un safari en Yala y las playas de la costa sur. Los viajeros españoles necesitan una ETA antes del vuelo, y es gratuita desde el 25 de mayo de 2026.',
       },
-    ],
+      {
+        q: '¿Organizáis tours en grupo o tours privados en Sri Lanka?',
+        a: 'Organizamos sobre todo tours privados para vuestra familia o amigos: un grupo pequeño privado con vehículo y guía conductor propios, no un autocar grande con desconocidos. Para grupos grandes que necesitan un autobús, contactadnos personalmente por WhatsApp o email, porque preparamos un presupuesto a medida para cada grupo.',
+      },
+],
   },
 
   about: {
@@ -450,6 +454,13 @@ export const es: Dict = {
   },
 
   tours: {
+    guideT1: 'Cómo elegir un circuito privado por Sri Lanka',
+    guideB1: 'Elija primero la duración. De dos a cuatro días sirven para una primera toma de contacto con el Triángulo Cultural, Kandy, Ella y un safari. De cinco a siete días se suman la costa sur y la zona del té con calma. De ocho a diez días queda tiempo para Wilpattu o la costa este, el avistamiento de ballenas en temporada y días de playa. Todos los circuitos son privados, con chofer local, y la ruta se ajusta a sus fechas.',
+    guideT2: 'Excursiones de un día desde cualquier punto de Sri Lanka',
+    guideB2: '¿Poco tiempo? Nuestras excursiones privadas de un día a Sigiriya, Kandy, Ella y Galle salen de su hotel y regresan el mismo día, con chofer y paradas flexibles. También sirven como complemento de un viaje más largo.',
+    guideT3: 'Todos los circuitos por Sri Lanka',
+    guideT4: 'Qué incluye cada circuito',
+    guideB4: 'Chofer y vehículo privados, recogida en el hotel y un plan diario que ajustamos al clima, a los horarios de los parques y a su ritmo. Las comidas y las entradas cambian según el circuito, así que revise la lista de incluido y no incluido en cada página.',
     header: 'Circuitos por Sri Lanka',
     breadcrumb: 'Circuitos',
     eyebrow: 'Circuitos privados',
@@ -672,9 +683,20 @@ export const es: Dict = {
   },
 
   destinationsHub: {
-    h1: 'Destinos en Sri Lanka',
+    s1t: 'Cómo elegir sus destinos en Sri Lanka',
+    s1b: 'Sri Lanka es una isla pequeña, pero las distancias por carretera son lentas. Agrupe los lugares por región: el Triángulo Cultural (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), la zona de colinas (Kandy, Nuwara Eliya, Ella), la costa sur (Galle, Mirissa, Weligama, Hiriketiya), los parques de safari (Yala, Kalpitiya) y la costa este (Trincomalee, Arugam Bay). La mayoría de los viajeros combina tres o cuatro regiones.',
+    s2t: 'Destinos según la temporada',
+    s2b: 'De diciembre a marzo la costa oeste y sur está en su mejor momento. De mayo a septiembre la costa este, el Triángulo Cultural y muchos parques de safari son más fuertes. La zona de colinas es más agradable de enero a marzo. Consulte cada página de destino y nuestra guía de la mejor época antes de decidir.',
+    s3t: 'Visítelos con un chofer privado',
+    s3b: 'Un chofer privado une estos lugares a su ritmo, con paradas en miradores, plantaciones de té y sitios locales para comer. Explore un destino y luego pida una ruta a medida o elija uno de nuestros circuitos privados de 2 a 10 días. Reserve directamente con nosotros, sin intermediarios: presupuesto gratuito del equipo local.',
+    faqT: 'Preguntas sobre los destinos de Sri Lanka',
+    q1: '¿Cuáles son los mejores lugares que visitar en Sri Lanka?',
+    a1: 'Sigiriya, Kandy, Ella, el Parque Nacional de Yala, el fuerte de Galle y Mirissa son los más populares, con Nuwara Eliya, Polonnaruwa y Trincomalee como buenas ampliaciones. Para un circuito privado con chófer, reserve directamente con el equipo local.',
+    q2: '¿Cuántos destinos se pueden visitar en 7 días?',
+    a2: 'La mayoría de los viajeros visita con comodidad cuatro o cinco, por ejemplo Sigiriya, Kandy, Ella, Yala y la costa sur, con un día de viaje más largo entre regiones.',
+    h1: 'Destinos en Sri Lanka: los mejores lugares que visitar',
     breadcrumb: 'Destinos',
-    lead: 'Desde la fortaleza de Sigiriya hasta el país de los leopardos de Yala y el fuerte colonial de Galle: explore los lugares que dan forma a todo gran itinerario en Sri Lanka.',
+    lead: 'De Sigiriya a Yala, de Ella a Galle: descubra los destinos de Sri Lanka y reserve directamente un circuito privado con chófer y guía, con presupuesto gratuito de nuestro equipo local.',
     relatedTitle: 'Destinos relacionados',
   },
   guidesHub: {
@@ -758,10 +780,10 @@ export const es: Dict = {
       keywords: 'circuito privado Sri Lanka, chofer privado, viaje Sri Lanka',
     },
     tours: {
-      title: 'Circuitos privados Sri Lanka | 4-10 días chofer',
+      title: 'Circuitos privados Sri Lanka con chofer | 4 a 10 días',
       description:
-        'Compara circuitos privados Sri Lanka de 4 a 10 días con chofer, safari y playa. A medida, sin autobuses de grupo. Pide un presupuesto gratis.',
-      keywords: 'paquetes Sri Lanka, circuito privado chofer, tour 7 días, itinerarios Sri Lanka',
+        'Circuitos privados por Sri Lanka con chofer de 4 a 10 días: cultura, safari y playa. A medida, sin autobús de grupo. Pide un presupuesto gratuito.',
+      keywords: 'circuito Sri Lanka, viaje a Sri Lanka 7 días, tour privado Sri Lanka con chofer, circuito 10 días Sri Lanka',
     },
     services: {
       title: 'Chofer privado y servicios de tour | Sri Lanka',
@@ -782,82 +804,82 @@ export const es: Dict = {
       keywords: 'contacto Sri Lanka, presupuesto circuito privado, chofer',
     },
     tour7: {
-      title: 'Circuito privado 7 días | Wilpattu y Mirissa',
+      title: 'Circuito Sri Lanka 7 días privado | Wilpattu y Mirissa',
       description:
-        'Safari Wilpattu, Sigiriya, Kandy, Ella y Mirissa (ballenas opcional). Hoteles 4 estrellas, chofer privado. Pide un presupuesto gratis. Equipo desde 1992.',
-      keywords: 'circuito Sri Lanka 7 días, Wilpattu Mirissa, circuito privado con chofer',
+        'Viaje Sri Lanka 7 días privado con chofer: safari en Wilpattu, Sigiriya, Kandy, Ella y playa de Mirissa. Pide un presupuesto. Equipo desde 1992.',
+      keywords: 'circuito Sri Lanka 7 días, viaje a Sri Lanka 7 días, tour privado con chofer',
     },
     tour10: {
-      title: 'Circuito privado 10 días | Vuelta a la isla',
+      title: 'Circuito Sri Lanka 10 días privado | Vuelta a la isla',
       description:
-        'Vuelta a la isla: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella y playas en Hikkaduwa. Chofer privado desde 1992. Pide un presupuesto. Equipo desde 1992.',
-      keywords: 'circuito Sri Lanka 10 días, vuelta isla privada, Hikkaduwa playa',
+        'Viaje Sri Lanka 10 días privado con chofer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella y playa de Hikkaduwa. Pide un presupuesto. Equipo desde 1992.',
+      keywords: 'circuito Sri Lanka 10 días, viaje a Sri Lanka 10 días, tour privado con chofer',
     },
     tour8: {
-      title: 'Circuito privado 8 días | Yala y playa Mirissa',
+      title: 'Circuito Sri Lanka 8 días privado | Yala y playa Mirissa',
       description:
-        'Pidurangala, Sigiriya, Kandy, té, Ella, safari Yala y noches en Mirissa. Con chofer. Cancelación gratis 14 días. Pide presupuesto. Equipo local desde 1992.',
-      keywords: 'circuito Sri Lanka 8 días, Yala Mirissa playa, circuito privado chofer',
+        'Viaje Sri Lanka 8 días privado con chofer: Pidurangala, Sigiriya, Kandy, plantaciones de té, Ella, safari en Yala y Mirissa. Pide un presupuesto.',
+      keywords: 'circuito Sri Lanka 8 días, viaje a Sri Lanka 8 días, tour privado con chofer',
     },
     tour6: {
-      title: 'Circuito privado 6 días | Yala y playa',
+      title: 'Circuito Sri Lanka 6 días privado | Yala y playa',
       description:
-        'Sigiriya, Kandy, té, safari Yala y playa del suroeste con hoteles 4 estrellas. Cancelación gratis hasta 14 días. Pide un presupuesto. Equipo desde 1992.',
-      keywords: 'circuito Sri Lanka 6 días, safari Yala playa, circuito privado chofer',
+        'Viaje Sri Lanka 6 días privado con chofer: patrimonio cultural, tierras altas, safari en Yala y playa. Pide un presupuesto. Equipo desde 1992.',
+      keywords: 'circuito Sri Lanka 6 días, viaje a Sri Lanka 6 días, tour privado con chofer',
     },
     tour5: {
-      title: 'Circuito privado 5 días | Té y costa',
+      title: 'Circuito Sri Lanka 5 días privado | Té y costa',
       description:
-        'Sigiriya, Kandy, Nuwara Eliya, Ella y costa sur (Madu River), hoteles 4 estrellas y chofer. Ideal escapada corta. Pide un presupuesto. Equipo desde 1992.',
-      keywords: 'circuito Sri Lanka 5 días, Nuwara Eliya té, circuito privado con chofer',
+        'Viaje Sri Lanka 5 días privado con chofer: Sigiriya, Kandy, región del té de Nuwara Eliya, Ella y costa sur. Pide un presupuesto. Equipo desde 1992.',
+      keywords: 'circuito Sri Lanka 5 días, viaje a Sri Lanka 5 días, tour privado con chofer',
     },
     tour4: {
-      title: 'Circuito privado 4 días | Kandy, Ella y Yala',
+      title: 'Circuito Sri Lanka 4 días privado | Kandy, Ella y Yala',
       description:
-        'Kandy, colinas de Ella y safari Yala, luego Galle o Bentota en la costa sur. Con chofer. Cancelación gratis 14 días. Presupuesto. Equipo local desde 1992.',
-      keywords: 'circuito Sri Lanka 4 días, Kandy Ella Yala, circuito privado con chofer',
+        'Viaje Sri Lanka 4 días privado con chofer: Kandy, Ella, safari en Yala y costa sur. Chofer privado, hoteles 4 estrellas. Pide un presupuesto.',
+      keywords: 'circuito Sri Lanka 4 días, viaje a Sri Lanka 4 días, tour privado con chofer',
     },
     tour2ek: {
-      title: 'Circuito privado 2 días | Ella y Kandy',
+      title: 'Circuito Sri Lanka 2 días privado | Ella y Kandy',
       description:
-        'Viaje corto de colinas: Udawalawa, Ella y Templo del Diente en Kandy con chofer privado. Ritmo flexible. Pide un presupuesto. Pide un presupuesto gratis.',
-      keywords: 'circuito Ella Kandy 2 días, Templo del Diente, chofer privado Sri Lanka',
+        'Viaje Sri Lanka 2 días privado con chofer: Ella, Kandy y safari en Udawalawa, traslado al aeropuerto. Pide un presupuesto. Equipo desde 1992.',
+      keywords: 'circuito Sri Lanka 2 días, viaje a Sri Lanka 2 días, tour privado con chofer',
     },
     tour2ey: {
-      title: 'Circuito privado 2 días | Ella y safari Yala',
+      title: 'Circuito Sri Lanka 2 días privado | Ella y safari Yala',
       description:
-        'Fin de semana Ella y safari jeep privado en Yala con chofer y hotel 4 estrellas. Cancelación gratis hasta 14 días. Pide un presupuesto. Equipo desde 1992.',
-      keywords: 'safari Yala 2 días, circuito privado Ella Yala, chofer Sri Lanka',
+        'Viaje Sri Lanka 2 días privado con chofer: colinas de Ella y safari en jeep en Yala, traslado al aeropuerto. Pide un presupuesto. Equipo desde 1992.',
+      keywords: 'circuito Sri Lanka 2 días, viaje a Sri Lanka 2 días, tour privado con chofer',
     },
     ellaDay: {
-      title: 'Excursión Ella con chofer | Nine Arch',
+      title: 'Excursión Ella Sri Lanka con chofer | Nine Arch',
       description:
-        'Día privado en Ella: Nine Arch Bridge, Little Adam’s Peak y Ravana Falls con chofer. Ritmo flexible. Pide un presupuesto gratis. Equipo local desde 1992.',
-      keywords: 'excursión Ella, Nine Arch Bridge, chofer privado Sri Lanka',
+        'Excursión Ella Sri Lanka con chofer: Nine Arch Bridge, plantaciones de té y viaje en tren. Ritmo flexible, grupo privado. Pide un presupuesto.',
+      keywords: 'excursión Ella Sri Lanka, Ella en un día con chofer, tour privado Sri Lanka',
     },
     galleDay: {
-      title: 'Excursión Galle con chofer | Fuerte holandés',
+      title: 'Excursión Galle Sri Lanka con chofer | Fuerte holandés',
       description:
-        'Día privado en Galle: murallas del Fuerte holandés, faro y paradas en la costa sur. Con chofer. Pide un presupuesto hoy. Pide un presupuesto gratis.',
-      keywords: 'excursión Galle, Fuerte de Galle privado, costa sur Sri Lanka',
+        'Excursión Galle Sri Lanka con chofer: fuerte holandés de Galle, casco antiguo y costa sur. Ritmo flexible, grupo privado. Pide un presupuesto.',
+      keywords: 'excursión Galle Sri Lanka, Galle en un día con chofer, tour privado Sri Lanka',
     },
     kandyDay: {
-      title: 'Excursión Kandy con chofer | Templo del Diente',
+      title: 'Excursión Kandy Sri Lanka con chofer | Templo del Diente',
       description:
-        'Día privado en Kandy: Templo del Diente, mirador y puntos clave de la ciudad con chofer. Pide un presupuesto sin compromiso. Pide un presupuesto gratis.',
-      keywords: 'excursión Kandy, Templo del Diente, chofer privado Kandy',
+        'Excursión Kandy Sri Lanka con chofer: templo del Diente, lago de Kandy y jardín botánico. Ritmo flexible, grupo privado. Pide un presupuesto.',
+      keywords: 'excursión Kandy Sri Lanka, Kandy en un día con chofer, tour privado Sri Lanka',
     },
     sigiriyaDay: {
-      title: 'Excursión Sigiriya con chofer | Roca del León',
+      title: 'Excursión Sigiriya Sri Lanka con chofer | Roca del León',
       description:
-        'Día privado en Sigiriya: Roca del León o Pidurangala, cuevas de Dambulla y pueblo con chofer privado. Pide hoy un presupuesto gratis sin compromiso.',
-      keywords: 'excursión Sigiriya, Roca del León, cuevas Dambulla chofer',
+        'Excursión Sigiriya Sri Lanka con chofer: Roca del León, templo de Dambulla y aldeas. Ritmo flexible, grupo privado. Pide un presupuesto. Equipo desde 1992.',
+      keywords: 'excursión Sigiriya Sri Lanka, Sigiriya en un día con chofer, tour privado Sri Lanka',
     },
     destinations: {
-      title: 'Destinos Sri Lanka | Ella, Sigiriya, Yala, Galle',
+      title: 'Destinos Sri Lanka | Lugares y circuitos privados',
       description:
-        'Destinos para circuitos privados en Sri Lanka: Ella, Sigiriya, Yala, Kandy, Galle y Mirissa. Consejos para rutas con chofer. Pide un presupuesto.',
-      keywords: 'destinos Sri Lanka, Ella Sigiriya Yala, lugares circuito privado, Galle Mirissa',
+        'Los mejores destinos de Sri Lanka: Sigiriya, Ella, Yala, Kandy, Galle y Mirissa. Circuito privado con chófer, reserve directamente, presupuesto gratuito.',
+      keywords: 'destinos Sri Lanka, qué ver en Sri Lanka, circuito privado Sri Lanka con chófer, Sigiriya Ella Yala, lugares que visitar en Sri Lanka',
     },
     guides: {
       title: 'Guías de viaje Sri Lanka | Consejos tour privado',
@@ -866,40 +888,40 @@ export const es: Dict = {
       keywords: 'guías Sri Lanka, mejor época, chofer privado, visado ETA',
     },
     destSigiriya: {
-      title: 'Sigiriya Sri Lanka | Lion Rock y Dambulla',
+      title: 'Subir a Sigiriya | Roca del León con chófer',
       description:
-        'Sigiriya Lion Rock y Dambulla en día privado o circuito con chofer. Consejos de subida, timing y ritmo. Pide un presupuesto. Meet aeropuerto bajo pedido.',
-      keywords: 'Sigiriya Sri Lanka, Lion Rock, cuevas Dambulla, tour privado Sigiriya',
+        'Subir a Sigiriya en privado: horarios, consejos y combinación con Dambulla. Reserve directamente con nuestro equipo local, presupuesto gratuito.',
+      keywords: 'subir a Sigiriya, Sigiriya roca del León, Sigiriya excursión de un día, Sigiriya Dambulla circuito, circuito privado Sri Lanka con chófer',
     },
     destElla: {
-      title: 'Ella Sri Lanka | Nine Arch Bridge y colinas',
+      title: 'Ella Sri Lanka | Nine Arch Bridge y té',
       description:
-        'Planifica Ella: Nine Arch Bridge, Little Adams Peak y te para un día o varios. Con chofer. Pide un presupuesto gratis hoy. Equipo local in situ.',
-      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adams Peak, tour privado Ella',
+        'Ella: puente de los Nueve Arcos, Little Adam’s Peak, Ella Rock y tren panorámico. Circuito privado con chófer, reserve directamente, presupuesto gratuito.',
+      keywords: 'Ella Sri Lanka, puente de los Nueve Arcos, Little Adam’s Peak, Ella Rock, tren Kandy Ella, circuito privado Ella',
     },
     destYala: {
-      title: 'Parque nacional Yala | Safari privado tips',
+      title: 'Safari en Yala | Leopardos en jeep privado',
       description:
-        'Safari jeep en Yala en circuito privado: chances de leopardo, horarios y enlace con Ella o costa. Pide un presupuesto para tus fechas. Chofer privado.',
-      keywords: 'Yala parque nacional, safari Yala, leopardo Sri Lanka, safari privado',
+        'Safari en Yala con chófer y rastreador: probabilidad de ver leopardos, mejor época y combinación con Ella o la costa sur. Reserve directamente.',
+      keywords: 'parque nacional Yala, safari Yala, safari leopardos Sri Lanka, jeep safari Yala, safari privado Yala',
     },
     destKandy: {
-      title: 'Kandy Sri Lanka | Templo del Diente guía',
+      title: 'Kandy Sri Lanka | Templo del Diente y circuito',
       description:
-        'Descubre Kandy: Templo del Diente, lago y puerta a las colinas en circuitos privados con chofer. Consejos prácticos. Pide un presupuesto. A medida.',
-      keywords: 'Kandy Sri Lanka, Templo del Diente, tour privado Kandy, colinas',
+        'Kandy: Templo del Diente, lago, jardín botánico y festival Perahera. Circuito privado con chófer, reserve directamente, presupuesto gratuito.',
+      keywords: 'Kandy Sri Lanka, Templo del Diente Kandy, qué ver en Kandy, Kandy excursión de un día, Esala Perahera',
     },
     destDambulla: {
-      title: 'Dambulla Sri Lanka | Templo rupestre del Triángulo Cultural',
+      title: 'Dambulla | Templo de las Cuevas con chófer',
       description:
-        'Templo de Dambulla Patrimonio UNESCO: murales, Buda y combinación con Sigiriya en un circuito privado.',
-      keywords: 'dambulla Sri Lanka, Dambulla, templo de Dambulla, que ver en Sri Lanka',
+        'Templo de las Cuevas de Dambulla en privado: cinco cuevas, estatuas de Buda y combinación con Sigiriya. Reserve directamente, presupuesto gratuito.',
+      keywords: 'templo de las cuevas Dambulla, Dambulla Sri Lanka, cuevas de Dambulla, Dambulla Sigiriya circuito',
     },
     destGalle: {
-      title: 'Fuerte de Galle Sri Lanka | Costa sur privada',
+      title: 'Fuerte de Galle | Costa sur con chófer privado',
       description:
-        'Fuerte de Galle, faro y playas del sur en excursión o circuito de varios días con chofer. Ritmo calmado. Pide un presupuesto. Planifica con confianza.',
-      keywords: 'Fuerte de Galle, Galle Sri Lanka, costa sur privada, excursión Galle',
+        'Fuerte de Galle con chófer: murallas, faro y costa sur. Excursión de un día o parte del circuito, reserve directamente con el equipo local.',
+      keywords: 'fuerte de Galle, Galle Sri Lanka, Galle excursión de un día, circuito costa sur Sri Lanka, qué ver en Galle',
     },
     guideBestTime: {
       title: 'Mejor época Sri Lanka | Guía de temporadas',
@@ -991,70 +1013,76 @@ export const es: Dict = {
       keywords: 'política de privacidad',
     },
     destColombo: {
-      title: 'Colombo Sri Lanka | Aeropuerto CMB, ciudad y primera noche',
+      title: 'Colombo Sri Lanka | Aeropuerto CMB y primera noche',
       description:
-        'Colombo y aeropuerto Sri Lanka (CMB): ciudad vs Katunayake, Negombo la primera noche tras un vuelo desde España.',
-      keywords: 'colombo Sri Lanka, Colombo, aeropuerto Sri Lanka, CMB',
+        'Colombo y aeropuerto CMB: ciudad o Negombo para la primera noche, tiempos de traslado y consejos. Reserve directamente su traslado privado.',
+      keywords: 'Colombo Sri Lanka, aeropuerto Colombo, traslado CMB, qué ver en Colombo, traslado privado aeropuerto Sri Lanka',
     },
     destNegombo: {
-      title: 'Negombo Sri Lanka | Playa cerca del aeropuerto de Colombo',
+      title: 'Negombo Sri Lanka | Playa junto al aeropuerto',
       description:
-        'Negombo Sri Lanka: de 20 a 40 minutos de CMB, laguna y primera noche antes de Sigiriya o la costa oeste.',
-      keywords: 'negombo Sri Lanka, Negombo, aeropuerto Colombo Negombo',
+        'Negombo como primera noche tras aterrizar: de 20 a 40 minutos del aeropuerto. Traslado privado y circuito con chófer, reserve directamente.',
+      keywords: 'Negombo Sri Lanka, Negombo aeropuerto, primera noche Sri Lanka, playa Negombo, traslado Negombo',
     },
     destBentota: {
       title: 'Bentota Sri Lanka | Playa de la costa oeste',
       description:
-        'Bentota: estancia de playa oeste con chofer privado hacia Galle, Mirissa y Weligama.',
-      keywords: 'Bentota Sri Lanka, playas Sri Lanka, costa oeste',
+        'Bentota: playa, río y resorts de la costa oeste, mejor época y llegada desde el aeropuerto. Circuito privado con chófer, reserve directamente.',
+      keywords: 'Bentota Sri Lanka, playa Bentota, costa oeste Sri Lanka, vacaciones de playa Bentota, playas Sri Lanka',
     },
     destMirissa: {
-      title: 'Mirissa Sri Lanka | Playa y temporada de ballenas',
+      title: 'Mirissa | Avistamiento de ballenas y playas',
       description:
-        'Mirissa: playa, temporada de ballenas y enlace con Galle o estancia sur en circuito privado. Pide un presupuesto gratis. Pide un presupuesto.',
-      keywords: 'Mirissa Sri Lanka, playa Mirissa, ballenas Mirissa, costa sur tour',
+        'Avistamiento de ballenas en Mirissa de noviembre a abril, playa y Coconut Tree Hill. Costa sur con chófer privado, reserve directamente.',
+      keywords: 'avistamiento de ballenas Mirissa, Mirissa Sri Lanka, playa Mirissa, ballenas Sri Lanka, circuito costa sur',
     },
     destWeligama: {
-      title: 'Weligama Sri Lanka | Surf para principiantes y bahía del sur',
+      title: 'Weligama Sri Lanka | Surf para principiantes',
       description:
-        'Weligama entre Galle y Mirissa: clases de surf, temporada y final de playa de un circuito privado.',
-      keywords: 'weligama Sri Lanka, Weligama, surf Sri Lanka, playas del sur',
+        'Weligama entre Galle y Mirissa: surf para principiantes, temporada y pescadores sobre zancos. Costa sur con chófer privado, reserve directamente.',
+      keywords: 'Weligama Sri Lanka, surf Weligama, clases de surf Sri Lanka, circuito costa sur, pescadores sobre zancos',
     },
     destHiriketiya: {
-      title: 'Hiriketiya Sri Lanka | Bahía de surf en la costa sur',
-      description: 'Hiriketiya, cerca de Dikwella, ofrece una bahía protegida, clases de surf, cafés y un ambiente tranquilo de playa.',
-      keywords: 'Hiriketiya Sri Lanka, bahía Hiriketiya, surf Sri Lanka',
+      title: 'Hiriketiya Sri Lanka | Bahía de surf del sur',
+      description:
+        'Hiriketiya: pequeña bahía de surf junto a Dikwella, con cafés y olas. Mejor época y llegada. Costa sur con chófer, reserve directamente.',
+      keywords: 'Hiriketiya Sri Lanka, surf Hiriketiya, Hiri Beach, costa sur Sri Lanka, surf Sri Lanka',
     },
     destNuwaraEliya: {
-      title: 'Nuwara Eliya Sri Lanka | Tierras altas del té',
-      description: 'Nuwara Eliya, entre Kandy y Ella: estancia en el país del té en un circuito privado.',
-      keywords: 'Nuwara Eliya Sri Lanka, país del té, circuito Nuwara Eliya',
+      title: 'Nuwara Eliya | Tierra del té y Horton Plains',
+      description:
+        'Nuwara Eliya: plantaciones de té, Horton Plains y World’s End. Circuito privado con chófer por las tierras altas, reserve directamente, presupuesto gratuito.',
+      keywords: 'Nuwara Eliya Sri Lanka, tierra del té Sri Lanka, Horton Plains, World’s End, circuito tierras altas',
     },
     destAnuradhapura: {
-      title: 'Anuradhapura Sri Lanka | Ciudad sagrada del Triángulo Cultural',
-      description: 'Visita Anuradhapura con chófer privado en el Triángulo Cultural.',
-      keywords: 'Anuradhapura Sri Lanka, Triángulo Cultural, circuito Anuradhapura',
+      title: 'Anuradhapura Sri Lanka | Ciudad sagrada privada',
+      description:
+        'Anuradhapura con chófer: árbol Bodhi, dagobas blancas y Mihintale, tiempos y vestimenta. Triángulo Cultural en privado, reserve directamente.',
+      keywords: 'Anuradhapura Sri Lanka, qué ver en Anuradhapura, Triángulo Cultural circuito, Mihintale, Sri Maha Bodhi',
     },
     destPolonnaruwa: {
-      title: 'Polonnaruwa Sri Lanka | Ruinas medievales',
-      description: 'Visita las ruinas de Polonnaruwa con chófer privado en el Triángulo Cultural.',
-      keywords: 'Polonnaruwa Sri Lanka, Triángulo Cultural, circuito Polonnaruwa',
+      title: 'Polonnaruwa Sri Lanka | Ruinas con chófer',
+      description:
+        'Ruinas de Polonnaruwa con chófer: Gal Vihara, palacio real y elefantes de Minneriya. Triángulo Cultural en privado, reserve directamente.',
+      keywords: 'Polonnaruwa Sri Lanka, ruinas Polonnaruwa, Gal Vihara, Triángulo Cultural circuito, safari Minneriya',
     },
     destTrincomalee: {
-      title: 'Trincomalee Sri Lanka | Playas del este y Pigeon Island',
+      title: 'Trincomalee Sri Lanka | Playas de la costa este',
       description:
-        'Trincomalee, Nilaveli y Pigeon Island: costa este en mayo a septiembre, cuando oeste y sur toman el monzón.',
-      keywords: 'trincomalee, Trincomalee Sri Lanka, Pigeon Island Sri Lanka, playas este',
+        'Trincomalee, Nilaveli y Uppuveli: playas, Pigeon Island y mejor época de mayo a septiembre. Circuito privado con chófer, reserve directamente.',
+      keywords: 'Trincomalee Sri Lanka, playa Nilaveli, Uppuveli, costa este Sri Lanka, Pigeon Island',
     },
     destArugamBay: {
       title: 'Arugam Bay Sri Lanka | Surf en la costa este',
-      description: 'Arugam Bay, pueblo de surf en la costa este, con traslado privado tras safari o cultura.',
-      keywords: 'Arugam Bay Sri Lanka, surf costa este, Arugam Bay',
+      description:
+        'Arugam Bay: puntos de surf, parque Kumana y mejor época de mayo a septiembre. Circuito privado con chófer, reserve directamente, presupuesto gratuito.',
+      keywords: 'Arugam Bay Sri Lanka, surf Arugam Bay, costa este Sri Lanka, parque nacional Kumana, surf Sri Lanka',
     },
     destKalpitiya: {
-      title: 'Kalpitiya Sri Lanka | Laguna, delfines y kitesurf',
-      description: 'Laguna de Kalpitiya, delfines y kitesurf, con traslado privado desde Negombo.',
-      keywords: 'Kalpitiya Sri Lanka, delfines Kalpitiya, laguna costa oeste',
+      title: 'Kalpitiya Sri Lanka | Kitesurf y delfines',
+      description:
+        'Kalpitiya: kitesurf en la laguna, excursiones con delfines y safari en Wilpattu. Llegada desde Negombo. Circuito privado con chófer, reserve directamente.',
+      keywords: 'Kalpitiya Sri Lanka, kitesurf Sri Lanka, delfines Kalpitiya, safari Wilpattu, costa noroeste Sri Lanka',
     },
     guideWhaleWatching: {
       title: 'Avistamiento de ballenas en Sri Lanka | Mirissa',
@@ -1138,49 +1166,58 @@ export const es: Dict = {
       keywords: 'Sri Lanka UK, circuito privado chofer, viaje desde Reino Unido',
     },
     marketAustria: {
-      title: 'Circuitos Sri Lanka desde Austria | Chófer privado',
-      description: 'Circuito privado para viajeros desde Austria, con chófer guía en la isla.',
-      keywords: 'circuito Sri Lanka Austria, viaje privado, chófer',
+      title: 'Viaje a Sri Lanka desde Austria | Chofer privado',
+      description:
+        'Circuito privado por Sri Lanka desde Austria: vuelo, entrada, mejor época e ideas de ruta con chofer local. Plan flexible y presupuesto gratis.',
+      keywords: 'viaje Sri Lanka desde Austria, chofer privado Sri Lanka',
     },
     marketSwitzerland: {
-      title: 'Circuitos Sri Lanka desde Suiza | Chófer privado',
-      description: 'Circuito privado para viajeros desde Suiza, con llegada a Colombo y ruta flexible.',
-      keywords: 'circuito Sri Lanka Suiza, viaje privado, chófer',
+      title: 'Viaje a Sri Lanka desde Suiza | Chofer privado',
+      description:
+        'Circuito privado por Sri Lanka desde Suiza: vuelo, entrada, mejor época e ideas de ruta con chofer local. Plan flexible y presupuesto gratis.',
+      keywords: 'viaje Sri Lanka desde Suiza, chofer privado Sri Lanka',
     },
     monthJanuary: {
-      title: 'Sri Lanka en enero | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en enero: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka enero, tiempo Sri Lanka enero, circuito enero',
+      title: 'Sri Lanka en enero | Clima y consejos',
+      description:
+        'Sri Lanka en enero: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en enero, clima Sri Lanka en enero, viaje Sri Lanka en enero',
     },
     monthFebruary: {
-      title: 'Sri Lanka en febrero | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en febrero: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka febrero, tiempo Sri Lanka febrero, circuito febrero',
+      title: 'Sri Lanka en febrero | Clima y consejos',
+      description:
+        'Sri Lanka en febrero: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en febrero, clima Sri Lanka en febrero, viaje Sri Lanka en febrero',
     },
     monthMarch: {
-      title: 'Sri Lanka en marzo | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en marzo: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka marzo, tiempo Sri Lanka marzo, circuito marzo',
+      title: 'Sri Lanka en marzo | Clima y consejos',
+      description:
+        'Sri Lanka en marzo: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en marzo, clima Sri Lanka en marzo, viaje Sri Lanka en marzo',
     },
     monthApril: {
-      title: 'Sri Lanka en abril | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en abril: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka abril, tiempo Sri Lanka abril, circuito abril',
+      title: 'Sri Lanka en abril | Clima y consejos',
+      description:
+        'Sri Lanka en abril: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en abril, clima Sri Lanka en abril, viaje Sri Lanka en abril',
     },
     monthMay: {
-      title: 'Sri Lanka en mayo | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en mayo: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka mayo, tiempo Sri Lanka mayo, circuito mayo',
+      title: 'Sri Lanka en mayo | Clima y consejos',
+      description:
+        'Sri Lanka en mayo: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en mayo, clima Sri Lanka en mayo, viaje Sri Lanka en mayo',
     },
     monthJune: {
-      title: 'Sri Lanka en junio | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en junio: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka junio, tiempo Sri Lanka junio, circuito junio',
+      title: 'Sri Lanka en junio | Clima y consejos',
+      description:
+        'Sri Lanka en junio: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en junio, clima Sri Lanka en junio, viaje Sri Lanka en junio',
     },
     monthJuly: {
-      title: 'Sri Lanka en julio | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en julio: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka julio, tiempo Sri Lanka julio, circuito julio',
+      title: 'Sri Lanka en julio | Clima y consejos',
+      description:
+        'Sri Lanka en julio: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en julio, clima Sri Lanka en julio, viaje Sri Lanka en julio',
     },
     monthAugust: {
       title: 'Sri Lanka en agosto | Tiempo, costa este y Triángulo',
@@ -1189,24 +1226,28 @@ export const es: Dict = {
       keywords: 'Sri Lanka agosto, tiempo Sri Lanka agosto, mejor época agosto',
     },
     monthSeptember: {
-      title: 'Sri Lanka en septiembre | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en septiembre: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka septiembre, tiempo Sri Lanka septiembre, circuito septiembre',
+      title: 'Sri Lanka en septiembre | Clima y consejos',
+      description:
+        'Sri Lanka en septiembre: clima por zona, fiestas, safari y ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en septiembre, clima Sri Lanka en septiembre, viaje Sri Lanka en septiembre',
     },
     monthOctober: {
-      title: 'Sri Lanka en octubre | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en octubre: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka octubre, tiempo Sri Lanka octubre, circuito octubre',
+      title: 'Sri Lanka en octubre | Clima y consejos',
+      description:
+        'Sri Lanka en octubre: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en octubre, clima Sri Lanka en octubre, viaje Sri Lanka en octubre',
     },
     monthNovember: {
-      title: 'Sri Lanka en noviembre | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en noviembre: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka noviembre, tiempo Sri Lanka noviembre, circuito noviembre',
+      title: 'Sri Lanka en noviembre | Clima y consejos',
+      description:
+        'Sri Lanka en noviembre: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en noviembre, clima Sri Lanka en noviembre, viaje Sri Lanka en noviembre',
     },
     monthDecember: {
-      title: 'Sri Lanka en diciembre | Tiempo y consejos de viaje',
-      description: 'Sri Lanka en diciembre: regiones, tiempo e ideas para un circuito privado con chófer.',
-      keywords: 'Sri Lanka diciembre, tiempo Sri Lanka diciembre, circuito diciembre',
+      title: 'Sri Lanka en diciembre | Clima y consejos',
+      description:
+        'Sri Lanka en diciembre: clima por zona, fiestas, safari y temporada de ballenas, con ideas para un circuito privado con chofer. Pida un presupuesto gratis.',
+      keywords: 'Sri Lanka en diciembre, clima Sri Lanka en diciembre, viaje Sri Lanka en diciembre',
     },
     terms: {
       title: 'Términos del servicio | Sundown Tours Sri Lanka',

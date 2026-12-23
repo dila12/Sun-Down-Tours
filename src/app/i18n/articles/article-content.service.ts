@@ -48,13 +48,13 @@ const ARTICLE_LOADERS: Record<string, ArticleLoader> = {
   destHiriketiya: () => import('../destinations/hiriketiya').then((m) => m.HIRIKETIYA_DEST),
   destNegombo: () => import('../destinations/negombo').then((m) => m.NEGOMBO_DEST),
   destBentota: () => import('../destinations/bentota').then((m) => m.BENTOTA_DEST),
-  destNuwaraEliya: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['destNuwaraEliya']),
-  destAnuradhapura: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['destAnuradhapura']),
-  destPolonnaruwa: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['destPolonnaruwa']),
+  destNuwaraEliya: () => import('../destinations/nuwaraEliya').then((m) => m.NUWARA_ELIYA_DEST),
+  destAnuradhapura: () => import('../destinations/anuradhapura').then((m) => m.ANURADHAPURA_DEST),
+  destPolonnaruwa: () => import('../destinations/polonnaruwa').then((m) => m.POLONNARUWA_DEST),
   destTrincomalee: () => import('../destinations/trincomalee').then((m) => m.TRINCOMALEE_DEST),
   destWeligama: () => import('../destinations/weligama').then((m) => m.WELIGAMA_DEST),
-  destArugamBay: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['destArugamBay']),
-  destKalpitiya: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['destKalpitiya']),
+  destArugamBay: () => import('../destinations/arugamBay').then((m) => m.ARUGAM_BAY_DEST),
+  destKalpitiya: () => import('../destinations/kalpitiya').then((m) => m.KALPITIYA_DEST),
   guideWhaleWatching: () => import('../guides/whaleWatching').then((m) => m.WHALE_WATCHING_GUIDE),
   guideTrainJourneys: () => import('../guides/trainJourneys').then((m) => m.TRAIN_JOURNEYS_GUIDE),
   guideHoneymoon: () => import('../guides/honeymoon').then((m) => m.HONEYMOON_GUIDE),
@@ -69,20 +69,20 @@ const ARTICLE_LOADERS: Record<string, ArticleLoader> = {
   marketRussia: () => import('../guides/russiaFromRu').then((m) => m.RUSSIA_FROM_RU_GUIDE),
   marketNetherlands: () => import('../guides/netherlandsFromNl').then((m) => m.NETHERLANDS_FROM_NL_GUIDE),
   marketUK: () => import('../guides/ukFromUk').then((m) => m.UK_FROM_UK_GUIDE),
-  marketAustria: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['marketAustria']),
-  marketSwitzerland: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['marketSwitzerland']),
-  monthJanuary: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthJanuary']),
-  monthFebruary: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthFebruary']),
-  monthMarch: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthMarch']),
-  monthApril: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthApril']),
-  monthMay: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthMay']),
-  monthJune: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthJune']),
-  monthJuly: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthJuly']),
+  marketAustria: () => import('../guides/austriaFromAt').then((m) => m.AUSTRIA_FROM_AT_GUIDE),
+  marketSwitzerland: () => import('../guides/switzerlandFromCh').then((m) => m.SWITZERLAND_FROM_CH_GUIDE),
+  monthJanuary: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthJanuary']),
+  monthFebruary: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthFebruary']),
+  monthMarch: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthMarch']),
+  monthApril: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthApril']),
+  monthMay: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthMay']),
+  monthJune: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthJune']),
+  monthJuly: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthJuly']),
   monthAugust: () => import('../guides/monthAugust').then((m) => m.MONTH_AUGUST_GUIDE),
-  monthSeptember: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthSeptember']),
-  monthOctober: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthOctober']),
-  monthNovember: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthNovember']),
-  monthDecember: () => import('./scaffolds').then((m) => m.SCAFFOLD_ARTICLES['monthDecember']),
+  monthSeptember: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthSeptember']),
+  monthOctober: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthOctober']),
+  monthNovember: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthNovember']),
+  monthDecember: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthDecember']),
 };
 
 /**
@@ -120,6 +120,45 @@ export class ArticleContentService {
     if (locale === DEFAULT_LOCALE) return true;
     const entry = await this.loadEntry(pageId);
     return !!entry && hasCompleteArticleTranslation(entry.en, entry[locale]);
+  }
+
+  /**
+   * Synchronous hub cards built from dictionaries the route resolver has already
+   * loaded. Lets SSR render real card links in the first HTML response so
+   * crawlers without JavaScript can follow them.
+   */
+  destinationHubCardsSync(locale: Locale = this.i18n.locale()): ArticleHubCard[] {
+    return this.hubCardsSync(DEST_HUB_CARDS, locale);
+  }
+
+  guideHubCardsSync(locale: Locale = this.i18n.locale()): ArticleHubCard[] {
+    return this.hubCardsSync(GUIDE_HUB_CARDS, locale);
+  }
+
+  private hubCardsSync(
+    metas: { pageId: string; image: string }[],
+    locale: Locale,
+  ): ArticleHubCard[] {
+    const cards: ArticleHubCard[] = [];
+    for (const meta of metas) {
+      if (!this.hasLoader(meta.pageId)) {
+        continue;
+      }
+      if (!isPageIndexable(getPage(meta.pageId), locale)) {
+        continue;
+      }
+      const article = this.get(meta.pageId, locale);
+      if (!article) {
+        continue;
+      }
+      cards.push({
+        pageId: meta.pageId,
+        image: meta.image,
+        title: article.h1,
+        blurb: this.blurb(article.lead),
+      });
+    }
+    return cards;
   }
 
   async destinationHubCards(locale: Locale = this.i18n.locale()): Promise<ArticleHubCard[]> {

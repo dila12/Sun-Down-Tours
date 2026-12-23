@@ -50,6 +50,63 @@
 
 <!-- Packages End -->
 
+<!-- Tour guide text and links Start -->
+<section class="hub-guide">
+    <div class="container">
+        <div class="hub-guide__intro">
+            <article class="hub-card">
+                <span class="hub-card__badge" aria-hidden="true"><i class="fas fa-route"></i></span>
+                <h2 class="hub-card__title">{{ 'tours.guideT1' | t }}</h2>
+                <p class="hub-card__text">{{ 'tours.guideB1' | t }}</p>
+            </article>
+            <article class="hub-card">
+                <span class="hub-card__badge" aria-hidden="true"><i class="fas fa-map-marked-alt"></i></span>
+                <h2 class="hub-card__title">{{ 'tours.guideT2' | t }}</h2>
+                <p class="hub-card__text">{{ 'tours.guideB2' | t }}</p>
+            </article>
+        </div>
+
+        <h2 class="hub-guide__heading">{{ 'tours.guideT3' | t }}</h2>
+        <div class="hub-tile-grid">
+            <a *ngFor="let tour of multiDayTours" class="hub-tile" [routerLink]="path(tour.pageId)">
+                <span class="hub-tile__days">{{ tour.days }}</span>
+                <span class="hub-tile__title">{{ tour.title }}</span>
+                <span class="hub-tile__meta">
+                    <span *ngIf="tour.price" class="hub-tile__price">{{ labels.from }} ${{ tour.price / 2 | number:'1.0-0' }} {{ labels.pp }}</span>
+                    <span class="hub-tile__go" aria-hidden="true">&rarr;</span>
+                </span>
+            </a>
+            <a *ngFor="let tour of dayTours" class="hub-tile" [routerLink]="path(tour.pageId)">
+                <span class="hub-tile__days">{{ tour.days }}</span>
+                <span class="hub-tile__title">{{ tour.title }}</span>
+                <span class="hub-tile__meta">
+                    <span *ngIf="tour.price" class="hub-tile__price">{{ labels.from }} ${{ tour.price / 2 | number:'1.0-0' }} {{ labels.pp }}</span>
+                    <span class="hub-tile__go" aria-hidden="true">&rarr;</span>
+                </span>
+            </a>
+        </div>
+
+        <article class="hub-card hub-card--wide">
+            <span class="hub-card__badge" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+            <h2 class="hub-card__title">{{ 'tours.guideT4' | t }}</h2>
+            <p class="hub-card__text">{{ 'tours.guideB4' | t }}</p>
+        </article>
+
+        <div class="hub-cta">
+            <div class="hub-cta__copy">
+                <h2 class="hub-cta__title">{{ labels.ctaTitle }}</h2>
+                <p class="hub-cta__text">{{ labels.ctaBody }}</p>
+            </div>
+            <div class="hub-cta__actions">
+                <a class="hub-cta__btn hub-cta__btn--quote" [routerLink]="path('contact')">{{ labels.quote }}</a>
+                <a class="hub-cta__btn hub-cta__btn--wa" [href]="whatsappUrl" target="_blank" rel="noopener noreferrer">{{ labels.wa }}</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Tour guide text and links End -->
+
+
 <app-faq-section faqKey="tours.faq" titleKey="tours.faqTitle" />
 
 <router-outlet></router-outlet>

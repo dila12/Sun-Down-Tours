@@ -7,45 +7,45 @@ import type { ArticleContent } from '../articles/types';
 export const BEACHES_GUIDE: ArticleContent = {
   en: {
     h1: 'Sri Lanka Beaches Guide: Seasons, Best Bays and Swimming Safely',
-    lead: 'Sri Lanka’s two monsoons mean the “best beach” shifts coasts through the year December sun on Unawatuna does not guarantee the same conditions in Arugam Bay. Match your beach days to the season, understand rip currents and you can combine a week of culture and hills with genuinely good swimming.',
+    lead: 'Sri Lanka’s two monsoons mean the “best beach” shifts coasts through the year: December sun on Unawatuna does not guarantee the same conditions in Arugam Bay. Match your beach days to the season, understand rip currents, and you can combine a week of culture and hills with genuinely good swimming.',
     heroImage: 'assets/img/onedayTour/Galle/1.webp',
     heroAlt: 'Palm lined golden beach on the Sri Lankan coast',
     sections: [
       {
         id: 'twoCoasts',
         title: 'West and south vs east coast seasons',
-        body: 'From roughly December to March, the west and south coasts (Bentota, Hikkaduwa, Unawatuna, Mirissa) are in their dry, swimmable windowalm mornings, busy resorts and the highest hotel rates of the year. April to November flips the advantage to the east: Trincomalee’s Nilaveli and Uppuveli beaches and surf town Arugam Bay stay drier while the southwest monsoon hits Galle and Colombo.\n\nTrying to force a south coast beach finale in July often means rain and rough seas; a flexible itinerary routes you to whichever coast is having its turn in the sun.',
+        body: 'From roughly December to March, the west and south coasts (Bentota, Hikkaduwa, Unawatuna, Mirissa) are in their dry, swimmable window, with calm mornings, busy resorts and the highest hotel rates of the year. April to November flips the advantage to the east: Trincomalee’s Nilaveli and Uppuveli beaches and surf town Arugam Bay stay drier while the southwest monsoon hits Galle and Colombo.\n\nTrying to force a south coast beach finale in July often means rain and rough seas; a flexible itinerary routes you to whichever coast is having its turn in the sun.',
       },
       {
         id: 'southWestBeaches',
         title: 'Mirissa, Hiriketiya, Unawatuna, Bentota and the southwest',
-        body: 'Mirissa pairs whale watching (November to April) with a curved bay and a relaxed restaurant strippopular but not as hectic as some Thai beaches. Hiriketiya, further east, is a compact horseshoe surf bay with cafes; UK searches for the name have risen sharply among travellers who want a smaller finish than Mirissa. Unawatuna offers sheltered swimming close to Galle Fort, though erosion and crowds in peak season have changed the bay’s character over the years. Bentota suits families wanting wide sand and resort infrastructure with easy access from Colombo.\n\nHikkaduwa draws surfers and snorkellers on the reef; nightlife is livelier than Mirissa. None of these are remote wilderness beachesthey are well served bases at the end of a round tour.',
+        body: 'Mirissa pairs whale watching (November to April) with a curved bay and a relaxed restaurant strip, popular but not as hectic as some Thai beaches. Hiriketiya, further east, is a compact horseshoe surf bay with cafes; it suits travellers who want a smaller, quieter finish than Mirissa. Unawatuna offers sheltered swimming close to Galle Fort, though erosion and crowds in peak season have changed the bay’s character over the years. Bentota suits families wanting wide sand and resort infrastructure with easy access from Colombo.\n\nHikkaduwa draws surfers and snorkellers on the reef; nightlife is livelier than Mirissa. None of these are remote wilderness beaches. They are well served bases at the end of a round tour.',
       },
       {
         id: 'eastCoast',
         title: 'Arugam Bay, Trincomalee and the east',
-        body: 'Arugam Bay is Sri Lanka’s surf capital from roughly April to October, with a laid back village feel and long right hand points. It sits far from the Cultural Triangle and works best when the east coast is drylding it into a standard winter south coast trip means long drives and often wet weather.\n\nTrincomalee (Nilaveli, Uppuveli) offers pale sand, snorkelling on Pigeon Island in season and a quieter pace than the south. The north east monsoon can bring heavy rain from November onward; check forecasts before committing to an east coast only holiday.',
+        body: 'Arugam Bay is Sri Lanka’s surf capital from roughly April to October, with a laid back village feel and long right hand points. It sits far from the Cultural Triangle and works best when the east coast is dry. Forcing it into a standard winter south coast trip means long drives and often wet weather.\n\nTrincomalee (Nilaveli, Uppuveli) offers pale sand, snorkelling on Pigeon Island in season and a quieter pace than the south. The north east monsoon can bring heavy rain from November onward; check forecasts before committing to an east coast only holiday.',
       },
       {
         id: 'swimmingSafety',
         title: 'Swimming safety, rips and flags',
-        body: 'Many Sri Lankan beaches have no lifeguards; red flags mean do not swim, full stop. Rip currents are common on open baysf pulled seaward, swim parallel to the shore until out of the current, then angle back in. Do not fight a rip by swimming straight to the beach.\n\nRock pools and calm mornings are safer than afternoon surf when winds pick up. Alcohol and swimming do not mix; neither do swimming after dusk when visibility and boat traffic increase. Ask your hotel which section of the bay is safest that day.',
+        body: 'Many Sri Lankan beaches have no lifeguards; red flags mean do not swim, full stop. Rip currents are common on open bays. If pulled seaward, swim parallel to the shore until out of the current, then angle back in. Do not fight a rip by swimming straight to the beach.\n\nRock pools and calm mornings are safer than afternoon surf when winds pick up. Alcohol and swimming do not mix; neither do swimming after dusk when visibility and boat traffic increase. Ask your hotel which section of the bay is safest that day.',
       },
       {
         id: 'combiningTours',
         title: 'Combining beaches with a round tour',
-        body: 'The classic pattern is culture and hills first (Sigiriya, Kandy, Ella), then drop to the coast for two or three beach nights before the airportolombo is close to the west coast, Mattala serves the south. Trying to beach hop both coasts in one week usually costs more driving time than beach time.\n\nA private driver lets you shift the beach finale if weather turnspping Unawatuna for Negombo near the airport is a common rainy season adjustment without missing your flight.',
+        body: 'The classic pattern is culture and hills first (Sigiriya, Kandy, Ella), then drop to the coast for two or three beach nights before the airport. Colombo is close to the west coast and Mattala serves the south. Trying to beach hop both coasts in one week usually costs more driving time than beach time.\n\nA private driver lets you shift the beach finale if weather turns, and swapping Unawatuna for Negombo near the airport is a common rainy season adjustment without missing your flight.',
       },
       {
         id: 'choosingBase',
         title: 'Choosing your beach base and expectations',
-        body: 'Pick one coast for your dates, not the “best beach on Instagram.” Luxury villas in Tangalle and Weligama offer space and surf; mid range guesthouses in Mirissa and Unawatuna suit most round tour endings. east coast stays need more lead time for logistics but reward surfers and snorkellers in the right months.\n\nPlastic pollution and seasonal seaweed appear on any coast; manage expectations and focus on water quality, access and how the beach fits your wider itinerary rather than a single perfect photo.',
+        body: 'Pick one coast for your dates, not the “best beach on Instagram.” Luxury villas in Tangalle and Weligama offer space and surf; mid range guesthouses in Mirissa and Unawatuna suit most round tour endings. East coast stays need more lead time for logistics but reward surfers and snorkellers in the right months.\n\nPlastic pollution and seasonal seaweed appear on any coast; manage expectations and focus on water quality, access and how the beach fits your wider itinerary rather than a single perfect photo.',
       },
     ],
     faq: [
       {
         q: 'Which is the best beach in Sri Lanka?',
-        a: 'It depends on the month west and south coasts are best December to March; east coast (Arugam Bay, Trincomalee) shines April to October. There is no single winner year round.',
+        a: 'It depends on the month: west and south coasts are best December to March; east coast (Arugam Bay, Trincomalee) shines April to October. There is no single winner year round.',
       },
       {
         q: 'Is it safe to swim in Sri Lanka?',
@@ -57,20 +57,25 @@ export const BEACHES_GUIDE: ArticleContent = {
       },
       {
         q: 'Can I visit beaches and cultural sites in one week?',
-        a: 'Yes most private round tours finish with two or three nights on the coast after Sigiriya, Kandy and Ella. One coast per trip keeps driving realistic.',
+        a: 'Yes, most private round tours finish with two or three nights on the coast after Sigiriya, Kandy and Ella. One coast per trip keeps driving realistic.',
       },
       {
         q: 'Is Mirissa or Unawatuna better?',
         a: 'Mirissa suits whale season and a quieter bay feel; Unawatuna is closer to Galle Fort with sheltered swimming but more crowded in peak months. Both work December to March.',
       },
+      {
+        q: 'How do I book a Sri Lanka tour that ends on the beach?',
+        a: 'Tell us your travel month and we place beach nights on the coast that is dry in your dates. You book directly with our local team and receive a free quote with the driver, hotels and beach stay included.',
+      },
     ],
     ctaTitle: 'End your tour on the right coast',
-    ctaBody: 'Share your travel month and pace we will place beach nights where the weather and seas actually cooperate, wired into a private chauffeur itinerary.',
-    ctaLabel: 'Plan a beach finish',
+    ctaBody: 'Share your travel month and pace and we will place beach nights where the weather and seas actually cooperate, built into a private chauffeur itinerary. Book direct with our local team: free quote, English speaking chauffeur guide, no middlemen.',
+    ctaLabel: 'Get a free quote',
     relatedTours: [
       { pageId: 'tour5', label: '5 Day Sri Lanka Tour' },
       { pageId: 'tour7', label: '7 Day Sri Lanka Private Tour' },
       { pageId: 'galleDay', label: 'Galle Day Tour' },
+      { pageId: 'tours', label: 'All Sri Lanka private tour packages' },
     ],
     relatedDestinations: [
       { pageId: 'destGalle', label: 'Galle' },
@@ -86,497 +91,69 @@ export const BEACHES_GUIDE: ArticleContent = {
   },
 
   de: {
-    h1: 'Sri Lanka Strande Ratgeber: Saisons, beste Buchten und sicheres Schwimmen',
-    lead: 'Sri Lankas zwei Monsune verschieben den „besten Strand“ im Jahresverlauf Dezembersonne in Unawatuna garantiert nicht dieselben Bedingungen in Arugam Bay. Passen Sie Strandtage an die Saison an, verstehen Sie Brandungsströmungen, und Kultur plus Berge lassen sich mit echt gutem Baden verbinden.',
-    heroAlt: 'Palmen gesaumter goldener Strand an der srilankischen Küste',
+    h1: 'Sri Lanka Strände: Beste Zeit, schönste Buchten und sicher baden',
+    lead: 'Wegen der zwei Monsune wechselt der beste Strand im Lauf des Jahres die Küste. Dezembersonne in Unawatuna bedeutet nicht dieselben Bedingungen in der Arugam Bay. Wählen Sie Ihre Strandtage passend zur Jahreszeit und kennen Sie die Strömungen, dann verbinden Sie eine Woche Kultur und Hochland mit wirklich gutem Baden.',
+    heroAlt: 'Sandstrand mit Palmen an der Küste von Sri Lanka',
     sections: [
       {
-        title: 'West-/Südküste vs Ostküste Saisons',
-        body: 'Etwa von Dezember bis März sind West und Südküste (Bentota, Hikkaduwa, Unawatuna, Mirissa) trocken und badbar ruhige Morgen, volle Resorts, höchste Hotelpreise. April bis November verschiebt den Vorteil nach Osten: Nilaveli und Uppuveli bei Trincomalee sowie Surferort Arugam Bay bleiben trockener, während der Südwestmonsun Galle und Colombo trifft.\n\nEin Sudstrand Finale im Juli erzwingen bedeutet oft Regen und raue See; flexible Routen führen zur Küste, die gerade Sonne hat.',
+        title: 'West und Südküste gegen die Ostküste nach Jahreszeit',
+        body: 'Von etwa Dezember bis März sind die West und Südküste (Bentota, Hikkaduwa, Unawatuna, Mirissa) im trockenen Fenster mit guten Badebedingungen, mit ruhigen Vormittagen, belebten Resorts und den höchsten Hotelpreisen des Jahres. Von April bis November liegt der Vorteil im Osten. Nilaveli und Uppuveli bei Trincomalee und der Surfort Arugam Bay bleiben trockener, während der Südwestmonsun Galle und Colombo trifft.\n\nEin Strandfinale an der Südküste im Juli zu erzwingen bringt oft Regen und raue See. Eine flexible Route führt Sie zu der Küste, die gerade ihre Sonnenzeit hat.',
       },
       {
-        title: 'Mirissa, Unawatuna, Bentota und der Südwesten',
-        body: 'Mirissa verbindet Walbeobachtung (November bis April) mit einer geschwungenen Bucht und entspannten Restaurantseliebt, aber nicht hektisch wie manche Thai Strande. Unawatuna bietet geschütztes Schwimmen nahe Galle Fort, obwohl Erosion und Andrang in der Hochsaison die Bucht verändert haben. Bentota passt zu Familien mit breitem Sand und Resort Infrastruktur nahe Colombo.\n\nHikkaduwa zieht Surfer und Schnorchler am Riff; Nachtleben lebhafter als Mirissa. Keine Wildnisstrandeut angebundene Basen am Ende einer Rundreise.',
+        title: 'Mirissa, Hiriketiya, Unawatuna, Bentota und der Südwesten',
+        body: 'Mirissa verbindet Walbeobachtung (November bis April) mit einer geschwungenen Bucht und einer entspannten Restaurantmeile, beliebt, aber weniger hektisch als manche Strände in Thailand. Hiriketiya weiter östlich ist eine kompakte Hufeisenbucht zum Surfen mit Cafés. Sie passt zu Reisenden, die ein kleineres, ruhigeres Ende als in Mirissa suchen. Unawatuna bietet geschütztes Baden nahe dem Galle Fort, auch wenn Erosion und Andrang in der Hochsaison den Charakter der Bucht über die Jahre verändert haben. Bentota eignet sich für Familien, die breiten Sand und Resort Infrastruktur mit guter Anbindung an Colombo wollen.\n\nHikkaduwa zieht Surfer und Schnorchler am Riff an, das Nachtleben ist lebhafter als in Mirissa. Keiner dieser Orte ist ein abgelegener Wildnisstrand. Es sind gut erschlossene Basen am Ende einer Rundreise.',
       },
       {
         title: 'Arugam Bay, Trincomalee und der Osten',
-        body: 'Arugam Bay ist Sri Lankas Surfhauptstadt von etwa April bis Oktober entspanntes Dorf, lange Reiterwellen. Weit vom Kulturdreieck; am besten, wenn die Ostküste trocken istn eine Winter Sudkustenreise eingebaut bedeutet lange Fahrten und oft nasses Wetter.\n\nTrincomalee (Nilaveli, Uppuveli) bietet hellen Sand, Schnorcheln auf Pigeon Island in der Saison und ruhigeres Tempo als der Süden. Der Nordostmonsun kann ab November starken Regen bringenetter prüfen vor reiner Ostküstenreise.',
+        body: 'Die Arugam Bay ist von etwa April bis Oktober die Surfhauptstadt Sri Lankas, mit entspanntem Dorfflair und langen Rechtswellen. Sie liegt weit vom Kulturdreieck entfernt und passt am besten, wenn die Ostküste trocken ist. Wer sie in eine übliche Winterreise an die Südküste presst, hat lange Fahrten und oft nasses Wetter.\n\nTrincomalee (Nilaveli, Uppuveli) bietet hellen Sand, Schnorcheln an der Pigeon Island in der Saison und ein ruhigeres Tempo als der Süden. Der Nordostmonsun kann ab November kräftigen Regen bringen. Prüfen Sie die Vorhersage, bevor Sie sich auf einen reinen Urlaub an der Ostküste festlegen.',
       },
       {
-        title: 'Badesicherheit, Strömungen und Flaggen',
-        body: 'Viele Strande haben keine Rettungsschwimmer; rote Flagge heisst nicht schwimmen, Punkt. Brandungsströmungen sind haufigei Richtung offenes Meer parallel zur Küste schwimmen, dann schräg zurück. Nicht frontal gegen die Strömung kämpfen.\n\nFelsenpools und ruhige Morgen sind sicherer als Nachmittagssurf bei Wind. Alkohol und Schwimmen vertragen sich nicht; nachts ebenfalls wegen Sicht und Bootverkehr. Hotel fragen, welcher Buchtabschnitt an dem Tag am sichersten ist.',
+        title: 'Sicher baden: Strömungen, Flaggen und Regeln',
+        body: 'Viele Strände in Sri Lanka haben keine Rettungsschwimmer. Rote Flaggen bedeuten: nicht ins Wasser, ohne Ausnahme. In offenen Buchten gibt es häufig Rippströmungen. Wenn Sie aufs Meer hinausgezogen werden, schwimmen Sie parallel zum Ufer, bis Sie aus der Strömung sind, und dann schräg zurück. Kämpfen Sie nicht gegen die Strömung, indem Sie geradeaus zum Strand schwimmen.\n\nFelsbecken und ruhige Vormittage sind sicherer als die Brandung am Nachmittag, wenn der Wind auffrischt. Alkohol und Baden passen nicht zusammen, ebenso wenig Baden nach Einbruch der Dunkelheit, wenn Sicht und Bootsverkehr schwieriger werden. Fragen Sie Ihr Hotel, welcher Abschnitt der Bucht an diesem Tag am sichersten ist.',
       },
       {
-        title: 'Strande mit Rundreise kombinieren',
-        body: 'Klassisch: erst Kultur und Berge (Sigiriya, Kandy, Ella), dann zwei bis drei Strandnächte vor dem Flughafen Colombo nahe Westküste, Mattala dem Süden. Beide Küsten in einer Woche bedeutet meist mehr Fahrzeit als Strandzeit.\n\nEin Privatfahrer erlaubt Wechsel bei schlechtem Wetter Unawatuna gegen Negombo nahe Flughafen ist eine übliche Monsun Anpassung ohne Flugstress.',
+        title: 'Strände mit einer Rundreise verbinden',
+        body: 'Das klassische Muster: erst Kultur und Hochland (Sigiriya, Kandy, Ella), dann runter an die Küste für zwei oder drei Strandnächte vor dem Flughafen. Colombo liegt nah an der Westküste, und Mattala bedient den Süden. Wer in einer Woche beide Küsten abklappern will, verliert meist mehr Zeit im Auto als am Strand.\n\nEin privater Fahrer verschiebt das Strandfinale, wenn das Wetter umschlägt. Unawatuna gegen Negombo in Flughafennähe zu tauschen ist in der Regenzeit eine gängige Anpassung, ohne den Flug zu gefährden.',
       },
       {
-        title: 'Strandbasis wahlen und Erwartungen',
-        body: 'Eine Küste für Ihre Termine wahlen, nicht den „Instagram Strand“. Luxusvillen in Tangalle und Weligama bieten Platz und Surf; Mittelklasse Gastehauser in Mirissa und Unawatuna passen zu den meisten Tour Enden. Ostküste braucht mehr Planung, belohnt Surfer und Schnorchler in den richtigen Monaten.\n\nplastikmüll und saisonales Seetang gibt es überall; Erwartungen realistisch halten und auf Wasserqualität, Zugang und Einbindung in die Route achten.',
+        title: 'Strandbasis wählen und Erwartungen klären',
+        body: 'Wählen Sie für Ihre Reisedaten eine Küste und nicht den „besten Strand auf Instagram“. Luxusvillen in Tangalle und Weligama bieten Platz und Wellen. Gästehäuser der mittleren Klasse in Mirissa und Unawatuna passen zu den meisten Rundreisen als Abschluss. Aufenthalte an der Ostküste brauchen mehr Vorlauf für die Logistik, belohnen Surfer und Schnorchler aber in den richtigen Monaten.\n\nPlastikmüll und saisonale Algen gibt es an jeder Küste. Haben Sie realistische Erwartungen und achten Sie auf Wasserqualität, Zugang und darauf, wie der Strand zu Ihrer Gesamtreise passt, nicht auf ein einziges perfektes Foto.',
       },
     ],
     faq: [
       {
         q: 'Welcher ist der beste Strand in Sri Lanka?',
-        a: 'Hängt vom Monat ab West und Südküste Dezember bis März; Ostküste (Arugam Bay, Trincomalee) April bis Oktober. Kein ganzjahriger Sieger.',
+        a: 'Das hängt vom Monat ab. Die West und Südküste sind von Dezember bis März am besten, die Ostküste (Arugam Bay, Trincomalee) glänzt von April bis Oktober. Einen Sieger für das ganze Jahr gibt es nicht.',
       },
       {
-        q: 'Ist Schwimmen in Sri Lanka sicher?',
-        a: 'Viele Buchten sind in ruhiger Saison bei erlaubter Flagge sicher, aber Strömungen existieren und Rettungsdienst ist begrenzt. Lokale Hinweise befolgen, rote Flagge meiden, nicht allein an abgelegenen Stranden schwimmen.',
+        q: 'Ist Baden in Sri Lanka sicher?',
+        a: 'Viele Buchten sind in der ruhigen Saison sicher, wenn die Flaggen Baden erlauben. Es gibt aber Strömungen, und Rettungsschwimmer sind selten. Folgen Sie dem Rat vor Ort, meiden Sie Tage mit roter Flagge und schwimmen Sie an abgelegenen Stränden nicht allein.',
       },
       {
-        q: 'Wann ist Saison in Arugam Bay?',
-        a: 'Etwa April bis Oktober für Surf und trockenes Ostküstenwetter. Ausserhalb eher Südküste oder Trincomalee in der Zwischensaison.',
+        q: 'Wann ist in der Arugam Bay Saison?',
+        a: 'Etwa von April bis Oktober für Surfen und trockenes Wetter an der Ostküste. Außerhalb dieses Fensters sind die Südwestküste oder Trincomalee in den Randmonaten oft die bessere Wahl.',
       },
       {
-        q: 'Strande und Kultur in einer Woche?',
-        a: 'Jaie meisten privaten Rundreisen enden mit zwei bis drei Kustennächten nach Sigiriya, Kandy und Ella. Eine Küste pro Reise halt Fahrzeiten realistisch.',
+        q: 'Kann ich Strände und Kulturstätten in einer Woche verbinden?',
+        a: 'Ja. Die meisten privaten Rundreisen enden mit zwei oder drei Nächten an der Küste nach Sigiriya, Kandy und Ella. Eine Küste pro Reise hält die Fahrzeiten realistisch.',
       },
       {
-        q: 'Mirissa oder Unawatuna?',
-        a: 'Mirissa für Walsaison und ruhigere Bucht; Unawatuna näher an Galle Fort, geschützter, aber im Hochsaison Hoch enger. Beide Dezember bis März.',
+        q: 'Ist Mirissa oder Unawatuna besser?',
+        a: 'Mirissa passt zur Walsaison und bietet eine ruhigere Bucht. Unawatuna liegt näher am Galle Fort und hat geschütztes Wasser, ist in der Hochsaison aber voller. Beide funktionieren von Dezember bis März.',
+      },
+      {
+        q: 'Wie buche ich eine Sri Lanka Rundreise, die am Strand endet?',
+        a: 'Nennen Sie uns Ihren Reisemonat, und wir legen die Strandnächte an die Küste, die in Ihrem Zeitraum trocken ist. Sie buchen direkt bei unserem lokalen Team und erhalten ein kostenloses Angebot mit Fahrer, Hotels und Strandaufenthalt.',
       },
     ],
-    ctaTitle: 'Beenden Sie Ihre Tour an der richtigen Küste',
-    ctaBody: 'Nennen Sie Reisemonat und Tempoir platzieren Strandnächte dort, wo Wetter und See mitspielen, in einer privaten Chauffeur Route.',
-    ctaLabel: 'Strand Finale planen',
+    ctaTitle: 'Beenden Sie die Rundreise an der richtigen Küste',
+    ctaBody: 'Nennen Sie uns Reisemonat und Tempo, und wir legen die Strandnächte dorthin, wo Wetter und Meer wirklich mitspielen, eingebaut in eine private Rundreise mit Fahrer. Buchen Sie direkt bei unserem lokalen Team: kostenloses Angebot, Fahrer und Guide in einem, keine Zwischenhändler.',
+    ctaLabel: 'Kostenloses Angebot anfordern',
     relatedTours: [
-      { pageId: 'tour5', label: '5 tägige Sri Lanka Rundreise' },
-      { pageId: 'tour7', label: '7 tägige private Sri Lanka Rundreise' },
-      { pageId: 'galleDay', label: 'Galle Tagesausflug' },
-    ],
-    relatedDestinations: [
-      { pageId: 'destGalle', label: 'Galle' },
-      { pageId: 'destElla', label: 'Ella' },
-    ],
-    relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Beste Reisezeit für Sri Lanka' },
-      { pageId: 'guideSafety', label: 'Sri Lanka Sicherheits Ratgeber' },
-      { pageId: 'guidePrivateDriver', label: 'Privatfahrer Ratgeber' },
-    ],
-  },
-
-  fr: {
-    h1: 'Guide des plages du Sri Lanka : saisons, baies et baignade en sécurité',
-    lead: 'Les deux moussons du Sri Lanka déplacent la « meilleure plage » au fil de l’année le soleil de décembre à Unawatuna ne garantit pas les mêmes conditions à Arugam Bay. Alignez vos jours de plage sur la saison, comprenez les baines, et une semaine de culture et montagnes peut finir par de vraies baignades.',
-    heroAlt: 'Plage dorée bordée de palmiers sur la côte du Sri Lanka',
-    sections: [
-      {
-        title: 'Côtes ouest/sud vs côte estaisons',
-        body: 'D’environ décembre a mars, les côtes ouest et sud (Bentota, Hikkaduwa, Unawatuna, Mirissa) sont sèches et propices à la baignade matins calmes, resorts animés, tarifs hôteliers au plus haut. D’avril a novembre, l’avantage bascule à l’est : Nilaveli et Uppuveli près de Trincomalee et la ville surf d’Arugam Bay restent plus sèches pendant que la mousson du sud ouest touche Galle et Colombo.\n\nForcer une finale plage au sud en juillet signifie souvent pluie et mer agitée ; un itinéraire flexible vous oriente vers la côte au bon moment.',
-      },
-      {
-        title: 'Mirissa, Unawatuna, Bentota et le sud ouest',
-        body: 'Mirissa combine observation des baleines (novembre à avril), baie arrondie et restaurants decontractesopulaire sans l’agitation de certaines plages thaïlandaises. Unawatuna offre une baignade abritée près de Galle Fort, bien que l’érosion et la foule en haute saison aient change la baie. Bentota convient aux familles avec large plage et infrastructures resort proches de Colombo.\n\nHikkaduwa attire surfeurs et snorkelleurs sur le récif ; vie nocturne plus animée que Mirissa. Ce ne sont pas des plages sauvages des bases bien desservies en fin de circuit.',
-      },
-      {
-        title: 'Arugam Bay, Trincomalee et l’est',
-        body: 'Arugam Bay est la capitale surf du Sri Lanka d’environ avril a octobre village décontracté, longues vagues droitieres. Loin du Triangle Culturel ; idéal quand la côte est est sèche l’intégrer a un voyage hivernal sur le sud signifie longs trajets et souvent de la pluie.\n\nTrincomalee (Nilaveli, Uppuveli) propose sable clair, snorkel sur Pigeon Island en saison et rythme plus calme que le sud. La mousson du nord est peut apporter de fortes pluies des novembre vérifiez les prévisions avant un séjour 100 % côte est.',
-      },
-      {
-        title: 'Sécurité baignade, baines et drapeaux',
-        body: 'Beaucoup de plages n’ont pas de maîtres nageurs ; drapeau rouge = ne pas nager, point. Les baines sont fréquentes si emporte vers le large, nagez parallèle au rivage jusqu’à sortir du courant, puis revenez en biais. Ne combattez pas le courant en nageant droit vers la plage.\n\nMarettes et matins calmes sont plus sûrs que le surf de l’après midi quand le vent se lève. Alcool et baignade ne vont pas ensemble ; ni baignade après la tombée de la nuit. Demandez à l’hôtel quelle zone de la baie est la plus sure ce jour la.',
-      },
-      {
-        title: 'Combiner plages et circuit',
-        body: 'Le schéma classique : culture et montagnes d’abord (Sigiriya, Kandy, Ella), puis deux ou trois nuits plage avant l’aeroportolombo proche de l’ouest, Mattala du sud. Enchainer les deux côtes en une semaine coûte souvent plus de route que de plage.\n\nUn chauffeur privé permet de déplacer la finale si le temps tournechanger Unawatuna pour Negombo près de l’aéroport est un ajustement courant en mousson sans rater le vol.',
-      },
-      {
-        title: 'Choisir sa base plage et ses attentes',
-        body: 'Choisissez une côte pour vos dates, pas « la plage Instagram ». Villas de luxe à Tangalle et Weligama offrent espace et surf ; guesthouses milieu de gamme à Mirissa et Unawatuna conviennent à la plupart des fins de circuit. La côte est demande plus de logistique mais récompense surfeurs et snorkelleurs aux bons mois.\n\nPollution plastique et algues saisonnières existent partout ; restez réalistes et privilégiez qualité de l’eau, accès et intégration au voyage plutôt qu’une photo parfaite.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Quelle est la meilleure plage du Sri Lanka ?',
-        a: 'Cela dépend du mois ouest/sud de décembre a mars ; côte est (Arugam Bay, Trincomalee) d’avril a octobre. Pas de gagnant unique toute l’année.',
-      },
-      {
-        q: 'Est il sur de nager au Sri Lanka ?',
-        a: 'Beaucoup de baies sont sûres en saison calme quand les drapeaux l’autorisent, mais les baines existent et la surveillance est limitée. Suivez les conseils locaux, evitez drapeau rouge, ne nagez pas seul sur plages isolées.',
-      },
-      {
-        q: 'Quand est la saison à Arugam Bay ?',
-        a: 'Environ avril a octobre pour le surf et la météo sèche à l’est. Hors de cette fenêtre, le sud ou Trincomalee en intersaison peuvent mieux convenir.',
-      },
-      {
-        q: 'Plages et sites culturels en une semaine ?',
-        a: 'Ouia plupart des circuits privés finissent par deux ou trois nuits côtières après Sigiriya, Kandy et Ella. Une côte par voyage garde des trajets réalistes.',
-      },
-      {
-        q: 'Mirissa ou Unawatuna ?',
-        a: 'Mirissa pour la saison baleines et une baie plus calme ; Unawatuna plus proche de Galle Fort, baignade abritée mais plus bondée en pic. Les deux conviennent de décembre a mars.',
-      },
-    ],
-    ctaTitle: 'Terminez votre circuit sur la bonne côte',
-    ctaBody: 'Indiquez votre mois de voyage et votre rythmeous placerons les nuits plage la ou météo et mer coopèrent, dans un itinéraire privé avec chauffeur.',
-    ctaLabel: 'Planifier une finale plage',
-    relatedTours: [
-      { pageId: 'tour5', label: 'Circuit de 5 jours au Sri Lanka' },
-      { pageId: 'tour7', label: 'Circuit privé de 7 jours au Sri Lanka' },
-      { pageId: 'galleDay', label: 'Excursion d’une journée à Galle' },
-    ],
-    relatedDestinations: [
-      { pageId: 'destGalle', label: 'Galle' },
-      { pageId: 'destElla', label: 'Ella' },
-    ],
-    relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Meilleure période pour le Sri Lanka' },
-      { pageId: 'guideSafety', label: 'Guide sécurité Sri Lanka' },
-      { pageId: 'guidePrivateDriver', label: 'Guide du chauffeur privé' },
-    ],
-  },
-
-  it: {
-    h1: 'Mare e spiagge Sri Lanka: stagioni, Mirissa, Weligama e costa est',
-    lead: 'I due monsoni dello Sri Lanka spostano la « migliore spiaggia » durante l’annol sole di dicembre a Unawatuna non garantisce le stesse condizioni ad Arugam Bay. Allineate i giorni di mare alla stagione, capite le correnti di risacca e una settimana di cultura e colline può chiudersi con nuotate davvero piacevoli.',
-    heroAlt: 'Spiaggia dorata con palme sulla costa dello Sri Lanka',
-    sections: [
-      {
-        title: 'Costa ovest/sud vs costa est stagioni',
-        body: 'Da circa dicembre a marzo, le coste ovest e sud (Bentota, Hikkaduwa, Unawatuna, Mirissa) sono nella finestra secca e balneabile mattine calme, resort affollati, tariffe al top. Da aprile a novembre il vantaggio passa a est: Nilaveli e Uppuveli vicino Trincomalee e la surf town Arugam Bay restano più asciutte mentre il monsone sud occidentale colpisce Galle e Colombo.\n\nForzare un finale al sud a luglio spesso significa pioggia e mare mosso; un itinerario flessibile vi porta sulla costa che ha il suo momento di sole.',
-      },
-      {
-        title: 'Mirissa, Unawatuna, Bentota e il sud ovest',
-        body: 'Mirissa unisce whale watching (novembre a aprile), baia curva e ristoranti rilassati popolare ma non frenetica come alcune spiagge thailandesi. Unawatuna offre nuoto riparato vicino a Galle Fort, anche se erosione e folla in alta stagione hanno cambiato la baia. Bentota va alle famiglie con sabbia ampia e infrastrutture resort vicino Colombo.\n\nHikkaduwa attira surfisti e snorkeler sulla barriera; nightlife più vivace di Mirissa. Non sono spiagge selvagge basi ben servite a fine tour.',
-      },
-      {
-        title: 'Arugam Bay, Trincomalee e l’est',
-        body: 'Arugam Bay e la capitale del surf dallo Sri Lanka da circa aprile a ottobre villaggio rilassato, lunghe onde destra. Lontana dal Triangolo Culturale; funziona meglio quando la costa est e secca inserirla in un viaggio invernale sul sud significa lunghe guida e spesso pioggia.\n\nTrincomalee (Nilaveli, Uppuveli) offre sabbia chiara, snorkeling a Pigeon Island in stagione e ritmo più quieto del sud. Il monsone nord orientale può portare piogge forti da novembreontrollate le previsioni prima di un solo est.',
-      },
-      {
-        title: 'Sicurezza in acqua, risacca e bandiere',
-        body: 'Molte spiagge non hanno bagnini; bandiera rossa = non nuotare, punto. Le risacce sono comunie trascinati verso largo, nuotate paralleli alla riva fino a uscire dalla corrente, poi tornate obliqui. Non combattete la risacca nuotando dritti verso la spiaggia.\n\nPozze rocciose e mattine calme sono più sicure del surf pomeridiano col vento. Alcol e nuoto non vanno insieme; nemmeno nuotare dopo il tramonto. Chiedete in hotel quale tratto di baia e più sicuro quel giorno.',
-      },
-      {
-        title: 'Combinare spiagge con un tour',
-        body: 'Lo schema classico: cultura e colline prima (Sigiriya, Kandy, Ella), poi due o tre notti mare prima dell’aeroportoolombo vicino all’ovest, Mattala al sud. Fare entrambe le coste in una settimana costa spesso più guida che spiaggia.\n\nUn autista privato permette di spostare il finale se il tempo gira scambiare Unawatuna con Negombo vicino all’aeroporto e un aggiustamento monsonico comune senza perdere il volo.',
-      },
-      {
-        title: 'Scegliere la base mare e le aspettative',
-        body: 'Scegliete una costa per le vostre date, non « la spiaggia Instagram ». Ville di lusso a Tangalle e Weligama offrono spazio e surf; guesthouse mid range a Mirissa e Unawatuna adattano la maggior parte dei finali tour. La costa est richiede più logistica ma premia surfisti e snorkeler nei mesi giusti.\n\nPlastica e alghe stagionali compaiono ovunque; aspettative realistiche e focus su qualità dell’acqua, accesso e inserimento nel viaggio più che una foto perfetta.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Qual e la migliore spiaggia dello Sri Lanka?',
-        a: 'Dipende dal mese ovest/sud dicembre a marzo; costa est (Arugam Bay, Trincomalee) aprile a ottobre. Nessuna vincitrice tutto l’anno.',
-      },
-      {
-        q: 'È sicuro nuotare nello Sri Lanka?',
-        a: 'Molte baie sono sicure in stagione calma con bandiera verde, ma esistono risacce e sorveglianza limitata. Seguite consigli locali, evitate bandiera rossa, non nuotate soli su spiagge remote.',
-      },
-      {
-        q: 'Quando è la stagione ad Arugam Bay?',
-        a: 'Circa aprile a ottobre per surf e meteo secco a est. Fuori da questa finestra, sud o Trincomalee in mezza stagione possono essere scelte migliori.',
-      },
-      {
-        q: 'Spiagge e siti culturali in una settimana?',
-        a: 'Si la maggior parte dei tour privati chiude con due o tre notti costiere dopo Sigiriya, Kandy ed Ella. Una costa per viaggio mantiene guida realistica.',
-      },
-      {
-        q: 'Mirissa o Unawatuna?',
-        a: 'Mirissa per stagione balene e baia più tranquilla; Unawatuna più vicina a Galle Fort, nuoto riparato ma più affollata in pic. Entrambe dicembre a marzo.',
-      },
-    ],
-    ctaTitle: 'Chiudete il tour sulla costa giusta',
-    ctaBody: 'Indicate mese di viaggio e ritmo posizioneremo le notti mare dove meteo e mare cooperano, in un itinerario privato con autista.',
-    ctaLabel: 'Pianifica un finale in spiaggia',
-    relatedTours: [
-      { pageId: 'tour5', label: 'Tour di 5 giorni in Sri Lanka' },
-      { pageId: 'tour7', label: 'Tour privato di 7 giorni in Sri Lanka' },
-      { pageId: 'galleDay', label: 'Gita di un giorno a Galle' },
-    ],
-    relatedDestinations: [
-      { pageId: 'destGalle', label: 'Galle' },
-      { pageId: 'destElla', label: 'Ella' },
-    ],
-    relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Quando andare / meteo' },
-      { pageId: 'guideSafety', label: 'Viaggiare sicuri' },
-      { pageId: 'guidePrivateDriver', label: 'Guida all’autista privato' },
-      { pageId: 'marketItaly', label: 'Viaggio dall’Italia' },
-    ],
-  },
-
-  es: {
-    h1: 'Guía de playas de Sri Lanka: temporadas, mejores bahías y baño seguro',
-    lead: 'Los dos monzones de Sri Lanka desplazan la « mejor playa » a lo largo del año el sol de diciembre en Unawatuna no garantiza las mismas condiciones en Arugam Bay. Alinee los días de playa con la temporada, entienda las corrientes y una semana de cultura y montaña puede terminar con baños de verdad.',
-    heroAlt: 'Playa dorada con palmeras en la costa de Sri Lanka',
-    sections: [
-      {
-        title: 'Costa oeste/sur vs costa este temporadas',
-        body: 'De aproximadamente diciembre a marzo, las costas oeste y sur (Bentota, Hikkaduwa, Unawatuna, Mirissa) están en su ventana seca y apta para nadar mañanas calmadas, resorts concurridos y tarifas hoteleras altas. De abril a noviembre la ventaja pasa al este: Nilaveli y Uppuveli cerca de Trincomalee y el pueblo surfista Arugam Bay se mantienen más secos mientras el monzón suroeste afecta Galle y Colombo.\n\nForzar un final de playa en el sur en julio suele significar lluvia y mar agitado; un itinerario flexible le lleva a la costa que toca sol.',
-      },
-      {
-        title: 'Mirissa, Unawatuna, Bentota y el suroeste',
-        body: 'Mirissa combina avistamiento de ballenas (noviembre a abril), bahía curva y restaurantes relajados popular pero no tan frenética como algunas playas tailandesas. Unawatuna ofrece baño resguardado cerca de Galle Fort, aunque la erosión y las multitudes en temporada alta han cambiado la bahía. Bentota encaja con familias que buscan arena amplia e infraestructura resort cerca de Colombo.\n\nHikkaduwa atrae surfistas y snorkelistas en el arrecife; vida nocturna más animada que Mirissa. No son playas salvajes bases bien comunicadas al final del tour.',
-      },
-      {
-        title: 'Arugam Bay, Trincomalee y el este',
-        body: 'Arugam Bay es la capital del surf de Sri Lanka de aproximadamente abril a octubre pueblo relajado, olas derechas largas. Lejos del Triángulo Cultural; funciona mejor cuando la costa este esta seca meterla en un viaje invernal al sur implica largos trayectos y a menudo lluvia.\n\nTrincomalee (Nilaveli, Uppuveli) ofrece arena clara, snorkel en Pigeon Island en temporada y ritmo más tranquilo que el sur. El monzón noreste puede traer lluvias fuertes desde noviembre consulte el pronóstico antes de un viaje solo a la costa este.',
-      },
-      {
-        title: 'Seguridad al nadar, corrientes y banderas',
-        body: 'Muchas playas no tienen socorristas; bandera roja = no nadar, punto. Las corrientes de resaca son frecuentes si le arrastra mar adentro, nade paralelo a la orilla hasta salir de la corriente y vuelva en diagonal. No luche contra la resaca nadando directo a la playa.\n\nPozas rocosas y mañanas calmadas son más seguras que el surf vespertino con viento. Alcohol y natación no combinan; tampoco nadar de noche. Pregunte en el hotel que tramo de la bahía es más seguro ese día.',
-      },
-      {
-        title: 'Combinar playas con un tour',
-        body: 'El patrón clásico: cultura y montaña primero (Sigiriya, Kandy, Ella), luego dos o tres noches de playa antes del aeropuerto Colombo cerca del oeste, Mattala del sur. Hacer ambas costas en una semana suele costar más conducción que playa.\n\nUn chofer privado permite mover el final si el tiempo cambia cambiar Unawatuna por Negombo cerca del aeropuerto es un ajuste monzonico habitual sin perder el vuelo.',
-      },
-      {
-        title: 'Elegir base de playa y expectativas',
-        body: 'Elija una costa para sus fechas, no « la playa de Instagram ». Villas de lujo en Tangalle y Weligama ofrecen espacio y surf; guesthouses de gama media en Mirissa y Unawatuna encajan con la mayoría de finales de tour. La costa este requiere más logística pero premia surfistas y snorkelistas en los meses correctos.\n\nContaminacion plástica y algas estacionales aparecen en cualquier costa; expectativas realistas y foco en calidad del agua, acceso e integración en el viaje más que una foto perfecta.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Cual es la mejor playa de Sri Lanka?',
-        a: 'Depende del mes oeste/sur de diciembre a marzo; costa este (Arugam Bay, Trincomalee) de abril a octubre. No hay una ganadora todo el año.',
-      },
-      {
-        q: 'Es seguro nadar en Sri Lanka?',
-        a: 'Muchas bahías son seguras en temporada calmada con bandera permitida, pero hay resacas y vigilancia limitada. Siga consejos locales, evite bandera roja y no nade solo en playas remotas.',
-      },
-      {
-        q: 'Cuando es temporada en Arugam Bay?',
-        a: 'Aproximadamente abril a octubre para surf y clima seco en el este. Fuera de esa ventana, el sur o Trincomalee en temporada intermedia pueden ser mejores.',
-      },
-      {
-        q: 'Playas y sitios culturales en una semana?',
-        a: 'Si la mayoría de tours privados terminan con dos o tres noches costeras tras Sigiriya, Kandy y Ella. Una costa por viaje mantiene la conducción realista.',
-      },
-      {
-        q: 'Mirissa o Unawatuna?',
-        a: 'Mirissa para temporada de ballenas y bahía más tranquila; Unawatuna más cerca de Galle Fort, baño resguardado pero más concurrida en pico. Ambas funcionan diciembre a marzo.',
-      },
-    ],
-    ctaTitle: 'Termine su tour en la costa correcta',
-    ctaBody: 'Indique mes de viaje y ritmo colocaremos noches de playa donde clima y mar cooperen, en un itinerario privado con chofer.',
-    ctaLabel: 'Planificar final en playa',
-    relatedTours: [
-      { pageId: 'tour5', label: 'Tour de 5 días por Sri Lanka' },
-      { pageId: 'tour7', label: 'Tour privado de 7 días por Sri Lanka' },
-      { pageId: 'galleDay', label: 'Excursión de un día a Galle' },
-    ],
-    relatedDestinations: [
-      { pageId: 'destGalle', label: 'Galle' },
-      { pageId: 'destElla', label: 'Ella' },
-    ],
-    relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Mejor época para visitar Sri Lanka' },
-      { pageId: 'guideSafety', label: 'Guía de seguridad en Sri Lanka' },
-      { pageId: 'guidePrivateDriver', label: 'Guía del chofer privado' },
-    ],
-  },
-
-  pl: {
-    h1: 'Przewodnik po plażach Sri Lanki: sezony, zatoki i bezpieczne pływanie',
-    lead: 'Dwa monsuny Sri Lanki przesuwają „najlepsza plażę” w ciągu roku grudniowe słońce w Unawatunie nie gwarantuje tych samych warunków w Arugam Bay. Dopasuj dni plażowe do sezonu, zrozum prady odrzutowe, a tydzień kultury i gór może zakończyć się naprawdę dobrym plywaniem.',
-    heroAlt: 'Złota plaża z palmami na wybrzeżu Sri Lanki',
-    sections: [
-      {
-        title: 'Wybrzeże zachodnie/południowe vs wschodnie sezony',
-        body: 'Od grudnia do marca zachód i południe (Bentota, Hikkaduwa, Unawatuna, Mirissa) są suche i nadają się do kąpieli spokojne ranki, pełne resorty, najwyższe stawki hotelowe. Od kwietnia do listopada przewaga przechodzi na wschód: Nilaveli i Uppuveli koło Trincomalee oraz surferowski Arugam Bay pozostają suchsze, gdy monsun południowo zachodni uderza w Galle i Colombo.\n\nWymuszanie południowego finału plazowego w lipcu często oznacza deszcz i wzburzone morze; elastyczna trasa prowadzi na wybrzeże w słonecznej fazie.',
-      },
-      {
-        title: 'Mirissa, Unawatuna, Bentota i południowy zachód',
-        body: 'Mirissa łączy obserwacje wielorybów (od listopada do kwietnia), zaokrąglona zatokę i spokojne restauracje popularna, ale mniej chaotyczna niż niektóre plażę Tajlandii. Unawatuna daje osłonięte pływanie blisko Galle Fort, choć erozja i tłumy w szczycie zmieniły zatokę. Bentota pasuje rodzinom z szerokim piaskiem i infrastruktura resortu blisko Colombo.\n\nHikkaduwa przyciąga surferów i snorkelerow na rafie; nightlife zywsze niż w Mirissie. To nie dzikie plażę dobrze skomunikowane bazy na końcu trasy.',
-      },
-      {
-        title: 'Arugam Bay, Trincomalee i wschód',
-        body: 'Arugam Bay to surferowska stolica Sri Lanki od około kwietnia do października spokojna wioska, długie prawe fale. Daleko od Trójkąta Kulturowego; najlepiej, gdy wschodnie wybrzeże jest suche wplecenie w zimowa podróż na południe oznacza długie dojazdy i często deszcz.\n\nTrincomalee (Nilaveli, Uppuveli) oferuje jasny piasek, snorkeling na Pigeon Island w sezonie i spokojniejsze tempo niż południe. Monsun północno wschodni może przynieść ulewy od listopada sprawdź prognozę przed wyjazdem tylko na wschód.',
-      },
-      {
-        title: 'Bezpieczeństwo kąpieli, prady i flagi',
-        body: 'Wiele plaż nie ma ratowników; czerwona flaga = nie pływać, koniec. Prady odrzutowe są częste jeśli ciągnie w morze, plywaj równolegle do brzegu, aż wyjdziesz z prądu, potem wracaj ukośnie. Nie walcz z prądem płynąć prosto do plaży.\n\nKaluze skalne i spokojne ranki są bezpieczniejsze niż popołudniowy surf przy wietrze. Alkohol i pływanie się wykluczają; tak samo pływanie po zmroku. Zapytaj hotel, który odcinek zatoki jest najbezpieczniejszy danego dnia.',
-      },
-      {
-        title: 'Łączenie plaż z toursem',
-        body: 'Klasyczny schemat: najpierw kultura i góry (Sigiriya, Kandy, Ella), potem dwie to trzy noce plażowe przed lotniskiem Colombo blisko zachodu, Mattala południa. Obie linie brzegowe w tydzień to zwykle więcej jazdy niż plaży.\n\nPrywatny kierowca pozwala przesunąć final przy złej pogodzie zamiana Unawatuny na Negombo przy lotnisku to typowa monsunowa korekta bez stresu lotu.',
-      },
-      {
-        title: 'Wybór bazy plażowej i oczekiwań',
-        body: 'Wybierz jedno wybrzeże na swoje terminy, nie „plażę z Instagrama”. Luksusowe wille w Tangalle i Weligama dają przestrzeń i surf; guesthouse’y średniej klasy w Mirissie i Unawatunie pasują do większości finałów touru. Wschód wymaga więcej logistyki, ale nagradza surferów i snorkelerow we właściwych miesiącach.\n\nPlastik i sezonowe wodorosty są wszędzie; trzymaj realistyczne oczekiwania i patrz na jakość wody, dostęp i wpisanie w trasę, nie na jedno idealne zdjęcie.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Jaka jest najlepsza plaża na Sri Lance?',
-        a: 'Zależy od miesiąca zachód/południe grudzień–marzec; wschód (Arugam Bay, Trincomalee) kwiecień–październik. Nie ma jednej zwyciężczyni przez cały rok.',
-      },
-      {
-        q: 'Czy pływanie na Sri Lance jest bezpieczne?',
-        a: 'Wiele zatok jest bezpiecznych w spokojnym sezonie przy zielonej fladze, ale prady istnieją, a nadzór jest ograniczony. Słuchaj lokalnych rad, unikaj czerwonej flagi, nie plywaj sam na odległych plażach.',
-      },
-      {
-        q: 'Kiedy sezon w Arugam Bay?',
-        a: 'Około kwiecień–październik pod surf i suche wschodnie wybrzeże. Poza tym oknem południe lub Trincomalee w sezonie przejściowym mogą być lepsze.',
-      },
-      {
-        q: 'Plażę i zabytki w tydzień?',
-        a: 'Tak większość prywatnych tourow kończy dwoma to trzema nocami nad morzem po Sigiriyi, Kandy i Ella. Jedno wybrzeże na wyjazd utrzymuje realne czasy jazdy.',
-      },
-      {
-        q: 'Mirissa czy Unawatuna?',
-        a: 'Mirissa pod sezon wielorybów i spokojniejsza zatokę; Unawatuna bliżej Galle Fort, osłonięte kąpiele, ale tloczniej w szczycie. Obie grudzień–marzec.',
-      },
-    ],
-    ctaTitle: 'Zakończ tour na właściwym wybrzeżu',
-    ctaBody: 'Podaj miesiąc podróży i tempo ustawimy noce plażowe tam, gdzie pogoda i morze współgrają, w prywatnej trasie z kierowca.',
-    ctaLabel: 'Zaplanuj final na plaży',
-    relatedTours: [
-      { pageId: 'tour5', label: '5 dniowa wycieczka po Sri Lance' },
-      { pageId: 'tour7', label: '7 dniowa prywatna wycieczka po Sri Lance' },
-      { pageId: 'galleDay', label: 'Jednodniowa wycieczka do Galle' },
-    ],
-    relatedDestinations: [
-      { pageId: 'destGalle', label: 'Galle' },
-      { pageId: 'destElla', label: 'Ella' },
-    ],
-    relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Najlepszy czas na Sri Lanke' },
-      { pageId: 'guideSafety', label: 'Przewodnik bezpieczeństwa na Sri Lance' },
-      { pageId: 'guidePrivateDriver', label: 'Przewodnik po prywatnym kierowcy' },
-    ],
-  },
-
-  ru: {
-    h1: 'Пляжи Шри Ланки: Хиккадува, Мирисса, Негомбо и сезоны',
-    lead: 'Два муссона Шри Ланки смещают «лучший пляж» в течение года декабрьское солнце в Унаватуне не гарантирует те же условия в Аругам Бей. Согласуйте пляжные дни с сезоном, поймите отбойные течения и неделя культуры и гор может закончиться действительно хорошим купанием.',
-    heroAlt: 'Золотой пляж с пальмами на побережье Шри Ланки',
-    sections: [
-      {
-        title: 'Запад/юг vs восточное побережье сезоны',
-        body: 'Примерно с декабря по март западное и южное побережья (Бентота, Хиккадува, Унаватуна, Мирисса) в сухом, купальном окне спокойные утра, загруженные курорты, максимальные цены на отели. С апреля по ноябрь преимущество переходит на восток: Нилавели и Уппувели у Тринкомали и сёрф городок Аругам Бей остаются суше, пока юго западный муссон бьёт по Галле и Коломбо.\n\nФорсировать южный пляжный финал в июле часто значит дождь и неспокойное море; гибкий маршрут ведёт к побережью в его солнечную фазу.',
-      },
-      {
-        title: 'Мирисса, Унаватуна, Бентота и юго запад',
-        body: 'Мирисса сочетает наблюдение за китами (ноябрь–апрель), изогнутую бухту и расслабленные рестораны популярно, но не так суетно, как некоторые пляжи Таиланда. Унаватуна даёт защищённое купание рядом с фортом Галле, хотя эрозия и толпы в пик сезона изменили бухту. Бентота подходит семьям с широким песком и инфраструктурой курорта недалеко от Коломбо.\n\nХиккадува привлекает сёрферов и снорклеров на рифе; ночная жизнь оживлённее, чем в Мириссе. Это не дикие пляжи. Удобные базы в конце тура.',
-      },
-      {
-        title: 'Аругам Бей, Тринкомали и восток',
-        body: 'Аругам Бей — сёрф-столица Шри Ланки примерно с апреля по октябрь: расслабленная деревня, длинные правые волны. Далеко от Культурного треугольника; лучше, когда восток сухой. Добавить в зимний тур на юг значит длинные переезды и часто дождь.\n\nТринкомали (Нилавели, Уппувели) — светлый песок, снорклинг на Pigeon Island в сезон и более спокойный ритм, чем на юге. Северо восточный муссон может принести сильные дожди с ноября. Проверьте прогноз перед поездкой только на восток.',
-      },
-      {
-        title: 'Безопасность купания, течения и флаги',
-        body: 'На многих пляжах нет спасателей; красный флаг = не купаться, точка. Отбойные течения часты если уносит в море, плывите параллельно берегу, пока не выйдете из течения, затем возвращайтесь под углом. Не боритесь с течением, плывя прямо к пляжу.\n\nКаменные лужи и спокойные утра безопаснее дневного сёрфа при ветре. Алкоголь и плавание несовместимы; также не купайтесь после сумерек. Спросите в отеле, какой участок бухты безопаснее в этот день.',
-      },
-      {
-        title: 'Сочетание пляжей с туром',
-        body: 'Классика: сначала культура и горы (Сигирия, Канди, Элла), затем две–три пляжные ночи перед аэропортом Коломбо близко к западу, Маттала к югу. Обе линии побережья за неделю обычно означают больше езды, чем пляжа.\n\nЧастный водитель позволяет сменить финал при плохой погоде. Замена Унаватуны на Негомбо у аэропорта типичная муссонная корректировка без стресса с рейсом.',
-      },
-      {
-        title: 'Выбор пляжной базы и ожидания',
-        body: 'Выберите одно побережье под ваши даты, а не «пляж из Instagram». Люксовые виллы в Тангалле и Weligama дают пространство и сёрф; гестхаусы среднего уровня в Мириссе и Унаватуне подходят большинству финалов тура. Восток требует больше логистики, но награждает сёрферов и снорклеров в нужные месяцы.\n\nПластик и сезонные водоросли есть на любом побережье; держите реалистичные ожидания и смотрите на качество воды, доступ и вписывание в маршрут, а не на одно идеальное фото.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Какой лучший пляж на Шри Ланке?',
-        a: 'Зависит от месяца запад/юг декабрь–март; восток (Аругам Бей, Тринкомали) апрель–октябрь. Нет единого победителя круглый год.',
-      },
-      {
-        q: 'Безопасно ли купаться на Шри Ланке?',
-        a: 'Многие бухты безопасны в спокойный сезон при разрешённом флаге, но течения есть, а спасателей мало. Слушайте местные советы, избегайте красного флага, не плавайте одни на удалённых пляжах.',
-      },
-      {
-        q: 'Когда сезон в Аругам Бей?',
-        a: 'Примерно апрель–октябрь для сёрфа и сухого восточного побережья. Вне этого окна юг или Тринкомали в межсезонье могут быть лучше.',
-      },
-      {
-        q: 'Пляжи и культура за неделю?',
-        a: 'Да большинство частных туров заканчивают двумя–тремя ночами на побережье после Сигирии, Kandy и Эллы. Одно побережье за поездку сохраняет реалистичное время в пути.',
-      },
-      {
-        q: 'Где лучше отдыхать у моря?',
-        a: 'Шри ланка отдых у воды зависит от месяца. Унаватуна, Хиккадува, Мирисса декабрь–март; восток май–сентябрь. Мы не страница отеля RIU.',
-      },
-    ],
-    ctaTitle: 'Завершите тур на правильном побережье',
-    ctaBody: 'Назовите месяц поездки и темп. Разместим пляжные ночи там, где погода и море действительно благоприятны, в частном маршруте с водителем.',
-    ctaLabel: 'Спланировать пляжный финал',
-    relatedTours: [
-      { pageId: 'tour5', label: '5 дневный тур по Шри Ланке' },
-      { pageId: 'tour7', label: '7 дневный частный тур по Шри Ланке' },
-      { pageId: 'galleDay', label: 'Однодневная экскурсия в Галле' },
-    ],
-    relatedDestinations: [
-      { pageId: 'destGalle', label: 'Галле' },
-      { pageId: 'destElla', label: 'Элла' },
-    ],
-    relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Лучшее время для Шри Ланки' },
-      { pageId: 'guideSafety', label: 'Гид по безопасности на Шри Ланке' },
-      { pageId: 'guidePrivateDriver', label: 'Гид по частному водителю' },
-      { pageId: 'marketRussia', label: 'Туры из России' },
-    ],
-  },
-  nl: {
-    h1: 'Strandgids voor Sri Lanka: seizoenen, de mooiste baaien en veilig zwemmen',
-    lead: 'De twee moessons van Sri Lanka betekenen dat het beste strand in de loop van het jaar van kust wisselt. Decemberzon in Unawatuna garandeert niet dezelfde omstandigheden in Arugam Bay. Stem uw stranddagen af op het seizoen en houd rekening met muistromen. Dan kunt u een week cultuur en heuvels combineren met echt goed zwemmen.',
-    heroAlt: 'Gouden strand met palmen aan de kust van Sri Lanka',
-    sections: [
-      {
-        id: 'twoCoasts',
-        title: 'Seizoenen aan de westkust en zuidkust tegenover de oostkust',
-        body: 'Ruwweg van december tot maart zitten de westkust en de zuidkust (Bentota, Hikkaduwa, Unawatuna, Mirissa) in hun droge periode waarin u kunt zwemmen: kalme ochtenden, drukke resorts en de hoogste hotelprijzen van het jaar. Van april tot november verschuift het voordeel naar het oosten. De stranden Nilaveli en Uppuveli bij Trincomalee en de surfplaats Arugam Bay blijven droger, terwijl de zuidwestelijke moesson Galle en Colombo treft.\n\nEen strandafsluiting aan de zuidkust in juli afdwingen betekent vaak regen en een ruwe zee. Een flexibele route brengt u naar de kust die op dat moment zon heeft.',
-      },
-      {
-        id: 'southWestBeaches',
-        title: 'Mirissa, Hiriketiya, Unawatuna, Bentota en het zuidwesten',
-        body: 'Mirissa combineert walvissen kijken (november tot april) met een gebogen baai en een ontspannen rij restaurants. Het is populair, maar niet zo hectisch als sommige stranden in Thailand. Hiriketiya, verder naar het oosten, is een compacte surfbaai in de vorm van een hoefijzer, met cafés. Zoekopdrachten uit het Verenigd Koninkrijk naar de naam zijn sterk gestegen bij reizigers die een kleinere afsluiting willen dan Mirissa. Unawatuna biedt beschut zwemmen dicht bij Galle Fort, al hebben erosie en drukte in het hoogseizoen het karakter van de baai in de loop van de jaren veranderd. Bentota past bij gezinnen die breed zand en de voorzieningen van een resort willen, met een makkelijke bereikbaarheid vanuit Colombo.\n\nHikkaduwa trekt surfers en snorkelaars op het rif. Het nachtleven is levendiger dan in Mirissa. Geen van deze stranden is afgelegen wildernis. Het zijn goed bereikbare bases aan het einde van een rondreis.',
-      },
-      {
-        id: 'eastCoast',
-        title: 'Arugam Bay, Trincomalee en het oosten',
-        body: 'Arugam Bay is ruwweg van april tot oktober de surfhoofdstad van Sri Lanka, met een ontspannen dorpsgevoel en lange golven die naar rechts breken. Het ligt ver van de culturele driehoek en werkt het best wanneer de oostkust droog is. Arugam Bay in een gewone winterreis langs de zuidkust proppen betekent lange ritten en vaak nat weer.\n\nTrincomalee (Nilaveli, Uppuveli) biedt bleek zand, snorkelen bij Pigeon Island in het seizoen en een rustiger tempo dan het zuiden. De noordoostelijke moesson kan vanaf november zware regen brengen. Controleer de weersverwachting voor u een vakantie plant die alleen de oostkust aandoet.',
-      },
-      {
-        id: 'swimmingSafety',
-        title: 'Veilig zwemmen, muien en vlaggen',
-        body: 'Veel stranden in Sri Lanka hebben geen strandwacht. Een rode vlag betekent dat u niet gaat zwemmen, punt uit. Muistromen komen vaak voor in open baaien. Wordt u naar zee getrokken, zwem dan evenwijdig aan de kust tot u uit de stroom bent en ga daarna schuin terug. Zwem niet recht tegen een mui in naar het strand.\n\nRotspoelen en kalme ochtenden zijn veiliger dan de branding in de middag, wanneer de wind aantrekt. Alcohol en zwemmen gaan niet samen. Zwemmen na zonsondergang evenmin, wanneer het zicht minder is en er meer boten varen. Vraag uw hotel welk deel van de baai die dag het veiligst is.',
-      },
-      {
-        id: 'combiningTours',
-        title: 'Stranden combineren met een rondreis',
-        body: 'Het klassieke patroon is eerst cultuur en heuvels (Sigiriya, Kandy, Ella) en daarna twee of drie strandnachten aan de kust voor de luchthaven. Colombo ligt dicht bij de westkust. Mattala is de luchthaven voor het zuiden. Beide kusten in één week willen aandoen kost meestal meer rijtijd dan strandtijd.\n\nMet een privéchauffeur kunt u de strandafsluiting verplaatsen als het weer omslaat. Unawatuna ruilen voor Negombo bij de luchthaven is een veelgebruikte aanpassing in het regenseizoen, zonder uw vlucht te missen.',
-      },
-      {
-        id: 'choosingBase',
-        title: 'Uw strandbasis kiezen en uw verwachtingen',
-        body: 'Kies één kust voor uw data, niet het beste strand op Instagram. Luxe villa’s in Tangalle en Weligama bieden ruimte en surf. Gastverblijven in de middenklasse in Mirissa en Unawatuna passen bij het einde van de meeste rondreizen. Verblijven aan de oostkust vragen meer voorbereidingstijd voor de logistiek, maar belonen surfers en snorkelaars in de juiste maanden.\n\nPlasticvervuiling en zeewier in het seizoen komen aan elke kust voor. Houd de verwachtingen realistisch en let op de waterkwaliteit, de bereikbaarheid en hoe het strand in uw bredere route past, in plaats van op één perfecte foto.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Welk strand is het beste in Sri Lanka?',
-        a: 'Dat hangt af van de maand. De westkust en de zuidkust zijn het best van december tot maart. De oostkust (Arugam Bay, Trincomalee) is op zijn best van april tot oktober. Er is geen winnaar voor het hele jaar.',
-      },
-      {
-        q: 'Is het veilig om te zwemmen in Sri Lanka?',
-        a: 'Veel baaien zijn veilig in het kalme seizoen wanneer de vlaggen zwemmen toestaan, maar muien bestaan en er is weinig strandwacht. Volg lokaal advies, vermijd dagen met een rode vlag en zwem niet alleen op afgelegen stranden.',
-      },
-      {
-        q: 'Wanneer is Arugam Bay in het seizoen?',
-        a: 'Ruwweg van april tot oktober, voor surf en droog weer aan de oostkust. Buiten die periode zijn de zuidwestkust of Trincomalee in de maanden rond het seizoen vaak een betere keuze.',
-      },
-      {
-        q: 'Kan ik in één week stranden en culturele plekken bezoeken?',
-        a: 'Ja. De meeste privérondreizen eindigen met twee of drie nachten aan de kust na Sigiriya, Kandy en Ella. Eén kust per reis houdt de rijtijd realistisch.',
-      },
-      {
-        q: 'Is Mirissa of Unawatuna beter?',
-        a: 'Mirissa past bij het walvisseizoen en een rustiger gevoel in de baai. Unawatuna ligt dichter bij Galle Fort, met beschut zwemmen, maar is drukker in de piekmaanden. Beide werken van december tot maart.',
-      },
-    ],
-    ctaTitle: 'Sluit uw reis af aan de juiste kust',
-    ctaBody: 'Deel uw reismaand en uw tempo. We leggen de strandnachten daar waar het weer en de zee echt meewerken, ingepast in een route met privéchauffeur.',
-    ctaLabel: 'Plan een strandafsluiting',
-    relatedTours: [
-      { pageId: 'tour5', label: 'Sri Lanka rondreis van 5 dagen' },
-      { pageId: 'tour7', label: 'Privérondreis van 7 dagen door Sri Lanka' },
-      { pageId: 'galleDay', label: 'Dagtocht naar Galle' },
+      { pageId: 'tour5', label: '5 Tage Sri Lanka Rundreise' },
+      { pageId: 'tour7', label: '7 Tage Sri Lanka Rundreise' },
+      { pageId: 'galleDay', label: 'Galle Tagestour' },
+      { pageId: 'tours', label: 'Alle privaten Sri Lanka Rundreisen' },
     ],
     relatedDestinations: [
       { pageId: 'destGalle', label: 'Galle' },
@@ -584,10 +161,472 @@ export const BEACHES_GUIDE: ArticleContent = {
       { pageId: 'destHiriketiya', label: 'Hiriketiya' },
     ],
     relatedGuides: [
-      { pageId: 'guideBestTime', label: 'Beste reistijd voor Sri Lanka' },
-      { pageId: 'guideSafety', label: 'Veiligheidsgids voor Sri Lanka' },
-      { pageId: 'guidePrivateDriver', label: 'Gids voor privéchauffeurs' },
-      { pageId: 'guidePrivateDriver', label: 'Gids voor privéchauffeurs' },
+      { pageId: 'guideBestTime', label: 'Beste Reisezeit für Sri Lanka' },
+      { pageId: 'guideSafety', label: 'Ist Sri Lanka sicher?' },
+      { pageId: 'guidePrivateDriver', label: 'Privater Fahrer in Sri Lanka' },
     ],
-  }
+  },
+
+  fr: {
+    h1: 'Plages du Sri Lanka : saisons, meilleures baies et baignade en sécurité',
+    lead: 'Avec deux moussons, la meilleure plage change de côte au fil de l’année : le soleil de décembre à Unawatuna ne garantit pas les mêmes conditions à Arugam Bay. Accordez vos journées de plage à la saison, comprenez les courants d’arrachement, et vous pourrez combiner une semaine de culture et de hautes terres avec de vraies belles baignades.',
+    heroAlt: 'Plage de sable doré bordée de palmiers sur la côte sud du Sri Lanka',
+    sections: [
+      {
+        title: 'Saisons de la côte ouest et sud face à la côte est',
+        body: 'De décembre à mars environ, les côtes ouest et sud (Bentota, Hikkaduwa, Unawatuna, Mirissa) sont dans leur fenêtre sèche et propice à la baignade, avec des matins calmes, des hôtels animés et les tarifs les plus élevés de l’année. D’avril à novembre, l’avantage passe à l’est : les plages de Nilaveli et d’Uppuveli à Trincomalee et la ville de surf d’Arugam Bay restent plus sèches pendant que la mousson du sud ouest frappe Galle et Colombo.\n\nVouloir terminer sur une plage de la côte sud en juillet signifie souvent pluie et mer agitée. Un itinéraire flexible vous envoie sur la côte qui profite du soleil à ce moment là.',
+      },
+      {
+        title: 'Mirissa, Hiriketiya, Unawatuna, Bentota et le sud ouest',
+        body: 'Mirissa associe l’observation des baleines (de novembre à avril) à une baie en arc de cercle et une rue de restaurants détendue, populaire mais moins agitée que certaines plages de Thaïlande. Hiriketiya, plus à l’est, est une petite baie de surf en fer à cheval avec des cafés. Elle convient à ceux qui veulent une fin de voyage plus calme que Mirissa. Unawatuna offre une baignade abritée près de Galle Fort, même si l’érosion et la foule en haute saison ont changé le caractère de la baie au fil des ans. Bentota convient aux familles qui veulent une large plage de sable et des infrastructures hôtelières, avec un accès facile depuis Colombo.\n\nHikkaduwa attire surfeurs et amateurs de snorkeling sur le récif, avec une vie nocturne plus animée qu’à Mirissa. Aucune de ces plages n’est un coin sauvage isolé. Ce sont des bases bien desservies pour la fin d’un circuit.',
+      },
+      {
+        title: 'Arugam Bay, Trincomalee et la côte est',
+        body: 'Arugam Bay est la capitale du surf au Sri Lanka d’avril à octobre environ, avec une ambiance de village décontractée et de longues vagues vers la droite. Elle est loin du Triangle culturel et fonctionne mieux quand la côte est est sèche. L’imposer dans un voyage classique d’hiver sur la côte sud signifie de longs trajets et souvent du mauvais temps.\n\nTrincomalee (Nilaveli, Uppuveli) offre un sable clair, du snorkeling à Pigeon Island en saison et un rythme plus calme que le sud. La mousson du nord est peut apporter de fortes pluies dès novembre : consultez les prévisions avant de réserver des vacances uniquement sur la côte est.',
+      },
+      {
+        title: 'Sécurité en baignade, courants et drapeaux',
+        body: 'De nombreuses plages du Sri Lanka n’ont pas de maîtres nageurs. Un drapeau rouge signifie ne pas se baigner, sans exception. Les courants d’arrachement sont fréquents dans les baies ouvertes. Si vous êtes entraîné vers le large, nagez parallèlement à la plage jusqu’à sortir du courant, puis revenez en biais. Ne luttez pas contre un courant en nageant droit vers la plage.\n\nLes piscines naturelles et les matins calmes sont plus sûrs que les vagues de l’après midi quand le vent se lève. L’alcool et la baignade ne vont pas ensemble, pas plus que la baignade après la tombée de la nuit, quand la visibilité baisse et que le trafic de bateaux augmente. Demandez à votre hôtel quelle partie de la baie est la plus sûre ce jour là.',
+      },
+      {
+        title: 'Combiner plages et circuit culturel',
+        body: 'Le schéma classique consiste à commencer par la culture et les hautes terres (Sigiriya, Kandy, Ella), puis à descendre sur la côte pour deux ou trois nuits de plage avant l’aéroport. Colombo est proche de la côte ouest, et Mattala dessert le sud. Vouloir enchaîner les plages des deux côtes en une semaine coûte généralement plus de temps de route que de temps de plage.\n\nUn chauffeur privé vous permet de déplacer la fin de plage si le temps tourne. Remplacer Unawatuna par Negombo, près de l’aéroport, est un ajustement courant en saison des pluies, sans manquer votre vol.',
+      },
+      {
+        title: 'Choisir sa base de plage et ses attentes',
+        body: 'Choisissez une seule côte pour vos dates, pas la plage la plus photographiée sur Instagram. Les villas de luxe de Tangalle et de Weligama offrent de l’espace et du surf. Les maisons d’hôtes de gamme moyenne à Mirissa et Unawatuna conviennent à la plupart des fins de circuit. Les séjours sur la côte est demandent plus de préparation logistique, mais récompensent surfeurs et amateurs de snorkeling aux bons mois.\n\nLa pollution plastique et les algues saisonnières existent sur toutes les côtes. Gardez des attentes réalistes et regardez la qualité de l’eau, l’accès et la place de la plage dans l’ensemble de votre itinéraire plutôt que la photo parfaite.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Quelle est la meilleure plage du Sri Lanka ?',
+        a: 'Cela dépend du mois : les côtes ouest et sud sont les meilleures de décembre à mars, la côte est (Arugam Bay, Trincomalee) brille d’avril à octobre. Il n’y a pas de gagnante toute l’année.',
+      },
+      {
+        q: 'Peut on se baigner en sécurité au Sri Lanka ?',
+        a: 'De nombreuses baies sont sûres en saison calme quand les drapeaux autorisent la baignade, mais les courants existent et les maîtres nageurs sont peu nombreux. Suivez les conseils locaux, évitez les jours de drapeau rouge et ne vous baignez pas seul sur les plages isolées.',
+      },
+      {
+        q: 'Quand est la saison à Arugam Bay ?',
+        a: 'D’avril à octobre environ pour le surf et le temps sec sur la côte est. En dehors de cette période, la côte sud ouest ou Trincomalee en intersaison peuvent être de meilleurs choix.',
+      },
+      {
+        q: 'Peut on visiter plages et sites culturels en une semaine ?',
+        a: 'Oui, la plupart des circuits privés se terminent par deux ou trois nuits sur la côte après Sigiriya, Kandy et Ella. Une seule côte par voyage garde les trajets réalistes.',
+      },
+      {
+        q: 'Mirissa ou Unawatuna, laquelle choisir ?',
+        a: 'Mirissa convient à la saison des baleines et à une ambiance de baie plus calme. Unawatuna est plus proche de Galle Fort avec une baignade abritée, mais plus fréquentée en haute saison. Les deux fonctionnent de décembre à mars.',
+      },
+      {
+        q: 'Comment réserver un circuit au Sri Lanka qui se termine à la plage ?',
+        a: 'Indiquez votre mois de voyage et nous plaçons les nuits de plage sur la côte qui est sèche à vos dates. Vous réservez en direct avec notre équipe locale et recevez un devis gratuit avec chauffeur, hôtels et séjour balnéaire inclus.',
+      },
+    ],
+    ctaTitle: 'Terminez votre circuit sur la bonne côte',
+    ctaBody: 'Indiquez votre mois de voyage et votre rythme : nous plaçons les nuits de plage là où le temps et la mer coopèrent vraiment, dans un itinéraire privé avec chauffeur. Réservez en direct avec notre équipe locale : devis gratuit, chauffeur guide anglophone, sans intermédiaire.',
+    ctaLabel: 'Demander un devis gratuit',
+    relatedTours: [
+      { pageId: 'tour5', label: 'Circuit de 5 jours au Sri Lanka' },
+      { pageId: 'tour7', label: 'Circuit de 7 jours au Sri Lanka' },
+      { pageId: 'galleDay', label: 'Excursion d’une journée à Galle' },
+      { pageId: 'tours', label: 'Tous nos circuits privés au Sri Lanka' },
+    ],
+    relatedDestinations: [
+      { pageId: 'destGalle', label: 'Galle' },
+      { pageId: 'destMirissa', label: 'Mirissa' },
+      { pageId: 'destHiriketiya', label: 'Hiriketiya' },
+    ],
+    relatedGuides: [
+      { pageId: 'guideBestTime', label: 'Quand partir au Sri Lanka' },
+      { pageId: 'guideSafety', label: 'Sécurité au Sri Lanka' },
+      { pageId: 'guidePrivateDriver', label: 'Chauffeur privé au Sri Lanka' },
+    ],
+  },
+
+  it: {
+    h1: 'Spiagge dello Sri Lanka: stagioni, baie migliori e bagno in sicurezza',
+    lead: 'Con due monsoni, la spiaggia migliore cambia costa durante l’anno: il sole di dicembre a Unawatuna non garantisce le stesse condizioni ad Arugam Bay. Abbinate i giorni di mare alla stagione, capite le correnti di risacca e potrete unire una settimana di cultura e altopiani con bagni davvero belli.',
+    heroAlt: 'Spiaggia di sabbia dorata con palme sulla costa sud dello Sri Lanka',
+    sections: [
+      {
+        title: 'Stagioni di costa ovest e sud rispetto alla costa est',
+        body: 'Da dicembre a marzo circa, le coste ovest e sud (Bentota, Hikkaduwa, Unawatuna, Mirissa) sono nella loro finestra secca e adatta al bagno, con mattine calme, resort affollati e le tariffe più alte dell’anno. Da aprile a novembre il vantaggio passa all’est: le spiagge di Nilaveli e Uppuveli a Trincomalee e la località di surf Arugam Bay restano più asciutte mentre il monsone di sud ovest colpisce Galle e Colombo.\n\nVoler chiudere con una spiaggia della costa sud a luglio significa spesso pioggia e mare mosso. Un itinerario flessibile vi manda sulla costa che in quel momento ha il sole.',
+      },
+      {
+        title: 'Mirissa, Hiriketiya, Unawatuna, Bentota e il sud ovest',
+        body: 'Mirissa unisce l’avvistamento delle balene (da novembre ad aprile) a una baia curva e a una via di ristoranti rilassata, popolare ma meno frenetica di certe spiagge thailandesi. Hiriketiya, più a est, è una piccola baia a ferro di cavallo per il surf con caffè. Adatta a chi vuole un finale più piccolo e tranquillo di Mirissa. Unawatuna offre un bagno riparato vicino a Galle Fort, anche se erosione e folla in alta stagione hanno cambiato il carattere della baia negli anni. Bentota è adatta alle famiglie che vogliono spiaggia ampia e strutture da resort con accesso facile da Colombo.\n\nHikkaduwa attira surfisti e appassionati di snorkeling sulla barriera, con una vita notturna più vivace di Mirissa. Nessuna di queste è una spiaggia selvaggia e isolata. Sono basi ben servite per la fine di un tour.',
+      },
+      {
+        title: 'Arugam Bay, Trincomalee e la costa est',
+        body: 'Arugam Bay è la capitale del surf dello Sri Lanka da aprile a ottobre circa, con atmosfera da villaggio rilassato e lunghe onde da destra. È lontana dal Triangolo Culturale e funziona meglio quando la costa est è asciutta. Inserirla in un classico viaggio invernale sulla costa sud significa lunghi trasferimenti e spesso brutto tempo.\n\nTrincomalee (Nilaveli, Uppuveli) offre sabbia chiara, snorkeling a Pigeon Island in stagione e un ritmo più calmo del sud. Il monsone di nord est può portare forti piogge da novembre: controllate le previsioni prima di prenotare una vacanza solo sulla costa est.',
+      },
+      {
+        title: 'Sicurezza in acqua, correnti e bandiere',
+        body: 'Molte spiagge dello Sri Lanka non hanno bagnini. Bandiera rossa significa non fare il bagno, senza eccezioni. Le correnti di risacca sono comuni nelle baie aperte. Se vi trascina al largo, nuotate parallelamente alla riva finché siete fuori dalla corrente, poi rientrate in diagonale. Non lottate contro la corrente nuotando dritti verso la spiaggia.\n\nPiscine naturali e mattine calme sono più sicure delle onde del pomeriggio quando si alza il vento. Alcol e nuoto non vanno insieme, e nemmeno il bagno dopo il tramonto, quando calano la visibilità e aumenta il traffico di barche. Chiedete al vostro hotel quale tratto della baia è più sicuro quel giorno.',
+      },
+      {
+        title: 'Unire spiagge e tour culturale',
+        body: 'Lo schema classico prevede prima cultura e altopiani (Sigiriya, Kandy, Ella), poi la discesa verso la costa per due o tre notti di mare prima dell’aeroporto. Colombo è vicina alla costa ovest e Mattala serve il sud. Voler saltare tra le spiagge di entrambe le coste in una settimana costa di solito più tempo di strada che di spiaggia.\n\nUn autista privato permette di spostare il finale al mare se il tempo cambia. Sostituire Unawatuna con Negombo, vicino all’aeroporto, è un aggiustamento frequente nella stagione delle piogge, senza perdere il volo.',
+      },
+      {
+        title: 'Scegliere la base al mare e le aspettative',
+        body: 'Scegliete una sola costa per le vostre date, non la spiaggia più fotografata su Instagram. Le ville di lusso a Tangalle e Weligama offrono spazio e surf. Le guesthouse di fascia media a Mirissa e Unawatuna vanno bene per la maggior parte dei finali di tour. I soggiorni sulla costa est richiedono più preparazione logistica, ma premiano surfisti e appassionati di snorkeling nei mesi giusti.\n\nInquinamento da plastica e alghe stagionali esistono su ogni costa. Mantenete aspettative realistiche e guardate qualità dell’acqua, accesso e come la spiaggia si inserisce nell’itinerario, più che la foto perfetta.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Qual è la spiaggia migliore dello Sri Lanka?',
+        a: 'Dipende dal mese: le coste ovest e sud sono migliori da dicembre a marzo, la costa est (Arugam Bay, Trincomalee) brilla da aprile a ottobre. Non c’è una vincitrice per tutto l’anno.',
+      },
+      {
+        q: 'È sicuro fare il bagno in Sri Lanka?',
+        a: 'Molte baie sono sicure nella stagione calma quando le bandiere lo permettono, ma le correnti esistono e i bagnini sono pochi. Seguite i consigli locali, evitate i giorni di bandiera rossa e non nuotate da soli nelle spiagge isolate.',
+      },
+      {
+        q: 'Quando è la stagione di Arugam Bay?',
+        a: 'Da aprile a ottobre circa per il surf e il tempo asciutto sulla costa est. Fuori da questa finestra, la costa sud ovest o Trincomalee nella bassa stagione possono essere scelte migliori.',
+      },
+      {
+        q: 'Si possono visitare spiagge e siti culturali in una settimana?',
+        a: 'Sì, la maggior parte dei tour privati termina con due o tre notti sulla costa dopo Sigiriya, Kandy e Ella. Una sola costa per viaggio mantiene realistici i tempi di guida.',
+      },
+      {
+        q: 'Meglio Mirissa o Unawatuna?',
+        a: 'Mirissa è adatta alla stagione delle balene e a una baia più tranquilla. Unawatuna è più vicina a Galle Fort con bagno riparato, ma più affollata in alta stagione. Funzionano entrambe da dicembre a marzo.',
+      },
+      {
+        q: 'Come prenoto un tour in Sri Lanka che finisce al mare?',
+        a: 'Indicateci il mese di viaggio e collochiamo le notti al mare sulla costa asciutta nelle vostre date. Prenotate direttamente con il nostro team locale e ricevete un preventivo gratuito con autista, hotel e soggiorno al mare inclusi.',
+      },
+    ],
+    ctaTitle: 'Finite il tour sulla costa giusta',
+    ctaBody: 'Indicateci il mese di viaggio e il ritmo: collochiamo le notti al mare dove tempo e onde collaborano davvero, dentro un itinerario privato con autista. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista guida che parla inglese, nessun intermediario.',
+    ctaLabel: 'Richiedi un preventivo gratuito',
+    relatedTours: [
+      { pageId: 'tour5', label: 'Tour di 5 giorni in Sri Lanka' },
+      { pageId: 'tour7', label: 'Tour di 7 giorni in Sri Lanka' },
+      { pageId: 'galleDay', label: 'Escursione di un giorno a Galle' },
+      { pageId: 'tours', label: 'Tutti i tour privati in Sri Lanka' },
+    ],
+    relatedDestinations: [
+      { pageId: 'destGalle', label: 'Galle' },
+      { pageId: 'destMirissa', label: 'Mirissa' },
+      { pageId: 'destHiriketiya', label: 'Hiriketiya' },
+    ],
+    relatedGuides: [
+      { pageId: 'guideBestTime', label: 'Quando andare in Sri Lanka' },
+      { pageId: 'guideSafety', label: 'Sicurezza in Sri Lanka' },
+      { pageId: 'guidePrivateDriver', label: 'Autista privato in Sri Lanka' },
+    ],
+  },
+
+  es: {
+    h1: 'Playas de Sri Lanka: temporadas, mejores bahías y baño seguro',
+    lead: 'Con dos monzones, la mejor playa cambia de costa a lo largo del año: el sol de diciembre en Unawatuna no garantiza las mismas condiciones en Arugam Bay. Si ajustas los días de playa a la temporada y entiendes las corrientes de resaca, puedes combinar una semana de cultura y tierras altas con baños realmente buenos.',
+    heroAlt: 'Playa de arena dorada con palmeras en la costa sur de Sri Lanka',
+    sections: [
+      {
+        title: 'Temporadas de la costa oeste y sur frente a la costa este',
+        body: 'De diciembre a marzo aproximadamente, las costas oeste y sur (Bentota, Hikkaduwa, Unawatuna, Mirissa) están en su ventana seca y apta para el baño, con mañanas tranquilas, resorts llenos y las tarifas más altas del año. De abril a noviembre la ventaja pasa al este: las playas de Nilaveli y Uppuveli en Trincomalee y el enclave de surf de Arugam Bay se mantienen más secas mientras el monzón del suroeste golpea Galle y Colombo.\n\nQuerer cerrar el viaje en una playa de la costa sur en julio suele significar lluvia y mar agitado. Un itinerario flexible te lleva a la costa que en ese momento tiene sol.',
+      },
+      {
+        title: 'Mirissa, Hiriketiya, Unawatuna, Bentota y el suroeste',
+        body: 'Mirissa combina el avistamiento de ballenas (de noviembre a abril) con una bahía curva y una calle de restaurantes relajada, popular pero menos frenética que algunas playas tailandesas. Hiriketiya, más al este, es una pequeña bahía en herradura para el surf con cafeterías. Encaja con quien busca un final más pequeño y tranquilo que Mirissa. Unawatuna ofrece un baño resguardado cerca de Galle Fort, aunque la erosión y la multitud en temporada alta han cambiado el carácter de la bahía con los años. Bentota va bien para familias que quieren playa amplia e instalaciones de resort con fácil acceso desde Colombo.\n\nHikkaduwa atrae a surfistas y aficionados al snorkel en el arrecife, con una vida nocturna más animada que Mirissa. Ninguna de ellas es una playa salvaje y aislada. Son bases bien equipadas para el final de un tour.',
+      },
+      {
+        title: 'Arugam Bay, Trincomalee y la costa este',
+        body: 'Arugam Bay es la capital del surf de Sri Lanka de abril a octubre aproximadamente, con ambiente de pueblo relajado y largas olas de derecha. Queda lejos del Triángulo Cultural y funciona mejor cuando la costa este está seca. Incluirla en un clásico viaje de invierno por la costa sur supone largos traslados y a menudo mal tiempo.\n\nTrincomalee (Nilaveli, Uppuveli) ofrece arena clara, snorkel en Pigeon Island en temporada y un ritmo más calmado que el sur. El monzón del noreste puede traer fuertes lluvias desde noviembre: consulta la previsión antes de reservar unas vacaciones solo en la costa este.',
+      },
+      {
+        title: 'Seguridad en el agua, corrientes y banderas',
+        body: 'Muchas playas de Sri Lanka no tienen socorristas. Bandera roja significa no bañarse, sin excepciones. Las corrientes de resaca son comunes en las bahías abiertas. Si te arrastra mar adentro, nada en paralelo a la orilla hasta salir de la corriente y luego vuelve en diagonal. No luches contra la corriente nadando directo hacia la playa.\n\nLas piscinas naturales y las mañanas tranquilas son más seguras que las olas de la tarde, cuando sube el viento. El alcohol y el baño no combinan, ni tampoco bañarse después del atardecer, cuando baja la visibilidad y aumenta el tráfico de barcas. Pregunta en tu hotel qué tramo de la bahía es más seguro ese día.',
+      },
+      {
+        title: 'Combinar playas y tour cultural',
+        body: 'El esquema clásico es primero cultura y tierras altas (Sigiriya, Kandy, Ella), luego el descenso a la costa para dos o tres noches de mar antes del aeropuerto. Colombo está cerca de la costa oeste y Mattala sirve al sur. Querer saltar entre las playas de ambas costas en una semana cuesta normalmente más tiempo de carretera que de playa.\n\nUn conductor privado permite mover el final de playa si cambia el tiempo. Sustituir Unawatuna por Negombo, cerca del aeropuerto, es un ajuste frecuente en la temporada de lluvias, sin perder el vuelo.',
+      },
+      {
+        title: 'Elegir la base de playa y las expectativas',
+        body: 'Elige una sola costa para tus fechas, no la playa más fotografiada de Instagram. Las villas de lujo en Tangalle y Weligama ofrecen espacio y surf. Las guesthouses de gama media en Mirissa y Unawatuna sirven para la mayoría de los finales de tour. Las estancias en la costa este requieren más preparación logística, pero recompensan a surfistas y aficionados al snorkel en los meses adecuados.\n\nLa contaminación por plástico y las algas estacionales existen en todas las costas. Mantén expectativas realistas y fíjate en la calidad del agua, el acceso y cómo encaja la playa en el itinerario, más que en la foto perfecta.',
+      },
+    ],
+    faq: [
+      {
+        q: '¿Cuál es la mejor playa de Sri Lanka?',
+        a: 'Depende del mes: las costas oeste y sur son mejores de diciembre a marzo, y la costa este (Arugam Bay, Trincomalee) brilla de abril a octubre. No hay una ganadora para todo el año.',
+      },
+      {
+        q: '¿Es seguro bañarse en Sri Lanka?',
+        a: 'Muchas bahías son seguras en la temporada tranquila cuando las banderas lo permiten, pero existen corrientes y hay pocos socorristas. Sigue los consejos locales, evita los días de bandera roja y no nades solo en playas aisladas.',
+      },
+      {
+        q: '¿Cuándo es la temporada de Arugam Bay?',
+        a: 'De abril a octubre aproximadamente para el surf y el tiempo seco en la costa este. Fuera de esa ventana, la costa suroeste o Trincomalee en temporada baja pueden ser mejores opciones.',
+      },
+      {
+        q: '¿Se pueden visitar playas y sitios culturales en una semana?',
+        a: 'Sí, la mayoría de los tours privados termina con dos o tres noches en la costa tras Sigiriya, Kandy y Ella. Una sola costa por viaje mantiene realistas los tiempos de conducción.',
+      },
+      {
+        q: '¿Mejor Mirissa o Unawatuna?',
+        a: 'Mirissa encaja con la temporada de ballenas y una bahía más tranquila. Unawatuna está más cerca de Galle Fort con baño resguardado, pero está más llena en temporada alta. Ambas funcionan de diciembre a marzo.',
+      },
+      {
+        q: '¿Cómo reservo un tour por Sri Lanka que termine en la playa?',
+        a: 'Indícanos el mes de viaje y colocamos las noches de playa en la costa seca para tus fechas. Reserva directamente con nuestro equipo local y recibe un presupuesto gratuito con conductor, hoteles y estancia en la playa incluidos.',
+      },
+    ],
+    ctaTitle: 'Termina el tour en la costa adecuada',
+    ctaBody: 'Indícanos el mes de viaje y el ritmo: colocamos las noches de playa donde tiempo y olas colaboran de verdad, dentro de un itinerario privado con conductor. Reserva directamente con nuestro equipo local: presupuesto gratuito, conductor guía que habla inglés, sin intermediarios.',
+    ctaLabel: 'Solicita un presupuesto gratuito',
+    relatedTours: [
+      { pageId: 'tour5', label: 'Tour de 5 días por Sri Lanka' },
+      { pageId: 'tour7', label: 'Tour de 7 días por Sri Lanka' },
+      { pageId: 'galleDay', label: 'Excursión de un día a Galle' },
+      { pageId: 'tours', label: 'Todos los tours privados por Sri Lanka' },
+    ],
+    relatedDestinations: [
+      { pageId: 'destGalle', label: 'Galle' },
+      { pageId: 'destMirissa', label: 'Mirissa' },
+      { pageId: 'destHiriketiya', label: 'Hiriketiya' },
+    ],
+    relatedGuides: [
+      { pageId: 'guideBestTime', label: 'Cuándo viajar a Sri Lanka' },
+      { pageId: 'guideSafety', label: 'Seguridad en Sri Lanka' },
+      { pageId: 'guidePrivateDriver', label: 'Conductor privado en Sri Lanka' },
+    ],
+  },
+
+  pl: {
+    h1: 'Plaże na Sri Lance: pory roku, najlepsze zatoki i bezpieczne kąpiele',
+    lead: 'Przy dwóch monsunach najlepsza plaża zmienia wybrzeże w ciągu roku: grudniowe słońce w Unawatunie nie gwarantuje tych samych warunków w Arugam Bay. Jeśli dopasujesz dni nad morzem do pory roku i zrozumiesz prądy wsteczne, możesz połączyć tydzień kultury i wyżyn z naprawdę dobrymi kąpielami.',
+    heroAlt: 'Plaża ze złotym piaskiem i palmami na południowym wybrzeżu Sri Lanki',
+    sections: [
+      {
+        title: 'Sezony zachodniego i południowego wybrzeża oraz wschodniego',
+        body: 'Mniej więcej od grudnia do marca zachodnie i południowe wybrzeże (Bentota, Hikkaduwa, Unawatuna, Mirissa) ma suche okno sprzyjające kąpielom, ze spokojnymi porankami, pełnymi kurortami i najwyższymi cenami w roku. Od kwietnia do listopada przewaga przechodzi na wschód: plaże Nilaveli i Uppuveli koło Trincomalee oraz surfingowa Arugam Bay są wtedy suchsze, podczas gdy monsun południowo zachodni uderza w Galle i Kolombo.\n\nPlanowanie finału na plaży południowego wybrzeża w lipcu często oznacza deszcz i wzburzone morze. Elastyczna trasa kieruje Cię na wybrzeże, które w danym momencie ma słońce.',
+      },
+      {
+        title: 'Mirissa, Hiriketiya, Unawatuna, Bentota i południowy zachód',
+        body: 'Mirissa łączy obserwację wielorybów (od listopada do kwietnia) z zakrzywioną zatoką i spokojną ulicą restauracji, popularną, ale mniej gorączkową niż niektóre plaże w Tajlandii. Hiriketiya, dalej na wschód, to mała podkowiasta zatoka dla surferów z kawiarniami. Pasuje do tych, którzy szukają mniejszego i cichszego finału niż Mirissa. Unawatuna oferuje osłonięte kąpiele blisko Fortu Galle, choć erozja i tłumy w wysokim sezonie zmieniły charakter zatoki na przestrzeni lat. Bentota jest dobra dla rodzin, które chcą szerokiej plaży i zaplecza kurortowego z łatwym dojazdem z Kolombo.\n\nHikkaduwa przyciąga surferów i miłośników snorkelingu na rafie, z żywszym życiem nocnym niż Mirissa. Żadna z nich nie jest dziką, odosobnioną plażą. To dobrze obsłużone bazy na zakończenie wycieczki.',
+      },
+      {
+        title: 'Arugam Bay, Trincomalee i wschodnie wybrzeże',
+        body: 'Arugam Bay to surfingowa stolica Sri Lanki mniej więcej od kwietnia do października, z luźną atmosferą wioski i długimi falami prawymi. Leży daleko od Trójkąta Kulturowego i sprawdza się najlepiej, gdy wschodnie wybrzeże jest suche. Wpisanie jej w klasyczną zimową podróż południowym wybrzeżem oznacza długie przejazdy i często złą pogodę.\n\nTrincomalee (Nilaveli, Uppuveli) oferuje jasny piasek, snorkeling na Pigeon Island w sezonie i spokojniejsze tempo niż południe. Monsun północno wschodni może przynieść silne deszcze od listopada: sprawdź prognozę, zanim zarezerwujesz wakacje wyłącznie na wschodnim wybrzeżu.',
+      },
+      {
+        title: 'Bezpieczeństwo w wodzie, prądy i flagi',
+        body: 'Na wielu plażach Sri Lanki nie ma ratowników. Czerwona flaga oznacza zakaz kąpieli, bez wyjątków. Prądy wsteczne są powszechne w otwartych zatokach. Jeśli porwie Cię na otwarte morze, płyń równolegle do brzegu, aż wyjdziesz z prądu, a potem wracaj ukośnie. Nie walcz z prądem, płynąc prosto w stronę plaży.\n\nNaturalne baseny i spokojne poranki są bezpieczniejsze niż popołudniowe fale, gdy wzmaga się wiatr. Alkohol i pływanie nie idą w parze, podobnie jak kąpiel po zachodzie słońca, gdy spada widoczność i rośnie ruch łodzi. Zapytaj w hotelu, który odcinek zatoki jest danego dnia najbezpieczniejszy.',
+      },
+      {
+        title: 'Łączenie plaż z wycieczką kulturową',
+        body: 'Klasyczny schemat to najpierw kultura i wyżyny (Sigiriya, Kandy, Ella), potem zjazd na wybrzeże na dwie lub trzy noce nad morzem przed lotniskiem. Kolombo leży blisko zachodniego wybrzeża, a Mattala obsługuje południe. Skakanie między plażami obu wybrzeży w ciągu tygodnia zwykle kosztuje więcej czasu na drodze niż na plaży.\n\nPrywatny kierowca pozwala przesunąć plażowy finał, jeśli zmieni się pogoda. Zamiana Unawatuny na Negombo, blisko lotniska, to częsta korekta w porze deszczowej, bez ryzyka spóźnienia na lot.',
+      },
+      {
+        title: 'Wybór bazy plażowej i oczekiwania',
+        body: 'Wybierz jedno wybrzeże na swoje daty, a nie plażę najczęściej fotografowaną na Instagramie. Luksusowe wille w Tangalle i Weligamie dają przestrzeń i surfing. Pensjonaty średniej klasy w Mirissie i Unawatunie wystarczają na większość finałów wycieczek. Pobyty na wschodnim wybrzeżu wymagają więcej przygotowań logistycznych, ale nagradzają surferów i miłośników snorkelingu w odpowiednich miesiącach.\n\nZanieczyszczenie plastikiem i sezonowe wodorosty występują na każdym wybrzeżu. Miej realistyczne oczekiwania i patrz na jakość wody, dostęp i to, jak plaża wpisuje się w trasę, a nie tylko na idealne zdjęcie.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Jaka jest najlepsza plaża na Sri Lance?',
+        a: 'To zależy od miesiąca: zachodnie i południowe wybrzeże są najlepsze od grudnia do marca, a wschodnie (Arugam Bay, Trincomalee) błyszczy od kwietnia do października. Nie ma jednej zwyciężczyni na cały rok.',
+      },
+      {
+        q: 'Czy kąpiel na Sri Lance jest bezpieczna?',
+        a: 'Wiele zatok jest bezpiecznych w spokojnym sezonie, gdy flagi na to pozwalają, ale prądy istnieją, a ratowników jest mało. Stosuj się do lokalnych rad, unikaj dni z czerwoną flagą i nie pływaj sam na odludnych plażach.',
+      },
+      {
+        q: 'Kiedy jest sezon w Arugam Bay?',
+        a: 'Mniej więcej od kwietnia do października dla surfingu i suchej pogody na wschodnim wybrzeżu. Poza tym oknem lepszym wyborem mogą być południowo zachodnie wybrzeże lub Trincomalee w niskim sezonie.',
+      },
+      {
+        q: 'Czy w tydzień można zobaczyć plaże i zabytki kultury?',
+        a: 'Tak, większość prywatnych wycieczek kończy się dwiema lub trzema nocami na wybrzeżu po Sigiriyi, Kandy i Elli. Jedno wybrzeże na podróż utrzymuje realistyczne czasy jazdy.',
+      },
+      {
+        q: 'Co lepsze, Mirissa czy Unawatuna?',
+        a: 'Mirissa pasuje do sezonu wielorybów i spokojniejszej zatoki. Unawatuna jest bliżej Fortu Galle z osłoniętą kąpielą, ale w wysokim sezonie bardziej zatłoczona. Obie sprawdzają się od grudnia do marca.',
+      },
+      {
+        q: 'Jak zarezerwować wycieczkę po Sri Lance, która kończy się nad morzem?',
+        a: 'Podaj miesiąc podróży, a umieścimy noce nad morzem na suchym wybrzeżu w Twoich terminach. Rezerwuj bezpośrednio u naszego lokalnego zespołu i otrzymaj bezpłatną wycenę z kierowcą, hotelami i pobytem na plaży.',
+      },
+    ],
+    ctaTitle: 'Zakończ wycieczkę na właściwym wybrzeżu',
+    ctaBody: 'Podaj miesiąc podróży i preferowane tempo: umieszczamy noce nad morzem tam, gdzie pogoda i fale naprawdę współpracują, w ramach prywatnej trasy z kierowcą. Rezerwuj bezpośrednio u naszego lokalnego zespołu: bezpłatna wycena, kierowca przewodnik mówiący po angielsku, bez pośredników.',
+    ctaLabel: 'Poproś o bezpłatną wycenę',
+    relatedTours: [
+      { pageId: 'tour5', label: 'Wycieczka 5 dni po Sri Lance' },
+      { pageId: 'tour7', label: 'Wycieczka 7 dni po Sri Lance' },
+      { pageId: 'galleDay', label: 'Wycieczka jednodniowa do Galle' },
+      { pageId: 'tours', label: 'Wszystkie prywatne wycieczki po Sri Lance' },
+    ],
+    relatedDestinations: [
+      { pageId: 'destGalle', label: 'Galle' },
+      { pageId: 'destMirissa', label: 'Mirissa' },
+      { pageId: 'destHiriketiya', label: 'Hiriketiya' },
+    ],
+    relatedGuides: [
+      { pageId: 'guideBestTime', label: 'Kiedy jechać na Sri Lankę' },
+      { pageId: 'guideSafety', label: 'Bezpieczeństwo na Sri Lance' },
+      { pageId: 'guidePrivateDriver', label: 'Prywatny kierowca na Sri Lance' },
+    ],
+  },
+
+  ru: {
+    h1: 'Пляжи Шри Ланки: сезоны, лучшие бухты и безопасное купание',
+    lead: 'Из за двух муссонов лучший пляж в течение года меняет побережье: декабрьское солнце в Унаватуне не гарантирует тех же условий в Аругам Бэй. Если подобрать дни у моря под сезон и понимать обратные течения, можно соединить неделю культуры и гор с по настоящему хорошим купанием.',
+    heroAlt: 'Пляж с золотистым песком и пальмами на южном побережье Шри Ланки',
+    sections: [
+      {
+        title: 'Сезоны западного и южного побережья и восточного',
+        body: 'Примерно с декабря по март западное и южное побережье (Бентота, Хиккадува, Унаватуна, Мирисса) попадает в сухое окно, благоприятное для купания, со спокойным утром, заполненными курортами и самыми высокими ценами года. С апреля по ноябрь преимущество переходит к востоку: пляжи Нилавели и Уппувели возле Тринкомали и сёрфинговая Аругам Бэй становятся суше, а юго западный муссон бьёт по Галле и Коломбо.\n\nЕсли запланировать пляжный финал на южном побережье в июле, часто получатся дождь и неспокойное море. Гибкий маршрут направляет вас на то побережье, где в данный момент солнце.',
+      },
+      {
+        title: 'Мирисса, Хиритикия, Унаватуна, Бентота и юго запад',
+        body: 'Мирисса сочетает наблюдение за китами (с ноября по апрель) с изогнутой бухтой и спокойной улицей ресторанов, популярна, но менее суетлива, чем некоторые пляжи Таиланда. Хиритикия, дальше на восток, это небольшая подковообразная бухта для сёрферов с кафе. Она подходит тем, кто хочет более маленького и тихого финала, чем Мирисса. Унаватуна предлагает защищённое купание рядом с фортом Галле, хотя эрозия и толпы в высокий сезон со временем изменили характер бухты. Бентота хороша для семей, которым нужен широкий пляж и курортная инфраструктура с лёгкой дорогой из Коломбо.\n\nХиккадува привлекает сёрферов и любителей снорклинга на рифе, с более оживлённой ночной жизнью, чем в Мириссе. Ни один из этих пляжей не дикий и не уединённый. Это хорошо обслуживаемые базы для завершения тура.',
+      },
+      {
+        title: 'Аругам Бэй, Тринкомали и восточное побережье',
+        body: 'Аругам Бэй это сёрфинговая столица Шри Ланки примерно с апреля по октябрь, с расслабленной атмосферой деревни и длинными правыми волнами. Она далеко от Культурного треугольника и подходит лучше всего, когда восточное побережье сухое. Если вписать её в классическую зимнюю поездку по южному побережью, получатся длинные переезды и часто плохая погода.\n\nТринкомали (Нилавели, Уппувели) предлагает светлый песок, снорклинг на острове Пиджен в сезон и более спокойный темп, чем юг. Северо восточный муссон может принести сильные дожди с ноября: проверьте прогноз, прежде чем бронировать отпуск только на восточном побережье.',
+      },
+      {
+        title: 'Безопасность в воде, течения и флаги',
+        body: 'На многих пляжах Шри Ланки нет спасателей. Красный флаг означает запрет купания, без исключений. Обратные течения обычны в открытых бухтах. Если вас уносит в открытое море, плывите параллельно берегу, пока не выйдете из течения, а затем возвращайтесь по диагонали. Не боритесь с течением, плывя прямо к пляжу.\n\nПриродные бассейны и спокойные утра безопаснее, чем послеполуденные волны, когда усиливается ветер. Алкоголь и плавание несовместимы, как и купание после заката, когда падает видимость и растёт движение лодок. Спросите в отеле, какой участок бухты в этот день самый безопасный.',
+      },
+      {
+        title: 'Как сочетать пляжи с культурным туром',
+        body: 'Классическая схема: сначала культура и горы (Сигирия, Канди, Элла), затем спуск на побережье на две или три ночи у моря перед аэропортом. Коломбо лежит рядом с западным побережьем, а Маттала обслуживает юг. Перескакивать между пляжами обоих побережий за неделю обычно значит терять больше времени в дороге, чем на пляже.\n\nЧастный водитель позволяет сдвинуть пляжный финал, если изменится погода. Замена Унаватуны на Негомбо возле аэропорта это частая корректировка в дождливый сезон, без риска опоздать на рейс.',
+      },
+      {
+        title: 'Как выбрать пляжную базу и чего ожидать',
+        body: 'Выбирайте одно побережье под свои даты, а не пляж, который чаще всего фотографируют для Инстаграма. Роскошные виллы в Тангалле и Велигаме дают простор и сёрфинг. Гостевые дома среднего класса в Мириссе и Унаватуне подходят для большинства финалов поездок. Остановки на восточном побережье требуют больше организации, но вознаграждают сёрферов и любителей снорклинга в нужные месяцы.\n\nЗагрязнение пластиком и сезонные водоросли встречаются на любом побережье. Сохраняйте реалистичные ожидания и смотрите на качество воды, доступность и то, как пляж вписывается в маршрут, а не только на идеальное фото.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Какой самый лучший пляж на Шри Ланке?',
+        a: 'Зависит от месяца: западное и южное побережья лучше всего с декабря по март, а восточное (Аругам Бэй, Тринкомали) блистает с апреля по октябрь. Одного победителя на весь год нет.',
+      },
+      {
+        q: 'Безопасно ли купаться на Шри Ланке?',
+        a: 'Многие бухты безопасны в спокойный сезон, когда флаги это позволяют, но течения существуют, а спасателей мало. Следуйте местным советам, избегайте дней с красным флагом и не плавайте в одиночку на безлюдных пляжах.',
+      },
+      {
+        q: 'Когда сезон в Аругам Бэй?',
+        a: 'Примерно с апреля по октябрь для сёрфинга и сухой погоды на восточном побережье. Вне этого окна лучшим выбором могут стать юго западное побережье или Тринкомали в низкий сезон.',
+      },
+      {
+        q: 'Можно ли за неделю увидеть и пляжи, и культурные достопримечательности?',
+        a: 'Да, большинство частных туров заканчивается двумя или тремя ночами на побережье после Сигирии, Канди и Эллы. Одно побережье за поездку сохраняет реалистичное время в пути.',
+      },
+      {
+        q: 'Что лучше: Мирисса или Унаватуна?',
+        a: 'Мирисса подходит для сезона китов и более спокойной бухты. Унаватуна ближе к форту Галле с защищённым купанием, но в высокий сезон более людная. Обе хороши с декабря по март.',
+      },
+      {
+        q: 'Как забронировать тур по Шри Ланке, который заканчивается у моря?',
+        a: 'Укажите месяц поездки, и мы разместим ночи у моря на сухом побережье в ваши даты. Бронируйте напрямую у нашей местной команды и получите бесплатный расчёт с водителем, отелями и пляжным отдыхом.',
+      },
+    ],
+    ctaTitle: 'Завершите тур на правильном побережье',
+    ctaBody: 'Укажите месяц поездки и предпочитаемый темп: мы разместим ночи у моря там, где погода и волны действительно подходят, в рамках частного маршрута с водителем. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель гид говорит по английски, без посредников.',
+    ctaLabel: 'Получить бесплатный расчёт',
+    relatedTours: [
+      { pageId: 'tour5', label: '5 дневный частный тур' },
+      { pageId: 'tour7', label: '7 дневный частный тур' },
+      { pageId: 'galleDay', label: 'Однодневная экскурсия в Галле' },
+      { pageId: 'tours', label: 'Все частные туры по Шри Ланке' },
+    ],
+    relatedDestinations: [
+      { pageId: 'destGalle', label: 'Галле' },
+      { pageId: 'destMirissa', label: 'Мирисса' },
+      { pageId: 'destHiriketiya', label: 'Хиритикия' },
+    ],
+    relatedGuides: [
+      { pageId: 'guideBestTime', label: 'Когда лучше ехать' },
+      { pageId: 'guideSafety', label: 'Безопасность на Шри Ланке' },
+      { pageId: 'guidePrivateDriver', label: 'Частный водитель гид' },
+    ],
+  },
+
+  nl: {
+    h1: 'Stranden op Sri Lanka: seizoenen, de mooiste baaien en veilig zwemmen',
+    lead: 'Door de twee moessons wisselt het beste strand in de loop van het jaar van kust: de decemberzon in Unawatuna garandeert niet dezelfde omstandigheden in Arugam Bay. Als u uw dagen aan zee op het seizoen afstemt en de onderstromen begrijpt, combineert u een week cultuur en hoogland met echt goed zwemwater.',
+    heroAlt: 'Strand met gouden zand en palmbomen aan de zuidkust van Sri Lanka',
+    sections: [
+      {
+        title: 'Seizoenen aan de west en zuidkust en aan de oostkust',
+        body: 'Ongeveer van december tot maart heeft de west en zuidkust (Bentota, Hikkaduwa, Unawatuna, Mirissa) een droog venster dat gunstig is om te zwemmen, met rustige ochtenden, volle resorts en de hoogste prijzen van het jaar. Van april tot november verschuift het voordeel naar het oosten: de stranden van Nilaveli en Uppuveli bij Trincomalee en het surfstrand Arugam Bay zijn dan droger, terwijl de zuidwestmoesson Galle en Colombo treft.\n\nEen strandafsluiting aan de zuidkust in juli betekent vaak regen en een ruwe zee. Een flexibele route stuurt u naar de kust waar op dat moment de zon schijnt.',
+      },
+      {
+        title: 'Mirissa, Hiriketiya, Unawatuna, Bentota en het zuidwesten',
+        body: 'Mirissa combineert walvissen spotten (november tot april) met een gebogen baai en een rustige straat vol restaurants, populair maar minder hectisch dan sommige stranden in Thailand. Hiriketiya, verder naar het oosten, is een kleine hoefijzervormige baai voor surfers met cafés. Het past bij wie een kleinere en rustigere afsluiting zoekt dan Mirissa. Unawatuna biedt beschut zwemmen vlak bij Galle Fort, al hebben erosie en drukte in het hoogseizoen het karakter van de baai in de loop der jaren veranderd. Bentota is goed voor gezinnen die een breed strand en resortvoorzieningen willen met een makkelijke rit vanuit Colombo.\n\nHikkaduwa trekt surfers en snorkelaars aan het rif, met een levendiger uitgaansleven dan Mirissa. Geen van deze stranden is wild of afgelegen. Het zijn goed verzorgde uitvalsbases om een rondreis af te sluiten.',
+      },
+      {
+        title: 'Arugam Bay, Trincomalee en de oostkust',
+        body: 'Arugam Bay is de surfhoofdstad van Sri Lanka ongeveer van april tot oktober, met een ontspannen dorpssfeer en lange rechtse golven. Het ligt ver van de Culturele Driehoek en werkt het best als de oostkust droog is. Wie het in een klassieke winterreis langs de zuidkust inpast, krijgt lange ritten en vaak slecht weer.\n\nTrincomalee (Nilaveli, Uppuveli) biedt licht zand, snorkelen bij Pigeon Island in het seizoen en een rustiger tempo dan het zuiden. De noordoostmoesson kan vanaf november zware regen brengen: controleer de voorspelling voordat u een vakantie alleen aan de oostkust boekt.',
+      },
+      {
+        title: 'Veiligheid in het water, stromingen en vlaggen',
+        body: 'Op veel stranden van Sri Lanka zijn geen strandwachten. Een rode vlag betekent verbod om te zwemmen, zonder uitzondering. Onderstromen zijn gebruikelijk in open baaien. Als u naar open zee wordt getrokken, zwem dan evenwijdig aan de kust tot u uit de stroming bent en keer dan schuin terug. Vecht niet tegen de stroming door recht naar het strand te zwemmen.\n\nNatuurlijke zwembaden en rustige ochtenden zijn veiliger dan golven in de middag, als de wind opsteekt. Alcohol en zwemmen gaan niet samen, net zomin als zwemmen na zonsondergang, als het zicht afneemt en het bootverkeer toeneemt. Vraag uw hotel welk deel van de baai die dag het veiligst is.',
+      },
+      {
+        title: 'Stranden combineren met een cultuurrondreis',
+        body: 'Het klassieke schema is eerst cultuur en hoogland (Sigiriya, Kandy, Ella), daarna afdalen naar de kust voor twee of drie nachten aan zee vóór het vliegveld. Colombo ligt dicht bij de westkust en Mattala bedient het zuiden. Binnen een week tussen stranden van beide kusten springen kost meestal meer tijd op de weg dan op het strand.\n\nEen privéchauffeur laat u de strandafsluiting verschuiven als het weer verandert. Unawatuna verruilen voor Negombo vlak bij het vliegveld is in het regenseizoen een gebruikelijke aanpassing, zonder risico uw vlucht te missen.',
+      },
+      {
+        title: 'Een strandbasis kiezen en wat u kunt verwachten',
+        body: 'Kies één kust voor uw data en niet het strand dat het vaakst op Instagram staat. Luxe villa\'s in Tangalle en Weligama bieden ruimte en surfmogelijkheden. Gastenverblijven in het middensegment in Mirissa en Unawatuna volstaan voor de meeste reisafsluitingen. Verblijven aan de oostkust vragen meer logistiek, maar belonen surfers en snorkelaars in de juiste maanden.\n\nPlasticvervuiling en seizoenswier komen aan elke kust voor. Houd realistische verwachtingen en kijk naar waterkwaliteit, bereikbaarheid en hoe het strand in de route past, niet alleen naar de perfecte foto.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Wat is het beste strand op Sri Lanka?',
+        a: 'Dat hangt van de maand af: de west en zuidkust zijn het best van december tot maart, en de oostkust (Arugam Bay, Trincomalee) schittert van april tot oktober. Er is geen enkele winnaar voor het hele jaar.',
+      },
+      {
+        q: 'Is zwemmen op Sri Lanka veilig?',
+        a: 'Veel baaien zijn veilig in het rustige seizoen, als de vlaggen het toelaten, maar er zijn stromingen en weinig strandwachten. Volg het lokale advies, mijd dagen met een rode vlag en zwem niet alleen op verlaten stranden.',
+      },
+      {
+        q: 'Wanneer is het seizoen in Arugam Bay?',
+        a: 'Ongeveer van april tot oktober voor surfen en droog weer aan de oostkust. Buiten dat venster kunnen de zuidwestkust of Trincomalee in het laagseizoen een betere keuze zijn.',
+      },
+      {
+        q: 'Kan ik in een week zowel stranden als culturele bezienswaardigheden zien?',
+        a: 'Ja, de meeste privérondreizen eindigen met twee of drie nachten aan de kust na Sigiriya, Kandy en Ella. Eén kust per reis houdt de rijtijden realistisch.',
+      },
+      {
+        q: 'Wat is beter, Mirissa of Unawatuna?',
+        a: 'Mirissa past bij het walvisseizoen en een rustigere baai. Unawatuna ligt dichter bij Galle Fort met beschut zwemmen, maar is in het hoogseizoen drukker. Beide werken goed van december tot maart.',
+      },
+      {
+        q: 'Hoe boek ik een rondreis door Sri Lanka die aan zee eindigt?',
+        a: 'Geef uw reismaand door en wij plaatsen de nachten aan zee aan de droge kust in uw periode. Boek rechtstreeks bij ons lokale team en ontvang een gratis offerte met chauffeur, hotels en strandverblijf.',
+      },
+    ],
+    ctaTitle: 'Sluit uw rondreis af aan de juiste kust',
+    ctaBody: 'Geef uw reismaand en gewenste tempo door: wij plaatsen de nachten aan zee waar weer en golven echt meewerken, binnen een privéroute met chauffeur. Boek rechtstreeks bij ons lokale team: gratis offerte, Engels sprekende chauffeur gids, geen tussenpersonen.',
+    ctaLabel: 'Vraag een gratis offerte aan',
+    relatedTours: [
+      { pageId: 'tour5', label: '5 daagse privérondreis' },
+      { pageId: 'tour7', label: '7 daagse privérondreis' },
+      { pageId: 'galleDay', label: 'Dagtrip naar Galle' },
+      { pageId: 'tours', label: 'Alle privérondreizen Sri Lanka' },
+    ],
+    relatedDestinations: [
+      { pageId: 'destGalle', label: 'Galle' },
+      { pageId: 'destMirissa', label: 'Mirissa' },
+      { pageId: 'destHiriketiya', label: 'Hiriketiya' },
+    ],
+    relatedGuides: [
+      { pageId: 'guideBestTime', label: 'Beste reistijd' },
+      { pageId: 'guideSafety', label: 'Veiligheid op Sri Lanka' },
+      { pageId: 'guidePrivateDriver', label: 'Privéchauffeur' },
+    ],
+  },
+
 };

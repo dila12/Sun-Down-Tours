@@ -1276,4 +1276,44 @@ ul {
   }
 }
 
-
+/* Top call to action row on tour pages */
+.tour-hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 4px 0 20px;
+}
+.tour-hero-cta__quote,
+.tour-hero-cta__wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 24px;
+  border-radius: 999px;
+  border: 0;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.tour-hero-cta__quote {
+  background: #f57c00;
+  color: #fff;
+}
+.tour-hero-cta__wa {
+  background: #25d366;
+  color: #fff;
+}
+.tour-hero-cta__quote:hover,
+.tour-hero-cta__wa:hover {
+  filter: brightness(0.94);
+  color: #fff;
+}
+@media (max-width: 575px) {
+  .tour-hero-cta__quote,
+  .tour-hero-cta__wa {
+    flex: 1 1 100%;
+  }
+}

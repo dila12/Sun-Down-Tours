@@ -221,20 +221,20 @@ export const pl: Dict = {
 
   home: {
     hero: {
-      title: 'Wycieczki Sri Lanka, pakiety wakacyjne i prywatny kierowca',
+      title: 'Prywatne wycieczki po Sri Lance z kierowcą i wakacje na miarę',
       subtitle:
-        'Prywatne wycieczki i pakiety wakacyjne po Sri Lance z lokalnym kierowca przewodnikiem. Sigiriya, Ella, safari w Yali, Kandy, Nuwara Eliya, Mirissa i Galledla podróżnych z Polski i Europy.',
-      slide2: 'Niezapomniane wycieczki po Sri Lance',
-      slide3: 'Prywatne objazdy po pięknej Sri Lance',
-      slide4: 'Odkryj Sigiriya, Elle i największe atrakcje Sri Lanki',
-      slide5: 'Safari i wyprawy przygodowe na Sri Lance',
+        'Zarezerwuj prywatną wycieczkę objazdową lub wakacje na miarę po Sri Lance z kierowcą przewodnikiem. Sigiriya, Kandy, Ella, Nuwara Eliya, Yala, Mirissa i Galle we własnym tempie. Lokalni eksperci od 1992 roku, dla podróżnych z Polski i całej Europy.',
+      slide2: 'Wycieczki po Sri Lance z prywatnym kierowcą',
+      slide3: 'Prywatne objazdy po całej wyspie',
+      slide4: 'Sigiriya, Kandy, Ella i największe atrakcje Sri Lanki',
+      slide5: 'Safari w Yali i dzika przyroda Sri Lanki',
       slideGuestSigiriya: 'Prawdziwi goście z Sundown Tours na Sri Lance',
       slideGuestSigiriyaAlt:
-        'Goście Sundown Tours świętujący z zespołem, z banerem w Sigiriya i naszym prywatnym pojazdem',
+        'Goście Sundown Tours świętujący z zespołem, z banerem w Sigiriyi i naszym prywatnym pojazdem',
     },
     intro: {
-      title: 'Wycieczki i pakiety wakacyjne na Sri Lanke z lokalnymi ekspertami',
-      subtitle: 'Prywatne objazdy, kierowca przewodnik oraz trasy 7, 8 i 10 dni po całej wyspie.',
+      title: 'Wycieczki i wakacje na Sri Lance z lokalnymi ekspertami',
+      subtitle: 'Prywatne objazdy z kierowcą przewodnikiem oraz trasy na 7, 8 i 10 dni po całej wyspie.',
       feature1: 'Prywatne wycieczki',
       feature2: 'Prywatni kierowcy',
       feature3: 'Pakiety na miarę',
@@ -244,24 +244,24 @@ export const pl: Dict = {
       heading: 'Wycieczka po Sri Lance: miejsca, sezon i rezerwacja',
       whoQ: 'Jakie miejsca warto zobaczyć na wycieczce po Sri Lance?',
       whoA:
-        'Pierwsza wycieczka po Sri Lance zwykle obejmuje skale Sigiriya, świątynię w Dambulli, Świątynię Zęba w Kandy, pociąg do Elli i Nine Arch Bridge, safari w Yala lub Udawalawe oraz plazę w Galle, Mirissie lub Bentocie. Sundown Tours z Waskaduwy od 1992 roku układa te trasę jako prywatna wycieczkę z własnym kierowca przewodnikiem.',
+        'Pierwsza wycieczka po Sri Lance zwykle obejmuje skałę Sigiriya, jaskiniowe świątynie w Dambulli, Świątynię Zęba w Kandy, przejazd pociągiem do Elli i Nine Arch Bridge, safari w Yali lub Udawalawe oraz odpoczynek na plaży w Galle, Mirissie lub Bentocie. Sundown Tours z Waskaduwy od 1992 roku układa taką trasę jako prywatną wycieczkę z własnym kierowcą przewodnikiem.',
       whereQ: 'Gdzie zaczyna się prywatna wycieczka po Sri Lance?',
       whereA:
-        'Większość prywatnych wycieczek zaczyna się od odbioru na lotnisku Bandaranaike (CMB) w Katunayake albo w hotelu w Kolombo lub Negombo. Kierowca przewodnik czeka na miejscu. Sundown Tours ma biuro w Waskaduwa, Kalutara, na zachodnim wybrzeżu. Nie musicie prowadzić auta.',
-      whenQ: 'Kiedy najlepiej jechać na Sri Lanke?',
+        'Większość prywatnych wycieczek zaczyna się od odbioru z lotniska Bandaranaike (CMB) w Katunayake albo z hotelu w Kolombo lub Negombo. Kierowca przewodnik czeka tam na Ciebie. Sundown Tours ma siedzibę w Waskaduwie w okręgu Kalutara, na zachodnim wybrzeżu. Nie musisz prowadzić auta.',
+      whenQ: 'Kiedy najlepiej jechać na Sri Lankę?',
       whenA:
-        'Od grudnia do kwietnia najlepsze są południe i zachód, w tym Galle, Mirissa i Bentota. Od maja do września zwykle lepsze jest wschodnie wybrzeże, w tym Trincomalee. Trójkąt Kulturowy i góry można zwiedzać cały rok, a trasę dopasowujemy do miesiąca podróży.',
-      bookQ: 'Jak zarezerwować prywatna wycieczkę po Sri Lance?',
+        'Od grudnia do kwietnia najlepsze są południe i zachód, w tym Galle, Mirissa i Bentota. Od maja do września zwykle lepsze jest wschodnie wybrzeże, w tym Trincomalee. Trójkąt Kulturowy i góry można zwiedzać przez cały rok, a trasę dopasowujemy do miesiąca Twojej podróży.',
+      bookQ: 'Jak zarezerwować prywatną wycieczkę po Sri Lance?',
       bookA:
-        'Wyślijcie daty, liczbę osób i zainteresowania na WhatsApp. Sundown Tours odpowiada w ciągu 24 godzin z trasa, czasem jazdy i jasna cena prywatnej wycieczki z kierowca przewodnikiem. Można też użyć formularza na tej stronie.',
-      howTitle: 'Jak zarezerwować prywatna wycieczkę po Sri Lance',
-      how1: 'Podaj terminy, liczbę osób i zainteresowania na WhatsApp lub w formularzu.',
-      how2: 'Wysyłamy trasę, czasy jazdy i przejrzysta cenę w ciągu 24 godzin.',
-      how3: 'Potwierdzasz terminy. Przydzielamy kierowcę przewodnika i spotykamy się na lotnisku w Kolombo lub w hotelu.',
+        'Wyślij daty, liczbę osób i zainteresowania przez WhatsApp. Sundown Tours odpowiada w ciągu 24 godzin, podając trasę, czasy przejazdów i jasną cenę prywatnej wycieczki z kierowcą przewodnikiem. Możesz też skorzystać z formularza na tej stronie.',
+      howTitle: 'Jak zarezerwować prywatną wycieczkę po Sri Lance',
+      how1: 'Podaj terminy, liczbę osób i zainteresowania przez WhatsApp lub w formularzu.',
+      how2: 'Wysyłamy trasę, czasy przejazdów i przejrzystą wycenę w ciągu 24 godzin.',
+      how3: 'Potwierdzasz terminy. Przydzielamy kierowcę przewodnika i odbieramy Cię z lotniska w Kolombo lub z hotelu.',
     },
     destinations: {
-      title: 'Najlepsze kierunki na Sri Lance',
-      subtitle: 'Odkryj starannie wybrane kierunki i luksusowe doświadczenia w całej Sri Lance.',
+      title: 'Najlepsze miejsca na Sri Lance',
+      subtitle: 'Starannie wybrane miejsca, do których łatwo dojechać prywatną wycieczką z własnym kierowcą.',
       explore: 'Zobacz wycieczki',
       exploreAria: 'Zobacz wycieczki do',
       sigiriya: 'Sigiriya',
@@ -279,71 +279,71 @@ export const pl: Dict = {
     },
 
     popular: {
-      title: 'Popularne wycieczki Sri Lanka',
-      tour7: '7 dniowa wycieczka Sri Lanka',
-      tour8: '8 dniowa prywatna wycieczka',
-      ellaDay: 'Wycieczka jednodniowa Ella',
-      sigiriyaDay: 'Wycieczka jednodniowa Sigiriya',
+      title: 'Popularne wycieczki po Sri Lance',
+      tour7: 'Prywatna wycieczka na 7 dni po Sri Lance',
+      tour8: 'Prywatna wycieczka na 8 dni po Sri Lance',
+      ellaDay: 'Jednodniowa wycieczka do Elli',
+      sigiriyaDay: 'Jednodniowa wycieczka do Sigiriyi',
     },
     packages: {
       tag: 'WYCIECZKI',
       title: 'Odkryj nasze najlepsze wycieczki',
-      subtitle: 'Wybierz spośród naszych najpopularniejszych wycieczek po Sri Lance lub dostosuj swoją prywatna podróż.',
+      subtitle: 'Wybierz jedną z naszych najczęściej wybieranych wycieczek po Sri Lance albo poproś o prywatną trasę na miarę.',
       multiDay: 'Wycieczki wielodniowe',
       day: 'Wycieczki jednodniowe',
     },
     about: {
       tag: 'O NAS',
       title: 'Zaufane biuro podróży na Sri Lance',
-      p1: 'Sundown Tours Sri Lanka od 1992 roku zapewnia niezawodne doświadczenia podróżnicze. Dzięki ponad trzem dekadom doświadczenia specjalizujemy się w prywatnych wycieczkach, wakacjach szytych na miarę i podróżach z kierowca dopasowanych do potrzeb każdego podroznego.',
-      p2: 'Od dziedzictwa kulturowego Sigiriya i Kandy, przez malownicze piękno Elli i Nuwara Eliya, po dzika przyrodę Parku Narodowego Yala  tworzymy niezapomniane podróże po Sri Lance.',
+      p1: 'Sundown Tours Sri Lanka od 1992 roku organizuje niezawodne podróże po wyspie. Dzięki ponad trzem dekadom doświadczenia specjalizujemy się w prywatnych wycieczkach, wakacjach na miarę i podróżach z kierowcą dopasowanych do potrzeb każdego podróżnego.',
+      p2: 'Od dziedzictwa kulturowego Sigiriyi i Kandy, przez herbaciane wzgórza Elli i Nuwara Eliya, po lamparty w Parku Narodowym Yala, organizujemy prywatne podróże po całej wyspie.',
       gallery1Alt: 'Prywatna wycieczka po Sri Lance z Sundown Tours',
       gallery2Alt: 'Wycieczki po Sri Lance z kierowcą przewodnikiem',
-      gallery3Alt: 'Dwoje gości z banerem Sundown Tours przed Sigiriya',
-      gallery4Alt: 'Goście wskazują znak Sundown Tours na naszym prywatnym pojeździe w Sigiriya',
+      gallery3Alt: 'Dwoje gości z banerem Sundown Tours przed Sigiriyą',
+      gallery4Alt: 'Goście wskazują znak Sundown Tours na naszym prywatnym pojeździe w Sigiriyi',
       gallery5Alt: 'Goście i gospodarze Sundown Tours z oprawionymi kolażami zdjęć z podróży',
     },
     features: {
-      f1Title: 'Wycieczki na Sri Lanke w przystepnych cenach',
-      f1Desc: 'Przystępne cenowo prywatne wycieczki i pakiety szyte na miarę na Sri Lanke dla każdego budżetu.',
+      f1Title: 'Wycieczki po Sri Lance w przystępnych cenach',
+      f1Desc: 'Przystępne cenowo prywatne wycieczki i pakiety na miarę po Sri Lance dla każdego budżetu.',
       f2Title: 'Profesjonalni kierowcy przewodnicy i indywidualna obsługa',
-      f2Desc: 'Doświadczeni kierowcy przewodnicy obsługujący Sigiriya, Kandy, Elle, Yale i Galle.',
-      f3Title: 'Zaufani eksperci od podróży na Sri Lanke',
+      f2Desc: 'Doświadczeni kierowcy przewodnicy obsługujący Sigiriyę, Kandy, Ellę, Yalę i Galle.',
+      f3Title: 'Zaufani eksperci od podróży na Sri Lankę',
       f3Desc: 'Wycieczki kulturowe, safari, wakacje na plaży i luksusowe prywatne objazdy.',
     },
     services: {
       eyebrow: 'Usługi turystyczne na Sri Lance',
       title: 'Wycieczki, podróże i usługi kierowcy premium na Sri Lance',
-      lead: 'Kompleksowe rozwiązania podróżnicze na Sri Lance: prywatne wycieczki, objazdy z kierowca, rezerwacje hoteli, bilety kolejowe i pakiety wakacyjne szyte na miarę.',
-      s1Title: 'Wielojezyczni prywatni kierowcy przewodnicy na Sri Lance',
-      s1Desc: 'Profesjonalni wielojezyczni kierowcy przewodnicy do spersonalizowanych prywatnych wycieczek.',
+      lead: 'Kompleksowe rozwiązania podróżnicze na Sri Lance: prywatne wycieczki, objazdy z kierowcą, rezerwacje hoteli, bilety kolejowe i pakiety wakacyjne na miarę.',
+      s1Title: 'Wielojęzyczni prywatni kierowcy przewodnicy na Sri Lance',
+      s1Desc: 'Profesjonalni wielojęzyczni kierowcy przewodnicy do prywatnych wycieczek na miarę.',
       s2Title: 'Bilety kolejowe i wstęp do atrakcji',
       s2Desc: 'Bilety kolejowe do Elli, rezerwacje safari i bilety wstępu organizujemy za Ciebie.',
       s3Title: 'Rezerwacja hoteli i noclegi na miarę',
-      s3Desc: 'Starannie wybrane hotele  od luksusowych kurortow po niedrogie pensjonaty.',
+      s3Desc: 'Starannie wybrane hotele, od luksusowych kurortów po niedrogie pensjonaty.',
     },
     vehicles: {
       tag: 'NASZA FLOTA',
       title: 'Nasze pojazdy',
       subtitle:
-        'Podrozuj nowoczesnymi klimatyzowanymi SUV-ami i vanami z wysokim dachem tylko dla Twojej prywatnej grupy.',
+        'Podróżuj klimatyzowanymi samochodami typu SUV i vanami z wysokim dachem, tylko dla Twojej prywatnej grupy.',
       typeSuv: 'SUV',
       typeKdh: 'KDH wysoki dach',
-      suvGrey: 'Szary Honda SUV',
-      suvGreyAlt: 'Szary Honda SUV na prywatne wycieczki po Sri Lance z kierowca',
-      suvRed: 'Czerwony Honda SUV',
-      suvRedAlt: 'Czerwony Honda SUV na prywatne wycieczki z kierowca po Sri Lance',
+      suvGrey: 'Szara Honda SUV',
+      suvGreyAlt: 'Szara Honda SUV na prywatne wycieczki po Sri Lance z kierowcą',
+      suvRed: 'Czerwona Honda SUV',
+      suvRedAlt: 'Czerwona Honda SUV na prywatne wycieczki z kierowcą po Sri Lance',
       kdhWhite: 'Biały van z wysokim dachem',
-      kdhWhiteAlt: 'Biały Toyota van z wysokim dachem na rodzinne wycieczki po Sri Lance',
+      kdhWhiteAlt: 'Biały van Toyota z wysokim dachem na rodzinne wycieczki po Sri Lance',
       kdhSilver: 'Srebrny van z wysokim dachem',
-      kdhSilverAlt: 'Srebrny Toyota van z wysokim dachem na wycieczki grupowe po Sri Lance',
+      kdhSilverAlt: 'Srebrny van Toyota z wysokim dachem na wycieczki grupowe po Sri Lance',
       note: 'Klimatyzacja · Licencjonowany kierowca · Tablice rejestracyjne zamazane dla prywatności',
     },
     faqTitle: 'Najczęściej zadawane pytania',
     faq: [
       {
-        q: 'Jak zarezerwować prywatna wycieczkę po Sri Lance?',
-        a: 'Możesz zarezerwować bezpośrednio przez WhatsApp lub nasz formularz kontaktowy. Odpowiadamy w ciągu 24 godzin, przesyłając plan szyty na miarę i przejrzysta wycenę.',
+        q: 'Jak zarezerwować prywatną wycieczkę po Sri Lance?',
+        a: 'Możesz zarezerwować bezpośrednio przez WhatsApp lub nasz formularz kontaktowy. Odpowiadamy w ciągu 24 godzin, przesyłając plan na miarę i przejrzystą wycenę.',
       },
       {
         q: 'Czy pakiety wakacyjne obejmują prywatnego kierowcę?',
@@ -351,37 +351,41 @@ export const pl: Dict = {
       },
       {
         q: 'Czy mogę dostosować wakacje na Sri Lance?',
-        a: 'Tak. Wszystkie wycieczki są szyte na miarę. Podaj terminy, tempo i zainteresowania (safari, herbaciane wzgórza, plażę, rodzina)ulozymy trasę wokół Ciebie.',
+        a: 'Tak. Wszystkie wycieczki są na miarę. Podaj terminy, tempo i zainteresowania (safari, herbaciane wzgórza, plaże, rodzina), a ułożymy trasę wokół Ciebie.',
       },
       {
-        q: 'Kiedy najlepiej lecieć na Sri Lanke z Europy?',
-        a: 'Sri Lanka jest destynacja caloroczna. Południe i zachód: grudzień–kwiecień; wschód: zwykle od maja do września. Dopasowujemy prywatna trasę do monsunu w miesiącu Twojej podróży.',
+        q: 'Kiedy najlepiej jechać na Sri Lankę z Europy?',
+        a: 'Na Sri Lankę można jechać przez cały rok. Południe i zachód: od grudnia do kwietnia. Wschód: zwykle od maja do września. Dopasowujemy prywatną trasę do monsunu w miesiącu Twojej podróży.',
       },
       {
-        q: 'Który pakiet jest najlepszy na pierwsza wizytę?',
+        q: 'Którą wycieczkę wybrać na pierwszą wizytę?',
         a: 'Większość gości z Polski wybiera 7, 8 lub 10 dni: Trójkąt Kulturowy (Sigiriya, Kandy), góry (Ella, Nuwara Eliya), safari i plażę.',
       },
       {
-        q: 'Czy organizujecie wycieczki na Sri Lanke dla podróżnych z Europy?',
-        a: 'Tak. Planujemy prywatne objazdy z kierowca dla gości z Polski i Europy, z anglojęzycznym kierowca przewodnikiem i ustaleniami przez WhatsApp przed wylotem.',
+        q: 'Czy organizujecie wycieczki na Sri Lankę dla podróżnych z Europy?',
+        a: 'Tak. Planujemy prywatne objazdy z kierowcą dla gości z Polski i Europy, z anglojęzycznym kierowcą przewodnikiem i ustaleniami przez WhatsApp przed wylotem.',
       },
       {
-        q: 'Czy potrzebna jest wiza i jakie jest lotnisko?',
-        a: 'Wiza Sri Lanka: ETA na eta.gov.lk przed lotem. Lotnisko Kolombo (CMB) to miejsce odbioru. Pogoda i pora deszczowa zależą od wybrzeża, nie od jednego kalendarza.',
+        q: 'Czy potrzebna jest wiza na Sri Lankę?',
+        a: 'Potrzebna jest ETA, którą składasz online na eta.gov.lk przed lotem. Od 25 maja 2026 jest bezpłatna na 30 dni z podwójnym wjazdem. Spotykamy się na lotnisku w Kolombo (CMB).',
       },
       {
         q: 'Ile dni potrzeba na wycieczkę po Sri Lance?',
-        a: 'Siedem, osiem lub dziesięć dni obejmuje Trójkąt Kulturowy, góry, safari i plażę. Czternaście dni daje więcej czasu na północ lub wschodnie wybrzeże.',
+        a: 'Siedem, osiem lub dziesięć dni wystarcza na Trójkąt Kulturowy, góry, safari i plażę. Czternaście dni daje więcej czasu na północ lub wschodnie wybrzeże.',
       },
       {
-        q: 'Czy organizujecie wycieczki grupowe czy prywatne?',
-        a: 'Organizujemy prywatne wycieczki dla Twojej rodziny lub przyjaciół. Jedziesz własnym pojazdem z kierowca przewodnikiem, nie autobusem grupy.',
+        q: 'Czy organizujecie wycieczki grupowe, czy prywatne?',
+        a: 'Organizujemy prywatne wycieczki dla Twojej rodziny lub przyjaciół. Jedziesz własnym pojazdem z kierowcą przewodnikiem, a nie autobusem z grupą.',
       },
       {
-        q: 'Która godzinę ma Sri Lanka?',
-        a: 'Czas na Sri Lance to UTC+5:30. Względem Polski to 4,5 godziny zima i 3,5 godziny latem.',
+        q: 'Która godzina jest na Sri Lance?',
+        a: 'Czas na Sri Lance to UTC+5:30. Względem Polski jest o 4,5 godziny później zimą i o 3,5 godziny później latem.',
       },
-    ],
+      {
+        q: 'Czy organizujecie wycieczki grupowe czy prywatne po Sri Lance?',
+        a: 'Organizujemy przede wszystkim prywatne wycieczki dla Waszej rodziny lub przyjaciół: mała prywatna grupa z własnym pojazdem i kierowcą przewodnikiem, a nie duży autokar z obcymi osobami. W przypadku dużych grup, które potrzebują autobusu, skontaktujcie się z nami osobiście przez WhatsApp lub mailem, ponieważ dla każdej grupy przygotowujemy indywidualną wycenę.',
+      },
+],
   },
 
   about: {
@@ -454,6 +458,13 @@ export const pl: Dict = {
   },
 
   tours: {
+    guideT1: 'Jak wybrać prywatną wycieczkę po Sri Lance',
+    guideB1: 'Najpierw wybierz długość. Od dwóch do czterech dni to pierwszy kontakt z Trójkątem Kulturowym, Kandy, Ellą i safari. Od pięciu do siedmiu dni dochodzą południowe wybrzeże i kraina herbaty w spokojnym tempie. Od ośmiu do dziesięciu dni zostaje czas na Wilpattu lub wschodnie wybrzeże, obserwację wielorybów w sezonie i dni na plaży. Każda wycieczka jest prywatna, z lokalnym kierowcą, a trasę dopasowujemy do Twoich terminów.',
+    guideT2: 'Wycieczki jednodniowe z dowolnego miejsca na Sri Lance',
+    guideB2: 'Mało czasu? Nasze prywatne wycieczki jednodniowe do Sigiriya, Kandy, Elli i Galle startują spod Twojego hotelu i wracają tego samego dnia, z kierowcą i elastycznymi postojami. Sprawdzają się też jako dodatek do dłuższej podróży.',
+    guideT3: 'Wszystkie wycieczki po Sri Lance',
+    guideT4: 'Co obejmuje każda wycieczka',
+    guideB4: 'Prywatny kierowca z pojazdem, odbiór z hotelu i dzienny plan, który dopasowujemy do pogody, godzin otwarcia parków i Twojego tempa. Posiłki i bilety wstępu różnią się w zależności od wycieczki, dlatego sprawdź listę świadczeń na stronie każdej z nich.',
     header: 'Wycieczki po Sri Lance',
     breadcrumb: 'Wycieczki',
     eyebrow: 'Prywatne objazdy',
@@ -676,9 +687,20 @@ export const pl: Dict = {
   },
 
   destinationsHub: {
-    h1: 'Destynacje na Sri Lance',
+    s1t: 'Jak wybrać cele podróży na Sri Lance',
+    s1b: 'Sri Lanka to niewielka wyspa, ale odległości drogowe pokonuje się powoli. Grupuj miejsca według regionów: Trójkąt Kulturowy (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), wyżyny (Kandy, Nuwara Eliya, Ella), południowe wybrzeże (Galle, Mirissa, Weligama, Hiriketiya), parki safari (Yala, Kalpitiya) i wschodnie wybrzeże (Trincomalee, Arugam Bay). Większość podróżnych łączy trzy lub cztery regiony.',
+    s2t: 'Cele podróży według pory roku',
+    s2b: 'Od grudnia do marca najlepsze jest zachodnie i południowe wybrzeże. Od maja do września mocniejsze są wschodnie wybrzeże, Trójkąt Kulturowy i wiele parków safari. Wyżyny są najprzyjemniejsze od stycznia do marca. Przed wyborem sprawdź strony poszczególnych miejsc i nasz przewodnik o najlepszym czasie podróży.',
+    s3t: 'Zwiedzaj z prywatnym kierowcą',
+    s3b: 'Prywatny kierowca łączy te miejsca w Twoim tempie, z postojami na punktach widokowych, plantacjach herbaty i w lokalnych restauracjach. Wybierz miejsce, a potem poproś o trasę na miarę lub wybierz jedną z naszych prywatnych wycieczek od 2 do 10 dni. Rezerwuj bezpośrednio z nami, bez pośredników: bezpłatna wycena od lokalnego zespołu.',
+    faqT: 'Pytania o cele podróży na Sri Lance',
+    q1: 'Jakie miejsca na Sri Lance warto zobaczyć?',
+    a1: 'Najpopularniejsze są Sigiriya, Kandy, Ella, Park Narodowy Yala, fort w Galle i Mirissa, a dobrym uzupełnieniem są Nuwara Eliya, Polonnaruwa i Trincomalee. Na prywatną wycieczkę z kierowcą rezerwuj bezpośrednio z lokalnym zespołem.',
+    q2: 'Ile miejsc da się zobaczyć w 7 dni?',
+    a2: 'Większość podróżnych wygodnie zwiedza cztery lub pięć, na przykład Sigiriya, Kandy, Ellę, Yalę i południowe wybrzeże, z jednym dłuższym dniem przejazdu między regionami.',
+    h1: 'Destynacje na Sri Lance: najlepsze miejsca do odwiedzenia',
     breadcrumb: 'Destynacje',
-    lead: 'Od fortecy Sigiriya przez kraj leopardow w Yala po kolonialny fort Galle poznaj miejsca, które kształtują każda udana podróż po Sri Lance.',
+    lead: 'Od Sigiriyi po Yalę, od Elli po Galle: poznaj destynacje Sri Lanki i zarezerwuj bezpośrednio prywatną wycieczkę z kierowcą i przewodnikiem, z bezpłatną wyceną od naszego lokalnego zespołu.',
     relatedTitle: 'Powiązane destynacje',
   },
   guidesHub: {
@@ -762,10 +784,10 @@ export const pl: Dict = {
       keywords: 'wycieczka prywatna Sri Lanka, z kierowcą, objazd Sri Lanka',
     },
     tours: {
-      title: 'Prywatne wycieczki Sri Lanka | 4-10 dni z kierowcą',
+      title: 'Sri Lanka wycieczki prywatne z kierowcą | 4 do 10 dni',
       description:
-        'Porównaj prywatne wycieczki Sri Lanka od 4 do 10 dni z kierowcą, safari i plażą. Na miarę, bez autokarów grupowych. Zapytaj o bezpłatną ofertę.',
-      keywords: 'pakiety Sri Lanka, wycieczka prywatna z kierowcą, tour 7 dni, itineraria',
+        'Prywatne wycieczki po Sri Lance z kierowcą od 4 do 10 dni: kultura, safari i plaża. Indywidualnie, bez autokaru grupowego. Zapytaj o bezpłatną wycenę.',
+      keywords: 'Sri Lanka wycieczka, Sri Lanka 7 dni, wycieczka objazdowa Sri Lanka, prywatna wycieczka Sri Lanka z kierowcą',
     },
     services: {
       title: 'Prywatny kierowca i usługi tour | Sri Lanka',
@@ -786,82 +808,82 @@ export const pl: Dict = {
       keywords: 'kontakt tour Sri Lanka, bezpłatna oferta, rezerwacja kierowcy Sri Lanka',
     },
     tour7: {
-      title: '7-dniowa wycieczka | Wilpattu i Mirissa',
+      title: 'Sri Lanka 7 dni wycieczka prywatna | Wilpattu i Mirissa',
       description:
-        'Safari Wilpattu, Sigiriya, Kandy, Ella i Mirissa (wieloryby opcjonalnie). Hotele 4★, prywatny kierowca. Zapytaj o bezpłatną ofertę. Lokalny zespół od 1992.',
-      keywords: '7-dniowa wycieczka Sri Lanka, Wilpattu Mirissa, prywatny kierowca',
+        'Sri Lanka 7 dni, prywatna wycieczka z kierowcą: safari w Wilpattu, Sigiriya, Kandy, Ella i plaża Mirissa. Hotele 4 gwiazdki. Zapytaj o ofertę.',
+      keywords: 'Sri Lanka 7 dni, wycieczka Sri Lanka 7 dni, objazd Sri Lanki z kierowcą',
     },
     tour10: {
-      title: '10-dniowa wycieczka | Objeżdżanie wyspy',
+      title: 'Sri Lanka 10 dni wycieczka prywatna | Objeżdżanie wyspy',
       description:
-        'Objazd wyspy: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella i plaże w Hikkaduwie. Prywatny kierowca od 1992. Zapytaj o ofertę. Zapytaj o bezpłatną ofertę.',
-      keywords: '10-dniowa wycieczka Sri Lanka, objazd wyspy z kierowcą, Hikkaduwa plaża',
+        'Sri Lanka 10 dni, prywatna wycieczka z kierowcą: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella i plaża Hikkaduwa. Hotele 4 gwiazdki. Zapytaj o ofertę.',
+      keywords: 'Sri Lanka 10 dni, wycieczka Sri Lanka 10 dni, objazd Sri Lanki z kierowcą',
     },
     tour8: {
-      title: '8-dniowa wycieczka | Yala i plaża Mirissa',
+      title: 'Sri Lanka 8 dni wycieczka prywatna | Yala i plaża Mirissa',
       description:
-        'Pidurangala, Sigiriya, Kandy, herbata, Ella, safari Yala i noce w Mirissie. Z kierowcą. Bezpłatna anulacja 14 dni. Zapytaj o ofertę. Zespół od 1992.',
-      keywords: '8-dniowa wycieczka Sri Lanka, Yala Mirissa plaża, prywatny kierowca',
+        'Sri Lanka 8 dni, prywatna wycieczka z kierowcą: Pidurangala, Sigiriya, Kandy, plantacje herbaty, Ella, safari w Yala i Mirissa. Zapytaj o ofertę.',
+      keywords: 'Sri Lanka 8 dni, wycieczka Sri Lanka 8 dni, objazd Sri Lanki z kierowcą',
     },
     tour6: {
-      title: '6-dniowa wycieczka | Safari Yala i plaża',
+      title: 'Sri Lanka 6 dni wycieczka prywatna | Safari Yala i plaża',
       description:
-        'Sigiriya, Kandy, herbata, safari Yala i plaża południowo-zachodnia, hotele 4★. Bezpłatna anulacja do 14 dni. Zapytaj o ofertę. Zapytaj o bezpłatną ofertę.',
-      keywords: '6-dniowa wycieczka Sri Lanka, safari Yala plaża, prywatny kierowca',
+        'Sri Lanka 6 dni, prywatna wycieczka z kierowcą: dziedzictwo kulturowe, góry, safari w Yala i plaża. Hotele 4 gwiazdki. Zapytaj o ofertę. Zespół od 1992.',
+      keywords: 'Sri Lanka 6 dni, wycieczka Sri Lanka 6 dni, objazd Sri Lanki z kierowcą',
     },
     tour5: {
-      title: '5-dniowa wycieczka | Herbata i wybrzeże',
+      title: 'Sri Lanka 5 dni wycieczka prywatna | Herbata i wybrzeże',
       description:
-        'Sigiriya, Kandy, Nuwara Eliya, Ella i południowe wybrzeże (Madu River), hotele 4★ i kierowca. Idealny krótki urlop. Zapytaj o ofertę. Zespół od 1992.',
-      keywords: '5-dniowa wycieczka Sri Lanka, Nuwara Eliya herbata, prywatny kierowca',
+        'Sri Lanka 5 dni, prywatna wycieczka z kierowcą: Sigiriya, Kandy, kraina herbaty Nuwara Eliya, Ella i południowe wybrzeże. Zapytaj o ofertę. Zespół od 1992.',
+      keywords: 'Sri Lanka 5 dni, wycieczka Sri Lanka 5 dni, objazd Sri Lanki z kierowcą',
     },
     tour4: {
-      title: '4-dniowa wycieczka | Kandy, Ella i Yala',
+      title: 'Sri Lanka 4 dni wycieczka prywatna | Kandy, Ella i Yala',
       description:
-        'Kandy, wzgórza Elli i safari Yala, potem Galle lub Bentota na południu. Z kierowcą. Bezpłatna anulacja 14 dni. Zapytaj o ofertę. Lokalny zespół od 1992.',
-      keywords: '4-dniowa wycieczka Sri Lanka, Kandy Ella Yala, prywatny kierowca',
+        'Sri Lanka 4 dni, prywatna wycieczka z kierowcą: Kandy, Ella, safari w Yala i południowe wybrzeże. Hotele 4 gwiazdki. Zapytaj o ofertę. Zespół od 1992.',
+      keywords: 'Sri Lanka 4 dni, wycieczka Sri Lanka 4 dni, objazd Sri Lanki z kierowcą',
     },
     tour2ek: {
-      title: '2-dniowa wycieczka | Ella i Kandy',
+      title: 'Sri Lanka 2 dni wycieczka prywatna | Ella i Kandy',
       description:
-        'Krótka trasa w górach: Udawalawa, Ella i Świątynia Zęba w Kandy z prywatnym kierowcą. Elastyczne tempo. Zapytaj o ofertę. Zapytaj o bezpłatną ofertę.',
-      keywords: 'wycieczka Ella Kandy 2 dni, Świątynia Zęba, prywatny kierowca Sri Lanka',
+        'Sri Lanka 2 dni, prywatna wycieczka z kierowcą: Ella, Kandy i safari w Udawalawe, transfer z lotniska. Hotele 4 gwiazdki. Zapytaj o ofertę. Zespół od 1992.',
+      keywords: 'Sri Lanka 2 dni, wycieczka Sri Lanka 2 dni, objazd Sri Lanki z kierowcą',
     },
     tour2ey: {
-      title: '2-dniowa wycieczka | Ella i safari Yala',
+      title: 'Sri Lanka 2 dni wycieczka prywatna | Ella i safari Yala',
       description:
-        'Weekend w Ella i prywatne jeep-safari w Yala z kierowcą oraz hotelem 4★. Bezpłatna anulacja do 14 dni. Zapytaj o bezpłatną ofertę wycieczki.',
-      keywords: 'safari Yala 2 dni, wycieczka Ella Yala, prywatny kierowca Sri Lanka',
+        'Sri Lanka 2 dni, prywatna wycieczka z kierowcą: wzgórza Elli i safari jeepem w Yala, transfer z lotniska. Hotele 4 gwiazdki. Zapytaj o ofertę.',
+      keywords: 'Sri Lanka 2 dni, wycieczka Sri Lanka 2 dni, objazd Sri Lanki z kierowcą',
     },
     ellaDay: {
-      title: 'Wycieczka jednodniowa Ella | Nine Arch',
+      title: 'Wycieczka Ella Sri Lanka z kierowcą | Nine Arch',
       description:
-        'Prywatny dzień w Elli: Nine Arch Bridge, Little Adam’s Peak i Ravana Falls z kierowcą. Elastyczne tempo. Zapytaj o bezpłatną ofertę. Zespół od 1992.',
-      keywords: 'wycieczka Ella, Nine Arch Bridge, prywatny kierowca Sri Lanka',
+        'Wycieczka Ella Sri Lanka z kierowcą: Nine Arch Bridge, plantacje herbaty i przejazd pociągiem. Elastyczny plan, tylko Twoja grupa. Zapytaj o ofertę.',
+      keywords: 'wycieczka Ella Sri Lanka, Ella jednodniowa z kierowcą, prywatna wycieczka Sri Lanka',
     },
     galleDay: {
-      title: 'Wycieczka jednodniowa Galle | Fort holenderski',
+      title: 'Wycieczka Galle Sri Lanka z kierowcą | Fort holenderski',
       description:
-        'Prywatny dzień w Galle: mury holenderskiego Fortu, latarnia morska i postoje na południowym wybrzeżu z kierowcą. Zapytaj o bezpłatną ofertę.',
-      keywords: 'wycieczka Galle, Fort Galle prywatnie, południowe wybrzeże Sri Lanka',
+        'Wycieczka Galle Sri Lanka z kierowcą: fort Galle, stare miasto i południowe wybrzeże. Elastyczny plan, tylko Twoja grupa. Zapytaj o ofertę. Zespół od 1992.',
+      keywords: 'wycieczka Galle Sri Lanka, Galle jednodniowa z kierowcą, prywatna wycieczka Sri Lanka',
     },
     kandyDay: {
-      title: 'Wycieczka jednodniowa Kandy | Świątynia Zęba',
+      title: 'Wycieczka Kandy Sri Lanka z kierowcą | Świątynia Zęba',
       description:
-        'Prywatny dzień w Kandy: Świątynia Zęba, punkt widokowy i atrakcje miasta z kierowcą. Zapytaj o bezpłatną ofertę już dziś. Zapytaj o bezpłatną ofertę.',
-      keywords: 'wycieczka Kandy, Świątynia Zęba, prywatny kierowca Kandy',
+        'Wycieczka Kandy Sri Lanka z kierowcą: Świątynia Zęba, jezioro Kandy i ogród botaniczny. Elastyczny plan, tylko Twoja grupa. Zapytaj o ofertę.',
+      keywords: 'wycieczka Kandy Sri Lanka, Kandy jednodniowa z kierowcą, prywatna wycieczka Sri Lanka',
     },
     sigiriyaDay: {
-      title: 'Wycieczka jednodniowa Sigiriya | Lwia Skała',
+      title: 'Wycieczka Sigiriya Sri Lanka z kierowcą | Lwia Skała',
       description:
-        'Prywatny dzień w Sigiriya: Lwia Skała lub Pidurangala, jaskinie Dambulla i wizyta w wiosce z kierowcą. Zapytaj o bezpłatną ofertę wycieczki.',
-      keywords: 'wycieczka Sigiriya, Lwia Skała, jaskinie Dambulla z kierowcą',
+        'Wycieczka Sigiriya Sri Lanka z kierowcą: Lwia Skała, świątynia w Dambulli i wioski. Elastyczny plan, tylko Twoja grupa. Zapytaj o ofertę. Zespół od 1992.',
+      keywords: 'wycieczka Sigiriya Sri Lanka, Sigiriya jednodniowa z kierowcą, prywatna wycieczka Sri Lanka',
     },
     destinations: {
-      title: 'Destynacje Sri Lanka | Ella, Sigiriya, Yala',
+      title: 'Destynacje Sri Lanka | Miejsca i prywatne wycieczki',
       description:
-        'Miejsca na prywatne wycieczki: Ella, Sigiriya, Yala, Kandy, Galle i Mirissa. Wskazówki do tras z kierowcą. Zapytaj o ofertę. Prywatny kierowca.',
-      keywords: 'destynacje Sri Lanka, Ella Sigiriya Yala, miejsca wycieczki prywatnej, Galle Mirissa',
+        'Najlepsze destynacje Sri Lanki: Sigiriya, Ella, Yala, Kandy, Galle i Mirissa. Prywatna wycieczka z kierowcą, rezerwuj bezpośrednio, bezpłatna wycena.',
+      keywords: 'destynacje Sri Lanka, co zobaczyć na Sri Lance, prywatna wycieczka Sri Lanka z kierowcą, Sigiriya Ella Yala, miejsca do odwiedzenia Sri Lanka',
     },
     guides: {
       title: 'Przewodniki Sri Lanka | Wskazówki wycieczki prywatnej',
@@ -870,40 +892,40 @@ export const pl: Dict = {
       keywords: 'przewodnik Sri Lanka, najlepszy czas, prywatny kierowca, wiza Sri Lanka',
     },
     destSigiriya: {
-      title: 'Sigiriya Sri Lanka | Lion Rock i Dambulla',
+      title: 'Wejście na Sigiriya | Lion Rock z kierowcą',
       description:
-        'Sigiriya Lion Rock i Dambulla w prywatnym dniu lub objazdzie z kierowcą. Wskazówki wejścia, timing i tempo. Zapytaj o ofertę. Lokalny zespół na miejscu.',
-      keywords: 'Sigiriya Sri Lanka, Lion Rock, jaskinie Dambulla, wycieczka prywatna Sigiriya',
+        'Wejście na Sigiriya (Lion Rock) prywatnie: godziny, wskazówki i połączenie z Dambullą. Rezerwuj bezpośrednio z lokalnym zespołem, bezpłatna wycena.',
+      keywords: 'wejście na Sigiriya, Sigiriya Lion Rock, Sigiriya wycieczka jednodniowa, Sigiriya Dambulla, prywatna wycieczka Sri Lanka z kierowcą',
     },
     destElla: {
-      title: 'Ella Sri Lanka | Nine Arch Bridge i wzgórza',
+      title: 'Ella Sri Lanka | Most Dziewięciu Łuków i herbata',
       description:
-        'Zaplanuj Elle: Nine Arch Bridge, Little Adams Peak i herbata na dzień lub kilka dni. z kierowcą. Zapytaj o bezpłatna ofertę. Zapytaj o ofertę.',
-      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adams Peak, wycieczka prywatna Ella',
+        'Ella: most Dziewięciu Łuków, Little Adam’s Peak, Ella Rock i widokowy pociąg. Prywatna wycieczka z kierowcą, rezerwuj bezpośrednio, bezpłatna wycena.',
+      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adam’s Peak, Ella Rock, pociąg Kandy Ella, prywatna wycieczka Ella',
     },
     destYala: {
-      title: 'Park narodowy Yala | Wskazówki prywatnego safari',
+      title: 'Safari w Yala | Lamparty w prywatnym dżipie',
       description:
-        'Jeep safari w Yala na wycieczce prywatnej: szanse na lamparta, godziny bram i połączenie z Ella lub wybrzeżem. Zapytaj o ofertę. Planuj ze spokojem.',
-      keywords: 'Yala park narodowy, safari Yala, lampart Sri Lanka, prywatne safari',
+        'Safari w Yala z kierowcą i tropicielem: szanse na lamparty, najlepszy sezon i połączenie z Ellą lub południowym wybrzeżem. Rezerwuj bezpośrednio.',
+      keywords: 'Park Narodowy Yala, safari Yala, safari lamparty Sri Lanka, dżip safari Yala, prywatne safari Yala',
     },
     destKandy: {
-      title: 'Kandy Sri Lanka | Świątynia Zebu przewodnik',
+      title: 'Kandy Sri Lanka | Świątynia Zęba i wycieczka',
       description:
-        'Odkryj Kandy: Świątynia Zęba, jezioro i wrota wzgórz na prywatnych objazdach Sri Lanki z kierowcą. Praktyczne wskazówki. Zapytaj o ofertę już dziś.',
-      keywords: 'Kandy Sri Lanka, Świątynia Zebu, wycieczka prywatna Kandy, wzgórza',
+        'Kandy: Świątynia Zęba Buddy, jezioro, ogród botaniczny i festiwal Perahera. Prywatna wycieczka z kierowcą, rezerwuj bezpośrednio, bezpłatna wycena.',
+      keywords: 'Kandy Sri Lanka, Świątynia Zęba Kandy, co zobaczyć w Kandy, Kandy wycieczka jednodniowa, Esala Perahera',
     },
     destDambulla: {
-      title: 'Dambulla | Przewodnik po Złotej Świątyni jaskiniowej',
+      title: 'Dambulla | Świątynia Jaskiniowa z kierowcą',
       description:
-        'Odwiedź wpisaną na listę UNESCO świątynię jaskiniową w Dambulli: malowidła, posągi Buddy, wskazówki wejścia i połączenie z Sigiriya w Trójkącie Kulturowym.',
-      keywords: 'świątynia w Dambulli, Złota Świątynia Dambulla, Dambulla Sri Lanka',
+        'Świątynia Jaskiniowa w Dambulli prywatnie: pięć jaskiń, posągi Buddy i połączenie z Sigiriyą. Rezerwuj bezpośrednio, bezpłatna wycena od lokalnego zespołu.',
+      keywords: 'świątynia jaskiniowa Dambulla, Dambulla Sri Lanka, jaskinie Dambulla, Dambulla Sigiriya wycieczka',
     },
     destGalle: {
-      title: 'Fort Galle Sri Lanka | Południowe wybrzeże',
+      title: 'Fort Galle | Południowe wybrzeże z kierowcą',
       description:
-        'Fort Galle, latarnia i plazze południa w jednodniowce lub wielodniowym objazdzie z kierowcą. Spokojne tempo. Zapytaj o ofertę. Trasy na miarę.',
-      keywords: 'Fort Galle, Galle Sri Lanka, południe prywatnie, wycieczka Galle',
+        'Fort Galle z kierowcą: mury, latarnia i południowe wybrzeże. Wycieczka jednodniowa lub część trasy, rezerwuj bezpośrednio z lokalnym zespołem.',
+      keywords: 'Fort Galle, Galle Sri Lanka, Galle wycieczka jednodniowa, południowe wybrzeże Sri Lanka, co zobaczyć w Galle',
     },
     guideBestTime: {
       title: 'Najlepszy czas na Sri Lanke | Przewodnik sezonów',
@@ -995,70 +1017,76 @@ export const pl: Dict = {
       keywords: 'polityka prywatności',
     },
     destColombo: {
-      title: 'Kolombo Sri Lanka | Lotnisko CMB, miasto i pierwsza noc',
+      title: 'Kolombo Sri Lanka | Lotnisko CMB i pierwsza noc',
       description:
-        'Kolombo i lotnisko Sri Lanka (CMB): miasto vs Katunayake, Negombo na pierwsza noc po locie z Warszawy.',
-      keywords: 'colombo Sri Lanka, Kolombo, lotnisko Sri Lanka, CMB',
+        'Kolombo i lotnisko CMB: miasto albo Negombo na pierwszą noc, czasy transferu i wskazówki. Zarezerwuj bezpośrednio prywatny transfer z lotniska.',
+      keywords: 'Kolombo Sri Lanka, lotnisko Kolombo, transfer CMB, co zobaczyć w Kolombo, prywatny transfer z lotniska Sri Lanka',
     },
     destNegombo: {
-      title: 'Negombo Sri Lanka | Plaża przy lotnisku Colombo',
+      title: 'Negombo Sri Lanka | Plaża przy lotnisku',
       description:
-        'Negombo Sri Lanka: 20 do 40 minut od CMB, laguna i pierwsza noc przed Sigiriya lub zachodnim wybrzeżem.',
-      keywords: 'negombo Sri Lanka, Negombo, lotnisko Colombo Negombo',
+        'Negombo na pierwszą noc po przylocie: od 20 do 40 minut od lotniska. Prywatny transfer i wycieczka z kierowcą, rezerwuj bezpośrednio, bezpłatna wycena.',
+      keywords: 'Negombo Sri Lanka, Negombo lotnisko, pierwsza noc Sri Lanka, plaża Negombo, transfer Negombo',
     },
     destBentota: {
       title: 'Bentota Sri Lanka | Plaża zachodniego wybrzeża',
       description:
-        'Bentota, Ahungalla i Waskaduwa: plaża zachodu z prywatnym kierowca do Galle i Mirissa. Nie jest to pakiet hotelu Club Bentota.',
-      keywords: 'bentota Sri Lanka, Bentota, Ahungalla, plażę Sri Lanka',
+        'Bentota: plaża, rzeka i hotele zachodniego wybrzeża, najlepszy sezon i dojazd z lotniska. Prywatna wycieczka z kierowcą, rezerwuj bezpośrednio.',
+      keywords: 'Bentota Sri Lanka, plaża Bentota, zachodnie wybrzeże Sri Lanka, wakacje na plaży Bentota, plaże Sri Lanka',
     },
     destMirissa: {
-      title: 'Mirissa Sri Lanka | Plaża i sezon wielorybów',
+      title: 'Mirissa | Obserwacja wielorybów i plaże',
       description:
-        'Mirissa: plaża, sezon whale watching i połączenie z Galle lub pobytem na południu. z kierowcą. Zapytaj o bezpłatna ofertę. Elastyczne prywatne tempo.',
-      keywords: 'Mirissa Sri Lanka, plaża Mirissa, wieloryby Mirissa, południe tour',
+        'Obserwacja wielorybów w Mirissie od listopada do kwietnia, plaża i Coconut Tree Hill. Południowe wybrzeże z prywatnym kierowcą, rezerwuj bezpośrednio.',
+      keywords: 'obserwacja wielorybów Mirissa, Mirissa Sri Lanka, plaża Mirissa, wieloryby Sri Lanka, wycieczka południowe wybrzeże',
     },
     destWeligama: {
-      title: 'Weligama Sri Lanka | Surf i zatoka południa',
+      title: 'Weligama Sri Lanka | Surfing dla początkujących',
       description:
-        'Weligama między Galle a Mirissa: nauka surfingu i finisz plaży prywatnej wycieczki. Tangalle jest spokojniejsza opcja dalej na wschód.',
-      keywords: 'weligama Sri Lanka, Weligama, Tangalle Sri Lanka, surf',
+        'Weligama między Galle a Mirissą: surfing dla początkujących, sezon i rybacy na palach. Południowe wybrzeże z prywatnym kierowcą, rezerwuj bezpośrednio.',
+      keywords: 'Weligama Sri Lanka, surfing Weligama, lekcje surfingu Sri Lanka, wycieczka południowe wybrzeże, rybacy na palach',
     },
     destHiriketiya: {
-      title: 'Hiriketiya Sri Lanka | Zatoka surfingowa na południu',
-      description: 'Hiriketiya koło Dikwella to oslonieta zatoka, szkoły surfingu, kawiarnie i spokojny wypoczynek nad morzem.',
-      keywords: 'Hiriketiya Sri Lanka, zatoka Hiriketiya, surf Sri Lanka',
+      title: 'Hiriketiya Sri Lanka | Zatoka surferów na południu',
+      description:
+        'Hiriketiya: mała zatoka surferów koło Dikwelli z kawiarniami i falami. Najlepszy sezon i dojazd. Południe z kierowcą, rezerwuj bezpośrednio.',
+      keywords: 'Hiriketiya Sri Lanka, surfing Hiriketiya, Hiri Beach, południowe wybrzeże Sri Lanka, surfing Sri Lanka',
     },
     destNuwaraEliya: {
-      title: 'Nuwara Eliya Sri Lanka | Wyżyna herbaciana',
-      description: 'Nuwara Eliya między Kandy a Ellą: nocleg w krainie herbaty na prywatnej wycieczce.',
-      keywords: 'Nuwara Eliya Sri Lanka, kraina herbaty, wycieczka Nuwara Eliya',
+      title: 'Nuwara Eliya | Kraj herbaty i Horton Plains',
+      description:
+        'Nuwara Eliya: plantacje herbaty, Horton Plains i World’s End. Prywatna wycieczka z kierowcą po górach, rezerwuj bezpośrednio, bezpłatna wycena.',
+      keywords: 'Nuwara Eliya Sri Lanka, kraj herbaty Sri Lanka, Horton Plains, World’s End, wycieczka w góry',
     },
     destAnuradhapura: {
-      title: 'Anuradhapura Sri Lanka | Święte miasto Trójkąta Kulturowego',
-      description: 'Zwiedzanie Anuradhapury z prywatnym kierowcą w Trójkącie Kulturowym.',
-      keywords: 'Anuradhapura Sri Lanka, Trójkąt Kulturowy, wycieczka Anuradhapura',
+      title: 'Anuradhapura Sri Lanka | Święte miasto prywatnie',
+      description:
+        'Anuradhapura z kierowcą: drzewo Bodhi, białe dagoby i Mihintale, czas zwiedzania i strój. Trójkąt Kulturowy prywatnie, rezerwuj bezpośrednio.',
+      keywords: 'Anuradhapura Sri Lanka, co zobaczyć w Anuradhapurze, Trójkąt Kulturowy wycieczka, Mihintale, Sri Maha Bodhi',
     },
     destPolonnaruwa: {
-      title: 'Polonnaruwa Sri Lanka | Średniowieczne ruiny',
-      description: 'Zwiedzanie ruin Polonnaruwy z prywatnym kierowcą w Trójkącie Kulturowym.',
-      keywords: 'Polonnaruwa Sri Lanka, Trójkąt Kulturowy, wycieczka Polonnaruwa',
+      title: 'Polonnaruwa Sri Lanka | Ruiny z kierowcą',
+      description:
+        'Ruiny Polonnaruwy z kierowcą: Gal Vihara, pałac królewski i słonie w Minneriya. Trójkąt Kulturowy prywatnie, rezerwuj bezpośrednio, bezpłatna wycena.',
+      keywords: 'Polonnaruwa Sri Lanka, ruiny Polonnaruwa, Gal Vihara, Trójkąt Kulturowy wycieczka, safari Minneriya',
     },
     destTrincomalee: {
-      title: 'Trincomalee Sri Lanka | Plażę wschodniego wybrzeża',
+      title: 'Trincomalee Sri Lanka | Plaże wschodniego wybrzeża',
       description:
-        'Trincomalee i Nilaveli: wschód od maja do września, gdy zachód i południe biorą monsun (pora deszczowa).',
-      keywords: 'Trincomalee Sri Lanka, wschodnie wybrzeże, plażę Sri Lanka',
+        'Trincomalee, Nilaveli i Uppuveli: plaże, Pigeon Island i najlepszy sezon od maja do września. Prywatna wycieczka z kierowcą, rezerwuj bezpośrednio.',
+      keywords: 'Trincomalee Sri Lanka, plaża Nilaveli, Uppuveli, wschodnie wybrzeże Sri Lanka, Pigeon Island',
     },
     destArugamBay: {
-      title: 'Arugam Bay Sri Lanka | Surf na wschodnim wybrzeżu',
-      description: 'Arugam Bay, miejscowość surfingowa na wschodzie, z prywatnym transferem po safari lub zabytkach.',
-      keywords: 'Arugam Bay Sri Lanka, surf wschód, Arugam Bay',
+      title: 'Arugam Bay Sri Lanka | Surfing na wschodzie',
+      description:
+        'Arugam Bay: miejsca do surfowania, park Kumana i najlepszy sezon od maja do września. Prywatna wycieczka z kierowcą, rezerwuj bezpośrednio, bezpłatna wycena.',
+      keywords: 'Arugam Bay Sri Lanka, surfing Arugam Bay, wschodnie wybrzeże Sri Lanka, Park Narodowy Kumana, surfing Sri Lanka',
     },
     destKalpitiya: {
-      title: 'Kalpitiya Sri Lanka | Laguna, delfiny i kitesurfing',
-      description: 'Laguna Kalpitiya, delfiny i kitesurfing, z prywatnym transferem z Negombo.',
-      keywords: 'Kalpitiya Sri Lanka, delfiny Kalpitiya, laguna zachód',
+      title: 'Kalpitiya Sri Lanka | Kitesurfing i delfiny',
+      description:
+        'Kalpitiya: kitesurfing na lagunie, rejsy z delfinami i safari w Wilpattu. Dojazd z Negombo. Prywatna wycieczka z kierowcą, rezerwuj bezpośrednio.',
+      keywords: 'Kalpitiya Sri Lanka, kitesurfing Sri Lanka, delfiny Kalpitiya, safari Wilpattu, północno zachodnie wybrzeże Sri Lanka',
     },
     guideWhaleWatching: {
       title: 'Obserwacja wielorybów Sri Lanka | Mirissa',
@@ -1142,49 +1170,58 @@ export const pl: Dict = {
       keywords: 'Sri Lanka UK, wycieczka prywatna z kierowcą, podróż z Wielkiej Brytanii',
     },
     marketAustria: {
-      title: 'Wycieczki Sri Lanka z Austrii | Prywatny kierowca',
-      description: 'Prywatna wycieczka dla gości z Austrii, z kierowcą przewodnikiem na wyspie.',
-      keywords: 'wycieczka Sri Lanka Austria, prywatna podróż, kierowca',
+      title: 'Sri Lanka z Austrii | Prywatna wycieczka',
+      description:
+        'Prywatna wycieczka po Sri Lance z Austrii: lot, wjazd, najlepszy sezon i pomysły na trasę z lokalnym kierowcą. Elastyczny plan, bezpłatna wycena.',
+      keywords: 'Sri Lanka z Austrii, wycieczka z kierowcą',
     },
     marketSwitzerland: {
-      title: 'Wycieczki Sri Lanka ze Szwajcarii | Prywatny kierowca',
-      description: 'Prywatna wycieczka dla gości ze Szwajcarii, z przyjazdem do Colombo i elastyczną trasą.',
-      keywords: 'wycieczka Sri Lanka Szwajcaria, prywatna podróż, kierowca',
+      title: 'Sri Lanka ze Szwajcarii | Prywatna wycieczka',
+      description:
+        'Prywatna wycieczka po Sri Lance ze Szwajcarii: lot, wjazd, najlepszy sezon i pomysły na trasę z lokalnym kierowcą. Elastyczny plan, bezpłatna wycena.',
+      keywords: 'Sri Lanka ze Szwajcarii, wycieczka z kierowcą',
     },
     monthJanuary: {
-      title: 'Sri Lanka w styczniu | Pogoda i wskazówki',
-      description: 'Sri Lanka w styczniu: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka styczniu, pogoda Sri Lanka styczniu, wycieczka styczniu',
+      title: 'Sri Lanka w styczniu | Pogoda i porady',
+      description:
+        'Sri Lanka w styczniu: pogoda w regionach, święta, safari i wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w styczniu, pogoda Sri Lanka w styczniu, wycieczka Sri Lanka w styczniu',
     },
     monthFebruary: {
-      title: 'Sri Lanka w lutym | Pogoda i wskazówki',
-      description: 'Sri Lanka w lutym: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka lutym, pogoda Sri Lanka lutym, wycieczka lutym',
+      title: 'Sri Lanka w lutym | Pogoda i porady',
+      description:
+        'Sri Lanka w lutym: pogoda według regionów, święta, safari i sezon na wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w lutym, pogoda Sri Lanka w lutym, wycieczka Sri Lanka w lutym',
     },
     monthMarch: {
-      title: 'Sri Lanka w marcu | Pogoda i wskazówki',
-      description: 'Sri Lanka w marcu: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka marcu, pogoda Sri Lanka marcu, wycieczka marcu',
+      title: 'Sri Lanka w marcu | Pogoda i porady',
+      description:
+        'Sri Lanka w marcu: pogoda według regionów, święta, safari i sezon na wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w marcu, pogoda Sri Lanka w marcu, wycieczka Sri Lanka w marcu',
     },
     monthApril: {
-      title: 'Sri Lanka w kwietniu | Pogoda i wskazówki',
-      description: 'Sri Lanka w kwietniu: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka kwietniu, pogoda Sri Lanka kwietniu, wycieczka kwietniu',
+      title: 'Sri Lanka w kwietniu | Pogoda i porady',
+      description:
+        'Sri Lanka w kwietniu: pogoda w regionach, święta, safari i wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w kwietniu, pogoda Sri Lanka w kwietniu, wycieczka Sri Lanka w kwietniu',
     },
     monthMay: {
-      title: 'Sri Lanka w maju | Pogoda i wskazówki',
-      description: 'Sri Lanka w maju: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka maju, pogoda Sri Lanka maju, wycieczka maju',
+      title: 'Sri Lanka w maju | Pogoda i porady',
+      description:
+        'Sri Lanka w maju: pogoda według regionów, święta, safari i sezon na wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w maju, pogoda Sri Lanka w maju, wycieczka Sri Lanka w maju',
     },
     monthJune: {
-      title: 'Sri Lanka w czerwcu | Pogoda i wskazówki',
-      description: 'Sri Lanka w czerwcu: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka czerwcu, pogoda Sri Lanka czerwcu, wycieczka czerwcu',
+      title: 'Sri Lanka w czerwcu | Pogoda i porady',
+      description:
+        'Sri Lanka w czerwcu: pogoda według regionów, święta, safari i sezon na wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w czerwcu, pogoda Sri Lanka w czerwcu, wycieczka Sri Lanka w czerwcu',
     },
     monthJuly: {
-      title: 'Sri Lanka w lipcu | Pogoda i wskazówki',
-      description: 'Sri Lanka w lipcu: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka lipcu, pogoda Sri Lanka lipcu, wycieczka lipcu',
+      title: 'Sri Lanka w lipcu | Pogoda i porady',
+      description:
+        'Sri Lanka w lipcu: pogoda według regionów, święta, safari i sezon na wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w lipcu, pogoda Sri Lanka w lipcu, wycieczka Sri Lanka w lipcu',
     },
     monthAugust: {
       title: 'Sri Lanka w sierpniu | Pogoda, wschód i Trójkąt Kulturowy',
@@ -1193,24 +1230,28 @@ export const pl: Dict = {
       keywords: 'Sri Lanka sierpień, pogoda Sri Lanka sierpień, kiedy jechać sierpień',
     },
     monthSeptember: {
-      title: 'Sri Lanka w wrześniu | Pogoda i wskazówki',
-      description: 'Sri Lanka w wrześniu: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka wrześniu, pogoda Sri Lanka wrześniu, wycieczka wrześniu',
+      title: 'Sri Lanka we wrześniu | Pogoda i porady',
+      description:
+        'Sri Lanka we wrześniu: pogoda w regionach, święta, safari i wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka we wrześniu, pogoda Sri Lanka we wrześniu, wycieczka Sri Lanka we wrześniu',
     },
     monthOctober: {
-      title: 'Sri Lanka w październiku | Pogoda i wskazówki',
-      description: 'Sri Lanka w październiku: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka październiku, pogoda Sri Lanka październiku, wycieczka październiku',
+      title: 'Sri Lanka w październiku | Pogoda i porady',
+      description:
+        'Sri Lanka w październiku: pogoda w regionach, święta, safari i wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w październiku, pogoda Sri Lanka w październiku, wycieczka Sri Lanka w październiku',
     },
     monthNovember: {
-      title: 'Sri Lanka w listopadzie | Pogoda i wskazówki',
-      description: 'Sri Lanka w listopadzie: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka listopadzie, pogoda Sri Lanka listopadzie, wycieczka listopadzie',
+      title: 'Sri Lanka w listopadzie | Pogoda i porady',
+      description:
+        'Sri Lanka w listopadzie: pogoda w regionach, święta, safari i wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w listopadzie, pogoda Sri Lanka w listopadzie, wycieczka Sri Lanka w listopadzie',
     },
     monthDecember: {
-      title: 'Sri Lanka w grudniu | Pogoda i wskazówki',
-      description: 'Sri Lanka w grudniu: regiony, pogoda i pomysły na prywatną wycieczkę z kierowcą.',
-      keywords: 'Sri Lanka grudniu, pogoda Sri Lanka grudniu, wycieczka grudniu',
+      title: 'Sri Lanka w grudniu | Pogoda i porady',
+      description:
+        'Sri Lanka w grudniu: pogoda według regionów, święta, safari i sezon na wieloryby oraz pomysły na prywatną wycieczkę z kierowcą. Zapytaj o bezpłatną ofertę.',
+      keywords: 'Sri Lanka w grudniu, pogoda Sri Lanka w grudniu, wycieczka Sri Lanka w grudniu',
     },
     terms: {
       title: 'Regulamin | Sundown Tours Sri Lanka',

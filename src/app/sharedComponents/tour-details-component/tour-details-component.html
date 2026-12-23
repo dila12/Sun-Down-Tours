@@ -46,6 +46,10 @@
         </div>
       </div>
     </div>
+    <div class="tour-hero-cta" *ngIf="showBooking">
+      <button type="button" class="tour-hero-cta__quote" (click)="onHeroQuote()">{{ heroQuoteLabel }}</button>
+      <a class="tour-hero-cta__wa" [href]="whatsappTourUrl" target="_blank" rel="noopener noreferrer">{{ heroWhatsAppLabel }}</a>
+    </div>
   </div>
 </div>
 
@@ -201,6 +205,8 @@
         </div>
       </div>
     </div>
+
+    <app-guest-reviews [tour]="tour?.filecode ?? 'none'" />
 
     <section *ngIf="relatedGraph" class="tour-explore-panel mt-4 mb-5" aria-labelledby="tour-explore-heading">
       <h2 id="tour-explore-heading" class="h4 text-primary mb-2">{{ 'common.tourUi.exploreGraphTitle' | t }}</h2>

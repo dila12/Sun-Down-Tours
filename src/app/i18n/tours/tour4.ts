@@ -7,11 +7,11 @@ import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
  */
 export const TOUR4: TourContent = {
   en: {
-    title: '4 Day Sri Lanka Private Tour | Kandy, Ella, Yala & South Coast',
+    title: '4 Day Sri Lanka Private Tour | Kandy, Ella, Yala and South Coast',
     description:
       'Explore Sri Lanka in 4 unforgettable days including Kandy cultural heritage, Ella hill country, Yala safari adventure and the stunning southern coastline.',
     duration: '4 Days',
-    persons: '1-20 Persons',
+    persons: '1 to 20 Persons',
     filecode: '4-day-sri-lanka-tour',
     overview:
       'Discover Sri Lanka’s perfect combination of culture, scenic beauty, wildlife and coastal charm in this 4 day private tour. Visit the sacred city of Kandy, experience the breathtaking hill country of Ella, enjoy a thrilling safari in Yala National Park and explore the historic Galle Fort before your airport drop.',
@@ -19,7 +19,7 @@ export const TOUR4: TourContent = {
     itinerary: [
       {
         day: 1,
-        title: 'Airport / Hotel  Kandy Cultural Experience',
+        title: 'Airport / Hotel, Kandy Cultural Experience',
         activities: [
           {
             type: 'Wildlife Experience',
@@ -50,15 +50,15 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Overnight Stay Topez Hotel in Kandy', icon: 'fa-hotel', color: '#16a085' },
-            description: 'Stay overnight in a comfortable star class hotel in Kandy on a half  Board basis.',
+            title: { title: 'Overnight Stay Topaz Hotel in Kandy', icon: 'fa-hotel', color: '#16a085' },
+            description: 'Stay overnight in a comfortable star class hotel in Kandy on a half board basis.',
             extra: ['Dinner Included', 'Private Room'],
           },
         ],
       },
       {
         day: 2,
-        title: 'Kandy  Ella Hill Country Journey',
+        title: 'Kandy, Ella Hill Country Journey',
         activities: [
           {
             type: 'Nature',
@@ -93,14 +93,14 @@ export const TOUR4: TourContent = {
               icon: 'fa-hotel',
               color: '#16a085',
             },
-            description: 'Overnight stay in a scenic hill country hotel on half  Board basis.',
-            extra: ['Breakfast & Dinner Included', 'Private Room'],
+            description: 'Overnight stay in a scenic hill country hotel on half board basis.',
+            extra: ['Breakfast and Dinner Included', 'Private Room'],
           },
         ],
       },
       {
         day: 3,
-        title: 'Ella  Yala Wildlife Safari',
+        title: 'Ella, Yala Wildlife Safari',
         activities: [
           {
             type: 'Waterfall',
@@ -125,14 +125,14 @@ export const TOUR4: TourContent = {
           {
             type: 'Accommodation',
             title: { title: 'Overnight Stay in Yala', icon: 'fa-hotel', color: '#16a085' },
-            description: 'Overnight stay in a comfortable safari area hotel with half  Board.',
-            extra: ['Breakfast & Dinner Included'],
+            description: 'Overnight stay in a comfortable safari area hotel with half board.',
+            extra: ['Breakfast and Dinner Included'],
           },
         ],
       },
       {
         day: 4,
-        title: 'Yala  Galle  Bentota  Airport',
+        title: 'Yala, Galle, Bentota, Airport',
         activities: [
           {
             type: 'Beach Visit',
@@ -159,7 +159,7 @@ export const TOUR4: TourContent = {
     includes: PACKAGE_INCLUDES.en,
     excludes: PACKAGE_EXCLUDES.en,
     seoIntro:
-      'Four days is the sweet spot when you want Sri Lanka\'s greatest hits without a full week commitment. This private round tour links the sacred lake city of Kandy, Ella\'s misty ridges and Nine Arches Bridge, a Yala National Park jeep safari for elephants and leopards, and the colonial charm of Galle Fort on the south coast all with one English speaking chauffeur and unlimited mileage. Sundown Tours paces the driving so you enjoy Peradeniya Gardens and tea country viewpoints rather than rushing between checkpoints. Hotels are arranged on half  board in star class properties; entrance fees and lunches stay flexible so you choose which temples, parks and restaurants matter most. Ideal as a standalone holiday or as a focused add on before a beach extension.',
+      'Four days is the sweet spot when you want Sri Lanka\'s greatest hits without a full week commitment. This private round tour links the sacred lake city of Kandy, Ella\'s misty ridges and Nine Arch Bridge, a Yala National Park jeep safari for elephants and leopards, and the colonial charm of Galle Fort on the south coast, all with one English speaking chauffeur and unlimited mileage. Sundown Tours paces the driving so you enjoy Peradeniya Gardens and tea country viewpoints rather than rushing between checkpoints. Hotels are arranged on half board in star class properties; entrance fees and lunches stay flexible so you choose which temples, parks and restaurants matter most. Ideal as a standalone holiday or as a focused add on before a beach extension.',
     highlights: [
       'Kandy Sacred Tooth Relic Temple, cultural dance show and lake viewpoints',
       'Ella Nine Arch Bridge, tea factory visit and scenic hill country drives',
@@ -167,6 +167,10 @@ export const TOUR4: TourContent = {
       'Galle Fort UNESCO walk and Madu River mangrove boat safari',
       'Private air conditioned vehicle with professional driver guide throughout',
     ],
+    whoIsFor:
+      'Ideal for first time visitors, couples and families who want hill country, a safari and the south coast in four days without committing to a full week. Moderate fitness helps for Little Adam’s Peak and the stops around Ella; we adjust the pace for seniors on request.',
+    bestTimeNote:
+      'Year round, but December to April brings the driest weather to Yala and the south coast, and January to March gives the clearest views around Ella. We check park closures and swap Yala for Udawalawe if needed.',
     faq: [
       {
         q: 'Can this 4 day tour start from Colombo or only the airport?',
@@ -174,51 +178,63 @@ export const TOUR4: TourContent = {
       },
       {
         q: 'Is Yala National Park always open on the itinerary?',
-        a: 'Yala closes briefly for maintenance each year, usually around September. If your dates coincide, we substitute Udawalawe or another park with strong elephant sightings at no change to the tour structure.',
+        a: 'Yala closes briefly for maintenance each year, usually around September. If your dates coincide, we substitute Udawalawe or another park with strong elephant sightings with no change to the tour structure.',
       },
       {
         q: 'Does the price include hotels and safari jeep fees?',
-        a: 'half board hotel accommodation and your private vehicle with driver are included. National park entrance tickets, safari jeep hire and activity fees are paid locally so you can tailor optional extras.',
+        a: 'Half board hotel accommodation and your private vehicle with driver are included. National park entrance tickets, safari jeep hire and activity fees are paid locally so you can tailor optional extras.',
       },
-    ],
+      {
+        q: 'How do I book this 4 day Sri Lanka private tour directly?',
+        a: 'Send your travel dates, group size and preferred hotel level through the booking form, WhatsApp or email. Our local team replies with a clear price and a tailor made plan, and you book directly with us, with no middlemen.',
+      },
+],
   },
   de: {
-    title: 'Sri Lanka Privatreise  4 Tage | Kandy, Ella, Yala & Südküste',
+    title: '4 Tage Sri Lanka Privatrundreise | Kandy, Ella, Yala und Südküste',
     description:
-      'Erleben Sie Sri Lanka in 4 unvergesslichen Tagen mit dem Kulturerbe von Kandy, dem Hügelland von Ella, einem spannenden Safari Abenteuer in Yala und der traumhaften Südküste.',
+      'Erleben Sie Sri Lanka in 4 unvergesslichen Tagen mit dem Kulturerbe von Kandy, dem Hügelland von Ella, einem spannenden Safariabenteuer in Yala und der traumhaften Südküste.',
     duration: '4 Tage',
-    persons: '1-20 Personen',
-    tourType: 'Privatreise',
+    persons: '1 bis 20 Personen',
+    tourType: 'Privatrundreise',
     overview:
-      'Entdecken Sie auf dieser 4 tägigen Privatreise die perfekte Mischung aus Kultur, Landschaft, Tierwelt und Küstenzauber Sri Lankas. Besuchen Sie die heilige Stadt Kandy, erleben Sie das atemberaubende Hügelland von Ella, geniessen Sie eine spannende Safari im Yala Nationalpark und erkunden Sie das historische Galle Fort vor Ihrem Transfer zum Flughafen.',
+      'Entdecken Sie auf dieser Privatrundreise über 4 Tage die perfekte Mischung aus Kultur, Landschaft, Tierwelt und Küstenzauber Sri Lankas. Besuchen Sie die heilige Stadt Kandy, erleben Sie das atemberaubende Hügelland von Ella, genießen Sie eine spannende Safari im Yala Nationalpark und erkunden Sie das historische Galle Fort vor Ihrem Transfer zum Flughafen.',
     includes: PACKAGE_INCLUDES.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
-      'Vier Tage sind der ideale Zeitrahmen, um die Höhepunkte Sri Lankas zu erleben, ohne sich für eine ganze Woche zu binden. Diese private Rundreise verbindet die heilige Seenstadt Kandy, die nebligen Hügel von Ella mit der Nine Arches Bridge, eine Jeep Safari im Yala Nationalpark auf der Suche nach Elefanten und Leoparden sowie den kolonialen Charme des Galle Forts an der Südküste  alles mit einem englischsprachigen Chauffeur und unbegrenzter Kilometerleistung. Sundown Tours plant die Fahrzeiten so, dass Sie die Peradeniya Garten und die Aussichtspunkte im Teeland geniessen können, statt zwischen den Stationen zu hetzen. Die Hotels werden auf Halbpension in Häusern gehobener Kategorie gebucht; Eintrittsgebühren und Mittagessen bleiben flexibel, sodass Sie selbst entscheiden, welche Tempel, Parks und Restaurants Ihnen am wichtigsten sind. Ideal als eigenständiger Urlaub oder als gezielte Ergänzung vor einer Strandverlängerung.',
+      'Vier Tage sind der ideale Zeitrahmen, um die Höhepunkte Sri Lankas zu erleben, ohne sich für eine ganze Woche zu binden. Diese private Rundreise verbindet die heilige Seestadt Kandy, die nebligen Hügel von Ella mit der Nine Arch Bridge, eine Jeepsafari im Yala Nationalpark auf der Suche nach Elefanten und Leoparden sowie den kolonialen Charme des Galle Forts an der Südküste, alles mit einem englischsprachigen Chauffeur und unbegrenzter Kilometerleistung. Sundown Tours plant die Fahrzeiten so, dass Sie die Botanischen Gärten von Peradeniya und die Aussichtspunkte im Teeland genießen können, statt zwischen den Stationen zu hetzen. Die Hotels werden auf Halbpension in Häusern gehobener Kategorie gebucht; Eintrittsgebühren und Mittagessen bleiben flexibel, sodass Sie selbst entscheiden, welche Tempel, Parks und Restaurants Ihnen am wichtigsten sind. Ideal als eigenständiger Urlaub oder als gezielte Ergänzung vor einer Strandverlängerung.',
     highlights: [
       'Zahntempel in Kandy, kulturelle Tanzshow und Aussichtspunkte am See',
       'Nine Arch Bridge in Ella, Besuch einer Teefabrik und malerische Fahrten durchs Hügelland',
       '4x4 Safari im Yala Nationalpark auf der Suche nach wilden Elefanten und Leoparden',
       'Spaziergang durch das UNESCO Galle Fort und Bootssafari durch die Mangroven des Madu Flusses',
-      'Privates klimatisiertes Fahrzeug mit professionellem Fahrer Guide während der gesamten Reise',
+      'Privates klimatisiertes Fahrzeug mit professionellem Fahrerguide während der gesamten Reise',
     ],
+    whoIsFor:
+      'Ideal für Erstbesucher, Paare und Familien, die in vier Tagen Bergland, Safari und Südküste erleben möchten, ohne gleich eine ganze Woche zu planen. Eine moderate Fitness hilft beim Little Adam’s Peak und bei den Stopps rund um Ella; auf Wunsch passen wir das Tempo für Senioren an.',
+    bestTimeNote:
+      'Die Reise ist ganzjährig möglich. Von Dezember bis April ist das Wetter im Yala Nationalpark und an der Südküste am trockensten, von Januar bis März sind die Aussichten rund um Ella am klarsten. Wir prüfen Parkschließungen und tauschen Yala bei Bedarf gegen Udawalawe.',
     faq: [
       {
-        q: 'Kann diese 4 tägige Tour in Colombo starten oder nur am Flughafen?',
+        q: 'Kann diese Tour über 4 Tage in Colombo starten oder nur am Flughafen?',
         a: 'Beides ist möglich. Wir holen Sie am Flughafen Bandaranaike oder in jedem Hotel in Colombo bzw. an der Westküste ab und bringen Sie am 4. Tag zum Flughafen oder an Ihren gewünschten Zielort zurück.',
       },
       {
         q: 'Ist der Yala Nationalpark im Reiseverlauf immer geöffnet?',
-        a: 'Yala schliesst jedes Jahr kurzzeitig für Wartungsarbeiten, meist im September. Fällt Ihre Reise in diesen Zeitraum, weichen wir ohne Änderung des Reiseablaufs auf Udawalawe oder einen anderen Park mit guten Elefantensichtungen aus.',
+        a: 'Yala schließt jedes Jahr kurzzeitig für Wartungsarbeiten, meist im September. Fällt Ihre Reise in diesen Zeitraum, weichen wir ohne Änderung des Reiseablaufs auf Udawalawe oder einen anderen Park mit guten Elefantensichtungen aus.',
       },
       {
-        q: 'Sind Hotels und Safari Jeep Gebühren im Preis enthalten?',
-        a: 'Die Halbpension Unterkunft und Ihr privates Fahrzeug mit Fahrer sind inklusive. Eintrittsgebühren für Nationalparks, die Jeep Miete und Aktivitätsgebuhren werden vor Ort bezahlt, sodass Sie optionale Extras flexibel wahlen können.',
+        q: 'Sind Hotels und Safarigebühren im Preis enthalten?',
+        a: 'Die Unterkunft auf Halbpension und Ihr privates Fahrzeug mit Fahrer sind inklusive. Eintrittsgebühren für Nationalparks, die Jeepmiete und Aktivitätsgebühren werden vor Ort bezahlt, sodass Sie optionale Extras flexibel wählen können.',
       },
-    ],
+      {
+        q: 'Wie buche ich diese Privatrundreise über 4 Tage direkt?',
+        a: 'Senden Sie uns Reisedaten, Gruppengröße und gewünschte Hotelkategorie über das Buchungsformular, WhatsApp oder per Mail. Unser lokales Team antwortet mit einem klaren Preis und einem individuellen Plan. Sie buchen direkt bei uns, ohne Zwischenhändler.',
+      },
+],
     days: [
       {
-        title: 'Flughafen / Hotel  Kulturerlebnis in Kandy',
+        title: 'Flughafen / Hotel, Kulturerlebnis in Kandy',
         activities: [
           {
             type: 'Tiererlebnis',
@@ -246,83 +262,83 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Übernachtung im Topez Hotel in Kandy',
-            description: 'Übernachtung in einem komfortablen Sterne Hotel in Kandy auf Halbpension.',
+            title: 'Übernachtung im Topaz Hotel in Kandy',
+            description: 'Übernachtung in einem komfortablen 4 Sterne Hotel in Kandy auf Halbpension.',
             extra: ['Abendessen inklusive', 'Privatzimmer'],
           },
         ],
       },
       {
-        title: 'Kandy  Reise ins Hügelland von Ella',
+        title: 'Kandy, Reise ins Hügelland von Ella',
         activities: [
           {
             type: 'Natur',
             title: 'Royal Botanic Gardens Peradeniya',
             description:
-              'Spazieren Sie durch einen der schönsten botanischen Garten Asiens mit Orchideen, Palmen, Bambus und tropischen Pflanzen.',
+              'Spazieren Sie durch einen der schönsten botanischen Gärten Asiens mit Orchideen, Palmen, Bambus und tropischen Pflanzen.',
           },
           {
             type: 'Tee Erlebnis',
             title: 'Besuch der Glenloch Teefabrik',
             description:
-              'Erfahren Sie, wie der weltberühmte Ceylon Tee hergestellt wird, und geniessen Sie eine frische Tasse mit Blick auf die Teeplantagen.',
+              'Erfahren Sie, wie der weltberühmte Ceylon Tee hergestellt wird, und genießen Sie eine frische Tasse mit Blick auf die Teeplantagen.',
           },
           {
             type: 'Aussichtspunkt',
             title: 'Nine Arch Bridge',
             description:
-              'Besuchen Sie die berühmte Nine Arch Bridge aus der Kolonialzeit, umgeben von uppigem Grün und sanften Hügeln.',
+              'Besuchen Sie die berühmte Nine Arch Bridge aus der Kolonialzeit, umgeben von üppigem Grün und sanften Hügeln.',
           },
           {
             type: 'Wanderung',
             title: 'Little Adam’s Peak',
             description:
-              'Geniessen Sie eine leichte Wanderung mit Panoramablick auf den Ella Gap und die umliegende Berglandschaft.',
+              'Genießen Sie eine leichte Wanderung mit Panoramablick auf den Ella Gap und die umliegende Berglandschaft.',
           },
           {
             type: 'Unterkunft',
-            title: 'Übernachtung im Oak Ray Ella Gap Hotel oder ähnlich  Halbpension in Ella',
+            title: 'Übernachtung im Oak Ray Ella Gap Hotel oder ähnlich: Halbpension in Ella',
             description: 'Übernachtung in einem malerischen Hotel im Hügelland auf Halbpension.',
-            extra: ['Frühstück & Abendessen inklusive', 'Privatzimmer'],
+            extra: ['Frühstück und Abendessen inklusive', 'Privatzimmer'],
           },
         ],
       },
       {
-        title: 'Ella  Wildlife Safari in Yala',
+        title: 'Ella, Wildlife Safari in Yala',
         activities: [
           {
             type: 'Wasserfall',
             title: 'Ravana Wasserfälle',
             description:
-              'Halten Sie an den Ravana Wasserfällen, einem der malerischsten Wasserfälle Sri Lankas an der Strasse zwischen Ella und Wellawaya.',
+              'Halten Sie an den Ravana Wasserfällen, einem der malerischsten Wasserfälle Sri Lankas an der Straße zwischen Ella und Wellawaya.',
           },
           {
             type: 'Historische Stätte',
             title: 'Buduruwagala Tempel',
             description:
-              'Besuchen Sie diesen antiken Felsentempel mit beeindruckenden, in den Fels gemeisselten Buddha Statuen.',
+              'Besuchen Sie diesen antiken Felsentempel mit beeindruckenden, in den Fels gemeißelten Buddhastatuen.',
           },
           {
             type: 'Safari',
             title: 'Safari im Yala Nationalpark',
             description:
-              'Erleben Sie eine spannende Jeep Safari im Yala Nationalpark, Heimat von Leoparden, Elefanten, Krokodilen und einer vielfältigen Tierwelt.',
+              'Erleben Sie eine spannende Jeepsafari im Yala Nationalpark, Heimat von Leoparden, Elefanten, Krokodilen und einer vielfältigen Tierwelt.',
           },
           {
             type: 'Unterkunft',
             title: 'Übernachtung in Yala',
-            description: 'Übernachtung in einem komfortablen Hotel im Safari Gebiet mit Halbpension.',
-            extra: ['Frühstück & Abendessen inklusive'],
+            description: 'Übernachtung in einem komfortablen Hotel im Safarigebiet mit Halbpension.',
+            extra: ['Frühstück und Abendessen inklusive'],
           },
         ],
       },
       {
-        title: 'Yala  Galle  Bentota  Flughafen',
+        title: 'Yala, Galle, Bentota, Flughafen',
         activities: [
           {
             type: 'Strandbesuch',
             title: 'Mirissa Beach',
-            description: 'Entspannen Sie am Mirissa Beach oder geniessen Sie optional Whale Watching und die Kustenlandschaft.',
+            description: 'Entspannen Sie am Mirissa Beach oder genießen Sie optional Whale Watching und die Küstenlandschaft.',
           },
           {
             type: 'Kulturerbe',
@@ -333,204 +349,220 @@ export const TOUR4: TourContent = {
             type: 'Bootssafari',
             title: 'Bootssafari auf dem Madu Fluss',
             description:
-              'Geniessen Sie eine entspannte Bootsfahrt durch Mangroven und kleine Inseln in einem der artenreichsten Feuchtgebiete Sri Lankas.',
+              'Genießen Sie eine entspannte Bootsfahrt durch Mangroven und kleine Inseln in einem der artenreichsten Feuchtgebiete Sri Lankas.',
           },
         ],
       },
     ],
   },
   fr: {
-    title: 'Circuit Privé de 4 Jours au Sri Lanka | Kandy, Ella, Yala & Côte Sud',
-    description:
-      'Découvrez le Sri Lanka en 4 jours inoubliables : patrimoine culturel de Kandy, hauts plateaux d’Ella, safari palpitant à Yala et la magnifique côte sud.',
-    duration: '4 jours',
-    persons: '1 à 20 personnes',
-    tourType: 'Circuit',
-    overview:
-      'Découvrez la combinaison parfaite entre culture, paysages, faune et charme côtier du Sri Lanka lors de ce circuit privé de 4 jours. Visitez la ville sacrée de Kandy, explorez les hauts plateaux d’Ella à couper le souffle, profitez d’un safari palpitant dans le parc national de Yala et découvrez le fort historique de Galle avant votre transfert à l’aéroport.',
-    includes: PACKAGE_INCLUDES.fr,
-    excludes: PACKAGE_EXCLUDES.fr,
-    seoIntro:
-      'Quatre jours, c’est la durée idéale pour découvrir les incontournables du Sri Lanka sans s’engager sur une semaine entière. Ce circuit privé relie la ville sacrée au bord du lac de Kandy, les crêtes brumeuses d’Ella et le pont Nine Arches, un safari en jeep dans le parc national de Yala à la recherche d’éléphants et de léopards, ainsi que le charme colonial du fort de Galle sur la côte sud tout cela avec un chauffeur anglophone et un kilométrage illimité. Sundown Tours rythme les trajets pour que vous puissiez profiter des jardins de Peradeniya et des points de vue sur les plantations de the plutôt que de vous précipiter d’un site à l’autre. Les hôtels sont réserves en demi pension dans des établissements de standing ; les frais d’entrée et les déjeuners restent flexibles afin que vous choisissiez vous même les temples, parcs et restaurants qui vous tiennent le plus a coeur. Idéal comme séjour autonome ou comme complément avant une prolongation en bord de mer.',
-    highlights: [
-      'Temple de la Dent Sacrée à Kandy, spectacle de danse traditionnelle et points de vue sur le lac',
-      'Nine Arch Bridge à Ella, visite d’une fabrique de the et routes panoramiques dans les hauts plateaux',
-      'Safari en 4x4 dans le parc national de Yala à la recherche d’éléphants sauvages et de léopards',
-      'Balade dans le fort de Galle classe UNESCO et safari en bateau dans les mangroves de la rivière Madu',
-      'Véhicule privé climatisé avec chauffeur guide professionnel pendant tout le circuit',
-    ],
-    faq: [
+ title: 'Circuit privé de 4 jours au Sri Lanka | Kandy, Ella, Yala et côte sud',
+ description:
+ 'Découvrez le Sri Lanka en 4 jours inoubliables : patrimoine culturel de Kandy, hauts plateaux d’Ella, safari palpitant à Yala et la magnifique côte sud.',
+ duration: '4 jours',
+ persons: '1 à 20 personnes',
+ tourType: 'Circuit',
+ overview:
+ 'Découvrez la combinaison parfaite entre culture, paysages, faune et charme côtier du Sri Lanka lors de ce circuit privé de 4 jours. Visitez la ville sacrée de Kandy, explorez les hauts plateaux d’Ella à couper le souffle, profitez d’un safari palpitant dans le parc national de Yala et découvrez le fort historique de Galle avant votre transfert à l’aéroport.',
+ includes: PACKAGE_INCLUDES.fr,
+ excludes: PACKAGE_EXCLUDES.fr,
+ seoIntro:
+ 'Quatre jours, c’est la durée idéale pour découvrir les incontournables du Sri Lanka sans s’engager sur une semaine entière. Ce circuit privé relie la ville sacrée au bord du lac de Kandy, les crêtes brumeuses d’Ella et le pont Nine Arch, un safari en jeep dans le parc national de Yala à la recherche d’éléphants et de léopards, ainsi que le charme colonial du fort de Galle sur la côte sud, le tout avec un chauffeur anglophone et un kilométrage illimité. Sundown Tours rythme les trajets pour que vous puissiez profiter des jardins de Peradeniya et des points de vue sur les plantations de thé plutôt que de vous précipiter d’un site à l’autre. Nous réservons des hôtels de standing, petit déjeuner et dîner inclus ; les frais d’entrée et les déjeuners restent flexibles afin que vous choisissiez librement les temples, parcs et restaurants qui vous tiennent le plus à cœur. Idéal comme séjour autonome ou comme complément avant une prolongation en bord de mer.',
+ highlights: [
+ 'Temple de la Dent Sacrée à Kandy, spectacle de danse traditionnelle et points de vue sur le lac',
+ 'Nine Arch Bridge à Ella, visite d’une fabrique de thé et routes panoramiques dans les hauts plateaux',
+ 'Safari en 4x4 dans le parc national de Yala à la recherche d’éléphants sauvages et de léopards',
+ 'Balade dans le fort de Galle classé UNESCO et safari en bateau dans les mangroves de la rivière Madu',
+ 'Véhicule privé climatisé avec chauffeur guide professionnel pendant tout le circuit',
+ ],
+ whoIsFor:
+ 'Idéal pour les premiers voyageurs, les couples et les familles qui veulent des hauts plateaux, un safari et la côte sud en quatre jours, sans s’engager pour une semaine entière. Une forme physique modérée aide pour Little Adam’s Peak et les arrêts autour d’Ella ; nous adaptons le rythme pour les seniors sur demande.',
+ bestTimeNote:
+ 'Toute l’année, mais de décembre à avril offre le temps le plus sec à Yala et sur la côte sud, et de janvier à mars les vues sont les plus dégagées autour d’Ella. Nous vérifions les fermetures de parcs et remplaçons Yala par Udawalawe si nécessaire.',
+ faq: [
+ {
+ q: 'Ce circuit de 4 jours peut débuter à Colombo ou uniquement à l’aéroport ?',
+ a: 'Les deux sont possibles. Nous pouvons vous prendre en charge à l’aéroport international de Bandaranaike ou dans tout hôtel de Colombo/côte ouest, et vous déposer à l’aéroport ou au point de sortie de votre choix le jour 4.',
+ },
+ {
+ q: 'Le parc national de Yala est toujours ouvert sur cet itinéraire ?',
+ a: 'Yala ferme brièvement chaque année pour entretien, généralement en septembre. Si vos dates coïncident, nous le remplaçons par Udawalawe ou un autre parc offrant de belles observations d’éléphants, sans modifier la structure du circuit.',
+ },
+ {
+ q: 'Le prix inclut les hôtels et les frais de jeep pour le safari ?',
+ a: 'L’hébergement avec petit déjeuner et dîner et votre véhicule privé avec chauffeur sont inclus. Les billets d’entrée des parcs nationaux, la location de la jeep et les frais d’activités sont payés sur place, ce qui vous permet de choisir vos extras optionnels.',
+ },
       {
-        q: 'Ce circuit de 4 jours peut il débuter à Colombo ou uniquement à l’aéroport ?',
-        a: 'Les deux sont possibles. Nous pouvons vous prendre en charge à l’aéroport international de Bandaranaike ou dans tout hôtel de Colombo/côte ouest, et vous déposer à l’aéroport ou au point de sortie de votre choix le jour 4.',
+        q: 'Comment réserver directement ce circuit privé de 4 jours au Sri Lanka ?',
+        a: 'Envoyez vos dates, la taille du groupe et la catégorie d’hôtel souhaitée via le formulaire de réservation, WhatsApp ou par email. Notre équipe locale répond avec un prix clair et un programme sur mesure. Vous réservez directement chez nous, sans intermédiaire.',
       },
-      {
-        q: 'Le parc national de Yala est il toujours ouvert sur cet itinéraire ?',
-        a: 'Yala ferme brièvement chaque année pour entretien, généralement en septembre. Si vos dates coïncident, nous le remplaçons par Udawalawe ou un autre parc offrant de belles observations d’éléphants, sans modifier la structure du circuit.',
-      },
-      {
-        q: 'Le prix inclut il les hôtels et les frais de jeep pour le safari ?',
-        a: 'L’hébergement en demi pension et votre véhicule privé avec chauffeur sont inclus. Les billets d’entrée des parcs nationaux, la location du jeep et les frais d’activités sont payes sur place, ce qui vous permet de choisir vos extras optionnels.',
-      },
-    ],
-    days: [
-      {
-        title: 'Aéroport / Hôtel  Découverte culturelle de Kandy',
-        activities: [
-          {
-            type: 'Rencontre animalière',
-            title: 'Orphelinat des éléphants de Pinnawala',
-            description:
-              'Visitez le célèbre orphelinat des éléphants de Pinnawala, ou des éléphants secourus sont soignes et protégés. Observez les se baigner dans la rivière et découvrez les actions de préservation menées sur place.',
-          },
-          {
-            type: 'Visite culturelle',
-            title: 'Temple de la Dent Sacrée',
-            description:
-              'Explorez le Sri Dalada Maligawa, l’un des temples bouddhistes les plus sacrés au monde, qui abrite la relique de la dent sacrée du Bouddha.',
-          },
-          {
-            type: 'Expérience culturelle',
-            title: 'Spectacle de danse traditionnelle de Kandy',
-            description:
-              'Assistez a un spectacle de danse kandyenne traditionnelle mêlant marche sur le feu, percussions et costumes chatoyants.',
-          },
-          {
-            type: 'Point de vue',
-            title: 'Point de vue de Kandy',
-            description: 'Arrêt au point de vue de Kandy pour une vue panoramique sur la ville, le lac et les collines environnantes.',
-          },
-          {
-            type: 'Hébergement',
-            title: 'Nuit au Topez Hôtel à Kandy',
-            description: 'Nuit dans un hôtel confortable de standing à Kandy, en demi pension.',
-            extra: ['Diner inclus', 'Chambre privée'],
-          },
-        ],
-      },
-      {
-        title: 'Kandy  Voyage vers les hauts plateaux d’Ella',
-        activities: [
-          {
-            type: 'Nature',
-            title: 'Jardins botaniques royaux de Peradeniya',
-            description:
-              'Promenez vous dans l’un des plus beaux jardins botaniques d’Asie, avec ses orchidées, palmiers, bambous et plantes tropicales.',
-          },
-          {
-            type: 'Découverte du the',
-            title: 'Visite de la fabrique de the de Glenloch',
-            description:
-              'Découvrez comment est produit le célèbre the de Ceylan et dégustez une tasse fraiche avec vue sur les plantations.',
-          },
-          {
-            type: 'Visite panoramique',
-            title: 'Nine Arch Bridge',
-            description:
-              'Découvrez l’emblématique pont Nine Arch datant de l’époque coloniale, entoure d’une végétation luxuriante et de collines verdoyantes.',
-          },
-          {
-            type: 'Randonnée',
-            title: 'Little Adam’s Peak',
-            description: 'Profitez d’une randonnée facile offrant une vue panoramique sur l’Ella Gap et les montagnes environnantes.',
-          },
-          {
-            type: 'Hébergement',
-            title: 'Nuit au Oak Ray Ella Gap Hôtel ou similaire  demi pension à Ella',
-            description: 'Nuit dans un hôtel pittoresque des hauts plateaux, en demi pension.',
-            extra: ['Petit déjeuner & diner inclus', 'Chambre privée'],
-          },
-        ],
-      },
-      {
-        title: 'Ella  Safari animalier à Yala',
-        activities: [
-          {
-            type: 'Cascade',
-            title: 'Chutes de Ravana',
-            description:
-              'Arrêt aux chutes de Ravana, l’une des cascades les plus pittoresques du Sri Lanka, située sur la route entre Ella et Wellawaya.',
-          },
-          {
-            type: 'Site historique',
-            title: 'Temple de Buduruwagala',
-            description:
-              'Visitez ce complexe de temples rupestres antiques abritant d’impressionnantes statues de Bouddha sculptées dans la roche.',
-          },
-          {
-            type: 'Safari',
-            title: 'Safari au parc national de Yala',
-            description:
-              'Vivez un safari en jeep palpitant dans le parc national de Yala, refuge des léopards, éléphants, crocodiles et d’une faune variée.',
-          },
-          {
-            type: 'Hébergement',
-            title: 'Nuit à Yala',
-            description: 'Nuit dans un hôtel confortable proche de la zone de safari, en demi pension.',
-            extra: ['Petit déjeuner & diner inclus'],
-          },
-        ],
-      },
-      {
-        title: 'Yala  Galle  Bentota  Aéroport',
-        activities: [
-          {
-            type: 'Détente à la plage',
-            title: 'Plage de Mirissa',
-            description: 'Détendez vous sur la plage de Mirissa ou profitez, en option, d’une sortie d’observation des baleines et du panorama côtier.',
-          },
-          {
-            type: 'Patrimoine',
-            title: 'Fort hollandais de Galle',
-            description: 'Explorez le fort de Galle, classe au patrimoine mondial de l’UNESCO, avec son architecture coloniale, ses remparts et sa vue sur l’océan.',
-          },
-          {
-            type: 'Safari fluvial',
-            title: 'Safari sur la rivière Madu',
-            description:
-              'Profitez d’une paisible balade en bateau à travers les mangroves et petites îles de l’un des écosystèmes humides les plus riches du Sri Lanka.',
-          },
-        ],
-      },
-    ],
-  },
+],
+ days: [
+ {
+ title: 'Aéroport / Hôtel : Découverte culturelle de Kandy',
+ activities: [
+ {
+ type: 'Rencontre animalière',
+ title: 'Orphelinat des éléphants de Pinnawala',
+ description:
+ 'Visitez le célèbre orphelinat des éléphants de Pinnawala, où des éléphants secourus sont soignés et protégés. Observez les éléphants se baigner dans la rivière et découvrez les actions de préservation menées sur place.',
+ },
+ {
+ type: 'Visite culturelle',
+ title: 'Temple de la Dent Sacrée',
+ description:
+ 'Explorez le Sri Dalada Maligawa, l’un des temples bouddhistes les plus sacrés au monde, qui abrite la relique de la dent sacrée du Bouddha.',
+ },
+ {
+ type: 'Expérience culturelle',
+ title: 'Spectacle de danse traditionnelle de Kandy',
+ description:
+ 'Assistez à un spectacle de danse kandyenne traditionnelle mêlant marche sur le feu, percussions et costumes chatoyants.',
+ },
+ {
+ type: 'Point de vue',
+ title: 'Point de vue de Kandy',
+ description: 'Arrêt au point de vue de Kandy pour une vue panoramique sur la ville, le lac et les collines environnantes.',
+ },
+ {
+ type: 'Hébergement',
+ title: 'Nuit au Topaz Hotel à Kandy',
+ description: 'Nuit dans un hôtel confortable de standing à Kandy, petit déjeuner et dîner inclus.',
+ extra: ['Dîner inclus', 'Chambre privée'],
+ },
+ ],
+ },
+ {
+ title: 'Kandy, Voyage vers les hauts plateaux d’Ella',
+ activities: [
+ {
+ type: 'Nature',
+ title: 'Jardins botaniques royaux de Peradeniya',
+ description:
+ 'Flânez dans l’un des plus beaux jardins botaniques d’Asie, avec ses orchidées, palmiers, bambous et plantes tropicales.',
+ },
+ {
+ type: 'Découverte du thé',
+ title: 'Visite de la fabrique de thé de Glenloch',
+ description:
+ 'Découvrez comment est produit le célèbre thé de Ceylan et dégustez une tasse fraîche avec vue sur les plantations.',
+ },
+ {
+ type: 'Visite panoramique',
+ title: 'Nine Arch Bridge',
+ description:
+ 'Découvrez l’emblématique pont Nine Arch datant de l’époque coloniale, entouré d’une végétation luxuriante et de collines verdoyantes.',
+ },
+ {
+ type: 'Randonnée',
+ title: 'Little Adam’s Peak',
+ description: 'Profitez d’une randonnée facile offrant une vue panoramique sur l’Ella Gap et les montagnes environnantes.',
+ },
+ {
+ type: 'Hébergement',
+ title: 'Nuit au Oak Ray Ella Gap Hotel ou similaire, petit déjeuner et dîner inclus',
+ description: 'Nuit dans un hôtel pittoresque des hauts plateaux, petit déjeuner et dîner inclus.',
+ extra: ['Petit déjeuner et dîner inclus', 'Chambre privée'],
+ },
+ ],
+ },
+ {
+ title: 'Ella, Safari animalier à Yala',
+ activities: [
+ {
+ type: 'Cascade',
+ title: 'Chutes de Ravana',
+ description:
+ 'Arrêt aux chutes de Ravana, l’une des cascades les plus pittoresques du Sri Lanka, située sur la route entre Ella et Wellawaya.',
+ },
+ {
+ type: 'Site historique',
+ title: 'Temple de Buduruwagala',
+ description:
+ 'Visitez ce complexe de temples rupestres antiques abritant d’impressionnantes statues de Bouddha sculptées dans la roche.',
+ },
+ {
+ type: 'Safari',
+ title: 'Safari au parc national de Yala',
+ description:
+ 'Vivez un safari en jeep palpitant dans le parc national de Yala, refuge des léopards, éléphants, crocodiles et d’une faune variée.',
+ },
+ {
+ type: 'Hébergement',
+ title: 'Nuit à Yala',
+ description: 'Nuit dans un hôtel confortable proche de la zone de safari, petit déjeuner et dîner inclus.',
+ extra: ['Petit déjeuner et dîner inclus'],
+ },
+ ],
+ },
+ {
+ title: 'Yala, Galle, Bentota, Aéroport',
+ activities: [
+ {
+ type: 'Détente à la plage',
+ title: 'Plage de Mirissa',
+ description: 'Place à la détente sur la plage de Mirissa, avec en option une sortie d’observation des baleines et le panorama côtier.',
+ },
+ {
+ type: 'Patrimoine',
+ title: 'Fort hollandais de Galle',
+ description: 'Explorez le fort de Galle, classé au patrimoine mondial de l’UNESCO, avec son architecture coloniale, ses remparts et sa vue sur l’océan.',
+ },
+ {
+ type: 'Safari fluvial',
+ title: 'Safari sur la rivière Madu',
+ description:
+ 'Profitez d’une paisible balade en bateau à travers les mangroves et petites îles de l’un des écosystèmes humides les plus riches du Sri Lanka.',
+ },
+ ],
+ },
+ ],
+ },
   it: {
-    title: 'Tour Privato di 4 Giorni in Sri Lanka | Kandy, Ella, Yala e Costa Sud',
+    title: 'Tour privato di 4 giorni in Sri Lanka | Kandy, Ella, Yala e costa sud',
     description:
       'Scoprite lo Sri Lanka in 4 giorni indimenticabili tra il patrimonio culturale di Kandy, le colline di Ella, un emozionante safari a Yala e il magnifico litorale meridionale.',
     duration: '4 giorni',
-    persons: '1-20 persone',
+    persons: '1 a 20 persone',
     tourType: 'Tour',
     overview:
       'Scoprite la combinazione perfetta tra cultura, paesaggi, fauna selvatica e fascino costiero dello Sri Lanka in questo tour privato di 4 giorni. Visitate la città sacra di Kandy, vivete le splendide colline di Ella, godetevi un emozionante safari nel Parco Nazionale di Yala ed esplorate lo storico Forte di Galle prima del trasferimento in aeroporto.',
     includes: PACKAGE_INCLUDES.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
-      'Quattro giorni sono la durata ideale per vivere il meglio dello Sri Lanka senza impegnarsi per un’intera settimana. Questo tour privato collega la sacra città lacustre di Kandy, le colline avvolte nella nebbia di Ella con il ponte Nine Arches, un safari in jeep nel Parco Nazionale di Yala alla ricerca di elefanti e leopardi, e il fascino coloniale del Forte di Galle sulla costa meridionale tutto con un autista di lingua inglese e chilometraggio illimitato. Sundown Tours scandisce i tempi di guida in modo da godersi i Giardini di Peradeniya e i punti panoramici delle piantagioni di te invece di correre da una tappa all’altra. Gli hotel sono prenotati in mezza pensione in strutture di categoria; i biglietti d’ingresso e i pranzi restano flessibili, cosi potete scegliere quali templi, parchi e ristoranti preferite. Ideale come vacanza autonoma o come tappa mirata prima di un’estensione al mare.',
+      'Quattro giorni sono la durata ideale per vivere il meglio dello Sri Lanka senza impegnarsi per un’intera settimana. Questo tour privato collega la sacra città lacustre di Kandy, le colline avvolte nella nebbia di Ella con il ponte Nine Arch, un safari in jeep nel Parco Nazionale di Yala alla ricerca di elefanti e leopardi, e il fascino coloniale del Forte di Galle sulla costa meridionale, tutto con un autista di lingua inglese e chilometraggio illimitato. Sundown Tours scandisce i tempi di guida in modo da godersi i Giardini di Peradeniya e i punti panoramici delle piantagioni di tè invece di correre da una tappa all’altra. Gli hotel 4 stelle sono selezionati da noi, con colazione e cena incluse; i biglietti d’ingresso e i pranzi restano flessibili, così potete scegliere quali templi, parchi e ristoranti preferite. Ideale come vacanza autonoma o come tappa mirata prima di un’estensione al mare.',
     highlights: [
-      'Tempio della Sacra Reliquia del Dente a Kandy, spettacolo di danza tradizionale e punti panoramici sul lago',
-      'Nine Arch Bridge a Ella, visita a una fabbrica di te e percorsi panoramici tra le colline',
+      'Tempio del Dente del Buddha a Kandy, spettacolo di danza tradizionale e punti panoramici sul lago',
+      'Nine Arch Bridge a Ella, visita a una fabbrica di tè e percorsi panoramici tra le colline',
       'Safari in 4x4 nel Parco Nazionale di Yala alla ricerca di elefanti selvatici e leopardi',
       'Passeggiata nel Forte di Galle, patrimonio UNESCO, e safari in barca tra le mangrovie del fiume Madu',
-      'Veicolo privato climatizzato con autista guida professionale per tutta la durata del tour',
+      'Veicolo privato climatizzato con autista professionale per tutta la durata del tour',
     ],
+    whoIsFor:
+      'Ideale per chi visita lo Sri Lanka per la prima volta, coppie e famiglie che vogliono altopiani, safari e costa meridionale in quattro giorni, senza impegnare un’intera settimana. Una forma fisica moderata aiuta per Little Adam’s Peak e le soste intorno a Ella; su richiesta adattiamo il ritmo per gli anziani.',
+    bestTimeNote:
+      'Tutto l’anno, ma da dicembre ad aprile il tempo è più asciutto a Yala e sulla costa meridionale, e da gennaio a marzo la vista intorno a Ella è più limpida. Controlliamo le chiusure dei parchi e sostituiamo Yala con Udawalawe se necessario.',
     faq: [
       {
         q: 'Questo tour di 4 giorni può partire da Colombo o solo dall’aeroporto?',
-        a: 'Entrambe le opzioni sono possibili. Possiamo venire a prendervi all’aeroporto di Bandaranaike o in qualsiasi hotel di Colombo/costa occidentale e riportarvi in aeroporto o nel luogo desiderato il quarto giorno.',
+        a: 'Entrambe le opzioni sono possibili. Possiamo venire a prendervi all’aeroporto di Bandaranaike o in qualsiasi hotel di Colombo o della costa occidentale e riportarvi in aeroporto o nel luogo desiderato il quarto giorno.',
       },
       {
-        q: 'Il Parco Nazionale di Yala e sempre aperto nell’itinerario?',
+        q: 'Il Parco Nazionale di Yala è sempre aperto nell’itinerario?',
         a: 'Yala chiude brevemente ogni anno per manutenzione, di solito a settembre. Se le vostre date coincidono, lo sostituiamo con Udawalawe o un altro parco con buone probabilità di avvistare elefanti, senza modificare la struttura del tour.',
       },
       {
-        q: 'Il prezzo include hotel e costi del jeep per il safari?',
-        a: 'L’alloggio in mezza pensione e il veicolo privato con autista sono inclusi. I biglietti d’ingresso ai parchi nazionali, il noleggio del jeep e i costi delle attività si pagano in loco, cosi potete scegliere liberamente gli extra opzionali.',
+        q: 'Il prezzo include hotel e costi della jeep per il safari?',
+        a: 'L’alloggio con colazione e cena e il veicolo privato con autista sono inclusi. I biglietti d’ingresso ai parchi nazionali, il noleggio della jeep e i costi delle attività si pagano in loco, così potete scegliere liberamente gli extra opzionali.',
       },
-    ],
+      {
+        q: 'Come prenoto direttamente questo tour privato di 4 giorni in Sri Lanka?',
+        a: 'Inviate date di viaggio, numero di persone e categoria di hotel desiderata tramite il modulo di prenotazione, WhatsApp o email. Il nostro team locale risponde con un prezzo chiaro e un programma su misura. Prenotate direttamente con noi, senza intermediari.',
+      },
+],
     days: [
       {
-        title: 'Aeroporto / Hotel  Esperienza Culturale a Kandy',
+        title: 'Dall’aeroporto o dall’hotel: esperienza culturale a Kandy',
         activities: [
           {
             type: 'Esperienza con la fauna',
@@ -539,8 +571,8 @@ export const TOUR4: TourContent = {
               'Visitate il famoso orfanotrofio degli elefanti di Pinnawala, dove gli elefanti salvati vengono curati e protetti. Osservateli mentre si bagnano nel fiume e scoprite i progetti di conservazione.',
           },
           {
-            type: 'Visita culturale',
-            title: 'Tempio della Sacra Reliquia del Dente',
+            type: 'Visitate culturale',
+            title: 'Tempio del Dente del Buddha',
             description:
               'Esplorate il Sri Dalada Maligawa, uno dei templi buddisti più sacri al mondo, custode della sacra reliquia del dente del Buddha.',
           },
@@ -556,14 +588,14 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Alloggio',
-            title: 'Pernottamento al Topez Hotel a Kandy',
-            description: 'Pernottamento in un confortevole hotel di categoria a Kandy in mezza pensione.',
+            title: 'Pernottamento al Topaz Hotel a Kandy',
+            description: 'Pernottamento in un confortevole hotel 4 stelle a Kandy con colazione e cena.',
             extra: ['Cena inclusa', 'Camera privata'],
           },
         ],
       },
       {
-        title: 'Kandy  Viaggio verso le Colline di Ella',
+        title: 'Kandy, Viaggio verso le Colline di Ella',
         activities: [
           {
             type: 'Natura',
@@ -571,12 +603,12 @@ export const TOUR4: TourContent = {
             description: 'Passeggiate in uno dei più bei giardini botanici dell’Asia, tra orchidee, palme, bambù e piante tropicali.',
           },
           {
-            type: 'Esperienza del te',
-            title: 'Visita alla fabbrica di te di Glenloch',
-            description: 'Scoprite come viene prodotto il famoso te di Ceylon e gustate una tazza fresca ammirando le piantagioni.',
+            type: 'Esperienza del tè',
+            title: 'Visita alla fabbrica di tè di Glenloch',
+            description: 'Scoprite come viene prodotto il famoso tè di Ceylon e gustate una tazza fresca ammirando le piantagioni.',
           },
           {
-            type: 'Visita panoramica',
+            type: 'Visitate panoramica',
             title: 'Nine Arch Bridge',
             description: 'Visitate l’iconico ponte coloniale Nine Arch, circondato da una vegetazione lussureggiante e dolci colline.',
           },
@@ -587,14 +619,14 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Alloggio',
-            title: 'Pernottamento all’Oak Ray Ella Gap Hotel o similare  mezza pensione a Ella',
-            description: 'Pernottamento in un pittoresco hotel tra le colline in mezza pensione.',
+            title: 'Pernottamento all’Oak Ray Ella Gap Hotel o similare, colazione e cena a Ella',
+            description: 'Pernottamento in un pittoresco hotel tra le colline con colazione e cena.',
             extra: ['Colazione e cena incluse', 'Camera privata'],
           },
         ],
       },
       {
-        title: 'Ella  Safari nella Fauna di Yala',
+        title: 'Ella, Safari nella Fauna di Yala',
         activities: [
           {
             type: 'Cascata',
@@ -615,13 +647,13 @@ export const TOUR4: TourContent = {
           {
             type: 'Alloggio',
             title: 'Pernottamento a Yala',
-            description: 'Pernottamento in un confortevole hotel vicino all’area safari, in mezza pensione.',
+            description: 'Pernottamento in un confortevole hotel vicino all’area safari, con colazione e cena.',
             extra: ['Colazione e cena incluse'],
           },
         ],
       },
       {
-        title: 'Yala  Galle  Bentota  Aeroporto',
+        title: 'Yala, Galle, Bentota, Aeroporto',
         activities: [
           {
             type: 'Sosta in spiaggia',
@@ -637,65 +669,73 @@ export const TOUR4: TourContent = {
             type: 'Safari in barca',
             title: 'Safari sul fiume Madu',
             description:
-              'Godetevi una tranquilla gita in barca tra le mangrovie e le piccole isole di uno degli ecosistemi umidi più ricchi dello Sri Lanka.',
+              'Godetevi una tranquilla gita in barca tra le mangrovie e le piccole isole di uno degli ecosistemi delle zone umide più ricchi dello Sri Lanka.',
           },
         ],
       },
     ],
   },
   es: {
-    title: 'Circuito Privado de 4 Días en Sri Lanka | Kandy, Ella, Yala y Costa Sur',
+    title: 'Tour privado de 4 días por Sri Lanka | Kandy, Ella, Yala y costa sur',
     description:
       'Descubra Sri Lanka en 4 días inolvidables: el patrimonio cultural de Kandy, las colinas de Ella, una emocionante aventura de safari en Yala y la impresionante costa sur.',
     duration: '4 días',
-    persons: '1-20 personas',
+    persons: 'de 1 a 20 personas',
     tourType: 'Circuito',
     overview:
       'Descubra la combinación perfecta de cultura, paisajes, fauna y encanto costero de Sri Lanka en este circuito privado de 4 días. Visite la sagrada ciudad de Kandy, disfrute de las impresionantes colinas de Ella, viva un emocionante safari en el Parque Nacional de Yala y explore el histórico Fuerte de Galle antes de su traslado al aeropuerto.',
     includes: PACKAGE_INCLUDES.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
-      'Cuatro días son la duración perfecta para disfrutar de lo mejor de Sri Lanka sin comprometerse a una semana completa. Este circuito privado conecta la sagrada ciudad lacustre de Kandy, las colinas neblinosas de Ella con el puente Nine Arches, un safari en jeep por el Parque Nacional de Yala en busca de elefantes y leopardos, y el encanto colonial del Fuerte de Galle en la costa sur, todo ello con un chofer de habla inglesa y kilometraje ilimitado. Sundown Tours organiza los trayectos para que pueda disfrutar de los Jardines de Peradeniya y los miradores de las plantaciones de te sin tener que correr de un punto a otro. Los hoteles se reservan en media pensión en establecimientos de categoría; las entradas y los almuerzos se mantienen flexibles para que usted decida que templos, parques y restaurantes le interesan más. Ideal como escapada independiente o como complemento antes de una ampliación de playa.',
+      'Cuatro días son la duración perfecta para disfrutar de lo mejor de Sri Lanka sin comprometerse a una semana completa. Este circuito privado conecta la sagrada ciudad lacustre de Kandy, las colinas neblinosas de Ella con el puente Nine Arch, un safari en jeep por el Parque Nacional de Yala en busca de elefantes y leopardos, y el encanto colonial del Fuerte de Galle en la costa sur, todo ello con un chofer de habla inglesa y kilometraje ilimitado. Sundown Tours organiza los trayectos para que pueda disfrutar de los Jardines de Peradeniya y los miradores de las plantaciones de té sin tener que correr de un punto a otro. Los hoteles se reservan con desayuno y cena en establecimientos de categoría; las entradas y los almuerzos se mantienen flexibles para que usted decida qué templos, parques y restaurantes le interesan más. Ideal como escapada independiente o como complemento antes de una ampliación de playa.',
     highlights: [
-      'Templo de la Sagrada Reliquia del Diente en Kandy, espectáculo de danza tradicional y miradores junto al lago',
-      'Nine Arch Bridge en Ella, visita a una fabrica de te y trayectos panoramicos por las colinas',
+      'Templo del Diente de Buda en Kandy, espectáculo de danza tradicional y miradores junto al lago',
+      'Nine Arch Bridge en Ella, visite a una fábrica de té y trayectos panorámicos por las colinas',
       'Safari en 4x4 por el Parque Nacional de Yala en busca de elefantes salvajes y leopardos',
-      'Paseo por el Fuerte de Galle, Patrimonio de la Humanidad, y safari en barco por los manglares del rio Madu',
-      'Vehículo privado con aire acondicionado y chofer guía profesional durante todo el circuito',
+      'Paseo por el Fuerte de Galle, Patrimonio de la Humanidad, y safari en barco por los manglares del río Madu',
+      'Vehículo privado con aire acondicionado y chofer profesional durante todo el circuito',
     ],
+    whoIsFor:
+      'Ideal para quienes visitan Sri Lanka por primera vez, parejas y familias que quieren tierras altas, safari y costa sur en cuatro días, sin comprometerse con una semana entera. Una forma física moderada ayuda en Little Adam’s Peak y las paradas alrededor de Ella; adaptamos el ritmo para personas mayores si lo solicita.',
+    bestTimeNote:
+      'Todo el año, pero de diciembre a abril hay más tiempo seco en Yala y la costa sur, y de enero a marzo las vistas alrededor de Ella son más despejadas. Revisamos los cierres de parques y sustituimos Yala por Udawalawe si hace falta.',
     faq: [
       {
-        q: 'Este circuito de 4 días puede comenzar en Colombo o solo en el aeropuerto?',
-        a: 'Ambas opciones son posibles. Podemos recogerle en el aeropuerto internacional de Bandaranaike o en cualquier hotel de Colombo/costa oeste y dejarle en el aeropuerto o en el punto de salida que prefiera el día 4.',
+        q: '¿Este circuito de 4 días puede comenzar en Colombo o solo en el aeropuerto?',
+        a: 'Ambas opciones son posibles. Podemos recogerle en el aeropuerto internacional de Bandaranaike o en cualquier hotel de Colombo o de la costa oeste y dejarle en el aeropuerto o en el punto de salida que prefiera el cuarto día.',
       },
       {
-        q: 'El Parque Nacional de Yala esta siempre abierto en el itinerario?',
+        q: '¿El Parque Nacional de Yala está siempre abierto en el itinerario?',
         a: 'Yala cierra brevemente cada año por mantenimiento, normalmente en septiembre. Si sus fechas coinciden, lo sustituimos por Udawalawe u otro parque con buenas probabilidades de avistar elefantes, sin cambiar la estructura del circuito.',
       },
       {
-        q: 'El precio incluye los hoteles y las tarifas del jeep del safari?',
-        a: 'El alojamiento en media pensión y su vehículo privado con conductor están incluidos. Las entradas a los parques nacionales, el alquiler del jeep y las tarifas de actividades se pagan in situ, para que pueda elegir libremente sus extras opcionales.',
+        q: '¿El precio incluye los hoteles y las tarifas del jeep del safari?',
+        a: 'El alojamiento con desayuno y cena y su vehículo privado con conductor están incluidos. Las entradas a los parques nacionales, el alquiler del jeep y las tarifas de actividades se pagan in situ, para que pueda elegir libremente sus extras opcionales.',
       },
-    ],
+      {
+        q: '¿Cómo reservo directamente este tour privado de 4 días por Sri Lanka?',
+        a: 'Envíenos sus fechas de viaje, el tamaño del grupo y la categoría de hotel que prefiere a través del formulario de reserva, WhatsApp o email. Nuestro equipo local responde con un precio claro y un plan a medida. Usted reserva directamente con nosotros, sin intermediarios.',
+      },
+],
     days: [
       {
-        title: 'Aeropuerto / Hotel  Experiencia Cultural en Kandy',
+        title: 'Del aeropuerto o el hotel a Kandy: experiencia cultural',
         activities: [
           {
             type: 'Experiencia con fauna',
-            title: 'Orfanato de Elefantes de Pinnawala',
+            title: 'Orfanato de elefantes de Pinnawala',
             description:
-              'Visite el famoso orfanato de elefantes de Pinnawala, donde se cuida y protege a elefantes rescatados. Observe a los elefantes bañándose en el rio y conozca las labores de conservación.',
+              'Visite el famoso orfanato de elefantes de Pinnawala, donde se cuida y protege a elefantes rescatados. Observe a los elefantes bañándose en el río y conozca las labores de conservación.',
           },
           {
-            type: 'Visita cultural',
-            title: 'Templo de la Sagrada Reliquia del Diente',
+            type: 'Visite cultural',
+            title: 'Templo del Diente de Buda',
             description:
               'Explore el Sri Dalada Maligawa, uno de los templos budistas más sagrados del mundo, hogar de la sagrada reliquia del diente de Buda.',
           },
           {
             type: 'Experiencia cultural',
-            title: 'Espectáculo de Danza Tradicional de Kandy',
+            title: 'Espectáculo de danza tradicional de Kandy',
             description: 'Disfrute de una danza kandiana tradicional con caminata sobre fuego, percusión y vistosos trajes.',
           },
           {
@@ -705,14 +745,14 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Noche en el Topez Hotel en Kandy',
-            description: 'Alojamiento en un cómodo hotel de categoría en Kandy en régimen de media pensión.',
+            title: 'Noche en el Hotel Topaz en Kandy',
+            description: 'Alojamiento en un cómodo hotel de 4 estrellas en Kandy, con desayuno y cena.',
             extra: ['Cena incluida', 'Habitación privada'],
           },
         ],
       },
       {
-        title: 'Kandy  Viaje a las Colinas de Ella',
+        title: 'De Kandy a las colinas de Ella',
         activities: [
           {
             type: 'Naturaleza',
@@ -720,12 +760,12 @@ export const TOUR4: TourContent = {
             description: 'Paseo por uno de los jardines botánicos más bellos de Asia, con orquídeas, palmeras, bambú y plantas tropicales.',
           },
           {
-            type: 'Experiencia del te',
-            title: 'Visita a la Fabrica de Te de Glenloch',
-            description: 'Descubra como se produce el famoso te de Ceilán y disfrute de una taza recién hecha con vistas a las plantaciones.',
+            type: 'Experiencia del té',
+            title: 'Visita a la fábrica de té de Glenloch',
+            description: 'Descubra cómo se produce el famoso té de Ceilán y disfrute de una taza recién hecha con vistas a las plantaciones.',
           },
           {
-            type: 'Visita panorámica',
+            type: 'Visite panorámica',
             title: 'Nine Arch Bridge',
             description: 'Visite el icónico puente colonial Nine Arch, rodeado de exuberante vegetación y suaves colinas.',
           },
@@ -736,14 +776,14 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Noche en el Oak Ray Ella Gap Hotel o similar  media pensión en Ella',
-            description: 'Alojamiento en un pintoresco hotel de montaña en régimen de media pensión.',
+            title: 'Noche en el Oak Ray Ella Gap Hotel o similar, desayuno y cena en Ella',
+            description: 'Alojamiento en un pintoresco hotel de montaña con desayuno y cena.',
             extra: ['Desayuno y cena incluidos', 'Habitación privada'],
           },
         ],
       },
       {
-        title: 'Ella  Safari de Fauna en Yala',
+        title: 'De Ella al safari en Yala',
         activities: [
           {
             type: 'Cascada',
@@ -764,18 +804,18 @@ export const TOUR4: TourContent = {
           {
             type: 'Alojamiento',
             title: 'Noche en Yala',
-            description: 'Alojamiento en un cómodo hotel en la zona del safari, en régimen de media pensión.',
+            description: 'Alojamiento en un cómodo hotel en la zona del safari, con desayuno y cena.',
             extra: ['Desayuno y cena incluidos'],
           },
         ],
       },
       {
-        title: 'Yala  Galle  Bentota  Aeropuerto',
+        title: 'Yala, Galle, Bentota y aeropuerto',
         activities: [
           {
             type: 'Visita a la playa',
             title: 'Playa de Mirissa',
-            description: 'Relajese en la playa de Mirissa o disfrute, de forma opcional, de un avistamiento de ballenas y las vistas costeras.',
+            description: 'Relájese en la playa de Mirissa o disfrute, de forma opcional, de un avistamiento de ballenas y las vistas costeras.',
           },
           {
             type: 'Patrimonio',
@@ -784,7 +824,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Safari en barco',
-            title: 'Safari por el Rio Madu',
+            title: 'Safari por el Río Madu',
             description:
               'Disfrute de un tranquilo paseo en barco por los manglares y pequeñas islas de uno de los ecosistemas de humedales más ricos de Sri Lanka.',
           },
@@ -793,178 +833,190 @@ export const TOUR4: TourContent = {
     ],
   },
   pl: {
-    title: 'Prywatna Wycieczka 4 Dniowa po Sri Lance | Kandy, Ella, Yala i Wybrzeże Południowe',
-    description:
-      'Odkryj Sri Lanke podczas 4 niezapomnianych dni: dziedzictwo kulturowe Kandy, wyżyny Elli, emocjonujące safari w Yali oraz wspaniale południowe wybrzeże.',
-    duration: '4 dni',
-    persons: '1-20 osób',
-    tourType: 'Wycieczka',
-    overview:
-      'Odkryj idealne połączenie kultury, malowniczych krajobrazów, dzikiej przyrody i nadmorskiego uroku Sri Lanki podczas tej 4 dniowej prywatnej wycieczki. Odwiedź święta Kandy, poznaj zapierajace dech w piersiach wyżyny Elli, zobacz emocjonujące safari w Parku Narodowym Yala i zwiedz historyczny Fort Galle przed transferem na lotnisko.',
-    includes: PACKAGE_INCLUDES.pl,
-    excludes: PACKAGE_EXCLUDES.pl,
-    seoIntro:
-      'Cztery dni to idealny czas, aby poznać najważniejsze atrakcje Sri Lanki bez konieczności poświęcania całego tygodnia. Ta prywatna wycieczka łączy święta Kandy nad jeziorem, mgliste wzniesienia Elli z mostem Nine Arches, safari jeepem w Parku Narodowym Yala w poszukiwaniu słoni i lampartow oraz kolonialny urok Fortu Galle na południowym wybrzeżu  wszystko z anglojęzycznym kierowca i nielimitowanym przebiegiem. Sundown Tours rozkłada czas jazdy tak, aby moc cieszyć się Ogrodami Peradeniya i punktami widokowymi wśród plantacji herbaty, a nie pędzić między punktami programu. Hotele rezerwowane są w formule half  board w obiektach wyższej kategorii; opłaty za wstęp i lunch pozostają elastyczne, dzięki czemu sami wybierają Państwo, które świątynię, parki i restauracje są dla Was najważniejsze. Idealna jako samodzielny wyjazd lub jako uzupełnienie przed wydluzeniem pobytu na plaży.',
-    highlights: [
-      'Świątynia Świętej Relikwii Zęba w Kandy, tradycyjny pokaz tańca i punkty widokowe nad jeziorem',
-      'Most Nine Arch w Elli, wizyta w fabryce herbaty i widokowe trasy przez wzgórza',
-      'Safari 4x4 w Parku Narodowym Yala w poszukiwaniu dzikich słoni i lampartow',
-      'Spacer po Forcie Galle wpisanym na listę UNESCO i safari łodzią przez namorzyny rzeki Madu',
-      'Prywatny klimatyzowany pojazd z profesjonalnym kierowca przewodnikiem przez całą podróż',
-    ],
-    faq: [
+ title: 'Prywatna wycieczka objazdowa po Sri Lance 4 dni | Kandy, Ella, Yala i południowe wybrzeże',
+ description:
+ 'Odkryj Sri Lankę podczas 4 niezapomnianych dni: dziedzictwo kulturowe Kandy, wyżyny Elli, emocjonujące safari w Yali oraz wspaniałe południowe wybrzeże.',
+ duration: '4 dni',
+ persons: '1 do 20 osób',
+ tourType: 'Wycieczka',
+ overview:
+ 'Odkryj idealne połączenie kultury, malowniczych krajobrazów, dzikiej przyrody i nadmorskiego uroku Sri Lanki podczas tej czterodniowej prywatnej wycieczki. Odwiedź święte miasto Kandy, poznaj zapierające dech wyżyny Elli, przeżyj emocjonujące safari w Parku Narodowym Yala i zwiedź historyczny Fort Galle przed transferem na lotnisko.',
+ includes: PACKAGE_INCLUDES.pl,
+ excludes: PACKAGE_EXCLUDES.pl,
+ seoIntro:
+ 'Cztery dni to idealny czas, aby poznać najważniejsze atrakcje Sri Lanki bez konieczności poświęcania całego tygodnia. Ta prywatna wycieczka łączy święte miasto Kandy nad jeziorem, mgliste wzgórza Elli z mostem Nine Arch, safari jeepem w Parku Narodowym Yala w poszukiwaniu słoni i lampartów oraz kolonialny urok Fortu Galle na południowym wybrzeżu, wszystko z anglojęzycznym kierowcą i nielimitowanym przebiegiem. Sundown Tours rozkłada czas jazdy tak, aby móc cieszyć się Ogrodami Peradeniya i punktami widokowymi wśród plantacji herbaty, a nie pędzić między punktami programu. Hotele wyższej kategorii ze śniadaniem i kolacją są wliczone w cenę; opłaty za wstęp i lunch pozostają elastyczne, dzięki czemu sami wybierają Państwo, które świątynie, parki i restauracje są dla Państwa najważniejsze. Idealna jako samodzielny wyjazd lub jako uzupełnienie przed wydłużeniem pobytu na plaży.',
+ highlights: [
+ 'Świątynia Zęba Buddy w Kandy, tradycyjny pokaz tańca i punkty widokowe nad jeziorem',
+ 'Most Nine Arch w Elli, wizyta w fabryce herbaty i widokowe trasy przez wzgórza',
+ 'Safari 4x4 w Parku Narodowym Yala w poszukiwaniu dzikich słoni i lampartów',
+ 'Spacer po Forcie Galle wpisanym na listę UNESCO i safari łodzią przez namorzyny rzeki Madu',
+ 'Prywatny klimatyzowany pojazd z profesjonalnym kierowcą przewodnikiem przez całą podróż',
+ ],
+ whoIsFor:
+ 'Idealna dla osób odwiedzających Sri Lankę po raz pierwszy, par i rodzin, które chcą w cztery dni zobaczyć wyżyny, safari i południowe wybrzeże bez planowania pełnego tygodnia. Umiarkowana kondycja pomaga na Little Adam’s Peak i podczas postojów wokół Elli; na życzenie dostosowujemy tempo dla seniorów.',
+ bestTimeNote:
+ 'Przez cały rok, ale od grudnia do kwietnia pogoda w Yali i na południowym wybrzeżu jest najsuchsza, a od stycznia do marca widoki wokół Elli są najczystsze. Sprawdzamy zamknięcia parków i w razie potrzeby zastępujemy Yalę parkiem Udawalawe.',
+ faq: [
+ {
+ q: 'Czy ta czterodniowa wycieczka może zaczynać się w Colombo, czy tylko na lotnisku?',
+ a: 'Obie opcje są możliwe. Możemy odebrać Państwa z lotniska Bandaranaike lub z dowolnego hotelu w Colombo albo na zachodnim wybrzeżu, a czwartego dnia odwieźć na lotnisko lub w wybrane miejsce.',
+ },
+ {
+ q: 'Czy Park Narodowy Yala jest zawsze otwarty w trakcie tej trasy?',
+ a: 'Yala zamyka się raz w roku na krótką konserwację, zwykle we wrześniu. Jeśli Państwa termin się z tym pokrywa, zastępujemy ją parkiem Udawalawe lub innym parkiem z dobrymi szansami na spotkanie słoni, bez zmiany struktury wycieczki.',
+ },
+ {
+ q: 'Czy cena obejmuje hotele i opłaty za jeep na safari?',
+ a: 'Nocleg ze śniadaniem i kolacją oraz prywatny pojazd z kierowcą są wliczone w cenę. Bilety wstępu do parków narodowych, wynajem jeepa i opłaty za atrakcje płaci się na miejscu, dzięki czemu mogą Państwo swobodnie wybierać opcjonalne dodatki.',
+ },
       {
-        q: 'Czy ta 4 dniowa wycieczka może zaczynać się w Colombo, czy tylko na lotnisku?',
-        a: 'Obie opcje są możliwe. Możemy odebrać Państwa z lotniska Bandaranaike lub z każdego hotelu w Colombo/na wybrzeżu zachodnim, a 4. dnia odwieźć na lotnisko lub w wybrane miejsce.',
+        q: 'Jak zarezerwować bezpośrednio tę prywatną wycieczkę objazdową po Sri Lance na 4 dni?',
+        a: 'Prosimy przesłać daty podróży, liczbę osób i preferowaną kategorię hotelu przez formularz rezerwacji, WhatsApp lub mailem. Nasz lokalny zespół odpowie jasną ceną i planem na miarę. Rezerwują Państwo bezpośrednio u nas, bez pośredników.',
       },
-      {
-        q: 'Czy Park Narodowy Yala jest zawsze otwarty w trakcie tej trasy?',
-        a: 'Yala zamyka się raz w roku na krótka konserwację, zwykle we wrześniu. Jeśli Państwa termin się z tym pokrywa, zastepujemy go Udawalawe lub innym parkiem z dobrymi szansami na spotkanie słoni, bez zmiany struktury wycieczki.',
-      },
-      {
-        q: 'Czy cena obejmuje hotele i opłaty za jeepa na safari?',
-        a: 'Nocleg ze śniadaniem i kolacja oraz prywatny pojazd z kierowca są wliczone w cenę. Bilety wstępu do parków narodowych, wynajem jeepa i opłaty za atrakcje płaci się na miejscu, dzięki czemu mogą Państwo swobodnie wybierać opcjonalne dodatki.',
-      },
-    ],
-    days: [
-      {
-        title: 'Lotnisko / Hotel  Doświadczenie Kulturowe w Kandy',
-        activities: [
-          {
-            type: 'Spotkanie z dzika przyroda',
-            title: 'Sierociniec dla Słoni w Pinnawali',
-            description:
-              'Odwiedź słynny sierociniec dla słoni w Pinnawali, gdzie opiekują się uratowanymi sloniami. Zobacz słonie kapiace się w rzece i poznaj działania na rzecz ich ochrony.',
-          },
-          {
-            type: 'Wizyta kulturowa',
-            title: 'Świątynia Świętej Relikwii Zęba',
-            description:
-              'Zwiedz Sri Dalada Maligawa, jedna z najswietszych buddyjskich świątyń na świecie, w której przechowywana jest święta relikwia zęba Buddy.',
-          },
-          {
-            type: 'Doświadczenie kulturowe',
-            title: 'Pokaz Tradycyjnych Tańców Kandy',
-            description: 'Zobacz tradycyjny pokaz tańca kandyjskiego z chodzeniem po ogniu, gra na bębnach i barwnymi kostiumami.',
-          },
-          {
-            type: 'Punkt widokowy',
-            title: 'Punkt Widokowy Kandy',
-            description: 'Zatrzymaj się w punkcie widokowym Kandy, aby zobaczyć panoramę miasta, jeziora i otaczających wzgórz.',
-          },
-          {
-            type: 'Nocleg',
-            title: 'Nocleg w Topez Hotel w Kandy',
-            description: 'Nocleg w komfortowym hotelu w Kandy ze śniadaniem i kolacja.',
-            extra: ['Kolacja wliczona w cenę', 'Prywatny pokój'],
-          },
-        ],
-      },
-      {
-        title: 'Kandy  Podróż w Wyżyny Elli',
-        activities: [
-          {
-            type: 'Natura',
-            title: 'Królewskie Ogrody Botaniczne w Peradeniya',
-            description: 'Przejdź się po jednym z najpiękniejszych ogrodów botanicznych Azji, z orchideami, palmami, bambusem i tropikalnymi roślinami.',
-          },
-          {
-            type: 'Doświadczenie z herbata',
-            title: 'Wizyta w Fabryce Herbaty Glenloch',
-            description: 'Poznaj proces produkcji słynnej herbaty cejlonskiej i napij się świeżo parzonej herbaty z widokiem na plantacje.',
-          },
-          {
-            type: 'Wizyta widokowa',
-            title: 'Most Dziewięciu Łuków',
-            description: 'Zobacz słynny kolonialny Most Dziewięciu Łuków otoczony bujna zielenią i lagodnymi wzgórzami.',
-          },
-          {
-            type: 'Piesza wędrówka',
-            title: 'Little Adam’s Peak',
-            description: 'Zazyj łagodnej wędrówki z panoramicznym widokiem na Ella Gap i otaczające góry.',
-          },
-          {
-            type: 'Nocleg',
-            title: 'Nocleg w Oak Ray Ella Gap Hotel lub podobnym  wyżywienie HB w Elli',
-            description: 'Nocleg w malowniczym hotelu w górach ze śniadaniem i kolacja.',
-            extra: ['Śniadanie i kolacja wliczone', 'Prywatny pokój'],
-          },
-        ],
-      },
-      {
-        title: 'Ella  Safari w Yali',
-        activities: [
-          {
-            type: 'Wodospad',
-            title: 'Wodospad Ravana',
-            description: 'Zatrzymaj się przy wodospadzie Ravana, jednym z najbardziej malowniczych wodospadów Sri Lanki, przy drodze między Ella i Wellawaya.',
-          },
-          {
-            type: 'Miejsce historyczne',
-            title: 'Świątynia Buduruwagala',
-            description: 'Odwiedź ten starożytny kompleks skalny z imponujacymi posagami Buddy wykutymi w skale.',
-          },
-          {
-            type: 'Safari',
-            title: 'Safari w Parku Narodowym Yala',
-            description:
-              'Przeżyj emocjonujące safari jeepem w Parku Narodowym Yala, domu lampartow, słoni, krokodyli i różnorodnej dzikiej przyrody.',
-          },
-          {
-            type: 'Nocleg',
-            title: 'Nocleg w Yali',
-            description: 'Nocleg w komfortowym hotelu w okolicy safari ze śniadaniem i kolacja.',
-            extra: ['Śniadanie i kolacja wliczone'],
-          },
-        ],
-      },
-      {
-        title: 'Yala  Galle  Bentota  Lotnisko',
-        activities: [
-          {
-            type: 'Wizyta na plaży',
-            title: 'Plaża Mirissa',
-            description: 'Odpocznij na plaży Mirissa lub skorzystaj opcjonalnie z wycieczki na obserwacje wielorybów i widoków na wybrzeże.',
-          },
-          {
-            type: 'Dziedzictwo',
-            title: 'Holenderski Fort w Galle',
-            description: 'Zwiedz wpisany na listę UNESCO Fort Galle z kolonialna architektura, murami obronnymi i widokiem na ocean.',
-          },
-          {
-            type: 'Safari łodzią',
-            title: 'Safari na Rzece Madu',
-            description:
-              'Skorzystaj ze spokojnej przejażdżki łodzią przez namorzyny i małe wyspy jednego z najbogatszych ekosystemów wodno blotnych Sri Lanki.',
-          },
-        ],
-      },
-    ],
-  },
+],
+ days: [
+ {
+ title: 'Z lotniska lub hotelu do Kandy: doświadczenie kulturowe',
+ activities: [
+ {
+ type: 'Spotkanie z dziką przyrodą',
+ title: 'Sierociniec słoni w Pinnawali',
+ description:
+ 'Odwiedź słynny sierociniec słoni w Pinnawali, gdzie opiekują się uratowanymi słoniami. Zobacz słonie kąpiące się w rzece i poznaj działania na rzecz ich ochrony.',
+ },
+ {
+ type: 'Wizyta kulturowa',
+ title: 'Świątynia Zęba Buddy',
+ description:
+ 'Zwiedź Sri Dalada Maligawa, jedną z najświętszych buddyjskich świątyń na świecie, w której przechowywana jest święta relikwia zęba Buddy.',
+ },
+ {
+ type: 'Doświadczenie kulturowe',
+ title: 'Pokaz tradycyjnych tańców kandyjskich',
+ description: 'Zobacz tradycyjny pokaz tańca kandyjskiego z chodzeniem po ogniu, grą na bębnach i barwnymi kostiumami.',
+ },
+ {
+ type: 'Punkt widokowy',
+ title: 'Punkt Widokowy Kandy',
+ description: 'Zatrzymaj się w punkcie widokowym Kandy, aby zobaczyć panoramę miasta, jeziora i otaczających wzgórz.',
+ },
+ {
+ type: 'Nocleg',
+ title: 'Nocleg w Topaz Hotel w Kandy',
+ description: 'Nocleg w komfortowym hotelu w Kandy ze śniadaniem i kolacją.',
+ extra: ['Kolacja wliczona w cenę', 'Prywatny pokój'],
+ },
+ ],
+ },
+ {
+ title: 'Z Kandy w wyżyny Elli',
+ activities: [
+ {
+ type: 'Natura',
+ title: 'Królewskie Ogrody Botaniczne w Peradeniya',
+ description: 'Przejdź się po jednym z najpiękniejszych ogrodów botanicznych Azji, z orchideami, palmami, bambusem i tropikalnymi roślinami.',
+ },
+ {
+ type: 'Doświadczenie z herbatą',
+ title: 'Wizyta w fabryce herbaty Glenloch',
+ description: 'Poznaj proces produkcji słynnej herbaty cejlońskiej i napij się świeżo parzonej herbaty z widokiem na plantacje.',
+ },
+ {
+ type: 'Wizyta widokowa',
+ title: 'Most Nine Arch',
+ description: 'Zobacz słynny kolonialny most Nine Arch otoczony bujną zielenią i łagodnymi wzgórzami.',
+ },
+ {
+ type: 'Piesza wędrówka',
+ title: 'Little Adam’s Peak',
+ description: 'Wybierz się na łagodną wędrówkę z panoramicznym widokiem na Ella Gap i otaczające góry.',
+ },
+ {
+ type: 'Nocleg',
+ title: 'Nocleg w Oak Ray Ella Gap Hotel lub podobnym, ze śniadaniem i kolacją w Elli',
+ description: 'Nocleg w malowniczym hotelu w górach ze śniadaniem i kolacją.',
+ extra: ['Śniadanie i kolacja wliczone', 'Prywatny pokój'],
+ },
+ ],
+ },
+ {
+ title: 'Ella, Safari w Yali',
+ activities: [
+ {
+ type: 'Wodospad',
+ title: 'Wodospad Ravana',
+ description: 'Zatrzymaj się przy wodospadzie Ravana, jednym z najbardziej malowniczych wodospadów Sri Lanki, przy drodze między Ellą a Wellawayą.',
+ },
+ {
+ type: 'Miejsce historyczne',
+ title: 'Świątynia Buduruwagala',
+ description: 'Odwiedź ten starożytny kompleks skalny z imponującymi posągami Buddy wykutymi w skale.',
+ },
+ {
+ type: 'Safari',
+ title: 'Safari w Parku Narodowym Yala',
+ description:
+ 'Przeżyj emocjonujące safari jeepem w Parku Narodowym Yala, domu lampartów, słoni, krokodyli i różnorodnej dzikiej przyrody.',
+ },
+ {
+ type: 'Nocleg',
+ title: 'Nocleg w Yali',
+ description: 'Nocleg w komfortowym hotelu w okolicy safari ze śniadaniem i kolacją.',
+ extra: ['Śniadanie i kolacja wliczone'],
+ },
+ ],
+ },
+ {
+ title: 'Yala, Galle, Bentota i lotnisko',
+ activities: [
+ {
+ type: 'Wizyta na plaży',
+ title: 'Plaża Mirissa',
+ description: 'Odpocznij na plaży Mirissa lub skorzystaj z opcjonalnej wycieczki na obserwację wielorybów, połączonej z widokami na wybrzeże.',
+ },
+ {
+ type: 'Dziedzictwo',
+ title: 'Holenderski Fort w Galle',
+ description: 'Zwiedź wpisany na listę UNESCO Fort Galle z kolonialną architekturą, murami obronnymi i widokiem na ocean.',
+ },
+ {
+ type: 'Safari łodzią',
+ title: 'Safari na Rzece Madu',
+ description:
+ 'Skorzystaj ze spokojnej przejażdżki łodzią przez namorzyny i małe wyspy jednego z najbogatszych ekosystemów terenów podmokłych Sri Lanki.',
+ },
+ ],
+ },
+ ],
+ },
   ru: {
-    title: 'Частный тур на 4 дня по Шри Ланке | Канди, Элла, Яла и Южное побережье',
+    title: 'Частный тур по Шри Ланке на 4 дня | Канди, Элла, Яла и южное побережье',
     description:
       'Откройте для себя Шри Ланку за 4 незабываемых дня: культурное наследие Канди, горную страну Эллы, увлекательное сафари в Яле и потрясающее южное побережье.',
     duration: '4 дня',
-    persons: '1-20 человек',
+    persons: 'от 1 до 20 человек',
     tourType: 'Тур',
     overview:
       'Откройте идеальное сочетание культуры, живописной природы, дикой природы и очарования побережья Шри Ланки в этом частном туре на 4 дня. Посетите священный город Канди, познакомьтесь с захватывающей дух горной страной Эллы, насладитесь увлекательным сафари в национальном парке Яла и исследуйте исторический форт Галле перед трансфером в аэропорт.',
     includes: PACKAGE_INCLUDES.ru,
     excludes: PACKAGE_EXCLUDES.ru,
     seoIntro:
-      'Четыре дня оптимальная продолжительность, чтобы увидеть главные достопримечательности Шри Ланки, не тратя на это целую неделю. Этот частный тур соединяет священный город у озера Канди, туманные гряды Эллы с мостом Nine Arches, джип сафари в национальном парке Яла в поисках слонов и леопардов, а также колониальное очарование форта Галле на южном побережье и всё это с англоговорящим шофёром и неограниченным пробегом. Sundown Tours распределяет время в пути так, чтобы вы успели насладиться садами Перадении и видовыми точками чайных плантаций, а не спешили между остановками. Отели бронируются на полупансионе в категорийных заведениях; входные билеты и обеды остаются гибкими, чтобы вы сами выбирали, какие храмы, парки и рестораны для вас важнее. Идеально подходит как самостоятельный отпуск или как дополнение перед продлением отдыха на побережье.',
+      'Четыре дня составляют оптимальную продолжительность, чтобы увидеть главные достопримечательности Шри Ланки, не тратя на это целую неделю. Этот частный тур соединяет священный город у озера Канди, туманные гряды Эллы с мостом Девяти Арок, джип сафари в национальном парке Яла в поисках слонов и леопардов, а также колониальное очарование форта Галле на южном побережье, и всё это с англоговорящим шофёром и неограниченным пробегом. Sundown Tours распределяет время в пути так, чтобы вы успели насладиться садами Перадении и видовыми точками чайных плантаций, а не спешили между остановками. Отели категории 4 звезды подбираем мы, завтрак и ужин включены; входные билеты и обеды остаются гибкими, чтобы вы сами выбирали, какие храмы, парки и рестораны для вас важнее. Идеально подходит как самостоятельный отпуск или как дополнение перед продлением отдыха на побережье.',
     highlights: [
       'Храм Зуба Будды в Канди, культурное танцевальное шоу и смотровые площадки у озера',
-      'Мост Nine Arch в Элле, посещение чайной фабрики и живописные дороги горной страны',
+      'Мост Девяти Арок в Элле, посещение чайной фабрики и живописные дороги горной страны',
       'Джип сафари 4x4 в национальном парке Яла в поисках диких слонов и леопардов',
       'Прогулка по форту Галле, объекту ЮНЕСКО, и лодочное сафари по мангровым зарослям реки Маду',
-      'Частный автомобиль с кондиционером и профессиональным водителем гидом на протяжении всего тура',
+      'Частный автомобиль с кондиционером и профессиональным водителем и гидом на протяжении всего тура',
     ],
+    whoIsFor:
+      'Подходит тем, кто впервые приезжает на Шри Ланку, парам и семьям, которые хотят увидеть горный край, сафари и южное побережье за четыре дня, не планируя целую неделю. Умеренная физическая форма пригодится для Малого пика Адама и остановок вокруг Эллы; по запросу мы подстроим темп для пожилых путешественников.',
+    bestTimeNote:
+      'Поездка возможна круглый год, но с декабря по апрель в Яле и на южном побережье самая сухая погода, а с января по март самые чистые виды вокруг Эллы. Мы проверяем закрытие парков и при необходимости заменяем Ялу на Удавалаве.',
     faq: [
       {
-        q: 'Может ли этот 4 дневный тур начинаться в Коломбо, а не только в аэропорту?',
-        a: 'Возможны оба варианта. Мы можем встретить вас в аэропорту Бандаранаике или в любом отеле Коломбо/западного побережья и отвезти в аэропорт или в удобное для вас место в 4 й день.',
+        q: 'Может ли этот четырёхдневный тур начинаться в Коломбо, а не только в аэропорту?',
+        a: 'Возможны оба варианта. Мы можем встретить вас в аэропорту Бандаранаике или в любом отеле Коломбо или западного побережья и отвезти в аэропорт или в удобное для вас место в четвёртый день.',
       },
       {
         q: 'Всегда ли национальный парк Яла открыт по маршруту?',
@@ -972,12 +1024,16 @@ export const TOUR4: TourContent = {
       },
       {
         q: 'Включены ли в стоимость отели и сборы за джип для сафари?',
-        a: 'Проживание на полупансионе и частный автомобиль с водителем включены в стоимость. Входные билеты в национальные парки, аренда джипа и плата за активности оплачиваются на месте, что позволяет гибко выбирать дополнительные опции.',
+        a: 'Проживание с завтраком и ужином и частный автомобиль с водителем включены в стоимость. Входные билеты в национальные парки, аренда джипа и плата за активности оплачиваются на месте, что позволяет гибко выбирать дополнительные опции.',
       },
-    ],
+      {
+        q: 'Как забронировать напрямую этот частный тур по Шри Ланке на 4 дня?',
+        a: 'Отправьте даты поездки, число путешественников и желаемую категорию отелей через форму бронирования, WhatsApp или по электронной почте. Наша местная команда ответит с понятной ценой и маршрутом под вас. Вы бронируете напрямую у нас, без посредников.',
+      },
+],
     days: [
       {
-        title: 'Аэропорт / Отель  Культурный опыт в Канди',
+        title: 'Из аэропорта или отеля в Канди: культурный опыт',
         activities: [
           {
             type: 'Знакомство с животными',
@@ -989,12 +1045,12 @@ export const TOUR4: TourContent = {
             type: 'Культурный визит',
             title: 'Храм Зуба Будды',
             description:
-              'Исследуйте Шри Далада Малигава один из самых священных буддийских храмов в мире, где хранится священная реликвия зуба Будды.',
+              'Исследуйте Шри Далада Малигава, один из самых священных буддийских храмов в мире, где хранится священная реликвия зуба Будды.',
           },
           {
             type: 'Культурная программа',
             title: 'Танцевальное шоу Канди',
-            description: 'Насладитесь традиционным канди танцевальным представлением с хождением по огню, барабанным боем и яркими костюмами.',
+            description: 'Насладитесь традиционным кандийским танцевальным представлением с хождением по огню, барабанным боем и яркими костюмами.',
           },
           {
             type: 'Обзорная точка',
@@ -1003,14 +1059,14 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Ночь в отеле Topez в Канди',
-            description: 'Ночь в комфортабельном отеле категории в Канди с полупансионом.',
+            title: 'Ночь в отеле Topaz в Канди',
+            description: 'Ночь в комфортабельном отеле 4 звезды в Канди с завтраком и ужином.',
             extra: ['Ужин включён', 'Отдельный номер'],
           },
         ],
       },
       {
-        title: 'Канди  Путешествие в горную страну Эллы',
+        title: 'Из Канди в горную страну Эллы',
         activities: [
           {
             type: 'Природа',
@@ -1034,19 +1090,19 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Ночь в отеле Oak Ray Ella Gap или подобном  полупансион в Элле',
-            description: 'Ночь в живописном отеле горной страны с полупансионом.',
+            title: 'Ночь в отеле Oak Ray Элла Гэп или подобном, завтрак и ужин в Элле',
+            description: 'Ночь в живописном отеле горной страны с завтраком и ужином.',
             extra: ['Завтрак и ужин включены', 'Отдельный номер'],
           },
         ],
       },
       {
-        title: 'Элла  Сафари в Яле',
+        title: 'Из Эллы на сафари в Яле',
         activities: [
           {
             type: 'Водопад',
             title: 'Водопад Равана',
-            description: 'Остановка у водопада Равана одного из самых живописных водопадов Шри Ланки на дороге между Эллой и Веллавайей.',
+            description: 'Остановка у водопада Равана, одного из самых живописных водопадов Шри Ланки на дороге между Эллой и Веллавайей.',
           },
           {
             type: 'Историческое место',
@@ -1062,13 +1118,13 @@ export const TOUR4: TourContent = {
           {
             type: 'Проживание',
             title: 'Ночь в Яле',
-            description: 'Ночь в комфортабельном отеле рядом с зоной сафари с полупансионом.',
+            description: 'Ночь в комфортабельном отеле рядом с зоной сафари с завтраком и ужином.',
             extra: ['Завтрак и ужин включены'],
           },
         ],
       },
       {
-        title: 'Яла  Галле  Бентота  Аэропорт',
+        title: 'Яла, Галле, Бентота и аэропорт',
         activities: [
           {
             type: 'Пляжный отдых',
@@ -1084,14 +1140,14 @@ export const TOUR4: TourContent = {
             type: 'Лодочное сафари',
             title: 'Сафари на реке Маду',
             description:
-              'Насладитесь спокойной прогулкой на лодке через мангровые заросли и небольшие острова одной из самых богатых водно болотных экосистем Шри Ланки.',
+              'Насладитесь спокойной прогулкой на лодке через мангровые заросли и небольшие острова, одной из самых богатых заболоченных экосистем Шри Ланки.',
           },
         ],
       },
     ],
   },
   nl: {
-    title: 'Privétour van 4 dagen door Sri Lanka | Kandy, Ella, Yala en de zuidkust',
+    title: 'Privérondreis van 4 dagen door Sri Lanka | Kandy, Ella, Yala en de zuidkust',
     description:
       'Ontdek Sri Lanka in 4 onvergetelijke dagen, met het culturele erfgoed van Kandy, het heuvelland van Ella, een safariavontuur in Yala en de prachtige zuidkust.',
     duration: '4 dagen',
@@ -1102,14 +1158,18 @@ export const TOUR4: TourContent = {
     includes: PACKAGE_INCLUDES.nl,
     excludes: PACKAGE_EXCLUDES.nl,
     seoIntro:
-      'Vier dagen zijn een goede lengte als u de hoogtepunten van Sri Lanka wilt zien zonder u voor een volle week vast te leggen. Deze privérondreis verbindt de heilige stad aan het meer van Kandy, de nevelige bergkammen van Ella en de Nine Arches Bridge, een jeepsafari in Nationaal Park Yala op zoek naar olifanten en luipaarden, en de koloniale sfeer van het fort van Galle aan de zuidkust. Dat alles met één Engelssprekende chauffeur en een onbeperkt aantal kilometers. Sundown Tours plant de ritten zo dat u van de tuinen van Peradeniya en de uitzichtpunten in het theeland geniet, in plaats van gehaast van de ene stop naar de andere te rijden. De hotels regelen wij op basis van halfpension in sterrenhotels. Entreegelden en lunches blijven flexibel, zodat u zelf kiest welke tempels, parken en restaurants voor u het belangrijkst zijn. Geschikt als zelfstandige vakantie of als gerichte aanvulling vóór extra dagen aan het strand.',
+      'Vier dagen zijn een goede lengte als u de hoogtepunten van Sri Lanka wilt zien zonder u voor een volle week vast te leggen. Deze privérondreis verbindt de heilige stad aan het meer van Kandy, de nevelige bergkammen van Ella en de Nine Arch Bridge, een jeepsafari in Nationaal Park Yala op zoek naar olifanten en luipaarden, en de koloniale sfeer van het fort van Galle aan de zuidkust. Dat alles met één Engelssprekende chauffeur en een onbeperkt aantal kilometers. Sundown Tours plant de ritten zo dat u van de tuinen van Peradeniya en de uitzichtpunten in het theeland geniet, in plaats van gehaast van de ene stop naar de andere te rijden. De hotels met 4 sterren regelen wij inclusief ontbijt en avondeten. Entreegelden en lunches blijven flexibel, zodat u zelf kiest welke tempels, parken en restaurants voor u het belangrijkst zijn. Geschikt als zelfstandige vakantie of als gerichte aanvulling vóór extra dagen aan het strand.',
     highlights: [
-      'Tempel van de Heilige Tandrelikwie in Kandy, culturele dansshow en uitzicht op het meer',
+      'Tempel van de Tand in Kandy, culturele dansshow en uitzicht op het meer',
       'Nine Arch Bridge in Ella, bezoek aan een theefabriek en ritten door het heuvelland',
       'Jeepsafari met een 4x4 in Nationaal Park Yala, op zoek naar wilde olifanten en luipaarden',
       'Wandeling door het fort van Galle op de werelderfgoedlijst van UNESCO en boottocht door de mangroven van de Madurivier',
       'Privévoertuig met airconditioning en een professionele chauffeurgids tijdens de hele reis',
     ],
+    whoIsFor:
+      'Ideaal voor wie voor het eerst naar Sri Lanka komt, voor stellen en gezinnen die in vier dagen heuvelland, safari en zuidkust willen combineren zonder een volle week vrij te maken. Een redelijke conditie helpt bij Little Adam’s Peak en de stops rond Ella; op verzoek passen we het tempo aan voor senioren.',
+    bestTimeNote:
+      'Het hele jaar door, maar van december tot april is het weer in Yala en aan de zuidkust het droogst, en van januari tot maart is het uitzicht rond Ella het helderst. We controleren de sluitingen van parken en vervangen Yala indien nodig door Udawalawe.',
     faq: [
       {
         q: 'Kan deze tour van 4 dagen in Colombo beginnen, of alleen op de luchthaven?',
@@ -1121,22 +1181,26 @@ export const TOUR4: TourContent = {
       },
       {
         q: 'Zijn de hotels en de kosten voor de safarijeep in de prijs inbegrepen?',
-        a: 'Het verblijf op basis van halfpension en uw privévoertuig met chauffeur zijn inbegrepen. Toegangskaarten voor nationale parken, de huur van de safarijeep en de kosten voor activiteiten betaalt u ter plaatse, zodat u optionele extra activiteiten zelf kunt kiezen.',
+        a: 'Het verblijf inclusief ontbijt en avondeten en uw privévoertuig met chauffeur zijn inbegrepen. Toegangskaarten voor nationale parken, de huur van de safarijeep en de kosten voor activiteiten betaalt u ter plaatse, zodat u optionele extra activiteiten zelf kunt kiezen.',
       },
-    ],
+      {
+        q: 'Hoe boek ik deze privérondreis van 4 dagen door Sri Lanka rechtstreeks?',
+        a: 'Stuur uw reisdata, groepsgrootte en gewenste hotelcategorie via het boekingsformulier, WhatsApp of per mail. Ons lokale team antwoordt met een duidelijke prijs en een plan op maat. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
+],
     days: [
       {
         title: 'Luchthaven of hotel: culturele ervaring in Kandy',
         activities: [
           {
             type: 'Dierenbeleving',
-            title: 'Pinnawala Elephant Orphanage',
+            title: 'Olifantenweeshuis van Pinnawala',
             description:
-              'Bezoek het bekende Pinnawala Elephant Orphanage, waar geredde olifanten worden verzorgd en beschermd. Kijk hoe de olifanten in de rivier baden en hoor meer over de beschermingsprojecten.',
+              'Bezoek het bekende olifantenweeshuis van Pinnawala, waar geredde olifanten worden verzorgd en beschermd. Kijk hoe de olifanten in de rivier baden en hoor meer over de beschermingsprojecten.',
           },
           {
             type: 'Cultureel bezoek',
-            title: 'Tempel van de Heilige Tandrelikwie',
+            title: 'Tempel van de Tand',
             description:
               'Verken Sri Dalada Maligawa, een van de heiligste boeddhistische tempels ter wereld, waar de heilige tandrelikwie van Boeddha wordt bewaard.',
           },
@@ -1154,8 +1218,8 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Overnachting in het Topez Hotel in Kandy',
-            description: 'U overnacht in een comfortabel sterrenhotel in Kandy, op basis van halfpension.',
+            title: 'Overnachting in Hotel Topaz in Kandy',
+            description: 'U overnacht in een comfortabel hotel met 4 sterren in Kandy, inclusief ontbijt en avondeten.',
             extra: ['Avondeten inbegrepen', 'Privékamer'],
           },
         ],
@@ -1173,7 +1237,7 @@ export const TOUR4: TourContent = {
             type: 'Theebeleving',
             title: 'Bezoek aan theefabriek Glenloch',
             description:
-              'Ontdek hoe de wereldberoemde Ceylon thee wordt gemaakt en drink een vers kopje thee met uitzicht op de groene theeplantages.',
+              'Ontdek hoe de wereldberoemde Ceylonthee wordt gemaakt en drink een vers kopje thee met uitzicht op de groene theeplantages.',
           },
           {
             type: 'Uitzichtbezoek',
@@ -1189,8 +1253,8 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Overnachting in het Oak Ray Ella Gap Hotel of vergelijkbaar, halfpension in Ella',
-            description: 'Overnachting in een hotel in het groene heuvelland, op basis van halfpension.',
+            title: 'Overnachting in het Oak Ray Ella Gap Hotel of vergelijkbaar, inclusief ontbijt en avondeten',
+            description: 'Overnachting in een hotel in het groene heuvelland, inclusief ontbijt en avondeten.',
             extra: ['Ontbijt en avondeten inbegrepen', 'Privékamer'],
           },
         ],
@@ -1219,7 +1283,7 @@ export const TOUR4: TourContent = {
           {
             type: 'Overnachting',
             title: 'Overnachting in Yala',
-            description: 'Overnachting in een comfortabel hotel in het safarigebied, met halfpension.',
+            description: 'Overnachting in een comfortabel hotel in het safarigebied, inclusief ontbijt en avondeten.',
             extra: ['Ontbijt en avondeten inbegrepen'],
           },
         ],

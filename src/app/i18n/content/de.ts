@@ -221,47 +221,47 @@ export const de: Dict = {
 
   home: {
     hero: {
-      title: 'Sri Lanka Rundreisen, Reisepakete & privater Fahrer',
+      title: 'Sri Lanka Rundreise privat mit Fahrer und Reisepakete',
       subtitle:
-        'Private Sri Lanka Rundreisen und Urlaubspakete mit lokalem Fahrer Guide. Sigiriya Lion Rock, Ella, Yala, Kandy, Mirissa, Weligama und Galle  für Reisende aus Deutschland, Österreich und der Schweiz.',
-      slide2: 'Unvergessliche Sri Lanka Reisepakete',
-      slide3: 'Private Rundreisen durch das schöne Sri Lanka',
-      slide4: 'Entdecken Sie Sigiriya, Ella & die Höhepunkte Sri Lankas',
-      slide5: 'Sri Lanka Safaris & Abenteuerreisen',
+        'Buchen Sie Ihre private Sri Lanka Rundreise mit eigenem Fahrer und Reiseführer: Sigiriya, Kandy, Ella, Yala, Mirissa und Galle. Individuelle Reisepakete seit 1992 für Gäste aus Deutschland, Österreich und der Schweiz.',
+      slide2: 'Sri Lanka Reisepakete mit privatem Fahrer',
+      slide3: 'Private Rundreisen durch ganz Sri Lanka',
+      slide4: 'Sigiriya, Kandy, Ella und die Höhepunkte Sri Lankas',
+      slide5: 'Yala Safari und Tierwelt Sri Lankas',
       slideGuestSigiriya: 'Echte Gäste mit Sundown Tours in Sri Lanka',
       slideGuestSigiriyaAlt:
         'Gäste von Sundown Tours feiern mit dem Team, halten ein Banner bei Sigiriya und posieren mit unserem Privatfahrzeug',
     },
     intro: {
-      title: 'Sri Lanka Rundreisen & Urlaubspakete mit lokalen Experten',
-      subtitle: 'Private Rundreisen mit Fahrer Guide und individuelle Inselreisen für 7, 8 oder 10 Tage.',
+      title: 'Sri Lanka Rundreisen und Urlaubspakete mit lokalen Experten',
+      subtitle: 'Private Rundreisen mit Fahrerguide und individuelle Inselreisen für 7, 8 oder 10 Tage.',
       feature1: 'Private Touren',
-      feature2: 'Persönliche Fahrer',
-      feature3: 'Massgeschneiderte Pakete',
+      feature2: 'Private Fahrer',
+      feature3: 'Maßgeschneiderte Pakete',
       feature4: 'Vertrauenswürdige lokale Guides',
     },
     aeo: {
       heading: 'Sri Lanka Rundreise: Orte, Reisezeit und Buchung',
       whoQ: 'Welche Orte gehören zu einer Sri Lanka Rundreise?',
       whoA:
-        'Eine erste Sri Lanka Rundreise umfasst meist den Felsen Sigiriya, den Hohlentempel Dambulla, den Zahntempel in Kandy, den Zug nach Ella und die Nine Arch Bridge, eine Safari in Yala oder Udawalawe und Strandtage in Galle, Mirissa oder Bentota. Sundown Tours in Waskaduwa plant diese Route seit 1992 als Privatreise mit eigenem Fahrer Guide.',
+        'Eine erste Sri Lanka Rundreise umfasst meist die Felsenfestung Sigiriya, den Höhlentempel Dambulla, den Zahntempel in Kandy, den Zug nach Ella und die Nine Arch Bridge, eine Safari in Yala oder Udawalawe und Strandtage in Galle, Mirissa oder Bentota. Sundown Tours in Waskaduwa plant diese Route seit 1992 als Privatreise mit eigenem Fahrerguide.',
       whereQ: 'Wo beginnt eine private Sri Lanka Rundreise?',
       whereA:
-        'Die meisten Privatreisen beginnen mit der Abholung am Flughafen Bandaranaike (CMB) in Katunayake oder im Hotel in Colombo oder Negombo. Ihr Fahrer Guide erwartet Sie dort. Sundown Tours sitzt in Waskaduwa, Kalutara, an der Westküste. Sie müssen nicht selbst fahren.',
+        'Die meisten Privatreisen beginnen mit der Abholung am Flughafen Bandaranaike (CMB) in Katunayake oder im Hotel in Colombo oder Negombo. Ihr Fahrerguide erwartet Sie dort. Sundown Tours sitzt in Waskaduwa, Kalutara, an der Westküste. Sie müssen nicht selbst fahren.',
       whenQ: 'Wann ist die beste Reisezeit für Sri Lanka?',
       whenA:
-        'Dezember bis April ist die beste Zeit für Süd und West, also Galle, Mirissa und Bentota. Mai bis September ist meist besser für die Ostküste, einschliesslich Trincomalee. Kulturdreieck und Bergland sind ganzjährig machbar, und wir legen die Route auf Ihren Reisemonat.',
+        'Dezember bis April ist die beste Zeit für den Süden und Westen, also Galle, Mirissa und Bentota. Mai bis September ist meist besser für die Ostküste, einschließlich Trincomalee. Kulturdreieck und Bergland sind ganzjährig machbar, und wir passen die Route an Ihren Reisemonat an.',
       bookQ: 'Wie buche ich eine private Sri Lanka Rundreise?',
       bookA:
-        'Senden Sie Daten, Personenzahl und Interessen per WhatsApp. Sundown Tours antwortet innerhalb von 24 Stunden mit Route, Fahrzeiten und einem klaren Preis für die Privatreise mit Fahrer Guide. Sie können auch das Kontaktformular auf dieser Seite nutzen.',
+        'Senden Sie Daten, Personenzahl und Interessen per WhatsApp. Sundown Tours antwortet innerhalb von 24 Stunden mit Route, Fahrzeiten und einem klaren Preis für die Privatreise mit Fahrerguide. Sie können auch das Kontaktformular auf dieser Seite nutzen.',
       howTitle: 'So buchen Sie eine private Sri Lanka Rundreise',
       how1: 'Nennen Sie uns Daten, Reisende und Interessen per WhatsApp oder Formular.',
       how2: 'Wir senden Route, Fahrzeiten und einen transparenten Preis innerhalb von 24 Stunden.',
-      how3: 'Sie bestätigen die Daten. Wir stellen einen Fahrer Guide und holen Sie am Flughafen Colombo oder im Hotel ab.',
+      how3: 'Sie bestätigen die Daten. Wir stellen einen Fahrerguide und holen Sie am Flughafen Colombo oder im Hotel ab.',
     },
     destinations: {
       title: 'Die schönsten Reiseziele Sri Lankas',
-      subtitle: 'Entdecken Sie handverlesene Reiseziele mit Luxuserlebnissen in ganz Sri Lanka.',
+      subtitle: 'Handverlesene Reiseziele in Sri Lanka, die Sie mit Ihrem eigenen Fahrer bequem erreichen.',
       explore: 'Touren entdecken',
       exploreAria: 'Touren entdecken für',
       sigiriya: 'Sigiriya',
@@ -273,85 +273,85 @@ export const de: Dict = {
       kandy: 'Kandy',
       kandyAlt: 'Kulturstadt Kandy Sri Lanka',
       dambulla: 'Dambulla',
-      dambullaAlt: 'Hohlentempel Dambulla Sri Lanka',
+      dambullaAlt: 'Höhlentempel Dambulla Sri Lanka',
       galle: 'Galle',
       galleAlt: 'Fort von Galle Sri Lanka',
     },
 
     popular: {
       title: 'Beliebte Sri Lanka Rundreisen',
-      tour7: '7 Tage Sri Lanka Rundreise',
-      tour8: '8 Tage Privatreise',
+      tour7: '7 Tage Sri Lanka Rundreise privat',
+      tour8: '8 Tage Sri Lanka Privatreise',
       ellaDay: 'Ella Tagesausflug',
       sigiriyaDay: 'Sigiriya Tagesausflug',
     },
     packages: {
       tag: 'REISEPAKETE',
       title: 'Entdecken Sie unsere besten Touren',
-      subtitle: 'Wahlen Sie aus unseren beliebtesten Sri Lanka Rundreisen oder gestalten Sie Ihre private Reise.',
+      subtitle: 'Wählen Sie eine unserer beliebtesten Sri Lanka Rundreisen oder lassen Sie Ihre private Route nach Ihren Wünschen planen.',
       multiDay: 'Mehrtägige Touren',
       day: 'Tagestouren',
     },
     about: {
       tag: 'ÜBER UNS',
       title: 'Ihr vertrauenswürdiger Reiseveranstalter in Sri Lanka',
-      p1: 'Sundown Tours Sri Lanka bietet seit 1992 verlässliche Reiseerlebnisse. Mit über drei Jahrzehnten Erfahrung sind wir auf private Touren, massgeschneiderten Urlaub und Rundreisen mit Fahrer spezialisiert, die genau auf Ihre Wünsche zugeschnitten sind.',
-      p2: 'Vom kulturellen Erbe von Sigiriya und Kandy über die landschaftliche Schönheit von Ella und Nuwara Eliya bis zur Tierwelt des Yala Nationalparks schaffen wir unvergessliche Reisen durch Sri Lanka.',
+      p1: 'Sundown Tours Sri Lanka bietet seit 1992 verlässliche Reiseerlebnisse. Mit über drei Jahrzehnten Erfahrung sind wir auf private Touren, maßgeschneiderten Urlaub und Rundreisen mit Fahrer spezialisiert, die genau auf Ihre Wünsche zugeschnitten sind.',
+      p2: 'Vom kulturellen Erbe von Sigiriya und Kandy über die Teeberge von Ella und Nuwara Eliya bis zu den Leoparden im Yala Nationalpark planen wir private Reisen durch die ganze Insel.',
       gallery1Alt: 'Private Sri Lanka Rundreise mit Sundown Tours',
-      gallery2Alt: 'Sri Lanka Reisepakete mit Fahrer Guide',
-      gallery3Alt: 'Zwei Gäste mit Sundown-Tours-Banner vor dem Löwenfelsen Sigiriya',
-      gallery4Alt: 'Gäste zeigen auf das Sundown-Tours-Schild an unserem Privatfahrzeug bei Sigiriya',
-      gallery5Alt: 'Gäste und Gastgeber von Sundown Tours mit gerahmten Reisefoto-Collagen',
+      gallery2Alt: 'Sri Lanka Reisepakete mit Fahrerguide',
+      gallery3Alt: 'Zwei Gäste mit einem Banner von Sundown Tours vor dem Löwenfelsen Sigiriya',
+      gallery4Alt: 'Gäste zeigen auf das Schild von Sundown Tours an unserem Privatfahrzeug bei Sigiriya',
+      gallery5Alt: 'Gäste und Gastgeber von Sundown Tours mit gerahmten Reisefotocollagen',
     },
     features: {
       f1Title: 'Günstige Sri Lanka Reisepakete',
-      f1Desc: 'Günstige private Sri Lanka Rundreisen und massgeschneiderte Urlaubspakete für jedes Budget.',
-      f2Title: 'Professionelle Fahrer Guides und persönlicher Service',
-      f2Desc: 'Erfahrene Fahrer Guides für Sigiriya, Kandy, Ella, Yala und Galle.',
+      f1Desc: 'Günstige private Sri Lanka Rundreisen und maßgeschneiderte Urlaubspakete für jedes Budget.',
+      f2Title: 'Professionelle Fahrerguides und persönlicher Service',
+      f2Desc: 'Erfahrene Fahrerguides für Sigiriya, Kandy, Ella, Yala und Galle.',
       f3Title: 'Vertrauenswürdige Sri Lanka Reiseexperten',
-      f3Desc: 'Kulturreisen, Safaris, Strandurlaub und private Luxus Rundreisen.',
+      f3Desc: 'Kulturreisen, Safaris, Strandurlaub und private Luxusrundreisen.',
     },
     services: {
       eyebrow: 'Sri Lanka Reiseservices',
-      title: 'Erstklassige Sri Lanka Touren, Reise und Fahrerservice',
-      lead: 'Komplette Sri Lanka Reiselösungen: private Touren, Rundreisen mit Fahrer, Hotelreservierungen, Zugtickets und massgeschneiderte Urlaubspakete.',
-      s1Title: 'Mehrsprachige private Fahrer Guides in Sri Lanka',
-      s1Desc: 'Professionelle mehrsprachige Fahrer Guides für individuelle Privatreisen.',
-      s2Title: 'Zugtickets & Eintrittskarten',
-      s2Desc: 'Zugtickets für Ella, Safari Buchungen und Eintrittskarten organisieren wir für Sie.',
-      s3Title: 'Hotelbuchung & massgeschneiderte Unterkünfte',
+      title: 'Erstklassige Sri Lanka Touren, Reiseservice und Fahrerservice',
+      lead: 'Komplette Sri Lanka Reiselösungen: private Touren, Rundreisen mit Fahrer, Hotelreservierungen, Zugtickets und maßgeschneiderte Urlaubspakete.',
+      s1Title: 'Mehrsprachige private Fahrerguides in Sri Lanka',
+      s1Desc: 'Professionelle mehrsprachige Fahrerguides für individuelle Privatreisen.',
+      s2Title: 'Zugtickets und Eintrittskarten',
+      s2Desc: 'Zugtickets für Ella, Safaribuchungen und Eintrittskarten organisieren wir für Sie.',
+      s3Title: 'Hotelbuchung und passende Unterkünfte',
       s3Desc: 'Handverlesene Hotels vom Luxusresort bis zum günstigen Gästehaus.',
     },
     vehicles: {
       tag: 'UNSERE FLOTTE',
       title: 'Unsere Fahrzeuge',
       subtitle:
-        'Reisen Sie in modernen klimatisierten SUVs und Hochdach Vans nur für Ihre private Gruppe.',
+        'Reisen Sie in modernen klimatisierten SUVs und Vans mit Hochdach, nur für Ihre private Gruppe.',
       typeSuv: 'SUV',
       typeKdh: 'Hochdach KDH',
       suvGrey: 'Grauer Honda SUV',
       suvGreyAlt: 'Grauer Honda SUV für private Sri Lanka Chauffeur Touren',
       suvRed: 'Roter Honda SUV',
-      suvRedAlt: 'Roter Honda SUV für private Sri Lanka Fahrer Touren',
-      kdhWhite: 'Weisser Hochdach Van',
-      kdhWhiteAlt: 'Weisser Toyota Hochdach Van für Familienreisen in Sri Lanka',
-      kdhSilver: 'Silberner Hochdach Van',
-      kdhSilverAlt: 'Silberner Toyota Hochdach Van für Gruppenreisen in Sri Lanka',
+      suvRedAlt: 'Roter Honda SUV für private Sri Lanka Chauffeur Touren',
+      kdhWhite: 'Weißer Van mit Hochdach',
+      kdhWhiteAlt: 'Weißer Toyota Van mit Hochdach für Familienreisen in Sri Lanka',
+      kdhSilver: 'Silberner Van mit Hochdach',
+      kdhSilverAlt: 'Silberner Toyota Van mit Hochdach für Gruppenreisen in Sri Lanka',
       note: 'Klimaanlage · Lizenzierter Fahrer · Kennzeichen aus Datenschutzgründen unkenntlich',
     },
     faqTitle: 'Häufig gestellte Fragen',
     faq: [
       {
         q: 'Wie buche ich eine private Sri Lanka Rundreise?',
-        a: 'Sie können direkt über WhatsApp oder unser Kontaktformular buchen. Wir antworten innerhalb von 24 Stunden mit einer massgeschneiderten Reiseroute und einem transparenten Angebot.',
+        a: 'Sie können direkt über WhatsApp oder unser Kontaktformular buchen. Wir antworten innerhalb von 24 Stunden mit einer maßgeschneiderten Reiseroute und einem transparenten Angebot.',
       },
       {
         q: 'Sind Fahrer und Fahrzeug in den Reisepaketen enthalten?',
-        a: 'Ja. Jedes private Urlaubspaket umfasst einen lizenzierten, englischsprachigen Fahrer Guide, ein klimatisiertes Fahrzeug, Kraftstoff und alle Fahrerkosten. Sie teilen das Auto nicht mit anderen Gruppen.',
+        a: 'Ja. Jedes private Urlaubspaket umfasst einen lizenzierten, englischsprachigen Fahrerguide, ein klimatisiertes Fahrzeug, Kraftstoff und alle Fahrerkosten. Sie teilen das Auto nicht mit anderen Gruppen.',
       },
       {
         q: 'Kann ich meinen Sri Lanka Urlaub individuell planen?',
-        a: 'Ja. Alle Rundreisen sind massgeschneidert. Nennen Sie uns Daten, Tempo und Interessen (Safari, Teeland, Strande, Familie)  wir bauen die Route darum herum.',
+        a: 'Ja. Alle Rundreisen sind maßgeschneidert. Nennen Sie uns Daten, Tempo und Interessen (Safari, Teeland, Strände, Familie). Wir bauen die Route darum herum.',
       },
       {
         q: 'Wann ist die beste Reisezeit für Sri Lanka aus Europa?',
@@ -359,15 +359,15 @@ export const de: Dict = {
       },
       {
         q: 'Welches Reisepaket eignet sich für Erstbesucher?',
-        a: 'Die meisten Gäste aus Deutschland, Österreich und der Schweiz wahlen 7, 8 oder 10 Tage: Kulturdreieck (Sigiriya, Kandy), Bergland (Ella, Nuwara Eliya), Safari und Strandabschluss.',
+        a: 'Die meisten Gäste aus Deutschland, Österreich und der Schweiz wählen 7, 8 oder 10 Tage: Kulturdreieck (Sigiriya, Kandy), Bergland (Ella, Nuwara Eliya), Safari und Strandabschluss.',
       },
       {
         q: 'Bieten Sie Sri Lanka Urlaub für Reisende aus Europa an?',
-        a: 'Ja. Wir planen private Rundreisen mit Fahrer für Gäste aus Deutschland, der Schweiz, Österreich und ganz Europa, mit englischsprachigen Fahrer Guides und WhatsApp Planung vor dem Flug.',
+        a: 'Ja. Wir planen private Rundreisen mit Fahrer für Gäste aus Deutschland, der Schweiz, Österreich und ganz Europa, mit englischsprachigen Fahrerguides und WhatsApp Planung vor dem Flug.',
       },
       {
         q: 'Bieten Sie private Sri Lanka Rundreisen aus Deutschland an?',
-        a: 'Ja. Sundown Tours plant vor Ort private Rundreisen mit Fahrer für Gäste aus Deutschland. Das ist keine Hubschrauber Tour und kein Flugticketverkauf.',
+        a: 'Ja. Sundown Tours plant vor Ort private Rundreisen mit Fahrer für Gäste aus Deutschland. Wir verkaufen keine Flugtickets und planen die Reise ab Ihrer Ankunft in Colombo.',
       },
       {
         q: 'Welche Uhrzeit hat Sri Lanka und welche Sprache spricht man?',
@@ -387,11 +387,11 @@ export const de: Dict = {
       },
       {
         q: 'Kann ich Euro in Sri Lanka Rupien wechseln?',
-        a: 'Ja. Euro wechseln Sie an Banken, Wechselstuben oder am Automaten in Rupien. Der Tageskurs ändert sich; wir führen keinen Live Kurs. Rundreise Preise nennen wir klar vorab.',
+        a: 'Ja. Euro wechseln Sie an Banken, Wechselstuben oder am Automaten in Rupien. Der Tageskurs ändert sich. Unsere Rundreisepreise nennen wir Ihnen vorab klar.',
       },
       {
         q: 'Wie lautet der heutige Name von Ceylon?',
-        a: 'Der heutige Name von Ceylon ist Sri Lanka. Ceylon Tee trinken Sie im Hochland, Ceylon Zimt sehen Sie im Gewürzgarten auf der Rundreise.',
+        a: 'Der heutige Name von Ceylon ist Sri Lanka. Ceylontee trinken Sie im Hochland, Ceylonzimt sehen Sie im Gewürzgarten auf der Rundreise.',
       },
       {
         q: 'Wie ist die aktuelle Lage in Sri Lanka?',
@@ -399,11 +399,11 @@ export const de: Dict = {
       },
       {
         q: 'Was kostet Urlaub Sri Lanka?',
-        a: 'Die Kosten hängen von Personen, Hotels und Saison ab. Eine private Rundreise mit Fahrer und Mittelklasse Hotels liegt oft deutlich unter einer reinen All Inclusive Resort Woche plus Inlandsflügen. Wir nennen ein klares Angebot.',
+        a: 'Die Kosten hängen von Personen, Hotels und Saison ab. Eine private Rundreise mit Fahrer und Mittelklassehotels liegt oft deutlich unter einer reinen Resortwoche mit All inclusive plus Inlandsflügen. Wir nennen ein klares Angebot.',
       },
       {
         q: 'Ist Sri Lanka Urlaub All Inclusive?',
-        a: 'All Inclusive im Resort Sinne ist ein anderes Produkt. Wir machen private Pauschalreisen: Fahrer, Auto, oft Hotels in Halbpension, plus Strandnächte zum Baden. Kein Reisebus Katalog und kein Flugshop.',
+        a: 'All inclusive im Sinne eines Resorts ist ein anderes Produkt. Wir planen private Rundreisen mit Fahrer und Auto, Hotels mit Frühstück und Abendessen sowie Strandnächten zum Baden. Wir sind kein Busreiseveranstalter und verkaufen keine Flüge.',
       },
       {
         q: 'Wie lange sollte eine Rundreise Sri Lanka 2 Wochen sein?',
@@ -411,13 +411,17 @@ export const de: Dict = {
       },
       {
         q: 'Ist Sri Lanka Urlaub gefährlich?',
-        a: 'Auf den Standardrouten bei privatem Fahrer ist Sri Lanka in der Regel nicht gefährlich. Vorsicht im Verkehr und vor Tempel Betrug. Auswärtiges Amt vor dem Flug lesen.',
+        a: 'Auf den Standardrouten mit privatem Fahrer ist Sri Lanka in der Regel nicht gefährlich. Vorsicht ist im Straßenverkehr und bei Tempelbetrug geboten. Lesen Sie vor dem Flug die Hinweise des Auswärtigen Amts.',
       },
       {
         q: 'Geht Sri Lanka mit Kindern?',
-        a: 'Ja. Mit Kindern funktioniert Sri Lanka mit kurzen Etappen, Pool, Safari am Vormittag und Strand. Private Tour, kein Reisebus.',
+        a: 'Ja. Mit kurzen Etappen, Hotelpool, Safari am Vormittag und Strandtagen ist Sri Lanka für Kinder gut geeignet. Sie reisen privat und nicht im Reisebus.',
       },
-    ],
+      {
+        q: 'Bieten Sie Gruppenreisen oder Privatreisen in Sri Lanka an?',
+        a: 'Wir organisieren vor allem private Rundreisen für Ihre Familie oder Freunde. Das ist eine kleine private Gruppe mit eigenem Fahrzeug und eigenem Fahrer Guide, kein großer Reisebus mit fremden Gästen. Für große Gruppen, die einen Bus benötigen, kontaktieren Sie uns bitte persönlich per WhatsApp oder Mail, denn dafür erstellen wir ein individuelles Angebot.',
+      },
+],
   },
 
   about: {
@@ -432,7 +436,7 @@ export const de: Dict = {
       f1Title: 'Günstige Sri Lanka Reisepakete',
       f1Desc:
         'Wir bieten günstige private Sri Lanka Rundreisen, massgeschneiderte Urlaubspakete und Reisen mit Fahrer für jedes Budget  ohne Kompromisse bei Komfort, Sicherheit und Qualität.',
-      f2Title: 'Professionelle Fahrer Guides & persönlicher Service',
+      f2Title: 'Professionelle Fahrer Guides und persönlicher Service',
       f2Desc:
         'Unsere erfahrenen Fahrer Guides und Reiseexperten sorgen für ein sicheres, komfortables und persönliches Sri Lanka Erlebnis und decken Top Ziele wie Sigiriya, Kandy, Ella, Yala und Galle ab.',
       f3Title: 'Vertrauenswürdige Sri Lanka Reiseexperten',
@@ -474,7 +478,7 @@ export const de: Dict = {
       s4Desc: 'Jeep Safaris in Yala, Udawalawe und Wilpattu, um Leoparden, Elefanten und exotische Vogel zu sehen.',
       s5Title: 'Hotel und Unterkunftsbuchung',
       s5Desc: 'Handverlesene Unterkünfte vom Luxusresort bis zum Boutique Gästehaus zu besten Preisen.',
-      s6Title: 'Flughafentransfers & Tagestouren',
+      s6Title: 'Flughafentransfers und Tagestouren',
       s6Desc: 'Zuverlässiger Flughafentransfer sowie flexible private Tagestouren zu den Top Attraktionen.',
     },
     faqTitle: 'Häufig gestellte Fragen',
@@ -491,10 +495,17 @@ export const de: Dict = {
   },
 
   tours: {
+    guideT1: 'So wählen Sie die passende private Sri Lanka Rundreise',
+    guideB1: 'Legen Sie zuerst die Dauer fest. Zwei bis vier Tage eignen sich für einen ersten Eindruck von Kulturdreieck, Kandy, Ella und einer Safari. Fünf bis sieben Tage ergänzen die Südküste und das Teeland in ruhigem Tempo. Acht bis zehn Tage lassen Zeit für Wilpattu oder die Ostküste, Walbeobachtung in der Saison und entspannte Strandtage. Jede Tour ist privat, mit lokalem Fahrer, und die Route wird an Ihre Reisedaten angepasst.',
+    guideT2: 'Tagestouren von überall in Sri Lanka',
+    guideB2: 'Wenig Zeit? Unsere privaten Tagestouren nach Sigiriya, Kandy, Ella und Galle starten an Ihrem Hotel und enden am selben Tag, mit Fahrer und flexiblen Stopps. Sie passen auch als Ergänzung zu einer längeren Reise.',
+    guideT3: 'Alle Sri Lanka Touren',
+    guideT4: 'Was jede Tour enthält',
+    guideB4: 'Ein privater Fahrer mit Fahrzeug, Abholung am Hotel und ein Tagesplan, den wir an Wetter, Parkzeiten und Ihr Tempo anpassen. Mahlzeiten und Eintritte unterscheiden sich je Tour, deshalb die Liste der Leistungen auf jeder Tourseite prüfen.',
     header: 'Sri Lanka Reisepakete',
     breadcrumb: 'Reisepakete',
     eyebrow: 'Private Rundreisen',
-    title: 'Sri Lanka Reisepakete & Privatreisen',
+    title: 'Sri Lanka Reisepakete und Privatreisen',
     lead: 'Vergleichen Sie 7, 8 und 10 Tage Reisepakete sowie kürzere Privatreisen. Jeder Urlaub ist privat, massgeschneidert und mit lokalem Fahrer Guide  keine Gruppenbusse.',
     faqTitle: 'Häufig gestellte Fragen',
     faq: [
@@ -627,7 +638,7 @@ export const de: Dict = {
     linkDriver: 'Privater Fahrer Guide',
   },
   cancellation: {
-    eyebrow: 'Buchungen & Änderungen',
+    eyebrow: 'Buchungen und Änderungen',
     h1: 'Stornierungsbedingungen',
     heroText:
       'Diese Seite erklärt, wie Sundown Tours Sri Lanka mit Buchungsänderungen, Anzahlungen und Stornierungen für Privatreisen und Fahrerservices umgeht.',
@@ -725,9 +736,20 @@ export const de: Dict = {
   },
 
   destinationsHub: {
-    h1: 'Reiseziele in Sri Lanka',
+    s1t: 'So wählen Sie Ihre Reiseziele in Sri Lanka',
+    s1b: 'Sri Lanka ist eine kleine Insel, aber die Fahrzeiten auf der Straße sind lang. Gruppieren Sie die Orte nach Region: Kulturdreieck (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), Bergland (Kandy, Nuwara Eliya, Ella), Südküste (Galle, Mirissa, Weligama, Hiriketiya), Safariparks (Yala, Kalpitiya) und Ostküste (Trincomalee, Arugam Bay). Die meisten Reisenden verbinden drei oder vier Regionen.',
+    s2t: 'Reiseziele nach Jahreszeit',
+    s2b: 'Von Dezember bis März sind West und Südküste am besten. Von Mai bis September sind Ostküste, Kulturdreieck und viele Safariparks stärker. Das Bergland ist von Januar bis März am angenehmsten. Prüfen Sie jede Zielseite und unseren Ratgeber zur besten Reisezeit, bevor Sie entscheiden.',
+    s3t: 'Mit einem privaten Fahrer besuchen',
+    s3b: 'Ein privater Fahrer verbindet diese Orte nach Ihrem Zeitplan, mit Stopps an Aussichtspunkten, Teeplantagen und lokalen Lokalen. Wählen Sie ein Reiseziel, schicken Sie uns Ihre Reisedaten und buchen Sie direkt bei unserem lokalen Team in Sri Lanka: Sie erhalten ein kostenloses Angebot für eine eigene Route oder eine unserer privaten Touren von 2 bis 10 Tagen, ohne Zwischenhändler.',
+    faqT: 'Fragen zu Reisezielen in Sri Lanka',
+    q1: 'Welche Orte in Sri Lanka sollte man gesehen haben?',
+    a1: 'Am beliebtesten sind Sigiriya, Kandy, Ella, der Yala Nationalpark, das Fort von Galle und Mirissa, dazu kommen Nuwara Eliya, Polonnaruwa, Anuradhapura und Trincomalee. Wir planen sie als private Rundreise mit Fahrer, die Sie direkt bei uns buchen.',
+    q2: 'Wie viele Reiseziele schafft man in 7 Tagen?',
+    a2: 'Die meisten Reisenden besuchen bequem vier oder fünf, zum Beispiel Sigiriya, Kandy, Ella, Yala und die Südküste, mit einem längeren Fahrtag zwischen den Regionen.',
+    h1: 'Beste Reiseziele in Sri Lanka',
     breadcrumb: 'Reiseziele',
-    lead: 'Von der Felsenfestung Sigiriya über Yalas Leopardenland bis zum kolonialen Fort von Galle  entdecken Sie die Orte, die jede grosse Sri Lanka Reise prägen.',
+    lead: 'Von der Felsenfestung Sigiriya über Yalas Leopardenland und die Teehügel von Ella bis zum Fort von Galle: Hier finden Sie die Orte, die jede Sri Lanka Rundreise prägen, mit Fahrzeiten, bester Reisezeit und Tipps für den privaten Fahrer.',
     relatedTitle: 'Verwandte Reiseziele',
   },
   guidesHub: {
@@ -755,10 +777,10 @@ export const de: Dict = {
     southTitle: 'Südküste und Galle Fort',
     southBody:
       'Unawatuna, Mirissa und Tangalle sind am stärksten bei schlicht gegrilltem Fisch mit Limette, Chili und Knoblauchbutter. Im Galle Fort servieren umgebaute holländische Häuser sri lankische Gewürze mit internationaler Technik; Preise steigen innerhalb der Mauern, die Qualität ist meist zuverlässig. Kombinieren Sie einen Vormittag auf den Wallen mit Mittagessen im Fortoder eine spätere Mahlzeit an der Küste Kalutara und Waskaduwa, wenn Sie nach Norden zurückfahren.\n\nFür eine breitere Einführung zu Hoppers, Kottu und Schärfegraden lesen Sie unseren Küchen Guide. Die Karte unten ist die des Sundown Beach Restaurant, keine generische Insel Liste.',
-    title: 'Nahe Reiseziele & Touren entdecken',
+    title: 'Nahe Reiseziele und Touren entdecken',
     lead: 'Das Sundown Beach Restaurant in Waskaduwa lässt sich leicht mit Stopps an der Sudwestkuste und Tagestouren kombinierenGalle Fort, Strande und private Chauffeur Routen.',
     contactCta: 'Private Tour planen',
-    faqTitle: 'FAQ Restaurants & Sundown Beach',
+    faqTitle: 'FAQ Restaurants und Sundown Beach',
     faq: [
       {
         q: 'Ist das Sundown Beach Restaurant auch für Nicht Hotelgäste offen?',
@@ -829,13 +851,13 @@ export const de: Dict = {
       keywords: 'Privatreise Sri Lanka, Rundreise mit Fahrer, Sri Lanka Urlaub privat',
     },
     tours: {
-      title: 'Sri Lanka Rundreisen privat | 4-10 Tage mit Fahrer',
+      title: 'Sri Lanka Rundreisen privat mit Fahrer | 4 bis 10 Tage',
       description:
-        'Private Sri Lanka Rundreisen von 4 bis 10 Tagen mit Fahrer, Safari und Strand. Keine Gruppenbusse. Seit 1992. Jetzt anfragen für Ihr Datum. Team seit 1992.',
-      keywords: 'Sri Lanka Rundreisen, Privatreise mit Fahrer, 7 Tage Sri Lanka',
+        'Sri Lanka Rundreisen privat mit Fahrer von 4 bis 10 Tagen, mit Kultur, Safari und Strand. Individuell statt Gruppenbus. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka Rundreise, Sri Lanka Rundreise 7 Tage, Privatreise Sri Lanka mit Fahrer, Sri Lanka Reise 10 Tage',
     },
     services: {
-      title: 'Privater Chauffeur & Tour-Service | Sri Lanka',
+      title: 'Privater Chauffeur und Tour-Service | Sri Lanka',
       description:
         'Privatreisen mit Fahrer, maßgeschneiderte Rundreisen und Tagesausfluge auf Sri Lanka. Flexibles Tempo, Flughafentransfer. Jetzt anfragen. Flexibel planen.',
       keywords: 'Chauffeur Sri Lanka, privater Fahrer, maßgeschneiderte Tour, Tagesausflug Sri Lanka',
@@ -853,82 +875,82 @@ export const de: Dict = {
       keywords: 'Kontakt Sri Lanka Reise, Angebot Privatreise, Fahrer buchen',
     },
     tour7: {
-      title: '7 Tage Privatreise | Wilpattu & Mirissa',
+      title: 'Sri Lanka Rundreise 7 Tage privat | Wilpattu und Mirissa',
       description:
-        'Wilpattu-Safari, Sigiriya, Kandy, Ella und Mirissa mit Walbeobachtung optional. 4-Sterne-Hotels, privater Fahrer. Jetzt Angebot anfragen. Team seit 1992.',
-      keywords: '7 Tage Sri Lanka Rundreise, Wilpattu Mirissa, Privatreise mit Fahrer',
+        'Sri Lanka Rundreise 7 Tage privat mit Fahrer: Wilpattu Safari, Sigiriya, Kandy, Ella und Mirissa Strand. Jetzt Angebot anfragen. Team seit 1992.',
+      keywords: 'Sri Lanka Rundreise 7 Tage, Sri Lanka 7 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour10: {
-      title: '10 Tage Privatreise | Ganze Insel-Highlights',
+      title: 'Sri Lanka Rundreise 10 Tage privat | Ganze Insel Highlights',
       description:
-        'Inselrundreise: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella und Hikkaduwa-Strandtage. Privater Fahrer seit 1992. Jetzt Angebot anfragen. Team seit 1992.',
-      keywords: '10 Tage Sri Lanka Rundreise, Inselrundreise mit Fahrer, Hikkaduwa Strand',
+        'Sri Lanka Rundreise 10 Tage privat mit Fahrer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella und Hikkaduwa Strand. Jetzt Angebot anfragen. Team seit 1992.',
+      keywords: 'Sri Lanka Rundreise 10 Tage, Sri Lanka 10 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour8: {
-      title: '8 Tage Privatreise | Yala & Mirissa-Strand',
+      title: 'Sri Lanka Rundreise 8 Tage privat | Yala und Mirissa Strand',
       description:
-        'Pidurangala, Sigiriya, Kandy, Teeland, Ella, Yala-Safari und Mirissa-Strandnächte. Mit Fahrer. Kostenlos stornieren bis 14 Tage. Anfragen. Team seit 1992.',
-      keywords: '8 Tage Sri Lanka Rundreise, Yala Mirissa Strand, Privatreise mit Fahrer',
+        'Sri Lanka Rundreise 8 Tage privat mit Fahrer: Pidurangala, Sigiriya, Kandy, Teeland, Ella, Yala Safari und Mirissa. Jetzt Angebot anfragen. Team seit 1992.',
+      keywords: 'Sri Lanka Rundreise 8 Tage, Sri Lanka 8 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour6: {
-      title: '6 Tage Privatreise | Yala-Safari & Strand',
+      title: 'Sri Lanka Rundreise 6 Tage privat | Yala Safari und Strand',
       description:
-        'Sigiriya, Kandy, Teeland, Yala-Safari und Südwest-Strand mit 4-Sterne-Hotels und Fahrer. Kostenlos stornieren bis 14 Tage. Jetzt anfragen. Team seit 1992.',
-      keywords: '6 Tage Sri Lanka Rundreise, Yala Safari Strand, Privatreise mit Fahrer',
+        'Sri Lanka Rundreise 6 Tage privat mit Fahrer: Kulturerbe, Hügelland, Yala Safari und Strand. Privater Fahrer, 4 Sterne Hotels. Jetzt Angebot anfragen.',
+      keywords: 'Sri Lanka Rundreise 6 Tage, Sri Lanka 6 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour5: {
-      title: '5 Tage Privatreise | Teeland & Küste',
+      title: 'Sri Lanka Rundreise 5 Tage privat | Teeland und Küste',
       description:
-        'Sigiriya, Kandy, Nuwara Eliya, Ella und Südküste mit Madu-River – 4-Sterne-Hotels und privater Fahrer. Ideal als Kurzurlaub. Jetzt anfragen.',
-      keywords: '5 Tage Sri Lanka Rundreise, Nuwara Eliya Teeland, Privatreise mit Fahrer',
+        'Sri Lanka Rundreise 5 Tage privat mit Fahrer: Sigiriya, Kandy, Teeland Nuwara Eliya, Ella und Südküste. Jetzt Angebot anfragen. Team seit 1992.',
+      keywords: 'Sri Lanka Rundreise 5 Tage, Sri Lanka 5 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour4: {
-      title: '4 Tage Privatreise | Kandy, Ella & Yala',
+      title: 'Sri Lanka Rundreise 4 Tage privat | Kandy, Ella und Yala',
       description:
-        'Kandy-Kultur, Ella-Teeland und Yala-Safari, danach Galle oder Bentota an der Südküste. Mit Fahrer. Kostenlos stornieren bis 14 Tage. Anfragen.',
-      keywords: '4 Tage Sri Lanka Rundreise, Kandy Ella Yala, Privatreise mit Fahrer',
+        'Sri Lanka Rundreise 4 Tage privat mit Fahrer: Kandy, Ella, Yala Safari und Südküste. Privater Fahrer, 4 Sterne Hotels. Jetzt Angebot anfragen.',
+      keywords: 'Sri Lanka Rundreise 4 Tage, Sri Lanka 4 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour2ek: {
-      title: '2 Tage Privatreise | Ella & Kandy',
+      title: 'Sri Lanka Rundreise 2 Tage privat | Ella und Kandy',
       description:
-        'Kurze Bergland-Tour: Udawalawa, Ella-Highlights und Kandys Zahntempel mit privatem Fahrer. Flexibles Tempo. Jetzt unverbindlich anfragen. Team seit 1992.',
-      keywords: '2 Tage Ella Kandy, Privatreise Sri Lanka, Zahntempel Kandy Tour',
+        'Sri Lanka Rundreise 2 Tage privat mit Fahrer: Ella, Kandy und Udawalawa Safari, Flughafentransfer. Privater Fahrer, 4 Sterne Hotels. Team seit 1992.',
+      keywords: 'Sri Lanka Rundreise 2 Tage, Sri Lanka 2 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour2ey: {
-      title: '2 Tage Privatreise | Ella & Yala-Safari',
+      title: 'Sri Lanka Rundreise 2 Tage privat | Ella und Yala Safari',
       description:
-        'Kurztrip mit Fahrer: Ella-Berge und private Yala-Jeepsafari, Übernachtung im 4-Sterne-Hotel. Kostenlos stornieren bis 14 Tage. Jetzt anfragen.',
-      keywords: 'Ella Yala Safari, 2 Tage Sri Lanka Safari, Privatreise mit Fahrer',
+        'Sri Lanka Rundreise 2 Tage privat mit Fahrer: Ella Berglandschaft und Yala Jeepsafari, Flughafentransfer. Jetzt Angebot anfragen. Team seit 1992.',
+      keywords: 'Sri Lanka Rundreise 2 Tage, Sri Lanka 2 Tage Privatreise, Rundreise mit Fahrer',
     },
     ellaDay: {
-      title: 'Ella Tagesausflug mit Fahrer | Nine Arch',
+      title: 'Sri Lanka Tagesausflug Ella mit Fahrer | Nine Arch',
       description:
-        'Privater Ella-Tag: Nine Arch Bridge, Little Adam’s Peak und Ravana Falls mit Fahrer. Flexibles Tempo. Jetzt anfragen für Ihr Datum. Team seit 1992 vor Ort.',
-      keywords: 'Ella Tagesausflug, Nine Arch Bridge Tour, Privattour mit Fahrer',
+        'Sri Lanka Tagesausflug Ella mit Fahrer: Nine Arch Bridge, Teeplantagen und Zugfahrt. Flexibler Ablauf, nur Ihre Gruppe. Jetzt Angebot anfragen.',
+      keywords: 'Sri Lanka Tagesausflug Ella, Ella Tagestour mit Fahrer, Privattour Sri Lanka',
     },
     galleDay: {
-      title: 'Galle Tagesausflug mit Fahrer | Fort',
+      title: 'Sri Lanka Tagesausflug Galle mit Fahrer | Fort',
       description:
-        'Privater Galle-Tag: niederländisches Fort, Leuchtturm und Südküste mit Fahrer. Ideal ab Colombo oder Strandhotel. Jetzt anfragen. Team seit 1992 vor Ort.',
-      keywords: 'Galle Tagesausflug, Galle Fort Privattour, Südküste Sri Lanka Fahrer',
+        'Sri Lanka Tagesausflug Galle mit Fahrer: Galle Fort, Altstadt und Südküste. Flexibler Ablauf, nur Ihre Gruppe. Jetzt Angebot anfragen. Team seit 1992.',
+      keywords: 'Sri Lanka Tagesausflug Galle, Galle Tagestour mit Fahrer, Privattour Sri Lanka',
     },
     kandyDay: {
-      title: 'Kandy Tagesausflug mit Fahrer | Zahntempel',
+      title: 'Sri Lanka Tagesausflug Kandy mit Fahrer | Zahntempel',
       description:
-        'Privater Kandy-Tag: Zahntempel, Aussichtspunkt und Stadt-Highlights mit Fahrer. Ideal als Kulturtag. Jetzt unverbindlich anfragen. Team seit 1992 vor Ort.',
-      keywords: 'Kandy Tagesausflug, Zahntempel Tour, Privattour Kandy mit Fahrer',
+        'Sri Lanka Tagesausflug Kandy mit Fahrer: Zahntempel, Kandy See und Botanischer Garten. Flexibler Ablauf, nur Ihre Gruppe. Jetzt Angebot anfragen.',
+      keywords: 'Sri Lanka Tagesausflug Kandy, Kandy Tagestour mit Fahrer, Privattour Sri Lanka',
     },
     sigiriyaDay: {
-      title: 'Sigiriya Tagesausflug mit Fahrer | Löwenfelsen',
+      title: 'Sri Lanka Tagesausflug Sigiriya mit Fahrer | Löwenfelsen',
       description:
-        'Privater Sigiriya-Tag: Löwenfelsen oder Pidurangala, Dambulla-Höhlen und Dorfleben mit Fahrer. Jetzt anfragen für Ihr Datum. Jetzt unverbindlich anfragen.',
-      keywords: 'Sigiriya Tagesausflug, Löwenfelsen Tour, Dambulla Höhlen Privattour',
+        'Sri Lanka Tagesausflug Sigiriya mit Fahrer: Löwenfelsen, Dambulla Höhlentempel und Dörfer. Flexibler Ablauf, nur Ihre Gruppe. Jetzt Angebot anfragen.',
+      keywords: 'Sri Lanka Tagesausflug Sigiriya, Sigiriya Tagestour mit Fahrer, Privattour Sri Lanka',
     },
     destinations: {
-      title: 'Sri Lanka Ziele | Ella, Sigiriya, Yala, Galle',
+      title: 'Sri Lanka Reiseziele | Beste Orte und Rundreisen',
       description:
-        'Ziele für Ihre Privatreise: Ella, Sigiriya, Yala, Kandy, Galle und Mirissa. Tipps für Rundreisen mit Fahrer. Jetzt anfragen. Flexibel planen.',
-      keywords: 'Sri Lanka Ziele, Ella Sigiriya Yala, Privatreise Orte, Galle Mirissa',
+        'Die schönsten Reiseziele in Sri Lanka: Sigiriya, Ella, Yala, Kandy, Galle und Mirissa. Private Rundreise mit Fahrer, direkt buchen, kostenloses Angebot.',
+      keywords: 'Sri Lanka Reiseziele, Sri Lanka Sehenswürdigkeiten, Sri Lanka Rundreise mit Fahrer, Sigiriya Ella Yala, Sri Lanka Orte',
     },
     guides: {
       title: 'Sri Lanka Reiseführer | Tipps für Privatreisen',
@@ -937,40 +959,40 @@ export const de: Dict = {
       keywords: 'Sri Lanka Reiseführer, beste Reisezeit, privater Fahrer Tipps, Visa Sri Lanka',
     },
     destSigiriya: {
-      title: 'Sigiriya Löwenfelsen | Guide mit privatem Fahrer',
+      title: 'Sigiriya Felsen besteigen | Tour mit Fahrer',
       description:
-        'Sigiriya Lion Rock und Dambulla privat mit Fahrer: Aufstieg, Timing und Tempo für Tages- oder Rundreise. Jetzt anfragen. Lokales Team vor Ort.',
-      keywords: 'Sigiriya Sri Lanka, Lion Rock, Dambulla Höhlen, Privattour Sigiriya',
+        'Sigiriya Löwenfelsen privat besuchen: Aufstieg, beste Uhrzeit und Kombination mit Dambulla. Direkt buchen beim lokalen Team, kostenloses Angebot.',
+      keywords: 'Sigiriya Felsen besteigen, Sigiriya Löwenfelsen, Sigiriya Tagestour, Sigiriya Dambulla Tour, Sri Lanka Rundreise mit Fahrer',
     },
     destElla: {
-      title: 'Ella Sri Lanka | Nine Arch Bridge & Teeland',
+      title: 'Ella Sri Lanka | Nine Arch Bridge und Teeland',
       description:
-        'Ella planen: Nine Arch Bridge, Little Adams Peak und Teeplantagen für Tagestour oder Mehrtagesstopp. Mit Fahrer. Jetzt anfragen. Flexibel planen.',
-      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adams Peak, Ella Privattour',
+        'Ella planen: Nine Arch Bridge, Little Adams Peak, Ella Rock und Zugfahrt. Private Tour mit Fahrer direkt buchen, kostenloses Angebot vom lokalen Team.',
+      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adams Peak, Ella Rock, Zugfahrt Kandy Ella, Ella Privattour',
     },
     destYala: {
-      title: 'Yala Nationalpark | Private Safari Tipps',
+      title: 'Yala Nationalpark Safari | Leoparden privat',
       description:
-        'Yala-Jeepsafari auf Privatreise: Leoparden-Chancen, Gate-Zeiten und Kombination mit Ella oder Küste. Jetzt anfragen für Ihr Datum. Seit 1992.',
-      keywords: 'Yala Nationalpark, Yala Safari, Leopard Safari Sri Lanka, Privatsafari',
+        'Yala Safari mit Fahrer und Tracker: Leopardenchancen, beste Zeit und Kombination mit Ella oder Südküste. Direkt buchen, kostenloses Angebot.',
+      keywords: 'Yala Nationalpark, Yala Safari, Leoparden Safari Sri Lanka, Yala Jeepsafari, Yala Privatsafari',
     },
     destKandy: {
-      title: 'Kandy Sri Lanka | Zahntempel & Hügelland',
+      title: 'Kandy Sri Lanka | Zahntempel und Tour mit Fahrer',
       description:
-        'Kandy entdecken: Zahntempel, See und Tor zum Hügelland auf privaten Rundreisen mit Fahrer. Praktische Tipps. Jetzt anfragen für Ihr Datum. Team seit 1992.',
-      keywords: 'Kandy Sri Lanka, Zahntempel, Hügelland Rundreise mit Fahrer',
+        'Kandy entdecken: Zahntempel, Kandy See, Botanischer Garten und Perahera Fest. Private Rundreise mit Fahrer direkt buchen, kostenloses Angebot.',
+      keywords: 'Kandy Sri Lanka, Zahntempel Kandy, Kandy Sehenswürdigkeiten, Kandy Tagestour, Esala Perahera',
     },
     destDambulla: {
-      title: 'Dambulla Höhlentempel | Tipps zum Goldenen Felsentempel',
+      title: 'Dambulla Höhlentempel | Goldener Tempel privat',
       description:
-        'Dambullas UNESCO Hohlentempel besuchen: Wandmalereien, Buddha Statuen, Aufstiegstipps und Kombination mit Sigiriya.',
-      keywords: 'Dambulla Hohlentempel, Goldener Tempel Dambulla, Dambulla Sri Lanka',
+        'Dambulla Höhlentempel mit Fahrer besuchen: fünf Höhlen, Buddhastatuen, Aufstiegstipps und Kombination mit Sigiriya. Direkt buchen, Angebot gratis.',
+      keywords: 'Dambulla Höhlentempel, Goldener Tempel Dambulla, Dambulla Sri Lanka, Dambulla Sigiriya Tour',
     },
     destGalle: {
-      title: 'Galle Fort Sri Lanka | Südküste privat',
+      title: 'Galle Fort Sri Lanka | Südküste privat entdecken',
       description:
-        'Galle Fort, Leuchtturm und Südküste auf Tagesausflug oder Mehrtages-Rundreise mit Fahrer. Ruhiges Tempo. Jetzt anfragen. Fuer Gäste aus Europa.',
-      keywords: 'Galle Fort, Galle Sri Lanka, Südküste Privattour, Galle Tagesausflug',
+        'Galle Fort mit Fahrer: Festungsmauern, Leuchtturm und Südküste. Tagesausflug oder Teil der Rundreise, direkt beim lokalen Team buchen, Angebot gratis.',
+      keywords: 'Galle Fort, Galle Sri Lanka, Galle Tagesausflug, Südküste Sri Lanka Rundreise, Galle Sehenswürdigkeiten',
     },
     guideBestTime: {
       title: 'Beste Reisezeit Sri Lanka | Saison-Guide',
@@ -979,7 +1001,7 @@ export const de: Dict = {
       keywords: 'beste Reisezeit Sri Lanka, Wetter Sri Lanka, Monsun, Trockenzeit Tour',
     },
     guideVisa: {
-      title: 'Sri Lanka Visum & ETA | Kurz-Guide Europa',
+      title: 'Sri Lanka Visum und ETA | Kurz-Guide Europa',
       description:
         'ETA und Einreise-Basics für Reisende aus Europa vor einer Privatreise. Praktische Hinweise, keine Rechtsberatung. Jetzt anfragen. Fuer Gäste aus Europa.',
       keywords: 'Sri Lanka Visum, Sri Lanka ETA, Einreise Europa, Reisedokumente',
@@ -991,19 +1013,19 @@ export const de: Dict = {
       keywords: 'privater Fahrer Sri Lanka, Chauffeur Guide, Privatreise mit Fahrer',
     },
     guideBudget: {
-      title: 'Sri Lanka Budget Reiseführer | Kosten & Geld Tipps',
+      title: 'Sri Lanka Budget Reiseführer | Kosten und Geld Tipps',
       description:
         'Tagesbudget, Bargeld und Geldautomaten, Trinkgeld und wofür Ihr Geld bei einer Privatreise anfällt praktische Tipps für Reisende.',
       keywords: 'Sri Lanka Budget, Sri Lanka Kosten, Geld Tipps Sri Lanka, Reisebudget',
     },
     guideWildlife: {
-      title: 'Sri Lanka Wildlife Guide | Elefanten, Leoparden & Wale',
+      title: 'Sri Lanka Wildlife Guide | Elefanten, Leoparden und Wale',
       description:
         'Wo Sie Elefanten, Leoparden, Wale und Vogel in Sri Lanka sehen Nationalparks, Jahreszeiten und die besten Beobachtungsorte.',
       keywords: 'Sri Lanka Wildlife, Elefanten Sri Lanka, Leoparden Safari, Walbeobachtung Sri Lanka',
     },
     guideSafari: {
-      title: 'Sri Lanka Safari Guide | Yala, Udawalawe & Jeep Tipps',
+      title: 'Sri Lanka Safari Guide | Yala, Udawalawe und Jeep Tipps',
       description:
         'Jeep Safari planen: Yala vs Udawalawe, Buchungstipps, Parkeintritt und was Sie bei einer morgendlichen oder nachmittaglichen Pirschfahrt erwartet.',
       keywords: 'Sri Lanka Safari, Yala Safari, Udawalawe Jeep Safari, Safari Buchung',
@@ -1015,7 +1037,7 @@ export const de: Dict = {
       keywords: 'sri lanka strande, strande sri lanka, sri lanka strand, ostküste sri lanka, Mirissa, Bentota',
     },
     guideTeaCountry: {
-      title: 'Sri Lanka Tee Land Guide | Hochland & Plantagen',
+      title: 'Sri Lanka Tee Land Guide | Hochland und Plantagen',
       description:
         'Nuwara Eliya, Ella und Teeplantagen im Hochlandagenbesuche, Panoramazuge und Wanderwege in den Bergen.',
       keywords: 'Sri Lanka Tee Land, Nuwara Eliya, Ella Hochland, Teeplantagen Sri Lanka',
@@ -1027,7 +1049,7 @@ export const de: Dict = {
       keywords: 'Sri Lanka Essen, Reis und Curry, Streetfood Sri Lanka, sri lankische Küche',
     },
     guidePacking: {
-      title: 'Packliste Sri Lanka | Kleidung & Reise Utensilien',
+      title: 'Packliste Sri Lanka | Kleidung und Reise Utensilien',
       description:
         'Praktische Packliste für Sri Lankaleidung für Hitze und kühles Hochland, Tempelkleidung, Safari Ausrüstung und Essentials.',
       keywords: 'Packliste Sri Lanka, was einpacken Sri Lanka, Reiseutensilien Sri Lanka',
@@ -1062,70 +1084,76 @@ export const de: Dict = {
       keywords: 'Datenschutz',
     },
     destColombo: {
-      title: 'Colombo Sri Lanka | Flughafen CMB, Stadt & erste Nacht',
+      title: 'Colombo Sri Lanka | Flughafen CMB und erste Nacht',
       description:
-        'Colombo und Flughafen Sri Lanka (CMB): Unterschied Stadt vs Katunayake, Negombo als erste Nacht, Fahrzeiten nach Frankfurt Ankunft.',
-      keywords: 'colombo sri lanka, Colombo, Flughafen Sri Lanka, sri lanka flughafen, CMB',
+        'Colombo und Flughafen CMB: Stadt oder Negombo für die erste Nacht, Transferzeiten und Tipps. Privaten Transfer und Rundreise direkt buchen.',
+      keywords: 'Colombo Sri Lanka, Flughafen Colombo, CMB Transfer, Colombo Sehenswürdigkeiten, Flughafentransfer Sri Lanka',
     },
     destNegombo: {
-      title: 'Negombo Sri Lanka | Strand beim Flughafen Colombo',
+      title: 'Negombo Sri Lanka | Strand nahe Flughafen Colombo',
       description:
-        'Negombo als erste Nacht nach CMB: 20 bis 40 Minuten Transfer, Lagune, dann private Rundreise nach Sigiriya oder an die Westküste.',
-      keywords: 'negombo sri lanka, Negombo, Flughafen Colombo Negombo',
+        'Negombo als erste Nacht nach der Landung: 20 bis 40 Minuten vom Flughafen. Privaten Transfer und Rundreise direkt buchen, kostenloses Angebot.',
+      keywords: 'Negombo Sri Lanka, Negombo Flughafen, erste Nacht Sri Lanka, Negombo Strand, Flughafentransfer Negombo',
     },
     destBentota: {
       title: 'Bentota Sri Lanka | Strandurlaub an der Westküste',
       description:
-        'Bentota Strandurlaub mit privatem Fahrer nach Galle, Mirissa und Weligama  am besten in der Trockenzeit der Westküste.',
-      keywords: 'bentota sri lanka, Bentota, Bentota Strand, Westküste Sri Lanka',
+        'Bentota Strandurlaub: beste Zeit, Fluss und Strand, Anreise ab Flughafen. Private Rundreise mit Fahrer direkt buchen, kostenloses Angebot.',
+      keywords: 'Bentota Sri Lanka, Bentota Strand, Westküste Sri Lanka, Bentota Urlaub, Strandurlaub Sri Lanka',
     },
     destMirissa: {
-      title: 'Mirissa Sri Lanka | Strand & Walzeit',
+      title: 'Mirissa Walbeobachtung | Strand und Südküste',
       description:
-        'Mirissa: Strandzeit, Walbeobachtungs-Saison und Anbindung an Galle oder Südküste auf Privatreisen. Jetzt anfragen für Ihr Datum. Flexibel planen.',
-      keywords: 'Mirissa Sri Lanka, Mirissa Strand, Wale Mirissa, Südküste Tour',
+        'Mirissa Walbeobachtung von November bis April, Strand und Coconut Tree Hill. Private Südküstenroute mit Fahrer direkt buchen, Angebot gratis.',
+      keywords: 'Mirissa Walbeobachtung, Mirissa Sri Lanka, Mirissa Strand, Wale Sri Lanka, Südküste Tour',
     },
     destWeligama: {
-      title: 'Weligama Sri Lanka | Anfänger Surf und Südküste',
+      title: 'Weligama Sri Lanka | Surfen für Anfänger',
       description:
-        'Weligama Surfstrand zwischen Galle und Mirissa: Kurse, Saison und als Strandfinale einer privaten Rundreise.',
-      keywords: 'weligama sri lanka, Weligama, Weligama Surf, Südküste',
+        'Weligama Surfstrand zwischen Galle und Mirissa: Anfängerkurse, Saison und Stelzenfischer. Private Südküstenroute direkt buchen, Angebot gratis.',
+      keywords: 'Weligama Sri Lanka, Weligama Surfen, Surfkurs Sri Lanka, Südküste Rundreise, Stelzenfischer',
     },
     destHiriketiya: {
-      title: 'Hiriketiya, Sri Lanka | Surf Bucht an der Südküste',
-      description: 'Hiriketiya ist eine kleine Bucht bei Dikwella mit Surfkursen, Cafes und Strandurlaub an Sri Lankas Südküste.',
-      keywords: 'Hiriketiya Sri Lanka, Hiriketiya Bucht, Surfen Sri Lanka',
+      title: 'Hiriketiya Sri Lanka | Surfbucht an der Südküste',
+      description:
+        'Hiriketiya: kleine Surfbucht bei Dikwella mit Cafés, Wellen und Strand. Beste Zeit und Anreise. Private Südküstenroute direkt buchen, Angebot gratis.',
+      keywords: 'Hiriketiya Sri Lanka, Hiriketiya Surfen, Hiri Beach, Südküste Sri Lanka, Surfen Sri Lanka',
     },
     destNuwaraEliya: {
-      title: 'Nuwara Eliya Sri Lanka | Teehochland zwischen Kandy und Ella',
-      description: 'Nuwara Eliya im Teehochland: Aufenthalt zwischen Kandy und Ella auf einer privaten Rundreise mit Fahrer.',
-      keywords: 'Nuwara Eliya Sri Lanka, Teehochland, Rundreise Nuwara Eliya',
+      title: 'Nuwara Eliya Sri Lanka | Teeland und Horton Plains',
+      description:
+        'Nuwara Eliya im Teeland: Teeplantagen, Horton Plains und World’s End. Private Rundreise mit Fahrer direkt buchen, kostenloses Angebot.',
+      keywords: 'Nuwara Eliya Sri Lanka, Teeland Sri Lanka, Horton Plains, World’s End, Rundreise Hochland',
     },
     destAnuradhapura: {
-      title: 'Anuradhapura Sri Lanka | Heilige Stadt im Kulturdreieck',
-      description: 'Anuradhapura mit privatem Fahrer: Dagobas, heilige Stadt und Halt im Kulturdreieck.',
-      keywords: 'Anuradhapura Sri Lanka, Kulturdreieck, Rundreise Anuradhapura',
+      title: 'Anuradhapura Sri Lanka | Heilige Stadt privat',
+      description:
+        'Anuradhapura mit Fahrer: Bodhi Baum, weiße Dagobas und Mihintale. Zeitplan und Kleidung. Private Kulturdreieck Tour direkt buchen, Angebot gratis.',
+      keywords: 'Anuradhapura Sri Lanka, Anuradhapura Sehenswürdigkeiten, Kulturdreieck Rundreise, Mihintale, Sri Maha Bodhi',
     },
     destPolonnaruwa: {
-      title: 'Polonnaruwa Sri Lanka | Ruinen der mittelalterlichen Hauptstadt',
-      description: 'Polonnaruwa auf einer privaten Rundreise: Gal Vihara, Palast und das Kulturdreieck.',
-      keywords: 'Polonnaruwa Sri Lanka, Kulturdreieck, Rundreise Polonnaruwa',
+      title: 'Polonnaruwa Sri Lanka | Ruinen mit Fahrer',
+      description:
+        'Polonnaruwa Ruinen mit Fahrer: Gal Vihara, Königspalast und Minneriya Elefanten. Private Kulturdreieck Tour direkt buchen, kostenloses Angebot.',
+      keywords: 'Polonnaruwa Sri Lanka, Polonnaruwa Ruinen, Gal Vihara, Kulturdreieck Rundreise, Minneriya Safari',
     },
     destTrincomalee: {
-      title: 'Trincomalee Sri Lanka | Ostküste, Nilaveli & Uppuveli',
+      title: 'Trincomalee Sri Lanka | Strände der Ostküste',
       description:
-        'Trincomalee und die Ostküste Sri Lankas: wann die Strande trockener sind als Galle, Pigeon Island und Einbindung in eine 10 bis 14 tägige Rundreise.',
-      keywords: 'trincomalee, ostküste sri lanka, sri lanka ostküste, Nilaveli, Trincomalee Strand',
+        'Trincomalee, Nilaveli und Uppuveli: Strand, Pigeon Island und beste Zeit (Mai bis September). Private Rundreise mit Fahrer direkt buchen, Angebot gratis.',
+      keywords: 'Trincomalee Sri Lanka, Nilaveli Strand, Uppuveli, Ostküste Sri Lanka, Pigeon Island',
     },
     destArugamBay: {
-      title: 'Arugam Bay Sri Lanka | Surf an der Ostküste',
-      description: 'Arugam Bay als Surfstopp an der Ostküste, mit privatem Transfer nach Yala oder dem Kulturdreieck.',
-      keywords: 'Arugam Bay Sri Lanka, Surfen Ostküste, Arugam Bay',
+      title: 'Arugam Bay Sri Lanka | Surfen an der Ostküste',
+      description:
+        'Arugam Bay: Surfspots, Kumana Nationalpark und beste Zeit von Mai bis September. Private Tour mit Fahrer direkt buchen, kostenloses Angebot.',
+      keywords: 'Arugam Bay Sri Lanka, Arugam Bay Surfen, Ostküste Sri Lanka, Kumana Nationalpark, Surfen Sri Lanka',
     },
     destKalpitiya: {
-      title: 'Kalpitiya Sri Lanka | Lagune, Delfine und Kitesurf',
-      description: 'Kalpitiya Lagune mit Delfinausflug und Kitesurf, privater Transfer ab Negombo.',
-      keywords: 'Kalpitiya Sri Lanka, Delfine Kalpitiya, Lagune Westküste',
+      title: 'Kalpitiya Sri Lanka | Kitesurfen und Delfine',
+      description:
+        'Kalpitiya: Kitesurfen in der Lagune, Delfintouren und Wilpattu Safari. Anreise ab Negombo. Private Tour mit Fahrer direkt buchen, Angebot gratis.',
+      keywords: 'Kalpitiya Sri Lanka, Kitesurfen Sri Lanka, Delfine Kalpitiya, Wilpattu Safari, Westküste Sri Lanka',
     },
     guideWhaleWatching: {
       title: 'Walbeobachtung Sri Lanka | Mirissa und Ostküste',
@@ -1208,74 +1236,87 @@ export const de: Dict = {
     },
     marketAustria: {
       title: 'Sri Lanka Rundreise aus Österreich | Privater Fahrer',
-      description: 'Private Rundreise für Gäste aus Österreich: Ankunft in Colombo und Weiterreise mit Fahrer Guide.',
-      keywords: 'Sri Lanka Österreich, Rundreise Österreich, privater Fahrer',
+      description:
+        'Private Sri Lanka Rundreise aus Österreich: Flug, Einreise, beste Reisezeit und Routenideen mit lokalem Fahrer. Flexible Planung, kostenloses Angebot.',
+      keywords: 'Sri Lanka Rundreise aus Österreich, privater Fahrer Sri Lanka',
     },
     marketSwitzerland: {
       title: 'Sri Lanka Rundreise aus der Schweiz | Privater Fahrer',
-      description: 'Private Rundreise für Gäste aus der Schweiz, mit lokalem Fahrer nach der Landung in Colombo.',
-      keywords: 'Sri Lanka Schweiz, Rundreise Schweiz, privater Fahrer',
+      description:
+        'Private Sri Lanka Rundreise aus der Schweiz: Flug, Einreise, beste Reisezeit und Routenideen mit lokalem Fahrer. Flexible Planung, kostenloses Angebot.',
+      keywords: 'Sri Lanka Rundreise aus der Schweiz, privater Fahrer Sri Lanka',
     },
     monthJanuary: {
       title: 'Sri Lanka im Januar | Wetter und Reisetipps',
-      description: 'Sri Lanka im Januar: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka Januar, Wetter Sri Lanka Januar, Rundreise Januar',
+      description:
+        'Sri Lanka im Januar: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im Januar, Wetter Sri Lanka im Januar, Sri Lanka Reisezeit im Januar',
     },
     monthFebruary: {
       title: 'Sri Lanka im Februar | Wetter und Reisetipps',
-      description: 'Sri Lanka im Februar: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka Februar, Wetter Sri Lanka Februar, Rundreise Februar',
+      description:
+        'Sri Lanka im Februar: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im Februar, Wetter Sri Lanka im Februar, Sri Lanka Reisezeit im Februar',
     },
     monthMarch: {
       title: 'Sri Lanka im März | Wetter und Reisetipps',
-      description: 'Sri Lanka im März: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka März, Wetter Sri Lanka März, Rundreise März',
+      description:
+        'Sri Lanka im März: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im März, Wetter Sri Lanka im März, Sri Lanka Reisezeit im März',
     },
     monthApril: {
       title: 'Sri Lanka im April | Wetter und Reisetipps',
-      description: 'Sri Lanka im April: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka April, Wetter Sri Lanka April, Rundreise April',
+      description:
+        'Sri Lanka im April: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im April, Wetter Sri Lanka im April, Sri Lanka Reisezeit im April',
     },
     monthMay: {
       title: 'Sri Lanka im Mai | Wetter und Reisetipps',
-      description: 'Sri Lanka im Mai: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka Mai, Wetter Sri Lanka Mai, Rundreise Mai',
+      description:
+        'Sri Lanka im Mai: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im Mai, Wetter Sri Lanka im Mai, Sri Lanka Reisezeit im Mai',
     },
     monthJune: {
       title: 'Sri Lanka im Juni | Wetter und Reisetipps',
-      description: 'Sri Lanka im Juni: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka Juni, Wetter Sri Lanka Juni, Rundreise Juni',
+      description:
+        'Sri Lanka im Juni: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im Juni, Wetter Sri Lanka im Juni, Sri Lanka Reisezeit im Juni',
     },
     monthJuly: {
       title: 'Sri Lanka im Juli | Wetter und Reisetipps',
-      description: 'Sri Lanka im Juli: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka Juli, Wetter Sri Lanka Juli, Rundreise Juli',
+      description:
+        'Sri Lanka im Juli: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im Juli, Wetter Sri Lanka im Juli, Sri Lanka Reisezeit im Juli',
     },
     monthAugust: {
-      title: 'Sri Lanka im August | Wetter, Ostküste & Kulturdreieck',
+      title: 'Sri Lanka im August | Wetter, Ostküste und Kulturdreieck',
       description:
         'Sri Lanka im August: Südwestmonsun vs Ostküste, Sigiriya, Kandy Perahera, Yala und private Routen statt nassem Sudkusten Strandurlaub.',
       keywords: 'Sri Lanka August, Regenzeit August, Ostküste August, Reisezeit August',
     },
     monthSeptember: {
       title: 'Sri Lanka im September | Wetter und Reisetipps',
-      description: 'Sri Lanka im September: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka September, Wetter Sri Lanka September, Rundreise September',
+      description:
+        'Sri Lanka im September: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im September, Wetter Sri Lanka im September, Sri Lanka Reisezeit im September',
     },
     monthOctober: {
       title: 'Sri Lanka im Oktober | Wetter und Reisetipps',
-      description: 'Sri Lanka im Oktober: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka Oktober, Wetter Sri Lanka Oktober, Rundreise Oktober',
+      description:
+        'Sri Lanka im Oktober: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im Oktober, Wetter Sri Lanka im Oktober, Sri Lanka Reisezeit im Oktober',
     },
     monthNovember: {
       title: 'Sri Lanka im November | Wetter und Reisetipps',
-      description: 'Sri Lanka im November: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka November, Wetter Sri Lanka November, Rundreise November',
+      description:
+        'Sri Lanka im November: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im November, Wetter Sri Lanka im November, Sri Lanka Reisezeit im November',
     },
     monthDecember: {
       title: 'Sri Lanka im Dezember | Wetter und Reisetipps',
-      description: 'Sri Lanka im Dezember: Regionen, Wetter und Ideen für eine private Rundreise mit Fahrer.',
-      keywords: 'Sri Lanka Dezember, Wetter Sri Lanka Dezember, Rundreise Dezember',
+      description:
+        'Sri Lanka im Dezember: Wetter nach Region, Feste, Safari und Walsaison sowie Ideen für eine private Rundreise mit Fahrer. Jetzt unverbindlich anfragen.',
+      keywords: 'Sri Lanka im Dezember, Wetter Sri Lanka im Dezember, Sri Lanka Reisezeit im Dezember',
     },
     terms: {
       title: 'Nutzungsbedingungen | Sundown Tours Sri Lanka',

@@ -183,25 +183,25 @@ export const en: Dict = {
       guideSaving: 'Without guide saving',
       paymentMethod: 'Payment Method',
       payAtDestination: 'Payment Later (Pay at Destination)',
-      agreeTerms: 'I agree to the terms & conditions',
+      agreeTerms: 'I agree to the terms and conditions',
       acceptTermsError: 'You must accept terms',
       complete: 'Confirm Reservation',
       bookAheadLead: 'Dates fill fast',
-      bookAheadDetail: 'Private tours are limitedsecure your preferred date now.',
+      bookAheadDetail: 'Private tours are limited. Secure your preferred date now.',
       demandWarningLead: 'High demand',
-      demandWarningDetail: 'This day books fastreserve soon to keep your preferred date. Still available online.',
+      demandWarningDetail: 'This day books fast. Reserve soon to keep your preferred date. Still available online.',
       oneBookingLeftLead: 'Only 1 booking left',
-      oneBookingLeftDetail: 'This date is almost gonecomplete booking now to secure your spot.',
+      oneBookingLeftDetail: 'This date is almost gone. Complete your booking now to secure your spot.',
       bookingsLeftLead1: 'Only 1 booking left',
       bookingsLeftLead2: 'Only 2 bookings left',
       bookingsLeftLead3: 'Only 3 bookings left',
-      bookingsLeftDetail1: 'This date is almost gonecomplete booking now to secure your spot.',
-      bookingsLeftDetail2: 'Only a couple of bookings left for this datereserve soon to keep it.',
-      bookingsLeftDetail3: 'Just a few bookings left for this datereserve soon to keep it.',
+      bookingsLeftDetail1: 'This date is almost gone. Complete your booking now to secure your spot.',
+      bookingsLeftDetail2: 'Only a couple of bookings left for this date. Reserve soon to keep it.',
+      bookingsLeftDetail3: 'Just a few bookings left for this date. Reserve soon to keep it.',
       fewSpotsLeft: 'Few spots left',
       almostFullLead: 'Almost full',
-      almostFullDetail: 'This date is filling fastcomplete your booking now to secure it. Still available online.',
-      demandBookSoon: 'Still bookable onlinesecure this date before it goes.',
+      almostFullDetail: 'This date is filling fast. Complete your booking now to secure it. Still available online.',
+      demandBookSoon: 'Still bookable online. Secure this date before it goes.',
       softUrgencyLead: 'Popular dates fill fast',
       softUrgencyDetail: 'Private tours book out early on busy weekdays.',
       popularDates: 'Popular dates',
@@ -226,23 +226,23 @@ export const en: Dict = {
 
   home: {
     hero: {
-      title: 'Sri Lanka Tours, Holiday Packages & Private Driver',
+      title: 'Private Sri Lanka Tours and Holiday Packages with Driver',
       subtitle:
-        'Book private Sri Lanka tours and tailor made holiday packages with a local chauffeur guide. Explore Sigiriya, Ella, Yala safari, Kandy, Nuwara Eliya, Mirissa and Galle. Built for travellers from Germany, the UK, France, Italy, Spain, Poland and the rest of Europe.',
-      slide2: 'Unforgettable Sri Lanka Tour Packages',
-      slide3: 'Private Tours Across Beautiful Sri Lanka',
-      slide4: 'Discover Sigiriya, Ella & Sri Lanka Highlights',
-      slide5: 'Sri Lanka Wildlife Safaris & Adventure Tours',
+        'Book a private Sri Lanka tour or a tailor made holiday package with your own chauffeur guide. See Sigiriya, Kandy, Ella, Nuwara Eliya, Yala, Mirissa and Galle at your own pace. Local experts since 1992, trusted by travellers from the UK, Germany, France, Italy, Spain, Poland and the rest of Europe.',
+      slide2: 'Sri Lanka Tour Packages with a Private Driver',
+      slide3: 'Private Chauffeur Tours Across Sri Lanka',
+      slide4: 'Sigiriya, Kandy, Ella and Sri Lanka Highlights',
+      slide5: 'Yala Safari and Sri Lanka Wildlife Tours',
       slideGuestSigiriya: 'Real Guests with Sundown Tours in Sri Lanka',
       slideGuestSigiriyaAlt:
         'Sundown Tours guests celebrating with our team, holding a banner at Sigiriya, and posing with our private vehicle',
     },
     intro: {
-      title: 'Sri Lanka Tours & Vacation Packages with Local Experts',
-      subtitle: 'Private Sri Lanka tours, chauffeur driver  holidays and custom itineraries for 7, 8 and 10 day island trips.',
+      title: 'Sri Lanka Tours and Vacation Packages with Local Experts',
+      subtitle: 'Private Sri Lanka tours with a chauffeur driver and custom itineraries for 7, 8 and 10 day island trips.',
       feature1: 'Private Tours',
       feature2: 'Chauffeur Drivers',
-      feature3: 'tailor made Packages',
+      feature3: 'Tailor Made Packages',
       feature4: 'Trusted Local Guides',
     },
     aeo: {
@@ -266,7 +266,7 @@ export const en: Dict = {
     },
     destinations: {
       title: 'Top Sri Lanka Destinations',
-      subtitle: 'Discover handpicked destinations with luxury experiences across Sri Lanka.',
+      subtitle: 'Handpicked places to visit in Sri Lanka, each easy to reach on a private tour with your own driver.',
       explore: 'Explore destination',
       exploreAria: 'Explore',
       sigiriya: 'Sigiriya',
@@ -284,23 +284,23 @@ export const en: Dict = {
     },
     popular: {
       title: 'Popular Sri Lanka Tours',
-      tour7: '7 Day Sri Lanka Tour',
-      tour8: '8 Day Private Tour',
+      tour7: '7 Day Private Sri Lanka Tour',
+      tour8: '8 Day Private Sri Lanka Tour',
       ellaDay: 'Ella Day Tour',
       sigiriyaDay: 'Sigiriya Day Tour',
     },
     packages: {
       tag: 'PACKAGES',
       title: 'Explore Our Best Tours',
-      subtitle: 'Choose from our best selling Sri Lanka tours or customize your private experience.',
+      subtitle: 'Choose one of our best selling Sri Lanka tours or ask us to tailor a private route around you.',
       multiDay: 'Multi Day Tours',
       day: 'Day Tours',
     },
     about: {
       tag: 'ABOUT US',
       title: 'Trusted Sri Lanka Tour Company',
-      p1: 'Sundown Tours Sri Lanka has been delivering trusted travel experiences since 1992. With over three decades of expertise, we specialize in private tours, tailor made holidays, and chauffeur driven journeys designed around each traveler\u2019s unique needs.',
-      p2: 'From the cultural heritage of Sigiriya and Kandy to the scenic beauty of Ella, Nuwara Eliya, and the wildlife of Yala National Park, we create unforgettable journeys across Sri Lanka.',
+      p1: 'Sundown Tours Sri Lanka has planned trusted private tours since 1992. With over three decades of local experience, we specialise in private tours, tailor made holidays and chauffeur driven journeys built around what each traveller wants.',
+      p2: 'From the cultural heritage of Sigiriya and Kandy to the tea hills of Ella and Nuwara Eliya and the leopards of Yala National Park, we plan private journeys across the whole island.',
       gallery1Alt: 'Guests holding a Sundown Tours board on a Sri Lanka viewpoint',
       gallery2Alt: 'Sundown Tours guests at Labookellie tea estate',
       gallery3Alt:
@@ -313,21 +313,21 @@ export const en: Dict = {
     features: {
       f1Title: 'Affordable Sri Lanka Tour Packages',
       f1Desc: 'Affordable private Sri Lanka tours and tailor made holiday packages for every budget.',
-      f2Title: 'Professional Chauffeur Guides & Personalized Service',
+      f2Title: 'Professional Chauffeur Guides and Personalised Service',
       f2Desc: 'Experienced chauffeur guides covering Sigiriya, Kandy, Ella, Yala, and Galle.',
       f3Title: 'Trusted Sri Lanka Travel Experts',
       f3Desc: 'Cultural tours, wildlife safaris, beach holidays, and luxury private round tours.',
     },
     services: {
       eyebrow: 'Sri Lanka Travel Services',
-      title: 'Premium Sri Lanka Tours, Travel & Chauffeur Services',
+      title: 'Premium Sri Lanka Tours, Travel and Chauffeur Services',
       lead: 'Complete Sri Lanka travel solutions including private tours, chauffeur driven round tours, hotel reservations, train tickets, and customized holiday packages.',
       s1Title: 'Multilingual Private Chauffeur Guides in Sri Lanka',
       s1Desc: 'Professional multilingual chauffeur guides for personalized private tours.',
-      s2Title: 'Train Tickets & Attraction Entrance Booking',
+      s2Title: 'Train Tickets and Attraction Entrance Booking',
       s2Desc: 'Ella train tickets, safari bookings, and entrance tickets arranged for you.',
       s3Title: '4 Star Hotel Accommodation',
-      s3Desc: 'Carefully selected 4 Star Hotel Accommodation for private Sri Lanka tour packages.',
+      s3Desc: 'Carefully selected 4 star hotels on our private Sri Lanka tour packages.',
     },
     vehicles: {
       tag: 'OUR FLEET',
@@ -386,7 +386,7 @@ export const en: Dict = {
       },
       {
         q: 'Can I hire a Sri Lanka private driver or chauffeur?',
-        a: 'Yes. Searchers looking for driver Sri Lanka, Sri Lanka private driver or chauffeur Sri Lanka get a licensed chauffeur guide, not a shared coach. Airport pickup in Colombo is included on multi day tours.',
+        a: 'Yes. You can hire a private driver in Sri Lanka and get a licensed chauffeur guide with your own air conditioned vehicle, not a shared coach. Airport pickup at Colombo is included on multi day tours.',
       },
       {
         q: 'What to see in Sri Lanka in one trip?',
@@ -394,7 +394,7 @@ export const en: Dict = {
       },
       {
         q: 'Do you run Sri Lanka group tours or private tours?',
-        a: 'We run Sri Lanka private tours for your own family or friends. That is a small private group with your own vehicle and tour guide, not a large Sri Lanka group tour coach. If you searched Sri Lanka small group tours, this private format is usually the better fit.',
+        a: 'We mainly run private tours for your own family or friends. That is a small private group with your own vehicle and tour guide, not a large group tour coach with strangers. For large groups that need a bus, please contact us personally by WhatsApp or email, because we prepare a custom quotation for each group.',
       },
       {
         q: 'Do you offer Sri Lanka day tours and guided tours from Colombo?',
@@ -402,11 +402,11 @@ export const en: Dict = {
       },
       {
         q: 'Where is Sri Lanka and what is the time difference from the UK?',
-        a: 'Sri Lanka is an island south of India. Local time is UTC+5:30, which is 4 hours 30 minutes ahead of the UK in winter and 5 hours 30 minutes ahead during British Summer Time. Airport pickup for private tours is at Colombo Bandaranaike (CMB).',
+        a: 'Sri Lanka is an island south of India. Local time is UTC+5:30, which is 5 hours 30 minutes ahead of the UK in winter and 4 hours 30 minutes ahead during British Summer Time. Airport pickup for private tours is at Colombo Bandaranaike (CMB).',
       },
       {
         q: 'Do you run private tours or large coach tours?',
-        a: 'Sundown Tours runs private chauffeur tours for your own party. You travel with your own guide and vehicle, not on a shared coach. Message us on WhatsApp for a route and price.',
+        a: 'Sundown Tours runs private chauffeur tours for your own party, so you travel with your own guide and vehicle, not on a shared coach. For large groups that need a bus, please contact us personally by WhatsApp or email and we will prepare a quotation.',
       },
     ],
   },
@@ -418,16 +418,16 @@ export const en: Dict = {
     title: 'Trusted Sri Lanka Tour Company Since 1992',
     p1: 'Sundown Tours Sri Lanka is a locally registered tour operator based in Waskaduwa on the west coast. Since 1992 we have planned private chauffeur driven tours for travellers from Germany, the UK, France, Italy, Spain, Poland and beyond, focusing on clear communication, licensed guides and itineraries that match your pace rather than a fixed group schedule.',
     p2: 'Our routes cover the Cultural Triangle (Sigiriya, Dambulla, Anuradhapura), Kandy and the hill country (Ella, Nuwara Eliya), wildlife parks such as Yala and Udawalawe, and the southwest coast around Galle and Hikkaduwa. Every package includes a private air conditioned vehicle, an English speaking chauffeur guide, fuel and driver expenses hotels, entrance tickets and safaris can be arranged with transparent pricing.',
-    p3: 'Whether you need a one day Sigiriya excursion or a ten day island circuit finishing at the beach, you speak directly with our planning team on WhatsApp or email. We reply within 24 hours with a proposed route, realistic driving times and a clear quoteo call centres, no hard sell.',
+    p3: 'Whether you need a one day Sigiriya excursion or a ten day island circuit finishing at the beach, you speak directly with our planning team on WhatsApp or email. We reply within 24 hours with a proposed route, realistic driving times and a clear quote, with no call centres and no hard sell.',
     whyTitle: 'Why Choose Sundown Tours',
     whyIntro:
-      'We are a Waskaduwa based family tour company. You speak with the same local planners who build your route call centreravel with a private chauffeur guide who knows the roads, timings and seasonal conditions.',
+      'We are a Waskaduwa based family tour company. You speak with the same local planners who build your route, with no call centre. You travel with a private chauffeur guide who knows the roads, timings and seasonal conditions.',
     why1Title: 'Local expertise since 1992',
     why1Body:
       'Three decades of private chauffeur driven tours for travellers from Germany, the UK, France, Italy, Spain, Poland and beyond, with realistic driving times and transparent quotes.',
     why2Title: 'Named people you can message',
     why2Body:
-      'Meet Dilan (Founder) and Yohan (Senior Consultant) on our team sectiontsApp them directly for itinerary questions before you book.',
+      'Meet Dilan (Founder) and Yohan (Senior Consultant) on our team and WhatsApp them directly for itinerary questions before you book.',
     why3Title: 'Private vehicle, your pace',
     why3Body:
       'Every package includes a private air conditioned vehicle and chauffeur guide. Hotels, tickets and safaris can be arranged with clear pricing.',
@@ -435,7 +435,7 @@ export const en: Dict = {
     teamLead:
       'The same local planners who answer your WhatsApp also help shape your route. Photos and roles below match the people you will speak with.',
     founderName: 'Dilan Lakshitha',
-    founderRole: 'Owner & Founder',
+    founderRole: 'Owner and Founder',
     founderBio:
       'Founder of Sundown Tours Sri Lanka. Plans private itineraries from Waskaduwa and coordinates chauffeur guides across the Cultural Triangle, hill country, wildlife parks and the southwest coast.',
     consultantName: 'Yohan Malshika',
@@ -454,14 +454,14 @@ export const en: Dict = {
     partnershipsTitle: 'Local partnerships',
     partnershipsBody:
       'We work with hotels, safari jeep operators and local restaurants along our routes including Sundown Beach Restaurant in Waskaduwa and disclose booking prices transparently in your quote.',
-    credentialsTitle: 'Licensing & registration',
+    credentialsTitle: 'Licensing and registration',
     credentialsBody:
       'Sundown Tours is a locally registered Sri Lankan tour operator. We do not publish registration or tourism board certificate numbers on this page unless a scanned certificate is available for verification. Ask us on WhatsApp if you need documentation for your booking.',
     features: {
       f1Title: 'Affordable Sri Lanka Tour Packages',
       f1Desc:
         'We provide affordable private Sri Lanka tours, tailor made holiday packages, and chauffeur driven tours designed to fit every budget without compromising comfort, safety, and quality travel experiences.',
-      f2Title: 'Professional Chauffeur Guides & Personalized Service',
+      f2Title: 'Professional Chauffeur Guides and Personalized Service',
       f2Desc:
         'Our experienced chauffeur guides and travel experts ensure a safe, comfortable, and personalized Sri Lanka travel experience, covering top destinations like Sigiriya, Kandy, Ella, Yala, and Galle.',
       f3Title: 'Trusted Sri Lanka Travel Experts',
@@ -489,7 +489,7 @@ export const en: Dict = {
     header: 'Our Services',
     breadcrumb: 'Services',
     eyebrow: 'What We Offer',
-    title: 'Sri Lanka Travel & Chauffeur Services',
+    title: 'Sri Lanka Travel and Chauffeur Services',
     lead: 'From private round tours and day trips to hotel reservations and train tickets, we handle every detail of your Sri Lanka holiday.',
     items: {
       s1Title: 'Private Sri Lanka Round Tours',
@@ -502,9 +502,9 @@ export const en: Dict = {
       s3Desc: 'Fully customized itineraries designed around your dates, interests, pace and budget.',
       s4Title: 'Wildlife Safari Tours',
       s4Desc: 'Jeep safaris in Yala, Udawalawe and Wilpattu to see leopards, elephants and exotic birds.',
-      s5Title: 'Hotel & Accommodation Booking',
+      s5Title: 'Hotel and Accommodation Booking',
       s5Desc: 'Handpicked stays from luxury resorts to boutique guesthouses at the best available rates.',
-      s6Title: 'Airport Transfers & Day Tours',
+      s6Title: 'Airport Transfers and Day Tours',
       s6Desc: 'Reliable airport pick up and drop off plus flexible private day tours to top attractions.',
     },
     faqTitle: 'Frequently Asked Questions',
@@ -521,11 +521,18 @@ export const en: Dict = {
   },
 
   tours: {
+    guideT1: 'How to choose a private Sri Lanka tour',
+    guideB1: 'Pick your length first. Two to four days suit a first taste of the Cultural Triangle, Kandy, Ella and a safari. Five to seven days add the south coast and the tea country at an easy pace. Eight to ten days leave time for Wilpattu or the east coast, whale watching in season and slow beach days. Every tour is private, with a local chauffeur, and the route is adjusted to your dates.',
+    guideT2: 'Day tours from anywhere in Sri Lanka',
+    guideB2: 'Short on time? Our private day tours to Sigiriya, Kandy, Ella and Galle start at your hotel and return the same day, with a chauffeur and flexible stops. They also work as add ons to a longer trip.',
+    guideT3: 'All Sri Lanka tours',
+    guideT4: 'What every tour includes',
+    guideB4: 'A private chauffeur and vehicle, hotel pickup and a daily plan that we adjust to weather, park timing and your pace. Meals and entrance fees differ by tour, so check the included and excluded list on each tour page.',
     header: 'Sri Lanka Tour Packages',
     breadcrumb: 'Tour Packages',
     eyebrow: 'Private Round Tours',
-    title: 'Sri Lanka Tour Packages & Private Holidays',
-    lead: 'Compare 7, 8 and 10 day Sri Lanka tour packages plus shorter private trips. Every holiday is private, tailor made and led by a local chauffeur guideno group coaches.',
+    title: 'Sri Lanka Tour Packages and Private Holidays',
+    lead: 'Compare 7, 8 and 10 day Sri Lanka tour packages plus shorter private trips. Every holiday is private, tailor made and led by a local chauffeur guide, with no group coaches.',
     faqTitle: 'Frequently Asked Questions',
     faq: [
       {
@@ -645,7 +652,7 @@ export const en: Dict = {
   },
 
   cancellation: {
-    eyebrow: 'Bookings & Changes',
+    eyebrow: 'Bookings and Changes',
     h1: 'Cancellation Policy',
     heroText:
       'This page explains how Sundown Tours Sri Lanka handles booking changes, deposits and cancellations for private tours and chauffeur driver  services.',
@@ -727,7 +734,7 @@ export const en: Dict = {
       familyTitle: 'Family travellers',
       familyBody: 'Pacing tips for private family tours with children of different ages.',
       familyLink: 'Family tours guide',
-      honeymoonTitle: 'Honeymoon & couples',
+      honeymoonTitle: 'Honeymoon and couples',
       honeymoonBody: 'Private routes mixing culture, tea country and beach time for couples.',
       honeymoonLink: 'Honeymoon guide',
       driverTitle: 'Private chauffeur',
@@ -742,15 +749,26 @@ export const en: Dict = {
   },
 
   destinationsHub: {
-    h1: 'Sri Lanka Destinations',
+    s1t: 'How to choose your Sri Lanka destinations',
+    s1b: 'Sri Lanka is a small island, but road distances are slow. Group places by region: the Cultural Triangle (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), the hill country (Kandy, Nuwara Eliya, Ella), the south coast (Galle, Mirissa, Weligama, Hiriketiya), the safari parks (Yala, Kalpitiya) and the east coast (Trincomalee, Arugam Bay). Most travellers combine three or four regions.',
+    s2t: 'Destinations by season',
+    s2b: 'From December to March the west and south coast is at its best. From May to September the east coast, the Cultural Triangle and many safari parks are stronger. The hill country is most pleasant from January to March. Check each destination page and our best time guide before you choose.',
+    s3t: 'Visit them with a private driver',
+    s3b: 'A private chauffeur links these places on your own schedule, with stops at viewpoints, tea estates and local lunch spots. Browse a destination, then ask for a custom route or choose one of our private tours from 2 to 10 days. Send your dates for a free quote and book direct.',
+    faqT: 'Questions about Sri Lanka destinations',
+    q1: 'What are the best places to visit in Sri Lanka?',
+    a1: 'Sigiriya, Kandy, Ella, Yala National Park, Galle Fort and Mirissa are the most popular places to visit in Sri Lanka, with Nuwara Eliya, Polonnaruwa and Trincomalee as strong additions.',
+    q2: 'How many destinations can I visit in 7 days?',
+    a2: 'Most travellers comfortably visit four or five, for example Sigiriya, Kandy, Ella, Yala and the south coast, with one longer travel day between regions.',
+    h1: 'Best Places to Visit in Sri Lanka',
     breadcrumb: 'Destinations',
-    lead: 'From Sigiriya’s rock fortress to Yala’s leopard country and Galle’s colonial fort explore the places that shape every great Sri Lanka itinerary.',
+    lead: 'From Sigiriya’s rock fortress to Yala’s leopard country and Galle’s colonial fort, explore the best places to visit in Sri Lanka, then book a private driver tour direct with our local team.',
     relatedTitle: 'Related destinations',
   },
   guidesHub: {
     h1: 'Sri Lanka Travel Guides',
     breadcrumb: 'Travel Guides',
-    lead: 'Practical, locally written guides covering visas, seasons, wildlife, beaches and how to travel Sri Lanka with a private driver.',
+    lead: 'Practical Sri Lanka travel guides written by our local team: ETA and visa rules, best time to visit, weather by month, wildlife and safari, beaches, food, safety and how to travel with a private chauffeur guide. Ready to go? Book your private tour directly with Sundown Tours and get a free quote.',
     relatedTitle: 'Related guides',
     cardCta: 'Read guide',
     restaurantsTitle: 'Where to eat',
@@ -759,23 +777,23 @@ export const en: Dict = {
   },
 
   restaurantsExplore: {
-    h1: 'Where to Eat in Sri Lanka: Coast Dining & Sundown Beach Restaurant',
+    h1: 'Where to Eat in Sri Lanka: Coast Dining and Sundown Beach Restaurant',
     breadcrumb: 'Restaurants',
     intro:
-      'Eating well in Sri Lanka is less about a single “best restaurant” list and more about matching the meal to the coast, the time of day and how far you want to travel after dinner. Rice and curry is the everyday staple inland; grilled seafood defines the south and west coasts; Galle Fort mixes colonial dining rooms with serious coffee. This page explains where travellers actually eat on a private tour, then lists the full menu at Sundown Beach Restaurant in Waskaduwaour own coastal kitchen between Colombo and Galle.',
+      'Eating well in Sri Lanka is less about a single “best restaurant” list and more about matching the meal to the coast, the time of day and how far you want to travel after dinner. Rice and curry is the everyday staple inland; grilled seafood defines the south and west coasts; Galle Fort mixes colonial dining rooms with serious coffee. This page explains where travellers actually eat on a private tour, then lists the full menu at Sundown Beach Restaurant in Waskaduwa, our own coastal kitchen between Colombo and Galle.',
     aroundTitle: 'How dining works on a Sri Lanka tour',
     aroundBody:
-      'On a chauffeur guided round tour, lunch is usually a set rice and curry house chosen for cleanliness and pace, not a long restaurant stop. Dinner is where you choose: hotel restaurant, a beach grill, or a town you are already sleeping in. Confirm whether seafood is priced per kilo before ordering whole fish or crabthe most common bill surprise on the south coast.\n\nVegetarians eat easily if you ask for vegetable curries without Maldive fish; vegans should say so clearly. Drink sealed water. Tip 5 to 10% only when service is not already included.',
+      'On a chauffeur guided round tour, lunch is usually a set rice and curry house chosen for cleanliness and pace, not a long restaurant stop. Dinner is where you choose: hotel restaurant, a beach grill, or a town you are already sleeping in. Confirm whether seafood is priced per kilo before ordering whole fish or crab, the most common bill surprise on the south coast.\n\nVegetarians eat easily if you ask for vegetable curries without Maldive fish; vegans should say so clearly. Drink sealed water. Tip 5 to 10% only when service is not already included.',
     westTitle: 'West coast: Negombo, Kalutara and Waskaduwa',
     westBody:
-      'The west coast is where most European flights land, so the first and last meals of a trip often happen here. Negombo has tourist grills near the beach; Colombo has hotel dining and a few strong local rice and curry rooms. Between Kalutara and Waskaduwa the catch is localtuna, seer, prawns and crabcooked the same day.\n\nSundown Beach Restaurant sits on this stretch (No 302, Mahawaskaduwa, Waskaduwa). Guests on our private tours often stop for a seafood lunch or a last dinner before a CMB departure. Opening hours are 8:00 to 22:00 daily; call +94 70 629 3585 to reserve a table.',
+      'The west coast is where most European flights land, so the first and last meals of a trip often happen here. Negombo has tourist grills near the beach; Colombo has hotel dining and a few strong local rice and curry rooms. Between Kalutara and Waskaduwa the catch is local, with tuna, seer, prawns and crab cooked the same day.\n\nSundown Beach Restaurant sits on this stretch (No 302, Mahawaskaduwa, Waskaduwa). Guests on our private tours often stop for a seafood lunch or a last dinner before a CMB departure. Opening hours are 8:00 to 22:00 daily; call +94 70 629 3585 to reserve a table.',
     southTitle: 'South coast and Galle Fort',
     southBody:
-      'Unawatuna, Mirissa and Tangalle are strongest for simply grilled fish with lime, chilli and garlic butter. Inside Galle Fort, converted Dutch houses serve Sri Lankan spice with international technique; prices rise inside the walls, quality is usually reliable. Combine a morning on the ramparts with lunch in the fort or a later meal back on the Kalutara to Waskaduwa coast if you are heading north.\n\nFor a wider food primerhoppers, kottu, hoppers vs string hoppers, and spice levelsread our Sri Lanka food guide. The menu below is the working card at Sundown Beach Restaurant, not a generic island wide list.',
-    title: 'Explore nearby destinations & tours',
-    lead: 'Sundown Beach Restaurant in Waskaduwa pairs easily with southwest coast stops and day toursGalle Fort, west coast beaches and private chauffeur itineraries.',
+      'Unawatuna, Mirissa and Tangalle are strongest for simply grilled fish with lime, chilli and garlic butter. Inside Galle Fort, converted Dutch houses serve Sri Lankan spice with international technique; prices rise inside the walls, quality is usually reliable. Combine a morning on the ramparts with lunch in the fort or a later meal back on the Kalutara to Waskaduwa coast if you are heading north.\n\nFor a wider food primer covering hoppers, kottu, hoppers vs string hoppers and spice levels, read our Sri Lanka food guide. The menu below is the working card at Sundown Beach Restaurant, not a generic island wide list.',
+    title: 'Explore nearby destinations and tours',
+    lead: 'Sundown Beach Restaurant in Waskaduwa pairs easily with southwest coast stops and day tours to Galle Fort, west coast beaches and private chauffeur itineraries.',
     contactCta: 'Plan a private tour',
-    faqTitle: 'Restaurants & Sundown Beach FAQ',
+    faqTitle: 'Restaurants and Sundown Beach FAQ',
     faq: [
       {
         q: 'Is Sundown Beach Restaurant open to non hotel guests?',
@@ -840,19 +858,19 @@ export const en: Dict = {
 
   seo: {
     home: {
-      title: 'Private Sri Lanka Tours with Driver | 5-10 Day Itineraries',
+      title: 'Private Sri Lanka Tours with Driver | 5 to 10 Days',
       description:
-        'Private chauffeur Sri Lanka tours for European travellers. Choose 5-10 day itineraries with a local driver. Licensed since 1992. Get a free quote.',
+        'Private chauffeur Sri Lanka tours for European travellers. Choose 5 to 10 day itineraries with a local driver. Licensed since 1992. Get a free quote.',
       keywords: 'private Sri Lanka tours, Sri Lanka with driver, chauffeur tour Sri Lanka, 7 day Sri Lanka itinerary, private driver Sri Lanka',
     },
     tours: {
-      title: 'Sri Lanka Private Tour Packages | 4-10 Days with Driver',
+      title: 'Sri Lanka Private Tour Packages | 4 to 10 Days with Driver',
       description:
         'Compare private Sri Lanka tour packages from 4 to 10 days with chauffeur guide, safari and beach time. Tailor-made, not group coaches. Get a free quote.',
       keywords: 'Sri Lanka tour packages, private Sri Lanka tour, round tour with driver, 7 day Sri Lanka tour, 10 day itinerary',
     },
     services: {
-      title: 'Private Chauffeur & Tour Services | Sri Lanka',
+      title: 'Private Chauffeur and Tour Services | Sri Lanka',
       description:
         'Private chauffeur tours, tailor-made holidays and day trips across Sri Lanka. Local drivers, flexible pacing, airport meet. Since 1992. Get a free quote.',
       keywords: 'Sri Lanka chauffeur service, private driver Sri Lanka, tailor made tours, day trips Sri Lanka',
@@ -870,49 +888,49 @@ export const en: Dict = {
       keywords: 'contact Sri Lanka tour, free quote Sri Lanka tour, book private chauffeur Sri Lanka',
     },
     tour7: {
-      title: '7-Day Private Sri Lanka Tour | Wilpattu & Mirissa',
+      title: '7 Day Private Sri Lanka Tour | Wilpattu and Mirissa',
       description:
         'Wilpattu safari, Sigiriya, Kandy, Ella and Mirissa beach with optional whale watching. 4-star hotels. From $788 per person. Get a free quote.',
       keywords: '7 day Sri Lanka tour, Wilpattu Mirissa itinerary, private chauffeur tour',
     },
     tour10: {
-      title: '10-Day Private Sri Lanka Tour | Full Island Circuit',
+      title: '10 Day Private Sri Lanka Tour | Full Island Circuit',
       description:
         'Full-island highlights: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella and Hikkaduwa beach days. From $1100 per person. Get a free quote today.',
       keywords: '10 day Sri Lanka tour, full island private circuit, Hikkaduwa beach itinerary',
     },
     tour8: {
-      title: '8-Day Private Sri Lanka Tour | Yala & Mirissa Beach',
+      title: '8 Day Private Sri Lanka Tour | Yala and Mirissa Beach',
       description:
         'Pidurangala, Sigiriya, Kandy, tea country, Ella, Yala safari and Mirissa beach nights. From $995 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '8 day Sri Lanka tour, Yala and Mirissa beach, private island itinerary',
     },
     tour6: {
-      title: '6-Day Private Sri Lanka Tour | Yala Safari & Beach',
+      title: '6 Day Private Sri Lanka Tour | Yala Safari and Beach',
       description:
         'Sigiriya, Kandy, tea hills, Yala safari and south-west beach time with 4-star hotels. From $750 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '6 day Sri Lanka tour, Yala safari and beach, private tour with driver',
     },
     tour5: {
-      title: '5-Day Private Sri Lanka Tour | Tea Country & Coast',
+      title: '5 Day Private Sri Lanka Tour | Tea Country and Coast',
       description:
         'Sigiriya, Kandy, Nuwara Eliya tea country, Ella and a south-coast finish with Madu River. 4-star hotels. From $700 per person. Get a free quote.',
       keywords: '5 day Sri Lanka tour, Nuwara Eliya tea country, private chauffeur itinerary',
     },
     tour4: {
-      title: '4-Day Private Sri Lanka Tour | Kandy, Ella & Yala',
+      title: '4 Day Private Sri Lanka Tour | Kandy, Ella and Yala',
       description:
         'Kandy culture, Ella hills and Yala safari, then Galle or Bentota south coast. From $650 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '4 day Sri Lanka tour, Kandy Ella Yala, private safari tour with driver',
     },
     tour2ek: {
-      title: '2-Day Private Sri Lanka Tour | Ella & Kandy',
+      title: '2 Day Private Sri Lanka Tour | Ella and Kandy',
       description:
         'Short hill-country trip: Udawalawa, Ella highlights, then Kandy Temple of the Tooth with private driver. From $285 per person. Get a free quote today.',
       keywords: '2 day Ella Kandy tour, private hill country Sri Lanka, Temple of the Tooth tour',
     },
     tour2ey: {
-      title: '2-Day Private Sri Lanka Tour | Ella & Yala Safari',
+      title: '2 Day Private Sri Lanka Tour | Ella and Yala Safari',
       description:
         'Ella hills plus a private Yala jeep safari weekend with chauffeur and 4-star hotel stay. From $275 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '2 day Ella Yala safari, private Yala tour, Ella safari weekend Sri Lanka',
@@ -942,52 +960,52 @@ export const en: Dict = {
       keywords: 'Sigiriya day tour, Lion Rock private tour, Dambulla caves day trip',
     },
     destinations: {
-      title: 'Sri Lanka Destinations | Ella, Sigiriya, Yala',
+      title: 'Sri Lanka Destinations | Best Places to Visit',
       description:
-        'Explore Sri Lanka destinations for private tours: Ella, Sigiriya, Yala, Kandy, Galle and Mirissa. Local tips for chauffeur itineraries. Get a free quote.',
-      keywords: 'Sri Lanka destinations, Ella Sigiriya Yala, private tour places, Galle Mirissa Kandy',
+        'Best places to visit in Sri Lanka: Sigiriya, Kandy, Ella, Yala, Galle and Mirissa. Choose your stops, then book a private driver tour direct. Free quote.',
+      keywords: 'best places to visit in Sri Lanka, Sri Lanka destinations, Sigiriya Kandy Ella Yala, private tour places',
     },
     guides: {
       title: 'Sri Lanka Travel Guides | Private Tour Tips',
       description:
-        'Practical Sri Lanka travel guides: best time to visit, private driver tips and visa basics for European travellers. Plan smarter. Get a free quote.',
-      keywords: 'Sri Lanka travel guide, best time Sri Lanka, private driver tips, Sri Lanka visa guide',
+        'Sri Lanka travel guides from a local tour operator: best time to visit, ETA and visa, safety, wildlife and private driver tips. Book direct, get a free quote.',
+      keywords: 'Sri Lanka travel guide, best time to visit Sri Lanka, Sri Lanka entry requirements, Sri Lanka ETA visa, is Sri Lanka safe, private driver Sri Lanka, Sri Lanka tour guide',
     },
     destSigiriya: {
-      title: 'Sigiriya Sri Lanka | Lion Rock & Dambulla',
+      title: 'Sigiriya Rock Sri Lanka | Climb Guide and Day Tours',
       description:
-        'Visit Sigiriya Lion Rock and nearby Dambulla on a private chauffeur day or round tour. Climb tips, timing and pacing. Get a free quote. Local guides.',
-      keywords: 'Sigiriya Sri Lanka, Lion Rock, Dambulla caves, private Sigiriya tour',
+        'Climb Sigiriya Lion Rock with a private English speaking driver guide. Climb times, tickets, best season and Dambulla combined. Book direct, free quote.',
+      keywords: 'Sigiriya Sri Lanka, Sigiriya rock climb, Lion Rock, Sigiriya day tour, Dambulla Sigiriya tour',
     },
     destElla: {
-      title: 'Ella Sri Lanka | Nine Arch Bridge & Hills',
+      title: 'Ella Sri Lanka | Nine Arch Bridge and Train Guide',
       description:
-        'Plan Ella with Nine Arch Bridge, Little Adams Peak and tea country for a private day or multi-day stay. Chauffeur tips. Get a free quote. Local guides.',
-      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adams Peak, Ella private tour',
+        'Plan Ella with the Nine Arch Bridge, Little Adams Peak, Ella Rock and the Kandy to Ella train on a private driver tour. Book direct and get a free quote.',
+      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Kandy to Ella train, Little Adams Peak, Ella private tour',
     },
     destYala: {
-      title: 'Yala National Park | Private Safari Tips',
+      title: 'Yala National Park Safari | Leopard Tips and Tours',
       description:
-        'Plan a Yala jeep safari on a private Sri Lanka tour: leopard odds, gate timing and how we pair safari with Ella or the coast. Get a free quote.',
-      keywords: 'Yala National Park, Yala safari, leopard safari Sri Lanka, private safari tour',
+        'Book a private Yala National Park safari with a licensed tracker. Leopard odds, best season, jeep timing and Ella or beach combinations. Free quote.',
+      keywords: 'Yala National Park, Yala safari, leopard safari Sri Lanka, private Yala safari, Yala tour',
     },
     destKandy: {
       title: 'Kandy Sri Lanka | Temple of the Tooth Guide',
       description:
-        'Discover Kandy: Temple of the Tooth, lake views and hill-country gateway stops on private chauffeur tours. Practical visit tips. Get a free quote.',
-      keywords: 'Kandy Sri Lanka, Temple of the Tooth, Kandy private tour, hill country gateway',
+        'Visit Kandy with a private driver guide: Temple of the Tooth, lake, botanical gardens and the road to Ella. Practical tips. Book direct, free quote.',
+      keywords: 'Kandy Sri Lanka, Temple of the Tooth, Kandy tour, Kandy day trip, things to do in Kandy',
     },
     destDambulla: {
-      title: 'Dambulla Cave Temple Guide | Golden Rock Temple Tips',
+      title: 'Dambulla Cave Temple | Golden Temple Visit Guide',
       description:
-        'Visit Dambulla’s UNESCO cave temple: murals, Buddha statues, climb tips and how to combine it with Sigiriya on a Cultural Triangle day tour.',
-      keywords: 'Dambulla cave temple, Golden Temple Dambulla, Dambulla Sri Lanka',
+        'Visit the Dambulla Golden Cave Temple: five caves, murals, dress rules, timing and how to pair it with Sigiriya on a private day tour. Book direct.',
+      keywords: 'Dambulla cave temple, Golden Temple Dambulla, Dambulla Sri Lanka, Dambulla Sigiriya day tour',
     },
     destGalle: {
-      title: 'Galle Fort Sri Lanka | Private Coast Stops',
+      title: 'Galle Fort Sri Lanka | Things to Do and Day Tours',
       description:
-        'Explore Galle Fort ramparts, lighthouse and nearby south-coast beaches on a private day tour or multi-day chauffeur circuit. Get a free quote.',
-      keywords: 'Galle Fort, Galle Sri Lanka, south coast private tour, Galle day trip',
+        'Explore Galle Fort ramparts, the lighthouse and nearby beaches on a private day tour or south coast circuit with a driver. Book direct, free quote.',
+      keywords: 'Galle Fort, Galle Sri Lanka, things to do in Galle, Galle day trip, south coast private tour',
     },
     guideBestTime: {
       title: 'Best Time to Visit Sri Lanka | Season Guide',
@@ -996,55 +1014,55 @@ export const en: Dict = {
       keywords: 'best time to visit Sri Lanka, Sri Lanka weather, monsoon travel, dry season tours',
     },
     guideVisa: {
-      title: 'Sri Lanka Visa & ETA Guide for Travellers',
+      title: 'Sri Lanka Visa and ETA Guide for Travellers',
       description:
         'Sri Lanka ETA and entry basics for European travellers: what to prepare before a private tour. Practical notes, not legal advice. Get a free quote.',
       keywords: 'Sri Lanka visa, Sri Lanka ETA, entry requirements Europe, travel documents',
     },
     guidePrivateDriver: {
-      title: 'Private Driver Sri Lanka | Chauffeur Guide',
+      title: 'Private Driver Sri Lanka | Chauffeur Guide Tours with Driver',
       description:
-        'What a private chauffeur in Sri Lanka includes: vehicle, pacing, hotel drops and how European guests usually travel. Get a free quote. Private chauffeur.',
-      keywords: 'private driver Sri Lanka, chauffeur guide Sri Lanka, private tour with driver',
+        'Hire a private driver in Sri Lanka. Chauffeur guide tours with fuel, tolls and airport pickup included, plus driving times, tipping tips and a free quote.',
+      keywords: 'private driver Sri Lanka, private chauffeur guide Sri Lanka, Sri Lanka private tours with driver, driver guide Sri Lanka, private tour with driver',
     },
     guideBudget: {
-      title: 'Sri Lanka Budget Travel Guide | Costs & Money Tips',
+      title: 'Sri Lanka Budget Travel Guide | Costs and Money Tips',
       description:
         'Daily costs, cash and ATMs, tipping customs, and where your money goes on a private Sri Lanka tour practical budget tips for travellers.',
       keywords: 'Sri Lanka budget travel, Sri Lanka costs, money tips Sri Lanka, travel budget',
     },
     guideWildlife: {
-      title: 'Sri Lanka Wildlife Guide | Elephants, Leopards & Whales',
+      title: 'Sri Lanka Wildlife Guide | Elephants, Leopards and Whales',
       description:
         'Where to see elephants, leopards, whales and birds in Sri Lanka national parks, seasons and wildlife hotspots explained.',
       keywords: 'Sri Lanka wildlife, elephants Sri Lanka, leopard safari, whale watching Sri Lanka',
     },
     guideSafari: {
-      title: 'Sri Lanka Safari Guide | Yala, Udawalawe & Jeep Tips',
+      title: 'Sri Lanka Safari Guide | Yala, Udawalawe and Jeep Tips',
       description:
         'Plan a jeep safari in Sri Lanka: Yala vs Udawalawe, booking tips, park fees and what to expect on a morning or afternoon game drive.',
       keywords: 'Sri Lanka safari, Yala safari, Udawalawe jeep safari, safari booking tips',
     },
     guideBeaches: {
-      title: 'Sri Lanka Beaches | Mirissa, Hiriketiya & East Coast',
+      title: 'Sri Lanka Beaches | Mirissa, Hiriketiya and East Coast',
       description:
         'Choose the right Sri Lanka beach for your dates: Mirissa, Hiriketiya, Galle coast, west coast resorts and east coast bays compared by monsoon season.',
       keywords: 'sri lanka beaches, sri lanka beach, Mirissa, Hiriketiya, Galle beaches, best beaches Sri Lanka',
     },
     guideTeaCountry: {
-      title: 'Sri Lanka Tea Country Guide | Hill Country & Plantations',
+      title: 'Sri Lanka Tea Country Guide | Hill Country and Plantations',
       description:
         'Explore Nuwara Eliya, Ella and the hill country tea trails plantation visits, scenic trains and highland walks.',
       keywords: 'Sri Lanka tea country, Nuwara Eliya, Ella hill country, tea plantations Sri Lanka',
     },
     guideFood: {
-      title: 'Sri Lanka Food Guide | Rice & Curry, Spices & Street Food',
+      title: 'Sri Lanka Food Guide | Rice and Curry, Spices and Street Food',
       description:
         'Sri Lankan cuisine explained: rice and curry, hoppers, kottu, spices and street food what to try and how to order with confidence.',
       keywords: 'Sri Lanka food, rice and curry, Sri Lankan street food, Sri Lanka cuisine',
     },
     guidePacking: {
-      title: 'What to Pack for Sri Lanka | Clothing & Essentials',
+      title: 'What to Pack for Sri Lanka | Clothing and Essentials',
       description:
         'A practical packing list for Sri Lanka clothing for heat and hill country cool, temple dress codes, safari gear and essentials.',
       keywords: 'packing list Sri Lanka, what to pack Sri Lanka, Sri Lanka travel essentials',
@@ -1079,74 +1097,79 @@ export const en: Dict = {
       keywords: 'privacy policy',
     },
     destColombo: {
-      title: 'Colombo Sri Lanka Guide | Airport, City and First Night',
+      title: 'Colombo Sri Lanka | Airport, City and First Night',
       description:
-        'Colombo Sri Lanka as your UK flight gateway: CMB vs the city, first night hotels, a one day city loop and how Colombo fits a private island itinerary.',
-      keywords: 'colombo sri lanka, Colombo, Colombo airport, CMB, Colombo city tour',
+        'Landing at Colombo airport CMB? Compare Colombo and Negombo for your first night, plan a city day and book a private airport pickup direct. Free quote.',
+      keywords: 'Colombo Sri Lanka, Colombo airport, CMB airport transfer, Colombo city tour, first night Sri Lanka',
     },
     destNegombo: {
-      title: 'Negombo Sri Lanka | Beach Next to Colombo Airport',
+      title: 'Negombo Sri Lanka | Beach Stay Near the Airport',
       description:
-        'Negombo as first night after CMB: 20 to 40 minute transfer, lagoon town, then private tour onward to Sigiriya or the west coast.',
-      keywords: 'Negombo Sri Lanka, Negombo beach, Colombo airport Negombo',
+        'Negombo is 20 to 40 minutes from Colombo airport. Plan a first night, beach and lagoon, then a private tour onward. Book your pickup direct, free quote.',
+      keywords: 'Negombo Sri Lanka, Negombo beach, Colombo airport Negombo, Negombo airport transfer',
     },
     destBentota: {
       title: 'Bentota Sri Lanka | West Coast Beach Holidays',
       description:
-        'Bentota beach holidays with private chauffeur links to Galle, Mirissa and Weligama, best in the west coast dry season.',
-      keywords: 'Bentota Sri Lanka, Bentota beach, Bentota tour',
+        'Plan Bentota beach holidays with a private driver: best season, river trips and easy links to Galle, Mirissa and Weligama. Book direct, free quote.',
+      keywords: 'Bentota Sri Lanka, Bentota beach, Bentota holiday, west coast beach Sri Lanka',
     },
     destMirissa: {
-      title: 'Mirissa Sri Lanka | Beach & Whale Season',
+      title: 'Mirissa Sri Lanka | Whale Watching and Beaches',
       description:
-        'Mirissa beach time, whale-watching season notes and how private tours link Mirissa with Galle or a south-coast stay. Get a free quote. Tailor-made routes.',
-      keywords: 'Mirissa Sri Lanka, Mirissa beach, whale watching Mirissa, south coast tour',
+        'Plan Mirissa whale watching season, beach time and Galle Fort day trips on a private south coast tour with a driver. Book direct and get a free quote.',
+      keywords: 'Mirissa Sri Lanka, Mirissa whale watching, Mirissa beach, south coast private tour',
     },
     destHiriketiya: {
-      title: 'Hiriketiya Sri Lanka Guide | Surf Bay, Cafes & South Coast',
+      title: 'Hiriketiya Sri Lanka | Surf Bay and Cafes Guide',
       description:
-        'Hiriketiya is a compact south coast surf bay. When to visit, how it compares with Mirissa, and how to add it to a private Sri Lanka holiday.',
-      keywords: 'hiriketiya, hiriketiya sri lanka, Hiriketiya beach, south coast Sri Lanka',
+        'Hiriketiya is a compact south coast surf bay. Best months, how it compares with Mirissa and Galle, and how to add it to a private holiday. Free quote.',
+      keywords: 'Hiriketiya, Hiriketiya Sri Lanka, Hiriketiya beach, Hiri surf, south coast Sri Lanka',
     },
     destWeligama: {
-      title: 'Weligama Sri Lanka Guide | Beginner Surf & south coast Bay',
+      title: 'Weligama Sri Lanka | Beginner Surf and Beach',
       description:
-        'Weligama surf beach between Galle and Mirissa: lessons, season, and how to use it as the beach finish on a private round tour.',
-      keywords: 'Weligama Sri Lanka, Weligama surf, Weligama beach',
+        'Weligama is the easiest beginner surf bay in Sri Lanka, between Galle and Mirissa. Season, lessons and a private beach finish. Book direct, free quote.',
+      keywords: 'Weligama Sri Lanka, Weligama surf, Weligama beach, learn to surf Sri Lanka',
     },
     destNuwaraEliya: {
-      title: "Nuwara Eliya Sri Lanka | Tea Country Tours & Highlands",
-      description: "Nuwara Eliya tea country stays between Kandy and Ella on private hill country itineraries.",
-      keywords: "Nuwara Eliya Sri Lanka, tea country, Nuwara Eliya tour",
+      title: 'Nuwara Eliya | Tea Country and Horton Plains Guide',
+      description:
+        'Visit Nuwara Eliya, Little England: tea factories, Horton Plains, World’s End and the road to Ella with a private driver. Book direct, free quote.',
+      keywords: 'Nuwara Eliya Sri Lanka, Horton Plains, World’s End, tea country tour, Nuwara Eliya tour',
     },
     destAnuradhapura: {
-      title: "Anuradhapura Sri Lanka | Ancient Sacred City",
-      description: "Explore Anuradhapura with a private driver in Sri Lanka Cultural Triangle itineraries.",
-      keywords: "Anuradhapura Sri Lanka, Anuradhapura tour, Cultural Triangle",
+      title: 'Anuradhapura Sri Lanka | Ancient City Visit Guide',
+      description:
+        'Visit Anuradhapura, Sri Lanka’s first capital: sacred Bo tree, giant dagobas, dress rules and timing on a private Cultural Triangle tour. Free quote.',
+      keywords: 'Anuradhapura Sri Lanka, Anuradhapura tour, Sri Maha Bodhi, Cultural Triangle, ancient city',
     },
     destPolonnaruwa: {
-      title: "Polonnaruwa Sri Lanka | Medieval Ruins Guide",
-      description: "Visit Polonnaruwa ruins on a private Cultural Triangle tour with Sundown Tours.",
-      keywords: "Polonnaruwa Sri Lanka, Polonnaruwa tour, Cultural Triangle",
+      title: 'Polonnaruwa Sri Lanka | Ancient City and Gal Vihara',
+      description:
+        'See Polonnaruwa ruins, Gal Vihara and the Minneriya elephant gathering on a private Cultural Triangle tour with a driver guide. Book direct, free quote.',
+      keywords: 'Polonnaruwa Sri Lanka, Polonnaruwa ruins, Gal Vihara, Minneriya elephants, Cultural Triangle',
     },
     destTrincomalee: {
-      title: 'Trincomalee Sri Lanka | East Coast Beaches & Harbour',
+      title: 'Trincomalee Sri Lanka | East Coast Beaches Guide',
       description:
-        'Trincomalee, Nilaveli and Uppuveli: when the east coast is drier than Galle, what to do, and how to fit it into a 10 to 14 day private tour.',
-      keywords: 'Trincomalee Sri Lanka, east coast Sri Lanka, Nilaveli, Uppuveli',
+        'Trincomalee, Nilaveli and Pigeon Island: when the east coast is dry, what to do and how to add it to a 10 to 14 day private tour. Get a free quote.',
+      keywords: 'Trincomalee Sri Lanka, Nilaveli beach, Uppuveli, Pigeon Island, east coast Sri Lanka',
     },
     destArugamBay: {
-      title: "Arugam Bay Sri Lanka | Surf and East Coast",
-      description: "Arugam Bay surf town stays linked by private transfer after wildlife or culture days.",
-      keywords: "Arugam Bay Sri Lanka, Arugam Bay surf, east coast Sri Lanka",
+      title: 'Arugam Bay Sri Lanka | Surf Season and East Coast',
+      description:
+        'Plan Arugam Bay: surf season from May to September, Kumana wildlife, lagoons and a private driver link from Ella or Yala. Book direct, free quote.',
+      keywords: 'Arugam Bay Sri Lanka, Arugam Bay surf, Kumana National Park, east coast Sri Lanka',
     },
     destKalpitiya: {
-      title: "Kalpitiya Sri Lanka | Lagoon and Dolphins",
-      description: "Kalpitiya lagoon, kitesurf and dolphin trips with private transfers from Negombo.",
-      keywords: "Kalpitiya Sri Lanka, Kalpitiya dolphins, west coast lagoon",
+      title: 'Kalpitiya Sri Lanka | Kitesurf and Dolphin Trips',
+      description:
+        'Kalpitiya kitesurfing, dolphin trips and lagoon beaches, 2.5 to 3 hours from Negombo. Plan it with a private driver and Wilpattu safari. Free quote.',
+      keywords: 'Kalpitiya Sri Lanka, Kalpitiya kitesurf, Kalpitiya dolphins, Wilpattu safari, west coast lagoon',
     },
     guideWhaleWatching: {
-      title: "Whale Watching Sri Lanka | Mirissa & Private Tours",
+      title: "Whale Watching Sri Lanka | Mirissa and Private Tours",
       description:
         'Plan seasonal whale watching from Mirissa or Trincomalee inside a private chauffeur itinerary. Seasons are realistic, with no guaranteed sightings.',
       keywords: "whale watching Sri Lanka, Mirissa whales, private south coast tour",
@@ -1176,7 +1199,7 @@ export const en: Dict = {
       keywords: "Sri Lanka luxury tour, boutique private chauffeur, premium Sri Lanka holiday",
     },
     guideAirportTransfers: {
-      title: 'Sri Lanka Airport Transfers | CMB Times & Private Pickup',
+      title: 'Sri Lanka Airport Transfers | CMB Times and Private Pickup',
       description:
         'Private transfers from Colombo Bandaranaike (CMB): drive times to Negombo, Colombo, Waskaduwa, Kandy, Sigiriya and Galle, night arrivals and fixed quotes.',
       keywords: 'Colombo airport transfer, CMB private pickup, Negombo airport transfer, Kalutara airport transfer',
@@ -1230,75 +1253,88 @@ export const en: Dict = {
       keywords: 'Sri Lanka holidays UK, private driver Sri Lanka, Sri Lanka tour from UK',
     },
     marketAustria: {
-      title: "Sri Lanka Tours from Austria | Private Rundreisen",
-      description: "Private Sri Lanka Rundreisen for travellers from Austria.",
-      keywords: "Sri Lanka Rundreise Osterreich, Privatreise Sri Lanka",
+      title: 'Sri Lanka Tours from Austria | Private Driver',
+      description:
+        'Private Sri Lanka tours from Austria: flights, entry basics, best season and round trip ideas with a local chauffeur. Flexible plans, free quote.',
+      keywords: 'Sri Lanka tours from Austria, private driver Sri Lanka',
     },
     marketSwitzerland: {
-      title: "Sri Lanka Tours from Switzerland | tailor made Travel",
-      description: "tailor made private Sri Lanka travel for visitors from Switzerland.",
-      keywords: "Sri Lanka Rundreise Schweiz, Sri Lanka holidays Switzerland",
+      title: 'Sri Lanka Tours from Switzerland | Private Driver',
+      description:
+        'Private Sri Lanka tours from Switzerland: flights, entry basics, best season and round trip ideas with a local chauffeur. Flexible plans, free quote.',
+      keywords: 'Sri Lanka tours from Switzerland, private driver Sri Lanka',
     },
     monthJanuary: {
-      title: "Sri Lanka in January | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in January regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in January, January Sri Lanka weather, Sri Lanka holiday January",
+      title: 'Sri Lanka in January | Weather and Travel Tips',
+      description:
+        'Sri Lanka in January: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in January, Sri Lanka weather in January, Sri Lanka holiday in January',
     },
     monthFebruary: {
-      title: "Sri Lanka in February | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in February regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in February, February Sri Lanka weather",
+      title: 'Sri Lanka in February | Weather and Travel Tips',
+      description:
+        'Sri Lanka in February: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in February, Sri Lanka weather in February, Sri Lanka holiday in February',
     },
     monthMarch: {
-      title: "Sri Lanka in March | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in March regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in March, March Sri Lanka weather",
+      title: 'Sri Lanka in March | Weather and Travel Tips',
+      description:
+        'Sri Lanka in March: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in March, Sri Lanka weather in March, Sri Lanka holiday in March',
     },
     monthApril: {
-      title: "Sri Lanka in April | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in April regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in April, April Sri Lanka weather",
+      title: 'Sri Lanka in April | Weather and Travel Tips',
+      description:
+        'Sri Lanka in April: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in April, Sri Lanka weather in April, Sri Lanka holiday in April',
     },
     monthMay: {
-      title: "Sri Lanka in May | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in May regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in May, May Sri Lanka weather",
+      title: 'Sri Lanka in May | Weather and Travel Tips',
+      description:
+        'Sri Lanka in May: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in May, Sri Lanka weather in May, Sri Lanka holiday in May',
     },
     monthJune: {
-      title: "Sri Lanka in June | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in June regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in June, June Sri Lanka weather",
+      title: 'Sri Lanka in June | Weather and Travel Tips',
+      description:
+        'Sri Lanka in June: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in June, Sri Lanka weather in June, Sri Lanka holiday in June',
     },
     monthJuly: {
-      title: "Sri Lanka in July | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in July regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in July, July Sri Lanka weather",
+      title: 'Sri Lanka in July | Weather and Travel Tips',
+      description:
+        'Sri Lanka in July: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in July, Sri Lanka weather in July, Sri Lanka holiday in July',
     },
     monthAugust: {
-      title: 'Sri Lanka in August | Weather, East Coast & Triangle',
+      title: 'Sri Lanka in August | Weather, East Coast and Triangle',
       description:
         'Sri Lanka in August: southwest monsoon vs east coast, Sigiriya and Kandy Perahera timing, Yala safari notes and private itinerary ideas for European travellers.',
       keywords: 'sri lanka in august, weather in Sri Lanka August, August Sri Lanka holiday',
     },
     monthSeptember: {
-      title: "Sri Lanka in September | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in September regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in September, things to do Sri Lanka September",
+      title: 'Sri Lanka in September | Weather and Travel Tips',
+      description:
+        'Sri Lanka in September: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in September, Sri Lanka weather in September, Sri Lanka holiday in September',
     },
     monthOctober: {
-      title: "Sri Lanka in October | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in October regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in October, Sri Lanka October travel",
+      title: 'Sri Lanka in October | Weather and Travel Tips',
+      description:
+        'Sri Lanka in October: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in October, Sri Lanka weather in October, Sri Lanka holiday in October',
     },
     monthNovember: {
-      title: "Sri Lanka in November | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in November regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in November, November Sri Lanka weather",
+      title: 'Sri Lanka in November | Weather and Travel Tips',
+      description:
+        'Sri Lanka in November: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in November, Sri Lanka weather in November, Sri Lanka holiday in November',
     },
     monthDecember: {
-      title: "Sri Lanka in December | Weather and Travel Tips",
-      description: "Travel tips for Sri Lanka in December regions, weather and private itinerary ideas.",
-      keywords: "Sri Lanka in December, December Sri Lanka holiday",
+      title: 'Sri Lanka in December | Weather and Travel Tips',
+      description:
+        'Sri Lanka in December: weather by region, festivals, safari and whale season, plus private driver itinerary ideas. Get a free personal quote today.',
+      keywords: 'Sri Lanka in December, Sri Lanka weather in December, Sri Lanka holiday in December',
     },
     terms: {
       title: "Terms of Service | Sundown Tours Sri Lanka",

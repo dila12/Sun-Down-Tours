@@ -28,6 +28,11 @@ export const DEST_PAGE_IDS = [
   'destNegombo',
   'destBentota',
   'destTrincomalee',
+  'destNuwaraEliya',
+  'destAnuradhapura',
+  'destPolonnaruwa',
+  'destArugamBay',
+  'destKalpitiya',
 ] as const;
 
 export type DestPageId = (typeof DEST_PAGE_IDS)[number];
@@ -97,6 +102,31 @@ export const DEST_HUB_CARDS: DestHubCardMeta[] = [
     pageId: 'destTrincomalee',
     image: 'assets/img/5daysTours/turtle-snorkeling-center-hero1.webp',
     imageAlt: 'Snorkelling with a turtle on Sri Lanka’s east coast',
+  },
+  {
+    pageId: 'destNuwaraEliya',
+    image: 'assets/img/destination-2.webp',
+    imageAlt: 'Tea estate hills around Nuwara Eliya in Sri Lanka’s central highlands',
+  },
+  {
+    pageId: 'destAnuradhapura',
+    image: 'assets/img/5daysTours/40.webp',
+    imageAlt: 'White dagoba and ancient temple grounds at Anuradhapura',
+  },
+  {
+    pageId: 'destPolonnaruwa',
+    image: 'assets/img/destination-5.webp',
+    imageAlt: 'Ancient stone ruins and Buddha statues at Polonnaruwa',
+  },
+  {
+    pageId: 'destArugamBay',
+    image: 'assets/img/package-6.webp',
+    imageAlt: 'Surf beach and palm trees at Arugam Bay on the east coast',
+  },
+  {
+    pageId: 'destKalpitiya',
+    image: 'assets/img/package-4.webp',
+    imageAlt: 'Lagoon and beach at Kalpitiya on the north west coast',
   },
 ];
 

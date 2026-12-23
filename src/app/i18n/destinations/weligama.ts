@@ -2,26 +2,26 @@ import type { ArticleContent } from '../articles/types';
 
 export const WELIGAMA_DEST: ArticleContent = {
   en: {
-    h1: 'Weligama, Sri Lanka: Beginner Surf and south coast Bay',
+    h1: 'Weligama, Sri Lanka: Beginner Surf and South Coast Bay',
     lead:
-      'Weligama sits on the south coast between Galle and Mirissa. German search interest has risen because the bay is one of the island’s most reliable beginner surf beaches, with a fishing town feel and an easy tuk tuk or chauffeur hop to Mirissa whale watching and Galle Fort.',
+      'Weligama sits on the south coast between Galle and Mirissa. The bay is one of the island’s most reliable beginner surf beaches, with a fishing town feel and an easy tuk tuk or chauffeur hop to Mirissa whale watching and Galle Fort.',
     heroImage: 'assets/img/package-6.webp',
     heroAlt: 'Weligama bay and surf beach on Sri Lanka’s south coast',
     sections: [
       {
         id: 'surf',
         title: 'Why surfers and first timers pick Weligama',
-        body: 'The long, relatively gentle beach break suits lessons and longboard days when the southwest monsoon is off (roughly November to April). It is less horseshoe intimate than Hiriketiya and less of a whale harbour than Mirissa, a working bay with stilt fishermen nearby and guesthouses behind the sand.',
+        body: 'The long, gentle beach break suits lessons and longboard days when the southwest monsoon is off, roughly November to April. Weligama is less intimate than Hiriketiya and less of a whale watching harbour than Mirissa. It is a working bay with stilt fishermen nearby and guesthouses behind the sand, with surf schools, board rental and cafes within walking distance.',
       },
       {
         id: 'combine',
         title: 'Combine with Mirissa and Galle',
-        body: 'Mirissa is 10 to 15 minutes along the coast for boats in whale season. Galle Fort is a comfortable half day. Many private tours use Weligama as the beach base instead of splitting nights across three south coast towns.',
+        body: 'Mirissa is 10 to 15 minutes along the coast for whale watching boats in season, and Galle Fort is a comfortable half day trip. Many private tours use Weligama as the beach base instead of splitting nights across three south coast towns, which saves packing and driving time.',
       },
       {
         id: 'when',
-        title: 'Season',
-        body: 'Best with the south coast dry window. In the southwest monsoon, surf can be punchier and rain more frequentthen consider the east coast or keep Weligama short.',
+        title: 'Best time to visit Weligama',
+        body: 'Weligama is best in the south coast dry window, roughly November to April. In the southwest monsoon the surf can be punchier and the rain more frequent, so consider the east coast or keep your Weligama stay short.',
       },
     ],
     faq: [
@@ -33,13 +33,22 @@ export const WELIGAMA_DEST: ArticleContent = {
         q: 'Can a 7 day tour include Weligama?',
         a: 'Yes as the beach finish after Sigiriya, Kandy, Ella and a safari, not as a first night after CMB.',
       },
+      {
+        q: 'Is Weligama good for beginner surfers?',
+        a: 'Yes. The wide bay and gentle waves make Weligama one of the island’s most reliable places to learn, with surf schools that rent boards and give lessons.',
+      },
+      {
+        q: 'How far is Weligama from Galle?',
+        a: 'About 30 to 40 minutes by road, which makes Galle Fort an easy half day trip from a Weligama base.',
+      },
     ],
-    ctaTitle: 'Finish a private tour in Weligama',
-    ctaBody: 'Tell us if you want surf lessons, quiet swimming or a mix with Galle and Mirissa.',
-    ctaLabel: 'Plan south coast nights',
+    ctaTitle: 'Book a private Weligama beach finish direct',
+    ctaBody: 'Tell us if you want surf lessons, quiet swimming or a mix with Galle and Mirissa. We build it into a private chauffeur tour. Book direct with our local team.',
+    ctaLabel: 'Get a free quote',
     relatedTours: [
-      { pageId: 'tour7', label: '7 day tour' },
+      { pageId: 'tour7', label: '7 day Sri Lanka tour' },
       { pageId: 'galleDay', label: 'Galle day tour' },
+      { pageId: 'tours', label: 'All private Sri Lanka tour packages' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Mirissa' },
@@ -47,27 +56,27 @@ export const WELIGAMA_DEST: ArticleContent = {
       { pageId: 'destHiriketiya', label: 'Hiriketiya' },
     ],
     relatedGuides: [
-      { pageId: 'guideBeaches', label: 'Beaches' },
-      { pageId: 'marketGermany', label: 'From Germany' },
+      { pageId: 'guideBeaches', label: 'Sri Lanka beaches guide' },
+      { pageId: 'marketUK', label: 'Sri Lanka tours from the UK' },
     ],
   },
   de: {
-    h1: 'Weligama, Sri Lanka: Anfänger Surf und Sudkustenbucht',
+    h1: 'Weligama, Sri Lanka: Anfänger Surf und Südküstenbucht',
     lead:
-      'Weligama liegt an der Südküste zwischen Galle und Mirissa. Das deutsche Suchinteresse steigt, weil die Bucht zu den zuverlässigsten Anfänger Surfstranden der Insel zahlt  Fischerstadt Feeling und kurzer Weg zur Walbeobachtung in Mirissa und zum Galle Fort.',
+      'Weligama liegt an der Südküste zwischen Galle und Mirissa. Das deutsche Suchinteresse steigt, weil die Bucht zu den zuverlässigsten Anfängersurfstränden der Insel zählt. Es bietet Fischerstadt Atmosphäre und einen kurzen Weg zur Walbeobachtung in Mirissa und zum Galle Fort.',
     heroAlt: 'Bucht und Surfstrand von Weligama an Sri Lankas Südküste',
     sections: [
       {
-        title: 'Warum Surfer und Einsteiger Weligama wahlen',
-        body: 'Der lange, vergleichsweise sanfte Beachbreak eignet sich für Kurse und Longboard, wenn der Südwestmonsun ruht (etwa November bis April). Weniger hufeisenformig als Hiriketiya, weniger Walhafen als Mirissa  eine Arbeitsbucht mit Stelzenfischern in der Nahe und Gastehäusern hinter dem Sand.',
+        title: 'Warum Surfer und Einsteiger Weligama wählen',
+        body: 'Der lange, vergleichsweise sanfte Beachbreak eignet sich für Kurse und Longboard, wenn der Südwestmonsun ruht (etwa November bis April). Weniger hufeisenförmig als Hiriketiya, weniger Walhafen als Mirissa, eine Arbeitsbucht mit Stelzenfischern in der Nahe und Gästehäusern hinter dem Sand.',
       },
       {
         title: 'Mit Mirissa und Galle kombinieren',
-        body: 'Mirissa ist 10 bis 15 Minuten die Küste entlang für Boote in der Walsaison. Galle Fort ist ein entspannter halber Tag. Viele Privatreisen nutzen Weligama als einzige Strandbasis, statt Nächte auf drei Sudkustenorte zu verteilen.',
+        body: 'Mirissa ist 10 bis 15 Minuten die Küste entlang für Boote in der Walsaison. Galle Fort ist ein entspannter halber Tag. Viele Privatreisen nutzen Weligama als einzige Strandbasis, statt Nächte auf drei Südküstenorte zu verteilen.',
       },
       {
         title: 'Saison',
-        body: 'Am besten im trockenen Sudkustenfenster. Im Südwestmonsun kann die Brandung harter und der Regen häufiger sein  dann Ostküste oder Weligama kurz halten.',
+        body: 'Am besten im trockenen Südküstenfenster. Im Südwestmonsun kann die Brandung harter und der Regen häufiger sein, dann Ostküste oder Weligama kurz halten.',
       },
     ],
     faq: [
@@ -77,15 +86,24 @@ export const WELIGAMA_DEST: ArticleContent = {
       },
       {
         q: 'Kann eine 7 Tage Reise Weligama enthalten?',
-        a: 'Ja als Strandfinale nach Sigiriya, Kandy, Ella und Safari  nicht als erste Nacht nach CMB.',
+        a: 'Ja als Strandfinale nach Sigiriya, Kandy, Ella und Safari, nicht als erste Nacht nach CMB.',
+      },
+      {
+        q: 'Wie weit ist Weligama von Galle entfernt?',
+        a: 'Etwa 30 bis 40 Minuten mit dem Auto. Galle Fort ist daher ein einfacher Halbtagesausflug von Weligama aus.',
+      },
+      {
+        q: 'Wie buche ich eine private Tour mit Weligama direkt?',
+        a: 'Schreiben Sie uns Ihre Reisedaten über das Formular oder per WhatsApp. Unser lokales Team in Sri Lanka plant Route, Fahrer und Hotels und schickt Ihnen ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
       },
     ],
-    ctaTitle: 'Private Rundreise in Weligama ausklingen lassen',
-    ctaBody: 'Sagen Sie uns, ob Surfkurse, ruhiges Baden oder Mix mit Galle und Mirissa.',
-    ctaLabel: 'Südküste planen',
+    ctaTitle: 'Weligama in Ihrer privaten Sri Lanka Tour direkt buchen',
+    ctaBody: 'Sagen Sie uns, ob Surfkurse, ruhiges Baden oder Mix mit Galle und Mirissa. Direkt beim lokalen Team buchen: kostenloses Angebot, Chauffeur und Guide ohne Zwischenhändler.',
+    ctaLabel: 'Kostenloses Angebot anfordern',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Rundreise' },
       { pageId: 'galleDay', label: 'Galle Tagestour' },
+      { pageId: 'tours', label: 'Alle privaten Sri Lanka Rundreisen' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Mirissa' },
@@ -100,12 +118,12 @@ export const WELIGAMA_DEST: ArticleContent = {
   fr: {
     h1: 'Weligama Sri Lanka : surf débutant et baie du sud',
     lead:
-      'Weligama se situe entre Galle et Mirissa. La baie est l’une des plages de surf débutant les plus fiables de l’ile, avec un village de pêcheurs et un saut facile vers les baleines de Mirissa et le fort de Galle.',
+      'Weligama se situe entre Galle et Mirissa. La baie est l’une des plages de surf débutant les plus fiables de l’île, avec un village de pêcheurs et un saut facile vers les baleines de Mirissa et le fort de Galle.',
     heroAlt: 'Baie et plage de surf de Weligama, côte sud du Sri Lanka',
     sections: [
       {
         title: 'Pourquoi Weligama pour le surf',
-        body: 'La longue vague de plage, relativement douce, convient aux cours et au longboard quand la mousson du sud ouest est absente (environ novembre à avril). Moins intime qu’Hiriketiya, moins « port baleines » que Mirissa : une baie travaillée, pêcheurs sur échasses à proximité, guesthouses derrière le sable.',
+        body: 'La longue vague de plage, relativement douce, convient aux cours et au longboard quand la mousson du sud ouest est absente (environ novembre à avril). Moins intime qu’Hiriketiya, moins « port baleines » que Mirissa : une baie travaillée, pêcheurs sur échasses à proximité, maisons d’hôtes derrière le sable.',
       },
       {
         title: 'Combiner avec Mirissa et Galle',
@@ -118,20 +136,29 @@ export const WELIGAMA_DEST: ArticleContent = {
     ],
     faq: [
       {
-        q: 'Weligama convient elle aux débutants en surf ?',
-        a: 'Oui, c’est l’une des baies les plus adaptées aux cours, surtout de novembre a avril. Les écoles et locations de planches sont nombreuses le long de la plage.',
+        q: 'Weligama est adaptée aux débutants en surf ?',
+        a: 'Oui, c’est l’une des baies les plus adaptées aux cours, surtout de novembre à avril. Les écoles et locations de planches sont nombreuses le long de la plage.',
       },
       {
         q: 'Weligama ou Mirissa pour dormir ?',
         a: 'Weligama pour le surf et un rythme un peu plus village. Mirissa pour les bateaux baleines et une ambiance plus nocturne. Les deux sont à quelques minutes.',
       },
+      {
+        q: 'À quelle distance de Galle se trouve Weligama ?',
+        a: 'À environ 30 à 40 minutes de route. Le fort de Galle se visite donc facilement en demi journée depuis Weligama.',
+      },
+      {
+        q: 'Comment réserver directement un circuit privé avec Weligama ?',
+        a: 'Envoyez vos dates par le formulaire ou par WhatsApp. Notre équipe locale au Sri Lanka prépare l’itinéraire, le chauffeur et les hôtels, puis vous envoie un devis gratuit. Vous réservez directement chez nous, sans intermédiaire.',
+      },
     ],
-    ctaTitle: 'Finir le circuit à Weligama',
-    ctaBody: 'Nous calons Galle, le train et le safari pour arriver sur la baie aux bonnes dates de mer.',
-    ctaLabel: 'Planifier la côte sud',
+    ctaTitle: 'Réservez directement votre circuit privé : Weligama',
+    ctaBody: 'Nous calons Galle, le train et le safari pour arriver sur la baie aux bonnes dates de mer. Réservez directement auprès de notre équipe locale : devis gratuit, chauffeur et guide, sans intermédiaire.',
+    ctaLabel: 'Demander un devis gratuit',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit 7 jours' },
       { pageId: 'tour10', label: 'Circuit 10 jours' },
+      { pageId: 'tours', label: 'Tous nos circuits privés au Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Mirissa' },
@@ -146,16 +173,16 @@ export const WELIGAMA_DEST: ArticleContent = {
   es: {
     h1: 'Weligama Sri Lanka: surf para principiantes y bahía del sur',
     lead:
-      'Weligama esta entre Galle y Mirissa. La bahía es una de las playas de surf para principiantes más fiables de la isla, con pueblo pesquero y salto fácil a las ballenas de Mirissa y al Fuerte de Galle.',
+      'Weligama está entre Galle y Mirissa. La bahía es una de las playas de surf para principiantes más fiables de la isla, con un pueblo pesquero y un salto fácil a las ballenas de Mirissa y al Fuerte de Galle.',
     heroAlt: 'Bahía y playa de surf de Weligama, costa sur de Sri Lanka',
     sections: [
       {
-        title: 'Por que Weligama para surf',
-        body: 'La ola larga de playa, relativamente suave, encaja con clases y longboard cuando el monzón del suroeste no aprieta (aprox. noviembre a abril). Menos íntima que Hiriketiya, menos «puerto de ballenas» que Mirissa.',
+        title: 'Por qué Weligama para surf',
+        body: 'La ola larga de playa, relativamente suave, encaja con clases y longboard cuando el monzón del suroeste no aprieta (aproximadamente de noviembre a abril). Menos íntima que Hiriketiya, menos «puerto de ballenas» que Mirissa.',
       },
       {
         title: 'Combinar con Mirissa y Galle',
-        body: 'Mirissa queda a 10 a 15 minutos para los barcos en temporada de ballenas. El Fuerte de Galle se hace en media jornada. Muchos circuitos privados usan Weligama como única base de playa.',
+        body: 'Mirissa queda a 10 o 15 minutos y es el punto de salida de los barcos en temporada de ballenas. El Fuerte de Galle se hace en media jornada. Muchos circuitos privados usan Weligama como única base de playa.',
       },
       {
         title: 'La temporada en Weligama',
@@ -164,20 +191,29 @@ export const WELIGAMA_DEST: ArticleContent = {
     ],
     faq: [
       {
-        q: 'Weligama o Mirissa para dormir?',
+        q: '¿Weligama o Mirissa para dormir?',
         a: 'Weligama para surf y ritmo de pueblo. Mirissa para barcos de ballenas y más ambiente nocturno. Están a unos minutos.',
       },
       {
-        q: 'Un circuito de 7 días puede incluir Weligama?',
-        a: 'Si como final de playa después de Sigiriya, Kandy, Ella y un safari, no como primera noche tras CMB.',
+        q: '¿Un circuito de 7 días puede incluir Weligama?',
+        a: 'Sí, como final de playa después de Sigiriya, Kandy, Ella y un safari, no como primera noche tras CMB.',
+      },
+      {
+        q: '¿A qué distancia está Weligama de Galle?',
+        a: 'Unos 30 a 40 minutos en coche. El fuerte de Galle se visita fácilmente en media jornada desde Weligama.',
+      },
+      {
+        q: '¿Cómo reservo directamente un circuito privado que incluya Weligama?',
+        a: 'Envíenos sus fechas desde el formulario o por WhatsApp. Nuestro equipo local en Sri Lanka prepara itinerario, chófer y hoteles y le envía un presupuesto gratuito. Reserve directamente con nosotros, sin intermediarios.',
       },
     ],
-    ctaTitle: 'Terminar el circuito en Weligama',
-    ctaBody: 'Calzamos Galle, el tren y el safari para llegar a la bahía con mar a favor.',
-    ctaLabel: 'Planificar la costa sur',
+    ctaTitle: 'Reserve directamente su circuito privado: Weligama',
+    ctaBody: 'Planificamos Galle, el tren y el safari para que llegue a la bahía cuando el mar sea favorable. Reserve directamente con nuestro equipo local: presupuesto gratuito, chófer y guía, sin intermediarios.',
+    ctaLabel: 'Solicitar presupuesto gratuito',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuito 7 días' },
       { pageId: 'tour10', label: 'Circuito 10 días' },
+      { pageId: 'tours', label: 'Todos nuestros circuitos privados por Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Mirissa' },
@@ -192,7 +228,7 @@ export const WELIGAMA_DEST: ArticleContent = {
   pl: {
     h1: 'Weligama Sri Lanka: surf dla początkujących i zatoka południa',
     lead:
-      'Weligama leży między Galle a Mirissa. Zatoka to jedna z pewniejszych plaż do nauki surfingu, z rybackim miasteczkiem i krótkim skokiem do wielorybów w Mirissie oraz Fortu Galle.',
+      'Weligama leży między Galle a Mirissą. Zatoka to jedna z pewniejszych plaż do nauki surfingu, z rybackim miasteczkiem i krótkim skokiem do wielorybów w Mirissie oraz Fortu Galle.',
     heroAlt: 'Zatoka i plaża surfingowa Weligama, południe Sri Lanki',
     sections: [
       {
@@ -200,30 +236,39 @@ export const WELIGAMA_DEST: ArticleContent = {
         body: 'Długa, względnie łagodna fala plażowa pasuje do lekcji i longboardu, gdy monsun południowo zachodni nie dokucza (ok. od listopada do kwietnia).',
       },
       {
-        title: 'Łączenie z Mirissa i Tangalle',
-        body: 'Mirissa to 10 do 15 minut na lodzie w sezonie wielorybów. Tangalle i Hiriketiya są dalej na wschód, spokojniejsze. Wiele prywatnych tras używa Weligamy jako jednej bazy plażowej.',
+        title: 'Łączenie z Mirissą i Tangalle',
+        body: 'Mirissa jest 10 do 15 minut stąd, a stamtąd wypływają łodzie w sezonie wielorybów. Tangalle i Hiriketiya są dalej na wschód, spokojniejsze. Wiele prywatnych tras używa Weligamy jako jednej bazy plażowej.',
       },
       {
         title: 'Sezon w Weligamie',
-        body: 'Najlepsze warunki zwykle panują w suchej porze na południu, od listopada do kwietnia. Podczas monsunu południowo-zachodniego częściej pada, a morze bywa wzburzone. Przed rezerwacja lekcji surfingu sprawdźcie lokalne warunki.',
+        body: 'Najlepsze warunki zwykle panują w suchej porze na południu, od listopada do kwietnia. Podczas monsunu południowo zachodniego częściej pada, a morze bywa wzburzone. Przed rezerwacja lekcji surfingu sprawdź lokalne warunki.',
       },
     ],
     faq: [
       {
         q: 'Weligama czy Mirissa na nocleg?',
-        a: 'Weligama na surf i rytm miasteczka. Mirissa na lodzie wielorybów i więcej wieczornego życia. Są kilka minut od siebie.',
+        a: 'Weligama na surf i rytm miasteczka. Mirissa na rejsy z wielorybami i więcej wieczornego życia. Dzieli je kilkanaście minut jazdy.',
       },
       {
-        q: 'Czy 7 dniowa wycieczka może obejmować Welgame?',
-        a: 'Tak jako plażowe zakończenie po Sigiriyi, Kandy, Elli i safari, a nie jako pierwsza noc po CMB.',
+        q: 'Czy 7 dniowa wycieczka może obejmować Weligamę?',
+        a: 'Tak, jako plażowe zakończenie po Sigiriyi, Kandy, Elli i safari, a nie jako pierwsza noc po CMB.',
+      },
+      {
+        q: 'Jak daleko jest Weligama od Galle?',
+        a: 'Około 30 do 40 minut jazdy. Fort Galle łatwo zwiedzić w pół dnia z Weligamy.',
+      },
+      {
+        q: 'Jak bezpośrednio zarezerwować prywatną wycieczkę, która obejmuje Weligamę?',
+        a: 'Wyślij nam terminy przez formularz lub WhatsApp. Nasz lokalny zespół na Sri Lance przygotuje trasę, kierowcę i hotele oraz wyśle bezpłatną wycenę. Rezerwujesz bezpośrednio z nami, bez pośredników.',
       },
     ],
-    ctaTitle: 'Skończyć objazd w Weligamie',
-    ctaBody: 'Dopasujemy Galle, pociąg i safari, by dojechać do zatoki przy dobrym morzu.',
-    ctaLabel: 'Zaplanuj południe',
+    ctaTitle: 'Zarezerwuj bezpośrednio prywatną wycieczkę: Weligama',
+    ctaBody: 'Zaplanujemy Galle, pociąg i safari tak, byś trafił do zatoki przy dobrym morzu. Rezerwuj bezpośrednio z naszym lokalnym zespołem: bezpłatna wycena, kierowca i przewodnik, bez pośredników.',
+    ctaLabel: 'Poproś o bezpłatną wycenę',
     relatedTours: [
       { pageId: 'tour7', label: 'Wycieczka 7 dni' },
       { pageId: 'tour10', label: 'Wycieczka 10 dni' },
+      { pageId: 'tours', label: 'Wszystkie nasze prywatne wycieczki po Sri Lance' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Mirissa' },
@@ -238,16 +283,16 @@ export const WELIGAMA_DEST: ArticleContent = {
   it: {
     h1: 'Weligama Sri Lanka: surf per principianti e baia del sud',
     lead:
-      'Weligama e tra Galle e Mirissa. La baia è una delle spiagge da surf per principianti più affidabili dell’isola, con villaggio di pescatori e salto breve alle balene di Mirissa e al Forte di Galle.',
+      'Weligama è tra Galle e Mirissa. La baia è una delle spiagge da surf per principianti più affidabili dell’isola, con un villaggio di pescatori e un breve salto alle balene di Mirissa e al Forte di Galle.',
     heroAlt: 'Baia e spiaggia da surf di Weligama, costa sud dello Sri Lanka',
     sections: [
       {
         title: 'Perché Weligama per il surf',
-        body: 'L’onda lunga di spiaggia, relativamente dolce, va bene per lezioni e longboard quando il monsone sud ovest e assente (circa novembre a aprile).',
+        body: 'L’onda lunga e relativamente dolce della spiaggia va bene per lezioni e longboard quando il monsone di sud ovest è assente (circa da novembre ad aprile).',
       },
       {
         title: 'Unire Weligama a Mirissa e Galle',
-        body: 'Mirissa si trova a 10–15 minuti lungo la costa ed e il punto di partenza per le uscite in barca durante la stagione delle balene. Il Forte di Galle si visita comodamente in mezza giornata. Molti tour privati scelgono Weligama come unica base balneare, senza cambiare hotel ogni notte.',
+        body: 'Mirissa si trova a 10 a 15 minuti lungo la costa ed è il punto di partenza per le uscite in barca durante la stagione delle balene. Il Forte di Galle si visita comodamente in mezza giornata. Molti tour privati scelgono Weligama come unica base balneare, senza cambiare hotel ogni notte.',
       },
       {
         title: 'La stagione a Weligama',
@@ -261,15 +306,24 @@ export const WELIGAMA_DEST: ArticleContent = {
       },
       {
         q: 'Un tour di 7 giorni può includere Weligama?',
-        a: 'Si come finale al mare dopo Sigiriya, Kandy, Ella e un safari, non come prima notte dopo CMB.',
+        a: 'Sì, come finale al mare dopo Sigiriya, Kandy, Ella e un safari, non come prima notte dopo CMB.',
+      },
+      {
+        q: 'Quanto dista Weligama da Galle?',
+        a: 'Circa 30 o 40 minuti di auto. Il Forte di Galle si visita quindi facilmente in mezza giornata da Weligama.',
+      },
+      {
+        q: 'Come posso prenotare direttamente un tour privato che include Weligama?',
+        a: 'Inviateci le date dal modulo o su WhatsApp. Il nostro team locale in Sri Lanka prepara itinerario, autista e hotel e vi manda un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
       },
     ],
-    ctaTitle: 'Chiudere il tour a Weligama',
-    ctaBody: 'Calendiamo Galle, il treno e il safari per arrivare in baia con il mare a favore.',
-    ctaLabel: 'Pianificare la costa sud',
+    ctaTitle: 'Prenotate direttamente il vostro tour privato: Weligama',
+    ctaBody: 'Pianifichiamo Galle, il treno e il safari per arrivare in baia quando il mare è favorevole. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista e guida, senza intermediari.',
+    ctaLabel: 'Richiedi un preventivo gratuito',
     relatedTours: [
       { pageId: 'tour7', label: 'Tour 7 giorni' },
       { pageId: 'tour10', label: 'Tour 10 giorni' },
+      { pageId: 'tours', label: 'Tutti i nostri tour privati in Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Mirissa' },
@@ -289,15 +343,15 @@ export const WELIGAMA_DEST: ArticleContent = {
     sections: [
       {
         title: 'Почему Велигаму выбирают начинающие сёрферы',
-        body: 'Длинная и сравнительно пологая волна подходит для уроков и катания на лонгборде, когда юго-западный муссон ослабевает, обычно с ноября по апрель. В отличие от небольшой Хирикетии, здесь широкая бухта, а за пределами пляжа сохраняется атмосфера рабочего рыбацкого городка.',
+        body: 'Длинная и сравнительно пологая волна подходит для уроков и катания на лонгборде, когда летний муссон ослабевает, обычно с ноября по апрель. В отличие от небольшой Хирикетии, здесь широкая бухта, а за пределами пляжа сохраняется атмосфера рабочего рыбацкого городка.',
       },
       {
         title: 'Как совместить Велигаму с Мириссой и Галле',
-        body: 'До Мириссы, откуда в сезон отправляются лодки для наблюдения за китами, около 10–15 минут езды. Форт Галле удобно посетить за полдня. Многие частные маршруты используют Велигаму как единую базу на побережье, чтобы не менять отели между соседними городами.',
+        body: 'До Мириссы, откуда в сезон отправляются лодки для наблюдения за китами, от 10 до 15 минут езды. Форт Галле удобно посетить за полдня. Многие частные маршруты используют Велигаму как единую базу на побережье, чтобы не менять отели между соседними городами.',
       },
       {
         title: 'Сезон для поездки в Велигаму',
-        body: 'Лучшие условия обычно бывают в сухой сезон южного побережья, с ноября по апрель. Во время юго-западного муссона волны могут стать сильнее, а дожди — чаще. Перед уроком сёрфинга или купанием уточните состояние моря на месте.',
+        body: 'Лучшие условия обычно бывают в сухой сезон южного побережья, с ноября по апрель. Во время летнего муссона волны могут стать сильнее, а дожди идут чаще. Перед уроком сёрфинга или купанием уточните состояние моря на месте.',
       },
     ],
     faq: [
@@ -309,13 +363,22 @@ export const WELIGAMA_DEST: ArticleContent = {
         q: 'Можно ли включить Велигаму в тур на 7 дней?',
         a: 'Да, как пляжный финал после Сигирии, Канди, Эллы и сафари, а не как первую ночь после CMB.',
       },
+      {
+        q: 'Как далеко Велигама от Галле?',
+        a: 'Примерно от 30 до 40 минут езды. Форт Галле легко осмотреть за полдня из Велигамы.',
+      },
+      {
+        q: 'Как напрямую забронировать частный тур, включающий Велигаму?',
+        a: 'Отправьте нам даты через форму на сайте или в WhatsApp. Наша местная команда на Шри Ланке подготовит маршрут, водителя и отели и пришлёт бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
+      },
     ],
-    ctaTitle: 'Закончить тур в бухте Велигама',
-    ctaBody: 'Согласуем Галле, поезд и сафари так, чтобы приехать к морю в сезон.',
-    ctaLabel: 'Спланировать юг',
+    ctaTitle: 'Забронируйте частный тур напрямую: Велигама',
+    ctaBody: 'Мы спланируем Галле, поезд и сафари так, чтобы вы приехали в бухту в хорошую погоду на море. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель и гид, без посредников.',
+    ctaLabel: 'Получить бесплатный расчёт',
     relatedTours: [
-      { pageId: 'tour7', label: 'Тур 7 дней' },
-      { pageId: 'tour10', label: 'Тур 10 дней' },
+      { pageId: 'tour7', label: 'Тур на 7 дней' },
+      { pageId: 'tour10', label: 'Тур на 10 дней' },
+      { pageId: 'tours', label: 'Все наши частные туры по Шри Ланке' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Мирисса' },
@@ -333,7 +396,7 @@ export const WELIGAMA_DEST: ArticleContent = {
     heroAlt: 'Baai en surfstrand van Weligama aan de zuidkust van Sri Lanka',
     sections: [
       {
-        title: 'Waarom surfers voor het eerst Weligama kiezen',
+        title: 'Waarom beginnende surfers Weligama kiezen',
         body: 'De lange, relatief zachte strandgolven zijn geschikt voor lessen en longboarden wanneer de zuidwestmoesson afneemt, meestal van november tot april. Weligama heeft een bredere baai dan Hiriketiya en voelt meer als een werkend vissersplaatsje dan als een compacte badplaats.',
       },
       {
@@ -348,13 +411,22 @@ export const WELIGAMA_DEST: ArticleContent = {
     faq: [
       { q: 'Weligama of Mirissa als uitvalsbasis?', a: 'Weligama is geschikt voor surflessen en heeft een brede baai. Mirissa is handiger voor walvistochten en heeft meer restaurants bij het strand; beide plaatsen liggen op korte rijafstand van elkaar.' },
       { q: 'Kan Weligama in een rondreis van zeven dagen?', a: 'Ja. Weligama past goed als strandstop na Sigiriya, Kandy, Ella en een safari, maar is minder geschikt als eerste overnachting na aankomst op CMB.' },
+      {
+        q: 'Hoe ver is Weligama van Galle?',
+        a: 'Ongeveer 30 tot 40 minuten rijden. Galle Fort is vanuit Weligama makkelijk in een halve dag te bezoeken.',
+      },
+      {
+        q: 'Hoe boek ik rechtstreeks een privétour met Weligama?',
+        a: 'Stuur ons uw reisdata via het formulier op de website of via WhatsApp. Ons lokale team in Sri Lanka stelt een route met chauffeur en hotels samen en stuurt u een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
     ],
-    ctaTitle: 'Eindig uw privérondreis in Weligama',
-    ctaBody: 'Vertel ons of u wilt surfen, rustig zwemmen of uitstapjes naar Galle en Mirissa wilt combineren.',
-    ctaLabel: 'Verblijf aan de zuidkust plannen',
+    ctaTitle: 'Boek rechtstreeks uw privétour: Weligama',
+    ctaBody: 'Vertel ons of u wilt surfen, rustig zwemmen of uitstapjes naar Galle en Mirissa wilt combineren. Boek rechtstreeks bij ons lokale team: gratis offerte, chauffeur en gids, zonder tussenpersonen.',
+    ctaLabel: 'Vraag een gratis offerte aan',
     relatedTours: [
       { pageId: 'tour7', label: 'Rondreis van 7 dagen' },
       { pageId: 'galleDay', label: 'Dagtocht naar Galle' },
+      { pageId: 'tours', label: 'Al onze privétours door Sri Lanka' },
     ],
     relatedDestinations: [
       { pageId: 'destMirissa', label: 'Mirissa' },

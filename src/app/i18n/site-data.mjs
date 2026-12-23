@@ -630,7 +630,6 @@ export const PAGES = [
     id: 'destHiriketiya',
     kind: 'destination',
     index: true,
-    indexLocales: ['en'],
     priority: 0.88,
     changefreq: 'monthly',
     slugs: {
@@ -665,8 +664,8 @@ export const PAGES = [
   {
     id: 'destNuwaraEliya',
     kind: 'destination',
-    index: false,
-    priority: 0.55,
+    index: true,
+    priority: 0.82,
     changefreq: 'monthly',
     slugs: {
       en: 'nuwara-eliya-sri-lanka',
@@ -682,8 +681,8 @@ export const PAGES = [
   {
     id: 'destAnuradhapura',
     kind: 'destination',
-    index: false,
-    priority: 0.55,
+    index: true,
+    priority: 0.82,
     changefreq: 'monthly',
     slugs: {
       en: 'anuradhapura-sri-lanka',
@@ -699,8 +698,8 @@ export const PAGES = [
   {
     id: 'destPolonnaruwa',
     kind: 'destination',
-    index: false,
-    priority: 0.55,
+    index: true,
+    priority: 0.82,
     changefreq: 'monthly',
     slugs: {
       en: 'polonnaruwa-sri-lanka',
@@ -734,8 +733,8 @@ export const PAGES = [
   {
     id: 'destArugamBay',
     kind: 'destination',
-    index: false,
-    priority: 0.55,
+    index: true,
+    priority: 0.82,
     changefreq: 'monthly',
     slugs: {
       en: 'arugam-bay-sri-lanka',
@@ -751,8 +750,8 @@ export const PAGES = [
   {
     id: 'destKalpitiya',
     kind: 'destination',
-    index: false,
-    priority: 0.55,
+    index: true,
+    priority: 0.82,
     changefreq: 'monthly',
     slugs: {
       en: 'kalpitiya-sri-lanka',
@@ -960,7 +959,6 @@ export const PAGES = [
     id: 'guideWhaleWatching',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'de'],
     priority: 0.55,
     changefreq: 'monthly',
     slugs: {
@@ -1029,7 +1027,6 @@ export const PAGES = [
     id: 'guideLuxuryTours',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'de'],
     priority: 0.55,
     changefreq: 'monthly',
     slugs: {
@@ -1066,7 +1063,6 @@ export const PAGES = [
     id: 'marketGermany',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'de'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1084,7 +1080,6 @@ export const PAGES = [
     id: 'marketFrance',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'fr'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1102,7 +1097,6 @@ export const PAGES = [
     id: 'marketItaly',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'it'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1120,7 +1114,6 @@ export const PAGES = [
     id: 'marketSpain',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'es'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1138,7 +1131,6 @@ export const PAGES = [
     id: 'marketPoland',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'pl'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1156,7 +1148,6 @@ export const PAGES = [
     id: 'marketRussia',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'ru'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1174,7 +1165,6 @@ export const PAGES = [
     id: 'marketNetherlands',
     kind: 'guide',
     index: true,
-    indexLocales: ['en', 'nl'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1192,7 +1182,6 @@ export const PAGES = [
     id: 'marketUK',
     kind: 'guide',
     index: true,
-    indexLocales: ['en'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1209,8 +1198,8 @@ export const PAGES = [
   {
     id: 'marketAustria',
     kind: 'guide',
-    index: false,
-    priority: 0.5,
+    index: true,
+    priority: 0.72,
     changefreq: 'monthly',
     slugs: {
       en: 'travel-guides/sri-lanka-tours-from-austria',
@@ -1226,8 +1215,8 @@ export const PAGES = [
   {
     id: 'marketSwitzerland',
     kind: 'guide',
-    index: false,
-    priority: 0.5,
+    index: true,
+    priority: 0.72,
     changefreq: 'monthly',
     slugs: {
       en: 'travel-guides/sri-lanka-tours-from-switzerland',
@@ -1254,9 +1243,9 @@ export const PAGES = [
     return {
       id,
       kind: 'guide',
-      index: month === 'august',
-      indexLocales: month === 'august' ? ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru'] : undefined,
-      priority: month === 'august' ? 0.82 : 0.5,
+      index: true,
+      indexLocales: undefined,
+      priority: 0.78,
       changefreq: 'yearly',
       slugs: {
         en: `travel-guides/sri-lanka-in-${month}`,

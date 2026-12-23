@@ -63,9 +63,9 @@ export interface HomeSeoContent {
 
 const en: HomeSeoContent = {
   tag: 'TRAVEL GUIDE',
-  title: 'Tours in Sri Lanka and Tours to Sri Lanka with a Private Driver',
+  title: 'Tours in Sri Lanka with a Private Driver and Chauffeur Guide',
   subtitle:
-    'How to plan tours of Sri Lanka: private guided tours, day tours, safari tours, luxury tours and holiday packages for travellers from Europe, India and Australia since 1992.',
+    'How to plan a Sri Lanka tour: private guided tours, day tours, safari tours, luxury tours and holiday packages for travellers from Europe, India and Australia, planned by local experts since 1992.',
   tocLabel: 'On this page',
   seeAlsoLabel: 'See also',
   toc: [
@@ -88,9 +88,9 @@ const en: HomeSeoContent = {
       anchor: 'why-sri-lanka',
       heading: 'Why Visit Sri Lanka?',
       intro: [
-        'Sri Lanka is one of the most rewarding island destinations in Asia for UK and European travellers who want variety without long internal flights. In a single <strong>sri lanka holiday</strong> you can climb <strong>sigiriya sri lanka</strong> (lion rock) at sunrise, visit <strong>kandy sri lanka</strong>, ride the <strong>kandy to ella train</strong>, join a <strong>sri lanka safari</strong> and finish on a south coast beach.',
-        'Because the island is compact, a well planned <strong>private Sri Lanka tour</strong> covers the Cultural Triangle, hill country, national parks and the south coast in seven to fourteen days at a comfortable pace never rushed, and always flexible.',
-        'Sri Lanka is also outstanding value. Boutique hotels, excellent food and world class wildlife are available at prices that suit both mid range and <strong>luxury Sri Lanka tours</strong>, and the warmth of local hospitality makes first time visitors feel welcome the moment they land.',
+        'Sri Lanka is one of the most rewarding island destinations in Asia for UK and European travellers who want variety without long internal flights. In a single <strong>Sri Lanka holiday</strong> you can climb <strong>Sigiriya</strong> (Lion Rock) at sunrise, visit <strong>Kandy</strong>, ride the <strong>Kandy to Ella train</strong>, join a <strong>Sri Lanka safari</strong> and finish on a south coast beach.',
+        'Because the island is compact, a well planned <strong>private Sri Lanka tour</strong> covers the Cultural Triangle, hill country, national parks and the south coast in seven to fourteen days at a comfortable pace that is never rushed and always flexible.',
+        'Sri Lanka is also very good value. Boutique hotels, excellent food and world class wildlife are available at prices that suit both mid range and <strong>luxury Sri Lanka tours</strong>, and warm local hospitality makes first time visitors feel welcome from the moment they land.',
       ],
       subsections: [
         {
@@ -99,11 +99,11 @@ const en: HomeSeoContent = {
       ],
       cards: [
         { icon: 'fa-landmark', text: 'Eight UNESCO World Heritage Sites including Sigiriya, Kandy and Galle Fort.' },
-        { icon: 'fa-globe', text: 'year round travel with two monsoon patterns there is always a sunny coast.' },
+        { icon: 'fa-globe', text: 'Year round travel: with two monsoon seasons, there is always a sunny coast.' },
         { icon: 'fa-route', text: 'Compact size: most highlights are within three to five hours by road.' },
-        { icon: 'fa-paw', text: 'Exceptional wildlife elephants, leopards, blue whales and tropical birds.' },
+        { icon: 'fa-paw', text: 'Exceptional wildlife, from elephants and leopards to blue whales and tropical birds.' },
         { icon: 'fa-utensils', text: 'Authentic cuisine blending spices, coconut, seafood and hill country vegetables.' },
-        { icon: 'fa-car', text: 'Private tours with a dedicated driver guide no crowded group coaches.' },
+        { icon: 'fa-car', text: 'Private tours with a dedicated driver guide and no crowded group coaches.' },
       ],
       cardCols: 2,
       seeAlso: [
@@ -116,17 +116,17 @@ const en: HomeSeoContent = {
       anchor: 'best-time',
       heading: 'Best Time to Visit Sri Lanka',
       intro: [
-        'Sri Lanka is a year round destination. Because two monsoons affect different coasts at different times, there is almost always a region enjoying excellent weather the key is matching your itinerary to the right coast for your travel dates.',
+        'Sri Lanka is a year round destination. Because two monsoons affect different coasts at different times, there is almost always a region with excellent weather. The key is matching your itinerary to the right coast for your travel dates.',
       ],
       cards: [
-        { icon: 'fa-umbrella-beach', title: 'West & South Coast', meta: 'November to April', text: 'Peak season for Europeans escaping winter. Colombo, Galle, Mirissa, Bentota and Hikkaduwa enjoy calm seas and sunny days.' },
+        { icon: 'fa-umbrella-beach', title: 'West and South Coast', meta: 'November to April', text: 'Peak season for Europeans escaping winter. Colombo, Galle, Mirissa, Bentota and Hikkaduwa enjoy calm seas and sunny days.' },
         { icon: 'fa-water', title: 'East Coast', meta: 'May to September', text: 'Trincomalee, Pasikudah and Arugam Bay enjoy their finest weather while the southwest monsoon brings rain elsewhere.' },
-        { icon: 'fa-mountain', title: 'Hill Country', meta: 'year round', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya and Dambulla can be visited all year, with clear mornings for sightseeing.' },
+        { icon: 'fa-mountain', title: 'Hill Country', meta: 'Year round', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya and Dambulla can be visited all year, with clear mornings for sightseeing.' },
       ],
       cardCols: 3,
       subsections: [
         {
-          heading: 'West & South Coast (November to April)',
+          heading: 'West and South Coast (November to April)',
           paras: [
             'This is peak season for winter sun travellers. The south coast is ideal for beach stays, whale watching and combining a Galle day trip with southern wildlife. Most 7 and 10 day tours follow this window because it links the Cultural Triangle, hill country, Yala and the south coast in one logical loop.',
           ],
@@ -138,7 +138,7 @@ const en: HomeSeoContent = {
           ],
         },
         {
-          heading: 'Hill Country & Cultural Triangle',
+          heading: 'Hill Country and Cultural Triangle',
           paras: [
             'Kandy, Ella, Nuwara Eliya, Sigiriya and Dambulla work all year. Mornings are usually clear for climbing Sigiriya; brief afternoon showers rarely disrupt a full day of sightseeing.',
           ],
@@ -154,17 +154,17 @@ const en: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Sri Lanka Private Driver and Chauffeur Tours',
       intro: [
-        'A <strong>Sri Lanka private driver</strong> is more than a taxi. Travellers who search driver Sri Lanka or chauffeur Sri Lanka want a licensed chauffeur guide: daily planner, cultural interpreter and safety net on unfamiliar roads. Every Sundown Tours private tour includes an experienced chauffeur guide who speaks clear English (and other languages on request).',
-        'European travellers value air conditioned comfort, flexible departure times and the freedom to stop for photographs, a tea plantation or a spontaneous temple visit you are never bound to a group schedule.',
+        'A <strong>Sri Lanka private driver</strong> is more than a taxi. Travellers who want a driver in Sri Lanka usually need a licensed chauffeur guide: daily planner, cultural interpreter and safety net on unfamiliar roads. Every Sundown Tours private tour includes an experienced chauffeur guide who speaks clear English, with German, Polish and Russian speaking guides on request.',
+        'European travellers value air conditioned comfort, flexible departure times and the freedom to stop for photographs, a tea plantation or a spontaneous temple visit. You are never bound to a group schedule.',
       ],
       subsections: [{ heading: 'What Is Included in a Private Chauffeur Tour?' }],
       list: [
         'Dedicated vehicle and licensed chauffeur guide for the full itinerary',
-        'Airport pickup and drop off at Colombo (CMB) or regional airports',
-        'Fuel, parking and driver accommodation, quoted transparently upfront',
+        'Airport pickup and drop off at Colombo (CMB) or other airports',
+        'Fuel, parking and driver accommodation, all quoted clearly upfront',
         'Local knowledge of roads, attractions, restaurants and seasonal conditions',
         'Help with hotel check in, safari jeep bookings and train tickets',
-        'A flexible daily schedule you set the pace',
+        'A flexible daily schedule, so you set the pace',
       ],
       seeAlso: [
         { pageId: 'about', label: 'About Sundown Tours' },
@@ -173,33 +173,33 @@ const en: HomeSeoContent = {
     },
     {
       anchor: 'tour-packages',
-      heading: 'Tours in Sri Lanka, Tours to Sri Lanka and Tour Packages',
+      heading: 'Sri Lanka Tour Packages: 4 to 10 Day Private Tours',
       intro: [
-        'The right length for <strong>tours of Sri Lanka</strong> depends on how deeply you want to explore. Short Sri Lanka day tours suit a tight schedule; longer Sri Lanka tour packages combine culture, wildlife and beach without rushing. Every package is a private guided tour, not a large group coach.',
+        'The right length for your <strong>Sri Lanka tour</strong> depends on how deeply you want to explore. Day tours suit a tight schedule, while longer Sri Lanka tour packages combine culture, wildlife and beach time without rushing. Every package is a private guided tour, not a large group coach.',
       ],
       cards: [
         { icon: 'fa-clock', title: 'Short Private Tours', meta: '4 to 6 Days', text: 'Focused loops covering Sigiriya, Kandy, Ella and Yala in a compact route.', linkPageId: 'tour4', linkLabel: '4 day Sri Lanka tour' },
-        { icon: 'fa-calendar-alt', title: 'One Week Itineraries', meta: '7 to 8 Days', text: 'Our most popular option Cultural Triangle, tea country, Yala safari and south coast beaches.', linkPageId: 'tour7', linkLabel: '7 day Sri Lanka tour' },
-        { icon: 'fa-calendar-alt', title: 'Extended Island Tours', meta: '10+ Days', text: 'North central heritage, several safari drives, hill country hiking and unhurried beach days.', linkPageId: 'tour10', linkLabel: '10 day Sri Lanka tour' },
+        { icon: 'fa-calendar-alt', title: 'One Week Itineraries', meta: '7 to 8 Days', text: 'Our most popular option: Cultural Triangle, tea country, Yala safari and south coast beaches.', linkPageId: 'tour7', linkLabel: '7 day Sri Lanka tour' },
+        { icon: 'fa-calendar-alt', title: 'Extended Island Tours', meta: '10+ Days', text: 'Ancient cities in the north central plains, several safari drives, hill country walks and unhurried beach days.', linkPageId: 'tour10', linkLabel: '10 day Sri Lanka tour' },
       ],
       cardCols: 3,
       subsections: [
         {
           heading: 'Short Private Tours (4 to 6 Days)',
           paras: [
-            'Ideal for extensions or focused trips. The 4 day tour covers Sigiriya, Kandy, Ella and Yala in a compact loop; the 5 day tour adds time for temple visits and a scenic train segment; families often prefer the gentler pace of the 6 day private tour.',
+            'Ideal for short breaks or a focused trip. The 4 day tour covers Sigiriya, Kandy, Ella and Yala in a compact loop; the 5 day tour adds time for temple visits and a scenic train segment; families often prefer the gentler pace of the 6 day private tour.',
           ],
         },
         {
           heading: 'One Week Itineraries (7 to 8 Days)',
           paras: [
-            'The 7 day tour is our most popular option for first time visitors with one week off, balancing culture, tea country, Yala safari and beaches. The 8 day private tour adds Wilpattu or extended park time plus Hikkaduwa.',
+            'The 7 day tour is our most popular option for first time visitors with one week off, balancing culture, tea country, Yala safari and beaches. The 8 day private tour adds more safari time and extra nights on the south coast.',
           ],
         },
         {
           heading: 'Extended Island Tours (10+ Days)',
           paras: [
-            'A 10 day tour allows North central heritage sites, multiple safari drives, hill country hiking and unhurried beach days popular with French and Italian honeymooners and multi generational families from Switzerland.',
+            'A 10 day tour allows time for the ancient cities of the north central plains, several safari drives, hill country walks and unhurried beach days. It is popular with French and Italian honeymooners and with families of three generations travelling together.',
           ],
         },
       ],
@@ -214,30 +214,30 @@ const en: HomeSeoContent = {
       anchor: 'wildlife-safaris',
       heading: 'Sri Lanka Safari Tours and Wildlife Parks',
       intro: [
-        '<strong>Sri Lanka safari tours</strong> are a highlight for European nature lovers. The island’s national parks are compact compared with African reserves, so meaningful sightings leopards, sloth bears, elephants, crocodiles and hundreds of birds happen within a half  day jeep safari.',
+        '<strong>Sri Lanka safari tours</strong> are a highlight for European nature lovers. The island’s national parks are compact compared with African reserves, so meaningful sightings of leopards, sloth bears, elephants, crocodiles and hundreds of bird species are possible on a half day jeep safari.',
       ],
       subsections: [
         {
-          heading: 'Yala Safari Leopard Country',
+          heading: 'Yala Safari: Leopard Country',
           paras: [
-            'Yala National Park (Block 1) offers one of the highest leopard densities in the world. Morning drives deliver the best light and animal activity. Our Ella & Yala safari tour pairs hill country scenery with a game drive a favourite with British and Polish wildlife photographers.',
+            'Yala National Park (Block 1) offers one of the highest leopard densities in the world. Morning drives deliver the best light and animal activity. Our Ella and Yala safari tour pairs hill country scenery with a game drive, a favourite with British and Polish wildlife photographers.',
           ],
         },
         {
           heading: 'Other Notable Safari Parks',
           list: [
-            '<strong>Udawalawe</strong> reliable elephant herds; ideal for families with children',
-            '<strong>Wilpattu national park</strong> quieter leopard territory; featured on our 8 days route',
-            '<strong>Minneriya / Kaudulla</strong> seasonal elephant gatherings (July to October)',
-            '<strong>Madu river safari Sri Lanka</strong> mangrove boat safari near Balapitiya and Bentota',
-            '<strong>Bundala</strong> wetland and migratory birds for keen ornithologists',
+            '<strong>Udawalawe</strong>: reliable elephant herds, ideal for families with children',
+            '<strong>Wilpattu National Park</strong>: quieter leopard territory, featured on our 7 day route',
+            '<strong>Minneriya and Kaudulla</strong>: seasonal elephant gatherings (July to October)',
+            '<strong>Madu River</strong>: mangrove boat safari near Balapitiya and Bentota',
+            '<strong>Bundala</strong>: wetlands and migratory birds for keen birdwatchers',
           ],
         },
       ],
       seeAlso: [
         { pageId: 'destYala', label: 'Yala National Park safari' },
         { pageId: 'guideSafari', label: 'Sri Lanka safari guide' },
-        { pageId: 'tour2ey', label: '2 day Ella & Yala safari tour' },
+        { pageId: 'tour2ey', label: '2 day Ella and Yala safari tour' },
       ],
     },
     {
@@ -248,9 +248,9 @@ const en: HomeSeoContent = {
         'These are the top 10 places to visit in Sri Lanka on almost every first time private tour. Each destination page below explains how to visit with a chauffeur guide, not a crowded coach.',
       ],
       cards: [
-        { icon: 'fa-landmark', title: 'Sigiriya Rock Fortress', text: 'UNESCO rock fortress and one of the most beautiful places in Sri Lanka climb at sunrise on a private day tour.', linkPageId: 'destSigiriya', linkLabel: 'Sigiriya guide' },
+        { icon: 'fa-landmark', title: 'Sigiriya Rock Fortress', text: 'UNESCO listed rock fortress and one of the most beautiful places in Sri Lanka. Climb at sunrise on a private day tour.', linkPageId: 'destSigiriya', linkLabel: 'Sigiriya guide' },
         { icon: 'fa-place-of-worship', title: 'Kandy Temple of the Tooth', text: 'Sri Dalada Maligawa, the sacred tooth relic temple beside Kandy Lake, with daily ceremonies and Peradeniya Gardens nearby.', linkPageId: 'destKandy', linkLabel: 'Temple of the Tooth guide' },
-        { icon: 'fa-train', title: 'Ella & Nine Arch Bridge', text: 'Hill country views, the Nine Arch Bridge and the Kandy to Ella train ride through tea estates.', linkPageId: 'destElla', linkLabel: 'Ella & Nine Arch guide' },
+        { icon: 'fa-train', title: 'Ella and Nine Arch Bridge', text: 'Hill country views, the Nine Arch Bridge and the Kandy to Ella train ride through tea estates.', linkPageId: 'destElla', linkLabel: 'Ella and Nine Arch guide' },
         { icon: 'fa-paw', title: 'Yala National Park Safari', text: 'The classic Sri Lanka safari for leopards, elephants and birds on a morning jeep game drive.', linkPageId: 'destYala', linkLabel: 'Yala safari guide' },
         { icon: 'fa-ship', title: 'Galle Fort', text: 'UNESCO listed Dutch ramparts, lighthouse and south coast beaches after culture and safari days.', linkPageId: 'destGalle', linkLabel: 'Galle Fort guide' },
         { icon: 'fa-subway', title: 'Kandy to Ella Train', text: 'Sri Lanka’s most famous train ride, timed with reserved seats and a private driver for luggage.', linkPageId: 'guideTrainJourneys', linkLabel: 'Train ride guide' },
@@ -263,27 +263,27 @@ const en: HomeSeoContent = {
     },
     {
       anchor: 'cultural-triangle',
-      heading: 'The Cultural Triangle: Sigiriya, Kandy & Ancient Capitals',
+      heading: 'The Cultural Triangle: Sigiriya, Kandy and Ancient Capitals',
       intro: [
-        'The Cultural Triangle is the historic heart of Sri Lanka and essential on any first visit. Within a triangle formed by Kandy, Anuradhapura and Polonnaruwa you will find rock fortresses, cave temples, royal palaces and living Buddhist traditions dating back over two millennia.',
+        'The Cultural Triangle is the historic heart of Sri Lanka and essential on any first visit. Within the triangle formed by Kandy, Anuradhapura and Polonnaruwa you will find rock fortresses, cave temples, royal palaces and living Buddhist traditions that go back more than two thousand years.',
       ],
       subsections: [
         {
           heading: 'Sigiriya Rock Fortress',
           paras: [
-            'Rising 200 metres above the plains, sigiriya sri lanka (lion rock / lions rock) is the island’s most iconic landmark. Climb in the cool early morning for frescoes, the lion’s paw gateway, the water gardens and summit views. Pidurangala rock is the sunset photo of the fortress.',
+            'Rising 200 metres above the plains, Sigiriya (Lion Rock) is the island’s most iconic landmark. Climb in the cool early morning for the frescoes, the lion’s paw gateway, the water gardens and the summit views. Pidurangala Rock, close by, is the best place to photograph the fortress at sunset.',
           ],
         },
         {
-          heading: 'Kandy & the Temple of the Tooth',
+          heading: 'Kandy and the Temple of the Tooth',
           paras: [
-            'Kandy sri lanka, the last royal capital, sits beside kandy lake. The Temple of the Sacred Tooth Relic is a living pilgrimage site with daily puja ceremonies, often combined with Peradeniya Gardens. What to do in kandy then continues south on the kandy to ella train.',
+            'Kandy, the last royal capital, sits beside Kandy Lake. The Temple of the Sacred Tooth Relic is a living pilgrimage site with daily puja ceremonies, often combined with a visit to Peradeniya Gardens. From Kandy, the journey continues south on the Kandy to Ella train.',
           ],
         },
         {
-          heading: 'Anuradhapura & Polonnaruwa',
+          heading: 'Anuradhapura and Polonnaruwa',
           paras: [
-            'These ancient cities feature enormous stupas, stone sculptures and monastery ruins. On longer itineraries we include a bicycle tour of polonnaruwa ancient city a highlight for history focused travellers. Mihintale pairs with Anuradhapura.',
+            'These ancient cities feature enormous stupas, stone sculptures and monastery ruins. On longer itineraries we include a bicycle tour of the ancient city of Polonnaruwa, a highlight for travellers who love history. Mihintale pairs well with Anuradhapura.',
           ],
         },
       ],
@@ -296,24 +296,24 @@ const en: HomeSeoContent = {
     },
     {
       anchor: 'tea-country',
-      heading: 'Tea Country & Ella Hill Station',
+      heading: 'Tea Country and Ella Hill Station',
       intro: [
-        'Sri Lanka hill country and Nuwara Eliya Sri Lanka offer cooler temperatures, tea trails and one of the world’s great train journeys. Ella is the hub for hiking, cafes and the Nine Arch Bridge.',
-        'The Kandy to Ella train (and Nanu Oya to Ella train connections) is among the most beautiful rail routes on earth. We reserve seats where possible and coordinate private transfers when schedules do not align with your plan.',
+        'The hill country around Nuwara Eliya offers cooler temperatures, tea trails and one of the world’s great train journeys. Ella is the hub for walks, cafes and the Nine Arch Bridge.',
+        'The Kandy to Ella train, and the shorter Nanu Oya to Ella section, is among the most beautiful rail routes on earth. We reserve seats where possible and coordinate private transfers when schedules do not align with your plan.',
       ],
       seeAlso: [
-        { pageId: 'destElla', label: 'Ella & Nine Arch Bridge' },
+        { pageId: 'destElla', label: 'Ella and Nine Arch Bridge' },
         { pageId: 'guideTrainJourneys', label: 'Kandy to Ella train ride' },
         { pageId: 'ellaDay', label: 'Ella day tour' },
-        { pageId: 'tour2ek', label: '2 day Ella & Kandy private tour' },
+        { pageId: 'tour2ek', label: '2 day Ella and Kandy private tour' },
       ],
     },
     {
       anchor: 'beaches',
-      heading: 'Sri Lanka Beaches & the Southern Coast',
+      heading: 'Sri Lanka Beaches and the Southern Coast',
       intro: [
-        'After culture and safari, most <strong>Sri Lanka holidays</strong> finish with beach time. The south coast combines historic Galle Fort, surf at Weligama, Mirissa and Hiriketiya, calm swimming at Unawatuna and whale watching from Mirissa (November to April).',
-        'Galle Fort is a UNESCO listed walled city with Dutch colonial buildings, boutique shops and sunset ramparts. Hikkaduwa and Bentota offer resort hotels for <strong>luxury Sri Lanka tours</strong>; Tangalle, Mirissa and Hiriketiya suit quieter boutique stays.',
+        'After culture and safari, most <strong>Sri Lanka holidays</strong> finish with beach time. The south coast combines historic Galle Fort, surf at Weligama and Hiriketiya, calm swimming at Unawatuna and whale watching from Mirissa (November to April).',
+        'Galle Fort is a UNESCO listed walled city with Dutch colonial buildings, boutique shops and sunset ramparts. Hikkaduwa and Bentota offer resort hotels for <strong>luxury Sri Lanka tours</strong>, while Tangalle, Mirissa and Hiriketiya suit quieter boutique stays.',
       ],
       seeAlso: [
         { pageId: 'galleDay', label: 'Galle Fort day tour' },
@@ -323,16 +323,16 @@ const en: HomeSeoContent = {
     },
     {
       anchor: 'luxury-tours',
-      heading: 'Luxury Sri Lanka Tours & Bespoke Holidays',
+      heading: 'Luxury Sri Lanka Tours and Bespoke Holidays',
       intro: [
-        '<strong>Sri Lanka luxury tours</strong> are about privacy, space and curated experiences boutique villas in the hills, beachfront suites in Galle, private safari jeeps and chauffeur guides who anticipate your preferences from day one.',
-        'We design <strong>tailor made Sri Lanka holidays</strong> with verified luxury partners and transparent pricing no hidden commissions or forced shopping stops.',
+        '<strong>Luxury Sri Lanka tours</strong> are about privacy, space and carefully chosen experiences: boutique villas in the hills, beachfront suites near Galle, private safari jeeps and chauffeur guides who anticipate your preferences from day one.',
+        'We design <strong>tailor made Sri Lanka holidays</strong> with trusted hotel partners and clear pricing, with no hidden commissions and no forced shopping stops.',
       ],
       list: [
-        'Five star  and boutique hotel reservations at best available rates',
+        'Five star and boutique hotel reservations at the best available rates',
         'Private guides for archaeology, birding or photography interests',
-        'Luxury vehicle fleet including spacious SUVs and vans for families',
-        'Special occasion planning anniversaries, proposals and milestone birthdays',
+        'Spacious air conditioned SUVs and vans for couples, families and groups',
+        'Special occasion planning for anniversaries, proposals and milestone birthdays',
       ],
     },
     {
@@ -340,19 +340,19 @@ const en: HomeSeoContent = {
       heading: 'Sri Lanka Family Tours',
       intro: [
         'Sri Lanka is exceptionally family friendly. Distances are manageable, hotels offer connecting rooms and pools, and children love elephant orphanages, turtle hatcheries, spice gardens and beach days. Our <strong>Sri Lanka family tours</strong> build in rest days and shorter drives so parents relax too.',
-        'We recommend seven to ten days for families from Europe with school age children a typical route mixes Sigiriya, a jeep safari, the Kandy to Ella train and two or three beach days.',
+        'We recommend seven to ten days for families from Europe with school age children. A typical route mixes Sigiriya, a jeep safari, the Kandy to Ella train and two or three beach days.',
       ],
       seeAlso: [
-        { pageId: 'tours', label: 'family friendly tour packages' },
+        { pageId: 'tours', label: 'Family friendly tour packages' },
         { pageId: 'guides', label: 'Sri Lanka travel guides' },
       ],
     },
     {
       anchor: 'honeymoon',
-      heading: 'Sri Lanka Honeymoon Tours & Romantic Escapes',
+      heading: 'Sri Lanka Honeymoon Tours and Romantic Escapes',
       intro: [
-        'For couples from Italy, France, Spain and the UK, <strong>Sri Lanka honeymoon tours</strong> combine adventure and intimacy sunrise from Sigiriya, a candlelit dinner at a tea estate bungalow, a south coast catamaran and a plunge pool villa by the ocean.',
-        'We arrange flowers, cake surprises, couples’ spa treatments and photography on request. Honeymoon routes usually run eight to fourteen days with relaxed two nights stays.',
+        'For couples from Italy, France, Spain and the UK, <strong>Sri Lanka honeymoon tours</strong> combine adventure and romance: sunrise from Sigiriya, a candlelit dinner at a tea estate bungalow, a south coast catamaran cruise and a plunge pool villa by the ocean.',
+        'We arrange flowers, cake surprises, couples’ spa treatments and photography on request. Honeymoon routes usually run eight to fourteen days, with relaxed stays of two nights or more in each place.',
       ],
       seeAlso: [{ pageId: 'tour7', label: '7 day honeymoon idea' }],
     },
@@ -364,7 +364,7 @@ const en: HomeSeoContent = {
         { icon: 'fa-clock', title: 'Since 1992', text: 'More than three decades of trusted service to international travellers.' },
         { icon: 'fa-user', title: 'Licensed Guides', text: 'Licensed chauffeur guides with deep local knowledge.' },
         { icon: 'fa-heart', title: 'Happy Travellers', text: 'Thousands of happy travellers from across Europe and beyond.' },
-        { icon: 'fa-map-marker-alt', title: 'tailor made', text: 'Every itinerary is tailor made no one size fits all coach tours.' },
+        { icon: 'fa-map-marker-alt', title: 'Tailor Made', text: 'Every itinerary is tailor made. We do not run one size fits all coach tours.' },
       ],
       cardCols: 4,
       seeAlso: [
@@ -376,7 +376,7 @@ const en: HomeSeoContent = {
       anchor: 'europe-travellers',
       heading: 'Planning Your Sri Lanka Holiday from Europe',
       intro: [
-        'Direct and one stop flights connect Colombo with London, Frankfurt, Paris, Zurich, Milan, Madrid and Warsaw. Most European travellers arrive overnight and begin their tour the next morning your chauffeur meets you at Bandaranaike International Airport (CMB).',
+        'Direct and one stop flights connect Colombo with many European cities. Most European travellers arrive overnight and begin their tour the next morning. Your chauffeur guide meets you at Bandaranaike International Airport (CMB).',
       ],
       subsections: [
         {
@@ -385,21 +385,21 @@ const en: HomeSeoContent = {
             'Pack light, breathable clothing plus a layer for hill country mornings',
             'Remove shoes and cover shoulders and knees at Buddhist temples',
             'Book Sigiriya and Yala safari slots early in peak season',
-            'Try hoppers, kottu roti and fresh fish curry the food is a highlight',
+            'Try hoppers, kottu roti and fresh fish curry, because the food is a highlight',
             'Carry sunscreen and insect repellent for safari and evening dining',
             'Keep photocopies of your passport and ETA visa approval',
           ],
         },
         {
-          heading: 'Sri Lanka Visa (ETA) for European Citizens',
+          heading: 'Sri Lanka Visa and ETA for UK, European, Australian and US Citizens',
           paras: [
-            'Most European passport holders need an Electronic Travel Authorisation (ETA) before arrival. Apply online at least 24 to 48 hours before departure, and keep your approval and reference number to show at immigration. Children need their own ETA.',
+            'Most visitors need an Electronic Travel Authorisation (ETA) before arrival. Since 25 May 2026 the tourist ETA is free for 30 days with double entry for citizens of 40 countries, including the UK, Australia, the USA and most of Europe. Apply online at eta.gov.lk before departure, and keep your approval and reference number to show at immigration. Children need their own ETA.',
           ],
         },
         {
           heading: 'Is Sri Lanka Safe for Tourists?',
           paras: [
-            'Sri Lanka is generally safe and welcoming; millions visit each year without incident. Travelling with a reputable chauffeur guide from an established operator removes most practical hassles around transport, pricing and route planning.',
+            'Sri Lanka is generally safe and welcoming, and millions of visitors travel here each year. Touring with a licensed chauffeur guide from an established operator removes most worries about transport, pricing and route planning.',
           ],
         },
       ],
@@ -414,27 +414,27 @@ const en: HomeSeoContent = {
   faqs: [
     {
       q: 'How many days do I need for a Sri Lanka tour?',
-      a: 'Seven to ten days suits most first time visitors from Europe. A 7 day tour covers culture, hills, safari and beaches; fourteen days allows north, east and luxury south coast stays without rushing.',
+      a: 'Seven to ten days suits most first time visitors from Europe. A 7 day tour covers culture, hills, safari and beaches, while fourteen days allows time for the north, the east coast and a longer south coast stay.',
     },
     {
       q: 'What is the difference between a group tour and a private Sri Lanka tour?',
-      a: 'A private tour gives you a dedicated vehicle and chauffeur guide you choose departure times, stops and hotels. Group coach tours follow fixed schedules. Sundown Tours specialises exclusively in private, tailor made travel.',
+      a: 'A private tour gives you a dedicated vehicle and chauffeur guide, and you choose departure times, stops and hotels. Group coach tours follow fixed schedules. Sundown Tours specialises in private, tailor made travel.',
     },
     {
       q: 'Is a Sri Lanka chauffeur guide worth the cost?',
-      a: 'Yes. Road conditions, unmarked turns and busy town traffic make self driving stressful. A licensed guide saves time, explains culture at each site, handles tickets and adapts when the weather changes.',
+      a: 'Yes. Road conditions, unmarked turns and busy town traffic make self driving stressful. A licensed chauffeur guide saves time, explains the culture at each site, helps with tickets and adapts the day when the weather changes.',
     },
     {
       q: 'When is the best time for a Yala safari?',
-      a: 'Yala is usually open outside its scheduled annual closure, which often takes place around September. The dry season from May to September generally improves leopard sightings as animals gather near water. Check current park notices before booking.',
+      a: 'Yala is usually open all year apart from a short annual closure, often around September. The dry season from May to September generally improves leopard sightings as animals gather near water. Check current park notices before booking.',
     },
     {
       q: 'Are Sri Lanka tours suitable for families with children?',
-      a: 'Absolutely. Shorter drives, hotel pools, elephant orphanages, turtle hatcheries and beach days keep children engaged. We plan family tours with flexible pacing and child friendly restaurants.',
+      a: 'Yes. Shorter drives, hotel pools, elephant orphanages, turtle hatcheries and beach days keep children engaged. We plan family tours at a flexible pace with child friendly restaurants.',
     },
     {
-      q: 'Do I need a visa to visit Sri Lanka from Europe?',
-      a: 'Most European citizens need an ETA (Electronic Travel Authorisation) obtained online before travel. Apply at least 48 hours before departure; children need their own ETA. Check the official immigration site for current requirements.',
+      q: 'Do I need a visa to visit Sri Lanka from the UK or Europe?',
+      a: 'Yes, you need an ETA (Electronic Travel Authorisation), which you obtain online at eta.gov.lk before travel. Since 25 May 2026 the tourist ETA is free for 30 days with double entry for 40 countries, including the UK, Australia, the USA and most of Europe. Children need their own ETA.',
       links: [{ pageId: 'guideVisa', label: 'Sri Lanka visa and ETA' }],
     },
     {
@@ -443,7 +443,7 @@ const en: HomeSeoContent = {
       links: [{ pageId: 'marketUK', label: 'Sri Lanka holidays from the UK' }],
     },
     {
-      q: 'Can you customise a Sri Lanka honeymoon or luxury tour?',
+      q: 'Can you tailor a Sri Lanka honeymoon or luxury tour?',
       a: 'Every Sundown Tours itinerary is tailor made. We arrange boutique hotels, private dining, spa treatments and special surprises for honeymoons and luxury holidays.',
     },
     {
@@ -452,7 +452,7 @@ const en: HomeSeoContent = {
       links: [
         { pageId: 'destinations', label: 'Sri Lanka travel places' },
         { pageId: 'destSigiriya', label: 'Sigiriya' },
-        { pageId: 'destElla', label: 'Ella & Nine Arch' },
+        { pageId: 'destElla', label: 'Ella and Nine Arch' },
       ],
     },
     {
@@ -462,11 +462,11 @@ const en: HomeSeoContent = {
     },
     {
       q: 'What is included in a Sri Lanka holiday package?',
-      a: 'A typical private package includes your chauffeur guide, air conditioned vehicle, fuel and driver costs. Hotels, national park jeeps and attraction tickets can be bundled or booked yourselfwe quote both options clearly.',
+      a: 'A typical private package includes your chauffeur guide, air conditioned vehicle, fuel and driver costs. Hotels, national park jeeps and attraction tickets can be included in the price or booked by you. We quote both options clearly.',
     },
     {
       q: 'Is a 7 day or 10 day Sri Lanka itinerary better?',
-      a: 'Seven days covers Sigiriya, Kandy, Ella, a safari and a beach finish without rushing. Ten days adds slower hill country time, a second wildlife drive or the Cultural Triangle in more depthbetter if you have a two week vacation including flights.',
+      a: 'Seven days covers Sigiriya, Kandy, Ella, a safari and a beach finish without rushing. Ten days adds slower hill country time, a second wildlife drive and more time in the Cultural Triangle, which is better if you have a two week vacation including flights.',
       links: [
         { pageId: 'tour7', label: '7 day tour' },
         { pageId: 'tour10', label: '10 day tour' },
@@ -474,22 +474,22 @@ const en: HomeSeoContent = {
     },
     {
       q: 'Can I hire a private driver in Sri Lanka without a full tour package?',
-      a: 'Yes. Many guests book a chauffeur only  itinerary and arrange hotels independently. You still get a licensed local driver guide, airport pickup and a flexible daily plan.',
+      a: 'Yes. Many guests book a chauffeur only itinerary and arrange their own hotels. You still get a licensed local driver guide, airport pickup and a flexible daily plan.',
       links: [{ pageId: 'guidePrivateDriver', label: 'Private driver guide' }],
     },
     {
       q: 'Do you offer Sri Lanka tours from India or Australia?',
-      a: 'Yes. We plan tours to Sri Lanka after you land in Colombo: private guided tours, day tours and multi day packages. We do not sell flights. Guests looking for Sri Lanka tours from India or Sri Lanka tours from Australia receive a chauffeur itinerary and optional hotels.',
+      a: 'Yes. We plan tours to Sri Lanka after you land in Colombo: private guided tours, day tours and multi day packages. We do not sell flights. Guests travelling from India or Australia receive a chauffeur guided itinerary and optional hotels.',
       links: [{ pageId: 'tours', label: 'Sri Lanka tour packages' }],
     },
   ],
 };
 
 const de: HomeSeoContent = {
-  tag: 'REISEFUHRER',
-  title: 'Sri Lanka Tour, Rundreise und Urlaub aus Deutschland',
+  tag: 'REISEFÜHRER',
+  title: 'Sri Lanka Rundreise privat mit Fahrer für Reisende aus Deutschland',
   subtitle:
-    'Sri lanka private tours und holiday tours für Reisende aus Deutschland: Ella, Galle, Colombo, beste Reisezeit, Einreise und privater Fahrer seit 1992.',
+    'So planen Sie Ihre Sri Lanka Rundreise: private Touren, Tagesausflüge, Safaris und Reisepakete mit Fahrer für Reisende aus Deutschland, Österreich und der Schweiz, geplant von lokalen Experten seit 1992.',
   tocLabel: 'Auf dieser Seite',
   seeAlsoLabel: 'Siehe auch',
   toc: [
@@ -500,7 +500,7 @@ const de: HomeSeoContent = {
     { label: 'Safaris', anchor: 'wildlife-safaris' },
     { label: 'Kulturdreieck', anchor: 'cultural-triangle' },
     { label: 'Teeland', anchor: 'tea-country' },
-    { label: 'Strande', anchor: 'beaches' },
+    { label: 'Strände', anchor: 'beaches' },
     { label: 'Familienurlaub', anchor: 'family-tours' },
     { label: 'Flitterwochen', anchor: 'honeymoon' },
     { label: 'Warum wir', anchor: 'why-choose-us' },
@@ -511,18 +511,18 @@ const de: HomeSeoContent = {
       anchor: 'why-sri-lanka',
       heading: 'Warum eine Reise nach Sri Lanka?',
       intro: [
-        'Sri Lanka ist für europäische Reisende eines der lohnendsten Inselziele Asiens  enorme Vielfalt ohne lange Inlandsflüge. In einem einzigen <strong>Sri Lanka Urlaub</strong> erklimmen Sie im Morgengrauen eine antike Felsenfestung, fahren mit dem Zug durch nebelverhangene Teeplantagen, gehen auf Leoparden Safari und lassen die Woche an einem palmengesaumten Strand ausklingen.',
-        'Da die Insel kompakt ist, verbindet eine gut geplante <strong>private Sri Lanka Rundreise</strong> das Kulturdreieck, das Bergland, die Nationalparks und die Südküste in sieben bis vierzehn Tagen in angenehmem Tempo  ohne Hektik und jederzeit flexibel.',
-        'Sri Lanka bietet zudem ein hervorragendes Preis Leistungs Verhältnis. Boutique Hotels, gutes Essen und erstklassige Tierbeobachtungen sind zu Preisen möglich, die sowohl zur Mittelklasse als auch zu <strong>Luxus Reisen nach Sri Lanka</strong> passen. Die herzliche Gastfreundschaft lässt Erstbesucher sofort willkommen fühlen.',
+        'Sri Lanka ist für europäische Reisende eines der lohnendsten Inselziele Asiens, mit enormer Vielfalt und ohne lange Inlandsflüge. In einem einzigen <strong>Sri Lanka Urlaub</strong> erklimmen Sie im Morgengrauen die Felsenfestung Sigiriya, fahren mit dem Zug von Kandy nach Ella durch nebelverhangene Teeplantagen, gehen in Yala auf Leoparden Safari und lassen die Woche an einem palmengesäumten Strand ausklingen.',
+        'Da die Insel kompakt ist, verbindet eine gut geplante <strong>private Sri Lanka Rundreise</strong> das Kulturdreieck, das Bergland, die Nationalparks und die Südküste in sieben bis vierzehn Tagen in angenehmem Tempo, ohne Hektik und jederzeit flexibel.',
+        'Sri Lanka bietet zudem ein hervorragendes Preisleistungsverhältnis. Boutiquehotels, gutes Essen und erstklassige Tierbeobachtungen sind zu Preisen möglich, die sowohl zur Mittelklasse als auch zu <strong>Luxusreisen nach Sri Lanka</strong> passen. Die herzliche Gastfreundschaft gibt Erstbesuchern sofort das Gefühl, willkommen zu sein.',
       ],
       subsections: [{ heading: 'Was unterscheidet Sri Lanka von anderen Zielen in Asien?' }],
       cards: [
         { icon: 'fa-landmark', text: 'Acht UNESCO Welterbestätten, darunter Sigiriya, Kandy und das Fort von Galle.' },
-        { icon: 'fa-globe', text: 'Ganzjährig bereisbar  dank zweier Monsune gibt es immer eine sonnige Küste.' },
+        { icon: 'fa-globe', text: 'Ganzjährig bereisbar: Dank zweier Monsune gibt es immer eine sonnige Küste.' },
         { icon: 'fa-route', text: 'Kompakt: Die meisten Höhepunkte liegen drei bis fünf Fahrstunden auseinander.' },
-        { icon: 'fa-paw', text: 'Aussergewöhnliche Tierwelt  Elefanten, Leoparden, Blauwale und tropische Vogel.' },
-        { icon: 'fa-utensils', text: 'Authentische Küche aus Gewürzen, Kokos, Meeresfrüchten und Bergland Gemüse.' },
-        { icon: 'fa-car', text: 'Privatreisen mit eigenem Fahrer Guide  keine überfüllten Reisebusse.' },
+        { icon: 'fa-paw', text: 'Außergewöhnliche Tierwelt: Elefanten, Leoparden, Blauwale und tropische Vögel.' },
+        { icon: 'fa-utensils', text: 'Authentische Küche aus Gewürzen, Kokos, Meeresfrüchten und Berglandgemüse.' },
+        { icon: 'fa-car', text: 'Privatreisen mit eigenem Fahrerguide und ohne überfüllte Reisebusse.' },
       ],
       cardCols: 2,
       seeAlso: [
@@ -535,19 +535,19 @@ const de: HomeSeoContent = {
       anchor: 'best-time',
       heading: 'Beste Reisezeit Sri Lanka und Wetter',
       intro: [
-        'Wetter sri lanka und sri lanka reisezeit: zwei Monsune, fast immer eine sonnige Küste. Entscheidend ist die Route zu Ihren Daten aus Deutschland, nicht ein einziger Monat.',
+        'Die beste Reisezeit für Sri Lanka hängt von der Küste ab: Zwei Monsune sorgen dafür, dass fast immer eine Region sonnig ist. Entscheidend ist, dass die Route zu Ihrem Reisemonat passt, nicht ein einzelner Monat.',
       ],
       cards: [
-        { icon: 'fa-umbrella-beach', title: 'West und Sudkuste', meta: 'November bis April', text: 'Hauptsaison für Wintersonne. Colombo, Galle, Mirissa, Bentota und Hikkaduwa bieten ruhige See und Sonne.' },
-        { icon: 'fa-water', title: 'Ostkuste', meta: 'Mai bis September', text: 'Trincomalee, Pasikudah und Arugam Bay zeigen ihr bestes Wetter, während anderswo der Südwestmonsun Regen bringt.' },
-        { icon: 'fa-mountain', title: 'Bergland', meta: 'Ganzjahrig', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya und Dambulla sind das ganze Jahr über bereisbar, morgens meist klar.' },
+        { icon: 'fa-umbrella-beach', title: 'West und Südküste', meta: 'November bis April', text: 'Hauptsaison für Wintersonne. Colombo, Galle, Mirissa, Bentota und Hikkaduwa bieten ruhige See und Sonne.' },
+        { icon: 'fa-water', title: 'Ostküste', meta: 'Mai bis September', text: 'Trincomalee, Pasikudah und Arugam Bay zeigen ihr bestes Wetter, während anderswo der Südwestmonsun Regen bringt.' },
+        { icon: 'fa-mountain', title: 'Bergland', meta: 'Ganzjährig', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya und Dambulla sind das ganze Jahr über bereisbar, morgens meist klar.' },
       ],
       cardCols: 3,
       subsections: [
         {
           heading: 'West und Südküste (November bis April)',
           paras: [
-            'Hauptsaison für Reisende, die dem Winter entfliehen. Die Südküste ist ideal für Strandtage, Whale Watching und die Kombination eines Galle Ausflugs mit der Tierwelt im Süden. Die meisten 7- und 10 tägigen Reisen folgen diesem Zeitraum.',
+            'Hauptsaison für Reisende, die dem Winter entfliehen. Die Südküste ist ideal für Strandtage, Whale Watching und die Kombination eines Galle Ausflugs mit der Tierwelt im Süden. Die meisten Reisen von 7 bis 10 Tagen folgen diesem Zeitraum.',
           ],
         },
         {
@@ -557,7 +557,7 @@ const de: HomeSeoContent = {
           ],
         },
         {
-          heading: 'Bergland & Kulturdreieck',
+          heading: 'Bergland und Kulturdreieck',
           paras: [
             'Kandy, Ella, Nuwara Eliya, Sigiriya und Dambulla funktionieren ganzjährig. Morgens ist es meist klar für den Aufstieg auf Sigiriya; kurze Nachmittagsschauer stören selten.',
           ],
@@ -573,20 +573,20 @@ const de: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Privater Fahrer Sri Lanka und Rundreise mit Chauffeur',
       intro: [
-        'Ein <strong>Fahrer Guide in Sri Lanka</strong> ist weit mehr als ein Fahrer  er ist Ihr täglicher Planer, kultureller Dolmetscher und Sicherheitsnetz auf fremden Strassen. Jede private Sundown Tours Reise umfasst einen lizenzierten, erfahrenen Fahrer Guide, der klar Englisch spricht (weitere Sprachen auf Anfrage).',
-        'Europäische Reisende schätzen klimatisierten Komfort, flexible Startzeiten und die Freiheit, für Fotos, eine Teeplantage oder einen spontanen Tempelbesuch anzuhalten  Sie sind an keinen Gruppenplan gebunden.',
+        'Ein <strong>Fahrerguide in Sri Lanka</strong> ist weit mehr als ein Fahrer. Er ist Ihr täglicher Planer, kultureller Dolmetscher und Sicherheitsnetz auf fremden Straßen. Jede private Sundown Tours Reise umfasst einen lizenzierten, erfahrenen Fahrerguide, der klar Englisch spricht (weitere Sprachen auf Anfrage).',
+        'Europäische Reisende schätzen klimatisierten Komfort, flexible Startzeiten und die Freiheit, für Fotos, eine Teeplantage oder einen spontanen Tempelbesuch anzuhalten. Sie sind an keinen Gruppenplan gebunden.',
       ],
       subsections: [{ heading: 'Was ist in einer privaten Rundreise mit Fahrer enthalten?' }],
       list: [
-        'Eigenes Fahrzeug und lizenzierter Fahrer Guide für die gesamte Route',
-        'Flughafenabholung und Ruckbringung in Colombo (CMB) oder Regionalflughafen',
-        'Kraftstoff, Parkgebühren und Fahrerunterkunft  transparent im Voraus kalkuliert',
-        'Ortskenntnis zu Strassen, Sehenswürdigkeiten, Restaurants und Saison',
+        'Eigenes Fahrzeug und lizenzierter Fahrerguide für die gesamte Route',
+        'Flughafenabholung und Rückfahrt zum Flughafen in Colombo (CMB) oder an einem anderen Flughafen',
+        'Kraftstoff, Parkgebühren und Fahrerunterkunft, alles klar im Voraus kalkuliert',
+        'Ortskenntnis zu Straßen, Sehenswürdigkeiten, Restaurants und Saison',
         'Hilfe bei Hotel Check in, Safari Jeep Buchungen und Zugtickets',
-        'Ein flexibler Tagesablauf  Sie bestimmen das Tempo',
+        'Ein flexibler Tagesablauf, bei dem Sie das Tempo bestimmen',
       ],
       seeAlso: [
-        { pageId: 'about', label: 'Uber Sundown Tours' },
+        { pageId: 'about', label: 'Über Sundown Tours' },
         { pageId: 'services', label: 'Unsere Reiseleistungen' },
       ],
     },
@@ -594,12 +594,12 @@ const de: HomeSeoContent = {
       anchor: 'tour-packages',
       heading: 'Sri Lanka Reisepakete für jede Reisedauer',
       intro: [
-        'Die passende Lange Ihres <strong>Sri Lanka Reisepakets</strong> hängt davon ab, wie tief Sie eintauchen möchten. Kurze Routen eignen sich für Wiederkehrer oder Strandurlaub; längere Routen verbinden Kultur, Tierwelt und Erholung ohne Hektik. Alle Pakete sind anpassbar.',
+        'Die passende Länge Ihres <strong>Sri Lanka Reisepakets</strong> hängt davon ab, wie tief Sie eintauchen möchten. Kurze Routen eignen sich für Wiederkehrer oder Strandurlaub; längere Routen verbinden Kultur, Tierwelt und Erholung ohne Hektik. Jedes Paket ist eine private Rundreise mit Fahrer und kein großer Gruppenbus.',
       ],
       cards: [
         { icon: 'fa-clock', title: 'Kurze Privatreisen', meta: '4 bis 6 Tage', text: 'Kompakte Routen mit Sigiriya, Kandy, Ella und Yala.', linkPageId: 'tour4', linkLabel: '4 Tage Sri Lanka Rundreise' },
         { icon: 'fa-calendar-alt', title: 'Eine Woche', meta: '7 bis 8 Tage', text: 'Unsere beliebteste Wahl. Kulturdreieck, Teeland, Yala Safari und Südküste.', linkPageId: 'tour7', linkLabel: '7 Tage Sri Lanka Rundreise' },
-        { icon: 'fa-calendar-alt', title: 'Ausfuhrliche Inselreisen', meta: 'Ab 10 Tagen', text: 'Nord zentrale Kultur, mehrere Safaris, Wandern im Bergland und entspannte Strandtage.', linkPageId: 'tour10', linkLabel: '10 Tage Sri Lanka Rundreise' },
+        { icon: 'fa-calendar-alt', title: 'Ausführliche Inselreisen', meta: 'Ab 10 Tagen', text: 'Alte Königsstädte im Norden, mehrere Safaris, Wanderungen im Bergland und entspannte Strandtage.', linkPageId: 'tour10', linkLabel: '10 Tage Sri Lanka Rundreise' },
       ],
       cardCols: 3,
       subsections: [
@@ -612,13 +612,13 @@ const de: HomeSeoContent = {
         {
           heading: 'Eine Woche (7 bis 8 Tage)',
           paras: [
-            'Die 7 Tage Reise ist bei deutschen und britischen Reisenden mit einer Woche Urlaub am beliebtesten und verbindet Kultur, Teeland, Yala Safari und Strande. Die 8 Tage Privatreise ergänzt Wilpattu und Hikkaduwa.',
+            'Die 7 Tage Reise ist bei deutschen und britischen Reisenden mit einer Woche Urlaub am beliebtesten und verbindet Kultur, Teeland, Safari und Strände. Die 8 Tage Privatreise bietet mehr Safarizeit und zusätzliche Nächte an der Südküste.',
           ],
         },
         {
           heading: 'Ausführliche Inselreisen (ab 10 Tagen)',
           paras: [
-            'Eine 10 Tage Reise ermöglicht nord zentrale Kulturstatten, mehrere Safaris, Bergland Wanderungen und entspannte Strandtage  beliebt bei Paaren und Mehrgenerationen Familien aus der Schweiz.',
+            'Auf einer Reise von 10 Tagen bleibt Zeit für die alten Königsstädte im Norden, mehrere Safaris, Wanderungen im Bergland und entspannte Strandtage. Sie ist beliebt bei Paaren und bei Familien mit drei Generationen.',
           ],
         },
       ],
@@ -631,29 +631,29 @@ const de: HomeSeoContent = {
     },
     {
       anchor: 'wildlife-safaris',
-      heading: 'Safaris & Yala Nationalpark',
+      heading: 'Safaris und Yala Nationalpark',
       intro: [
-        '<strong>Safari Touren in Sri Lanka</strong> sind ein Höhepunkt für Naturliebhaber. Die Nationalparks sind im Vergleich zu afrikanischen Reservaten kompakt, sodass Leoparden, Lippenbären, Elefanten, Krokodile und Hunderte Vogelarten schon bei einer halbtagigen Jeep Safari zu sehen sind.',
+        '<strong>Safari Touren in Sri Lanka</strong> sind ein Höhepunkt für Naturliebhaber. Die Nationalparks sind im Vergleich zu afrikanischen Reservaten kompakt, sodass Leoparden, Lippenbären, Elefanten, Krokodile und Hunderte Vogelarten schon bei einer halbtägigen Jeep Safari zu sehen sind.',
       ],
       subsections: [
         {
-          heading: 'Yala Safari  Land der Leoparden',
+          heading: 'Yala Safari: Land der Leoparden',
           paras: [
-            'Der Yala Nationalpark (Block 1) hat eine der höchsten Leopardendichten weltweit. Morgens sind Licht und Tieraktivität am besten. Unsere Safari in Ella und Yala verbindet Berglandschaft mit einer Pirschfahrt, beliebt bei Fotografen aus Grossbritannien und Polen.',
+            'Der Yala Nationalpark (Block 1) hat eine der höchsten Leopardendichten weltweit. Morgens sind Licht und Tieraktivität am besten. Unsere Safari in Ella und Yala verbindet Berglandschaft mit einer Pirschfahrt, beliebt bei Fotografen aus Großbritannien und Polen.',
           ],
         },
         {
-          heading: 'Weitere bekannte Safari Parks',
+          heading: 'Weitere bekannte Safariparks',
           list: [
-            '<strong>Udawalawe</strong>  zuverlässige Elefantenherden; ideal für Familien',
-            '<strong>Wilpattu</strong>  ruhigeres Leopardengebiet; Teil unserer 8 Tage Route',
-            '<strong>Minneriya / Kaudulla</strong> saisonale Elefantentreffen (Juli bis Oktober)',
-            '<strong>Bundala</strong>  Feuchtgebiets und Zugvogel für Ornithologen',
+            '<strong>Udawalawe</strong>: zuverlässige Elefantenherden, ideal für Familien',
+            '<strong>Wilpattu</strong>: ruhigeres Leopardengebiet, Teil unserer 7 Tage Route',
+            '<strong>Minneriya und Kaudulla</strong>: saisonale Elefantentreffen (Juli bis Oktober)',
+            '<strong>Bundala</strong>: Feuchtgebiete und Zugvögel für Vogelbeobachter',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour2ey', label: '2 Tage Ella & Yala Safari' },
+        { pageId: 'tour2ey', label: '2 Tage Ella und Yala Safari' },
         { pageId: 'tours', label: 'Safari Reisepakete' },
       ],
     },
@@ -663,35 +663,35 @@ const de: HomeSeoContent = {
       heading: 'Beliebte Reiseziele in Sri Lanka',
       cards: [
         { icon: 'fa-landmark', title: 'Sigiriya', text: 'Sri Lankas berühmteste Felsenfestung, 200 Meter über der Ebene.', linkPageId: 'sigiriyaDay', linkLabel: 'Sigiriya Tour' },
-        { icon: 'fa-place-of-worship', title: 'Kandy', text: 'Die letzte Konigsstadt und Heimat des Zahntempels.', linkPageId: 'kandyDay', linkLabel: 'Kandy Tour' },
-        { icon: 'fa-train', title: 'Ella', text: 'Bergland Zentrum für Wanderungen, Cafes und die Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Ella Tour' },
-        { icon: 'fa-ship', title: 'Galle', text: 'UNESCO Fort mit holländischen Kolonialgassen und Sonnenuntergangen.', linkPageId: 'galleDay', linkLabel: 'Galle Tour' },
+        { icon: 'fa-place-of-worship', title: 'Kandy', text: 'Die letzte Königsstadt und Heimat des Zahntempels.', linkPageId: 'kandyDay', linkLabel: 'Kandy Tour' },
+        { icon: 'fa-train', title: 'Ella', text: 'Zentrum im Bergland für Wanderungen, Cafés und die Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Ella Tour' },
+        { icon: 'fa-ship', title: 'Galle', text: 'UNESCO Festung mit niederländischen Kolonialgassen und Sonnenuntergängen.', linkPageId: 'galleDay', linkLabel: 'Galle Tour' },
       ],
       cardCols: 4,
     },
     {
       anchor: 'cultural-triangle',
-      heading: 'Das Kulturdreieck: Sigiriya, Kandy & antike Konigsstädte',
+      heading: 'Das Kulturdreieck: Sigiriya, Kandy und antike Königsstädte',
       intro: [
-        'Das Kulturdreieck ist das historische Herz Sri Lankas und bei jedem Erstbesuch ein Muss. Zwischen Kandy, Anuradhapura und Polonnaruwa finden Sie Felsenfestungen, Hohlentempel, Konigspaläste und lebendige buddhistische Traditionen, die über zwei Jahrtausende zurückreichen.',
+        'Das Kulturdreieck ist das historische Herz Sri Lankas und bei jedem Erstbesuch ein Muss. Zwischen Kandy, Anuradhapura und Polonnaruwa finden Sie Felsenfestungen, Höhlentempel, Königspaläste und lebendige buddhistische Traditionen, die über zwei Jahrtausende zurückreichen.',
       ],
       subsections: [
         {
           heading: 'Felsenfestung Sigiriya',
           paras: [
-            'Sigiriya erhebt sich 200 Meter über die Ebene und ist Sri Lankas ikonischstes Wahrzeichen. Steigen Sie am kühlen frühen Morgen zu Fresken, Spiegelwand und Gipfelblick über das Dschungeldach auf.',
+            'Sigiriya erhebt sich 200 Meter über die Ebene und ist Sri Lankas bekanntestes Wahrzeichen. Steigen Sie am kühlen frühen Morgen zu den Fresken, der Spiegelwand und dem Gipfel mit Blick über das Dschungeldach auf.',
           ],
         },
         {
-          heading: 'Kandy & der Zahntempel',
+          heading: 'Kandy und der Zahntempel',
           paras: [
-            'Kandy, die letzte Konigsstadt, liegt an einem See zwischen Hügeln. Der Zahntempel ist eine lebendige Pilgerstätte mit täglichen Puja Zeremonien  oft kombiniert mit dem Königlichen Botanischen Garten und einer Tanzshow.',
+            'Kandy, die letzte Königsstadt, liegt an einem See zwischen Hügeln. Der Zahntempel ist eine lebendige Pilgerstätte mit täglichen Puja Zeremonien. Oft wird der Besuch mit dem Königlichen Botanischen Garten und einer Tanzshow verbunden.',
           ],
         },
         {
-          heading: 'Anuradhapura & Polonnaruwa',
+          heading: 'Anuradhapura und Polonnaruwa',
           paras: [
-            'Diese antiken Städte bieten riesige Stupas, Steinskulpturen und Klosterruinen. Auf längeren Reisen bauen wir eine Fahrradtour durch Polonnaruwa ein  ein Höhepunkt für geschichtsinteressierte Reisende.',
+            'Diese antiken Städte bieten riesige Stupas, Steinskulpturen und Klosterruinen. Auf längeren Reisen bauen wir eine Fahrradtour durch Polonnaruwa ein, ein Höhepunkt für geschichtsinteressierte Reisende.',
           ],
         },
       ],
@@ -702,22 +702,22 @@ const de: HomeSeoContent = {
     },
     {
       anchor: 'tea-country',
-      heading: 'Teeland & Bergstation Ella',
+      heading: 'Teeland und Bergstation Ella',
       intro: [
-        'Sri Lankas Bergland  das historische Ceylon Teeland  bietet kühlere Temperaturen, spektakuläre Aussichtspunkte und eine der schönsten Zugfahrten der Welt. Der heutige Name von Ceylon ist Sri Lanka; ceylon tee trinken Sie in Nuwara Eliya und Ella. Nuwara Eliya wirkt überraschend europäisch; Ella ist das Zentrum für Wanderungen, Cafes und die Nine Arch Bridge.',
-        'Die Zugfahrt von Kandy nach Ella zahlt durchweg zu den schönsten Bahnstrecken der Welt. Wir reservieren nach Möglichkeit Sitzplätze und organisieren private Transfers, wenn die Fahrpläne nicht zu Ihrer Route passen.',
+        'Sri Lankas Bergland, das historische Ceylon Teeland, bietet kühlere Temperaturen, spektakuläre Aussichtspunkte und eine der schönsten Zugfahrten der Welt. Ceylon ist der frühere Name von Sri Lanka, und Ceylontee trinken Sie in Nuwara Eliya und Ella. Nuwara Eliya wirkt überraschend europäisch, Ella ist das Zentrum für Wanderungen, Cafes und die Nine Arch Bridge.',
+        'Die Zugfahrt von Kandy nach Ella gehört zu den schönsten Bahnstrecken der Welt. Wir reservieren nach Möglichkeit Sitzplätze und organisieren private Transfers, wenn die Fahrpläne nicht zu Ihrer Route passen.',
       ],
       seeAlso: [
         { pageId: 'ellaDay', label: 'Ella Tagestour' },
-        { pageId: 'tour2ek', label: '2 Tage Ella & Kandy Privatreise' },
+        { pageId: 'tour2ek', label: '2 Tage Ella und Kandy Privatreise' },
       ],
     },
     {
       anchor: 'beaches',
-      heading: 'Strande & Südküste Sri Lankas',
+      heading: 'Strände und Südküste Sri Lankas',
       intro: [
         'Nach Kultur und Safari klingen die meisten <strong>Sri Lanka Urlaube</strong> am Strand aus. Die Südküste verbindet das historische Galle Fort, Surfen in Weligama und Mirissa, ruhiges Baden in Unawatuna und Whale Watching ab Mirissa (November bis April).',
-        'Galle Fort ist eine von der UNESCO gelistete Festungsstadt mit holländischen Kolonialbauten und Boutiquen. Hikkaduwa und Bentota bieten Resorthotels für <strong>Luxusreisen</strong>; Tangalle und Mirissa eignen sich für ruhigere Boutique Aufenthalte.',
+        'Galle Fort ist eine UNESCO Welterbestätte, eine Festungsstadt mit niederländischen Kolonialbauten und Boutiquen. Hikkaduwa und Bentota bieten Resorthotels für <strong>Luxusreisen</strong>, während Tangalle und Mirissa für ruhigere Aufenthalte in Boutiquehotels passen.',
       ],
       seeAlso: [
         { pageId: 'galleDay', label: 'Galle Fort Tagestour' },
@@ -726,36 +726,36 @@ const de: HomeSeoContent = {
     },
     {
       anchor: 'luxury-tours',
-      heading: 'Luxusreisen & massgeschneiderte Sri Lanka Ferien',
+      heading: 'Luxusreisen und maßgeschneiderte Sri Lanka Ferien',
       intro: [
-        'Bei <strong>Luxusreisen nach Sri Lanka</strong> geht es um Privatsphäre, Raum und kuratierte Erlebnisse  Boutique Villen im Bergland, Beachfront Suiten in Galle, private Safari Jeeps und Fahrer Guides, die Ihre Wünsche vorausahnen.',
-        'Wir gestalten <strong>massgeschneiderte Sri Lanka Ferien</strong> mit geprüften Luxuspartnern und transparenten Preisen  ohne versteckte Provisionen oder erzwungene Einkaufsstopps.',
+        'Bei <strong>Luxusreisen nach Sri Lanka</strong> geht es um Privatsphäre, Raum und sorgfältig ausgewählte Erlebnisse: Boutiquevillen im Bergland, Strandsuiten bei Galle, private Safarijeeps und Fahrerguides, die Ihre Wünsche vorausahnen.',
+        'Wir gestalten <strong>maßgeschneiderte Sri Lanka Ferien</strong> mit vertrauten Hotelpartnern und klaren Preisen, ohne versteckte Provisionen oder erzwungene Einkaufsstopps.',
       ],
       list: [
-        'Fünf Sterne und Boutique Hotels zu besten verfügbaren Preisen',
+        'Fünf Sterne Hotels und Boutiquehotels zu den besten verfügbaren Preisen',
         'Private Guides für Archäologie, Vogelbeobachtung oder Fotografie',
-        'Luxus Fuhrpark mit geräumigen SUVs und Vans für Familien',
-        'Planung besonderer Anlässe  Jubiläen, Heiratsantrage, runde Geburtstage',
+        'Geräumige klimatisierte SUVs und Vans für Paare, Familien und Gruppen',
+        'Planung besonderer Anlässe wie Jubiläen, Heiratsanträge und runde Geburtstage',
       ],
     },
     {
       anchor: 'family-tours',
       heading: 'Sri Lanka Familienreisen',
       intro: [
-        'Sri Lanka ist aussergewöhnlich familienfreundlich. Die Wege sind überschaubar, Hotels bieten Verbindungszimmer und Pools, und Kinder lieben Elefantenwaisenhäuser, Schildkröten Aufzuchtstationen, Gewürzgarten und Strandtage. Unsere <strong>Familienreisen</strong> planen Ruhetage und kürzere Fahrten ein.',
+        'Sri Lanka ist außergewöhnlich familienfreundlich. Die Wege sind überschaubar, Hotels bieten Verbindungszimmer und Pools, und Kinder lieben Elefantenwaisenhäuser, Schildkrötenstationen, Gewürzgärten und Strandtage. Bei unseren <strong>Familienreisen</strong> planen wir Ruhetage und kürzere Fahrten ein, damit auch die Eltern entspannen.',
         'Für Familien aus Europa mit Schulkindern empfehlen wir sieben bis zehn Tage. Eine typische Route verbindet Sigiriya, eine Jeep Safari, die Zugfahrt von Kandy nach Ella und zwei bis drei Strandtage.',
       ],
       seeAlso: [
         { pageId: 'tours', label: 'Familienfreundliche Reisepakete' },
-        { pageId: 'guides', label: 'Sri Lanka Reisefuhrer' },
+        { pageId: 'guides', label: 'Sri Lanka Reiseführer' },
       ],
     },
     {
       anchor: 'honeymoon',
-      heading: 'Flitterwochen & romantische Reisen in Sri Lanka',
+      heading: 'Flitterwochen und romantische Reisen in Sri Lanka',
       intro: [
-        'Für Paare aus Deutschland, Italien, Frankreich und der Schweiz verbinden <strong>Flitterwochen in Sri Lanka</strong> Abenteuer und Intimität  Sonnenaufgang auf Sigiriya, Candle Light Dinner in einem Teeplantagen Bungalow, ein Katamaran an der Südküste und eine Villa mit Pool am Meer.',
-        'Auf Wunsch organisieren wir Blumen, Überraschungstorten, Paar Spa und Fotoshootings. Flitterwochen Routen dauern meist acht bis vierzehn Tage mit entspannten Zwei Nächte Aufenthalten.',
+        'Für Paare aus Deutschland, Italien, Frankreich und der Schweiz verbinden <strong>Flitterwochen in Sri Lanka</strong> Abenteuer und Romantik: Sonnenaufgang auf Sigiriya, ein Abendessen bei Kerzenschein in einem Bungalow auf einer Teeplantage, eine Katamaranfahrt an der Südküste und eine Villa mit Pool am Meer.',
+        'Auf Wunsch organisieren wir Blumen, Überraschungstorten, Spa Behandlungen für Paare und Fotoshootings. Routen für die Flitterwochen dauern meist acht bis vierzehn Tage, mit entspannten Aufenthalten von mindestens zwei Nächten.',
       ],
       seeAlso: [{ pageId: 'tour7', label: '7 Tage Flitterwochen Idee' }],
     },
@@ -765,9 +765,9 @@ const de: HomeSeoContent = {
       heading: 'Vertrauenswürdige lokale Experten seit 1992',
       cards: [
         { icon: 'fa-clock', title: 'Seit 1992', text: 'Über drei Jahrzehnte verlässlicher Service für internationale Reisende.' },
-        { icon: 'fa-user', title: 'Lizenzierte Guides', text: 'Lizenzierte Fahrer Guides mit fundierter Ortskenntnis.' },
+        { icon: 'fa-user', title: 'Lizenzierte Guides', text: 'Lizenzierte Fahrerguides mit fundierter Ortskenntnis.' },
         { icon: 'fa-heart', title: 'Zufriedene Reisende', text: 'Tausende zufriedene Reisende aus ganz Europa und darüber hinaus.' },
-        { icon: 'fa-map-marker-alt', title: 'Massgeschneidert', text: 'Jede Route ist individuell  keine Bustouren von der Stange.' },
+        { icon: 'fa-map-marker-alt', title: 'Maßgeschneidert', text: 'Jede Route ist individuell, wir fahren keine Bustouren von der Stange.' },
       ],
       cardCols: 4,
       seeAlso: [
@@ -779,35 +779,35 @@ const de: HomeSeoContent = {
       anchor: 'europe-travellers',
       heading: 'Ihre Sri Lanka Reise aus Europa planen',
       intro: [
-        'Direkt und Umsteigeverbindungen verbinden Colombo mit Frankfurt, Zürich, Wien, München, Paris und weiteren Städten. Die meisten europäischen Reisenden landen über Nacht und beginnen ihre Reise am nächsten Morgen  Ihr Fahrer erwartet Sie am Flughafen Bandaranaike (CMB).',
+        'Direkt und Umsteigeverbindungen verbinden Colombo mit vielen europäischen Städten. Die meisten europäischen Reisenden landen über Nacht und beginnen ihre Reise am nächsten Morgen. Ihr Fahrerguide erwartet Sie am Flughafen Bandaranaike (CMB).',
       ],
       subsections: [
         {
           heading: 'Wichtige Reisetipps für Sri Lanka',
           list: [
-            'Leichte, atmungsaktive Kleidung plus eine Schicht für kühle Bergland Morgen',
+            'Leichte, atmungsaktive Kleidung plus eine Schicht für kühle Morgen im Bergland',
             'In buddhistischen Tempeln Schuhe ausziehen, Schultern und Knie bedecken',
-            'Sigiriya und Yala Safari Zeiten in der Hauptsaison früh buchen',
-            'Hoppers, Kottu Roti und frisches Fischcurry probieren  die Küche ist ein Highlight',
+            'Zeiten für Sigiriya und die Yala Safari in der Hauptsaison früh buchen',
+            'Hoppers, Kottu Roti und frisches Fischcurry probieren, denn die Küche ist ein Highlight',
             'Sonnencreme und Insektenschutz für Safari und Abende einpacken',
             'Kopien von Reisepass und ETA Visum bereithalten',
           ],
         },
         {
-          heading: 'Sri Lanka Visum (ETA) für europäische Burger',
+          heading: 'Sri Lanka Visum und ETA für europäische Bürger',
           paras: [
-            'Die meisten europäischen Pass Inhaber benötigen vor der Einreise eine elektronische Reisegenehmigung (ETA). Beantragen Sie diese online mindestens 24 bis 48 Stunden vor Abflug und halten Sie Genehmigung und Referenznummer für die Einreise bereit. Kinder benötigen ein eigenes ETA.',
+            'Die meisten europäischen Passinhaber benötigen vor der Einreise eine elektronische Reisegenehmigung (ETA). Für Reisende aus Deutschland, Österreich und vielen weiteren Ländern ist die ETA seit dem 25. Mai 2026 für 30 Tage kostenlos. Beantragen Sie sie online vor dem Abflug und halten Sie Genehmigung und Referenznummer für die Einreise bereit. Kinder benötigen eine eigene ETA.',
           ],
         },
         {
           heading: 'Ist Sri Lanka für Touristen sicher?',
           paras: [
-            'Sri Lanka ist grundsätzlich sicher und gastfreundlich; Millionen besuchen die Insel jedes Jahr ohne Zwischenfälle. Eine Reise mit einem seriösen Fahrer Guide eines etablierten Veranstalters nimmt Ihnen die meisten praktischen Sorgen rund um Transport, Preise und Routenplanung ab.',
+            'Sri Lanka ist grundsätzlich sicher und gastfreundlich, und Millionen Besucher reisen jedes Jahr dorthin. Eine Reise mit einem seriösen Fahrerguide eines etablierten Veranstalters nimmt Ihnen die meisten praktischen Sorgen rund um Transport, Preise und Routenplanung ab.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'guides', label: 'Sri Lanka Reisefuhrer' },
+        { pageId: 'guides', label: 'Sri Lanka Reiseführer' },
         { pageId: 'restaurants', label: 'Restaurants in Sri Lanka' },
       ],
     },
@@ -817,19 +817,19 @@ const de: HomeSeoContent = {
   faqs: [
     {
       q: 'Wie viele Tage benötige ich für eine Sri Lanka Reise?',
-      a: 'Sieben bis zehn Tage passen für die meisten Erstbesucher aus Europa. Eine 7 Tage Reise deckt Kultur, Bergland, Safari und Strande ab; vierzehn Tage erlauben Norden, Osten und Luxus an der Südküste ohne Hektik.',
+      a: 'Sieben bis zehn Tage passen für die meisten Erstbesucher aus Europa. Eine 7 Tage Reise deckt Kultur, Bergland, Safari und Strände ab; vierzehn Tage lassen Zeit für den Norden, die Ostküste und einen längeren Aufenthalt an der Südküste.',
     },
     {
       q: 'Was ist der Unterschied zwischen einer Gruppenreise und einer privaten Rundreise?',
-      a: 'Eine Privatreise bietet Ihnen ein eigenes Fahrzeug und einen Fahrer Guide  Sie wahlen Abfahrtszeiten, Stopps und Hotels. Gruppenbusreisen folgen festen Planen. Sundown Tours ist ausschliesslich auf private, massgeschneiderte Reisen spezialisiert.',
+      a: 'Eine Privatreise bietet Ihnen ein eigenes Fahrzeug und einen Fahrerguide, und Sie wählen Abfahrtszeiten, Stopps und Hotels. Gruppenbusreisen folgen festen Plänen. Sundown Tours ist ausschließlich auf private, maßgeschneiderte Reisen spezialisiert.',
     },
     {
-      q: 'Lohnt sich ein Fahrer Guide in Sri Lanka?',
-      a: 'Ja. Strassenverhaltnisse, unbeschilderte Abzweigungen und dichter Stadtverkehr machen Selbstfahren stressig. Ein lizenzierter Guide spart Zeit, erklärt die Kultur, kümmert sich um Tickets und passt die Route bei Wetteränderungen an.',
+      q: 'Lohnt sich ein Fahrerguide in Sri Lanka?',
+      a: 'Ja. Straßenverhältnisse, unbeschilderte Abzweigungen und dichter Stadtverkehr machen Selbstfahren stressig. Ein lizenzierter Guide spart Zeit, erklärt die Kultur, kümmert sich um Tickets und passt die Route bei Wetteränderungen an.',
     },
     {
       q: 'Wann ist die beste Zeit für eine Yala Safari?',
-      a: 'Yala ist normalerweise außerhalb der geplanten jährlichen Schließzeit geöffnet, die oft um den September liegt. In der Trockenzeit von Mai bis September sammeln sich Tiere häufiger an Wasserstellen, was Leoparden Sichtungen erleichtern kann. Prüfen Sie vor der Buchung die aktuellen Parkmeldungen.',
+      a: 'Yala ist normalerweise außerhalb der geplanten jährlichen Schließzeit geöffnet, die oft um den September liegt. In der Trockenzeit von Mai bis September sammeln sich Tiere häufiger an Wasserstellen, was Leopardensichtungen erleichtern kann. Prüfen Sie vor der Buchung die aktuellen Parkmeldungen.',
     },
     {
       q: 'Sind Sri Lanka Reisen für Familien mit Kindern geeignet?',
@@ -837,17 +837,17 @@ const de: HomeSeoContent = {
     },
     {
       q: 'Brauche ich ein Visum für Sri Lanka?',
-      a: 'Die meisten europäischen Burger benötigen ein ETA (elektronische Reisegenehmigung), das online vor der Reise beantragt wird. Beantragen Sie es mindestens 48 Stunden vor Abflug; Kinder benötigen ein eigenes ETA.',
+      a: 'Ja, Sie brauchen vorab eine ETA (elektronische Reisegenehmigung), die Sie online beantragen. Für Deutschland, Österreich und viele weitere Länder ist die ETA seit dem 25. Mai 2026 für 30 Tage kostenlos. Beantragen Sie sie rechtzeitig vor dem Abflug. Kinder benötigen eine eigene ETA.',
     },
     {
       q: 'Wie lange dauert der Flug von Frankfurt nach Sri Lanka?',
-      a: 'In der Luft typischerweise etwa 9,5 bis 11 Stunden, plus Umsteigen. Ob ein Direktflug an Ihren Daten existiert, sagt der aktuelle Airline Flugplan. Wir verkaufen keine Tickets, planen aber die erste Nacht um Ihre Ankunft.',
+      a: 'In der Luft typischerweise etwa 9,5 bis 11 Stunden, plus Umsteigen. Ob an Ihrem Reisetermin ein Direktflug besteht, zeigt der aktuelle Flugplan der Airline. Wir verkaufen keine Tickets, planen aber die erste Nacht um Ihre Ankunft.',
       links: [{ pageId: 'marketGermany', label: 'Rundreise aus Deutschland' }],
     },
     {
       q: 'Was gilt bei der Einreise Sri Lanka aus Deutschland?',
-      a: 'ETA vorab auf eta.gov.lk. Ab 25. Mai 2026 ist die Touristen ETA für deutsche Passe 30 Tage mit Doppeleinreise kostenlos  die Genehmigung brauchen Sie trotzdem vor dem Flug.',
-      links: [{ pageId: 'guideVisa', label: 'Einreise & ETA' }],
+      a: 'Beantragen Sie die ETA vorab auf eta.gov.lk. Seit dem 25. Mai 2026 ist die touristische ETA für deutsche Pässe kostenlos, gilt 30 Tage und erlaubt eine doppelte Einreise. Die Genehmigung brauchen Sie trotzdem vor dem Flug.',
+      links: [{ pageId: 'guideVisa', label: 'Einreise und ETA' }],
     },
     {
       q: 'Wie plane ich eine Rundreise Sri Lanka 2 Wochen?',
@@ -856,11 +856,11 @@ const de: HomeSeoContent = {
     },
     {
       q: 'Können Sie Flitterwochen- oder Luxusreisen individuell gestalten?',
-      a: 'Jede Sundown Tours Route ist massgeschneidert. Wir organisieren Boutique Hotels, private Dinner, Spa Behandlungen und besondere Überraschungen für Flitterwochen und Luxusurlaube.',
+      a: 'Jede Sundown Tours Route ist maßgeschneidert. Wir organisieren Boutiquehotels, private Abendessen, Spa Behandlungen und besondere Überraschungen für Flitterwochen und Luxusurlaube.',
     },
     {
       q: 'Wie buche ich eine Privatreise bei Sundown Tours?',
-      a: 'Wahlen Sie ein Reisepaket und eine Dauer und senden Sie eine Anfrage über das Kontaktformular oder WhatsApp. Wir antworten innerhalb von 24 Stunden mit einem massgeschneiderten Vorschlag und transparenten Preisen.',
+      a: 'Wählen Sie ein Reisepaket und eine Dauer und senden Sie eine Anfrage über das Kontaktformular oder WhatsApp. Wir antworten innerhalb von 24 Stunden mit einem maßgeschneiderten Vorschlag und transparenten Preisen.',
       links: [{ pageId: 'contact', label: 'Kontakt' }],
     },
   ],
@@ -868,19 +868,19 @@ const de: HomeSeoContent = {
 
 const fr: HomeSeoContent = {
   tag: 'GUIDE DE VOYAGE',
-  title: 'Circuits Sri Lanka, séjours & chauffeur privé',
+  title: 'Circuit privé au Sri Lanka avec chauffeur guide',
   subtitle:
-    'Rédigé par les experts locaux de Sundown Tours Sri Lanka  chauffeur guides agréés, itinéraires sur mesure et des milliers de voyageurs satisfaits venus de France, de Belgique, de Suisse et de toute l’Europe depuis 1992.',
+    'Comment préparer votre circuit au Sri Lanka : circuits privés, excursions à la journée, safaris, séjours de luxe et voyages sur mesure pour les voyageurs de France, de Belgique, de Suisse et de toute l’Europe, organisés par des experts locaux depuis 1992.',
   tocLabel: 'Sur cette page',
-  seeAlsoLabel: 'A voir aussi',
+  seeAlsoLabel: 'À voir aussi',
   toc: [
     { label: 'Pourquoi le Sri Lanka', anchor: 'why-sri-lanka' },
     { label: 'Quand partir', anchor: 'best-time' },
-    { label: 'Circuits prives', anchor: 'chauffeur-tours' },
+    { label: 'Circuits privés', anchor: 'chauffeur-tours' },
     { label: 'Nos circuits', anchor: 'tour-packages' },
     { label: 'Safaris', anchor: 'wildlife-safaris' },
     { label: 'Triangle culturel', anchor: 'cultural-triangle' },
-    { label: 'Pays du the', anchor: 'tea-country' },
+    { label: 'Pays du thé', anchor: 'tea-country' },
     { label: 'Plages', anchor: 'beaches' },
     { label: 'En famille', anchor: 'family-tours' },
     { label: 'Lune de miel', anchor: 'honeymoon' },
@@ -892,150 +892,150 @@ const fr: HomeSeoContent = {
       anchor: 'why-sri-lanka',
       heading: 'Pourquoi visiter le Sri Lanka ?',
       intro: [
-        'Le Sri Lanka est l’une des destinations insulaires les plus enrichissantes d’Asie pour les voyageurs européens en quête de diversité sans longs vols intérieurs. En un seul <strong>voyage au Sri Lanka</strong>, vous gravissez le <strong>rocher du lion sri lanka</strong> au lever du jour, visitez <strong>kandy sri lanka</strong>, traversez en train des plantations de the, partez en safari et terminez la semaine à la plage.',
-        'L’ile étant compacte, un <strong>circuit privé au Sri Lanka</strong> bien pense relie le triangle culturel, les montagnes, les parcs nationaux et la côte sud en sept a quatorze jours, a un rythme agréable et toujours flexible.',
-        'Le Sri Lanka offre aussi un excellent rapport qualité prix. Hôtels de charme, cuisine savoureuse et faune d’exception sont accessibles a des tarifs adaptés aux voyages de milieu de gamme comme aux <strong>circuits de luxe au Sri Lanka</strong>, et la chaleur de l’accueil met à l’aise des l’arrivée.',
+        'Le Sri Lanka est l’une des destinations insulaires les plus riches d’Asie pour les voyageurs européens qui veulent de la diversité sans longs vols intérieurs. Pendant un seul <strong>voyage au Sri Lanka</strong>, vous gravissez Sigiriya (le rocher du Lion) au lever du jour, visitez <strong>Kandy</strong>, traversez en train les plantations de thé entre Kandy et Ella, partez en safari à Yala et terminez la semaine sur une plage de la côte sud.',
+        'L’île est compacte : un <strong>circuit privé au Sri Lanka</strong> bien préparé relie le triangle culturel, les montagnes, les parcs nationaux et la côte sud en sept à quatorze jours, à un rythme agréable, sans précipitation et toujours flexible.',
+        'Le Sri Lanka offre aussi un excellent rapport qualité prix. Hôtels de charme, cuisine savoureuse et faune d’exception restent accessibles, que vous cherchiez un voyage de milieu de gamme ou des <strong>circuits de luxe au Sri Lanka</strong>, et la chaleur de l’accueil met les nouveaux venus à l’aise dès leur arrivée.',
       ],
       subsections: [{ heading: 'Ce qui distingue le Sri Lanka des autres destinations asiatiques' }],
       cards: [
-        { icon: 'fa-landmark', text: 'Huit sites classes à l’UNESCO, dont Sigiriya, Kandy et le fort de Galle.' },
-        { icon: 'fa-globe', text: 'Voyage toute l’année  avec deux moussons, une côte est toujours ensoleillée.' },
-        { icon: 'fa-route', text: 'Ile compacte : la plupart des sites sont à trois à cinq heures de route.' },
-        { icon: 'fa-paw', text: 'Faune exceptionnelle  éléphants, léopards, baleines bleues et oiseaux tropicaux.' },
-        { icon: 'fa-utensils', text: 'Cuisine authentique aux épices, noix de coco, fruits de mer et légumes des montagnes.' },
-        { icon: 'fa-car', text: 'Circuits privés avec chauffeur guide dédié  sans autocars bondés.' },
+        { icon: 'fa-landmark', text: 'Huit sites classés à l’UNESCO, dont Sigiriya, Kandy et le fort de Galle.' },
+        { icon: 'fa-globe', text: 'Voyage possible toute l’année : avec deux moussons, une côte est toujours ensoleillée.' },
+        { icon: 'fa-route', text: 'Île compacte : la plupart des sites sont à trois à cinq heures de route.' },
+        { icon: 'fa-paw', text: 'Faune exceptionnelle : éléphants, léopards, baleines bleues et oiseaux tropicaux.' },
+        { icon: 'fa-utensils', text: 'Cuisine authentique aux épices, à la noix de coco, aux fruits de mer et aux légumes des montagnes.' },
+        { icon: 'fa-car', text: 'Circuits privés avec un chauffeur guide dédié et sans autocars bondés.' },
       ],
       cardCols: 2,
       seeAlso: [
         { pageId: 'destinations', label: 'Guide des destinations du Sri Lanka' },
         { pageId: 'tours', label: 'Nos circuits au Sri Lanka' },
-        { pageId: 'marketFrance', label: 'Voyage Sri Lanka depuis la France' },
+        { pageId: 'marketFrance', label: 'Voyage au Sri Lanka depuis la France' },
       ],
     },
     {
       anchor: 'best-time',
       heading: 'Quand partir au Sri Lanka ?',
       intro: [
-        'Le Sri Lanka se visite toute l’année. Deux moussons touchant des côtes différentes a des périodes différentes, une région bénéficie presque toujours d’une météo idéale  l’essentiel est d’adapter l’itinéraire à vos dates.',
+        'Le Sri Lanka se visite toute l’année. Deux moussons touchent des côtes différentes à des périodes différentes, si bien qu’une région profite presque toujours d’un temps idéal. L’essentiel est d’adapter l’itinéraire à vos dates.',
       ],
       cards: [
-        { icon: 'fa-umbrella-beach', title: 'Cotes ouest & sud', meta: 'Novembre a avril', text: 'Haute saison pour fuir l’hiver. Colombo, Galle, Mirissa, Bentota et Hikkaduwa offrent mer calme et soleil.' },
-        { icon: 'fa-water', title: 'Cote est', meta: 'Mai a septembre', text: 'Trincomalee, Pasikudah et Arugam Bay affichent leur meilleure météo pendant la mousson du sud ouest.' },
-        { icon: 'fa-mountain', title: 'Montagnes', meta: 'Toute l’annee', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya et Dambulla se visitent toute l’année, avec des matinées dégagées.' },
+        { icon: 'fa-umbrella-beach', title: 'Côtes ouest et sud', meta: 'De novembre à avril', text: 'Haute saison pour fuir l’hiver. Colombo, Galle, Mirissa, Bentota et Hikkaduwa offrent une mer calme et du soleil.' },
+        { icon: 'fa-water', title: 'Côte est', meta: 'De mai à septembre', text: 'Trincomalee, Pasikudah et Arugam Bay ont leur meilleur temps pendant que la mousson apporte la pluie à l’ouest et au sud.' },
+        { icon: 'fa-mountain', title: 'Montagnes', meta: 'Toute l’année', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya et Dambulla se visitent toute l’année, avec des matinées dégagées.' },
       ],
       cardCols: 3,
       subsections: [
         {
-          heading: 'Côtes ouest & sud (novembre a avril)',
+          heading: 'Côtes ouest et sud (de novembre à avril)',
           paras: [
-            'Haute saison pour le soleil d’hiver. La côte sud est idéale pour les plages, l’observation des baleines et l’association d’une visite de Galle avec la faune du sud. La plupart des circuits de 7 et 10 jours suivent cette période.',
+            'C’est la haute saison pour le soleil d’hiver. La côte sud est idéale pour les plages, l’observation des baleines et une visite de Galle associée à la faune du sud. La plupart des circuits de 7 à 10 jours suivent cette période.',
           ],
         },
         {
-          heading: 'Côte est (mai à septembre)',
+          heading: 'Côte est (de mai à septembre)',
           paras: [
-            'Tandis que la mousson du sud ouest apporte la pluie à Colombo et Galle, la côte est profite de son meilleur climat. Les familles en vacances en juillet et août y prolongent souvent leur séjour balnéaire.',
+            'Quand la mousson apporte la pluie à Colombo et à Galle, la côte est profite de son meilleur climat. Les familles en vacances en juillet et en août y prolongent souvent leur séjour à la plage.',
           ],
         },
         {
-          heading: 'Montagnes & triangle culturel',
+          heading: 'Montagnes et triangle culturel',
           paras: [
-            'Kandy, Ella, Nuwara Eliya, Sigiriya et Dambulla se visitent toute l’année. Les matinées sont généralement dégagées pour gravir Sigiriya ; les averses de l’après midi perturbent rarement la journée.',
+            'Kandy, Ella, Nuwara Eliya, Sigiriya et Dambulla se visitent toute l’année. Les matinées sont généralement dégagées pour gravir Sigiriya, et les averses de fin de journée perturbent rarement une journée de visites.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'galleDay', label: 'Excursion a Galle' },
-        { pageId: 'ellaDay', label: 'Excursion a Ella' },
+        { pageId: 'galleDay', label: 'Excursion à Galle' },
+        { pageId: 'ellaDay', label: 'Excursion à Ella' },
         { pageId: 'guideBestTime', label: 'Quand partir au Sri Lanka' },
       ],
     },
     {
       anchor: 'chauffeur-tours',
-      heading: 'Chauffeur privé Sri Lanka et circuits avec agence locale',
+      heading: 'Chauffeur privé au Sri Lanka et circuits avec agence locale',
       intro: [
-        'Un <strong>chauffeur guide au Sri Lanka</strong> est bien plus qu’un conducteur : il est votre organisateur quotidien, votre interprète culturel et votre sécurité sur des routes inconnues. Chaque circuit privé Sundown Tours inclut un chauffeur guide agréé et expérimenté parlant un anglais clair (autres langues sur demande).',
-        'Les voyageurs européens apprécient le confort climatisé, la souplesse des horaires et la liberté de s’arrêter pour une photo, une plantation de the ou un temple  vous n’êtes jamais lie a un programme de groupe.',
+        'Un <strong>chauffeur guide au Sri Lanka</strong> est bien plus qu’un conducteur : il organise vos journées, vous explique la culture et vous rassure sur des routes inconnues. Chaque circuit privé Sundown Tours inclut un chauffeur guide agréé et expérimenté, qui parle un anglais clair (d’autres langues sur demande).',
+        'Les voyageurs européens apprécient le confort de la climatisation, la souplesse des horaires et la liberté de s’arrêter pour une photo, une plantation de thé ou un temple. Vous n’êtes jamais lié à un programme de groupe.',
       ],
       subsections: [{ heading: 'Que comprend un circuit privé avec chauffeur ?' }],
       list: [
-        'Véhicule dédié et chauffeur guide agréé pour tout l’itinéraire',
-        'Transferts aéroport à Colombo (CMB) ou aéroports régionaux',
-        'Carburant, parking et hébergement du chauffeur, chiffres en toute transparence',
-        'Connaissance des routes, sites, restaurants et conditions saisonnières',
+        'Un véhicule dédié et un chauffeur guide agréé pour tout l’itinéraire',
+        'Transferts à l’aéroport de Colombo (CMB) ou à un autre aéroport',
+        'Carburant, parking et hébergement du chauffeur, avec un prix clair dès le départ',
+        'Une bonne connaissance des routes, des sites, des restaurants et des saisons',
         'Aide pour l’enregistrement à l’hôtel, les jeeps de safari et les billets de train',
-        'Un programme quotidien flexible  c’est vous qui donnez le rythme',
+        'Un programme quotidien flexible, où c’est vous qui donnez le rythme',
       ],
       seeAlso: [
-        { pageId: 'about', label: 'A propos de Sundown Tours' },
+        { pageId: 'about', label: 'À propos de Sundown Tours' },
         { pageId: 'services', label: 'Nos services' },
       ],
     },
     {
       anchor: 'tour-packages',
-      heading: 'Des circuits au Sri Lanka pour toutes les durées',
+      heading: 'Des circuits privés au Sri Lanka pour toutes les durées',
       intro: [
-        'La bonne durée de votre <strong>circuit au Sri Lanka</strong> dépend de votre envie d’exploration. Les itinéraires courts conviennent aux habitués ou aux séjours plages ; les plus longs mêlent culture, faune et détente sans se presser. Chaque circuit est personnalisable.',
+        'La bonne durée pour votre <strong>circuit au Sri Lanka</strong> dépend de votre envie d’explorer. Les itinéraires courts conviennent à un séjour concentré ou aux voyageurs qui reviennent, les plus longs associent culture, faune et détente sans se presser. Chaque circuit est un circuit privé, adaptable à vos envies, et non un autocar de groupe.',
       ],
       cards: [
-        { icon: 'fa-clock', title: 'Circuits courts', meta: '4 to 6 jours', text: 'Boucles ciblées : Sigiriya, Kandy, Ella et Yala.', linkPageId: 'tour4', linkLabel: 'Circuit 4 jours' },
-        { icon: 'fa-calendar-alt', title: 'Une semaine', meta: '7 to 8 jours', text: 'Notre formule la plus prisée  triangle culturel, pays du the, safari à Yala et plages.', linkPageId: 'tour7', linkLabel: 'Circuit 7 jours' },
-        { icon: 'fa-calendar-alt', title: 'Grands circuits', meta: '10 jours et +', text: 'Patrimoine du centre nord, plusieurs safaris, randonnées et plages tranquilles.', linkPageId: 'tour10', linkLabel: 'Circuit 10 jours' },
+        { icon: 'fa-clock', title: 'Circuits courts', meta: 'De 4 à 6 jours', text: 'Des boucles ciblées avec Sigiriya, Kandy, Ella et Yala.', linkPageId: 'tour4', linkLabel: 'Circuit de 4 jours' },
+        { icon: 'fa-calendar-alt', title: 'Une semaine', meta: 'De 7 à 8 jours', text: 'Notre formule la plus demandée : triangle culturel, pays du thé, safari à Yala et plages de la côte sud.', linkPageId: 'tour7', linkLabel: 'Circuit de 7 jours' },
+        { icon: 'fa-calendar-alt', title: 'Grands circuits', meta: '10 jours et plus', text: 'Cités antiques du nord, plusieurs safaris, randonnées en montagne et plages tranquilles.', linkPageId: 'tour10', linkLabel: 'Circuit de 10 jours' },
       ],
       cardCols: 3,
       subsections: [
         {
-          heading: 'Circuits courts (4 to 6 jours)',
+          heading: 'Circuits courts (de 4 à 6 jours)',
           paras: [
-            'Ideals en extension ou pour un voyage cible. Le circuit 4 jours couvre Sigiriya, Kandy, Ella et Yala ; le 5 jours ajoute du temps pour les temples et le train panoramique ; les familles préfèrent souvent le rythme plus doux du 6 jours.',
+            'Idéaux pour un court séjour ou un voyage ciblé. Le circuit de 4 jours couvre Sigiriya, Kandy, Ella et Yala. Celui de 5 jours laisse plus de temps aux temples et au train panoramique, et les familles préfèrent souvent le rythme plus doux du circuit privé de 6 jours.',
           ],
         },
         {
-          heading: 'Une semaine (7 à 8 jours)',
+          heading: 'Une semaine (de 7 à 8 jours)',
           paras: [
-            'Le circuit 7 jours est le plus prise des voyageurs français et britanniques disposant d’une semaine, mêlant culture, pays du the, safari à Yala et plages. Le 8 jours ajoute Wilpattu et Hikkaduwa.',
+            'Le circuit de 7 jours est le plus apprécié des voyageurs français et britanniques qui disposent d’une semaine : il associe culture, pays du thé, safari et plages. Le circuit privé de 8 jours ajoute du temps de safari et des nuits supplémentaires sur la côte sud.',
           ],
         },
         {
           heading: 'Grands circuits (10 jours et plus)',
           paras: [
-            'Un circuit de 10 jours permet le patrimoine du centre nord, plusieurs safaris, la randonnée en montagne et des plages tranquilles  prise des couples en lune de miel et des familles multigenerationnelles.',
+            'Un circuit de 10 jours laisse le temps de visiter les cités antiques du nord, de faire plusieurs safaris, de marcher dans les montagnes et de profiter de plages tranquilles. Il plaît aux couples en lune de miel et aux familles de trois générations.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour5', label: 'Circuit 5 jours' },
-        { pageId: 'tour6', label: 'Circuit prive 6 jours' },
-        { pageId: 'tour8', label: 'Circuit prive 8 jours' },
+        { pageId: 'tour5', label: 'Circuit de 5 jours' },
+        { pageId: 'tour6', label: 'Circuit privé de 6 jours' },
+        { pageId: 'tour8', label: 'Circuit privé de 8 jours' },
         { pageId: 'tours', label: 'Tous nos circuits' },
       ],
     },
     {
       anchor: 'wildlife-safaris',
-      heading: 'Safaris & parc national de Yala',
+      heading: 'Safaris et parc national de Yala',
       intro: [
-        'Les <strong>safaris au Sri Lanka</strong> sont un temps fort pour les amoureux de nature. Les parcs sont compacts par rapport aux réserves africaines : léopards, ours lippus, éléphants, crocodiles et des centaines d’oiseaux s’observent en une demi journée de jeep.',
+        'Les <strong>safaris au Sri Lanka</strong> sont un temps fort pour les amoureux de la nature. Les parcs sont compacts par rapport aux réserves africaines : léopards, ours lippus, éléphants, crocodiles et des centaines d’espèces d’oiseaux s’observent lors d’un safari en jeep d’une demi journée.',
       ],
       subsections: [
         {
-          heading: 'Safari à Yala  le pays des léopards',
+          heading: 'Safari à Yala, le pays des léopards',
           paras: [
-            'Le parc de Yala (bloc 1) présente l’une des plus fortes densités de léopards au monde. Les sorties matinales offrent la meilleure lumière et activité animale. Notre circuit Ella & Yala associe paysages de montagne et safari  prise des photographes britanniques et polonais.',
+            'Le parc national de Yala (bloc 1) compte l’une des plus fortes densités de léopards au monde. Les sorties du matin offrent la meilleure lumière et le plus d’animation. Notre circuit Ella et Yala associe paysages de montagne et safari, un favori des photographes britanniques et polonais.',
           ],
         },
         {
           heading: 'Autres parcs de safari',
           list: [
-            '<strong>Udawalawe</strong>  troupeaux d’éléphants fiables ; idéal en famille',
-            '<strong>Wilpattu</strong>  territoire de léopards plus calme ; sur notre circuit 8 jours',
-            '<strong>Minneriya / Kaudulla</strong>  rassemblements d’éléphants (juillet à octobre)',
-            '<strong>Bundala</strong>  oiseaux de zones humides et migrateurs',
+            '<strong>Udawalawe</strong> : des troupeaux d’éléphants fiables, idéal en famille',
+            '<strong>Wilpattu</strong> : un territoire de léopards plus calme, sur notre circuit de 7 jours',
+            '<strong>Minneriya et Kaudulla</strong> : des rassemblements saisonniers d’éléphants (de juillet à octobre)',
+            '<strong>Bundala</strong> : des zones humides et des oiseaux migrateurs',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour2ey', label: 'Circuit 2 jours Ella & Yala' },
-        { pageId: 'tours', label: 'Circuits safari' },
+        { pageId: 'tour2ey', label: 'Circuit de 2 jours Ella et Yala' },
+        { pageId: 'tours', label: 'Circuits avec safari' },
       ],
     },
     {
@@ -1043,116 +1043,116 @@ const fr: HomeSeoContent = {
       eyebrow: 'DESTINATIONS',
       heading: 'Destinations phares du Sri Lanka',
       cards: [
-        { icon: 'fa-landmark', title: 'Sigiriya', text: 'La forteresse rocheuse la plus emblématique, à 200 m au dessus de la plaine.', linkPageId: 'sigiriyaDay', linkLabel: 'Excursion a Sigiriya' },
-        { icon: 'fa-place-of-worship', title: 'Kandy', text: 'La dernière capitale royale et le Temple de la Dent sacrée.', linkPageId: 'kandyDay', linkLabel: 'Excursion a Kandy' },
-        { icon: 'fa-train', title: 'Ella', text: 'Coeur des montagnes : randonnées, cafés et le Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Excursion a Ella' },
-        { icon: 'fa-ship', title: 'Galle', text: 'Fort colonial hollandais classe UNESCO et remparts au coucher du soleil.', linkPageId: 'galleDay', linkLabel: 'Excursion a Galle' },
+        { icon: 'fa-landmark', title: 'Sigiriya', text: 'La forteresse rocheuse la plus célèbre du pays, haute de 200 m.', linkPageId: 'sigiriyaDay', linkLabel: 'Excursion à Sigiriya' },
+        { icon: 'fa-place-of-worship', title: 'Kandy', text: 'La dernière capitale royale et le temple de la Dent sacrée.', linkPageId: 'kandyDay', linkLabel: 'Excursion à Kandy' },
+        { icon: 'fa-train', title: 'Ella', text: 'Le cœur des montagnes : randonnées, cafés et le Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Excursion à Ella' },
+        { icon: 'fa-ship', title: 'Galle', text: 'Un fort colonial hollandais classé à l’UNESCO et des remparts au coucher du soleil.', linkPageId: 'galleDay', linkLabel: 'Excursion à Galle' },
       ],
       cardCols: 4,
     },
     {
       anchor: 'cultural-triangle',
-      heading: 'Le triangle culturel : Sigiriya, Kandy & cités antiques',
+      heading: 'Le triangle culturel : Sigiriya, Kandy et les cités antiques',
       intro: [
-        'Le triangle culturel est le coeur historique du Sri Lanka, incontournable lors d’une première visite. Entre Kandy, Anuradhapura et Polonnaruwa se trouvent forteresses, temples troglodytes, palais royaux et traditions bouddhistes vieilles de plus de deux millénaires.',
+        'Le triangle culturel est le cœur historique du Sri Lanka et un passage obligé lors d’une première visite. Entre Kandy, Anuradhapura et Polonnaruwa, vous trouvez des forteresses, des temples troglodytes, des palais royaux et des traditions bouddhistes qui remontent à plus de deux mille ans.',
       ],
       subsections: [
         {
-          heading: 'Forteresse de Sigiriya',
+          heading: 'La forteresse de Sigiriya',
           paras: [
-            'Culminant à 200 m au dessus de la plaine, Sigiriya est le site le plus emblématique du pays. Montez tôt le matin pour les fresques, le mur miroir et la vue au sommet sur la canopée.',
+            'Haute de 200 m, Sigiriya (le rocher du Lion) est le site le plus célèbre du pays. Montez tôt le matin, quand il fait frais, pour voir les fresques, le mur miroir et la vue au sommet sur la canopée. Le rocher de Pidurangala, tout proche, offre la meilleure vue sur la forteresse au coucher du soleil.',
           ],
         },
         {
-          heading: 'Kandy & le Temple de la Dent',
+          heading: 'Kandy et le temple de la Dent',
           paras: [
-            'Kandy sri lanka, dernière capitale royale, borde un lac entoure de collines. Le Temple de la Dent sacrée est un lieu de pèlerinage vivant, souvent associe au jardin botanique de Peradeniya et a un spectacle de danse. Presque chaque circuit sri lanka y passe.',
+            'Kandy, la dernière capitale royale, borde un lac entouré de collines. Le temple de la Dent sacrée est un lieu de pèlerinage vivant, souvent associé au jardin botanique de Peradeniya et à un spectacle de danse. Presque chaque circuit au Sri Lanka passe par Kandy.',
           ],
         },
         {
-          heading: 'Anuradhapura & Polonnaruwa',
+          heading: 'Anuradhapura et Polonnaruwa',
           paras: [
-            'Ces cités antiques offrent d’immenses stupas, des sculptures et des ruines de monastères. Sur les circuits plus longs, nous incluons une visite à vélo de Polonnaruwa  un temps fort pour les passionnés d’histoire.',
+            'Ces cités antiques offrent d’immenses stupas, des sculptures et des ruines de monastères. Sur les circuits plus longs, nous incluons une visite à vélo de Polonnaruwa, un temps fort pour les passionnés d’histoire.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'sigiriyaDay', label: 'Excursion a Sigiriya' },
-        { pageId: 'kandyDay', label: 'Excursion a Kandy' },
+        { pageId: 'sigiriyaDay', label: 'Excursion à Sigiriya' },
+        { pageId: 'kandyDay', label: 'Excursion à Kandy' },
       ],
     },
     {
       anchor: 'tea-country',
-      heading: 'Le pays du the & la station d’Ella',
+      heading: 'Le pays du thé et la station d’Ella',
       intro: [
-        'Les montagnes du Sri Lanka  l’historique pays du the de Ceylan  offrent fraîcheur, panoramas spectaculaires et l’un des plus beaux trajets ferroviaires du monde. Nuwara Eliya parait étonnamment européenne ; Ella est le centre des randonnées, cafés et du Nine Arch Bridge.',
-        'Le train de Kandy à Ella figure parmi les plus belles lignes du monde. Nous réservons les places lorsque c’est possible et organisons des transferts privés si les horaires ne conviennent pas à votre programme.',
+        'Les montagnes du Sri Lanka, le pays du thé de Ceylan, offrent de la fraîcheur, des panoramas spectaculaires et l’un des plus beaux trajets en train du monde. Nuwara Eliya paraît étonnamment européenne, et Ella est le centre des randonnées, des cafés et du Nine Arch Bridge.',
+        'Le train de Kandy à Ella, tout comme le court trajet de Nanu Oya à Ella, figure parmi les plus belles lignes ferroviaires du monde. Nous réservons les places quand c’est possible et organisons des transferts privés si les horaires ne conviennent pas à votre programme.',
       ],
       seeAlso: [
-        { pageId: 'ellaDay', label: 'Excursion a Ella' },
-        { pageId: 'tour2ek', label: 'Circuit 2 jours Ella & Kandy' },
+        { pageId: 'ellaDay', label: 'Excursion à Ella' },
+        { pageId: 'tour2ek', label: 'Circuit de 2 jours Ella et Kandy' },
       ],
     },
     {
       anchor: 'beaches',
-      heading: 'Les plages & la côte sud du Sri Lanka',
+      heading: 'Les plages et la côte sud du Sri Lanka',
       intro: [
-        'Après la culture et le safari, la plupart des <strong>séjours au Sri Lanka</strong> se terminent à la plage. La côte sud allie le fort de Galle, le surf à Weligama et Mirissa, la baignade paisible à Unawatuna et l’observation des baleines à Mirissa (novembre à avril).',
-        'Le fort de Galle est une cite fortifiée classée UNESCO aux bâtiments coloniaux hollandais. Hikkaduwa et Bentota proposent des hôtels clubs pour les <strong>circuits de luxe</strong> ; Tangalle et Mirissa conviennent aux séjours plus intimes.',
+        'Après la culture et le safari, la plupart des <strong>séjours au Sri Lanka</strong> se terminent à la plage. La côte sud réunit le fort de Galle, le surf à Weligama et à Hiriketiya, la baignade paisible à Unawatuna et l’observation des baleines depuis Mirissa (de novembre à avril).',
+        'Le fort de Galle est une cité fortifiée classée à l’UNESCO, aux bâtiments coloniaux hollandais et aux boutiques de charme. Hikkaduwa et Bentota proposent des hôtels clubs pour les <strong>circuits de luxe</strong>, tandis que Tangalle et Mirissa conviennent à des séjours plus intimes.',
       ],
       seeAlso: [
         { pageId: 'galleDay', label: 'Excursion au fort de Galle' },
-        { pageId: 'testimonials', label: 'Lire les avis' },
+        { pageId: 'testimonials', label: 'Lire les avis des voyageurs' },
       ],
     },
     {
       anchor: 'luxury-tours',
-      heading: 'Circuits de luxe & séjours sur mesure',
+      heading: 'Circuits de luxe et séjours sur mesure',
       intro: [
-        'Les <strong>circuits de luxe au Sri Lanka</strong> misent sur l’intimité, l’espace et des expériences soignées  villas de charme en montagne, suites face à la mer à Galle, jeeps privées de safari et chauffeur guides attentifs à vos préférences.',
-        'Nous concevons des <strong>séjours sur mesure</strong> avec des partenaires de luxe vérifiés et des prix transparents  sans commissions cachées ni arrêts shopping imposés.',
+        'Les <strong>circuits de luxe au Sri Lanka</strong> misent sur l’intimité, l’espace et des expériences soignées : villas de charme en montagne, suites face à la mer près de Galle, jeeps de safari privées et chauffeurs guides attentifs à vos préférences dès le premier jour.',
+        'Nous concevons des <strong>séjours sur mesure</strong> avec des hôtels partenaires de confiance et des prix clairs, sans commissions cachées ni arrêts shopping imposés.',
       ],
       list: [
-        'Hôtels 5 étoiles et de charme aux meilleurs tarifs',
+        'Hôtels 5 étoiles et hôtels de charme aux meilleurs tarifs disponibles',
         'Guides privés pour l’archéologie, l’ornithologie ou la photographie',
-        'Flotte de véhicules haut de gamme, SUV et vans spacieux pour les familles',
-        'Organisation d’occasions spéciales  anniversaires, demandes en mariage',
+        'SUV et minibus spacieux et climatisés pour les couples, les familles et les groupes',
+        'Organisation d’occasions spéciales : anniversaires, demandes en mariage et grands anniversaires',
       ],
     },
     {
       anchor: 'family-tours',
       heading: 'Voyages en famille au Sri Lanka',
       intro: [
-        'Le Sri Lanka est très adapte aux familles. Les distances sont raisonnables, les hôtels offrent chambres communicantes et piscines, et les enfants adorent orphelinats d’éléphants, ecloseries de tortues, jardins d’épices et plages. Nos <strong>voyages en famille</strong> prévoient des jours de repos et des trajets plus courts.',
-        'Pour les familles européennes avec enfants scolarisés, nous recommandons sept à dix jours  un itinéraire type mêle Sigiriya, un safari en jeep, le train Kandy à Ella et deux ou trois jours de plage.',
+        'Le Sri Lanka est très accueillant pour les familles. Les distances sont raisonnables, les hôtels proposent des chambres communicantes et des piscines, et les enfants adorent les orphelinats d’éléphants, les centres de protection des tortues, les jardins d’épices et les journées à la plage. Pour nos <strong>voyages en famille</strong>, nous prévoyons des jours de repos et des trajets plus courts afin que les parents se reposent aussi.',
+        'Pour les familles européennes avec des enfants d’âge scolaire, nous recommandons sept à dix jours. Un itinéraire type associe Sigiriya, un safari en jeep, le train de Kandy à Ella et deux ou trois jours de plage.',
       ],
       seeAlso: [
         { pageId: 'tours', label: 'Circuits adaptés aux familles' },
-        { pageId: 'guides', label: 'Guides de voyage Sri Lanka' },
+        { pageId: 'guides', label: 'Guides de voyage du Sri Lanka' },
       ],
     },
     {
       anchor: 'honeymoon',
-      heading: 'Lune de miel & escapades romantiques au Sri Lanka',
+      heading: 'Lune de miel et escapades romantiques au Sri Lanka',
       intro: [
-        'Pour les couples de France, d’Italie et d’Espagne, la <strong>lune de miel au Sri Lanka</strong> mêle aventure et intimité  lever de soleil à Sigiriya, diner aux chandelles dans un bungalow de plantation, catamaran sur la côte sud et villa avec piscine face à l’océan.',
-        'Sur demande, nous organisons fleurs, gâteaux surprises, soins spa en duo et séances photo. Les itinéraires lune de miel durent généralement huit a quatorze jours, a un rythme détendu.',
+        'Pour les couples de France, d’Italie et d’Espagne, la <strong>lune de miel au Sri Lanka</strong> associe aventure et romantisme : lever de soleil à Sigiriya, dîner aux chandelles dans un bungalow de plantation de thé, croisière en catamaran sur la côte sud et villa avec piscine face à l’océan.',
+        'Sur demande, nous organisons fleurs, gâteaux surprises, soins spa en duo et séances photo. Les itinéraires de lune de miel durent généralement de huit à quatorze jours, avec des séjours détendus de deux nuits ou plus.',
       ],
-      seeAlso: [{ pageId: 'tour7', label: 'Idée lune de miel 7 jours' }],
+      seeAlso: [{ pageId: 'tour7', label: 'Idée de lune de miel en 7 jours' }],
     },
     {
       anchor: 'why-choose-us',
       eyebrow: 'POURQUOI NOUS',
-      heading: 'Experts locaux de confiance depuis 1992',
+      heading: 'Des experts locaux de confiance depuis 1992',
       cards: [
-        { icon: 'fa-clock', title: 'Depuis 1992', text: 'Plus de trois décennies de service fiable aux voyageurs du monde entier.' },
-        { icon: 'fa-user', title: 'Guides agrees', text: 'Chauffeurs guides agréés à la connaissance locale approfondie.' },
+        { icon: 'fa-clock', title: 'Depuis 1992', text: 'Plus de trois décennies de service fiable auprès des voyageurs du monde entier.' },
+        { icon: 'fa-user', title: 'Guides agréés', text: 'Des chauffeurs guides agréés, qui connaissent très bien le pays.' },
         { icon: 'fa-heart', title: 'Voyageurs satisfaits', text: 'Des milliers de voyageurs satisfaits venus de toute l’Europe.' },
-        { icon: 'fa-map-marker-alt', title: 'Sur mesure', text: 'Chaque itinéraire est personnalisé  jamais d’autocar standardisé.' },
+        { icon: 'fa-map-marker-alt', title: 'Sur mesure', text: 'Chaque itinéraire est personnalisé, sans autocar standardisé.' },
       ],
       cardCols: 4,
       seeAlso: [
-        { pageId: 'contact', label: 'Parler a notre equipe' },
+        { pageId: 'contact', label: 'Parler à notre équipe' },
         { pageId: 'about', label: 'Notre histoire' },
       ],
     },
@@ -1160,35 +1160,35 @@ const fr: HomeSeoContent = {
       anchor: 'europe-travellers',
       heading: 'Préparer votre voyage au Sri Lanka depuis l’Europe',
       intro: [
-        'Des vols directs et avec escale relient Colombo à Paris, Genève, Bruxelles, Milan, Madrid et d’autres villes. La plupart des voyageurs européens arrivent de nuit et commencent leur circuit le lendemain  votre chauffeur vous accueille à l’aéroport Bandaranaike (CMB).',
+        'Des vols directs et avec escale relient Colombo à de nombreuses villes d’Europe. La plupart des voyageurs européens arrivent de nuit et commencent leur circuit le lendemain matin. Votre chauffeur guide vous accueille à l’aéroport Bandaranaike (CMB).',
       ],
       subsections: [
         {
-          heading: 'Conseils essentiels pour le Sri Lanka',
+          heading: 'Conseils essentiels pour voyager au Sri Lanka',
           list: [
-            'Vêtements légers et respirants, plus une couche pour les matinées en montagne',
-            'Retirer ses chaussures et couvrir épaules et genoux dans les temples',
+            'Prévoir des vêtements légers et respirants, plus une couche pour les matinées en montagne',
+            'Retirer ses chaussures et couvrir épaules et genoux dans les temples bouddhistes',
             'Réserver tôt les créneaux de Sigiriya et du safari de Yala en haute saison',
-            'Goûter les hoppers, le kottu rôti et le curry de poisson frais',
-            'Prévoir crème solaire et anti moustiques pour le safari et les diners',
-            'Conserver des copies du passeport et de l’autorisation ETA',
+            'Goûter les hoppers, le kottu roti et le curry de poisson frais, car la cuisine est un point fort',
+            'Emporter de la crème solaire et un répulsif contre les moustiques pour le safari et les dîners',
+            'Garder des copies du passeport et de l’autorisation ETA',
           ],
         },
         {
-          heading: 'Visa (ETA) pour les citoyens européens',
+          heading: 'Visa et ETA pour les citoyens européens',
           paras: [
-            'La plupart des ressortissants européens ont besoin d’une autorisation électronique de voyage (ETA) avant l’arrivée. Faites la demande en ligne au moins 24 à 48 heures avant le départ et conservez l’approbation et le numéro de référence. Les enfants ont besoin de leur propre ETA.',
+            'La plupart des ressortissants européens ont besoin d’une autorisation électronique de voyage (ETA) avant leur arrivée. Pour les voyageurs de France, de Belgique et de nombreux autres pays, l’ETA touristique est gratuite depuis le 25 mai 2026 et valable 30 jours. Faites la demande en ligne avant le départ et conservez l’approbation et le numéro de référence pour l’immigration. Les enfants ont besoin de leur propre ETA.',
           ],
         },
         {
-          heading: 'Le Sri Lanka est il sur pour les touristes ?',
+          heading: 'Le Sri Lanka est sûr pour les touristes ?',
           paras: [
-            'Le Sri Lanka est globalement sur et accueillant ; des millions de visiteurs s’y rendent chaque année sans incident. Voyager avec un chauffeur guide réputé d’un voyagiste établi éliminé la plupart des tracas liés au transport, aux prix et à l’organisation.',
+            'Le Sri Lanka est globalement sûr et accueillant, et des millions de visiteurs s’y rendent chaque année. Voyager avec un chauffeur guide agréé d’une agence établie supprime la plupart des soucis liés au transport, aux prix et à l’organisation.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'guides', label: 'Guides de voyage Sri Lanka' },
+        { pageId: 'guides', label: 'Guides de voyage du Sri Lanka' },
         { pageId: 'restaurants', label: 'Restaurants au Sri Lanka' },
       ],
     },
@@ -1197,52 +1197,52 @@ const fr: HomeSeoContent = {
   faqHeading: 'Questions fréquentes sur les circuits au Sri Lanka',
   faqs: [
     {
-      q: 'Combien de jours faut il pour un circuit au Sri Lanka ?',
-      a: 'Sept à dix jours conviennent à la plupart des primo visiteurs européens. Un circuit de 7 jours couvre culture, montagnes, safari et plages ; quatorze jours permettent le nord, l’est et la côte sud de luxe sans se presser.',
+      q: 'Combien de jours prévoir pour un circuit au Sri Lanka ?',
+      a: 'Sept à dix jours conviennent à la plupart des voyageurs européens qui viennent pour la première fois. Un circuit de 7 jours couvre la culture, les montagnes, un safari et les plages, et quatorze jours laissent le temps de visiter le nord, la côte est et de prolonger le séjour sur la côte sud.',
     },
     {
       q: 'Quelle différence entre un circuit en groupe et un circuit privé ?',
-      a: 'Un circuit privé vous offre un véhicule et un chauffeur guide dédiés : vous choisissez horaires, arrêts et hôtels. Les circuits en autocar suivent des programmes fixes. Sundown Tours se consacre exclusivement au voyage privé sur mesure.',
+      a: 'Un circuit privé vous offre un véhicule et un chauffeur guide dédiés, et vous choisissez les horaires, les arrêts et les hôtels. Les circuits en autocar suivent des programmes fixes. Sundown Tours se consacre aux voyages privés sur mesure.',
     },
     {
-      q: 'Un chauffeur guide en vaut il la peine ?',
-      a: 'Oui. L’etat des routes, les virages non signalés et la circulation dense rendent la conduite stressante. Un guide agréé fait gagner du temps, explique la culture, gère les billets et adapte l’itinéraire selon la météo.',
+      q: 'Un chauffeur guide au Sri Lanka, ça vaut la peine ?',
+      a: 'Oui. L’état des routes, les virages mal signalés et la circulation dense rendent la conduite stressante. Un chauffeur guide agréé fait gagner du temps, explique la culture, s’occupe des billets et adapte l’itinéraire selon la météo.',
     },
     {
       q: 'Quelle est la meilleure période pour un safari à Yala ?',
-      a: 'Le bloc 1 de Yala est ouvert toute l’année ; les mois secs (février à juillet) facilitent l’observation des léopards, les animaux se regroupant près de l’eau. Préférez les safaris matinaux pour la fraîcheur et la lumière.',
+      a: 'Yala est généralement ouvert toute l’année, à part une courte fermeture annuelle, souvent vers septembre. La saison sèche, de mai à septembre, facilite l’observation des léopards, car les animaux se regroupent près de l’eau. Vérifiez les avis du parc avant de réserver, et préférez les safaris du matin pour la fraîcheur et la lumière.',
     },
     {
-      q: 'Les circuits conviennent ils aux familles avec enfants ?',
-      a: 'Tout a fait. Trajets plus courts, piscines, orphelinats d’éléphants, ecloseries de tortues et plages ravissent les enfants. Nous planifions des circuits familiaux au rythme souple avec des restaurants adaptés.',
+      q: 'Les circuits conviennent aux familles avec enfants ?',
+      a: 'Oui. Des trajets plus courts, des piscines, les orphelinats d’éléphants, les centres de protection des tortues et les plages ravissent les enfants. Nous planifions les circuits en famille à un rythme souple, avec des restaurants adaptés aux enfants.',
     },
     {
-      q: 'Faut il un visa pour le Sri Lanka ?',
-      a: 'Les passeports français ont besoin d’une ETA avant le vol, uniquement sur eta.gov.lk. Depuis le 25 mai 2026 l’ETA touristique est gratuite 30 jours (double entrée). Les recherches « arrival card » visent cette démarche officielle, pas un site tiers.',
+      q: 'Un visa est nécessaire pour le Sri Lanka ?',
+      a: 'Les voyageurs français ont besoin d’une ETA avant le vol, à demander uniquement sur eta.gov.lk. Depuis le 25 mai 2026, l’ETA touristique est gratuite pour 30 jours avec double entrée. Les recherches « arrival card » concernent cette démarche officielle, pas un site tiers.',
       links: [{ pageId: 'guideVisa', label: 'Visa, ETA et arrival card' }],
     },
     {
-      q: 'Combien de temps dure le vol Paris à Sri Lanka ?',
-      a: 'Environ 10 à 12 heures en l’air. Des vols directs existent selon les dates ; beaucoup d’itinéraires correspondent dans le Golfe. Nous ne vendons pas de billets ; nous calons la première nuit sur l’arrivée réelle a CMB.',
+      q: 'Combien de temps dure le vol de Paris au Sri Lanka ?',
+      a: 'Environ 10 à 12 heures en l’air. Des vols directs existent selon les dates, et beaucoup d’itinéraires font escale dans le Golfe. Nous ne vendons pas de billets d’avion, mais nous organisons la première nuit selon votre arrivée réelle à CMB.',
       links: [{ pageId: 'marketFrance', label: 'Voyage depuis la France' }],
     },
     {
-      q: 'Quand partir / que visiter au Sri Lanka ?',
-      a: 'Quand partir sri lanka et quand aller au sri lanka : décembre à mars pour le sud et l’ouest. Que faire au sri lanka : rocher du lion sri lanka, kandy sri lanka, train, safari, plage. Météo sri lanka selon la côte.',
+      q: 'Quand partir et que visiter au Sri Lanka ?',
+      a: 'Le sud et l’ouest se visitent de décembre à mars. Parmi les incontournables, on compte Sigiriya (le rocher du Lion), Kandy, le train de Kandy à Ella, un safari et la plage. Le meilleur moment dépend de la côte que vous choisissez.',
       links: [{ pageId: 'guideBestTime', label: 'Quand partir' }],
     },
     {
-      q: 'Ou se trouve le Sri Lanka et quel est le cours euro ?',
+      q: 'Où se trouve le Sri Lanka et quelle est sa monnaie ?',
       a: 'Le Sri Lanka est une île de l’océan Indien, au sud de l’Inde. Sa monnaie est la roupie sri lankaise. Le taux de change varie chaque jour, vérifiez le cours avant votre voyage.',
       links: [{ pageId: 'marketFrance', label: 'Voyage depuis la France' }],
     },
     {
-      q: 'Pouvez vous personnaliser une lune de miel ou un circuit de luxe ?',
-      a: 'Chaque itinéraire Sundown Tours est sur mesure. Nous organisons hôtels de charme, diners privés, soins spa et surprises pour les lunes de miel et séjours de luxe.',
+      q: 'Vous pouvez personnaliser une lune de miel ou un circuit de luxe ?',
+      a: 'Chaque itinéraire Sundown Tours est sur mesure. Nous organisons hôtels de charme, dîners privés, soins spa et surprises pour les lunes de miel et les séjours de luxe.',
     },
     {
       q: 'Comment réserver un circuit privé avec Sundown Tours ?',
-      a: 'Parcourez nos circuits, choisissez une durée et envoyez une demande via le formulaire de contact ou WhatsApp. Nous répondons sous 24 heures avec une proposition sur mesure et des prix transparents.',
+      a: 'Parcourez nos circuits, choisissez une durée et envoyez une demande par le formulaire de contact ou par WhatsApp. Nous répondons sous 24 heures avec une proposition sur mesure et des prix clairs.',
       links: [{ pageId: 'contact', label: 'Nous contacter' }],
     },
   ],
@@ -1250,9 +1250,9 @@ const fr: HomeSeoContent = {
 
 const it: HomeSeoContent = {
   tag: 'GUIDA DI VIAGGIO',
-  title: 'Viaggio Sri Lanka: quando andare, tour privati e autista',
+  title: 'Tour privato in Sri Lanka con autista e guida',
   subtitle:
-    'Scritta dagli esperti locali di Sundown Tours Sri Lanka  autisti guida autorizzati, itinerari su misura e migliaia di viaggiatori soddisfatti da Italia, Svizzera e da tutta Europa dal 1992.',
+    'Come organizzare un tour in Sri Lanka: tour privati, escursioni giornaliere, safari, tour di lusso e viaggi su misura per chi viaggia da Italia, Svizzera e da tutta Europa, curati da esperti locali dal 1992.',
   tocLabel: 'In questa pagina',
   seeAlsoLabel: 'Vedi anche',
   toc: [
@@ -1262,11 +1262,11 @@ const it: HomeSeoContent = {
     { label: 'I nostri tour', anchor: 'tour-packages' },
     { label: 'Safari', anchor: 'wildlife-safaris' },
     { label: 'Triangolo culturale', anchor: 'cultural-triangle' },
-    { label: 'Regione del te', anchor: 'tea-country' },
+    { label: 'Regione del tè', anchor: 'tea-country' },
     { label: 'Spiagge', anchor: 'beaches' },
     { label: 'In famiglia', anchor: 'family-tours' },
     { label: 'Luna di miele', anchor: 'honeymoon' },
-    { label: 'Perche noi', anchor: 'why-choose-us' },
+    { label: 'Perché noi', anchor: 'why-choose-us' },
     { label: 'FAQ', anchor: 'faq-heading' },
   ],
   sections: [
@@ -1274,79 +1274,79 @@ const it: HomeSeoContent = {
       anchor: 'why-sri-lanka',
       heading: 'Perché visitare lo Sri Lanka?',
       intro: [
-        'Lo Sri Lanka è una delle isole più appaganti dell’Asia per i viaggiatori europei che cercano varietà senza lunghi voli interni. In un solo <strong>viaggio in Sri Lanka</strong> puoi salire su un’antica fortezza rocciosa all’alba, attraversare in treno piantagioni di te avvolte dalla nebbia, fare un safari ai leopardi e chiudere la settimana su una spiaggia di palme.',
-        'Essendo l’isola compatta, un <strong>tour privato in Sri Lanka</strong> ben pianificato collega il triangolo culturale, le montagne, i parchi nazionali e la costa sud in sette quattordici giorni, a un ritmo piacevole e sempre flessibile.',
-        'Lo Sri Lanka offre anche un ottimo rapporto qualità prezzo. Hotel di charme, cucina eccellente e fauna di livello mondiale sono accessibili a prezzi adatti sia alla fascia media sia ai <strong>tour di lusso in Sri Lanka</strong>, e il calore dell’accoglienza mette a proprio agio fin dall’arrivo.',
+        'Lo Sri Lanka è una delle isole più appaganti dell’Asia per i viaggiatori europei che cercano varietà senza lunghi voli interni. In un solo <strong>viaggio in Sri Lanka</strong> puoi salire a Sigiriya (la Rocca del Leone) all’alba, visitare <strong>Kandy</strong>, attraversare in treno le piantagioni di tè tra Kandy ed Ella, fare un safari a Yala e chiudere la settimana su una spiaggia della costa sud.',
+        'L’isola è compatta: un <strong>tour privato in Sri Lanka</strong> ben pianificato collega il triangolo culturale, le montagne, i parchi nazionali e la costa sud in sette o quattordici giorni, a un ritmo piacevole, senza fretta e sempre flessibile.',
+        'Lo Sri Lanka offre anche un ottimo rapporto qualità prezzo. Hotel di charme, cucina eccellente e fauna di livello mondiale sono accessibili a prezzi adatti sia alla fascia media sia ai <strong>tour di lusso in Sri Lanka</strong>, e il calore dell’accoglienza fa sentire a proprio agio chi arriva per la prima volta.',
       ],
       subsections: [{ heading: 'Cosa distingue lo Sri Lanka dalle altre mete asiatiche' }],
       cards: [
         { icon: 'fa-landmark', text: 'Otto siti UNESCO, tra cui Sigiriya, Kandy e il Forte di Galle.' },
-        { icon: 'fa-globe', text: 'Viaggi tutto l’anno  con due monsoni c’e sempre una costa soleggiata.' },
-        { icon: 'fa-route', text: 'Isola compatta: gran parte delle attrazioni e a tre cinque ore di strada.' },
-        { icon: 'fa-paw', text: 'Fauna eccezionale  elefanti, leopardi, balenottere azzurre e uccelli tropicali.' },
+        { icon: 'fa-globe', text: 'Si viaggia tutto l’anno: con due monsoni c’è sempre una costa soleggiata.' },
+        { icon: 'fa-route', text: 'Isola compatta: gran parte delle attrazioni è a tre o cinque ore di strada.' },
+        { icon: 'fa-paw', text: 'Fauna eccezionale: elefanti, leopardi, balenottere azzurre e uccelli tropicali.' },
         { icon: 'fa-utensils', text: 'Cucina autentica con spezie, cocco, pesce e verdure di montagna.' },
-        { icon: 'fa-car', text: 'Tour privati con autista guida dedicato  niente pullman affollati.' },
+        { icon: 'fa-car', text: 'Tour privati con autista guida dedicato e senza pullman affollati.' },
       ],
       cardCols: 2,
       seeAlso: [
         { pageId: 'destinations', label: 'Guida alle destinazioni' },
         { pageId: 'tours', label: 'I nostri tour in Sri Lanka' },
-        { pageId: 'marketItaly', label: 'Viaggio Sri Lanka dall’Italia' },
+        { pageId: 'marketItaly', label: 'Viaggio in Sri Lanka dall’Italia' },
       ],
     },
     {
       anchor: 'best-time',
       heading: 'Quando andare in Sri Lanka',
       intro: [
-        'Lo Sri Lanka si visita tutto l’anno. Poiché due monsoni interessano coste diverse in periodi diversi, quasi sempre una regione gode di clima ideale  l’importante e adattare l’itinerario alle tue date.',
+        'Lo Sri Lanka si visita tutto l’anno. Due monsoni interessano coste diverse in periodi diversi, quindi quasi sempre una regione gode di un clima ideale. L’importante è adattare l’itinerario alle tue date.',
       ],
       cards: [
-        { icon: 'fa-umbrella-beach', title: 'Coste ovest e sud', meta: 'Novembre to aprile', text: 'Alta stagione per il sole invernale. Colombo, Galle, Mirissa, Bentota e Hikkaduwa offrono mare calmo e sole.' },
-        { icon: 'fa-water', title: 'Costa est', meta: 'Maggio to settembre', text: 'Trincomalee, Pasikudah e Arugam Bay danno il meglio mentre altrove piove per il monsone di sud ovest.' },
+        { icon: 'fa-umbrella-beach', title: 'Coste ovest e sud', meta: 'Da novembre ad aprile', text: 'Alta stagione per il sole invernale. Colombo, Galle, Mirissa, Bentota e Hikkaduwa offrono mare calmo e sole.' },
+        { icon: 'fa-water', title: 'Costa est', meta: 'Da maggio a settembre', text: 'Trincomalee, Pasikudah e Arugam Bay danno il meglio mentre il monsone porta pioggia a ovest e a sud.' },
         { icon: 'fa-mountain', title: 'Montagne', meta: 'Tutto l’anno', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya e Dambulla si visitano tutto l’anno, con mattinate limpide.' },
       ],
       cardCols: 3,
       subsections: [
         {
-          heading: 'Coste ovest e sud (novembre a aprile)',
+          heading: 'Coste ovest e sud (da novembre ad aprile)',
           paras: [
-            'Alta stagione per chi cerca il sole invernale. La costa sud è ideale per spiagge, whale watching e per unire una gita a Galle con la fauna del sud. La maggior parte dei tour di 7 e 10 giorni segue questo periodo.',
+            'È l’alta stagione per chi cerca il sole invernale. La costa sud è ideale per spiagge, avvistamento delle balene e per unire una gita a Galle con la fauna del sud. La maggior parte dei tour da 7 a 10 giorni segue questo periodo.',
           ],
         },
         {
-          heading: 'Costa est (maggio a settembre)',
+          heading: 'Costa est (da maggio a settembre)',
           paras: [
-            'Mentre il monsone di sud ovest porta pioggia a Colombo e Galle, la costa est vive il suo clima migliore. Le famiglie in vacanza a luglio e agosto vi prolungano spesso il soggiorno balneare.',
+            'Mentre il monsone porta pioggia a Colombo e a Galle, la costa est vive il suo clima migliore. Le famiglie in vacanza a luglio e ad agosto spesso aggiungono qui qualche giorno di mare.',
           ],
         },
         {
           heading: 'Montagne e triangolo culturale',
           paras: [
-            'Kandy, Ella, Nuwara Eliya, Sigiriya e Dambulla si visitano tutto l’anno. Le mattine sono di solito limpide per salire a Sigiriya; i brevi acquazzoni pomeridiani raramente disturbano la giornata.',
+            'Kandy, Ella, Nuwara Eliya, Sigiriya e Dambulla si visitano tutto l’anno. Le mattine sono di solito limpide per salire a Sigiriya, e i brevi acquazzoni del pomeriggio raramente rovinano la giornata.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'guideBestTime', label: 'Quando andare / meteo' },
+        { pageId: 'guideBestTime', label: 'Quando andare e meteo' },
         { pageId: 'monthAugust', label: 'Sri Lanka ad agosto' },
         { pageId: 'galleDay', label: 'Escursione a Galle' },
       ],
     },
     {
       anchor: 'chauffeur-tours',
-      heading: 'Autista privato Sri Lanka e tour organizzato',
+      heading: 'Autista privato in Sri Lanka e tour organizzato',
       intro: [
-        'Un <strong>autista guida in Sri Lanka</strong> è molto più di un conducente: e il tuo organizzatore quotidiano, interprete culturale e sicurezza su strade sconosciute. Ogni tour privato Sundown Tours include un autista guida autorizzato ed esperto che parla un inglese chiaro (altre lingue su richiesta).',
-        'I viaggiatori europei apprezzano il comfort climatizzato, gli orari flessibili e la libertà di fermarsi per una foto, una piantagione di te o un tempio  non sei mai vincolato a un programma di gruppo.',
+        'Un <strong>autista guida in Sri Lanka</strong> è molto più di un conducente: organizza le tue giornate, ti racconta la cultura e ti dà sicurezza su strade sconosciute. Ogni tour privato Sundown Tours include un autista guida autorizzato ed esperto, che parla un inglese chiaro (altre lingue su richiesta).',
+        'I viaggiatori europei apprezzano il comfort dell’aria condizionata, gli orari flessibili e la libertà di fermarsi per una foto, una piantagione di tè o un tempio. Non sei mai vincolato a un programma di gruppo.',
       ],
       subsections: [{ heading: 'Cosa include un tour privato con autista?' }],
       list: [
         'Veicolo dedicato e autista guida autorizzato per tutto l’itinerario',
-        'Transfer aeroportuali a Colombo (CMB) o aeroporti regionali',
-        'Carburante, parcheggio e alloggio dell’autista, quotati in modo trasparente',
+        'Transfer da e per l’aeroporto di Colombo (CMB) o un altro aeroporto',
+        'Carburante, parcheggio e alloggio dell’autista, con un prezzo chiaro fin dall’inizio',
         'Conoscenza di strade, attrazioni, ristoranti e condizioni stagionali',
-        'Assistenza per check in, jeep per il safari e biglietti del treno',
-        'Un programma giornaliero flessibile  il ritmo lo decidi tu',
+        'Assistenza per il check in in hotel, le jeep per il safari e i biglietti del treno',
+        'Un programma giornaliero flessibile, in cui il ritmo lo decidi tu',
       ],
       seeAlso: [
         { pageId: 'about', label: 'Chi siamo' },
@@ -1355,68 +1355,68 @@ const it: HomeSeoContent = {
     },
     {
       anchor: 'tour-packages',
-      heading: 'Tour in Sri Lanka per ogni durata',
+      heading: 'Tour privati in Sri Lanka per ogni durata',
       intro: [
-        'La durata giusta del tuo <strong>tour in Sri Lanka</strong> dipende da quanto vuoi esplorare. Gli itinerari brevi vanno bene per chi torna o per vacanze al mare; i più lunghi uniscono cultura, fauna e relax senza fretta. Ogni tour e personalizzabile.',
+        'La durata giusta per il tuo <strong>tour in Sri Lanka</strong> dipende da quanto vuoi esplorare. Gli itinerari brevi vanno bene per chi ha poco tempo o torna per il mare, quelli più lunghi uniscono cultura, fauna e relax senza fretta. Ogni tour è privato e personalizzabile, non un pullman di gruppo.',
       ],
       cards: [
-        { icon: 'fa-clock', title: 'Tour brevi', meta: '4 to 6 giorni', text: 'Percorsi mirati: Sigiriya, Kandy, Ella e Yala.', linkPageId: 'tour4', linkLabel: 'Tour 4 giorni' },
-        { icon: 'fa-calendar-alt', title: 'Una settimana', meta: '7 to 8 giorni', text: 'La scelta più amata  triangolo culturale, regione del te, safari a Yala e spiagge.', linkPageId: 'tour7', linkLabel: 'Tour 7 giorni' },
-        { icon: 'fa-calendar-alt', title: 'Grandi tour', meta: '10+ giorni', text: 'Patrimonio del centro nord, più safari, trekking e giornate di mare rilassate.', linkPageId: 'tour10', linkLabel: 'Tour 10 giorni' },
+        { icon: 'fa-clock', title: 'Tour brevi', meta: 'Da 4 a 6 giorni', text: 'Percorsi mirati con Sigiriya, Kandy, Ella e Yala.', linkPageId: 'tour4', linkLabel: 'Tour di 4 giorni' },
+        { icon: 'fa-calendar-alt', title: 'Una settimana', meta: 'Da 7 a 8 giorni', text: 'La scelta più amata: triangolo culturale, regione del tè, safari a Yala e spiagge della costa sud.', linkPageId: 'tour7', linkLabel: 'Tour di 7 giorni' },
+        { icon: 'fa-calendar-alt', title: 'Grandi tour', meta: '10 giorni e più', text: 'Città antiche del nord, più safari, trekking in montagna e giornate di mare rilassate.', linkPageId: 'tour10', linkLabel: 'Tour di 10 giorni' },
       ],
       cardCols: 3,
       subsections: [
         {
-          heading: 'Tour brevi (4 a 6 giorni)',
+          heading: 'Tour brevi (da 4 a 6 giorni)',
           paras: [
-            'Ideali come estensione o per un viaggio mirato. Il tour di 4 giorni copre Sigiriya, Kandy, Ella e Yala; quello di 5 aggiunge tempo per i templi e il treno panoramico; le famiglie preferiscono spesso il ritmo più tranquillo dei 6 giorni.',
+            'Ideali per una breve vacanza o un viaggio mirato. Il tour di 4 giorni copre Sigiriya, Kandy, Ella e Yala. Quello di 5 giorni aggiunge tempo per i templi e il treno panoramico, e le famiglie preferiscono spesso il ritmo più tranquillo del tour privato di 6 giorni.',
           ],
         },
         {
-          heading: 'Una settimana (7 a 8 giorni)',
+          heading: 'Una settimana (da 7 a 8 giorni)',
           paras: [
-            'Il tour di 7 giorni e il più amato da chi ha una settimana, unendo cultura, regione del te, safari a Yala e spiagge. Quello di 8 giorni aggiunge Wilpattu e Hikkaduwa.',
+            'Il tour di 7 giorni è il più amato da chi ha una settimana di ferie: unisce cultura, regione del tè, safari e spiagge. Il tour privato di 8 giorni aggiunge più tempo per il safari e notti in più sulla costa sud.',
           ],
         },
         {
-          heading: 'Grandi tour (10+ giorni)',
+          heading: 'Grandi tour (10 giorni e più)',
           paras: [
-            'Un tour di 10 giorni permette i siti del centro nord, più safari, trekking in montagna e spiagge tranquille  amato da coppie in luna di miele e famiglie multigenerazionali.',
+            'Un tour di 10 giorni lascia il tempo di visitare le città antiche del nord, fare più safari, camminare in montagna e godersi spiagge tranquille. Piace alle coppie in luna di miele e alle famiglie di tre generazioni.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour5', label: 'Tour 5 giorni' },
-        { pageId: 'tour6', label: 'Tour privato 6 giorni' },
-        { pageId: 'tour8', label: 'Tour privato 8 giorni' },
+        { pageId: 'tour5', label: 'Tour di 5 giorni' },
+        { pageId: 'tour6', label: 'Tour privato di 6 giorni' },
+        { pageId: 'tour8', label: 'Tour privato di 8 giorni' },
         { pageId: 'tours', label: 'Tutti i tour' },
       ],
     },
     {
       anchor: 'wildlife-safaris',
-      heading: 'Safari & Parco Nazionale di Yala',
+      heading: 'Safari e Parco Nazionale di Yala',
       intro: [
-        'I <strong>safari in Sri Lanka</strong> sono un momento clou per gli amanti della natura. I parchi sono compatti rispetto alle riserve africane: leopardi, orsi labiati, elefanti, coccodrilli e centinaia di uccelli si osservano in mezza giornata di jeep.',
+        'I <strong>safari in Sri Lanka</strong> sono un momento clou per gli amanti della natura. I parchi sono compatti rispetto alle riserve africane: leopardi, orsi labiati, elefanti, coccodrilli e centinaia di specie di uccelli si osservano in una mezza giornata di jeep.',
       ],
       subsections: [
         {
-          heading: 'Safari a Yala  il regno del leopardo',
+          heading: 'Safari a Yala, il regno del leopardo',
           paras: [
-            'Il parco di Yala (blocco 1) ha una delle densità di leopardi più alte al mondo. Le uscite mattutine offrono luce e attività migliori. Il nostro tour Ella & Yala unisce paesaggi di montagna e safari  amato dai fotografi britannici e polacchi.',
+            'Il Parco Nazionale di Yala (blocco 1) ha una delle densità di leopardi più alte al mondo. Le uscite del mattino offrono luce e animali più attivi. Il nostro tour Ella e Yala unisce paesaggi di montagna e safari, ed è amato dai fotografi britannici e polacchi.',
           ],
         },
         {
           heading: 'Altri parchi per il safari',
           list: [
-            '<strong>Udawalawe</strong>  branchi di elefanti garantiti; ideale per famiglie',
-            '<strong>Wilpattu</strong>  territorio di leopardi più tranquillo; nel tour di 8 giorni',
-            '<strong>Minneriya / Kaudulla</strong>  raduni di elefanti (luglio a ottobre)',
-            '<strong>Bundala</strong>  uccelli di zone umide e migratori',
+            '<strong>Udawalawe</strong>: branchi di elefanti quasi sempre presenti, ideale per le famiglie',
+            '<strong>Wilpattu</strong>: territorio di leopardi più tranquillo, nel nostro tour di 7 giorni',
+            '<strong>Minneriya e Kaudulla</strong>: raduni stagionali di elefanti (da luglio a ottobre)',
+            '<strong>Bundala</strong>: zone umide e uccelli migratori',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour2ey', label: 'Tour 2 giorni Ella & Yala' },
+        { pageId: 'tour2ey', label: 'Tour di 2 giorni Ella e Yala' },
         { pageId: 'tours', label: 'Tour con safari' },
       ],
     },
@@ -1425,36 +1425,36 @@ const it: HomeSeoContent = {
       eyebrow: 'DESTINAZIONI',
       heading: 'Destinazioni più amate dello Sri Lanka',
       cards: [
-        { icon: 'fa-landmark', title: 'Sigiriya', text: 'La fortezza rocciosa più iconica, a 200 m sulla pianura.', linkPageId: 'sigiriyaDay', linkLabel: 'Escursione a Sigiriya' },
+        { icon: 'fa-landmark', title: 'Sigiriya', text: 'La fortezza rocciosa più famosa del Paese, alta 200 m.', linkPageId: 'sigiriyaDay', linkLabel: 'Escursione a Sigiriya' },
         { icon: 'fa-place-of-worship', title: 'Kandy', text: 'L’ultima capitale reale e il Tempio del Dente.', linkPageId: 'kandyDay', linkLabel: 'Escursione a Kandy' },
-        { icon: 'fa-train', title: 'Ella', text: 'Cuore delle montagne: trekking, caffè e il Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Escursione a Ella' },
-        { icon: 'fa-ship', title: 'Galle', text: 'Forte coloniale olandese UNESCO e mura al tramonto.', linkPageId: 'galleDay', linkLabel: 'Escursione a Galle' },
+        { icon: 'fa-train', title: 'Ella', text: 'Il cuore delle montagne: trekking, caffè e il Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Escursione a Ella' },
+        { icon: 'fa-ship', title: 'Galle', text: 'Un forte coloniale olandese UNESCO e le mura al tramonto.', linkPageId: 'galleDay', linkLabel: 'Escursione a Galle' },
       ],
       cardCols: 4,
     },
     {
       anchor: 'cultural-triangle',
-      heading: 'Il triangolo culturale: Sigiriya, Kandy & città antiche',
+      heading: 'Il triangolo culturale: Sigiriya, Kandy e le città antiche',
       intro: [
-        'Il triangolo culturale e il cuore storico dello Sri Lanka, imperdibile alla prima visita. Tra Kandy, Anuradhapura e Polonnaruwa trovi fortezze rocciose, templi rupestri, palazzi reali e tradizioni buddhiste vecchie di oltre due millenni.',
+        'Il triangolo culturale è il cuore storico dello Sri Lanka e una tappa imperdibile alla prima visita. Tra Kandy, Anuradhapura e Polonnaruwa trovi fortezze rocciose, templi rupestri, palazzi reali e tradizioni buddhiste che risalgono a più di duemila anni fa.',
       ],
       subsections: [
         {
-          heading: 'Fortezza di Sigiriya',
+          heading: 'La fortezza di Sigiriya',
           paras: [
-            'Alta 200 m sulla pianura, Sigiriya e il simbolo del Paese. Sali di primo mattino per affreschi, muro a specchio e vista sulla foresta dalla cima.',
+            'Alta 200 m sulla pianura, Sigiriya (la Rocca del Leone) è il simbolo del Paese. Sali di primo mattino, quando fa fresco, per vedere gli affreschi, il muro a specchio e la vista sulla foresta dalla cima. Il vicino Pidurangala Rock è il posto migliore per fotografare la fortezza al tramonto.',
           ],
         },
         {
-          heading: 'Kandy & il Tempio del Dente',
+          heading: 'Kandy e il Tempio del Dente',
           paras: [
-            'Kandy, ultima capitale reale, si affaccia su un lago tra le colline. Il Tempio del Dente e un luogo di pellegrinaggio vivo con puja quotidiane, spesso unito al giardino botanico di Peradeniya e a uno spettacolo di danza.',
+            'Kandy, l’ultima capitale reale, si affaccia su un lago tra le colline. Il Tempio del Dente è un luogo di pellegrinaggio vivo, con puja quotidiane, e spesso si visita insieme al giardino botanico di Peradeniya e a uno spettacolo di danza.',
           ],
         },
         {
-          heading: 'Anuradhapura & Polonnaruwa',
+          heading: 'Anuradhapura e Polonnaruwa',
           paras: [
-            'Queste città antiche offrono enormi stupa, sculture e rovine di monasteri. Nei tour più lunghi includiamo una visita in bici a Polonnaruwa  un piacere per gli appassionati di storia.',
+            'Queste città antiche offrono enormi stupa, sculture e rovine di monasteri. Nei tour più lunghi includiamo una visita in bici a Polonnaruwa, un piacere per gli appassionati di storia.',
           ],
         },
       ],
@@ -1465,48 +1465,48 @@ const it: HomeSeoContent = {
     },
     {
       anchor: 'tea-country',
-      heading: 'La regione del te & la stazione di Ella',
+      heading: 'La regione del tè e la stazione di Ella',
       intro: [
-        'Le montagne dello Sri Lanka  la storica regione del te di Ceylon  offrono temperature fresche, panorami spettacolari è uno dei viaggi in treno più belli al mondo. Nuwara Eliya sembra sorprendentemente europea; Ella e il centro di trekking, caffè e del Nine Arch Bridge.',
-        'Il treno da Kandy a Ella e tra le ferrovie più belle del mondo. Prenotiamo i posti quando possibile e organizziamo transfer privati se gli orari non coincidono con il tuo programma.',
+        'Le montagne dello Sri Lanka, la storica regione del tè di Ceylon, offrono temperature fresche, panorami spettacolari e uno dei viaggi in treno più belli del mondo. Nuwara Eliya sembra sorprendentemente europea, mentre Ella è il centro del trekking, dei caffè e del Nine Arch Bridge.',
+        'Il treno da Kandy a Ella, come il breve tratto da Nanu Oya a Ella, è tra le ferrovie più belle del mondo. Prenotiamo i posti quando possibile e organizziamo transfer privati se gli orari non coincidono con il tuo programma.',
       ],
       seeAlso: [
         { pageId: 'ellaDay', label: 'Escursione a Ella' },
-        { pageId: 'tour2ek', label: 'Tour 2 giorni Ella & Kandy' },
+        { pageId: 'tour2ek', label: 'Tour di 2 giorni Ella e Kandy' },
       ],
     },
     {
       anchor: 'beaches',
-      heading: 'Le spiagge & la costa sud dello Sri Lanka',
+      heading: 'Le spiagge e la costa sud dello Sri Lanka',
       intro: [
-        'Dopo cultura e safari, gran parte delle <strong>vacanze in Sri Lanka</strong> si chiude al mare. La costa sud unisce il Forte di Galle, il surf a Weligama e Mirissa, il nuoto tranquillo a Unawatuna e il whale watching da Mirissa (novembre a aprile).',
-        'Il Forte di Galle e una città fortificata UNESCO con edifici coloniali olandesi. Hikkaduwa e Bentota offrono resort per i <strong>tour di lusso</strong>; Tangalle e Mirissa sono ideali per soggiorni più intimi.',
+        'Dopo cultura e safari, gran parte delle <strong>vacanze in Sri Lanka</strong> si chiude al mare. La costa sud unisce il Forte di Galle, il surf a Weligama e a Hiriketiya, il nuoto tranquillo a Unawatuna e l’avvistamento delle balene da Mirissa (da novembre ad aprile).',
+        'Il Forte di Galle è una città fortificata UNESCO con edifici coloniali olandesi e boutique di charme. Hikkaduwa e Bentota offrono resort per i <strong>tour di lusso</strong>, mentre Tangalle e Mirissa sono ideali per soggiorni più intimi.',
       ],
       seeAlso: [
         { pageId: 'galleDay', label: 'Escursione al Forte di Galle' },
-        { pageId: 'testimonials', label: 'Leggi le recensioni' },
+        { pageId: 'testimonials', label: 'Leggi le recensioni dei viaggiatori' },
       ],
     },
     {
       anchor: 'luxury-tours',
-      heading: 'Tour di lusso & vacanze su misura',
+      heading: 'Tour di lusso e vacanze su misura',
       intro: [
-        'I <strong>tour di lusso in Sri Lanka</strong> puntano su privacy, spazio ed esperienze curate  ville di charme in montagna, suite fronte mare a Galle, jeep private per il safari e autisti guida attenti alle tue preferenze.',
-        'Progettiamo <strong>vacanze su misura</strong> con partner di lusso verificati e prezzi trasparenti  senza commissioni nascoste ne soste shopping obbligate.',
+        'I <strong>tour di lusso in Sri Lanka</strong> puntano su privacy, spazio ed esperienze curate: ville di charme in montagna, suite fronte mare vicino a Galle, jeep private per il safari e autisti guida attenti alle tue preferenze fin dal primo giorno.',
+        'Progettiamo <strong>vacanze su misura</strong> con hotel partner di fiducia e prezzi chiari, senza commissioni nascoste e senza soste shopping obbligate.',
       ],
       list: [
-        'Hotel 5 stelle e di charme alle migliori tariffe disponibili',
+        'Hotel 5 stelle e hotel di charme alle migliori tariffe disponibili',
         'Guide private per archeologia, birdwatching o fotografia',
-        'Flotta di lusso con SUV e van spaziosi per le famiglie',
-        'Organizzazione di occasioni speciali  anniversari, proposte di matrimonio',
+        'SUV e van spaziosi e climatizzati per coppie, famiglie e gruppi',
+        'Organizzazione di occasioni speciali, come anniversari, proposte di matrimonio e compleanni importanti',
       ],
     },
     {
       anchor: 'family-tours',
       heading: 'Viaggi in famiglia in Sri Lanka',
       intro: [
-        'Lo Sri Lanka è molto adatto alle famiglie. Le distanze sono gestibili, gli hotel offrono camere comunicanti e piscine, e i bambini amano orfanotrofi degli elefanti, vivai di tartarughe, giardini delle spezie e spiagge. I nostri <strong>viaggi in famiglia</strong> prevedono giorni di riposo e tratte più brevi.',
-        'Per le famiglie europee con bambini in eta scolare consigliamo sette dieci giorni  un itinerario tipo unisce Sigiriya, un safari in jeep, il treno Kandy a Ella e due o tre giorni di mare.',
+        'Lo Sri Lanka è molto adatto alle famiglie. Le distanze sono gestibili, gli hotel offrono camere comunicanti e piscine, e i bambini amano gli orfanotrofi degli elefanti, i centri per le tartarughe, i giardini delle spezie e le giornate al mare. Nei nostri <strong>viaggi in famiglia</strong> prevediamo giorni di riposo e tratte più brevi, così si rilassano anche i genitori.',
+        'Per le famiglie europee con bambini in età scolare consigliamo da sette a dieci giorni. Un itinerario tipo unisce Sigiriya, un safari in jeep, il treno da Kandy a Ella e due o tre giorni di mare.',
       ],
       seeAlso: [
         { pageId: 'tours', label: 'Tour adatti alle famiglie' },
@@ -1515,22 +1515,22 @@ const it: HomeSeoContent = {
     },
     {
       anchor: 'honeymoon',
-      heading: 'Luna di miele & fughe romantiche in Sri Lanka',
+      heading: 'Luna di miele e fughe romantiche in Sri Lanka',
       intro: [
-        'Per le coppie di Italia, Francia e Spagna, la <strong>luna di miele in Sri Lanka</strong> unisce avventura e intimità  alba a Sigiriya, cena a lume di candela in un bungalow tra le piantagioni, catamarano sulla costa sud e villa con piscina sull’oceano.',
-        'Su richiesta organizziamo fiori, torte sorpresa, spa di coppia e servizi fotografici. Gli itinerari luna di miele durano di solito otto quattordici giorni, a ritmo rilassato.',
+        'Per le coppie di Italia, Francia e Spagna, la <strong>luna di miele in Sri Lanka</strong> unisce avventura e romanticismo: l’alba a Sigiriya, una cena a lume di candela in un bungalow tra le piantagioni di tè, una crociera in catamarano sulla costa sud e una villa con piscina sull’oceano.',
+        'Su richiesta organizziamo fiori, torte a sorpresa, trattamenti spa di coppia e servizi fotografici. Gli itinerari per la luna di miele durano di solito da otto a quattordici giorni, con soggiorni rilassati di almeno due notti.',
       ],
-      seeAlso: [{ pageId: 'tour7', label: 'Idea luna di miele 7 giorni' }],
+      seeAlso: [{ pageId: 'tour7', label: 'Idea di luna di miele in 7 giorni' }],
     },
     {
       anchor: 'why-choose-us',
-      eyebrow: 'PERCHE NOI',
+      eyebrow: 'PERCHÉ NOI',
       heading: 'Esperti locali di fiducia dal 1992',
       cards: [
-        { icon: 'fa-clock', title: 'Dal 1992', text: 'Oltre trent’anni di servizio affidabile ai viaggiatori internazionali.' },
-        { icon: 'fa-user', title: 'Guide autorizzate', text: 'Autisti guida autorizzati con profonda conoscenza locale.' },
+        { icon: 'fa-clock', title: 'Dal 1992', text: 'Oltre trent’anni di servizio affidabile per i viaggiatori internazionali.' },
+        { icon: 'fa-user', title: 'Guide autorizzate', text: 'Autisti guida autorizzati, con una profonda conoscenza del territorio.' },
         { icon: 'fa-heart', title: 'Viaggiatori felici', text: 'Migliaia di viaggiatori soddisfatti da tutta Europa.' },
-        { icon: 'fa-map-marker-alt', title: 'Su misura', text: 'Ogni itinerario e personalizzato  mai tour in pullman standard.' },
+        { icon: 'fa-map-marker-alt', title: 'Su misura', text: 'Ogni itinerario è personalizzato, mai un tour in pullman standard.' },
       ],
       cardCols: 4,
       seeAlso: [
@@ -1542,30 +1542,30 @@ const it: HomeSeoContent = {
       anchor: 'europe-travellers',
       heading: 'Organizzare il viaggio in Sri Lanka dall’Europa',
       intro: [
-        'Voli diretti e con scalo collegano Colombo a Milano, Roma, Zurigo, Parigi, Madrid e altre città. La maggior parte dei viaggiatori europei arriva di notte e inizia il tour il mattino dopo  il tuo autista ti accoglie all’aeroporto Bandaranaike (CMB).',
+        'Voli diretti e con scalo collegano Colombo a molte città europee. La maggior parte dei viaggiatori europei arriva di notte e inizia il tour la mattina dopo. Il tuo autista guida ti accoglie all’aeroporto Bandaranaike (CMB).',
       ],
       subsections: [
         {
-          heading: 'Consigli utili per lo Sri Lanka',
+          heading: 'Consigli utili per viaggiare in Sri Lanka',
           list: [
-            'Abbigliamento leggero e traspirante, più uno strato per le mattine in montagna',
-            'Togliere le scarpe e coprire spalle e ginocchia nei templi buddhisti',
-            'Prenotare per tempo Sigiriya e il safari di Yala in alta stagione',
-            'Assaggiare hoppers, kottu roti e curry di pesce fresco',
-            'Portare crema solare e repellente per safari e cene serali',
-            'Conservare copie di passaporto e autorizzazione ETA',
+            'Porta abbigliamento leggero e traspirante, più uno strato per le mattine in montagna',
+            'Togli le scarpe e copri spalle e ginocchia nei templi buddhisti',
+            'Prenota per tempo Sigiriya e il safari di Yala in alta stagione',
+            'Assaggia hoppers, kottu roti e curry di pesce fresco, perché la cucina è un punto forte',
+            'Porta crema solare e repellente per le zanzare per il safari e le cene serali',
+            'Conserva copie del passaporto e dell’autorizzazione ETA',
           ],
         },
         {
-          heading: 'Visto (ETA) per i cittadini europei',
+          heading: 'Visto e ETA per i cittadini europei',
           paras: [
-            'La maggior parte dei cittadini europei necessità di un’autorizzazione elettronica di viaggio (ETA) prima dell’arrivo. Richiedila online almeno 24 a 48 ore prima della partenza e conserva approvazione e numero di riferimento. I bambini necessitano di un proprio ETA.',
+            'La maggior parte dei cittadini europei ha bisogno di un’autorizzazione elettronica di viaggio (ETA) prima dell’arrivo. Per chi viaggia da Italia, Svizzera e da molti altri Paesi l’ETA turistica è gratuita dal 25 maggio 2026 e vale 30 giorni. Richiedila online prima della partenza e conserva l’approvazione e il numero di riferimento. I bambini hanno bisogno di una ETA personale.',
           ],
         },
         {
           heading: 'Lo Sri Lanka è sicuro per i turisti?',
           paras: [
-            'Lo Sri Lanka e generalmente sicuro e accogliente; milioni di visitatori vi si recano ogni anno senza problemi. Viaggiare con un autista guida affidabile di un operatore affermato elimina gran parte delle preoccupazioni su trasporti, prezzi e organizzazione.',
+            'Lo Sri Lanka è generalmente sicuro e accogliente, e ogni anno milioni di visitatori vi si recano. Viaggiare con un autista guida autorizzato di un operatore affermato elimina gran parte delle preoccupazioni su trasporti, prezzi e organizzazione.',
           ],
         },
       ],
@@ -1581,96 +1581,96 @@ const it: HomeSeoContent = {
   faqs: [
     {
       q: 'Di quanti giorni ho bisogno per un tour in Sri Lanka?',
-      a: 'Sette dieci giorni vanno bene per la maggior parte dei primi visitatori europei. Un tour di 7 giorni copre cultura, montagne, safari e spiagge; quattordici giorni permettono nord, est e costa sud di lusso senza fretta.',
+      a: 'Da sette a dieci giorni vanno bene per la maggior parte di chi viene per la prima volta dall’Europa. Un tour di 7 giorni copre cultura, montagne, safari e spiagge, mentre quattordici giorni lasciano il tempo di visitare il nord, la costa est e di fermarsi più a lungo sulla costa sud.',
     },
     {
-      q: 'Che differenza c’e tra un tour di gruppo e un tour privato?',
-      a: 'Un tour privato ti offre veicolo e autista guida dedicati: scegli tu orari, soste e hotel. I tour in pullman seguono programmi fissi. Sundown Tours si dedica esclusivamente al viaggio privato su misura.',
+      q: 'Che differenza c’è tra un tour di gruppo e un tour privato?',
+      a: 'Un tour privato ti offre veicolo e autista guida dedicati, e scegli tu orari, soste e hotel. I tour in pullman seguono programmi fissi. Sundown Tours organizza viaggi privati su misura.',
     },
     {
-      q: 'Vale la pena un autista guida in Sri Lanka?',
-      a: 'Si. Condizioni stradali, svolte non segnalate e traffico rendono stressante guidare da soli. Una guida autorizzata fa risparmiare tempo, racconta la cultura, gestisce i biglietti è adatta l’itinerario al meteo.',
+      q: 'Vale la pena avere un autista guida in Sri Lanka?',
+      a: 'Sì. Condizioni stradali, svolte non segnalate e traffico rendono stressante guidare da soli. Un autista guida autorizzato fa risparmiare tempo, racconta la cultura, gestisce i biglietti e adatta l’itinerario al meteo.',
     },
     {
       q: 'Qual è il periodo migliore per un safari a Yala?',
-      a: 'Il blocco 1 di Yala è aperto tutto l’anno; nei mesi secchi (febbraio a luglio) e più facile avvistare i leopardi, perché gli animali si radunano vicino all’acqua. Preferisci i safari mattutini per fresco e luce migliore.',
+      a: 'Yala di solito è aperto tutto l’anno, tranne una breve chiusura annuale, spesso intorno a settembre. La stagione secca, da maggio a settembre, rende più facile avvistare i leopardi, perché gli animali si radunano vicino all’acqua. Controlla gli avvisi del parco prima di prenotare e preferisci i safari del mattino per il fresco e la luce migliore.',
     },
     {
       q: 'I tour sono adatti alle famiglie con bambini?',
-      a: 'Assolutamente. Tratte più brevi, piscine, orfanotrofi di elefanti, vivai di tartarughe e spiagge tengono impegnati i bambini. Pianifichiamo tour familiari con ritmo flessibile e ristoranti adatti.',
+      a: 'Sì. Tratte più brevi, piscine, orfanotrofi degli elefanti, centri per le tartarughe e spiagge tengono impegnati i bambini. Pianifichiamo i tour in famiglia con un ritmo flessibile e ristoranti adatti ai più piccoli.',
     },
     {
       q: 'Serve un visto per lo Sri Lanka?',
-      a: 'Il passaporto italiano richiede un’ETA prima del volo, solo su eta.gov.lk. Dal 25 maggio 2026 l’ETA turistica è gratuita 30 giorni (doppio ingresso) per 40 Paesi tra cui l’Italia. Va comunque richiesta in anticipo.',
+      a: 'Chi ha il passaporto italiano deve richiedere una ETA prima del volo, solo su eta.gov.lk. Dal 25 maggio 2026 l’ETA turistica è gratuita per 30 giorni con doppio ingresso, e l’Italia è tra i 40 Paesi inclusi. Va comunque richiesta in anticipo.',
       links: [{ pageId: 'guideVisa', label: 'Visto e ETA' }],
     },
     {
       q: 'Quanto dura il volo da Milano allo Sri Lanka?',
-      a: 'Di solito circa 10 a 13 ore in aria più uno scalo (Doha, Dubai, Abu Dhabi o Istanbul). Non vendiamo biglietti; caliamo la prima notte sull’arrivo reale a CMB.',
+      a: 'Di solito circa 10 o 13 ore in aria, più uno scalo (Doha, Dubai, Abu Dhabi o Istanbul). Non vendiamo biglietti aerei, ma organizziamo la prima notte in base al tuo arrivo reale a CMB.',
       links: [{ pageId: 'marketItaly', label: 'Viaggio dall’Italia' }],
     },
     {
       q: 'Quando andare in Sri Lanka e qual è il periodo migliore?',
-      a: 'Dicembre a marzo per mare ovest e sud. Maggio a settembre (Sri Lanka ad agosto) spesso meglio per costa est, Triangolo Culturale e safari di stagione secca. Due monsoni: adattate la costa alle date.',
-      links: [{ pageId: 'guideBestTime', label: 'Quando andare / meteo' }],
+      a: 'Da dicembre a marzo per il mare a ovest e a sud. Da maggio a settembre (anche ad agosto) spesso è meglio la costa est, con il Triangolo Culturale e i safari della stagione secca. Con due monsoni, scegli la costa in base alle tue date.',
+      links: [{ pageId: 'guideBestTime', label: 'Quando andare e meteo' }],
     },
     {
       q: 'Cosa vedere in Sri Lanka al primo viaggio?',
-      a: 'Lion Rock (Sigiriya), Kandy, treno per Ella, un safari (Yala, Udawalawe, Wilpattu o Minneriya) e mare a Mirissa, Weligama o Galle. Sette dieci giorni privati coprono questo.',
+      a: 'Sigiriya (la Rocca del Leone), Kandy, il treno per Ella, un safari (Yala, Udawalawe, Wilpattu o Minneriya) e il mare a Mirissa, Weligama o Galle. Da sette a dieci giorni di tour privato coprono tutto questo.',
       links: [{ pageId: 'marketItaly', label: 'Itinerario dall’Italia' }],
     },
     {
       q: 'Come viaggiare sicuri in Sri Lanka?',
-      a: 'Precauzioni standard su strada e truffe ai siti. Consultate gli avvisi MAECI «Viaggiare Sicuri»; la nostra guida pratica non sostituisce quel sito. Un autista guida riduce i rischi di trasporto.',
+      a: 'Servono le normali precauzioni su strada e contro le truffe nei siti turistici. Consulta gli avvisi del sito «Viaggiare Sicuri» del Ministero degli Esteri: la nostra guida pratica non lo sostituisce. Un autista guida riduce i rischi legati ai trasporti.',
       links: [{ pageId: 'guideSafety', label: 'Viaggiare sicuri' }],
     },
     {
       q: 'Potete personalizzare una luna di miele o un tour di lusso?',
-      a: 'Ogni itinerario Sundown Tours e su misura. Organizziamo hotel di charme, cene private, trattamenti spa e sorprese speciali per lune di miele e vacanze di lusso.',
+      a: 'Ogni itinerario Sundown Tours è su misura. Organizziamo hotel di charme, cene private, trattamenti spa e sorprese speciali per lune di miele e vacanze di lusso.',
     },
     {
       q: 'Come prenoto un tour privato con Sundown Tours?',
-      a: 'Sfoglia i nostri tour, scegli una durata e invia una richiesta tramite il modulo di contatto o WhatsApp. Rispondiamo entro 24 ore con una proposta su misura e prezzi trasparenti.',
+      a: 'Sfoglia i nostri tour, scegli una durata e invia una richiesta con il modulo di contatto o su WhatsApp. Rispondiamo entro 24 ore con una proposta su misura e prezzi chiari.',
       links: [{ pageId: 'contact', label: 'Contattaci' }],
     },
   ],
 };
 
 const es: HomeSeoContent = {
-  tag: 'GUIA DE VIAJE',
-  title: 'Viajes a Sri Lanka, paquetes vacacionales y conductor privado',
+  tag: 'GUÍA DE VIAJE',
+  title: 'Circuito privado por Sri Lanka con chofer guía y viajes a medida',
   subtitle:
     'Escrita por los expertos locales de Sundown Tours Sri Lanka: choferes guía autorizados, itinerarios a medida y miles de viajeros satisfechos de España, América Latina y toda Europa desde 1992.',
-  tocLabel: 'En esta pagina',
-  seeAlsoLabel: 'Ver tambien',
+  tocLabel: 'En esta página',
+  seeAlsoLabel: 'Ver también',
   toc: [
-    { label: 'Por que Sri Lanka', anchor: 'why-sri-lanka' },
-    { label: 'Cuando viajar', anchor: 'best-time' },
+    { label: 'Por qué Sri Lanka', anchor: 'why-sri-lanka' },
+    { label: 'Cuándo viajar', anchor: 'best-time' },
     { label: 'Circuitos privados', anchor: 'chauffeur-tours' },
     { label: 'Nuestros circuitos', anchor: 'tour-packages' },
     { label: 'Safaris', anchor: 'wildlife-safaris' },
-    { label: 'Triangulo cultural', anchor: 'cultural-triangle' },
-    { label: 'Pais del te', anchor: 'tea-country' },
+    { label: 'Triángulo cultural', anchor: 'cultural-triangle' },
+    { label: 'País del té', anchor: 'tea-country' },
     { label: 'Playas', anchor: 'beaches' },
     { label: 'En familia', anchor: 'family-tours' },
     { label: 'Luna de miel', anchor: 'honeymoon' },
-    { label: 'Por que elegirnos', anchor: 'why-choose-us' },
+    { label: 'Por qué elegirnos', anchor: 'why-choose-us' },
     { label: 'FAQ', anchor: 'faq-heading' },
   ],
   sections: [
     {
       anchor: 'why-sri-lanka',
-      heading: 'Por que visitar Sri Lanka?',
+      heading: '¿Por qué visitar Sri Lanka?',
       intro: [
-        'Sri Lanka es uno de los destinos insulares más gratificantes de Asia para los viajeros europeos que buscan variedad sin largos vuelos internos. En un solo <strong>viaje a Sri Lanka</strong> subis a Sigiriya al amanecer, visitais <strong>kandy sri lanka</strong> y <strong>ella sri lanka</strong>, haceis <strong>safari sri lanka</strong> y cerrais la semana en <strong>playas sri lanka</strong>.',
-        'Como la isla es compacta, un <strong>circuito privado por Sri Lanka</strong> bien planificado une el triángulo cultural, la montaña, los parques nacionales y la costa sur en siete a catorce días, a un ritmo cómodo y siempre flexible.',
-        'Sri Lanka ofrece además una excelente relación calidad precio. Hoteles con encanto, buena gastronomía y fauna de primer nivel a precios adecuados tanto para viajes de gama media como para <strong>circuitos de lujo por Sri Lanka</strong>, y la calidez de su gente hace sentir bienvenido desde la llegada.',
+        'Sri Lanka es uno de los destinos insulares más gratificantes de Asia para los viajeros europeos que buscan variedad sin largos vuelos internos. En un solo <strong>viaje a Sri Lanka</strong> subes a Sigiriya al amanecer, visitas <strong>Kandy</strong> y <strong>Ella</strong>, haces un <strong>safari</strong> y cierras la semana en las <strong>playas de Sri Lanka</strong>.',
+        'Como la isla es compacta, un <strong>circuito privado por Sri Lanka</strong> bien planificado une el triángulo cultural, la montaña, los parques nacionales y la costa sur en un viaje de siete a catorce días, a un ritmo cómodo y siempre flexible.',
+        'Sri Lanka ofrece además una excelente relación entre calidad y precio. Hoteles con encanto, buena gastronomía y fauna de primer nivel a precios adecuados tanto para viajes de gama media como para <strong>circuitos de lujo por Sri Lanka</strong>, y la calidez de su gente te hace sentir bienvenido desde la llegada.',
       ],
-      subsections: [{ heading: 'Que diferencia a Sri Lanka de otros destinos asiáticos' }],
+      subsections: [{ heading: '¿Qué diferencia a Sri Lanka de otros destinos asiáticos?' }],
       cards: [
         { icon: 'fa-landmark', text: 'Ocho sitios Patrimonio de la Humanidad, entre ellos Sigiriya, Kandy y el Fuerte de Galle.' },
-        { icon: 'fa-globe', text: 'Viajes todo el año: con dos monzones siempre hay una costa soleada.' },
-        { icon: 'fa-route', text: 'Isla compacta: la mayoría de lugares están a tres o cinco horas por carretera.' },
+        { icon: 'fa-globe', text: 'Se viaja todo el año: con dos monzones siempre hay una costa soleada.' },
+        { icon: 'fa-route', text: 'Isla compacta: la mayoría de lugares están de tres a cinco horas por carretera.' },
         { icon: 'fa-paw', text: 'Fauna excepcional: elefantes, leopardos, ballenas azules y aves tropicales.' },
         { icon: 'fa-utensils', text: 'Cocina auténtica con especias, coco, marisco y verduras de montaña.' },
         { icon: 'fa-car', text: 'Circuitos privados con chofer guía propio, sin autobuses abarrotados.' },
@@ -1684,14 +1684,14 @@ const es: HomeSeoContent = {
     },
     {
       anchor: 'best-time',
-      heading: 'Cuando viajar a Sri Lanka',
+      heading: 'Cuándo viajar a Sri Lanka',
       intro: [
         'Sri Lanka se visita todo el año. Como dos monzones afectan a costas distintas en momentos distintos, casi siempre hay una región con clima ideal; la clave es adaptar el itinerario a tus fechas.',
       ],
       cards: [
         { icon: 'fa-umbrella-beach', title: 'Costas oeste y sur', meta: 'Noviembre a abril', text: 'Temporada alta para el sol de invierno. Colombo, Galle, Mirissa, Bentota y Hikkaduwa con mar en calma y sol.' },
         { icon: 'fa-water', title: 'Costa este', meta: 'Mayo a septiembre', text: 'Trincomalee, Pasikudah y Arugam Bay dan su mejor clima mientras el monzón del suroeste trae lluvia en otras zonas.' },
-        { icon: 'fa-mountain', title: 'Montana', meta: 'Todo el ano', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya y Dambulla se visitan todo el año, con mañanas despejadas.' },
+        { icon: 'fa-mountain', title: 'Montaña', meta: 'Todo el año', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya y Dambulla se visitan todo el año, con mañanas despejadas.' },
       ],
       cardCols: 3,
       subsections: [
@@ -1708,33 +1708,33 @@ const es: HomeSeoContent = {
           ],
         },
         {
-          heading: 'Montana y triangulo cultural',
+          heading: 'Montaña y triángulo cultural',
           paras: [
             'Kandy, Ella, Nuwara Eliya, Sigiriya y Dambulla funcionan todo el año. Las mañanas suelen estar despejadas para subir a Sigiriya; los chubascos de tarde rara vez estropean el día.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'galleDay', label: 'Excursion a Galle' },
-        { pageId: 'ellaDay', label: 'Excursion a Ella' },
+        { pageId: 'galleDay', label: 'Excursión a Galle' },
+        { pageId: 'ellaDay', label: 'Excursión a Ella' },
         { pageId: 'guideBestTime', label: 'Mejor época para viajar a Sri Lanka' },
       ],
     },
     {
       anchor: 'chauffeur-tours',
-      heading: 'Conductor privado Sri Lanka y chofer guía en español',
+      heading: 'Circuito privado con chofer guía por Sri Lanka',
       intro: [
-        'Un <strong>chofer guía en Sri Lanka</strong> es mucho más que un conductor: es tu organizador diario, interprete cultural y seguridad en carreteras desconocidas. Cada circuito privado de Sundown Tours incluye un chofer guía autorizado y experimentado que habla un inglés claro (otros idiomas bajo petición).',
-        'Los viajeros europeos valoran el confort del aire acondicionado, los horarios flexibles y la libertad de parar para una foto, una plantación de te o un templo; nunca estas atado a un programa de grupo.',
+        'Un <strong>chofer guía en Sri Lanka</strong> es mucho más que un conductor: es tu organizador diario, intérprete cultural y seguridad en carreteras desconocidas. Cada circuito privado de Sundown Tours incluye un chofer guía autorizado y experimentado que habla un inglés claro (otros idiomas bajo petición).',
+        'Los viajeros europeos valoran el confort del aire acondicionado, los horarios flexibles y la libertad de parar para una foto, una plantación de té o un templo; nunca estás atado a un programa de grupo.',
       ],
-      subsections: [{ heading: 'Que incluye un circuito privado con chofer?' }],
+      subsections: [{ heading: '¿Qué incluye un circuito privado con chofer?' }],
       list: [
         'Vehículo propio y chofer guía autorizado para todo el itinerario',
         'Traslados de aeropuerto en Colombo (CMB) o aeropuertos regionales',
         'Combustible, aparcamiento y alojamiento del chofer, con precio transparente',
         'Conocimiento de carreteras, lugares, restaurantes y condiciones de temporada',
-        'Ayuda con el check in, los jeeps de safari y los billetes de tren',
-        'Un programa diario flexible: tu marcas el ritmo',
+        'Ayuda con la entrada en los hoteles, los jeeps de safari y los billetes de tren',
+        'Un programa diario flexible: tú marcas el ritmo',
       ],
       seeAlso: [
         { pageId: 'about', label: 'Sobre Sundown Tours' },
@@ -1745,12 +1745,12 @@ const es: HomeSeoContent = {
       anchor: 'tour-packages',
       heading: 'Circuitos por Sri Lanka para cada duración',
       intro: [
-        'La duración ideal de tu <strong>circuito por Sri Lanka</strong> depende de cuanto quieras explorar. Los itinerarios cortos van bien para repetidores o viajes de playa; los más largos combinan cultura, fauna y descanso sin prisas. Todos son personalizables.',
+        'La duración ideal de tu <strong>circuito por Sri Lanka</strong> depende de cuánto quieras explorar. Los itinerarios cortos van bien para repetidores o viajes de playa; los más largos combinan cultura, fauna y descanso sin prisas. Todos son personalizables.',
       ],
       cards: [
-        { icon: 'fa-clock', title: 'Circuitos cortos', meta: '4 to 6 dias', text: 'Rutas centradas: Sigiriya, Kandy, Ella y Yala.', linkPageId: 'tour4', linkLabel: 'Circuito 4 dias' },
-        { icon: 'fa-calendar-alt', title: 'Una semana', meta: '7 to 8 dias', text: 'La opción más popular: triángulo cultural, país del te, safari en Yala y playas.', linkPageId: 'tour7', linkLabel: 'Circuito 7 dias' },
-        { icon: 'fa-calendar-alt', title: 'Grandes circuitos', meta: '10+ dias', text: 'Patrimonio del centro norte, varios safaris, senderismo y playas relajadas.', linkPageId: 'tour10', linkLabel: 'Circuito 10 dias' },
+        { icon: 'fa-clock', title: 'Circuitos cortos', meta: 'De 4 a 6 días', text: 'Rutas centradas: Sigiriya, Kandy, Ella y Yala.', linkPageId: 'tour4', linkLabel: 'Circuito de 4 días' },
+        { icon: 'fa-calendar-alt', title: 'Una semana', meta: 'De 7 a 8 días', text: 'La opción más popular: triángulo cultural, país del té, safari en Wilpattu y Yala, y playas.', linkPageId: 'tour7', linkLabel: 'Circuito de 7 días' },
+        { icon: 'fa-calendar-alt', title: 'Grandes circuitos', meta: 'Más de 10 días', text: 'Patrimonio del centro norte, varios safaris, senderismo y playas relajadas.', linkPageId: 'tour10', linkLabel: 'Circuito de 10 días' },
       ],
       cardCols: 3,
       subsections: [
@@ -1763,20 +1763,20 @@ const es: HomeSeoContent = {
         {
           heading: 'Una semana (7 a 8 días)',
           paras: [
-            'El circuito de 7 días es el más popular para quienes tienen una semana, con cultura, país del te, safari en Yala y playas. El de 8 días añade Wilpattu y Hikkaduwa.',
+            'El circuito de 7 días es el más popular para quienes tienen una semana, con cultura, país del té, safari en Wilpattu y Yala, y playas. El de 8 días suma Hikkaduwa y más tiempo de playa.',
           ],
         },
         {
-          heading: 'Grandes circuitos (10+ dias)',
+          heading: 'Grandes circuitos (más de 10 días)',
           paras: [
             'Un circuito de 10 días permite los sitios del centro norte, varios safaris, senderismo de montaña y playas tranquilas; muy popular entre parejas en luna de miel y familias multigeneracionales.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour5', label: 'Circuito 5 dias' },
-        { pageId: 'tour6', label: 'Circuito privado 6 dias' },
-        { pageId: 'tour8', label: 'Circuito privado 8 dias' },
+        { pageId: 'tour5', label: 'Circuito de 5 días' },
+        { pageId: 'tour6', label: 'Circuito privado de 6 días' },
+        { pageId: 'tour8', label: 'Circuito privado de 8 días' },
         { pageId: 'tours', label: 'Todos los circuitos' },
       ],
     },
@@ -1790,21 +1790,21 @@ const es: HomeSeoContent = {
         {
           heading: 'Safari en Yala, el reino del leopardo',
           paras: [
-            'El parque de Yala (bloque 1) tiene una de las mayores densidades de leopardos del mundo. Las salidas de la mañana ofrecen mejor luz y actividad animal. Nuestro circuito Ella y Yala combina paisajes de montaña y safari; favorito de fotógrafos británicos y polacos.',
+            'El bloque 1 del parque de Yala tiene una de las mayores densidades de leopardos del mundo. Las salidas de la mañana ofrecen mejor luz y actividad animal. Nuestro circuito Ella y Yala combina paisajes de montaña y safari; muy elegido por fotógrafos de naturaleza.',
           ],
         },
         {
           heading: 'Otros parques para safari',
           list: [
             '<strong>Udawalawe</strong>: manadas de elefantes garantizadas; ideal en familia',
-            '<strong>Wilpattu</strong>: territorio de leopardos más tranquilo; en el circuito de 8 días',
+            '<strong>Wilpattu</strong>: territorio de leopardos más tranquilo; en el circuito de 7 días',
             '<strong>Minneriya / Kaudulla</strong>: concentraciones de elefantes (julio a octubre)',
             '<strong>Bundala</strong>: aves de humedal y migratorias',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour2ey', label: 'Circuito 2 días Ella y Yala' },
+        { pageId: 'tour2ey', label: 'Circuito de 2 días a Ella y Yala' },
         { pageId: 'tours', label: 'Circuitos con safari' },
       ],
     },
@@ -1813,10 +1813,10 @@ const es: HomeSeoContent = {
       eyebrow: 'DESTINOS',
       heading: 'Destinos más populares de Sri Lanka',
       cards: [
-        { icon: 'fa-landmark', title: 'Sigiriya', text: 'La fortaleza rocosa más icónica, a 200 m sobre la llanura.', linkPageId: 'sigiriyaDay', linkLabel: 'Excursion a Sigiriya' },
-        { icon: 'fa-place-of-worship', title: 'Kandy', text: 'La última capital real y el Templo del Diente.', linkPageId: 'kandyDay', linkLabel: 'Excursion a Kandy' },
-        { icon: 'fa-train', title: 'Ella', text: 'Corazón de la montaña: senderismo, cafés y el Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Excursion a Ella' },
-        { icon: 'fa-ship', title: 'Galle', text: 'Fuerte colonial holandés Patrimonio de la Humanidad y murallas al atardecer.', linkPageId: 'galleDay', linkLabel: 'Excursion a Galle' },
+        { icon: 'fa-landmark', title: 'Sigiriya', text: 'La fortaleza rocosa más icónica, a 200 m sobre la llanura.', linkPageId: 'sigiriyaDay', linkLabel: 'Excursión a Sigiriya' },
+        { icon: 'fa-place-of-worship', title: 'Kandy', text: 'La última capital real y el Templo del Diente.', linkPageId: 'kandyDay', linkLabel: 'Excursión a Kandy' },
+        { icon: 'fa-train', title: 'Ella', text: 'Corazón de la montaña: senderismo, cafés y el Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Excursión a Ella' },
+        { icon: 'fa-ship', title: 'Galle', text: 'Fuerte colonial holandés Patrimonio de la Humanidad y murallas al atardecer.', linkPageId: 'galleDay', linkLabel: 'Excursión a Galle' },
       ],
       cardCols: 4,
     },
@@ -1830,13 +1830,13 @@ const es: HomeSeoContent = {
         {
           heading: 'Fortaleza de Sigiriya',
           paras: [
-            'A 200 m sobre la llanura, Sigiriya es el símbolo del país. Sube temprano por la mañana para ver los frescos, el muro espejo y las vistas de la selva desde la cima.',
+            'A 200 m sobre la llanura, Sigiriya es el símbolo del país. Sube temprano para ver los frescos, el muro espejo y las vistas de la selva desde la cima. Para ver Sigiriya al atardecer, sube a Pidurangala.',
           ],
         },
         {
           heading: 'Kandy y el Templo del Diente',
           paras: [
-            'Kandy sri lanka, última capital real, se asoma a un lago rodeado de colinas. El Templo del Diente es un lugar de peregrinación vivo con ceremonias puja diarias, a menudo combinado con el jardín botánico de Peradeniya y un espectáculo de danza. Casi todo viaje a sri lanka duerme aqui una noche.',
+            'Kandy, última capital real, se asoma a un lago rodeado de colinas. El Templo del Diente es un lugar de peregrinación vivo con ceremonias puja diarias, a menudo combinado con el jardín botánico de Peradeniya y un espectáculo de danza. Casi todos los viajes a Sri Lanka incluyen aquí una noche.',
           ],
         },
         {
@@ -1847,20 +1847,20 @@ const es: HomeSeoContent = {
         },
       ],
       seeAlso: [
-        { pageId: 'sigiriyaDay', label: 'Excursion a Sigiriya' },
-        { pageId: 'kandyDay', label: 'Excursion a Kandy' },
+        { pageId: 'sigiriyaDay', label: 'Excursión a Sigiriya' },
+        { pageId: 'kandyDay', label: 'Excursión a Kandy' },
       ],
     },
     {
       anchor: 'tea-country',
-      heading: 'El país del te y la estación de Ella',
+      heading: 'El país del té y la estación de Ella',
       intro: [
-        'La montaña de Sri Lanka, el histórico país del te de Ceilán, ofrece temperaturas frescas, miradores espectaculares y uno de los viajes en tren más bellos del mundo. Nuwara Eliya parece sorprendentemente europea; Ella es el centro de senderismo, cafés y el Nine Arch Bridge.',
+        'La montaña de Sri Lanka, el histórico país del té de Ceilán, ofrece temperaturas frescas, miradores espectaculares y uno de los viajes en tren más bellos del mundo. Nuwara Eliya parece sorprendentemente europea; Ella es el centro de senderismo, cafés y el Nine Arch Bridge.',
         'El tren de Kandy a Ella figura entre las rutas ferroviarias más bonitas del planeta. Reservamos asientos cuando es posible y organizamos traslados privados si los horarios no encajan con tu plan.',
       ],
       seeAlso: [
-        { pageId: 'ellaDay', label: 'Excursion a Ella' },
-        { pageId: 'tour2ek', label: 'Circuito 2 días Ella y Kandy' },
+        { pageId: 'ellaDay', label: 'Excursión a Ella' },
+        { pageId: 'tour2ek', label: 'Circuito de 2 días a Ella y Kandy' },
       ],
     },
     {
@@ -1898,25 +1898,25 @@ const es: HomeSeoContent = {
       ],
       seeAlso: [
         { pageId: 'tours', label: 'Circuitos para familias' },
-        { pageId: 'guides', label: 'Guias de viaje' },
+        { pageId: 'guides', label: 'Guías de viaje' },
       ],
     },
     {
       anchor: 'honeymoon',
       heading: 'Luna de miel y escapadas románticas en Sri Lanka',
       intro: [
-        'Para parejas de España, Italia y Francia, la <strong>luna de miel en Sri Lanka</strong> combina aventura e intimidad: amanecer en Sigiriya, cena a la luz de las velas en un bungalo de plantación, catamaran por la costa sur y villa con piscina frente al océano.',
+        'Para parejas de España y de toda Europa, la <strong>luna de miel en Sri Lanka</strong> combina aventura e intimidad: amanecer en Sigiriya, cena a la luz de las velas en un bungaló de plantación, catamarán por la costa sur y villa con piscina frente al océano.',
         'Bajo petición organizamos flores, tartas sorpresa, spa en pareja y sesiones de fotos. Las rutas de luna de miel duran normalmente de ocho a catorce días, a ritmo relajado.',
       ],
       seeAlso: [{ pageId: 'tour7', label: 'Idea de luna de miel 7 días' }],
     },
     {
       anchor: 'why-choose-us',
-      eyebrow: 'POR QUE ELEGIRNOS',
+      eyebrow: 'POR QUÉ ELEGIRNOS',
       heading: 'Expertos locales de confianza desde 1992',
       cards: [
         { icon: 'fa-clock', title: 'Desde 1992', text: 'Más de tres décadas de servicio fiable a viajeros internacionales.' },
-        { icon: 'fa-user', title: 'Guias autorizados', text: 'Choferes guía autorizados con profundo conocimiento local.' },
+        { icon: 'fa-user', title: 'Guías autorizados', text: 'Choferes guía autorizados con profundo conocimiento local.' },
         { icon: 'fa-heart', title: 'Viajeros felices', text: 'Miles de viajeros satisfechos de toda Europa.' },
         { icon: 'fa-map-marker-alt', title: 'A medida', text: 'Cada itinerario es personalizado, nunca autobuses estándar.' },
       ],
@@ -1930,7 +1930,7 @@ const es: HomeSeoContent = {
       anchor: 'europe-travellers',
       heading: 'Planifica tu viaje a Sri Lanka desde Europa',
       intro: [
-        'Vuelos directos y con escala conectan Colombo con Madrid, Barcelona, Zurich, Paris, Milan y otras ciudades. La mayoría de los viajeros europeos llegan de noche y empiezan su circuito al día siguiente; tu chofer te recibe en el aeropuerto Bandaranaike (CMB).',
+        'Vuelos con escala conectan Colombo con Madrid, Barcelona y muchas otras ciudades de Europa. La mayoría de los viajeros europeos llegan de noche y empiezan su circuito al día siguiente; tu chofer te recibe en el aeropuerto Bandaranaike (CMB).',
       ],
       subsections: [
         {
@@ -1945,20 +1945,20 @@ const es: HomeSeoContent = {
           ],
         },
         {
-          heading: 'Visado (ETA) para ciudadanos europeos',
+          heading: 'Visado (ETA) para viajeros europeos',
           paras: [
-            'La mayoría de los ciudadanos europeos necesita una autorización electrónica de viaje (ETA) antes de llegar. Solicitala en línea al menos 24 a 48 horas antes de salir y guarda la aprobación y el número de referencia. Los niños necesitan su propia ETA.',
+            'Los viajeros españoles necesitan una autorización electrónica de viaje (ETA) antes de llegar. Desde el 25 de mayo de 2026 la ETA turística es gratuita, dura 30 días y permite doble entrada. Solicítala en eta.gov.lk antes de salir y guarda la aprobación y el número de referencia. Los niños necesitan su propia ETA.',
           ],
         },
         {
-          heading: 'Es seguro Sri Lanka para los turistas?',
+          heading: '¿Es seguro Sri Lanka para los turistas?',
           paras: [
             'Sri Lanka es en general seguro y acogedor; millones de visitantes viajan cada año sin incidentes. Viajar con un chofer guía de confianza de un operador consolidado elimina la mayoría de las preocupaciones de transporte, precios y organización.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'guides', label: 'Guias de viaje' },
+        { pageId: 'guides', label: 'Guías de viaje' },
         { pageId: 'restaurants', label: 'Restaurantes en Sri Lanka' },
       ],
     },
@@ -1967,198 +1967,198 @@ const es: HomeSeoContent = {
   faqHeading: 'Preguntas frecuentes sobre los circuitos por Sri Lanka',
   faqs: [
     {
-      q: 'Cuantos días necesito para un circuito por Sri Lanka?',
+      q: '¿Cuántos días necesito para un circuito por Sri Lanka?',
       a: 'De siete a diez días van bien para la mayoría de los viajeros europeos que llegan por primera vez. Un circuito de 7 días cubre cultura, montaña, safari y playas; catorce días permiten norte, este y costa sur de lujo sin prisas.',
     },
     {
-      q: 'Que diferencia hay entre un circuito en grupo y uno privado?',
-      a: 'Un circuito privado te da vehículo y chofer guía propios: tu eliges horarios, paradas y hoteles. Los circuitos en autobús siguen programas fijos. Sundown Tours se dedica en exclusiva al viaje privado a medida.',
+      q: '¿Qué diferencia hay entre un circuito en grupo y uno privado?',
+      a: 'Un circuito privado te da vehículo y chofer guía propios: tú eliges horarios, paradas y hoteles. Los circuitos en autobús siguen programas fijos. Sundown Tours se dedica en exclusiva al viaje privado a medida.',
     },
     {
-      q: 'Merece la pena un chofer guía en Sri Lanka?',
-      a: 'Si. El estado de las carreteras, los cruces sin senalizar y el tráfico hacen estresante conducir uno mismo. Un guía autorizado ahorra tiempo, explica la cultura, gestiona las entradas y adapta la ruta según el clima.',
+      q: '¿Merece la pena un chofer guía en Sri Lanka?',
+      a: 'Sí. El estado de las carreteras, los cruces sin señalizar y el tráfico hacen estresante conducir uno mismo. Un guía autorizado ahorra tiempo, explica la cultura, gestiona las entradas y adapta la ruta según el clima.',
     },
     {
-      q: 'Cual es la mejor época para un safari en Yala?',
-      a: 'El bloque 1 de Yala abre todo el año; en los meses secos (febrero a julio) es más fácil ver leopardos, ya que los animales se reunen cerca del agua. Elige safaris matinales por el fresco y la mejor luz.',
+      q: '¿Cuál es la mejor época para un safari en Yala?',
+      a: 'El bloque 1 de Yala abre todo el año; en los meses secos (febrero a julio) es más fácil ver leopardos, ya que los animales se reúnen cerca del agua. Elige safaris matinales por el fresco y la mejor luz.',
     },
     {
-      q: 'Son adecuados los circuitos para familias con niños?',
+      q: '¿Son adecuados los circuitos para familias con niños?',
       a: 'Por completo. Trayectos más cortos, piscinas, orfanatos de elefantes, criaderos de tortugas y playas mantienen entretenidos a los niños. Planificamos circuitos familiares con ritmo flexible y restaurantes adecuados.',
     },
     {
-      q: 'Necesito visado para Sri Lanka?',
-      a: 'Los pasaportes españoles necesitan una ETA antes del vuelo, solo en eta.gov.lk. Desde el 25 de mayo de 2026 la ETA turística es gratuita 30 días (doble entrada). Hay que solicitarla igual por adelantado.',
+      q: '¿Necesito visado para Sri Lanka?',
+      a: 'Los pasaportes españoles necesitan una ETA antes del vuelo, que se solicita solo en eta.gov.lk. Desde el 25 de mayo de 2026 la ETA turística es gratuita durante 30 días y permite doble entrada, pero hay que pedirla igualmente con antelación.',
       links: [{ pageId: 'guideVisa', label: 'Visado y ETA' }],
     },
     {
-      q: 'Cuanto dura el vuelo de España a Sri Lanka?',
-      a: 'Unas 11 a 14 horas en el aire más una escala (Doha, Abu Dabi, Dubai o Estambul son habituales). No vendemos billetes; calzamos la primera noche con la llegada real a CMB.',
-      links: [{ pageId: 'marketSpain', label: 'Viajar desde Espana' }],
+      q: '¿Cuánto dura el vuelo de España a Sri Lanka?',
+      a: 'Entre 11 y 14 horas de vuelo, con una escala (Doha, Abu Dabi, Dubái o Estambul son habituales). No vendemos billetes; ajustamos la primera noche a tu llegada real a CMB.',
+      links: [{ pageId: 'marketSpain', label: 'Viajar desde España' }],
     },
     {
-      q: 'Que hora es en Sri Lanka y que ver en un primer viaje?',
-      a: 'Que hora es en sri lanka y hora sri lanka: UTC+5:30. Que ver en sri lanka: kandy sri lanka, ella sri lanka, safari sri lanka y playas sri lanka. Mejor época para viajar a sri lanka según la costa.',
-      links: [{ pageId: 'guideBestTime', label: 'Mejor epoca y tiempo' }],
+      q: '¿Qué hora es en Sri Lanka y qué ver en un primer viaje?',
+      a: 'La hora de Sri Lanka es UTC+5:30, 4 h 30 más que en España en invierno. Para un primer viaje lo esencial es Sigiriya, Kandy, Ella, un safari en Yala y las playas del sur; la mejor época depende de la costa.',
+      links: [{ pageId: 'guideBestTime', label: 'Mejor época y clima' }],
     },
     {
-      q: 'Donde esta Sri Lanka y cual es el cambio de la rupia?',
-      a: 'Donde esta sri lanka: al sur de la India, no forma parte de la India. Rupia sri lanka euro cambia cada día. Capital de sri lanka: Kotte; llegada en colombo sri lanka. No vendemos vuelos sri lanka.',
-      links: [{ pageId: 'marketSpain', label: 'Viajar desde Espana' }],
+      q: '¿Dónde está Sri Lanka y cuál es el cambio de la rupia?',
+      a: 'Sri Lanka está al sur de la India y no forma parte de ella. La rupia de Sri Lanka cambia cada día frente al euro. La capital administrativa es Sri Jayawardenepura Kotte, y los viajeros llegan a Colombo. No vendemos vuelos.',
+      links: [{ pageId: 'marketSpain', label: 'Viajar desde España' }],
     },
     {
-      q: 'Pueden personalizar una luna de miel o un circuito de lujo?',
+      q: '¿Pueden personalizar una luna de miel o un circuito de lujo?',
       a: 'Cada itinerario de Sundown Tours es a medida. Organizamos hoteles con encanto, cenas privadas, tratamientos de spa y sorpresas especiales para lunas de miel y viajes de lujo.',
     },
     {
-      q: 'Como reservo un circuito privado con Sundown Tours?',
+      q: '¿Cómo reservo un circuito privado con Sundown Tours?',
       a: 'Explora nuestros circuitos, elige una duración y envía una solicitud por el formulario de contacto o WhatsApp. Respondemos en 24 horas con una propuesta a medida y precios transparentes.',
-      links: [{ pageId: 'contact', label: 'Contactanos' }],
+      links: [{ pageId: 'contact', label: 'Contáctanos' }],
     },
   ],
 };
 
 const pl: HomeSeoContent = {
   tag: 'PRZEWODNIK',
-  title: 'Wycieczki Sri Lanka, pakiety wakacyjne i prywatny kierowca',
+  title: 'Prywatne wycieczki po Sri Lance z kierowcą i wakacje na miarę',
   subtitle:
-    'Napisany przez lokalnych ekspertów Sundown Tours Sri Lanka  licencjonowani kierowcy przewodnicy, indywidualne trasy i tysiące zadowolonych podróżnych z Polski i całej Europy od 1992 roku.',
+    'Napisany przez lokalnych ekspertów Sundown Tours Sri Lanka: licencjonowani kierowcy przewodnicy, trasy na miarę i tysiące zadowolonych podróżnych z Polski i całej Europy od 1992 roku.',
   tocLabel: 'Na tej stronie',
-  seeAlsoLabel: 'Zobacz tez',
+  seeAlsoLabel: 'Zobacz też',
   toc: [
     { label: 'Dlaczego Sri Lanka', anchor: 'why-sri-lanka' },
-    { label: 'Kiedy jechac', anchor: 'best-time' },
+    { label: 'Kiedy jechać', anchor: 'best-time' },
     { label: 'Wycieczki prywatne', anchor: 'chauffeur-tours' },
     { label: 'Nasze wycieczki', anchor: 'tour-packages' },
     { label: 'Safari', anchor: 'wildlife-safaris' },
-    { label: 'Trojkat kultury', anchor: 'cultural-triangle' },
+    { label: 'Trójkąt Kulturowy', anchor: 'cultural-triangle' },
     { label: 'Kraina herbaty', anchor: 'tea-country' },
-    { label: 'Plaze', anchor: 'beaches' },
-    { label: 'Z rodzina', anchor: 'family-tours' },
-    { label: 'Podroz poslubna', anchor: 'honeymoon' },
+    { label: 'Plaże', anchor: 'beaches' },
+    { label: 'Z rodziną', anchor: 'family-tours' },
+    { label: 'Podróż poślubna', anchor: 'honeymoon' },
     { label: 'Dlaczego my', anchor: 'why-choose-us' },
     { label: 'FAQ', anchor: 'faq-heading' },
   ],
   sections: [
     {
       anchor: 'why-sri-lanka',
-      heading: 'Dlaczego warto odwiedzić Sri Lanke?',
+      heading: 'Dlaczego warto odwiedzić Sri Lankę?',
       intro: [
-        'Sri Lanka to jeden z najbardziej satysfakcjonujacych kierunków wyspiarskich Azji dla europejskich podróżnych szukających różnorodności bez długich lotów krajowych. Podczas jednego <strong>wyjazdu na Sri Lanke</strong> wejdziesz o świcie na starożytna fortece na skale, przejedziesz pociągiem przez zamglone plantacje herbaty, wybierzesz się na safari z lampartami i zakonczysz tydzień na plaży wśród palm.',
-        'Ponieważ wyspa jest niewielka, dobrze zaplanowana <strong>prywatna wycieczka po Sri Lance</strong> łączy trójkąt kultury, góry, parki narodowe i południowe wybrzeże w siedem to czternaście dni, w komfortowym tempie i zawsze elastycznie.',
-        'Sri Lanka to również świetny stosunek jakości do ceny. Butikowe hotele, znakomite jedzenie i światowej klasy przyroda dostępne są w cenach odpowiednich zarówno dla wyjazdów średniej polki, jak i <strong>luksusowych wycieczek po Sri Lance</strong>, a serdeczna gościnność sprawia, ze czujesz się mile widziany od chwili przylotu.',
+        'Sri Lanka to jeden z najciekawszych kierunków wyspiarskich Azji dla europejskich podróżnych, którzy szukają różnorodności bez długich lotów krajowych. Podczas jednego <strong>wyjazdu na Sri Lankę</strong> wejdziesz o świcie na starożytną twierdzę na skale, przejedziesz pociągiem przez zamglone plantacje herbaty, wybierzesz się na safari z lampartami i zakończysz tydzień na plaży wśród palm.',
+        'Ponieważ wyspa jest niewielka, dobrze zaplanowana <strong>prywatna wycieczka po Sri Lance</strong> łączy Trójkąt Kulturowy, góry, parki narodowe i południowe wybrzeże w ciągu od siedmiu do czternastu dni, w wygodnym tempie i zawsze elastycznie.',
+        'Sri Lanka oferuje też świetny stosunek jakości do ceny. Butikowe hotele, znakomita kuchnia i przyroda światowej klasy kosztują tyle, że sprawdzają się zarówno przy wyjazdach klasy średniej, jak i przy <strong>luksusowych wycieczkach po Sri Lance</strong>, a serdeczna gościnność sprawia, że od przylotu czujesz się mile widziany.',
       ],
       subsections: [{ heading: 'Czym Sri Lanka różni się od innych kierunków w Azji?' }],
       cards: [
-        { icon: 'fa-landmark', text: 'Osiem obiektów UNESCO, w tym Sigiriya, Kandy i Fort Galle.' },
-        { icon: 'fa-globe', text: 'Podróże przez cały rok  przy dwóch monsunach zawsze jest słoneczne wybrzeże.' },
-        { icon: 'fa-route', text: 'Zwarta wyspa: większość atrakcji w zasięgu trzech to pięciu godzin jazdy.' },
-        { icon: 'fa-paw', text: 'Wyjątkowa przyroda  słonie, lamparty, pletwale błękitne i tropikalne ptaki.' },
+        { icon: 'fa-landmark', text: 'Osiem obiektów z listy UNESCO, w tym Sigiriya, Kandy i Fort Galle.' },
+        { icon: 'fa-globe', text: 'Podróże przez cały rok: przy dwóch monsunach zawsze jest słoneczne wybrzeże.' },
+        { icon: 'fa-route', text: 'Zwarta wyspa: większość atrakcji leży w zasięgu od trzech do pięciu godzin jazdy.' },
+        { icon: 'fa-paw', text: 'Wyjątkowa przyroda: słonie, lamparty, płetwale błękitne i tropikalne ptaki.' },
         { icon: 'fa-utensils', text: 'Autentyczna kuchnia: przyprawy, kokos, owoce morza i warzywa z gór.' },
-        { icon: 'fa-car', text: 'Prywatne wycieczki z własnym kierowca przewodnikiem  bez zatłoczonych autokarów.' },
+        { icon: 'fa-car', text: 'Prywatne wycieczki z własnym kierowcą przewodnikiem, bez zatłoczonych autokarów.' },
       ],
       cardCols: 2,
       seeAlso: [
         { pageId: 'destinations', label: 'Przewodnik po kierunkach' },
         { pageId: 'tours', label: 'Nasze wycieczki po Sri Lance' },
-        { pageId: 'marketPoland', label: 'Wakacje Sri Lanka z Polski' },
+        { pageId: 'marketPoland', label: 'Wakacje na Sri Lance z Polski' },
       ],
     },
     {
       anchor: 'best-time',
-      heading: 'Kiedy jechać na Sri Lanke',
+      heading: 'Kiedy jechać na Sri Lankę',
       intro: [
-        'Sri Lanke można zwiedzać przez cały rok. Ponieważ dwa monsuny obejmują różne wybrzeża w różnym czasie, prawie zawsze jakiś region ma idealna pogodę  kluczem jest dopasowanie trasy do terminu wyjazdu.',
+        'Na Sri Lankę można jechać przez cały rok. Ponieważ dwa monsuny obejmują różne wybrzeża w różnym czasie, prawie zawsze jakiś region ma idealną pogodę, a kluczem jest dopasowanie trasy do terminu wyjazdu.',
       ],
       cards: [
-        { icon: 'fa-umbrella-beach', title: 'Zachod i poludnie', meta: 'Listopad to kwiecien', text: 'Sezon na zimowe słońce. Colombo, Galle, Mirissa, Bentota i Hikkaduwa  spokojne morze i słońce.' },
-        { icon: 'fa-water', title: 'Wschodnie wybrzeze', meta: 'Maj to wrzesien', text: 'Trincomalee, Pasikudah i Arugam Bay maja najlepsza pogodę, gdy monsun południowo zachodni przynosi deszcz gdzie indziej.' },
-        { icon: 'fa-mountain', title: 'Gory', meta: 'Caly rok', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya i Dambulla można zwiedzać cały rok, z pogodnymi porankami.' },
+        { icon: 'fa-umbrella-beach', title: 'Zachód i południe', meta: 'Od listopada do kwietnia', text: 'Sezon na zimowe słońce. Kolombo, Galle, Mirissa, Bentota i Hikkaduwa: spokojne morze i słońce.' },
+        { icon: 'fa-water', title: 'Wschodnie wybrzeże', meta: 'Od maja do września', text: 'Trincomalee, Pasikudah i Arugam Bay mają najlepszą pogodę, gdy monsun z południowego zachodu przynosi deszcz w innych częściach wyspy.' },
+        { icon: 'fa-mountain', title: 'Góry', meta: 'Cały rok', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya i Dambulla można zwiedzać przez cały rok, z pogodnymi porankami.' },
       ],
       cardCols: 3,
       subsections: [
         {
           heading: 'Zachód i południe (od listopada do kwietnia)',
           paras: [
-            'Sezon na zimowe słońce. Południowe wybrzeże jest idealne na plazowanie, obserwacje wielorybów i połączenie wizyty w Galle z przyroda południa. Większość wycieczek 7- i 10 dniowych przypada na ten okres.',
+            'Sezon na zimowe słońce. Południowe wybrzeże jest idealne na plażowanie, obserwację wielorybów i połączenie wizyty w Galle z przyrodą południa. Większość wycieczek na 7 i 10 dni przypada na ten okres.',
           ],
         },
         {
           heading: 'Wschodnie wybrzeże (od maja do września)',
           paras: [
-            'Gdy monsun południowo zachodni przynosi deszcz do Colombo i Galle, wschodnie wybrzeże cieszy się najlepsza pogoda. Rodziny z wakacjami w lipcu i sierpniu często przedłużają tu pobyt na plaży.',
+            'Gdy monsun z południowego zachodu przynosi deszcz do Kolombo i Galle, wschodnie wybrzeże cieszy się najlepszą pogodą. Rodziny na wakacjach w lipcu i sierpniu często przedłużają tu pobyt na plaży.',
           ],
         },
         {
-          heading: 'Gory i trojkat kultury',
+          heading: 'Góry i Trójkąt Kulturowy',
           paras: [
-            'Kandy, Ella, Nuwara Eliya, Sigiriya i Dambulla działają cały rok. Poranki są zwykle pogodne na wejście na Sigiriye; krótkie popołudniowe opady rzadko psują dzień.',
+            'Kandy, Ella, Nuwara Eliya, Sigiriya i Dambulla działają przez cały rok. Poranki są zwykle pogodne, dobre na wejście na Sigiriyę; krótkie popołudniowe opady rzadko psują dzień.',
           ],
         },
       ],
       seeAlso: [
         { pageId: 'galleDay', label: 'Wycieczka do Galle' },
         { pageId: 'ellaDay', label: 'Wycieczka do Elli' },
-        { pageId: 'guideBestTime', label: 'Pogoda i kiedy jechac' },
+        { pageId: 'guideBestTime', label: 'Pogoda i kiedy jechać' },
       ],
     },
     {
       anchor: 'chauffeur-tours',
-      heading: 'Prywatne wycieczki z kierowca przewodnikiem',
+      heading: 'Prywatne wycieczki z kierowcą przewodnikiem',
       intro: [
-        '<strong>Kierowca przewodnik na Sri Lance</strong> to znacznie więcej niż kierowca  to Twój codzienny organizator, tłumacz kultury i wsparcie na nieznanych drogach. Każda prywatna wycieczka Sundown Tours obejmuje licencjonowanego, doświadczonego kierowcę przewodnika mówiącego wyraźnie po angielsku (inne języki na życzenie).',
-        'Europejscy podróżni cenią klimatyzowany komfort, elastyczne godziny i swobodę zatrzymania się na zdjęcie, plantacje herbaty czy świątynię  nigdy nie jesteś związany planem grupy.',
+        '<strong>Kierowca przewodnik na Sri Lance</strong> to znacznie więcej niż kierowca: to Twój codzienny organizator, tłumacz kultury i wsparcie na nieznanych drogach. Każda prywatna wycieczka Sundown Tours obejmuje licencjonowanego, doświadczonego kierowcę przewodnika, który mówi wyraźnie po angielsku (inne języki na życzenie).',
+        'Europejscy podróżni cenią klimatyzowany komfort, elastyczne godziny i swobodę zatrzymania się na zdjęcie, w plantacji herbaty czy w świątyni. Nigdy nie jesteś związany planem grupy.',
       ],
-      subsections: [{ heading: 'Co obejmuje prywatna wycieczka z kierowca?' }],
+      subsections: [{ heading: 'Co obejmuje prywatna wycieczka z kierowcą?' }],
       list: [
         'Dedykowany pojazd i licencjonowany kierowca przewodnik na całą trasę',
-        'Transfery z lotniska w Colombo (CMB) lub lotnisk regionalnych',
-        'Paliwo, parking i nocleg kierowcy  z przejrzysta wycena z góry',
+        'Transfery z lotniska w Kolombo (CMB) lub z lotnisk regionalnych',
+        'Paliwo, parking i nocleg kierowcy, z przejrzystą wyceną z góry',
         'Znajomość dróg, atrakcji, restauracji i warunków sezonowych',
-        'Pomoc przy zameldowaniu, rezerwacji jeepow na safari i biletów kolejowych',
-        'Elastyczny plan dnia  to Ty nadajesz tempo',
+        'Pomoc przy zameldowaniu, rezerwacji jeepów na safari i biletów kolejowych',
+        'Elastyczny plan dnia: to Ty nadajesz tempo',
       ],
       seeAlso: [
         { pageId: 'about', label: 'O Sundown Tours' },
-        { pageId: 'services', label: 'Nasze uslugi' },
+        { pageId: 'services', label: 'Nasze usługi' },
       ],
     },
     {
       anchor: 'tour-packages',
-      heading: 'Wycieczki po Sri Lance na każda długość',
+      heading: 'Wycieczki po Sri Lance na każdą długość pobytu',
       intro: [
-        'Właściwą długość <strong>wycieczki po Sri Lance</strong> zależy od tego, jak głęboko chcesz poznać wyspę. Krótkie trasy pasują dla powracających lub wyjazdów plażowych; dłuższe łączą kulturę, przyrodę i relaks bez pośpiechu. Każda można dostosować.',
+        'Właściwa długość <strong>wycieczki po Sri Lance</strong> zależy od tego, jak głęboko chcesz poznać wyspę. Krótkie trasy pasują osobom wracającym i wyjazdom plażowym; dłuższe łączą kulturę, przyrodę i relaks bez pośpiechu. Każdą można dostosować.',
       ],
       cards: [
-        { icon: 'fa-clock', title: 'Krotkie wycieczki', meta: '4 to 6 dni', text: 'Skoncentrowane trasy: Sigiriya, Kandy, Ella i Yala.', linkPageId: 'tour4', linkLabel: 'Wycieczka 4 dni' },
-        { icon: 'fa-calendar-alt', title: 'Tydzien', meta: '7 to 8 dni', text: 'Najpopularniejszy wybór  trójkąt kultury, kraina herbaty, safari w Yali i plażę.', linkPageId: 'tour7', linkLabel: 'Wycieczka 7 dni' },
-        { icon: 'fa-calendar-alt', title: 'Duze wyprawy', meta: '10+ dni', text: 'Dziedzictwo środkowej północy, kilka safari, trekking i spokojne dni na plaży.', linkPageId: 'tour10', linkLabel: 'Wycieczka 10 dni' },
+        { icon: 'fa-clock', title: 'Krótkie wycieczki', meta: 'Od 4 do 6 dni', text: 'Skoncentrowane trasy: Sigiriya, Kandy, Ella i Yala.', linkPageId: 'tour4', linkLabel: 'Wycieczka na 4 dni' },
+        { icon: 'fa-calendar-alt', title: 'Tydzień', meta: 'Od 7 do 8 dni', text: 'Najpopularniejszy wybór: Trójkąt Kulturowy, kraina herbaty, safari w Wilpattu i Yali oraz plaże.', linkPageId: 'tour7', linkLabel: 'Wycieczka na 7 dni' },
+        { icon: 'fa-calendar-alt', title: 'Duże wyprawy', meta: 'Ponad 10 dni', text: 'Dziedzictwo środkowej północy, kilka safari, trekking i spokojne dni na plaży.', linkPageId: 'tour10', linkLabel: 'Wycieczka na 10 dni' },
       ],
       cardCols: 3,
       subsections: [
         {
-          heading: 'Krótkie wycieczki (4 do 6 dni)',
+          heading: 'Krótkie wycieczki (od 4 do 6 dni)',
           paras: [
-            'Idealne jako przedłużenie lub skoncentrowany wyjazd. 4 dniowa obejmuje Sigiriye, Kandy, Elle i Yale; 5 dniowa dodaje czas na świątynię i widokowy pociąg; rodziny często wola spokojniejsze tempo 6 dniowej.',
+            'Idealne jako przedłużenie pobytu lub skoncentrowany wyjazd. Wycieczka na 4 dni obejmuje Sigiriyę, Kandy, Ellę i Yalę; ta na 5 dni dodaje czas na świątynie i widokowy pociąg; rodziny często wybierają spokojniejsze tempo wycieczki na 6 dni.',
           ],
         },
         {
-          heading: 'Tydzien (7 to 8 dni)',
+          heading: 'Tydzień (od 7 do 8 dni)',
           paras: [
-            '7 dniowa wycieczka jest najpopularniejsza dla osób z tygodniem urlopu i łączy kulturę, krainę herbaty, safari w Yali i plażę. 8 dniowa dodaje Wilpattu i Hikkaduwe.',
+            'Wycieczka na 7 dni jest najpopularniejsza dla osób z tygodniem urlopu i łączy kulturę, krainę herbaty, safari w Wilpattu i Yali oraz plażę. Ta na 8 dni dodaje Hikkaduwę i więcej czasu na plaży.',
           ],
         },
         {
-          heading: 'Duze wyprawy (10+ dni)',
+          heading: 'Duże wyprawy (ponad 10 dni)',
           paras: [
-            '10 dniowa wycieczka pozwala zobaczyć zabytki środkowej północy, kilka safari, trekking w górach i spokojne dni na plaży  lubiana przez pary w podróży poślubnej i wielopokoleniowe rodziny.',
+            'Dziesięć dni pozwala zobaczyć zabytki środkowej północy, kilka safari, trekking w górach i spokojne dni na plaży. Ta trasa jest lubiana przez pary w podróży poślubnej i rodziny wielopokoleniowe.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour5', label: 'Wycieczka 5 dni' },
-        { pageId: 'tour6', label: 'Prywatna wycieczka 6 dni' },
-        { pageId: 'tour8', label: 'Prywatna wycieczka 8 dni' },
+        { pageId: 'tour5', label: 'Wycieczka na 5 dni' },
+        { pageId: 'tour6', label: 'Prywatna wycieczka na 6 dni' },
+        { pageId: 'tour8', label: 'Prywatna wycieczka na 8 dni' },
         { pageId: 'tours', label: 'Wszystkie wycieczki' },
       ],
     },
@@ -2166,27 +2166,27 @@ const pl: HomeSeoContent = {
       anchor: 'wildlife-safaris',
       heading: 'Safari i Park Narodowy Yala',
       intro: [
-        '<strong>Safari na Sri Lance</strong> to gratka dla miłośników przyrody. Parki są zwarte w porównaniu z afrykańskimi rezerwatami, więc lamparty, niedźwiedzie wargacze, słonie, krokodyle i setki ptaków można zobaczyć podczas poldniowego safari jeepem.',
+        '<strong>Safari na Sri Lance</strong> to gratka dla miłośników przyrody. Parki są niewielkie w porównaniu z afrykańskimi rezerwatami, więc lamparty, niedźwiedzie wargacze, słonie, krokodyle i setki ptaków można zobaczyć podczas półdniowego safari jeepem.',
       ],
       subsections: [
         {
-          heading: 'Safari w Yali  kraina lampartow',
+          heading: 'Safari w Yali: kraina lampartów',
           paras: [
-            'Park Yala (blok 1) ma jedna z najwyższych na świecie gęstości lampartow. Poranne wyjazdy dają najlepsze światło i aktywność zwierząt. Nasza wycieczka Ella i Yala łączy górskie krajobrazy z safari  ulubiona przez fotografów z Wielkiej Brytanii i Polski.',
+            'Blok 1 w Parku Yala ma jedną z najwyższych na świecie gęstości lampartów. Poranne wyjazdy dają najlepsze światło i największą aktywność zwierząt. Nasza wycieczka Ella i Yala łączy górskie krajobrazy z safari i jest ulubiona przez fotografów przyrody.',
           ],
         },
         {
           heading: 'Inne znane parki safari',
           list: [
-            '<strong>Udawalawe</strong>  pewne stada słoni; idealne dla rodzin',
-            '<strong>Wilpattu</strong>  spokojniejszy teren lampartow; w 8 dniowej trasie',
-            '<strong>Minneriya / Kaudulla</strong>  sezonowe zgromadzenia słoni (od lipca do października)',
-            '<strong>Bundala</strong>  ptaki mokradeł i wędrowne',
+            '<strong>Udawalawe</strong>: pewne stada słoni, idealne dla rodzin',
+            '<strong>Wilpattu</strong>: spokojniejszy teren lampartów, w trasie na 7 dni',
+            '<strong>Minneriya i Kaudulla</strong>: sezonowe zgromadzenia słoni (od lipca do października)',
+            '<strong>Bundala</strong>: ptaki mokradeł i wędrowne',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour2ey', label: 'Wycieczka 2 dni Ella i Yala' },
+        { pageId: 'tour2ey', label: 'Wycieczka na 2 dni Ella i Yala' },
         { pageId: 'tours', label: 'Wycieczki z safari' },
       ],
     },
@@ -2195,7 +2195,7 @@ const pl: HomeSeoContent = {
       eyebrow: 'KIERUNKI',
       heading: 'Najpopularniejsze miejsca na Sri Lance',
       cards: [
-        { icon: 'fa-landmark', title: 'Sigiriya', text: 'Najbardziej kultowa forteca na skale, 200 m nad równina.', linkPageId: 'sigiriyaDay', linkLabel: 'Wycieczka do Sigiriyi' },
+        { icon: 'fa-landmark', title: 'Sigiriya', text: 'Najbardziej kultowa twierdza na skale, 200 m nad równiną.', linkPageId: 'sigiriyaDay', linkLabel: 'Wycieczka do Sigiriyi' },
         { icon: 'fa-place-of-worship', title: 'Kandy', text: 'Ostatnia królewska stolica i Świątynia Zęba.', linkPageId: 'kandyDay', linkLabel: 'Wycieczka do Kandy' },
         { icon: 'fa-train', title: 'Ella', text: 'Serce gór: trekking, kawiarnie i Nine Arch Bridge.', linkPageId: 'ellaDay', linkLabel: 'Wycieczka do Elli' },
         { icon: 'fa-ship', title: 'Galle', text: 'Holenderski fort z listy UNESCO i mury o zachodzie słońca.', linkPageId: 'galleDay', linkLabel: 'Wycieczka do Galle' },
@@ -2204,19 +2204,19 @@ const pl: HomeSeoContent = {
     },
     {
       anchor: 'cultural-triangle',
-      heading: 'Trójkąt kultury: Sigiriya, Kandy i starożytne stolice',
+      heading: 'Trójkąt Kulturowy: Sigiriya, Kandy i starożytne stolice',
       intro: [
-        'Trójkąt kultury to historyczne serce Sri Lanki i punkt obowiązkowy przy pierwszej wizycie. Między Kandy, Anuradhapura i Polonnaruwa znajdziesz górskie fortece, świątynię w jaskiniach, królewskie palace i żywe tradycje buddyjskie sprzed ponad dwóch tysiącleci.',
+        'Trójkąt Kulturowy to historyczne serce Sri Lanki i punkt obowiązkowy przy pierwszej wizycie. Między Kandy, Anuradhapurą i Polonnaruwą znajdziesz twierdze na skałach, świątynie jaskiniowe, królewskie pałace i żywe tradycje buddyjskie sprzed ponad dwóch tysiącleci.',
       ],
       subsections: [
         {
-          heading: 'Forteca Sigiriya',
+          heading: 'Twierdza Sigiriya',
           paras: [
-            'Sigiriya wznosi się 200 m nad równina i jest najbardziej kultowym symbolem kraju. Wejdź wczesnym rankiem, by zobaczyć freski, lustrzana ścianę i widok na dżunglę ze szczytu.',
+            'Sigiriya wznosi się 200 m nad równiną i jest najbardziej kultowym symbolem kraju. Wejdź wczesnym rankiem, by zobaczyć freski, lustrzany mur i widok na dżunglę ze szczytu. Zachód słońca nad Sigiriyą najlepiej oglądać z Pidurangali.',
           ],
         },
         {
-          heading: 'Kandy i Swiatynia Zeba',
+          heading: 'Kandy i Świątynia Zęba',
           paras: [
             'Kandy, ostatnia królewska stolica, leży nad jeziorem otoczonym wzgórzami. Świątynia Zęba to żywe miejsce pielgrzymek z codziennymi ceremoniami puja, często łączone z ogrodem botanicznym w Peradeniyi i pokazem tańca.',
           ],
@@ -2224,7 +2224,7 @@ const pl: HomeSeoContent = {
         {
           heading: 'Anuradhapura i Polonnaruwa',
           paras: [
-            'Te starożytne miasta to ogromne stupy, kamienne rzeźby i ruiny klasztorów. Na dłuższych trasach dodajemy zwiedzanie Polonnaruwy rowerem  gratka dla miłośników historii.',
+            'Te starożytne miasta to ogromne stupy, kamienne rzeźby i ruiny klasztorów. Na dłuższych trasach dodajemy zwiedzanie Polonnaruwy rowerem, co jest gratką dla miłośników historii.',
           ],
         },
       ],
@@ -2237,20 +2237,20 @@ const pl: HomeSeoContent = {
       anchor: 'tea-country',
       heading: 'Kraina herbaty i miasteczko Ella',
       intro: [
-        'Góry Sri Lanki  historyczna cejlonska kraina herbaty  oferują chłodniejsze temperatury, spektakularne punkty widokowe i jedna z najpiękniejszych tras kolejowych świata. Nuwara Eliya wygląda zaskakująco europejsko; Ella to centrum trekkingu, kawiarni i Nine Arch Bridge.',
+        'Góry Sri Lanki, historyczna cejlońska kraina herbaty, oferują chłodniejsze temperatury, spektakularne punkty widokowe i jedną z najpiękniejszych tras kolejowych świata. Nuwara Eliya wygląda zaskakująco europejsko; Ella to centrum trekkingu, kawiarni i Nine Arch Bridge.',
         'Pociąg z Kandy do Elli należy do najpiękniejszych tras kolejowych na świecie. W miarę możliwości rezerwujemy miejsca i organizujemy prywatne transfery, gdy rozkład nie pasuje do planu.',
       ],
       seeAlso: [
         { pageId: 'ellaDay', label: 'Wycieczka do Elli' },
-        { pageId: 'tour2ek', label: 'Wycieczka 2 dni Ella i Kandy' },
+        { pageId: 'tour2ek', label: 'Wycieczka na 2 dni Ella i Kandy' },
       ],
     },
     {
       anchor: 'beaches',
-      heading: 'Plażę i południowe wybrzeże Sri Lanki',
+      heading: 'Plaże i południowe wybrzeże Sri Lanki',
       intro: [
-        'Po kulturze i safari większość <strong>wakacji na Sri Lance</strong> kończy się na plaży. Południowe wybrzeże łączy historyczny Fort Galle, surfing w Weligamie i Mirissie, spokojne kąpiele w Unawatunie i obserwacje wielorybów z Mirissy (od listopada do kwietnia).',
-        'Fort Galle to otoczone murami miasto z listy UNESCO z holenderska architektura kolonialna. Hikkaduwa i Bentota oferują hotele resort na <strong>luksusowe wyjazdy</strong>; Tangalle i Mirissa są idealne na spokojniejszy pobyt.',
+        'Po kulturze i safari większość <strong>wakacji na Sri Lance</strong> kończy się na plaży. Południowe wybrzeże łączy historyczny Fort Galle, surfing w Weligamie i Mirissie, spokojne kąpiele w Unawatunie i obserwację wielorybów z Mirissy (od listopada do kwietnia).',
+        'Fort Galle to otoczone murami miasto z listy UNESCO z holenderską architekturą kolonialną. Hikkaduwa i Bentota oferują hotele resortowe na <strong>luksusowe wyjazdy</strong>; Tangalle i Mirissa są idealne na spokojniejszy pobyt.',
       ],
       seeAlso: [
         { pageId: 'galleDay', label: 'Wycieczka do Fortu Galle' },
@@ -2261,22 +2261,22 @@ const pl: HomeSeoContent = {
       anchor: 'luxury-tours',
       heading: 'Luksusowe wycieczki i wyjazdy na miarę',
       intro: [
-        '<strong>Luksusowe wycieczki po Sri Lance</strong> stawiają na prywatność, przestrzeń i dopracowane doświadczenia  butikowe wille w górach, apartamenty przy plaży w Galle, prywatne jeepy na safari i kierowców przewodników przewidujacych Twoje potrzeby.',
-        'Projektujemy <strong>wyjazdy na miarę</strong> ze sprawdzonymi luksusowymi partnerami i przejrzystymi cenami  bez ukrytych prowizji i wymuszonych zakupów.',
+        '<strong>Luksusowe wycieczki po Sri Lance</strong> stawiają na prywatność, przestrzeń i dopracowane doświadczenia: butikowe wille w górach, apartamenty przy plaży w Galle, prywatne jeepy na safari i kierowców przewodników, którzy przewidują Twoje potrzeby.',
+        'Projektujemy <strong>wyjazdy na miarę</strong> ze sprawdzonymi luksusowymi partnerami i przejrzystymi cenami, bez ukrytych prowizji i wymuszonych zakupów.',
       ],
       list: [
-        'Hotele 5 gwiazdkowe i butikowe w najlepszych dostępnych cenach',
-        'Prywatni przewodnicy do archeologii, ptaków lub fotografii',
-        'Luksusowa flota z przestronnymi SUV ami i vanami dla rodzin',
-        'Organizacja wyjątkowych okazji  rocznicę, oświadczyny, okrągłe urodziny',
+        'Hotele pięciogwiazdkowe i butikowe w najlepszych dostępnych cenach',
+        'Prywatni przewodnicy do spraw archeologii, ptaków lub fotografii',
+        'Luksusowa flota z przestronnymi samochodami SUV i vanami dla rodzin',
+        'Organizacja wyjątkowych okazji: rocznic, oświadczyn i okrągłych urodzin',
       ],
     },
     {
       anchor: 'family-tours',
-      heading: 'Wyjazdy rodzinne na Sri Lanke',
+      heading: 'Wyjazdy rodzinne na Sri Lankę',
       intro: [
-        'Sri Lanka jest wyjątkowo przyjazna rodzinom. Odległości są rozsądne, hotele oferują pokoje połączone i baseny, a dzieci uwielbiają sierocince słoni, wylegarnie żółwi, ogrody przypraw i plażę. Nasze <strong>wyjazdy rodzinne</strong> uwzględniają dni odpoczynku i krótsze przejazdy.',
-        'Rodzinom z Europy z dziećmi w wieku szkolnym polecamy siedem to dziesięć dni; typowa trasa łączy Sigiriye, safari jeepem, pociąg Kandy to Ella i dwa to trzy dni na plaży.',
+        'Sri Lanka jest wyjątkowo przyjazna rodzinom. Odległości są rozsądne, hotele oferują pokoje połączone i baseny, a dzieci uwielbiają sierocińce słoni, wylęgarnie żółwi, ogrody przypraw i plaże. Nasze <strong>wyjazdy rodzinne</strong> uwzględniają dni odpoczynku i krótsze przejazdy.',
+        'Rodzinom z Europy z dziećmi w wieku szkolnym polecamy od siedmiu do dziesięciu dni; typowa trasa łączy Sigiriyę, safari jeepem, pociąg z Kandy do Elli i od dwóch do trzech dni na plaży.',
       ],
       seeAlso: [
         { pageId: 'tours', label: 'Wycieczki dla rodzin' },
@@ -2285,12 +2285,12 @@ const pl: HomeSeoContent = {
     },
     {
       anchor: 'honeymoon',
-      heading: 'Podróże poslubne i romantyczne wyjazdy na Sri Lanke',
+      heading: 'Podróż poślubna i romantyczne wyjazdy na Sri Lankę',
       intro: [
-        'Dla par z Polski, Włoch i Hiszpanii <strong>podróż poślubną na Sri Lanke</strong> łączy przygodę i intymność  wschód słońca na Sigiriyi, kolacja przy świecach w bungalowie na plantacji, katamaran u południowego wybrzeża i willa z basenem nad oceanem.',
-        'Na życzenie organizujemy kwiaty, torty niespodzianki, spa dla par i sesje zdjęciowe. Trasy poslubne trwają zwykle osiem to czternaście dni, w spokojnym tempie.',
+        'Dla par z Polski i całej Europy <strong>podróż poślubna na Sri Lankę</strong> łączy przygodę i intymność: wschód słońca w Sigiriyi, kolacja przy świecach w bungalowie na plantacji, rejs katamaranem u południowego wybrzeża i willa z basenem nad oceanem.',
+        'Na życzenie organizujemy kwiaty, torty niespodzianki, spa dla par i sesje zdjęciowe. Trasy na podróż poślubną trwają zwykle od ośmiu do czternastu dni, w spokojnym tempie.',
       ],
-      seeAlso: [{ pageId: 'tour7', label: 'Pomysł na 7 dniowy miesiąc miodowy' }],
+      seeAlso: [{ pageId: 'tour7', label: 'Pomysł na miesiąc miodowy na 7 dni' }],
     },
     {
       anchor: 'why-choose-us',
@@ -2298,44 +2298,44 @@ const pl: HomeSeoContent = {
       heading: 'Zaufani lokalni eksperci od 1992 roku',
       cards: [
         { icon: 'fa-clock', title: 'Od 1992', text: 'Ponad trzy dekady rzetelnej obsługi podróżnych z całego świata.' },
-        { icon: 'fa-user', title: 'Licencjonowani przewodnicy', text: 'Licencjonowani kierowcy przewodnicy z głęboką wiedza lokalna.' },
-        { icon: 'fa-heart', title: 'Zadowoleni podrozni', text: 'Tysiące zadowolonych podróżnych z całej Europy.' },
-        { icon: 'fa-map-marker-alt', title: 'Na miare', text: 'Każda trasa jest indywidualna  żadnych autokarów z polki.' },
+        { icon: 'fa-user', title: 'Licencjonowani przewodnicy', text: 'Licencjonowani kierowcy przewodnicy z głęboką wiedzą lokalną.' },
+        { icon: 'fa-heart', title: 'Zadowoleni podróżni', text: 'Tysiące zadowolonych podróżnych z całej Europy.' },
+        { icon: 'fa-map-marker-alt', title: 'Na miarę', text: 'Każda trasa jest indywidualna, bez standardowych autokarów.' },
       ],
       cardCols: 4,
       seeAlso: [
-        { pageId: 'contact', label: 'Porozmawiaj z naszym zespolem' },
+        { pageId: 'contact', label: 'Porozmawiaj z naszym zespołem' },
         { pageId: 'about', label: 'Nasza historia' },
       ],
     },
     {
       anchor: 'europe-travellers',
-      heading: 'Planowanie wyjazdu na Sri Lanke z Europy',
+      heading: 'Planowanie wyjazdu na Sri Lankę z Europy',
       intro: [
-        'Loty bezpośrednie i z przesiadka łączą Colombo z Warszawa, Frankfurtem, Zurychem, Paryżem, Mediolanem i innymi miastami. Większość europejskich podróżnych przylatuje nocą i zaczyna wycieczkę następnego ranka  kierowca czeka na lotnisku Bandaranaike (CMB).',
+        'Loty z przesiadką łączą Kolombo z Warszawą i wieloma innymi miastami Europy. Większość europejskich podróżnych przylatuje nocą i zaczyna wycieczkę następnego ranka, a kierowca czeka na lotnisku Bandaranaike (CMB).',
       ],
       subsections: [
         {
-          heading: 'Niezbędne wskazówki na Sri Lanke',
+          heading: 'Niezbędne wskazówki na Sri Lankę',
           list: [
             'Lekka, przewiewna odzież plus warstwa na chłodne górskie poranki',
             'W świątyniach buddyjskich zdejmij buty i zakryj ramiona oraz kolana',
-            'W sezonie rezerwuj z wyprzedzeniem Sigiriye i safari w Yali',
+            'W sezonie rezerwuj z wyprzedzeniem Sigiriyę i safari w Yali',
             'Spróbuj hoppers, kottu roti i świeżego curry rybnego',
             'Zabierz krem z filtrem i środek na owady na safari i wieczory',
             'Miej kopie paszportu i zgody ETA',
           ],
         },
         {
-          heading: 'Wiza (ETA) dla obywateli europejskich',
+          heading: 'Wiza (ETA) dla podróżnych z Europy',
           paras: [
-            'Większość obywateli Europy potrzebuje elektronicznej zgody na podróż (ETA) przed przylotem. Złóż wniosek online co najmniej 24 do 48 godzin przed wylotem i zachowaj potwierdzenie oraz numer referencyjny. Dzieci potrzebują własnej ETA.',
+            'Obywatele Polski potrzebują elektronicznej zgody na podróż (ETA) przed przylotem. Od 25 maja 2026 turystyczna ETA jest bezpłatna, ważna 30 dni i uprawnia do podwójnego wjazdu. Złóż wniosek online na eta.gov.lk przed wylotem i zachowaj potwierdzenie oraz numer referencyjny. Dzieci potrzebują własnej ETA.',
           ],
         },
         {
           heading: 'Czy Sri Lanka jest bezpieczna dla turystów?',
           paras: [
-            'Sri Lanka jest ogólnie bezpieczna i gościnna; co roku odwiedzają ja miliony turystów bez incydentów. Podróż z rzetelnym kierowca przewodnikiem uznanego organizatora eliminuje większość kłopotów z transportem, cenami i planowaniem trasy.',
+            'Sri Lanka jest ogólnie bezpieczna i gościnna; co roku odwiedzają ją miliony turystów bez incydentów. Podróż z rzetelnym kierowcą przewodnikiem uznanego organizatora eliminuje większość kłopotów z transportem, cenami i planowaniem trasy.',
           ],
         },
       ],
@@ -2350,46 +2350,46 @@ const pl: HomeSeoContent = {
   faqs: [
     {
       q: 'Ile dni potrzeba na wycieczkę po Sri Lance?',
-      a: 'Siedem to dziesięć dni odpowiada większości podróżnych z Europy odwiedzających wyspę po raz pierwszy. 7 dniowa wycieczka obejmuje kulturę, góry, safari i plażę; czternaście dni pozwala na północ, wschód i luksusowe południe bez pośpiechu.',
+      a: 'Od siedmiu do dziesięciu dni odpowiada większości podróżnych z Europy odwiedzających wyspę po raz pierwszy. Wycieczka na 7 dni obejmuje kulturę, góry, safari i plażę; czternaście dni pozwala dotrzeć na północ, wschód i luksusowe południe bez pośpiechu.',
     },
     {
       q: 'Czym różni się wycieczka grupowa od prywatnej?',
-      a: 'Wycieczka prywatna daje własny pojazd i kierowcę przewodnika  to Ty wybierasz godziny, przystanki i hotele. Wycieczki autokarowe maja sztywny plan. Sundown Tours specjalizuje się wyłącznie w prywatnych podróżach na miarę.',
+      a: 'Wycieczka prywatna daje własny pojazd i kierowcę przewodnika, a Ty wybierasz godziny, przystanki i hotele. Wycieczki autokarowe mają sztywny plan. Sundown Tours specjalizuje się wyłącznie w prywatnych podróżach na miarę.',
     },
     {
       q: 'Czy kierowca przewodnik na Sri Lance się opłaca?',
-      a: 'Tak. Stan dróg, nieoznakowane zjazdy i ruch w miastach sprawiają, ze samodzielna jazda jest stresująca. Licencjonowany przewodnik oszczędza czas, opowiada o kulturze, załatwia bilety i dostosowuje trasę do pogody.',
+      a: 'Tak. Stan dróg, nieoznakowane zjazdy i ruch w miastach sprawiają, że samodzielna jazda jest stresująca. Licencjonowany przewodnik oszczędza czas, opowiada o kulturze, załatwia bilety i dostosowuje trasę do pogody.',
     },
     {
       q: 'Kiedy jest najlepszy czas na safari w Yali?',
-      a: 'Blok 1 w Yali jest otwarty cały rok; w suchych miesiącach (od lutego do lipca) łatwiej wypatrzyc lamparty, bo zwierzęta gromadzą się przy wodzie. Wybieraj poranne safari dla chłodu i lepszego światła.',
+      a: 'Blok 1 w Yali jest otwarty przez cały rok; w suchych miesiącach (od lutego do lipca) łatwiej wypatrzyć lamparty, bo zwierzęta gromadzą się przy wodzie. Wybieraj poranne safari dla chłodu i lepszego światła.',
     },
     {
       q: 'Czy wycieczki są odpowiednie dla rodzin z dziećmi?',
-      a: 'Jak najbardziej. Krótsze przejazdy, baseny, sierocince słoni, wylegarnie żółwi i plażę zajmują dzieci. Planujemy wycieczki rodzinne w elastycznym tempie i z restauracjami przyjaznymi dzieciom.',
+      a: 'Jak najbardziej. Krótsze przejazdy, baseny, sierocińce słoni, wylęgarnie żółwi i plaże zajmują dzieci. Planujemy wycieczki rodzinne w elastycznym tempie i z restauracjami przyjaznymi dzieciom.',
     },
     {
-      q: 'Czy potrzebuje wizy na Sri Lanke?',
-      a: 'Paszport polski wymaga ETA przed lotem, tylko na eta.gov.lk. Od 25 maja 2026 turystyczna ETA jest bezpłatna 30 dni (podwójny wjazd). Wniosek i tak składasz z wyprzedzeniem.',
+      q: 'Czy potrzebuję wizy na Sri Lankę?',
+      a: 'Polacy potrzebują ETA przed lotem, składanej wyłącznie na eta.gov.lk. Od 25 maja 2026 turystyczna ETA jest bezpłatna na 30 dni (podwójny wjazd). Wniosek i tak trzeba złożyć z wyprzedzeniem.',
       links: [{ pageId: 'guideVisa', label: 'Wiza i ETA' }],
     },
     {
-      q: 'Ile trwa lot z Warszawy na Sri Lanke?',
-      a: 'Zwykle ok. 10 do 13 godzin w powietrzu plus przesiadka (Dubaj, Doha, Abu Zabi lub Stambuł). Nie sprzedajemy biletów; dopasowujemy pierwsza noc do realnego lądowania na CMB.',
+      q: 'Ile trwa lot z Warszawy na Sri Lankę?',
+      a: 'Zwykle od 10 do 13 godzin w powietrzu plus przesiadka (Dubaj, Doha, Abu Zabi lub Stambuł). Nie sprzedajemy biletów; dopasowujemy pierwszą noc do realnego lądowania na CMB.',
       links: [{ pageId: 'marketPoland', label: 'Wakacje z Polski' }],
     },
     {
       q: 'Jaka jest pogoda i co zobaczyć na Sri Lance?',
-      a: 'Grudzień–marzec (styczeń, luty) na zachód i południe. od Maja do września często lepiej na wschód, Trójkąt Kulturowy i safari. Pierwsza wycieczka: Lion Rock, Kandy, pociąg do Elli, Yala lub Udawalawe i plaża w Bentocie lub Mirissie.',
-      links: [{ pageId: 'guideBestTime', label: 'Pogoda Sri Lanka' }],
+      a: 'Na zachód i południe najlepiej jechać od grudnia do kwietnia, a na wschód od maja do września. Na pierwszą wycieczkę polecamy Sigiriyę, Kandy, pociąg do Elli, safari w Yali lub Udawalawe oraz plażę w Bentocie lub Mirissie.',
+      links: [{ pageId: 'guideBestTime', label: 'Pogoda na Sri Lance' }],
     },
     {
       q: 'Czy można dopasować podróż poślubną lub wyjazd luksusowy?',
-      a: 'Każda trasa Sundown Tours jest na miarę. Organizujemy butikowe hotele, prywatne kolacje, zabiegi spa i specjalne niespodzianki na podróże poslubne i wyjazdy luksusowe.',
+      a: 'Każda trasa Sundown Tours jest na miarę. Organizujemy butikowe hotele, prywatne kolacje, zabiegi spa i specjalne niespodzianki na podróże poślubne i wyjazdy luksusowe.',
     },
     {
-      q: 'Jak zarezerwować prywatna wycieczkę w Sundown Tours?',
-      a: 'Przejrzyj nasze wycieczki, wybierz długość i wyślij zapytanie przez formularz kontaktowy lub WhatsApp. Odpowiadamy w ciągu 24 godzin z propozycja na miarę i przejrzystymi cenami.',
+      q: 'Jak zarezerwować prywatną wycieczkę w Sundown Tours?',
+      a: 'Przejrzyj nasze wycieczki, wybierz długość i wyślij zapytanie przez formularz kontaktowy lub WhatsApp. Odpowiadamy w ciągu 24 godzin z propozycją na miarę i przejrzystymi cenami.',
       links: [{ pageId: 'contact', label: 'Kontakt' }],
     },
   ],
@@ -2421,24 +2421,24 @@ const ru: HomeSeoContent = {
       anchor: 'why-sri-lanka',
       heading: 'Почему стоит поехать на Шри Ланку?',
       intro: [
-        'Шри-Ланка расположена в Индийском океане к югу от Индии. За одну поездку здесь можно увидеть Сигирию и Канди, проехать на поезде через чайные плантации, отправиться на сафари и отдохнуть у моря.',
-        'Остров удобно исследовать на частном автомобиле с водителем. Маршрут на семь четырнадцать дней обычно сочетает культурные места, горный регион, национальные парки и южное побережье. Местное время: UTC+5:30.',
-        'Шри Ланка также отличается прекрасным соотношением цены и качества. Бутик отели, отличная кухня и природа мирового класса доступны по ценам, подходящим и для среднего сегмента, и для <strong>люксовых туров по Шри Ланке</strong>, а тёплое гостеприимство создаёт ощущение желанного гостя с первых минут.',
+        'Шри Ланка расположена в Индийском океане к югу от Индии. За одну поездку здесь можно увидеть Сигирию и Канди, проехать на поезде через чайные плантации, отправиться на сафари и отдохнуть у моря.',
+        'Остров удобно исследовать на частном автомобиле с водителем. Маршрут от семи до четырнадцати дней обычно сочетает культурные места, горный регион, национальные парки и южное побережье. Местное время: UTC+5:30.',
+        'Шри Ланка также отличается прекрасным соотношением цены и качества. Бутиковые отели, отличная кухня и природа мирового класса доступны по ценам, подходящим и для среднего сегмента, и для <strong>люксовых туров по Шри Ланке</strong>, а тёплое гостеприимство создаёт ощущение желанного гостя с первых минут.',
       ],
       subsections: [{ heading: 'Чем Шри Ланка отличается от других направлений Азии?' }],
       cards: [
         { icon: 'fa-landmark', text: 'Восемь объектов ЮНЕСКО, включая Сигирию, Канди и форт Галле.' },
-        { icon: 'fa-globe', text: 'Поездки круглый год  при двух муссонах всегда есть солнечное побережье.' },
-        { icon: 'fa-route', text: 'Компактный остров: большинство мест в пределах трёх–пяти часов езды.' },
-        { icon: 'fa-paw', text: 'Исключительная природа  слоны, леопарды, синие киты и тропические птицы.' },
+        { icon: 'fa-globe', text: 'Поездки круглый год: при двух муссонах всегда есть солнечное побережье.' },
+        { icon: 'fa-route', text: 'Компактный остров: большинство мест в пределах от трёх до пяти часов езды.' },
+        { icon: 'fa-paw', text: 'Исключительная природа: слоны, леопарды, синие киты и тропические птицы.' },
         { icon: 'fa-utensils', text: 'Аутентичная кухня: специи, кокос, морепродукты и горные овощи.' },
-        { icon: 'fa-car', text: 'Частные туры с личным водителем гидом  без переполненных автобусов.' },
+        { icon: 'fa-car', text: 'Частные туры с личным водителем и гидом, без переполненных автобусов.' },
       ],
       cardCols: 2,
       seeAlso: [
         { pageId: 'destinations', label: 'Гид по направлениям' },
         { pageId: 'tours', label: 'Наши туры по Шри Ланке' },
-        { pageId: 'marketRussia', label: 'Туры Шри Ланка из России' },
+        { pageId: 'marketRussia', label: 'Туры на Шри Ланку из России' },
       ],
     },
     {
@@ -2448,22 +2448,22 @@ const ru: HomeSeoContent = {
         'Шри Ланку можно посещать круглый год, но погода зависит от побережья и сезона муссонов. На юге и западе обычно суше с декабря по апрель, а на востоке с мая по сентябрь.',
       ],
       cards: [
-        { icon: 'fa-umbrella-beach', title: 'Запад и юг', meta: 'Ноябрь–апрель', text: 'Высокий сезон для зимнего солнца. Коломбо, Галле, Мирисса, Бентота и Хиккадува  спокойное море и солнце.' },
-        { icon: 'fa-water', title: 'Восточное побережье', meta: 'Май–сентябрь', text: 'Тринкомали, Пасикуда и Аругам Бэй радуют лучшей погодой, пока юго западный муссон приносит дождь в других местах.' },
+        { icon: 'fa-umbrella-beach', title: 'Запад и юг', meta: 'С ноября по апрель', text: 'Высокий сезон для зимнего солнца. Коломбо, Галле, Мирисса, Бентота и Хиккадува: спокойное море и солнце.' },
+        { icon: 'fa-water', title: 'Восточное побережье', meta: 'С мая по сентябрь', text: 'Тринкомали, Пасикуда и Аругам Бэй радуют лучшей погодой, пока в других районах идёт сезон дождей.' },
         { icon: 'fa-mountain', title: 'Горы', meta: 'Круглый год', text: 'Канди, Элла, Нувара Элия, Сигирия и Дамбулла доступны круглый год, с ясными утрами.' },
       ],
       cardCols: 3,
       subsections: [
         {
-          heading: 'Запад и юг (ноябрь–апрель)',
+          heading: 'Запад и юг (с ноября по апрель)',
           paras: [
             'Высокий сезон для тех, кто бежит от зимы. Южное побережье идеально для пляжей, наблюдения за китами и сочетания поездки в Галле с природой юга. Большинство туров на 7 и 10 дней приходятся на этот период.',
           ],
         },
         {
-          heading: 'Восточное побережье (май–сентябрь)',
+          heading: 'Восточное побережье (с мая по сентябрь)',
           paras: [
-            'Пока юго западный муссон приносит дождь в Коломбо и Галле, восточное побережье радует лучшей погодой. Семьи с летними каникулами в июле и августе часто продлевают здесь пляжный отдых.',
+            'Пока в Коломбо и Галле идёт сезон дождей, восточное побережье радует лучшей погодой. Семьи с летними каникулами в июле и августе часто продлевают здесь пляжный отдых.',
           ],
         },
         {
@@ -2481,19 +2481,19 @@ const ru: HomeSeoContent = {
     },
     {
       anchor: 'chauffeur-tours',
-      heading: 'Частные туры с водителем гидом',
+      heading: 'Частные туры с водителем и гидом',
       intro: [
-        '<strong>Водитель гид на Шри Ланке</strong>  это гораздо больше, чем водитель: это ваш ежедневный организатор, переводчик культуры и опора на незнакомых дорогах. Каждый частный тур Sundown Tours включает лицензированного опытного водителя гида, который ясно говорит по английски (другие языки по запросу).',
-        'Европейские путешественники ценят комфорт кондиционера, гибкое время выезда и свободу остановиться ради фото, чайной плантации или храма  вы не связаны групповым графиком.',
+        '<strong>Водитель и гид на Шри Ланке</strong> в одном лице: это ваш ежедневный организатор, переводчик культуры и опора на незнакомых дорогах. Каждый частный тур Sundown Tours включает лицензированного опытного водителя и гида, который ясно говорит на английском (другие языки по запросу).',
+        'Европейские путешественники ценят комфорт кондиционера, гибкое время выезда и свободу остановиться ради фото, чайной плантации или храма. Вы не связаны групповым графиком.',
       ],
       subsections: [{ heading: 'Что входит в частный тур с водителем?' }],
       list: [
-        'Отдельный автомобиль и лицензированный водитель гид на весь маршрут',
+        'Отдельный автомобиль и лицензированный водитель и гид на весь маршрут',
         'Трансферы из аэропорта Коломбо (CMB) или региональных аэропортов',
-        'Топливо, парковка и проживание водителя  прозрачно рассчитаны заранее',
+        'Топливо, парковка и проживание водителя, всё прозрачно рассчитано заранее',
         'Знание дорог, достопримечательностей, ресторанов и сезонных условий',
         'Помощь с заселением, джипами для сафари и билетами на поезд',
-        'Гибкий график дня  темп задаёте вы',
+        'Гибкий график дня: темп задаёте вы',
       ],
       seeAlso: [
         { pageId: 'about', label: 'О Sundown Tours' },
@@ -2507,35 +2507,35 @@ const ru: HomeSeoContent = {
         'Оптимальная длина <strong>тура по Шри Ланке</strong> зависит от того, насколько глубоко вы хотите узнать остров. Короткие маршруты подходят для повторных визитов или пляжного отдыха; длинные сочетают культуру, природу и релакс без спешки. Любой тур можно адаптировать.',
       ],
       cards: [
-        { icon: 'fa-clock', title: 'Короткие туры', meta: '4–6 дней', text: 'Сфокусированные маршруты: Сигирия, Канди, Элла и Яла.', linkPageId: 'tour4', linkLabel: 'Тур 4 дня' },
-        { icon: 'fa-calendar-alt', title: 'Неделя', meta: '7–8 дней', text: 'Самый популярный вариант  культурный треугольник, чайный край, сафари в Яле и пляжи.', linkPageId: 'tour7', linkLabel: 'Тур 7 дней' },
-        { icon: 'fa-calendar-alt', title: 'Большие туры', meta: '10+ дней', text: 'Наследие центра севера, несколько сафари, треккинг и спокойные дни на пляже.', linkPageId: 'tour10', linkLabel: 'Тур 10 дней' },
+        { icon: 'fa-clock', title: 'Короткие туры', meta: 'От 4 до 6 дней', text: 'Сфокусированные маршруты: Сигирия, Канди, Элла и Яла.', linkPageId: 'tour4', linkLabel: 'Тур на 4 дня' },
+        { icon: 'fa-calendar-alt', title: 'Неделя', meta: 'От 7 до 8 дней', text: 'Самый популярный вариант: культурный треугольник, чайный край, сафари в Вилпатту и Яле, пляжи.', linkPageId: 'tour7', linkLabel: 'Тур на 7 дней' },
+        { icon: 'fa-calendar-alt', title: 'Большие туры', meta: 'Более 10 дней', text: 'Наследие центра севера, несколько сафари, треккинг и спокойные дни на пляже.', linkPageId: 'tour10', linkLabel: 'Тур на 10 дней' },
       ],
       cardCols: 3,
       subsections: [
         {
-          heading: 'Короткие туры (4–6 дней)',
+          heading: 'Короткие туры (от 4 до 6 дней)',
           paras: [
             'Идеальны как продолжение или для целевой поездки. Тур на 4 дня охватывает Сигирию, Канди, Эллу и Ялу; на 5 дней добавляет время на храмы и живописный поезд; семьи часто предпочитают более спокойный темп тура на 6 дней.',
           ],
         },
         {
-          heading: 'Неделя (7–8 дней)',
+          heading: 'Неделя (от 7 до 8 дней)',
           paras: [
-            'Тур на 7 дней  самый популярный у тех, у кого неделя отпуска, сочетает культуру, чайный край, сафари в Яле и пляжи. Тур на 8 дней добавляет Вилпатту и Хиккадуву.',
+            'Тур на 7 дней самый популярный у тех, у кого неделя отпуска: он сочетает культуру, чайный край, сафари в Вилпатту и Яле и пляжи. Тур на 8 дней добавляет Хиккадуву и больше времени на пляже.',
           ],
         },
         {
-          heading: 'Большие туры (10+ дней)',
+          heading: 'Большие туры (более 10 дней)',
           paras: [
-            'Тур на 10 дней позволяет увидеть памятники центра севера, несколько сафари, горный треккинг и спокойные пляжные дни  популярен у пар в медовый месяц и больших семей.',
+            'Тур на 10 дней позволяет увидеть памятники центра севера, несколько сафари, горный треккинг и спокойные пляжные дни. Популярен у пар в медовый месяц и больших семей.',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour5', label: 'Тур 5 дней' },
-        { pageId: 'tour6', label: 'Частный тур 6 дней' },
-        { pageId: 'tour8', label: 'Частный тур 8 дней' },
+        { pageId: 'tour5', label: 'Тур на 5 дней' },
+        { pageId: 'tour6', label: 'Частный тур на 6 дней' },
+        { pageId: 'tour8', label: 'Частный тур на 8 дней' },
         { pageId: 'tours', label: 'Все туры' },
       ],
     },
@@ -2543,27 +2543,27 @@ const ru: HomeSeoContent = {
       anchor: 'wildlife-safaris',
       heading: 'Сафари и национальный парк Яла',
       intro: [
-        '<strong>Сафари на Шри Ланке</strong>  яркий момент для любителей природы. Парки компактны по сравнению с африканскими заповедниками, поэтому леопардов, медведей губачей, слонов, крокодилов и сотни птиц можно увидеть за полдня на джипе.',
+        '<strong>Сафари на Шри Ланке</strong> становится ярким моментом для любителей природы. Парки компактны по сравнению с африканскими заповедниками, поэтому леопардов, ленивых медведей, слонов, крокодилов и сотни птиц можно увидеть за полдня на джипе.',
       ],
       subsections: [
         {
-          heading: 'Сафари в Яле  царство леопардов',
+          heading: 'Сафари в Яле: царство леопардов',
           paras: [
-            'Парк Яла (блок 1) обладает одной из самых высоких в мире плотностей леопардов. Утренние выезды дают лучший свет и активность животных. Наш тур Элла и Яла сочетает горные пейзажи и сафари  любимый фотографами из Великобритании и Польши.',
+            'Блок 1 парка Яла обладает одной из самых высоких в мире плотностей леопардов. Утренние выезды дают лучший свет и активность животных. Наш тур Элла и Яла сочетает горные пейзажи и сафари, и его особенно любят фотографы природы.',
           ],
         },
         {
           heading: 'Другие известные парки для сафари',
           list: [
-            '<strong>Удавалаве</strong>  гарантированные стада слонов; идеально для семей',
-            '<strong>Вилпатту</strong>  более тихая территория леопардов; в туре на 8 дней',
-            '<strong>Миннерия / Каудулла</strong>  сезонные скопления слонов (июль–октябрь)',
-            '<strong>Бундала</strong>  птицы водно болотных угодий и перелётные виды',
+            '<strong>Удавалаве</strong>: большие стада слонов, идеально для семей',
+            '<strong>Вилпатту</strong>: более тихая территория леопардов, входит в тур на 7 дней',
+            '<strong>Миннерия и Каудулла</strong>: сезонные скопления слонов (с июля по октябрь)',
+            '<strong>Бундала</strong>: птицы заболоченных угодий и перелётные виды',
           ],
         },
       ],
       seeAlso: [
-        { pageId: 'tour2ey', label: 'Тур 2 дня Элла и Яла' },
+        { pageId: 'tour2ey', label: 'Тур на 2 дня Элла и Яла' },
         { pageId: 'tours', label: 'Туры с сафари' },
       ],
     },
@@ -2583,25 +2583,25 @@ const ru: HomeSeoContent = {
       anchor: 'cultural-triangle',
       heading: 'Культурный треугольник: Сигирия, Канди и древние столицы',
       intro: [
-        'Культурный треугольник  историческое сердце Шри Ланки и обязательный пункт первой поездки. Между Канди, Анурадхапурой и Полоннарувой вы найдёте скальные крепости, пещерные храмы, королевские дворцы и живые буддийские традиции возрастом более двух тысячелетий.',
+        'Культурный треугольник: историческое сердце Шри Ланки и обязательный пункт первой поездки. Между Канди, Анурадхапурой и Полоннарувой вы найдёте скальные крепости, пещерные храмы, королевские дворцы и живые буддийские традиции возрастом более двух тысячелетий.',
       ],
       subsections: [
         {
           heading: 'Скальная крепость Сигирия',
           paras: [
-            'Сигирия возвышается на 200 м над равниной и является самым узнаваемым символом страны. Поднимайтесь ранним прохладным утром ради фресок, зеркальной стены и вида на джунгли с вершины.',
+            'Сигирия возвышается на 200 м над равниной и является самым узнаваемым символом страны. Поднимайтесь ранним прохладным утром ради фресок, зеркальной стены и вида на джунгли с вершины. Закат над Сигирией лучше всего смотреть с горы Пидурангала.',
           ],
         },
         {
           heading: 'Канди и Храм Зуба Будды',
           paras: [
-            'Канди, последняя королевская столица, стоит у озера в окружении холмов. Храм Зуба Будды  живое место паломничества с ежедневными церемониями пуджа, часто в сочетании с ботаническим садом Перадении и танцевальным шоу.',
+            'Канди, последняя королевская столица, стоит у озера в окружении холмов. Храм Зуба Будды остаётся живым местом паломничества с ежедневными церемониями пуджа, часто в сочетании с ботаническим садом Перадении и танцевальным шоу.',
           ],
         },
         {
           heading: 'Анурадхапура и Полоннарува',
           paras: [
-            'Эти древние города  огромные ступы, каменные скульптуры и руины монастырей. В длинных турах мы добавляем осмотр Полоннарувы на велосипеде  находка для любителей истории.',
+            'Эти древние города: огромные ступы, каменные скульптуры и руины монастырей. В длинных турах мы добавляем осмотр Полоннарувы на велосипеде, а это находка для любителей истории.',
           ],
         },
       ],
@@ -2614,20 +2614,20 @@ const ru: HomeSeoContent = {
       anchor: 'tea-country',
       heading: 'Чайный край и горная станция Элла',
       intro: [
-        'Горы Шри Ланки  исторический цейлонский чайный край  дарят прохладу, впечатляющие смотровые площадки и одну из красивейших железных дорог мира. Нувара Элия выглядит неожиданно по европейски; Элла  центр треккинга, кафе и моста Nine Arch Bridge.',
+        'Горы Шри Ланки, исторический цейлонский чайный край, дарят прохладу, впечатляющие смотровые площадки и одну из красивейших железных дорог мира. Нувара Элия выглядит неожиданно как уголок Европы; Элла это центр треккинга, кафе и моста Nine Arch Bridge.',
         'Поезд из Канди в Эллу неизменно входит в число красивейших маршрутов мира. По возможности мы бронируем места и организуем частные трансферы, если расписание не совпадает с вашим планом.',
       ],
       seeAlso: [
         { pageId: 'ellaDay', label: 'Тур в Эллу' },
-        { pageId: 'tour2ek', label: 'Тур 2 дня Элла и Канди' },
+        { pageId: 'tour2ek', label: 'Тур на 2 дня Элла и Канди' },
       ],
     },
     {
       anchor: 'beaches',
       heading: 'Пляжи и южное побережье Шри Ланки',
       intro: [
-        'После культуры и сафари большинство <strong>отпусков на Шри Ланке</strong> завершается на пляже. Южное побережье сочетает исторический форт Галле, сёрфинг в Велигаме и Мириссе, спокойное купание в Унаватуне и наблюдение за китами из Мириссы (ноябрь–апрель).',
-        'Форт Галле  окружённый стенами город ЮНЕСКО с голландской колониальной архитектурой. Хиккадува и Бентота предлагают отели курорты для <strong>люксовых туров</strong>; Тангалле и Мирисса подходят для более спокойного отдыха.',
+        'После культуры и сафари большинство <strong>отпусков на Шри Ланке</strong> завершается на пляже. Южное побережье сочетает исторический форт Галле, сёрфинг в Велигаме и Мириссе, спокойное купание в Унаватуне и наблюдение за китами из Мириссы (с ноября по апрель).',
+        'Форт Галле: окружённый стенами город ЮНЕСКО с голландской колониальной архитектурой. Хиккадува и Бентота предлагают курортные отели для <strong>люксовых туров</strong>; Тангалле и Мирисса подходят для более спокойного отдыха.',
       ],
       seeAlso: [
         { pageId: 'galleDay', label: 'Тур в форт Галле' },
@@ -2638,14 +2638,14 @@ const ru: HomeSeoContent = {
       anchor: 'luxury-tours',
       heading: 'Люксовые туры и отдых на заказ',
       intro: [
-        '<strong>Люксовые туры по Шри Ланке</strong>  это приватность, простор и продуманные впечатления: бутик виллы в горах, номера у моря в Галле, частные джипы для сафари и водители гиды, предугадывающие ваши пожелания.',
-        'Мы создаём <strong>индивидуальный отдых</strong> с проверенными люксовыми партнёрами и прозрачными ценами  без скрытых комиссий и навязанных магазинов.',
+        '<strong>Люксовые туры по Шри Ланке</strong> строятся на приватности, просторе и продуманных впечатлениях: бутиковые виллы в горах, номера у моря в Галле, частные джипы для сафари и водители и гиды, которые предугадывают ваши пожелания.',
+        'Мы создаём <strong>индивидуальный отдых</strong> с проверенными люксовыми партнёрами и прозрачными ценами, без скрытых комиссий и навязанных магазинов.',
       ],
       list: [
-        'Отели 5 звёзд и бутик отели по лучшим доступным ценам',
+        'Отели 5 звёзд и бутиковые отели по лучшим доступным ценам',
         'Частные гиды по археологии, орнитологии или фотографии',
         'Люксовый автопарк с просторными внедорожниками и минивэнами для семей',
-        'Организация особых событий  годовщины, предложения руки и сердца',
+        'Организация особых событий: годовщины, предложения руки и сердца',
       ],
     },
     {
@@ -2653,7 +2653,7 @@ const ru: HomeSeoContent = {
       heading: 'Семейные туры по Шри Ланке',
       intro: [
         'Шри Ланка исключительно удобна для семей. Расстояния разумны, в отелях есть смежные номера и бассейны, а дети обожают приюты слонов, черепашьи питомники, сады специй и пляжи. Наши <strong>семейные туры</strong> включают дни отдыха и более короткие переезды.',
-        'Семьям из Европы с детьми школьного возраста мы рекомендуем семь–десять дней; типичный маршрут сочетает Сигирию, сафари на джипе, поезд Канди–Элла и два–три дня на пляже.',
+        'Семьям из Европы с детьми школьного возраста мы рекомендуем от семи до десяти дней; типичный маршрут сочетает Сигирию, сафари на джипе, поезд из Канди в Эллу и от двух до трёх дней на пляже.',
       ],
       seeAlso: [
         { pageId: 'tours', label: 'Туры для семей' },
@@ -2664,8 +2664,8 @@ const ru: HomeSeoContent = {
       anchor: 'honeymoon',
       heading: 'Медовый месяц и романтические поездки на Шри Ланку',
       intro: [
-        'Для пар из России, Италии и Испании <strong>медовый месяц на Шри Ланке</strong> сочетает приключение и уединение  рассвет на Сигирии, ужин при свечах в бунгало на чайной плантации, катамаран у южного побережья и вилла с бассейном у океана.',
-        'По запросу мы организуем цветы, торты сюрпризы, спа для двоих и фотосессии. Маршруты медового месяца обычно длятся восемь–четырнадцать дней в спокойном темпе.',
+        'Для пар из России и всей Европы <strong>медовый месяц на Шри Ланке</strong> сочетает приключение и уединение: рассвет на Сигирии, ужин при свечах в бунгало на чайной плантации, катамаран у южного побережья и вилла с бассейном у океана.',
+        'По запросу мы организуем цветы, праздничные торты, спа для двоих и фотосессии. Маршруты медового месяца обычно длятся от восьми до четырнадцати дней в спокойном темпе.',
       ],
       seeAlso: [{ pageId: 'tour7', label: 'Идея медового месяца на 7 дней' }],
     },
@@ -2675,9 +2675,9 @@ const ru: HomeSeoContent = {
       heading: 'Надёжные местные эксперты с 1992 года',
       cards: [
         { icon: 'fa-clock', title: 'С 1992 года', text: 'Более трёх десятилетий надёжного сервиса для путешественников со всего мира.' },
-        { icon: 'fa-user', title: 'Лицензированные гиды', text: 'Лицензированные водители гиды с глубоким знанием региона.' },
+        { icon: 'fa-user', title: 'Лицензированные гиды', text: 'Лицензированные водители и гиды с глубоким знанием региона.' },
         { icon: 'fa-heart', title: 'Довольные путешественники', text: 'Тысячи довольных путешественников со всей Европы.' },
-        { icon: 'fa-map-marker-alt', title: 'На заказ', text: 'Каждый маршрут индивидуален  никаких шаблонных автобусных туров.' },
+        { icon: 'fa-map-marker-alt', title: 'На заказ', text: 'Каждый маршрут индивидуален, без шаблонных автобусных туров.' },
       ],
       cardCols: 4,
       seeAlso: [
@@ -2689,7 +2689,7 @@ const ru: HomeSeoContent = {
       anchor: 'europe-travellers',
       heading: 'Планирование поездки на Шри Ланку из Европы',
       intro: [
-        'Прямые и стыковочные рейсы связывают Коломбо с Москвой, Франкфуртом, Цюрихом, Парижем, Миланом и другими городами. Большинство европейских путешественников прилетают ночью и начинают тур на следующее утро  водитель встречает вас в аэропорту Бандаранаике (CMB).',
+        'Рейсы с пересадкой связывают Коломбо с Москвой и многими другими городами Европы. Большинство европейских путешественников прилетают ночью и начинают тур на следующее утро, а водитель встречает вас в аэропорту Бандаранаике (CMB).',
       ],
       subsections: [
         {
@@ -2704,15 +2704,15 @@ const ru: HomeSeoContent = {
           ],
         },
         {
-          heading: 'Виза (ETA) для граждан Европы',
+          heading: 'Виза (ETA) для граждан России и Европы',
           paras: [
-            'Большинству гостей из России нужна шри ланка виза: ETA до прибытия на eta.gov.lk. С 25 мая 2026 туристическая ETA часто бесплатна 30 дней. Arrival card её не заменяет.',
+            'Гражданам России нужна электронная авторизация ETA до прилёта, её оформляют на eta.gov.lk. С 25 мая 2026 туристическая ETA бесплатна, действует 30 дней и даёт право на двойной въезд. Сохраните подтверждение и номер заявки. Детям нужна собственная ETA.',
           ],
         },
         {
           heading: 'Безопасна ли Шри Ланка для туристов?',
           paras: [
-            'Шри Ланка в целом безопасна и гостеприимна; миллионы туристов посещают её ежегодно без происшествий. Поездка с надёжным водителем гидом от проверенного оператора избавляет от большинства хлопот с транспортом, ценами и маршрутом.',
+            'Шри Ланка в целом безопасна и гостеприимна; миллионы туристов посещают её ежегодно без происшествий. Поездка с надёжным водителем и гидом от проверенного оператора избавляет от большинства хлопот с транспортом, ценами и маршрутом.',
           ],
         },
       ],
@@ -2728,19 +2728,19 @@ const ru: HomeSeoContent = {
   faqs: [
     {
       q: 'Сколько дней нужно для тура по Шри Ланке?',
-      a: 'Семь–десять дней подходят большинству впервые приезжающих европейцев. Тур на 7 дней охватывает культуру, горы, сафари и пляжи; четырнадцать дней позволяют север, восток и люксовый юг без спешки.',
+      a: 'От семи до десяти дней подходит большинству впервые приезжающих европейцев. Тур на 7 дней охватывает культуру, горы, сафари и пляжи; четырнадцать дней позволяют север, восток и люксовый юг без спешки.',
     },
     {
       q: 'В чём разница между групповым и частным туром?',
-      a: 'Частный тур даёт вам отдельный автомобиль и водителя гида  вы выбираете время, остановки и отели. Автобусные туры следуют фиксированному графику. Sundown Tours занимается исключительно частными турами на заказ.',
+      a: 'Частный тур даёт вам отдельный автомобиль и водителя и гида, а вы выбираете время, остановки и отели. Автобусные туры следуют фиксированному графику. Sundown Tours занимается исключительно частными турами на заказ.',
     },
     {
-      q: 'Стоит ли брать водителя гида на Шри Ланке?',
+      q: 'Стоит ли брать водителя и гида на Шри Ланке?',
       a: 'Да. Состояние дорог, неотмеченные повороты и плотное движение делают самостоятельное вождение стрессовым. Лицензированный гид экономит время, рассказывает о культуре, занимается билетами и корректирует маршрут при смене погоды.',
     },
     {
       q: 'Когда лучшее время для сафари в Яле?',
-      a: 'Блок 1 в Яле открыт круглый год; в сухие месяцы (февраль–июль) леопардов проще заметить, так как животные собираются у воды. Выбирайте утренние сафари ради прохлады и лучшего света.',
+      a: 'Блок 1 в Яле открыт круглый год; в сухие месяцы (с февраля по июль) леопардов проще заметить, так как животные собираются у воды. Выбирайте утренние сафари ради прохлады и лучшего света.',
     },
     {
       q: 'Подходят ли туры для семей с детьми?',
@@ -2748,32 +2748,32 @@ const ru: HomeSeoContent = {
     },
     {
       q: 'Нужна ли виза на Шри Ланку?',
-      a: 'Российский паспорт требует ETA до рейса, только на eta.gov.lk. С 25 мая 2026 туристическая ETA бесплатна 30 дней (двойной въезд) для 40 стран, включая Россию. Arrival card её не заменяет.',
+      a: 'Гражданам России нужна ETA до рейса, оформляется только на eta.gov.lk. С 25 мая 2026 туристическая ETA бесплатна на 30 дней (двойной въезд) для 40 стран, включая Россию. Заявку всё равно нужно подать заранее.',
       links: [{ pageId: 'guideVisa', label: 'Виза и ETA' }],
     },
     {
       q: 'Сколько лететь из Москвы на Шри Ланку?',
-      a: 'Перелёт обычно занимает около 8–12 часов без учёта пересадки. Мы учитываем время прибытия в аэропорт Коломбо при планировании трансфера и первой ночи.',
+      a: 'Перелёт обычно занимает от 8 до 12 часов без учёта пересадки. Мы учитываем время прибытия в аэропорт Коломбо при планировании трансфера и первой ночи.',
       links: [{ pageId: 'marketRussia', label: 'Туры из России' }],
     },
     {
       q: 'Это аренда машины или турпакет с гидом?',
-      a: 'Лицензированный водитель гид с автомобилем, не самостоятельное вождение. Формат «авто с водителем» — наш формат: встреча в аэропорту, осмотры, сафари и пляж. RIU, Marriott и Heritance — отельные бренды; можем включить курорт запада как ночи тура, если подходит.',
+      a: 'Это частный тур с лицензированным водителем и гидом и автомобилем, а не самостоятельное вождение. Мы встречаем вас в аэропорту, возим на осмотры, сафари и на пляж, а отели на западном побережье можем включить в маршрут.',
       links: [{ pageId: 'guidePrivateDriver', label: 'Авто с водителем' }],
     },
     {
       q: 'Что посмотреть и какие пляжи выбрать?',
-      a: 'Львиная скала (Сигирия), Канди, поезд до Эллы, сафари в Яле, затем Хиккадува, унаватуна, Мирисса, Негомбо или Бентота по сезону. Мальдивы отдельный рейс из CMB.',
+      a: 'Сигирия (Львиная скала), Канди, поезд до Эллы, сафари в Яле, затем пляжи Хиккадувы, Унаватуны, Мириссы или Бентоты в зависимости от сезона.',
       links: [{ pageId: 'guideBeaches', label: 'Пляжи' }],
     },
     {
       q: 'Какое время и валюта используются на Шри Ланке?',
-      a: 'Местное время UTC+5:30 без сезонного перевода часов. Официальная валюта ланкийская рупия (LKR); актуальный курс можно проверить в банке перед поездкой.',
+      a: 'Местное время UTC+5:30 без сезонного перевода часов. Официальная валюта: ланкийская рупия (LKR); актуальный курс можно проверить в банке перед поездкой.',
       links: [{ pageId: 'guideBudget', label: 'Бюджет и деньги' }],
     },
     {
       q: 'Можно ли составить индивидуальный медовый месяц или люксовый тур?',
-      a: 'Каждый маршрут Sundown Tours создаётся на заказ. Мы организуем бутик отели, приватные ужины, спа процедуры и особые сюрпризы для медового месяца и люксового отдыха.',
+      a: 'Каждый маршрут Sundown Tours создаётся на заказ. Мы организуем бутиковые отели, приватные ужины, процедуры в спа и особые сюрпризы для медового месяца и люксового отдыха.',
     },
     {
       q: 'Как забронировать частный тур в Sundown Tours?',
@@ -2784,40 +2784,425 @@ const ru: HomeSeoContent = {
 };
 
 const nl: HomeSeoContent = {
-  ...en,
   tag: 'REISGIDS',
-  title: 'Sri Lanka rondreis, vakantie en prive chauffeur',
+  title: 'Privé rondreis Sri Lanka met chauffeur en vakantie op maat',
   subtitle:
-    'Sri Lanka vakantie vanuit Nederland: prive rondreis, visum ETA, beste tijd, Sigiriya, Kandy, Ella, safari en luchthaven Colombo. Lokaal sinds 1992. Geen vliegtickets.',
+    'Zo plant u een rondreis door Sri Lanka: privé rondreizen, dagtrips, safari’s, luxe rondreizen en vakantiepakketten voor reizigers uit Nederland en België, georganiseerd door lokale experts sinds 1992.',
   tocLabel: 'Op deze pagina',
   seeAlsoLabel: 'Zie ook',
+  toc: [
+    { label: 'Waarom Sri Lanka', anchor: 'why-sri-lanka' },
+    { label: 'Beste reistijd', anchor: 'best-time' },
+    { label: 'Privé rondreizen', anchor: 'chauffeur-tours' },
+    { label: 'Rondreispakketten', anchor: 'tour-packages' },
+    { label: 'Safari’s', anchor: 'wildlife-safaris' },
+    { label: 'Mooiste plekken', anchor: 'destinations-cards' },
+    { label: 'Culturele Driehoek', anchor: 'cultural-triangle' },
+    { label: 'Theeland', anchor: 'tea-country' },
+    { label: 'Stranden', anchor: 'beaches' },
+    { label: 'Gezinsvakantie', anchor: 'family-tours' },
+    { label: 'Huwelijksreis', anchor: 'honeymoon' },
+    { label: 'Waarom wij', anchor: 'why-choose-us' },
+    { label: 'FAQ', anchor: 'faq-heading' },
+  ],
+  sections: [
+    {
+      anchor: 'why-sri-lanka',
+      heading: 'Waarom naar Sri Lanka?',
+      intro: [
+        'Sri Lanka is een van de meest lonende eilandbestemmingen van Azië voor Nederlandse en Belgische reizigers die afwisseling zoeken zonder lange binnenlandse vluchten. Tijdens één <strong>vakantie op Sri Lanka</strong> beklimt u bij zonsopgang <strong>Sigiriya</strong> (Leeuwenrots), bezoekt u <strong>Kandy</strong>, reist u met de <strong>trein van Kandy naar Ella</strong>, maakt u een <strong>safari op Sri Lanka</strong> en sluit u af op een strand aan de zuidkust.',
+        'Omdat het eiland compact is, omvat een goed geplande <strong>privé rondreis door Sri Lanka</strong> in zeven tot veertien dagen de Culturele Driehoek, het heuvelland, de nationale parken en de zuidkust, in een rustig tempo dat nooit gehaast en altijd flexibel is.',
+        'Sri Lanka biedt ook veel waar voor uw geld. Boetiekhotels, uitstekend eten en wildlife van wereldklasse zijn beschikbaar tegen prijzen die passen bij zowel middenklasse reizen als <strong>luxe rondreizen door Sri Lanka</strong>, en de warme gastvrijheid zorgt ervoor dat u zich vanaf de landing welkom voelt.',
+      ],
+      subsections: [
+        {
+          heading: 'Wat maakt Sri Lanka anders dan andere bestemmingen in Azië?',
+        },
+      ],
+      cards: [
+        { icon: 'fa-landmark', text: 'Acht UNESCO Werelderfgoedlocaties, waaronder Sigiriya, Kandy en Fort Galle.' },
+        { icon: 'fa-globe', text: 'Het hele jaar door te bezoeken: met twee moessons is er altijd een zonnige kust.' },
+        { icon: 'fa-route', text: 'Compact formaat: de meeste hoogtepunten liggen op drie tot vijf uur rijden.' },
+        { icon: 'fa-paw', text: 'Uitzonderlijke wildlife, van olifanten en luipaarden tot blauwe vinvissen en tropische vogels.' },
+        { icon: 'fa-utensils', text: 'Authentieke keuken met kruiden, kokos, zeevruchten en groenten uit het heuvelland.' },
+        { icon: 'fa-car', text: 'Privé rondreizen met een eigen chauffeurgids, zonder volle groepsbussen.' },
+      ],
+      cardCols: 2,
+      seeAlso: [
+        { pageId: 'destinations', label: 'Bestemmingengids Sri Lanka' },
+        { pageId: 'tours', label: 'Rondreizen door Sri Lanka' },
+        { pageId: 'guidePrivateDriver', label: 'Privéchauffeur op Sri Lanka' },
+      ],
+    },
+    {
+      anchor: 'best-time',
+      heading: 'Beste reistijd voor Sri Lanka',
+      intro: [
+        'Sri Lanka is het hele jaar te bezoeken. Omdat twee moessons verschillende kusten op verschillende momenten raken, is er bijna altijd een regio met uitstekend weer. De kunst is uw route af te stemmen op de juiste kust voor uw reisdata.',
+      ],
+      cards: [
+        { icon: 'fa-umbrella-beach', title: 'West en zuidkust', meta: 'November tot april', text: 'Hoogseizoen voor wie de winter ontvlucht. Colombo, Galle, Mirissa, Bentota en Hikkaduwa hebben rustige zee en zonnige dagen.' },
+        { icon: 'fa-water', title: 'Oostkust', meta: 'Mei tot september', text: 'Trincomalee, Pasikudah en Arugam Bay hebben dan hun beste weer, terwijl de zuidwestmoesson elders regen brengt.' },
+        { icon: 'fa-mountain', title: 'Heuvelland', meta: 'Het hele jaar', text: 'Kandy, Ella, Nuwara Eliya, Sigiriya en Dambulla kunt u het hele jaar bezoeken, met heldere ochtenden voor bezienswaardigheden.' },
+      ],
+      cardCols: 3,
+      subsections: [
+        {
+          heading: 'West en zuidkust (november tot april)',
+          paras: [
+            'Dit is het hoogseizoen voor wintersonreizigers. De zuidkust is ideaal voor een strandverblijf, walvissen kijken en een dagtrip naar Galle in combinatie met wildlife in het zuiden. De meeste rondreizen van 7 en 10 dagen vallen in deze periode, omdat zo de Culturele Driehoek, het heuvelland, Yala en de zuidkust in één logische lus samenkomen.',
+          ],
+        },
+        {
+          heading: 'Oostkust (mei tot september)',
+          paras: [
+            'Terwijl de zuidwestmoesson regen brengt naar Colombo en Galle, heeft de oostkust het beste weer. Gezinnen met schoolvakanties in juli en augustus voegen vaak een strandverlenging aan de oostkust toe.',
+          ],
+        },
+        {
+          heading: 'Heuvelland en Culturele Driehoek',
+          paras: [
+            'Kandy, Ella, Nuwara Eliya, Sigiriya en Dambulla werken het hele jaar. De ochtenden zijn meestal helder om Sigiriya te beklimmen; korte regenbuien in de middag verstoren een dag vol bezienswaardigheden zelden.',
+          ],
+        },
+      ],
+      seeAlso: [
+        { pageId: 'galleDay', label: 'Dagtrip naar Galle' },
+        { pageId: 'ellaDay', label: 'Dagtrip naar Ella' },
+        { pageId: 'kandyDay', label: 'Dagtrip naar Kandy' },
+      ],
+    },
+    {
+      anchor: 'chauffeur-tours',
+      heading: 'Privéchauffeur en chauffeurgids voor rondreizen op Sri Lanka',
+      intro: [
+        'Een <strong>privéchauffeur op Sri Lanka</strong> is meer dan een taxi. Wie een chauffeur op Sri Lanka zoekt, heeft meestal een erkende chauffeurgids nodig: dagplanner, cultureel tolk en vangnet op onbekende wegen. Elke privé rondreis van Sundown Tours omvat een ervaren chauffeurgids die duidelijk Engels spreekt (andere talen op aanvraag).',
+        'Europese reizigers waarderen het comfort van airco, flexibele vertrektijden en de vrijheid om te stoppen voor een foto, een theeplantage of een spontaan tempelbezoek. U zit nooit vast aan een groepsprogramma.',
+      ],
+      subsections: [{ heading: 'Wat is inbegrepen bij een privé rondreis met chauffeur?' }],
+      list: [
+        'Eigen voertuig en erkende chauffeurgids voor de hele route',
+        'Ophalen en terugbrengen bij de luchthaven van Colombo (CMB) of andere luchthavens',
+        'Brandstof, parkeren en verblijf van de chauffeur, alles vooraf duidelijk geprijsd',
+        'Kennis van wegen, bezienswaardigheden, restaurants en seizoensomstandigheden',
+        'Hulp bij het inchecken in hotels, safarijeeps en treintickets',
+        'Een flexibel dagprogramma, zodat u het tempo bepaalt',
+      ],
+      seeAlso: [
+        { pageId: 'about', label: 'Over Sundown Tours' },
+        { pageId: 'services', label: 'Onze reisdiensten op Sri Lanka' },
+      ],
+    },
+    {
+      anchor: 'tour-packages',
+      heading: 'Rondreizen door Sri Lanka van 4 tot 10 dagen',
+      intro: [
+        'De juiste lengte voor uw <strong>rondreis door Sri Lanka</strong> hangt af van hoe diep u het eiland wilt verkennen. Dagtrips passen bij een krap schema, terwijl langere rondreizen cultuur, wildlife en strandtijd combineren zonder haast. Elke rondreis is een privé rondreis met gids, geen grote groepsbus.',
+      ],
+      cards: [
+        { icon: 'fa-clock', title: 'Korte privé rondreizen', meta: '4 tot 6 dagen', text: 'Compacte routes langs Sigiriya, Kandy, Ella en Yala.', linkPageId: 'tour4', linkLabel: 'Rondreis van 4 dagen' },
+        { icon: 'fa-calendar-alt', title: 'Rondreizen van een week', meta: '7 tot 8 dagen', text: 'Onze populairste keuze: Culturele Driehoek, theeland, safari in Wilpattu en Yala en stranden aan de zuidkust.', linkPageId: 'tour7', linkLabel: 'Rondreis van 7 dagen' },
+        { icon: 'fa-calendar-alt', title: 'Uitgebreide eilandrondreizen', meta: 'Meer dan 10 dagen', text: 'Oude steden in de noordelijke laagvlakte, meerdere safari’s, wandelingen in het heuvelland en rustige strandtijd.', linkPageId: 'tour10', linkLabel: 'Rondreis van 10 dagen' },
+      ],
+      cardCols: 3,
+      subsections: [
+        {
+          heading: 'Korte privé rondreizen (4 tot 6 dagen)',
+          paras: [
+            'Ideaal voor een korte trip of een gerichte reis. De rondreis van 4 dagen omvat Sigiriya, Kandy, Ella en Yala in een compacte lus; die van 5 dagen voegt tijd toe voor tempels en een mooi treintraject; gezinnen kiezen vaak voor het rustiger tempo van de privé rondreis van 6 dagen.',
+          ],
+        },
+        {
+          heading: 'Rondreizen van een week (7 tot 8 dagen)',
+          paras: [
+            'De rondreis van 7 dagen is onze populairste keuze voor eerste bezoekers met een week vakantie, met een mix van cultuur, theeland, safari en stranden. De privé rondreis van 8 dagen voegt meer safaritijd en extra nachten aan de zuidkust toe.',
+          ],
+        },
+        {
+          heading: 'Uitgebreide eilandrondreizen (meer dan 10 dagen)',
+          paras: [
+            'Een rondreis van 10 dagen biedt tijd voor de oude steden in de noordelijke laagvlakte, meerdere safari’s, wandelingen in het heuvelland en rustige strandtijd. Ze is populair bij huwelijksreizigers en bij gezinnen met drie generaties.',
+          ],
+        },
+      ],
+      seeAlso: [
+        { pageId: 'tour5', label: 'Rondreis van 5 dagen' },
+        { pageId: 'tour6', label: 'Privé rondreis van 6 dagen' },
+        { pageId: 'tour8', label: 'Privé rondreis van 8 dagen' },
+        { pageId: 'tours', label: 'Alle rondreizen door Sri Lanka' },
+      ],
+    },
+    {
+      anchor: 'wildlife-safaris',
+      heading: 'Safari’s en wildlifeparken op Sri Lanka',
+      intro: [
+        '<strong>Safari’s op Sri Lanka</strong> zijn een hoogtepunt voor natuurliefhebbers. De nationale parken van het eiland zijn compact vergeleken met Afrikaanse reservaten, dus u ziet luipaarden, lippenberen, olifanten, krokodillen en honderden vogelsoorten al tijdens een jeepsafari van een halve dag.',
+      ],
+      subsections: [
+        {
+          heading: 'Safari in Yala: luipaardenland',
+          paras: [
+            'Nationaal Park Yala (Blok 1) heeft een van de hoogste luipaarddichtheden ter wereld. Ritten in de ochtend bieden het beste licht en de meeste dierenactiviteit. Onze rondreis naar Ella en Yala combineert uitzicht op het heuvelland met een safari en is geliefd bij natuurfotografen.',
+          ],
+        },
+        {
+          heading: 'Andere bekende safariparken',
+          list: [
+            '<strong>Udawalawe</strong>: betrouwbare olifantenkuddes, ideaal voor gezinnen met kinderen',
+            '<strong>Nationaal Park Wilpattu</strong>: rustiger luipaardgebied, onderdeel van onze route van 7 dagen',
+            '<strong>Minneriya en Kaudulla</strong>: seizoensgebonden olifantenbijeenkomsten (juli tot oktober)',
+            '<strong>Madu River</strong>: bootsafari door de mangroven bij Balapitiya en Bentota',
+            '<strong>Bundala</strong>: wetlands en trekvogels voor fanatieke vogelaars',
+          ],
+        },
+      ],
+      seeAlso: [
+        { pageId: 'destYala', label: 'Safari in Nationaal Park Yala' },
+        { pageId: 'guideSafari', label: 'Safarigids Sri Lanka' },
+        { pageId: 'tour2ey', label: 'Rondreis van 2 dagen Ella en Yala' },
+      ],
+    },
+    {
+      anchor: 'destinations-cards',
+      eyebrow: 'MOOIE PLEKKEN',
+      heading: 'Wat te doen op Sri Lanka: topplekken op een privé rondreis',
+      intro: [
+        'Dit zijn de topplekken op Sri Lanka die bijna elke eerste privé rondreis omvat. Elke bestemmingspagina hieronder legt uit hoe u de plek bezoekt met een chauffeurgids, niet met een volle bus.',
+      ],
+      cards: [
+        { icon: 'fa-landmark', title: 'Rotsfort Sigiriya', text: 'Rotsfort op de UNESCO Werelderfgoedlijst en een van de mooiste plekken van Sri Lanka. Beklim het bij zonsopgang tijdens een privé dagtrip.', linkPageId: 'destSigiriya', linkLabel: 'Gids Sigiriya' },
+        { icon: 'fa-place-of-worship', title: 'Tempel van de Tand in Kandy', text: 'Sri Dalada Maligawa, de tempel met de heilige tandrelikwie aan het Kandymeer, met dagelijkse ceremonies en de tuinen van Peradeniya vlakbij.', linkPageId: 'destKandy', linkLabel: 'Gids Tempel van de Tand' },
+        { icon: 'fa-train', title: 'Ella en Nine Arch Bridge', text: 'Uitzicht over het heuvelland, de Nine Arch Bridge en de treinreis van Kandy naar Ella langs theeplantages.', linkPageId: 'destElla', linkLabel: 'Gids Ella en Nine Arch' },
+        { icon: 'fa-paw', title: 'Safari in Nationaal Park Yala', text: 'De klassieke safari op Sri Lanka voor luipaarden, olifanten en vogels tijdens een jeeprit in de ochtend.', linkPageId: 'destYala', linkLabel: 'Gids Yala safari' },
+        { icon: 'fa-ship', title: 'Fort Galle', text: 'Nederlandse vestingwallen uit de VOC tijd, vuurtoren en stranden aan de zuidkust na dagen vol cultuur en safari. Het fort staat op de UNESCO Werelderfgoedlijst.', linkPageId: 'destGalle', linkLabel: 'Gids Fort Galle' },
+        { icon: 'fa-subway', title: 'Trein van Kandy naar Ella', text: 'De beroemdste treinreis van Sri Lanka, met gereserveerde plaatsen en een privéchauffeur die uw bagage vervoert.', linkPageId: 'guideTrainJourneys', linkLabel: 'Gids treinreis' },
+      ],
+      cardCols: 3,
+      seeAlso: [
+        { pageId: 'destinations', label: 'Alle reisbestemmingen op Sri Lanka' },
+        { pageId: 'tours', label: 'Privé rondreizen door Sri Lanka' },
+      ],
+    },
+    {
+      anchor: 'cultural-triangle',
+      heading: 'De Culturele Driehoek: Sigiriya, Kandy en oude hoofdsteden',
+      intro: [
+        'De Culturele Driehoek is het historische hart van Sri Lanka en onmisbaar bij een eerste bezoek. In de driehoek tussen Kandy, Anuradhapura en Polonnaruwa vindt u rotsvestingen, grottempels, koninklijke paleizen en levende boeddhistische tradities van meer dan tweeduizend jaar oud.',
+      ],
+      subsections: [
+        {
+          heading: 'Rotsfort Sigiriya',
+          paras: [
+            'Sigiriya (Leeuwenrots) rijst 200 meter boven de vlakte uit en is het bekendste baken van het eiland. Klim in de koele vroege ochtend voor de fresco’s, de poort met de leeuwenpoten, de watertuinen en het uitzicht vanaf de top. De nabije Pidurangala Rock is de beste plek om het fort bij zonsondergang te fotograferen.',
+          ],
+        },
+        {
+          heading: 'Kandy en de Tempel van de Tand',
+          paras: [
+            'Kandy, de laatste koninklijke hoofdstad, ligt aan het Kandymeer. De tempel van de heilige tandrelikwie is een levende bedevaartsplaats met dagelijkse puja ceremonies, vaak gecombineerd met een bezoek aan de tuinen van Peradeniya. Vanuit Kandy gaat de reis verder naar het zuiden met de trein van Kandy naar Ella.',
+          ],
+        },
+        {
+          heading: 'Anuradhapura en Polonnaruwa',
+          paras: [
+            'Deze oude steden hebben enorme stoepa’s, stenen beelden en kloosterruïnes. Op langere routes nemen wij een fietstocht door de oude stad Polonnaruwa op, een hoogtepunt voor reizigers die van geschiedenis houden. Mihintale past goed bij Anuradhapura.',
+          ],
+        },
+      ],
+      seeAlso: [
+        { pageId: 'destSigiriya', label: 'Rotsfort Sigiriya' },
+        { pageId: 'destKandy', label: 'Tempel van de Tand in Kandy' },
+        { pageId: 'sigiriyaDay', label: 'Dagtrip naar Sigiriya' },
+        { pageId: 'kandyDay', label: 'Dagtrip naar Kandy' },
+      ],
+    },
+    {
+      anchor: 'tea-country',
+      heading: 'Theeland en het bergdorp Ella',
+      intro: [
+        'Het heuvelland rond Nuwara Eliya biedt koelere temperaturen, theeroutes en een van de mooiste treinreizen ter wereld. Ella is het centrum voor wandelingen, cafés en de Nine Arch Bridge.',
+        'De trein van Kandy naar Ella, en het kortere traject van Nanu Oya naar Ella, behoort tot de mooiste spoorroutes ter wereld. Wij reserveren plaatsen waar mogelijk en regelen privétransfers wanneer de dienstregeling niet bij uw plan past.',
+      ],
+      seeAlso: [
+        { pageId: 'destElla', label: 'Ella en Nine Arch Bridge' },
+        { pageId: 'guideTrainJourneys', label: 'Treinreis van Kandy naar Ella' },
+        { pageId: 'ellaDay', label: 'Dagtrip naar Ella' },
+        { pageId: 'tour2ek', label: 'Privé rondreis van 2 dagen Ella en Kandy' },
+      ],
+    },
+    {
+      anchor: 'beaches',
+      heading: 'Stranden en de zuidkust van Sri Lanka',
+      intro: [
+        'Na cultuur en safari eindigen de meeste <strong>vakanties op Sri Lanka</strong> met strandtijd. De zuidkust combineert het historische Fort Galle, surfen bij Weligama en Hiriketiya, rustig zwemmen bij Unawatuna en walvissen kijken vanuit Mirissa (november tot april).',
+        'Fort Galle is een ommuurde stad op de UNESCO Werelderfgoedlijst met Nederlandse koloniale gebouwen, boetiekwinkels en wallen waar u de zon ziet ondergaan. Hikkaduwa en Bentota bieden resorthotels voor <strong>luxe rondreizen door Sri Lanka</strong>, terwijl Tangalle, Mirissa en Hiriketiya passen bij een rustiger verblijf in boetiekhotels.',
+      ],
+      seeAlso: [
+        { pageId: 'galleDay', label: 'Dagtrip naar Fort Galle' },
+        { pageId: 'destHiriketiya', label: 'Strandgids Hiriketiya' },
+        { pageId: 'destMirissa', label: 'Gids Mirissa' },
+      ],
+    },
+    {
+      anchor: 'luxury-tours',
+      heading: 'Luxe rondreizen en vakanties op maat op Sri Lanka',
+      intro: [
+        '<strong>Luxe rondreizen door Sri Lanka</strong> draaien om privacy, ruimte en zorgvuldig gekozen ervaringen: boetiekvilla’s in de heuvels, suites aan het strand bij Galle, privé safarijeeps en chauffeurgidsen die vanaf dag één uw wensen voorzien.',
+        'Wij ontwerpen <strong>vakanties op maat voor Sri Lanka</strong> met vertrouwde hotelpartners en heldere prijzen, zonder verborgen commissies en zonder verplichte winkelstops.',
+      ],
+      list: [
+        'Reserveringen in hotels van vijf sterren en boetiekhotels tegen de beste beschikbare tarieven',
+        'Privégidsen voor archeologie, vogels kijken of fotografie',
+        'Ruime SUV’s en bussen met airco voor stellen, gezinnen en groepen',
+        'Planning van bijzondere gelegenheden zoals jubilea, aanzoeken en mijlpaalverjaardagen',
+      ],
+    },
+    {
+      anchor: 'family-tours',
+      heading: 'Gezinsrondreizen op Sri Lanka',
+      intro: [
+        'Sri Lanka is bijzonder geschikt voor gezinnen. De afstanden zijn te overzien, hotels bieden aansluitende kamers en zwembaden, en kinderen houden van olifantenweeshuizen, schildpaddenkwekerijen, kruidentuinen en strandtijd. Onze <strong>gezinsrondreizen door Sri Lanka</strong> bevatten rustdagen en kortere ritten, zodat ook ouders ontspannen.',
+        'Voor gezinnen uit Europa met schoolgaande kinderen raden wij zeven tot tien dagen aan. Een typische route combineert Sigiriya, een jeepsafari, de trein van Kandy naar Ella en twee of drie dagen aan het strand.',
+      ],
+      seeAlso: [
+        { pageId: 'tours', label: 'Gezinsvriendelijke rondreizen' },
+        { pageId: 'guides', label: 'Reisgidsen voor Sri Lanka' },
+      ],
+    },
+    {
+      anchor: 'honeymoon',
+      heading: 'Huwelijksreis en romantische escapades op Sri Lanka',
+      intro: [
+        'Voor stellen uit Nederland en België combineert een <strong>huwelijksreis op Sri Lanka</strong> avontuur en romantiek: zonsopgang vanaf Sigiriya, een diner bij kaarslicht in een bungalow op een theeplantage, een catamarantocht langs de zuidkust en een villa met eigen plonsbad aan de oceaan.',
+        'Op verzoek regelen wij bloemen, verrassingstaarten, spabehandelingen voor twee en fotografie. Huwelijksroutes duren meestal acht tot veertien dagen, met rustige verblijven van twee nachten of meer op elke plek.',
+      ],
+      seeAlso: [{ pageId: 'tour7', label: 'Huwelijksreis van 7 dagen' }],
+    },
+    {
+      anchor: 'why-choose-us',
+      eyebrow: 'WAAROM WIJ',
+      heading: 'Vertrouwde lokale experts sinds 1992',
+      cards: [
+        { icon: 'fa-clock', title: 'Sinds 1992', text: 'Meer dan drie decennia betrouwbare service aan internationale reizigers.' },
+        { icon: 'fa-user', title: 'Erkende gidsen', text: 'Erkende chauffeurgidsen met diepgaande lokale kennis.' },
+        { icon: 'fa-heart', title: 'Tevreden reizigers', text: 'Duizenden tevreden reizigers uit heel Europa en daarbuiten.' },
+        { icon: 'fa-map-marker-alt', title: 'Op maat', text: 'Elke route is op maat gemaakt. Wij organiseren geen standaard groepsreizen.' },
+      ],
+      cardCols: 4,
+      seeAlso: [
+        { pageId: 'contact', label: 'Spreek met ons team' },
+        { pageId: 'about', label: 'Ons verhaal' },
+      ],
+    },
+    {
+      anchor: 'europe-travellers',
+      heading: 'Uw vakantie naar Sri Lanka plannen vanuit Nederland en België',
+      intro: [
+        'Vluchten met een tussenstop verbinden Colombo met veel Europese steden. De meeste Europese reizigers landen ’s nachts en beginnen hun rondreis de volgende ochtend. Uw chauffeurgids wacht u op bij Bandaranaike International Airport (CMB).',
+      ],
+      subsections: [
+        {
+          heading: 'Praktische reistips voor Sri Lanka',
+          list: [
+            'Neem lichte, ademende kleding mee plus een laagje voor ochtenden in het heuvelland',
+            'Doe uw schoenen uit en bedek schouders en knieën bij boeddhistische tempels',
+            'Boek Sigiriya en safari’s in Yala vroeg in het hoogseizoen',
+            'Probeer hoppers, kottu roti en verse viscurry, want het eten is een hoogtepunt',
+            'Neem zonnebrand en insectenspray mee voor safari’s en avondeten buiten',
+            'Bewaar kopieën van uw paspoort en uw ETA goedkeuring',
+          ],
+        },
+        {
+          heading: 'Visum en ETA voor Nederlanders en Belgen',
+          paras: [
+            'Reizigers uit Nederland en België hebben een elektronische reisautorisatie (ETA) nodig vóór aankomst. Sinds 25 mei 2026 is de toeristische ETA gratis, geldig voor 30 dagen en met dubbele toegang. Vraag hem online aan via eta.gov.lk vóór vertrek en bewaar de goedkeuring en het referentienummer. Kinderen hebben een eigen ETA nodig.',
+          ],
+        },
+        {
+          heading: 'Is Sri Lanka veilig voor toeristen?',
+          paras: [
+            'Sri Lanka is over het algemeen veilig en gastvrij, en miljoenen bezoekers reizen er elk jaar. Een rondreis met een erkende chauffeurgids van een gevestigde organisator neemt de meeste zorgen over vervoer, prijzen en routeplanning weg.',
+          ],
+        },
+      ],
+      seeAlso: [
+        { pageId: 'guides', label: 'Reisgidsen voor Sri Lanka' },
+        { pageId: 'restaurants', label: 'Restaurants op Sri Lanka' },
+      ],
+    },
+  ],
   faqEyebrow: 'FAQ',
-  faqHeading: 'Veelgestelde vragen over Sri Lanka rondreizen',
+  faqHeading: 'Veelgestelde vragen over rondreizen door Sri Lanka',
   faqs: [
     {
-      q: 'Wat is een prive Sri Lanka rondreis?',
-      a: 'U reist met eigen chauffeur gids en auto, geen groepsbus. Wij plannen Sigiriya, Kandy, Ella, safari en strand rond uw data.',
-      links: [{ pageId: 'tours', label: 'Reisepakketten' }],
+      q: 'Hoeveel dagen heb ik nodig voor een rondreis door Sri Lanka?',
+      a: 'Zeven tot tien dagen past bij de meeste eerste bezoekers uit Europa. Een rondreis van 7 dagen omvat cultuur, heuvels, safari en stranden, terwijl veertien dagen ruimte geeft voor het noorden, de oostkust en een langer verblijf aan de zuidkust.',
     },
     {
-      q: 'Heb ik een visum Sri Lanka nodig?',
-      a: 'Ja. ETA vooraf op eta.gov.lk. Gratis betekent niet zonder aanvraag. Arrival card vervangt de ETA niet.',
-      links: [{ pageId: 'guideVisa', label: 'Visum en ETA' }],
+      q: 'Wat is het verschil tussen een groepsreis en een privé rondreis door Sri Lanka?',
+      a: 'Een privé rondreis geeft u een eigen voertuig en chauffeurgids, en u kiest zelf vertrektijden, stops en hotels. Rondreizen per groepsbus volgen vaste schema’s. Sundown Tours is gespecialiseerd in privé reizen op maat.',
     },
     {
-      q: 'Wat is de beste tijd voor Sri Lanka?',
-      a: 'Twee moessons. Zuid en west meestal december tot april; oost mei tot september. Cultuur en heuvels zijn jaarrond mogelijk.',
-      links: [{ pageId: 'guideBestTime', label: 'Beste tijd' }],
+      q: 'Is een chauffeurgids op Sri Lanka het geld waard?',
+      a: 'Ja. De staat van de wegen, onduidelijke afslagen en druk stadsverkeer maken zelf rijden stressvol. Een erkende chauffeurgids bespaart tijd, legt de cultuur bij elke plek uit, helpt met tickets en past de dag aan als het weer verandert.',
     },
     {
-      q: 'Waar is de luchthaven Colombo?',
-      a: 'CMB in Katunayake, niet in het stadscentrum. Negombo is dichterbij voor een late landing. Wij halen u op; vliegtickets verkopen wij niet.',
-      links: [{ pageId: 'guideAirportTransfers', label: 'Luchthaven transfer' }],
+      q: 'Wanneer is de beste tijd voor een safari in Yala?',
+      a: 'Yala is meestal het hele jaar open, op een korte jaarlijkse sluiting na, vaak rond september. In het droge seizoen van mei tot september zijn luipaarden meestal beter te zien, omdat dieren zich bij water verzamelen. Controleer de actuele parkberichten voordat u boekt.',
     },
     {
-      q: 'Is dit self drive of een chauffeur?',
-      a: 'Licensed chauffeur gids met verzekerde auto. U rijdt niet zelf in het Sri Lankaanse verkeer.',
-      links: [{ pageId: 'guidePrivateDriver', label: 'Prive chauffeur' }],
+      q: 'Zijn rondreizen door Sri Lanka geschikt voor gezinnen met kinderen?',
+      a: 'Ja. Kortere ritten, hotelzwembaden, olifantenweeshuizen, schildpaddenkwekerijen en strandtijd houden kinderen bezig. Wij plannen gezinsrondreizen in een flexibel tempo met kindvriendelijke restaurants.',
+    },
+    {
+      q: 'Heb ik een visum nodig voor Sri Lanka vanuit Nederland of België?',
+      a: 'U heeft een ETA nodig, die u vóór de reis online aanvraagt op eta.gov.lk. Sinds 25 mei 2026 is de toeristische ETA gratis voor 30 dagen met dubbele toegang, voor 40 landen waaronder Nederland en België. Aanvragen blijft verplicht en kinderen hebben een eigen ETA nodig.',
+      links: [{ pageId: 'guideVisa', label: 'Visum en ETA voor Sri Lanka' }],
+    },
+    {
+      q: 'Waar ligt Sri Lanka?',
+      a: 'Sri Lanka is een eiland in de Indische Oceaan, ten zuiden van India. De standaardtijd is UTC+5:30 en de meeste internationale bezoekers komen aan op Bandaranaike International Airport bij Colombo.',
+      links: [{ pageId: 'tours', label: 'Rondreizen door Sri Lanka' }],
+    },
+    {
+      q: 'Kunnen jullie een huwelijksreis of luxe rondreis op Sri Lanka op maat maken?',
+      a: 'Elke rondreis van Sundown Tours is op maat. Wij regelen boetiekhotels, privédiners, spabehandelingen en bijzondere verrassingen voor huwelijksreizen en luxe vakanties.',
+    },
+    {
+      q: 'Wat zijn de mooiste plekken van Sri Lanka?',
+      a: 'Eerste privé rondreizen omvatten meestal het rotsfort Sigiriya, de Tempel van de Tand in Kandy, de Nine Arch Bridge en de bergtrein bij Ella, een safari in Yala en een verblijf aan de zuidkust bij Galle of Mirissa.',
+      links: [
+        { pageId: 'destinations', label: 'Reisbestemmingen op Sri Lanka' },
+        { pageId: 'destSigiriya', label: 'Sigiriya' },
+        { pageId: 'destElla', label: 'Ella en Nine Arch' },
+      ],
+    },
+    {
+      q: 'Hoe boek ik een privé rondreis bij Sundown Tours?',
+      a: 'Bekijk onze rondreizen, kies een duur en stuur een aanvraag via het contactformulier of WhatsApp. Wij antwoorden binnen 24 uur met een voorstel op maat en transparante prijzen.',
+      links: [{ pageId: 'contact', label: 'Neem contact op' }],
+    },
+    {
+      q: 'Wat is inbegrepen in een vakantiepakket voor Sri Lanka?',
+      a: 'Een typisch privépakket omvat uw chauffeurgids, een auto met airco, brandstof en chauffeurskosten. Hotels, jeeps in nationale parken en toegangskaarten kunnen in de prijs zitten of door u zelf worden geboekt. Wij maken beide opties duidelijk in de offerte.',
+    },
+    {
+      q: 'Is een reisschema van 7 of van 10 dagen beter?',
+      a: 'Zeven dagen omvat Sigiriya, Kandy, Ella, een safari en een afsluiting aan het strand zonder haast. Tien dagen voegt rustiger heuvelland, een tweede wildlife rit en meer tijd in de Culturele Driehoek toe, wat beter is bij een vakantie van twee weken inclusief vluchten.',
+      links: [
+        { pageId: 'tour7', label: 'Rondreis van 7 dagen' },
+        { pageId: 'tour10', label: 'Rondreis van 10 dagen' },
+      ],
+    },
+    {
+      q: 'Kan ik een privéchauffeur op Sri Lanka huren zonder een volledig reispakket?',
+      a: 'Ja. Veel gasten boeken alleen een route met chauffeur en regelen zelf hun hotels. U krijgt nog steeds een erkende lokale chauffeurgids, ophaalservice op de luchthaven en een flexibel dagplan.',
+      links: [{ pageId: 'guidePrivateDriver', label: 'Gids privéchauffeur' }],
+    },
+    {
+      q: 'Verkopen jullie ook vliegtickets naar Sri Lanka?',
+      a: 'Nee. Wij verkopen geen vliegtickets. Wij verzorgen de rondreis zodra u in Colombo landt: privé rondreizen, dagtrips en meerdaagse pakketten, op wens met hotels.',
+      links: [{ pageId: 'tours', label: 'Rondreizen door Sri Lanka' }],
     },
   ],
 };

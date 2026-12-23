@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { TranslatePipe } from '../../i18n/t.pipe';
 import { LocaleService } from '../../i18n/locale.service';
-import { HomeElfsightWidgetComponent } from '../../mainComponents/home-page-component/sections/home-elfsight-widget/home-elfsight-widget';
+import { GuestReviewsComponent } from '../guest-reviews/guest-reviews';
 import {
   SITE_TRIPADVISOR_URL,
   SITE_WHATSAPP_URL,
@@ -23,7 +23,7 @@ interface ReviewTopic {
 @Component({
   selector: 'app-testimonial',
   standalone: true,
-  imports: [CommonModule, RouterModule, TranslatePipe, HomeElfsightWidgetComponent],
+  imports: [CommonModule, RouterModule, TranslatePipe, GuestReviewsComponent],
   templateUrl: './testimonial.html',
   styleUrl: './testimonial.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

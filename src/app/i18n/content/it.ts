@@ -221,20 +221,20 @@ export const it: Dict = {
 
   home: {
     hero: {
-      title: 'Tour Sri Lanka, pacchetti vacanze e autista privato',
+      title: 'Tour privato in Sri Lanka con autista e viaggi su misura',
       subtitle:
-        'Tour privati e pacchetti vacanze in Sri Lanka con autista guida locale. Sigiriya, Ella, safari a Yala, Kandy, Nuwara Eliya, Mirissa e Galleper viaggiatori da Italia e Svizzera.',
-      slide2: 'Viaggi indimenticabili in Sri Lanka',
-      slide3: 'Tour privati attraverso il bellissimo Sri Lanka',
-      slide4: 'Scopri Sigiriya, Ella e le meraviglie dello Sri Lanka',
-      slide5: 'Safari e tour avventura in Sri Lanka',
+        'Prenota un tour privato o una vacanza su misura in Sri Lanka con il tuo autista guida. Sigiriya, Kandy, Ella, Nuwara Eliya, Yala, Mirissa e Galle al tuo ritmo. Esperti locali dal 1992, per chi viaggia da Italia, Svizzera e dal resto d’Europa.',
+      slide2: 'Tour in Sri Lanka con autista privato',
+      slide3: 'Tour privati in tutto lo Sri Lanka',
+      slide4: 'Sigiriya, Kandy, Ella e le meraviglie dello Sri Lanka',
+      slide5: 'Safari a Yala e fauna dello Sri Lanka',
       slideGuestSigiriya: 'Ospiti veri con Sundown Tours in Sri Lanka',
       slideGuestSigiriyaAlt:
         'Ospiti Sundown Tours che festeggiano con il team, con striscione a Sigiriya e il nostro veicolo privato',
     },
     intro: {
-      title: 'Tour Sri Lanka e pacchetti vacanze con esperti locali',
-      subtitle: 'Tour privati, autista guida e itinerari di 7, 8 e 10 giorni in tutta l’isola.',
+      title: 'Tour e vacanze in Sri Lanka con esperti locali',
+      subtitle: 'Tour privati con autista guida e itinerari di 7, 8 e 10 giorni in tutta l’isola.',
       feature1: 'Tour privati',
       feature2: 'Autisti privati',
       feature3: 'Pacchetti su misura',
@@ -244,24 +244,24 @@ export const it: Dict = {
       heading: 'Tour Sri Lanka: luoghi, stagione e prenotazione',
       whoQ: 'Quali luoghi vedere in un tour dello Sri Lanka?',
       whoA:
-        'Un primo tour dello Sri Lanka include di solito la rocca di Sigiriya, il tempio di Dambulla, il Tempio del Dente a Kandy, il treno di Ella e il Nine Arch Bridge, un safari a Yala o Udawalawe e una sosta al mare a Galle, Mirissa o Bentota. Sundown Tours, a Waskaduwa dal 1992, prepara questo percorso come tour privato con il vostro autista guida.',
+        'Un primo tour dello Sri Lanka include di solito la rocca di Sigiriya, i templi rupestri di Dambulla, il Tempio del Dente a Kandy, il treno per Ella e il Nine Arch Bridge, un safari a Yala o Udawalawe e una sosta al mare a Galle, Mirissa o Bentota. Sundown Tours, a Waskaduwa dal 1992, prepara questo percorso come tour privato con il vostro autista guida.',
       whereQ: 'Dove inizia un tour privato dello Sri Lanka?',
       whereA:
-        'La maggior parte dei tour privati inizia con il ritiro all aeroporto Bandaranaike (CMB) di Katunayake, oppure in hotel a Colombo o Negombo. L autista guida vi aspetta li. Sundown Tours ha sede a Waskaduwa, Kalutara, sulla costa ovest. Non dovete guidare.',
+        'La maggior parte dei tour privati inizia con il ritiro all’aeroporto Bandaranaike (CMB) di Katunayake, oppure in hotel a Colombo o Negombo. L’autista guida vi aspetta lì. Sundown Tours ha sede a Waskaduwa, Kalutara, sulla costa ovest. Non dovete guidare.',
       whenQ: 'Qual è il periodo migliore per visitare lo Sri Lanka?',
       whenA:
-        'Da dicembre ad aprile è il periodo migliore per il sud e l ovest, tra cui Galle, Mirissa e Bentota. Da maggio a settembre e di solito meglio la costa est, incluso Trincomalee. Triangolo culturale e colline si visitano tutto l anno, e adattiamo il percorso al mese del viaggio.',
+        'Da dicembre ad aprile è il periodo migliore per il sud e l’ovest, tra cui Galle, Mirissa e Bentota. Da maggio a settembre di solito è meglio la costa est, incluso Trincomalee. Triangolo culturale e colline si visitano tutto l’anno, e adattiamo il percorso al mese del viaggio.',
       bookQ: 'Come prenoto un tour privato dello Sri Lanka?',
       bookA:
         'Inviate date, numero di viaggiatori e interessi su WhatsApp. Sundown Tours risponde entro 24 ore con itinerario, tempi di guida e un prezzo chiaro per il tour privato con autista guida. Potete usare anche il modulo di contatto in questa pagina.',
       howTitle: 'Come prenotare un tour privato in Sri Lanka',
       how1: 'Comunica date, viaggiatori e interessi su WhatsApp o nel modulo.',
       how2: 'Inviamo itinerario, tempi di guida e un prezzo trasparente entro 24 ore.',
-      how3: 'Confermi le date. Assegniamo un autista guida e ti incontriamo all aeroporto di Colombo o in hotel.',
+      how3: 'Confermi le date. Assegniamo un autista guida e ti incontriamo all’aeroporto di Colombo o in hotel.',
     },
     destinations: {
       title: 'Le migliori destinazioni dello Sri Lanka',
-      subtitle: 'Scopri destinazioni selezionate ed esperienze di lusso in tutto lo Sri Lanka.',
+      subtitle: 'Destinazioni scelte con cura, facili da raggiungere in tour privato con il tuo autista.',
       explore: 'Scopri i tour',
       exploreAria: 'Scopri i tour per',
       sigiriya: 'Sigiriya',
@@ -280,15 +280,15 @@ export const it: Dict = {
 
     popular: {
       title: 'Tour Sri Lanka più richiesti',
-      tour7: 'Tour Sri Lanka 7 giorni',
-      tour8: 'Tour privato 8 giorni',
-      ellaDay: 'Escursione giornaliera Ella',
-      sigiriyaDay: 'Escursione giornaliera Sigiriya',
+      tour7: 'Tour privato di 7 giorni in Sri Lanka',
+      tour8: 'Tour privato di 8 giorni in Sri Lanka',
+      ellaDay: 'Escursione di un giorno a Ella',
+      sigiriyaDay: 'Escursione di un giorno a Sigiriya',
     },
     packages: {
       tag: 'TOUR',
       title: 'Scopri i nostri migliori tour',
-      subtitle: 'Scegli tra i nostri tour più venduti in Sri Lanka o personalizza la tua esperienza privata.',
+      subtitle: 'Scegli uno dei nostri tour più richiesti in Sri Lanka o fai preparare un itinerario privato su misura per te.',
       multiDay: 'Tour di più giorni',
       day: 'Escursioni giornaliere',
     },
@@ -296,12 +296,12 @@ export const it: Dict = {
       tag: 'CHI SIAMO',
       title: 'Agenzia di viaggi di fiducia in Sri Lanka',
       p1: "Sundown Tours Sri Lanka offre esperienze di viaggio affidabili dal 1992. Con oltre tre decenni di esperienza, siamo specializzati in tour privati, viaggi su misura e viaggi con autista pensati per le esigenze di ogni viaggiatore.",
-      p2: "Dal patrimonio culturale di Sigiriya e Kandy alla bellezza paesaggistica di Ella e Nuwara Eliya, fino alla fauna del Parco Nazionale di Yala, creiamo viaggi indimenticabili in tutto lo Sri Lanka.",
+      p2: "Dal patrimonio culturale di Sigiriya e Kandy alle colline di tè di Ella e Nuwara Eliya, fino ai leopardi del Parco Nazionale di Yala, organizziamo viaggi privati in tutta l’isola.",
       gallery1Alt: 'Tour privato in Sri Lanka con Sundown Tours',
       gallery2Alt: 'Pacchetti tour Sri Lanka con autista guida',
       gallery3Alt: 'Due ospiti con uno striscione Sundown Tours davanti a Sigiriya',
       gallery4Alt: 'Ospiti indicano il cartello Sundown Tours sul nostro veicolo privato a Sigiriya',
-      gallery5Alt: 'Ospiti e host di Sundown Tours con collage fotografici incorniciati',
+      gallery5Alt: 'Ospiti e padroni di casa di Sundown Tours con collage fotografici incorniciati',
     },
     features: {
       f1Title: 'Pacchetti tour Sri Lanka a prezzi accessibili',
@@ -320,7 +320,7 @@ export const it: Dict = {
       s2Title: 'Biglietti del treno e ingressi alle attrazioni',
       s2Desc: "Biglietti del treno per Ella, prenotazioni safari e biglietti d'ingresso organizzati per te.",
       s3Title: 'Prenotazione hotel e alloggi su misura',
-      s3Desc: 'Hotel selezionati, dai resort di lusso alle guesthouse economiche.',
+      s3Desc: 'Hotel selezionati, dai resort di lusso alle pensioni economiche.',
     },
     vehicles: {
       tag: 'LA NOSTRA FLOTTA',
@@ -347,27 +347,27 @@ export const it: Dict = {
       },
       {
         q: 'I pacchetti vacanze includono un autista privato?',
-        a: 'Si. Ogni pacchetto privato include un autista guida autorizzato di lingua inglese, un veicolo climatizzato, carburante e tutte le spese dell’autista. Non condividi l’auto con altri gruppi.',
+        a: 'Sì. Ogni pacchetto privato include un autista guida autorizzato di lingua inglese, un veicolo climatizzato, carburante e tutte le spese dell’autista. Non condividi l’auto con altri gruppi.',
       },
       {
         q: 'Posso personalizzare la vacanza in Sri Lanka?',
-        a: 'Si. Tutti i tour sono su misura. Dicci date, ritmo e interessi (safari, colline del te, spiagge, famiglia) e costruiamo l’itinerario intorno a te.',
+        a: 'Sì. Tutti i tour sono su misura. Dicci date, ritmo e interessi (safari, colline del tè, spiagge, famiglia) e costruiamo l’itinerario intorno a te.',
       },
       {
         q: 'Qual è il periodo migliore per un viaggio in Sri Lanka dall’Europa?',
-        a: 'Lo Sri Lanka e visitabile tutto l’anno. Coste sud e ovest: da dicembre ad aprile; costa est: di solito da maggio a settembre. Adattiamo il tour privato al monsone del tuo mese di viaggio.',
+        a: 'Lo Sri Lanka è visitabile tutto l’anno. Coste sud e ovest: da dicembre ad aprile; costa est: di solito da maggio a settembre. Adattiamo il tour privato al monsone del tuo mese di viaggio.',
       },
       {
-        q: 'Quale pacchetto è meglio per una prima visita?',
+        q: 'Quale tour scegliere per una prima visita?',
         a: 'La maggior parte dei viaggiatori italiani sceglie 7, 8 o 10 giorni: Triangolo Culturale (Sigiriya, Kandy), colline (Ella, Nuwara Eliya), safari e spiaggia.',
       },
       {
         q: 'Organizzate tour in Sri Lanka per viaggiatori dall’Europa?',
-        a: 'Si. Organizziamo tour privati con autista per ospiti da Italia, Svizzera e dal resto d’Europa, con autista guida in inglese e pianificazione via WhatsApp prima del volo.',
+        a: 'Sì. Organizziamo tour privati con autista per ospiti da Italia, Svizzera e dal resto d’Europa, con autista guida in inglese e pianificazione via WhatsApp prima del volo.',
       },
       {
-        q: 'Serve il visto Sri Lanka e quando andare?',
-        a: 'Visto Sri Lanka: ETA su eta.gov.lk prima del volo. Meteo Sri Lanka e quando andare: sud e ovest dicembre ad aprile, est maggio a settembre. Aeroporto Colombo (CMB) e il punto di incontro.',
+        q: 'Serve il visto per lo Sri Lanka e quando andare?',
+        a: 'Serve una ETA, da richiedere su eta.gov.lk prima del volo, ed è gratuita per 30 giorni dal 25 maggio 2026. Il sud e l’ovest si visitano da dicembre ad aprile, la costa est da maggio a settembre. L’aeroporto di Colombo (CMB) è il punto di incontro.',
       },
       {
         q: 'Quanti giorni servono per un tour in Sri Lanka?',
@@ -378,10 +378,14 @@ export const it: Dict = {
         a: 'Facciamo tour privati per la tua famiglia o i tuoi amici. Viaggi con un veicolo dedicato e un autista guida, non con un pullman di gruppo.',
       },
       {
-        q: 'Che ora e in Sri Lanka?',
-        a: 'L ora in Sri Lanka e UTC+5:30. Rispetto all Italia sono 4,5 ore in inverno e 3,5 ore in estate.',
+        q: 'Che ora è in Sri Lanka?',
+        a: 'L’ora in Sri Lanka è UTC+5:30. Rispetto all’Italia sono 4,5 ore in più in inverno e 3,5 ore in più in estate.',
       },
-    ],
+      {
+        q: 'Organizzate tour di gruppo o tour privati in Sri Lanka?',
+        a: 'Organizziamo soprattutto tour privati per la vostra famiglia o i vostri amici: un piccolo gruppo privato con veicolo e autista guida dedicati, non un grande pullman con altri viaggiatori. Per i grandi gruppi che hanno bisogno di un autobus, contattateci personalmente su WhatsApp o via email, perché prepariamo un preventivo su misura per ogni gruppo.',
+      },
+],
   },
 
   about: {
@@ -454,6 +458,13 @@ export const it: Dict = {
   },
 
   tours: {
+    guideT1: 'Come scegliere un tour privato in Sri Lanka',
+    guideB1: 'Scegliete prima la durata. Da due a quattro giorni vanno bene per un primo assaggio di Triangolo Culturale, Kandy, Ella e un safari. Da cinque a sette giorni si aggiungono la costa sud e il paese del tè con ritmo tranquillo. Da otto a dieci giorni resta tempo per Wilpattu o la costa est, per le balene in stagione e per giornate di mare. Ogni tour è privato, con autista locale, e il percorso si adatta alle vostre date.',
+    guideT2: 'Escursioni di un giorno da qualsiasi luogo dello Sri Lanka',
+    guideB2: 'Poco tempo? Le nostre escursioni private di un giorno a Sigiriya, Kandy, Ella e Galle partono dal vostro hotel e rientrano nello stesso giorno, con autista e soste flessibili. Funzionano anche come aggiunta a un viaggio più lungo.',
+    guideT3: 'Tutti i tour in Sri Lanka',
+    guideT4: 'Cosa include ogni tour',
+    guideB4: 'Autista e veicolo privati, ritiro in hotel e un programma giornaliero che adattiamo a meteo, orari dei parchi e vostro ritmo. Pasti e ingressi cambiano da tour a tour, quindi controllate l’elenco di incluso e escluso in ogni pagina.',
     header: 'Pacchetti tour Sri Lanka',
     breadcrumb: 'Tour',
     eyebrow: 'Tour privati',
@@ -676,9 +687,20 @@ export const it: Dict = {
   },
 
   destinationsHub: {
-    h1: 'Destinazioni in Sri Lanka',
+    s1t: 'Come scegliere le destinazioni in Sri Lanka',
+    s1b: 'Lo Sri Lanka è un’isola piccola, ma le distanze su strada richiedono tempo. Raggruppate i luoghi per regione: Triangolo Culturale (Sigiriya, Dambulla, Polonnaruwa, Anuradhapura), zona collinare (Kandy, Nuwara Eliya, Ella), costa sud (Galle, Mirissa, Weligama, Hiriketiya), parchi safari (Yala, Kalpitiya) e costa est (Trincomalee, Arugam Bay). La maggior parte dei viaggiatori combina tre o quattro regioni.',
+    s2t: 'Destinazioni in base alla stagione',
+    s2b: 'Da dicembre a marzo la costa ovest e sud è al meglio. Da maggio a settembre la costa est, il Triangolo Culturale e molti parchi safari sono più forti. La zona collinare è più piacevole da gennaio a marzo. Consultate ogni pagina di destinazione e la nostra guida al periodo migliore prima di scegliere.',
+    s3t: 'Da visitare con un autista privato',
+    s3b: 'Un autista privato collega questi luoghi con i vostri tempi, con soste ai punti panoramici, nelle piantagioni di tè e nei locali per il pranzo. Esplorate una destinazione, poi chiedete un percorso su misura o scegliete uno dei nostri tour privati da 2 a 10 giorni. Prenotate direttamente con noi, senza intermediari: preventivo gratuito dal team locale.',
+    faqT: 'Domande sulle destinazioni dello Sri Lanka',
+    q1: 'Quali sono i posti migliori da visitare in Sri Lanka?',
+    a1: 'Sigiriya, Kandy, Ella, il Parco Nazionale di Yala, il forte di Galle e Mirissa sono i più popolari, con Nuwara Eliya, Polonnaruwa e Trincomalee come ottime aggiunte. Per un tour privato con autista, prenotate direttamente con il team locale.',
+    q2: 'Quante destinazioni si possono visitare in 7 giorni?',
+    a2: 'La maggior parte dei viaggiatori ne visita comodamente quattro o cinque, per esempio Sigiriya, Kandy, Ella, Yala e la costa sud, con una giornata di trasferimento più lunga tra le regioni.',
+    h1: 'Destinazioni in Sri Lanka: i luoghi migliori da visitare',
     breadcrumb: 'Destinazioni',
-    lead: 'Dalla fortezza di Sigiriya al territorio dei leopardi di Yala e al forte coloniale di Galle scoprite i luoghi che danno forma a ogni grande itinerario in Sri Lanka.',
+    lead: 'Da Sigiriya a Yala, da Ella a Galle: scoprite le destinazioni dello Sri Lanka e prenotate direttamente un tour privato con autista e guida, con preventivo gratuito dal nostro team locale.',
     relatedTitle: 'Destinazioni correlate',
   },
   guidesHub: {
@@ -780,10 +802,10 @@ export const it: Dict = {
       keywords: 'tour privato Sri Lanka, autista privato, itinerario Sri Lanka',
     },
     tours: {
-      title: 'Tour privati Sri Lanka | 4-10 giorni con autista',
+      title: 'Tour Sri Lanka privati con autista | 4 a 10 giorni',
       description:
-        'Confronta tour privati Sri Lanka da 4 a 10 giorni con autista, safari e spiaggia. Su misura, senza pullman di gruppo. Richiedi un preventivo.',
-      keywords: 'pacchetti Sri Lanka, tour privato con autista, tour 7 giorni, itinerari Sri Lanka',
+        'Tour privati in Sri Lanka con autista da 4 a 10 giorni: cultura, safari e mare. Su misura, senza pullman di gruppo. Richiedi un preventivo gratuito.',
+      keywords: 'tour Sri Lanka, tour Sri Lanka 7 giorni, viaggio privato Sri Lanka con autista, tour 10 giorni Sri Lanka',
     },
     services: {
       title: 'Autista privato e servizi tour | Sri Lanka',
@@ -804,82 +826,82 @@ export const it: Dict = {
       keywords: 'contatto tour Sri Lanka, preventivo gratuito, prenotare autista Sri Lanka',
     },
     tour7: {
-      title: 'Tour privato 7 giorni | Wilpattu e Mirissa',
+      title: 'Tour Sri Lanka 7 giorni privato | Wilpattu e Mirissa',
       description:
-        'Safari Wilpattu, Sigiriya, Kandy, Ella e Mirissa (balene in opzione). Hotel 4 stelle, autista privato. Richiedi un preventivo gratuito. Team dal 1992.',
-      keywords: 'tour Sri Lanka 7 giorni, Wilpattu Mirissa, tour privato con autista',
+        'Tour Sri Lanka 7 giorni privato con autista: safari a Wilpattu, Sigiriya, Kandy, Ella e spiaggia di Mirissa. Richiedi un preventivo. Team dal 1992.',
+      keywords: 'tour Sri Lanka 7 giorni, viaggio Sri Lanka 7 giorni, tour privato con autista',
     },
     tour10: {
-      title: 'Tour privato 10 giorni | Giro dell’isola',
+      title: 'Tour Sri Lanka 10 giorni privato | Giro dell’isola',
       description:
-        'Giro dell’isola: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella e spiagge a Hikkaduwa. Autista privato dal 1992. Richiedi un preventivo. Team dal 1992.',
-      keywords: 'tour Sri Lanka 10 giorni, giro isola privato, Hikkaduwa spiaggia',
+        'Tour Sri Lanka 10 giorni privato con autista: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella e spiaggia di Hikkaduwa. Richiedi un preventivo. Team dal 1992.',
+      keywords: 'tour Sri Lanka 10 giorni, viaggio Sri Lanka 10 giorni, tour privato con autista',
     },
     tour8: {
-      title: 'Tour privato 8 giorni | Yala e spiaggia Mirissa',
+      title: 'Tour Sri Lanka 8 giorni privato | Yala e spiaggia Mirissa',
       description:
-        'Pidurangala, Sigiriya, Kandy, tè, Ella, safari Yala e notti a Mirissa. Con autista. Cancellazione gratuita 14 giorni. Preventivo. Team locale dal 1992.',
-      keywords: 'tour Sri Lanka 8 giorni, Yala Mirissa spiaggia, tour privato autista',
+        'Tour Sri Lanka 8 giorni privato con autista: Pidurangala, Sigiriya, Kandy, piantagioni di tè, Ella, safari a Yala e Mirissa. Richiedi un preventivo.',
+      keywords: 'tour Sri Lanka 8 giorni, viaggio Sri Lanka 8 giorni, tour privato con autista',
     },
     tour6: {
-      title: 'Tour privato 6 giorni | Yala e spiaggia',
+      title: 'Tour Sri Lanka 6 giorni privato | Yala e spiaggia',
       description:
-        'Sigiriya, Kandy, tè, safari Yala e spiaggia sud-ovest con hotel 4 stelle. Cancellazione gratuita entro 14 giorni. Richiedi un preventivo. Team dal 1992.',
-      keywords: 'tour Sri Lanka 6 giorni, safari Yala spiaggia, tour privato autista',
+        'Tour Sri Lanka 6 giorni privato con autista: patrimonio culturale, altopiani, safari a Yala e spiaggia. Richiedi un preventivo. Team dal 1992.',
+      keywords: 'tour Sri Lanka 6 giorni, viaggio Sri Lanka 6 giorni, tour privato con autista',
     },
     tour5: {
-      title: 'Tour privato 5 giorni | Tè e costa',
+      title: 'Tour Sri Lanka 5 giorni privato | Tè e costa',
       description:
-        'Sigiriya, Kandy, Nuwara Eliya, Ella e costa sud (Madu River), hotel 4 stelle e autista. Ideale soggiorno breve. Richiedi un preventivo. Team dal 1992.',
-      keywords: 'tour Sri Lanka 5 giorni, Nuwara Eliya tè, tour privato con autista',
+        'Tour Sri Lanka 5 giorni privato con autista: Sigiriya, Kandy, zona del tè di Nuwara Eliya, Ella e costa sud. Richiedi un preventivo. Team dal 1992.',
+      keywords: 'tour Sri Lanka 5 giorni, viaggio Sri Lanka 5 giorni, tour privato con autista',
     },
     tour4: {
-      title: 'Tour privato 4 giorni | Kandy, Ella & Yala',
+      title: 'Tour Sri Lanka 4 giorni privato | Kandy, Ella e Yala',
       description:
-        'Kandy, colline di Ella e safari Yala, poi Galle o Bentota sulla costa sud. Con autista. Cancellazione gratuita 14 giorni. Preventivo. Team locale dal 1992.',
-      keywords: 'tour Sri Lanka 4 giorni, Kandy Ella Yala, tour privato con autista',
+        'Tour Sri Lanka 4 giorni privato con autista: Kandy, Ella, safari a Yala e costa sud. Autista privato, hotel 4 stelle. Richiedi un preventivo.',
+      keywords: 'tour Sri Lanka 4 giorni, viaggio Sri Lanka 4 giorni, tour privato con autista',
     },
     tour2ek: {
-      title: 'Tour privato 2 giorni | Ella & Kandy',
+      title: 'Tour Sri Lanka 2 giorni privato | Ella e Kandy',
       description:
-        'Breve giro collinare: Udawalawa, Ella e Tempio del Dente a Kandy con autista privato. Ritmo flessibile. Richiedi un preventivo. Team locale dal 1992.',
-      keywords: 'tour Ella Kandy 2 giorni, Tempio del Dente, autista privato Sri Lanka',
+        'Tour Sri Lanka 2 giorni privato con autista: Ella, Kandy e safari a Udawalawa, transfer aeroporto. Autista privato, hotel 4 stelle. Richiedi un preventivo.',
+      keywords: 'tour Sri Lanka 2 giorni, viaggio Sri Lanka 2 giorni, tour privato con autista',
     },
     tour2ey: {
-      title: 'Tour privato 2 giorni | Ella & safari Yala',
+      title: 'Tour Sri Lanka 2 giorni privato | Ella e safari Yala',
       description:
-        'Weekend Ella e safari jeep privato a Yala con autista e hotel 4 stelle. Cancellazione gratuita entro 14 giorni. Richiedi un preventivo. Team dal 1992.',
-      keywords: 'safari Yala 2 giorni, tour privato Ella Yala, autista Sri Lanka',
+        'Tour Sri Lanka 2 giorni privato con autista: colline di Ella e safari in jeep a Yala, transfer aeroporto. Richiedi un preventivo. Team dal 1992.',
+      keywords: 'tour Sri Lanka 2 giorni, viaggio Sri Lanka 2 giorni, tour privato con autista',
     },
     ellaDay: {
-      title: 'Escursione Ella con autista | Nine Arch',
+      title: 'Escursione Ella Sri Lanka con autista | Nine Arch',
       description:
-        'Giornata privata a Ella: Nine Arch Bridge, Little Adam’s Peak e Ravana Falls con autista. Ritmo flessibile. Richiedi un preventivo. Team locale dal 1992.',
-      keywords: 'escursione Ella, Nine Arch Bridge, autista privato Sri Lanka',
+        'Escursione Ella Sri Lanka con autista: Nine Arch Bridge, piantagioni di tè e viaggio in treno. Ritmo flessibile, gruppo privato. Richiedi un preventivo.',
+      keywords: 'escursione Ella Sri Lanka, Ella in giornata con autista, tour privato Sri Lanka',
     },
     galleDay: {
-      title: 'Escursione Galle con autista | Forte olandese',
+      title: 'Escursione Galle Sri Lanka con autista | Forte olandese',
       description:
-        'Giornata privata a Galle: mura del Forte olandese, faro e soste sulla costa sud. Con autista. Richiedi un preventivo gratuito. Team locale dal 1992.',
-      keywords: 'escursione Galle, Forte di Galle privato, costa sud Sri Lanka',
+        'Escursione Galle Sri Lanka con autista: forte di Galle, centro storico e costa sud. Ritmo flessibile, gruppo privato. Richiedi un preventivo.',
+      keywords: 'escursione Galle Sri Lanka, Galle in giornata con autista, tour privato Sri Lanka',
     },
     kandyDay: {
-      title: 'Escursione Kandy con autista | Tempio del Dente',
+      title: 'Escursione Kandy Sri Lanka con autista | Tempio del Dente',
       description:
-        'Giornata privata a Kandy: Tempio del Dente, belvedere e punti salienti della città con autista. Richiedi un preventivo oggi. Richiedi un preventivo gratis.',
-      keywords: 'escursione Kandy, Tempio del Dente, autista privato Kandy',
+        'Escursione Kandy Sri Lanka con autista: tempio del Dente, lago di Kandy e giardino botanico. Ritmo flessibile, gruppo privato. Richiedi un preventivo.',
+      keywords: 'escursione Kandy Sri Lanka, Kandy in giornata con autista, tour privato Sri Lanka',
     },
     sigiriyaDay: {
-      title: 'Escursione Sigiriya con autista | Roccia del Leone',
+      title: 'Escursione Sigiriya Sri Lanka con autista | Roccia del Leone',
       description:
-        'Giornata privata a Sigiriya: Roccia del Leone o Pidurangala, grotte di Dambulla e villaggio. Con autista. Richiedi un preventivo. Team locale dal 1992.',
-      keywords: 'escursione Sigiriya, Roccia del Leone, grotte Dambulla autista',
+        'Escursione Sigiriya Sri Lanka con autista: Roccia del Leone, tempio di Dambulla e villaggi. Ritmo flessibile, gruppo privato. Richiedi un preventivo.',
+      keywords: 'escursione Sigiriya Sri Lanka, Sigiriya in giornata con autista, tour privato Sri Lanka',
     },
     destinations: {
-      title: 'Destinazioni Sri Lanka | Ella, Sigiriya, Yala',
+      title: 'Destinazioni Sri Lanka | Luoghi migliori e tour privati',
       description:
-        'Destinazioni per tour privati: Ella, Sigiriya, Yala, Kandy, Galle e Mirissa. Consigli per itinerari con autista. Richiedi un preventivo. Dal 1992.',
-      keywords: 'destinazioni Sri Lanka, Ella Sigiriya Yala, luoghi tour privato, Galle Mirissa',
+        'Le migliori destinazioni in Sri Lanka: Sigiriya, Ella, Yala, Kandy, Galle e Mirissa. Tour privato con autista, prenotate direttamente, preventivo gratuito.',
+      keywords: 'destinazioni Sri Lanka, cosa vedere in Sri Lanka, tour privato Sri Lanka con autista, Sigiriya Ella Yala, luoghi da visitare Sri Lanka',
     },
     guides: {
       title: 'Guide di viaggio Sri Lanka | Consigli tour privato',
@@ -888,40 +910,40 @@ export const it: Dict = {
       keywords: 'guida viaggio Sri Lanka, periodo migliore, autista privato, visto Sri Lanka',
     },
     destSigiriya: {
-      title: 'Sigiriya Sri Lanka | Lion Rock e Dambulla',
+      title: 'Salire su Sigiriya | Lion Rock con autista',
       description:
-        'Sigiriya Lion Rock e Dambulla in giornata privata o tour con autista. Consigli salita, timing e ritmo. Richiedi un preventivo. Team locale sul posto.',
-      keywords: 'Sigiriya Sri Lanka, Lion Rock, grotte Dambulla, tour privato Sigiriya',
+        'Sigiriya Lion Rock in privato: salita, orari migliori e abbinamento con Dambulla. Prenotate direttamente con il team locale, preventivo gratuito.',
+      keywords: 'salire su Sigiriya, Sigiriya Lion Rock, Sigiriya gita di un giorno, Sigiriya Dambulla tour, tour privato Sri Lanka con autista',
     },
     destElla: {
-      title: 'Ella Sri Lanka | Nine Arch Bridge e colline',
+      title: 'Ella Sri Lanka | Nine Arch Bridge e tè',
       description:
-        'Pianifica Ella: Nine Arch Bridge, Little Adams Peak e piantagioni di tè per una giornata o un soggiorno con autista. Richiedi un preventivo gratis.',
-      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adams Peak, tour privato Ella',
+        'Ella: Nine Arch Bridge, Little Adam’s Peak, Ella Rock e treno panoramico. Tour privato con autista, prenotate direttamente, preventivo gratuito.',
+      keywords: 'Ella Sri Lanka, Nine Arch Bridge, Little Adam’s Peak, Ella Rock, treno Kandy Ella, tour privato Ella',
     },
     destYala: {
-      title: 'Parco nazionale di Yala | Safari privato tips',
+      title: 'Safari Yala | Leopardi in jeep privata',
       description:
-        'Safari jeep a Yala in tour privato: chance leopardo, orari gate e abbinamento con Ella o costa. Richiedi un preventivo per le date. Pianifica con fiducia.',
-      keywords: 'Yala parco nazionale, safari Yala, leopardo Sri Lanka, safari privato',
+        'Safari a Yala con autista e tracker: probabilità di vedere i leopardi, periodo migliore e abbinamento con Ella o costa sud. Prenotate direttamente.',
+      keywords: 'Yala parco nazionale, safari Yala, safari leopardi Sri Lanka, jeep safari Yala, safari privato Yala',
     },
     destKandy: {
-      title: 'Kandy Sri Lanka | Tempio del Dente guida',
+      title: 'Kandy Sri Lanka | Tempio del Dente e tour',
       description:
-        'Scopri Kandy: Tempio del Dente, lago e porta alle colline in tour privati con autista. Consigli pratici. Richiedi un preventivo. Pianifica con fiducia.',
-      keywords: 'Kandy Sri Lanka, Tempio del Dente, tour privato Kandy, colline',
+        'Kandy: Tempio del Dente, lago, giardino botanico e festival Perahera. Tour privato con autista, prenotate direttamente, preventivo gratuito.',
+      keywords: 'Kandy Sri Lanka, Tempio del Dente Kandy, cosa vedere a Kandy, Kandy gita di un giorno, Esala Perahera',
     },
     destDambulla: {
-      title: 'Guida al Tempio di Dambulla | Consigli sul Tempio d’Oro',
+      title: 'Dambulla | Tempio delle grotte con autista',
       description:
-        'Visita il tempio rupestre UNESCO di Dambulla: affreschi, statue del Buddha, consigli per la salita e itinerario con Sigiriya nel Triangolo Culturale.',
-      keywords: 'Tempio di Dambulla, Tempio d’Oro Dambulla, Dambulla Sri Lanka',
+        'Tempio delle grotte di Dambulla in privato: cinque grotte, statue del Buddha e abbinamento con Sigiriya. Prenotate direttamente, preventivo gratuito.',
+      keywords: 'tempio delle grotte Dambulla, Dambulla Sri Lanka, grotte di Dambulla, Dambulla Sigiriya tour',
     },
     destGalle: {
-      title: 'Forte di Galle Sri Lanka | Costa sud privata',
+      title: 'Forte di Galle | Costa sud con autista privato',
       description:
-        'Forte di Galle, faro e spiagge del sud in escursione o circuito multi-giorno con autista. Ritmo calmo. Richiedi un preventivo. Team locale sul posto.',
-      keywords: 'Forte di Galle, Galle Sri Lanka, costa sud privata, escursione Galle',
+        'Forte di Galle con autista: bastioni, faro e costa sud. Gita di un giorno o parte del tour, prenotate direttamente con il team locale.',
+      keywords: 'Forte di Galle, Galle Sri Lanka, Galle gita di un giorno, costa sud Sri Lanka tour, cosa vedere a Galle',
     },
     guideBestTime: {
       title: 'Periodo migliore Sri Lanka | Guida alle stagioni',
@@ -1013,70 +1035,76 @@ export const it: Dict = {
       keywords: 'informativa privacy',
     },
     destColombo: {
-      title: 'Colombo Sri Lanka | Capitale, città e aeroporto CMB',
+      title: 'Colombo Sri Lanka | Aeroporto CMB e prima notte',
       description:
-        'Colombo Sri Lanka: hub di arrivo, Sri Jayawardenepura Kotte vs Colombo, tempi dall’aeroporto e tour privato.',
-      keywords: 'colombo, colombo Sri Lanka, capitale Sri Lanka, sri lanka capitale, aeroporto Sri Lanka',
+        'Colombo e aeroporto CMB: città o Negombo per la prima notte, tempi di trasferimento e consigli. Prenotate direttamente il vostro transfer privato.',
+      keywords: 'Colombo Sri Lanka, aeroporto Colombo, transfer CMB, cosa vedere a Colombo, transfer privato aeroporto Sri Lanka',
     },
     destNegombo: {
       title: 'Negombo Sri Lanka | Spiaggia vicino all’aeroporto',
       description:
-        'Negombo Sri Lanka: da 20 a 40 minuti da CMB, ideale dopo un volo da Milano prima del tour.',
-      keywords: 'negombo, negombo Sri Lanka, sri lanka negombo',
+        'Negombo come prima notte dopo l’atterraggio: da 20 a 40 minuti dall’aeroporto. Transfer privato e tour con autista, prenotate direttamente.',
+      keywords: 'Negombo Sri Lanka, Negombo aeroporto, prima notte Sri Lanka, spiaggia Negombo, transfer Negombo',
     },
     destBentota: {
       title: 'Bentota Sri Lanka | Mare della costa ovest',
       description:
-        'Bentota: spiagge della costa ovest e collegamenti privati verso Galle e il sud.',
-      keywords: 'bentota Sri Lanka, mare Sri Lanka, spiagge Sri Lanka',
+        'Bentota: spiaggia, fiume e resort sulla costa ovest, periodo migliore e arrivo dall’aeroporto. Tour privato con autista, prenotate direttamente.',
+      keywords: 'Bentota Sri Lanka, spiaggia Bentota, costa ovest Sri Lanka, vacanza mare Bentota, mare Sri Lanka',
     },
     destMirissa: {
-      title: 'Mirissa Sri Lanka | Spiaggia e stagione balene',
+      title: 'Mirissa | Avvistamento balene e spiagge',
       description:
-        'Mirissa: spiaggia, stagione whale watching e collegamento con Galle o soggiorno sud in tour privato. Richiedi un preventivo. Viaggiatori europei benvenuti.',
-      keywords: 'Mirissa Sri Lanka, spiaggia Mirissa, balene Mirissa, costa sud tour',
+        'Avvistamento balene a Mirissa da novembre ad aprile, spiaggia e Coconut Tree Hill. Costa sud con autista privato, prenotate direttamente.',
+      keywords: 'avvistamento balene Mirissa, Mirissa Sri Lanka, spiaggia Mirissa, balene Sri Lanka, tour costa sud',
     },
     destWeligama: {
-      title: 'Weligama Sri Lanka | Surf e baia del sud',
+      title: 'Weligama Sri Lanka | Surf per principianti',
       description:
-        'Weligama tra Galle e Mirissa: surf per principianti e finale al mare di un tour privato.',
-      keywords: 'weligama, weligama Sri Lanka, surf Sri Lanka, spiagge Sri Lanka',
+        'Weligama tra Galle e Mirissa: surf per principianti, stagione e pescatori su palafitte. Costa sud con autista privato, prenotate direttamente.',
+      keywords: 'Weligama Sri Lanka, surf Weligama, corso di surf Sri Lanka, tour costa sud, pescatori su palafitte',
     },
     destHiriketiya: {
-      title: 'Hiriketiya Sri Lanka | Baia per il surf sulla costa sud',
-      description: 'Hiriketiya, vicino a Dikwella, offre una baia riparata, lezioni di surf, caffè e un soggiorno rilassato al mare.',
-      keywords: 'Hiriketiya Sri Lanka, baia Hiriketiya, surf Sri Lanka',
+      title: 'Hiriketiya Sri Lanka | Baia del surf a sud',
+      description:
+        'Hiriketiya: piccola baia del surf vicino a Dikwella, con caffè e onde. Periodo migliore e arrivo. Costa sud con autista, prenotate direttamente.',
+      keywords: 'Hiriketiya Sri Lanka, surf Hiriketiya, Hiri Beach, costa sud Sri Lanka, surf Sri Lanka',
     },
     destNuwaraEliya: {
-      title: 'Nuwara Eliya Sri Lanka | Altipiani del tè',
-      description: 'Nuwara Eliya tra Kandy ed Ella: soggiorno nel paese del tè in un tour privato.',
-      keywords: 'Nuwara Eliya Sri Lanka, paese del tè, tour Nuwara Eliya',
+      title: 'Nuwara Eliya | Paese del tè e Horton Plains',
+      description:
+        'Nuwara Eliya: piantagioni di tè, Horton Plains e World’s End. Tour privato con autista tra gli altopiani, prenotate direttamente, preventivo gratuito.',
+      keywords: 'Nuwara Eliya Sri Lanka, paese del tè Sri Lanka, Horton Plains, World’s End, tour altopiani',
     },
     destAnuradhapura: {
-      title: 'Anuradhapura Sri Lanka | Città sacra del Triangolo Culturale',
-      description: 'Visita Anuradhapura con autista privato nel Triangolo Culturale.',
-      keywords: 'Anuradhapura Sri Lanka, Triangolo Culturale, tour Anuradhapura',
+      title: 'Anuradhapura Sri Lanka | Città sacra privata',
+      description:
+        'Anuradhapura con autista: albero della Bodhi, dagoba bianche e Mihintale, tempi e abbigliamento. Triangolo Culturale in privato, prenotate direttamente.',
+      keywords: 'Anuradhapura Sri Lanka, cosa vedere ad Anuradhapura, Triangolo Culturale tour, Mihintale, Sri Maha Bodhi',
     },
     destPolonnaruwa: {
-      title: 'Polonnaruwa Sri Lanka | Rovine medievali',
-      description: 'Visita le rovine di Polonnaruwa con autista privato nel Triangolo Culturale.',
-      keywords: 'Polonnaruwa Sri Lanka, Triangolo Culturale, tour Polonnaruwa',
+      title: 'Polonnaruwa Sri Lanka | Rovine con autista',
+      description:
+        'Rovine di Polonnaruwa con autista: Gal Vihara, palazzo reale ed elefanti di Minneriya. Triangolo Culturale in privato, prenotate direttamente.',
+      keywords: 'Polonnaruwa Sri Lanka, rovine Polonnaruwa, Gal Vihara, Triangolo Culturale tour, safari Minneriya',
     },
     destTrincomalee: {
-      title: 'Trincomalee Sri Lanka | Costa est e Pigeon Island',
+      title: 'Trincomalee Sri Lanka | Spiagge della costa est',
       description:
-        'Trincomalee e Pigeon Island in stagione; Arugam Bay e un’altra tappa est, non un hotel a Trinco.',
-      keywords: 'trincomalee Sri Lanka, pigeon island sri lanka, arugam bay, spiagge Sri Lanka',
+        'Trincomalee, Nilaveli e Uppuveli: spiagge, Pigeon Island e periodo migliore da maggio a settembre. Tour privato con autista, prenotate direttamente.',
+      keywords: 'Trincomalee Sri Lanka, spiaggia Nilaveli, Uppuveli, costa est Sri Lanka, Pigeon Island',
     },
     destArugamBay: {
       title: 'Arugam Bay Sri Lanka | Surf sulla costa est',
-      description: 'Arugam Bay, paese del surf sulla costa est, con transfer privato dopo safari o cultura.',
-      keywords: 'Arugam Bay Sri Lanka, surf costa est, Arugam Bay',
+      description:
+        'Arugam Bay: spot di surf, parco di Kumana e periodo migliore da maggio a settembre. Tour privato con autista, prenotate direttamente, preventivo gratuito.',
+      keywords: 'Arugam Bay Sri Lanka, surf Arugam Bay, costa est Sri Lanka, parco nazionale Kumana, surf Sri Lanka',
     },
     destKalpitiya: {
-      title: 'Kalpitiya Sri Lanka | Laguna, delfini e kitesurf',
-      description: 'Laguna di Kalpitiya, delfini e kitesurf, con transfer privato da Negombo.',
-      keywords: 'Kalpitiya Sri Lanka, delfini Kalpitiya, laguna costa ovest',
+      title: 'Kalpitiya Sri Lanka | Kitesurf e delfini',
+      description:
+        'Kalpitiya: kitesurf in laguna, gite con i delfini e safari a Wilpattu. Arrivo da Negombo. Tour privato con autista, prenotate direttamente.',
+      keywords: 'Kalpitiya Sri Lanka, kitesurf Sri Lanka, delfini Kalpitiya, safari Wilpattu, costa nord ovest Sri Lanka',
     },
     guideWhaleWatching: {
       title: 'Avvistamento balene Sri Lanka | Mirissa',
@@ -1160,49 +1188,58 @@ export const it: Dict = {
       keywords: 'Sri Lanka UK, tour privato autista, viaggio dal Regno Unito',
     },
     marketAustria: {
-      title: 'Tour Sri Lanka dall’Austria | Autista privato',
-      description: 'Tour privato per chi parte dall’Austria, con autista guida sull’isola.',
-      keywords: 'tour Sri Lanka Austria, viaggio privato, autista',
+      title: 'Viaggio Sri Lanka dall’Austria | Autista privato',
+      description:
+        'Tour privato in Sri Lanka dall’Austria: volo, ingresso, periodo migliore e idee di itinerario con autista locale. Piani flessibili, preventivo gratuito.',
+      keywords: 'viaggio Sri Lanka dall’Austria, autista privato Sri Lanka',
     },
     marketSwitzerland: {
-      title: 'Tour Sri Lanka dalla Svizzera | Autista privato',
-      description: 'Tour privato per chi parte dalla Svizzera, con prima tappa a Colombo e proseguimento in auto.',
-      keywords: 'tour Sri Lanka Svizzera, viaggio privato, autista',
+      title: 'Viaggio Sri Lanka dalla Svizzera | Autista privato',
+      description:
+        'Tour privato in Sri Lanka dalla Svizzera: volo, ingresso, periodo migliore e idee di itinerario con autista locale. Piani flessibili, preventivo gratuito.',
+      keywords: 'viaggio Sri Lanka dalla Svizzera, autista privato Sri Lanka',
     },
     monthJanuary: {
-      title: 'Sri Lanka a gennaio | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a gennaio: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka gennaio, meteo Sri Lanka gennaio, tour gennaio',
+      title: 'Sri Lanka a gennaio | Meteo e consigli',
+      description:
+        'Sri Lanka a gennaio: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a gennaio, meteo Sri Lanka a gennaio, viaggio Sri Lanka a gennaio',
     },
     monthFebruary: {
-      title: 'Sri Lanka a febbraio | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a febbraio: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka febbraio, meteo Sri Lanka febbraio, tour febbraio',
+      title: 'Sri Lanka a febbraio | Meteo e consigli',
+      description:
+        'Sri Lanka a febbraio: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a febbraio, meteo Sri Lanka a febbraio, viaggio Sri Lanka a febbraio',
     },
     monthMarch: {
-      title: 'Sri Lanka a marzo | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a marzo: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka marzo, meteo Sri Lanka marzo, tour marzo',
+      title: 'Sri Lanka a marzo | Meteo e consigli',
+      description:
+        'Sri Lanka a marzo: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a marzo, meteo Sri Lanka a marzo, viaggio Sri Lanka a marzo',
     },
     monthApril: {
-      title: 'Sri Lanka ad aprile | Meteo e consigli di viaggio',
-      description: 'Sri Lanka ad aprile: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka aprile, meteo Sri Lanka aprile, tour aprile',
+      title: 'Sri Lanka ad aprile | Meteo e consigli',
+      description:
+        'Sri Lanka ad aprile: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka ad aprile, meteo Sri Lanka ad aprile, viaggio Sri Lanka ad aprile',
     },
     monthMay: {
-      title: 'Sri Lanka a maggio | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a maggio: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka maggio, meteo Sri Lanka maggio, tour maggio',
+      title: 'Sri Lanka a maggio | Meteo e consigli',
+      description:
+        'Sri Lanka a maggio: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a maggio, meteo Sri Lanka a maggio, viaggio Sri Lanka a maggio',
     },
     monthJune: {
-      title: 'Sri Lanka a giugno | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a giugno: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka giugno, meteo Sri Lanka giugno, tour giugno',
+      title: 'Sri Lanka a giugno | Meteo e consigli',
+      description:
+        'Sri Lanka a giugno: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a giugno, meteo Sri Lanka a giugno, viaggio Sri Lanka a giugno',
     },
     monthJuly: {
-      title: 'Sri Lanka a luglio | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a luglio: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka luglio, meteo Sri Lanka luglio, tour luglio',
+      title: 'Sri Lanka a luglio | Meteo e consigli',
+      description:
+        'Sri Lanka a luglio: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a luglio, meteo Sri Lanka a luglio, viaggio Sri Lanka a luglio',
     },
     monthAugust: {
       title: 'Sri Lanka ad agosto | Meteo, costa est e safari',
@@ -1211,24 +1248,28 @@ export const it: Dict = {
       keywords: 'sri lanka ad agosto, sri lanka agosto, quando andare in Sri Lanka, meteo Sri Lanka',
     },
     monthSeptember: {
-      title: 'Sri Lanka a settembre | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a settembre: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka settembre, meteo Sri Lanka settembre, tour settembre',
+      title: 'Sri Lanka a settembre | Meteo e consigli',
+      description:
+        'Sri Lanka a settembre: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a settembre, meteo Sri Lanka a settembre, viaggio Sri Lanka a settembre',
     },
     monthOctober: {
-      title: 'Sri Lanka ad ottobre | Meteo e consigli di viaggio',
-      description: 'Sri Lanka ad ottobre: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka ottobre, meteo Sri Lanka ottobre, tour ottobre',
+      title: 'Sri Lanka a ottobre | Meteo e consigli',
+      description:
+        'Sri Lanka a ottobre: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a ottobre, meteo Sri Lanka a ottobre, viaggio Sri Lanka a ottobre',
     },
     monthNovember: {
-      title: 'Sri Lanka a novembre | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a novembre: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka novembre, meteo Sri Lanka novembre, tour novembre',
+      title: 'Sri Lanka a novembre | Meteo e consigli',
+      description:
+        'Sri Lanka a novembre: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a novembre, meteo Sri Lanka a novembre, viaggio Sri Lanka a novembre',
     },
     monthDecember: {
-      title: 'Sri Lanka a dicembre | Meteo e consigli di viaggio',
-      description: 'Sri Lanka a dicembre: regioni, meteo e idee per un tour privato con autista.',
-      keywords: 'Sri Lanka dicembre, meteo Sri Lanka dicembre, tour dicembre',
+      title: 'Sri Lanka a dicembre | Meteo e consigli',
+      description:
+        'Sri Lanka a dicembre: meteo per regione, feste, safari e stagione delle balene, con idee per un tour privato con autista. Richiedi un preventivo gratuito.',
+      keywords: 'Sri Lanka a dicembre, meteo Sri Lanka a dicembre, viaggio Sri Lanka a dicembre',
     },
     terms: {
       title: 'Termini di servizio | Sundown Tours Sri Lanka',
