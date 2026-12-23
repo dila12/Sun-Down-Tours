@@ -296,7 +296,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
    },
    {
     "title": "Arrivée à l’aéroport de Colombo",
-    "body": "L’aéroport international Bandaranaike de Colombo (CMB) se trouve près de Negombo. L’immigration, les bagages et la marche jusqu’au point de rendez-vous prennent souvent 45 à 90 minutes après l’atterrissage. Votre chauffeur vous attend aux arrivées, et le transfert vers Negombo dure environ 20 à 40 minutes."
+    "body": "L’aéroport international Bandaranaike de Colombo (CMB) se trouve près de Negombo. L’immigration, les bagages et la marche jusqu’au point de rencontre prennent souvent 45 à 90 minutes après l’atterrissage. Votre chauffeur vous attend aux arrivées, et le transfert vers Negombo dure environ 20 à 40 minutes."
    },
    {
     "title": "Formalités d’entrée et visa",
@@ -317,7 +317,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
     "a": "La plupart des voyageurs partent de Moscou vers Colombo (CMB). Le trajet dure généralement environ 9 à 13 heures avec escale, selon la compagnie et l’itinéraire. Le Sri Lanka a 2 h 30 toute l’année d’avance, alors prévoyez une première journée tranquille après l’arrivée."
    },
    {
-    "q": "Faut-il un visa pour le Sri Lanka ?",
+    "q": "Un visa est nécessaire pour le Sri Lanka ?",
     "a": "La plupart des visiteurs ont besoin d’une autorisation de voyage électronique ou d’un visa avant l’arrivée, et d’un passeport valable au moins six mois. Les règles, frais et exemptions changent : vérifiez le site officiel de l’immigration avant de réserver, puis avant de partir."
    },
    {
@@ -325,7 +325,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
     "a": "La côte ouest et la côte sud (Colombo, Galle, Mirissa) sont à leur meilleur de décembre à mars. La côte est, le Triangle culturel et de nombreux parcs de safari sont plus favorables de mai à septembre. Les hautes terres sont plus agréables de janvier à mars."
    },
    {
-    "q": "Puis-je réserver un chauffeur privé pour tout le voyage ?",
+    "q": "Je peux réserver un chauffeur privé pour tout le voyage ?",
     "a": "Oui. Sundown Tours fournit un chauffeur privé pour tout l’itinéraire, avec des hôtels et un rythme à votre choix. Envoyez vos dates et la taille du groupe pour un devis gratuit."
    }
   ],

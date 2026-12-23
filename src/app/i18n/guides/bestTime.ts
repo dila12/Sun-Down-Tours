@@ -652,7 +652,7 @@ export const BEST_TIME_GUIDE: ArticleContent = {
       },
       {
         q: 'Is het de moeite waard om in het laagseizoen naar Sri Lanka te gaan?',
-        a: 'Ja, vooral vanwege de prijs kwaliteitverhouding en de rustigere plekken. Tropische regen is meestal een hevige bui in de middag en geen hele dag slecht weer. Met een flexibele route en een privéchauffeur mijdt u in elke periode de natste regio\'s.',
+        a: 'Ja, vooral vanwege de verhouding tussen prijs en kwaliteit en de rustigere plekken. Tropische regen is meestal een hevige bui in de middag en geen hele dag slecht weer. Met een flexibele route en een privéchauffeur mijdt u in elke periode de natste regio\'s.',
       },
       {
         q: 'Wanneer boek ik een safari in Yala voor de meeste kans op waarnemingen?',

@@ -96,6 +96,14 @@ export const NEGOMBO_DEST: ArticleContent = {
         q: 'Wie buche ich eine private Tour mit Negombo direkt?',
         a: 'Schreiben Sie uns Ihre Reisedaten über das Formular oder per WhatsApp. Unser lokales Team in Sri Lanka plant Route, Fahrer und Hotels und schickt Ihnen ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
       },
+      {
+        q: 'Wie komme ich vom Flughafen Colombo nach Negombo?',
+        a: 'Buchen Sie einen privaten Transfer. Negombo liegt je nach Verkehr und Hotel etwa 20 bis 40 Minuten vom Terminal entfernt, und Ihr Fahrer empfängt Sie nach Einreise und Gepäckausgabe.',
+      },
+      {
+        q: 'Lohnt sich ein Besuch in Negombo?',
+        a: 'Als Ankunftsort ja. Es gibt einen langen Strand, eine Lagune mit Bootsfahrten, einen lebendigen Fischmarkt und gutes Seafood. Es ist nicht der schönste Strand Sri Lankas, deshalb bleiben die meisten Gäste ein oder zwei Nächte und reisen dann weiter ins Kulturdreieck oder an die Südküste.',
+      },
     ],
     ctaTitle: 'Negombo in Ihrer privaten Sri Lanka Tour direkt buchen',
     ctaBody: 'Flugnummer schicken. Wir holen Sie ab und fahren am nächsten Tag als Rundreise Chauffeur weiter. Direkt beim lokalen Team buchen: kostenloses Angebot, Chauffeur und Guide ohne Zwischenhändler.',
@@ -146,6 +154,14 @@ export const NEGOMBO_DEST: ArticleContent = {
       {
         q: 'Comment réserver directement un circuit privé avec Negombo ?',
         a: 'Envoyez vos dates par le formulaire ou par WhatsApp. Notre équipe locale au Sri Lanka prépare l’itinéraire, le chauffeur et les hôtels, puis vous envoie un devis gratuit. Vous réservez directement chez nous, sans intermédiaire.',
+      },
+      {
+        q: 'Comment aller de l’aéroport de Colombo à Negombo ?',
+        a: 'Réservez un transfert privé. Negombo se trouve à environ 20 à 40 minutes du terminal selon la circulation et votre hôtel, et votre chauffeur vous accueille après l’immigration et la récupération des bagages.',
+      },
+      {
+        q: 'Negombo vaut elle le détour ?',
+        a: 'Comme base d’arrivée, oui. On y trouve une longue plage, une lagune avec des sorties en bateau, un marché aux poissons animé et de bons fruits de mer. Ce n’est pas la plus belle plage du Sri Lanka, donc la plupart des voyageurs restent une ou deux nuits avant de continuer vers le Triangle culturel ou la côte sud.',
       },
     ],
     ctaTitle: 'Réservez directement votre circuit privé : Negombo',
@@ -198,6 +214,14 @@ export const NEGOMBO_DEST: ArticleContent = {
         q: '¿Cómo reservo directamente un circuito privado que incluya Negombo?',
         a: 'Envíenos sus fechas desde el formulario o por WhatsApp. Nuestro equipo local en Sri Lanka prepara itinerario, chófer y hoteles y le envía un presupuesto gratuito. Reserve directamente con nosotros, sin intermediarios.',
       },
+      {
+        q: '¿Cómo llego del aeropuerto de Colombo a Negombo?',
+        a: 'Reserve un traslado privado. Negombo está entre 20 y 40 minutos de la terminal, según el tráfico y su hotel, y su conductor le recibe después de inmigración y de recoger el equipaje.',
+      },
+      {
+        q: '¿Merece la pena visitar Negombo?',
+        a: 'Como base de llegada, sí. Tiene una playa larga, una laguna con paseos en barco, un mercado de pescado activo y buen marisco. No es la playa más bonita de Sri Lanka, así que la mayoría de los viajeros se queda una o dos noches y después sigue hacia el Triángulo Cultural o la costa sur.',
+      },
     ],
     ctaTitle: 'Reserve directamente su circuito privado: Negombo',
     ctaBody: 'Indíquenos su número de vuelo. Le esperamos a la llegada y al día siguiente continuamos con el chófer del circuito. Reserve directamente con nuestro equipo local: presupuesto gratuito, chófer y guía, sin intermediarios.',
@@ -248,6 +272,14 @@ export const NEGOMBO_DEST: ArticleContent = {
       {
         q: 'Jak bezpośrednio zarezerwować prywatną wycieczkę, która obejmuje Negombo?',
         a: 'Wyślij nam terminy przez formularz lub WhatsApp. Nasz lokalny zespół na Sri Lance przygotuje trasę, kierowcę i hotele oraz wyśle bezpłatną wycenę. Rezerwujesz bezpośrednio z nami, bez pośredników.',
+      },
+      {
+        q: 'Jak dojechać z lotniska Colombo do Negombo?',
+        a: 'Proszę zarezerwować prywatny transfer. Negombo jest oddalone od terminalu o 20 do 40 minut, zależnie od ruchu i hotelu, a kierowca czeka na Państwa po odprawie paszportowej i odbiorze bagażu.',
+      },
+      {
+        q: 'Czy warto odwiedzić Negombo?',
+        a: 'Jako bazę po przylocie tak. Jest tam długa plaża, laguna z rejsami łodzią, działający targ rybny i dobre owoce morza. To nie jest najładniejsza plaża na Sri Lance, dlatego większość gości zostaje jedną lub dwie noce, a potem jedzie dalej do Trójkąta Kulturowego lub na południowe wybrzeże.',
       },
     ],
     ctaTitle: 'Zarezerwuj bezpośrednio prywatną wycieczkę: Negombo',
@@ -300,6 +332,14 @@ export const NEGOMBO_DEST: ArticleContent = {
         q: 'Come posso prenotare direttamente un tour privato che include Negombo?',
         a: 'Inviateci le date dal modulo o su WhatsApp. Il nostro team locale in Sri Lanka prepara itinerario, autista e hotel e vi manda un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
       },
+      {
+        q: 'Come arrivo dall’aeroporto di Colombo a Negombo?',
+        a: 'Prenotate un transfer privato. Negombo dista tra 20 e 40 minuti dal terminal, a seconda del traffico e dell’hotel, e il vostro autista vi accoglie dopo il controllo passaporti e il ritiro bagagli.',
+      },
+      {
+        q: 'Vale la pena visitare Negombo?',
+        a: 'Come base di arrivo, sì. Ha una lunga spiaggia, una laguna con gite in barca, un mercato del pesce attivo e ottimo pesce. Non è la spiaggia più bella dello Sri Lanka, quindi la maggior parte degli ospiti si ferma una o due notti e poi prosegue verso il Triangolo Culturale o la costa sud.',
+      },
     ],
     ctaTitle: 'Prenotate direttamente il vostro tour privato: Negombo',
     ctaBody: 'Indicateci il numero di volo. Vi aspettiamo all’arrivo e il giorno dopo proseguiamo con l’autista del tour. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista e guida, senza intermediari.',
@@ -351,6 +391,14 @@ export const NEGOMBO_DEST: ArticleContent = {
         q: 'Как напрямую забронировать частный тур, включающий Негомбо?',
         a: 'Отправьте нам даты через форму на сайте или в WhatsApp. Наша местная команда на Шри Ланке подготовит маршрут, водителя и отели и пришлёт бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
       },
+      {
+        q: 'Как добраться из аэропорта Коломбо до Негомбо?',
+        a: 'Закажите частный трансфер. До Негомбо от терминала от 20 до 40 минут, в зависимости от пробок и отеля, а водитель встретит вас после паспортного контроля и получения багажа.',
+      },
+      {
+        q: 'Стоит ли ехать в Негомбо?',
+        a: 'Как место прилёта и первой ночёвки да. Здесь длинный пляж, лагуна с катанием на лодках, действующий рыбный рынок и хорошие морепродукты. Это не самый красивый пляж Шри Ланки, поэтому большинство гостей остаётся на одну или две ночи, а затем едет дальше в Культурный треугольник или на южное побережье.',
+      },
     ],
     ctaTitle: 'Забронируйте частный тур напрямую: Негомбо',
     ctaBody: 'Напишите номер рейса. Мы встретим вас после прилёта, а на следующий день продолжим маршрут с водителем. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель и гид, без посредников.',
@@ -394,6 +442,14 @@ export const NEGOMBO_DEST: ArticleContent = {
       {
         q: 'Hoe boek ik rechtstreeks een privétour met Negombo?',
         a: 'Stuur ons uw reisdata via het formulier op de website of via WhatsApp. Ons lokale team in Sri Lanka stelt een route met chauffeur en hotels samen en stuurt u een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
+      {
+        q: 'Hoe kom ik van de luchthaven van Colombo naar Negombo?',
+        a: 'Boek een privétransfer. Negombo ligt ongeveer 20 tot 40 minuten van de terminal, afhankelijk van het verkeer en uw hotel, en uw chauffeur ontvangt u na de immigratie en bagageafhandeling.',
+      },
+      {
+        q: 'Is Negombo een bezoek waard?',
+        a: 'Als aankomstbasis wel. Er is een lang strand, een lagune met boottochten, een werkende vismarkt en goede zeevruchten. Het is niet het mooiste strand van Sri Lanka, dus de meeste gasten blijven een of twee nachten en reizen dan door naar de Cultural Triangle of de zuidkust.',
       },
     ],
     ctaTitle: 'Boek rechtstreeks uw privétour: Negombo',

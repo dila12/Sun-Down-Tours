@@ -35,7 +35,7 @@ export const TOUR8: TourContent = {
           {
             type: 'Accommodation',
             title: { title: 'Fresco Water Villa', icon: 'fa-hotel', color: '#27ae60' },
-            description: 'Accommodation in Hotel Fresco Water Villa or Similar Hotel HB Basis',
+            description: 'Accommodation at Hotel Fresco Water Villa or similar, half board',
             image: 'assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg',
             extra: ['Hotel 4 stars (Premium)', 'Private bathroom', 'Dinner'],
           },
@@ -117,7 +117,7 @@ export const TOUR8: TourContent = {
           {
             type: 'Accommodation',
             title: { title: 'Hotel Topaz', icon: 'fa-hotel', color: '#27ae60' },
-            description: 'Accommodation in Hotel Topaz or similar HB Basis',
+            description: 'Accommodation at Hotel Topaz or similar, half board',
             image: 'assets/img/7dayschange/sxapeujg7mpergbd5nic.jpg',
             extra: ['Hotel 4 stars (Premium)', 'Private bathroom'],
           },
@@ -158,7 +158,7 @@ export const TOUR8: TourContent = {
           {
             type: 'Accommodation',
             title: { title: 'Ramboda Falls Hotel', icon: 'fa-hotel', color: '#27ae60' },
-            description: 'Accommodation in Ramboda Falls Hotel or Similar HB Basis',
+            description: 'Accommodation at Ramboda Falls Hotel or similar, half board',
             image: 'assets/img/7dayschange/zxla06noouvzn6e0teui.jpg',
             extra: ['Hotel 4 stars (Premium)', 'Private bathroom'],
           },
@@ -192,7 +192,7 @@ export const TOUR8: TourContent = {
           {
             type: 'Accommodation',
             title: { title: 'La Ella Breeze Hotel', icon: 'fa-hotel', color: '#16a085' },
-            description: 'Accommodation in:La Ella Breeze Hotel or Similar hotel HB Basis',
+            description: 'Accommodation at La Ella Breeze Hotel or similar, half board',
             image: 'assets/img/5daysTours/DJI_20240418061903_0457_D.png',
             extra: ['Hotel 4 stars (Premium)', 'Breakfast', 'Private bathroom', 'Dinner'],
           },

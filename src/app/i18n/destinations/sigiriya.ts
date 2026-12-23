@@ -203,7 +203,7 @@ export const SIGIRIYA_DEST: ArticleContent = {
       },
       {
         title: 'Fresques, graffitis et le mur des miroirs',
-        body: 'À mi hauteur du rocher, une anfractuosite abritée conserve encore plusieurs des « demoiselles de Sigiriya » originales : des figures à la poitrine dénudée, proches des apsaras, peintes avec des pigments minéraux dont la fraîcheur des couleurs surprend encore après quinze siècles. Seule une fraction de la galerie originale a survécu ; le reste a disparu bien avant le début des travaux de conservation.\n\nJuste après les fresques s’étend le mur des miroirs, autrefois poli au point de refléter le visage des passants. Entre le VIIe et le XIIIe siècle, les visiteurs y gravaient de courts poèmes, les plus anciens graffitis connus du Sri Lanka, louant les fresques ou attestant simplement de leur passage. Certaines de ces inscriptions restent lisibles aujourd’hui.',
+        body: 'À mi hauteur du rocher, une anfractuosité abritée conserve encore plusieurs des « demoiselles de Sigiriya » originales : des figures à la poitrine dénudée, proches des apsaras, peintes avec des pigments minéraux dont la fraîcheur des couleurs surprend encore après quinze siècles. Seule une fraction de la galerie originale a survécu ; le reste a disparu bien avant le début des travaux de conservation.\n\nJuste après les fresques s’étend le mur des miroirs, autrefois poli au point de refléter le visage des passants. Entre le VIIe et le XIIIe siècle, les visiteurs y gravaient de courts poèmes, les plus anciens graffitis connus du Sri Lanka, louant les fresques ou attestant simplement de leur passage. Certaines de ces inscriptions restent lisibles aujourd’hui.',
       },
       {
         title: 'Que faire à Sigiriya',

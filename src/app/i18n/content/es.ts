@@ -627,7 +627,7 @@ export const es: Dict = {
       'Rara vez cancelamos circuitos confirmados. Si debemos hacerlo por avería del vehículo, enfermedad del conductor u otro problema bajo nuestro control, ofreceremos un conductor o vehículo alternativo, reprogramaremos sus fechas o le reembolsaremos íntegramente los importes pagados por servicios no prestados.',
     sec6Title: '6. Fuerza mayor',
     sec6P1:
-      'Eventos fuera de nuestro control razonable \u2014 como condiciones meteorológicas graves, desastres naturales, disturbios civiles, restricciones de salud publica o prohibiciones de viaje gubernamentales \u2014 pueden afectar a su circuito o a nuestra capacidad de operar en determinadas rutas.',
+      'Eventos fuera de nuestro control razonable \u2014 como condiciones meteorológicas graves, desastres naturales, disturbios civiles, restricciones de salud pública o prohibiciones de viaje gubernamentales \u2014 pueden afectar a su circuito o a nuestra capacidad de operar en determinadas rutas.',
     sec6P2:
       'En tales casos, trabajaremos de buena fe con usted para reprogramar el viaje cuando sea posible. Si el viaje no es viable, los reembolsos se gestionaran de forma justa según los servicios ya prestados y los costes que no podamos recuperar de los proveedores.',
     sec7Title: '7. Seguro de viaje',
@@ -763,7 +763,7 @@ export const es: Dict = {
       'En un circuito con chofer, el almuerzo suele ser un arroz con curry elegido por limpieza y ritmo, no una parada larga de restaurante. La cena es donde usted elige: hotel, grill de playa o el pueblo donde duerme. Confirme si el marisco se cobra por kilo antes de pedir pescado entero o cangrejo, la sorpresa de cuenta más común en la costa sur.\n\nLos vegetarianos comen bien si piden currys de verduras sin pescado Maldive; los veganos deben decirlo con claridad. Beba agua embotellada. Propine del 5 al 10 por ciento solo si el servicio no está incluido.',
     westTitle: 'Costa oeste: Negombo, Kalutara y Waskaduwa',
     westBody:
-      'La costa oeste es donde aterrizan la mayoría de vuelos europeos, así que la primera y la última comida del viaje suelen ser aqui. Negombo tiene grills turísticos cerca de la playa; Colombo tiene hoteles y buenos locales de arroz con curry. Entre Kalutara y Waskaduwa el pescado es del día: atún, seer, gambas y cangrejo.\n\nSundown Beach Restaurant está en este tramo (No 302, Mahawaskaduwa, Waskaduwa). Los viajeros de nuestros circuitos privados suelen parar a almorzar marisco o a cenar antes de salir de CMB. Horario de 8:00 a 22:00 todos los días; reserve en +94 70 629 3585.',
+      'La costa oeste es donde aterrizan la mayoría de vuelos europeos, así que la primera y la última comida del viaje suelen ser aquí. Negombo tiene grills turísticos cerca de la playa; Colombo tiene hoteles y buenos locales de arroz con curry. Entre Kalutara y Waskaduwa el pescado es del día: atún, seer, gambas y cangrejo.\n\nSundown Beach Restaurant está en este tramo (No 302, Mahawaskaduwa, Waskaduwa). Los viajeros de nuestros circuitos privados suelen parar a almorzar marisco o a cenar antes de salir de CMB. Horario de 8:00 a 22:00 todos los días; reserve en +94 70 629 3585.',
     southTitle: 'Costa sur y Galle Fort',
     southBody:
       'Unawatuna, Mirissa y Tangalle destacan por pescado a la parrilla con lima, chile y mantequilla de ajo. Dentro de Galle Fort, casas holandesas sirven cocina cingalesa con técnica internacional; los precios suben dentro de las murallas y la calidad suele ser fiable. Combine la mañana en las murallas con el almuerzo en el fuerte o una cena más tarde en la costa de Kalutara a Waskaduwa si vuelve al norte.\n\nPara un primer contacto con la comida (hoppers, kottu y niveles de picante) lea nuestra guía gastronómica. El menu de abajo es la carta real de Sundown Beach Restaurant, no una lista genérica de toda la isla.',
@@ -774,7 +774,7 @@ export const es: Dict = {
   },
   seo: {
     home: {
-      title: 'Circuito privado Sri Lanka con chofer | 5-10 días',
+      title: 'Circuito privado Sri Lanka con chofer | 5 a 10 días',
       description:
         'Circuitos privados Sri Lanka con chofer para viajeros europeos. Rutas de 5 a 10 días con conductor local. Equipo desde 1992. Pide un presupuesto.',
       keywords: 'circuito privado Sri Lanka, chofer privado, viaje Sri Lanka',
@@ -903,7 +903,7 @@ export const es: Dict = {
       title: 'Safari en Yala | Leopardos en jeep privado',
       description:
         'Safari en Yala con chófer y rastreador: probabilidad de ver leopardos, mejor época y combinación con Ella o la costa sur. Reserve directamente.',
-      keywords: 'parque nacional Yala, safari Yala, safari leopardos Sri Lanka, jeep safari Yala, safari privado Yala',
+      keywords: 'parque nacional Yala, safari Yala, safari léopardos Sri Lanka, jeep safari Yala, safari privado Yala',
     },
     destKandy: {
       title: 'Kandy Sri Lanka | Templo del Diente y circuito',
@@ -920,7 +920,7 @@ export const es: Dict = {
     destGalle: {
       title: 'Fuerte de Galle | Costa sur con chófer privado',
       description:
-        'Fuerte de Galle con chófer: murallas, faro y costa sur. Excursión de un día o parte del circuito, reserve directamente con el equipo local.',
+        'Fuerte de Galle con chófer privado: murallas, faro y costa sur. Excursión de un día o parte del circuito, reserve directamente con el equipo local.',
       keywords: 'fuerte de Galle, Galle Sri Lanka, Galle excursión de un día, circuito costa sur Sri Lanka, qué ver en Galle',
     },
     guideBestTime: {
@@ -951,7 +951,7 @@ export const es: Dict = {
       title: 'Guía de fauna Sri Lanka | Elefantes, leopardos y ballenas',
       description:
         'Donde ver elefantes, leopardos, ballenas y aves en Sri Lanka parques nacionales, temporadas y mejores lugares de observación.',
-      keywords: 'fauna Sri Lanka, elefantes Sri Lanka, safari leopardos, avistamiento ballenas',
+      keywords: 'fauna Sri Lanka, elefantes Sri Lanka, safari léopardos, avistamiento ballenas',
     },
     guideSafari: {
       title: 'Safari Sri Lanka | Yala, Wilpattu, Minneriya y jeep',
@@ -1033,7 +1033,7 @@ export const es: Dict = {
     destMirissa: {
       title: 'Mirissa | Avistamiento de ballenas y playas',
       description:
-        'Avistamiento de ballenas en Mirissa de noviembre a abril, playa y Coconut Tree Hill. Costa sur con chófer privado, reserve directamente.',
+        'Avistamiento de ballenas en Mirissa de noviembre a abril, playa y Coconut Tree Hill. Costa sur con chófer privado, reserve directamente con nosotros.',
       keywords: 'avistamiento de ballenas Mirissa, Mirissa Sri Lanka, playa Mirissa, ballenas Sri Lanka, circuito costa sur',
     },
     destWeligama: {

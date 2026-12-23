@@ -55,6 +55,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im Januar ein?",
      "a": "Leichte Baumwollkleidung, Sonnencreme, Hut und feste Schuhe, dazu eine warme Schicht für Nuwara Eliya, wo die Nächte kühl sind."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für Januar?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im Januar. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im Januar mit einem lokalen Team planen",
@@ -252,7 +256,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en janvier ?",
+     "q": "Le Sri Lanka est une bonne destination en janvier ?",
      "a": "En janvier, le temps est le plus souvent stable dans les principales régions touristiques : c’est l’une des meilleures périodes pour le Sri Lanka."
     },
     {
@@ -260,12 +264,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : la côte ouest et la côte sud, les hautes terres et les parcs de safari."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en janvier ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en janvier ?",
      "a": "En janvier, c’est la haute saison. Hôtels, bons chauffeurs et trains populaires sont complets tôt : réservez plusieurs mois à l’avance."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en janvier ?",
      "a": "Des vêtements légers en coton, de la crème solaire, un chapeau et des chaussures de marche, plus une couche chaude pour Nuwara Eliya, où les nuits sont fraîches."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en janvier ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en janvier. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en janvier avec une équipe locale",
@@ -367,6 +375,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en enero?",
      "a": "Ropa ligera de algodón, protector solar, sombrero y calzado para caminar, más una capa de abrigo para Nuwara Eliya, donde las noches son frescas."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en enero?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en enero. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en enero con un equipo local",
@@ -468,6 +480,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a gennaio?",
      "a": "Abiti leggeri di cotone, crema solare, cappello e scarpe da camminata, più uno strato caldo per Nuwara Eliya, dove le notti sono fresche."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a gennaio?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a gennaio. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a gennaio con un team locale",
@@ -569,6 +585,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w styczniu?",
      "a": "Lekkie bawełniane ubrania, krem z filtrem, czapkę i buty do chodzenia, a do tego ciepłą warstwę na Nuwara Eliya, gdzie noce są chłodne."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w styczniu?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w styczniu. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w styczniu z lokalnym zespołem",
@@ -670,6 +690,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in januari?",
      "a": "Lichte katoenen kleding, zonnebrand, een hoed en wandelschoenen, plus een warme laag voor Nuwara Eliya, waar de nachten koel zijn."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in januari?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in januari. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in januari met een lokaal team",
@@ -771,6 +795,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в январе?",
      "a": "Легкую хлопковую одежду, солнцезащитный крем, головной убор и удобную обувь для прогулок, а также теплую одежду для Нувара Элия, где ночи прохладные."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в январе?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в январе. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в январе с местной командой",
@@ -874,6 +902,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im Februar ein?",
      "a": "Leichte Baumwollkleidung, Sonnencreme, Hut und feste Schuhe, dazu eine warme Schicht für Nuwara Eliya, wo die Nächte kühl sind."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für Februar?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im Februar. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im Februar mit einem lokalen Team planen",
@@ -1071,7 +1103,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en février ?",
+     "q": "Le Sri Lanka est une bonne destination en février ?",
      "a": "En février, le temps est le plus souvent stable dans les principales régions touristiques : c’est l’une des meilleures périodes pour le Sri Lanka."
     },
     {
@@ -1079,12 +1111,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : la côte ouest et la côte sud, le Triangle culturel, les hautes terres, la côte est et les parcs de safari."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en février ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en février ?",
      "a": "En février, c’est la haute saison. Hôtels, bons chauffeurs et trains populaires sont complets tôt : réservez plusieurs mois à l’avance."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en février ?",
      "a": "Des vêtements légers en coton, de la crème solaire, un chapeau et des chaussures de marche, plus une couche chaude pour Nuwara Eliya, où les nuits sont fraîches."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en février ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en février. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en février avec une équipe locale",
@@ -1186,6 +1222,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en febrero?",
      "a": "Ropa ligera de algodón, protector solar, sombrero y calzado para caminar, más una capa de abrigo para Nuwara Eliya, donde las noches son frescas."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en febrero?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en febrero. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en febrero con un equipo local",
@@ -1287,6 +1327,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a febbraio?",
      "a": "Abiti leggeri di cotone, crema solare, cappello e scarpe da camminata, più uno strato caldo per Nuwara Eliya, dove le notti sono fresche."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a febbraio?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a febbraio. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a febbraio con un team locale",
@@ -1388,6 +1432,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w lutym?",
      "a": "Lekkie bawełniane ubrania, krem z filtrem, czapkę i buty do chodzenia, a do tego ciepłą warstwę na Nuwara Eliya, gdzie noce są chłodne."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w lutym?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w lutym. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w lutym z lokalnym zespołem",
@@ -1489,6 +1537,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in februari?",
      "a": "Lichte katoenen kleding, zonnebrand, een hoed en wandelschoenen, plus een warme laag voor Nuwara Eliya, waar de nachten koel zijn."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in februari?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in februari. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in februari met een lokaal team",
@@ -1590,6 +1642,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в феврале?",
      "a": "Легкую хлопковую одежду, солнцезащитный крем, головной убор и удобную обувь для прогулок, а также теплую одежду для Нувара Элия, где ночи прохладные."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в феврале?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в феврале. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в феврале с местной командой",
@@ -1693,6 +1749,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im März ein?",
      "a": "Leichte Baumwollkleidung, Sonnencreme, Hut und feste Schuhe, dazu eine warme Schicht für Nuwara Eliya, wo die Nächte kühl sind."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für März?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im März. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im März mit einem lokalen Team planen",
@@ -1890,7 +1950,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en mars ?",
+     "q": "Le Sri Lanka est une bonne destination en mars ?",
      "a": "En mars, le temps est le plus souvent stable dans les principales régions touristiques : c’est l’une des meilleures périodes pour le Sri Lanka."
     },
     {
@@ -1898,12 +1958,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : la côte ouest et la côte sud, le Triangle culturel, les hautes terres, la côte est et les parcs de safari."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en mars ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en mars ?",
      "a": "En mars, c’est la haute saison. Hôtels, bons chauffeurs et trains populaires sont complets tôt : réservez plusieurs mois à l’avance."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en mars ?",
      "a": "Des vêtements légers en coton, de la crème solaire, un chapeau et des chaussures de marche, plus une couche chaude pour Nuwara Eliya, où les nuits sont fraîches."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en mars ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en mars. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en mars avec une équipe locale",
@@ -2005,6 +2069,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en marzo?",
      "a": "Ropa ligera de algodón, protector solar, sombrero y calzado para caminar, más una capa de abrigo para Nuwara Eliya, donde las noches son frescas."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en marzo?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en marzo. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en marzo con un equipo local",
@@ -2106,6 +2174,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a marzo?",
      "a": "Abiti leggeri di cotone, crema solare, cappello e scarpe da camminata, più uno strato caldo per Nuwara Eliya, dove le notti sono fresche."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a marzo?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a marzo. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a marzo con un team locale",
@@ -2207,6 +2279,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w marcu?",
      "a": "Lekkie bawełniane ubrania, krem z filtrem, czapkę i buty do chodzenia, a do tego ciepłą warstwę na Nuwara Eliya, gdzie noce są chłodne."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w marcu?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w marcu. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w marcu z lokalnym zespołem",
@@ -2308,6 +2384,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in maart?",
      "a": "Lichte katoenen kleding, zonnebrand, een hoed en wandelschoenen, plus een warme laag voor Nuwara Eliya, waar de nachten koel zijn."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in maart?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in maart. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in maart met een lokaal team",
@@ -2409,6 +2489,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в марте?",
      "a": "Легкую хлопковую одежду, солнцезащитный крем, головной убор и удобную обувь для прогулок, а также теплую одежду для Нувара Элия, где ночи прохладные."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в марте?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в марте. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в марте с местной командой",
@@ -2512,6 +2596,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im April ein?",
      "a": "Leichte Baumwollkleidung, Sonnencreme, Hut und feste Schuhe, dazu eine warme Schicht für Nuwara Eliya, wo die Nächte kühl sind."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für April?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im April. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im April mit einem lokalen Team planen",
@@ -2709,7 +2797,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en avril ?",
+     "q": "Le Sri Lanka est une bonne destination en avril ?",
      "a": "En avril, le temps est bon d’un côté de l’île et mauvais de l’autre : c’est l’itinéraire qui décide du voyage."
     },
     {
@@ -2717,12 +2805,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : la côte est."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en avril ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en avril ?",
      "a": "En avril, c’est la moyenne saison. La disponibilité est meilleure qu’en haute saison, mais fêtes et jours fériés peuvent remplir les hôtels de Kandy et de Nuwara Eliya."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en avril ?",
      "a": "Des vêtements légers en coton, de la crème solaire, un chapeau et des chaussures de marche, plus une couche chaude pour Nuwara Eliya, où les nuits sont fraîches."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en avril ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en avril. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en avril avec une équipe locale",
@@ -2824,6 +2916,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en abril?",
      "a": "Ropa ligera de algodón, protector solar, sombrero y calzado para caminar, más una capa de abrigo para Nuwara Eliya, donde las noches son frescas."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en abril?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en abril. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en abril con un equipo local",
@@ -2925,6 +3021,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka ad aprile?",
      "a": "Abiti leggeri di cotone, crema solare, cappello e scarpe da camminata, più uno strato caldo per Nuwara Eliya, dove le notti sono fresche."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka ad aprile?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida ad aprile. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka ad aprile con un team locale",
@@ -3026,6 +3126,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w kwietniu?",
      "a": "Lekkie bawełniane ubrania, krem z filtrem, czapkę i buty do chodzenia, a do tego ciepłą warstwę na Nuwara Eliya, gdzie noce są chłodne."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w kwietniu?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w kwietniu. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w kwietniu z lokalnym zespołem",
@@ -3127,6 +3231,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in april?",
      "a": "Lichte katoenen kleding, zonnebrand, een hoed en wandelschoenen, plus een warme laag voor Nuwara Eliya, waar de nachten koel zijn."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in april?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in april. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in april met een lokaal team",
@@ -3228,6 +3336,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в апреле?",
      "a": "Легкую хлопковую одежду, солнцезащитный крем, головной убор и удобную обувь для прогулок, а также теплую одежду для Нувара Элия, где ночи прохладные."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в апреле?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в апреле. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в апреле с местной командой",
@@ -3331,6 +3443,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im Mai ein?",
      "a": "Leichte, schnell trocknende Kleidung, eine kompakte Regenjacke, ein wasserdichter Schutz für den Rucksack, schnell trocknende Sandalen und eine warme Schicht für Nuwara Eliya."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für Mai?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im Mai. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im Mai mit einem lokalen Team planen",
@@ -3528,7 +3644,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en mai ?",
+     "q": "Le Sri Lanka est une bonne destination en mai ?",
      "a": "En mai, le temps est bon d’un côté de l’île et mauvais de l’autre : c’est l’itinéraire qui décide du voyage."
     },
     {
@@ -3536,12 +3652,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : la côte est."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en mai ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en mai ?",
      "a": "En mai, c’est plus calme, avec des tarifs d’hôtel plus bas et moins de visiteurs, mais les sites populaires se visitent toujours mieux tôt le matin."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en mai ?",
      "a": "Des vêtements légers qui sèchent vite, une veste de pluie compacte, une protection étanche pour le sac, des sandales qui sèchent vite et une couche chaude pour Nuwara Eliya."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en mai ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en mai. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en mai avec une équipe locale",
@@ -3643,6 +3763,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en mayo?",
      "a": "Ropa ligera de secado rápido, un impermeable compacto, una funda impermeable para la mochila, sandalias que se sequen rápido y una capa de abrigo para Nuwara Eliya."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en mayo?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en mayo. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en mayo con un equipo local",
@@ -3744,6 +3868,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a maggio?",
      "a": "Abiti leggeri ad asciugatura rapida, una giacca antipioggia compatta, una protezione impermeabile per lo zaino, sandali che si asciugano in fretta e uno strato caldo per Nuwara Eliya."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a maggio?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a maggio. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a maggio con un team locale",
@@ -3845,6 +3973,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w maju?",
      "a": "Lekkie, szybkoschnące ubrania, składaną kurtkę przeciwdeszczową, wodoodporny pokrowiec na plecak, szybkoschnące sandały i ciepłą warstwę na Nuwara Eliya."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w maju?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w maju. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w maju z lokalnym zespołem",
@@ -3946,6 +4078,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in mei?",
      "a": "Lichte, snel drogende kleding, een compact regenjack, een waterdichte hoes voor je rugzak, snel drogende sandalen en een warme laag voor Nuwara Eliya."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in mei?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in mei. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in mei met een lokaal team",
@@ -4047,6 +4183,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в мае?",
      "a": "Легкую быстросохнущую одежду, компактную куртку от дождя, водонепроницаемый чехол для рюкзака, быстросохнущие сандалии и теплую одежду для Нувара Элия."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в мае?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в мае. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в мае с местной командой",
@@ -4150,6 +4290,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im Juni ein?",
      "a": "Leichte, schnell trocknende Kleidung, eine kompakte Regenjacke, ein wasserdichter Schutz für den Rucksack, schnell trocknende Sandalen und eine warme Schicht für Nuwara Eliya."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für Juni?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im Juni. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im Juni mit einem lokalen Team planen",
@@ -4347,7 +4491,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en juin ?",
+     "q": "Le Sri Lanka est une bonne destination en juin ?",
      "a": "En juin, le temps est bon d’un côté de l’île et mauvais de l’autre : c’est l’itinéraire qui décide du voyage."
     },
     {
@@ -4355,12 +4499,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : le Triangle culturel, la côte est et les parcs de safari."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en juin ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en juin ?",
      "a": "En juin, c’est plus calme, avec des tarifs d’hôtel plus bas et moins de visiteurs, mais les sites populaires se visitent toujours mieux tôt le matin."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en juin ?",
      "a": "Des vêtements légers qui sèchent vite, une veste de pluie compacte, une protection étanche pour le sac, des sandales qui sèchent vite et une couche chaude pour Nuwara Eliya."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en juin ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en juin. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en juin avec une équipe locale",
@@ -4462,6 +4610,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en junio?",
      "a": "Ropa ligera de secado rápido, un impermeable compacto, una funda impermeable para la mochila, sandalias que se sequen rápido y una capa de abrigo para Nuwara Eliya."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en junio?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en junio. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en junio con un equipo local",
@@ -4563,6 +4715,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a giugno?",
      "a": "Abiti leggeri ad asciugatura rapida, una giacca antipioggia compatta, una protezione impermeabile per lo zaino, sandali che si asciugano in fretta e uno strato caldo per Nuwara Eliya."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a giugno?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a giugno. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a giugno con un team locale",
@@ -4664,6 +4820,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w czerwcu?",
      "a": "Lekkie, szybkoschnące ubrania, składaną kurtkę przeciwdeszczową, wodoodporny pokrowiec na plecak, szybkoschnące sandały i ciepłą warstwę na Nuwara Eliya."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w czerwcu?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w czerwcu. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w czerwcu z lokalnym zespołem",
@@ -4765,6 +4925,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in juni?",
      "a": "Lichte, snel drogende kleding, een compact regenjack, een waterdichte hoes voor je rugzak, snel drogende sandalen en een warme laag voor Nuwara Eliya."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in juni?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in juni. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in juni met een lokaal team",
@@ -4866,6 +5030,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в июне?",
      "a": "Легкую быстросохнущую одежду, компактную куртку от дождя, водонепроницаемый чехол для рюкзака, быстросохнущие сандалии и теплую одежду для Нувара Элия."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в июне?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в июне. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в июне с местной командой",
@@ -4969,6 +5137,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im Juli ein?",
      "a": "Leichte, schnell trocknende Kleidung, eine kompakte Regenjacke, ein wasserdichter Schutz für den Rucksack, schnell trocknende Sandalen und eine warme Schicht für Nuwara Eliya."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für Juli?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im Juli. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im Juli mit einem lokalen Team planen",
@@ -5166,7 +5338,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en juillet ?",
+     "q": "Le Sri Lanka est une bonne destination en juillet ?",
      "a": "En juillet, le temps est bon d’un côté de l’île et mauvais de l’autre : c’est l’itinéraire qui décide du voyage."
     },
     {
@@ -5174,12 +5346,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : le Triangle culturel, la côte est et les parcs de safari."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en juillet ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en juillet ?",
      "a": "En juillet, c’est la moyenne saison. La disponibilité est meilleure qu’en haute saison, mais fêtes et jours fériés peuvent remplir les hôtels de Kandy et de Nuwara Eliya."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en juillet ?",
      "a": "Des vêtements légers qui sèchent vite, une veste de pluie compacte, une protection étanche pour le sac, des sandales qui sèchent vite et une couche chaude pour Nuwara Eliya."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en juillet ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en juillet. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en juillet avec une équipe locale",
@@ -5281,6 +5457,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en julio?",
      "a": "Ropa ligera de secado rápido, un impermeable compacto, una funda impermeable para la mochila, sandalias que se sequen rápido y una capa de abrigo para Nuwara Eliya."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en julio?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en julio. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en julio con un equipo local",
@@ -5382,6 +5562,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a luglio?",
      "a": "Abiti leggeri ad asciugatura rapida, una giacca antipioggia compatta, una protezione impermeabile per lo zaino, sandali che si asciugano in fretta e uno strato caldo per Nuwara Eliya."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a luglio?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a luglio. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a luglio con un team locale",
@@ -5483,6 +5667,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w lipcu?",
      "a": "Lekkie, szybkoschnące ubrania, składaną kurtkę przeciwdeszczową, wodoodporny pokrowiec na plecak, szybkoschnące sandały i ciepłą warstwę na Nuwara Eliya."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w lipcu?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w lipcu. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w lipcu z lokalnym zespołem",
@@ -5584,6 +5772,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in juli?",
      "a": "Lichte, snel drogende kleding, een compact regenjack, een waterdichte hoes voor je rugzak, snel drogende sandalen en een warme laag voor Nuwara Eliya."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in juli?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in juli. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in juli met een lokaal team",
@@ -5685,6 +5877,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в июле?",
      "a": "Легкую быстросохнущую одежду, компактную куртку от дождя, водонепроницаемый чехол для рюкзака, быстросохнущие сандалии и теплую одежду для Нувара Элия."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в июле?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в июле. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в июле с местной командой",
@@ -5788,6 +5984,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im September ein?",
      "a": "Leichte, schnell trocknende Kleidung, eine kompakte Regenjacke, ein wasserdichter Schutz für den Rucksack, schnell trocknende Sandalen und eine warme Schicht für Nuwara Eliya."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für September?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im September. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im September mit einem lokalen Team planen",
@@ -5985,7 +6185,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en septembre ?",
+     "q": "Le Sri Lanka est une bonne destination en septembre ?",
      "a": "En septembre, le temps est bon d’un côté de l’île et mauvais de l’autre : c’est l’itinéraire qui décide du voyage."
     },
     {
@@ -5993,12 +6193,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : le Triangle culturel et la côte est."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en septembre ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en septembre ?",
      "a": "En septembre, c’est plus calme, avec des tarifs d’hôtel plus bas et moins de visiteurs, mais les sites populaires se visitent toujours mieux tôt le matin."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en septembre ?",
      "a": "Des vêtements légers qui sèchent vite, une veste de pluie compacte, une protection étanche pour le sac, des sandales qui sèchent vite et une couche chaude pour Nuwara Eliya."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en septembre ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en septembre. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en septembre avec une équipe locale",
@@ -6100,6 +6304,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en septiembre?",
      "a": "Ropa ligera de secado rápido, un impermeable compacto, una funda impermeable para la mochila, sandalias que se sequen rápido y una capa de abrigo para Nuwara Eliya."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en septiembre?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en septiembre. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en septiembre con un equipo local",
@@ -6201,6 +6409,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a settembre?",
      "a": "Abiti leggeri ad asciugatura rapida, una giacca antipioggia compatta, una protezione impermeabile per lo zaino, sandali che si asciugano in fretta e uno strato caldo per Nuwara Eliya."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a settembre?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a settembre. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a settembre con un team locale",
@@ -6302,6 +6514,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę we wrześniu?",
      "a": "Lekkie, szybkoschnące ubrania, składaną kurtkę przeciwdeszczową, wodoodporny pokrowiec na plecak, szybkoschnące sandały i ciepłą warstwę na Nuwara Eliya."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance we wrześniu?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem we wrześniu. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę we wrześniu z lokalnym zespołem",
@@ -6403,6 +6619,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in september?",
      "a": "Lichte, snel drogende kleding, een compact regenjack, een waterdichte hoes voor je rugzak, snel drogende sandalen en een warme laag voor Nuwara Eliya."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in september?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in september. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in september met een lokaal team",
@@ -6504,6 +6724,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в сентябре?",
      "a": "Легкую быстросохнущую одежду, компактную куртку от дождя, водонепроницаемый чехол для рюкзака, быстросохнущие сандалии и теплую одежду для Нувара Элия."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в сентябре?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в сентябре. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в сентябре с местной командой",
@@ -6607,6 +6831,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im Oktober ein?",
      "a": "Leichte, schnell trocknende Kleidung, eine kompakte Regenjacke, ein wasserdichter Schutz für den Rucksack, schnell trocknende Sandalen und eine warme Schicht für Nuwara Eliya."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für Oktober?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im Oktober. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im Oktober mit einem lokalen Team planen",
@@ -6804,7 +7032,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en octobre ?",
+     "q": "Le Sri Lanka est une bonne destination en octobre ?",
      "a": "En octobre, le temps fait partie des plus humides du Sri Lanka : ce mois convient aux voyageurs souples qui acceptent des averses en échange de moins de monde."
     },
     {
@@ -6812,12 +7040,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Aucune région n’est sûrement sèche en octobre. Les plus stables sont généralement : la côte ouest et la côte sud, les hautes terres, la côte est et les parcs de safari."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en octobre ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en octobre ?",
      "a": "En octobre, c’est plus calme, avec des tarifs d’hôtel plus bas et moins de visiteurs, mais les sites populaires se visitent toujours mieux tôt le matin."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en octobre ?",
      "a": "Des vêtements légers qui sèchent vite, une veste de pluie compacte, une protection étanche pour le sac, des sandales qui sèchent vite et une couche chaude pour Nuwara Eliya."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en octobre ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en octobre. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en octobre avec une équipe locale",
@@ -6919,6 +7151,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en octubre?",
      "a": "Ropa ligera de secado rápido, un impermeable compacto, una funda impermeable para la mochila, sandalias que se sequen rápido y una capa de abrigo para Nuwara Eliya."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en octubre?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en octubre. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en octubre con un equipo local",
@@ -7020,6 +7256,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a ottobre?",
      "a": "Abiti leggeri ad asciugatura rapida, una giacca antipioggia compatta, una protezione impermeabile per lo zaino, sandali che si asciugano in fretta e uno strato caldo per Nuwara Eliya."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a ottobre?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a ottobre. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a ottobre con un team locale",
@@ -7121,6 +7361,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w październiku?",
      "a": "Lekkie, szybkoschnące ubrania, składaną kurtkę przeciwdeszczową, wodoodporny pokrowiec na plecak, szybkoschnące sandały i ciepłą warstwę na Nuwara Eliya."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w październiku?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w październiku. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w październiku z lokalnym zespołem",
@@ -7222,6 +7466,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in oktober?",
      "a": "Lichte, snel drogende kleding, een compact regenjack, een waterdichte hoes voor je rugzak, snel drogende sandalen en een warme laag voor Nuwara Eliya."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in oktober?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in oktober. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in oktober met een lokaal team",
@@ -7323,6 +7571,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в октябре?",
      "a": "Легкую быстросохнущую одежду, компактную куртку от дождя, водонепроницаемый чехол для рюкзака, быстросохнущие сандалии и теплую одежду для Нувара Элия."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в октябре?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в октябре. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в октябре с местной командой",
@@ -7426,6 +7678,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im November ein?",
      "a": "Leichte, schnell trocknende Kleidung, eine kompakte Regenjacke, ein wasserdichter Schutz für den Rucksack, schnell trocknende Sandalen und eine warme Schicht für Nuwara Eliya."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für November?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im November. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im November mit einem lokalen Team planen",
@@ -7623,7 +7879,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en novembre ?",
+     "q": "Le Sri Lanka est une bonne destination en novembre ?",
      "a": "En novembre, le temps est bon d’un côté de l’île et mauvais de l’autre : c’est l’itinéraire qui décide du voyage."
     },
     {
@@ -7631,12 +7887,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Aucune région n’est sûrement sèche en novembre. Les plus stables sont généralement : la côte ouest et la côte sud, les hautes terres et les parcs de safari."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en novembre ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en novembre ?",
      "a": "En novembre, c’est la moyenne saison. La disponibilité est meilleure qu’en haute saison, mais fêtes et jours fériés peuvent remplir les hôtels de Kandy et de Nuwara Eliya."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en novembre ?",
      "a": "Des vêtements légers qui sèchent vite, une veste de pluie compacte, une protection étanche pour le sac, des sandales qui sèchent vite et une couche chaude pour Nuwara Eliya."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en novembre ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en novembre. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en novembre avec une équipe locale",
@@ -7738,6 +7998,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en noviembre?",
      "a": "Ropa ligera de secado rápido, un impermeable compacto, una funda impermeable para la mochila, sandalias que se sequen rápido y una capa de abrigo para Nuwara Eliya."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en noviembre?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en noviembre. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en noviembre con un equipo local",
@@ -7839,6 +8103,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a novembre?",
      "a": "Abiti leggeri ad asciugatura rapida, una giacca antipioggia compatta, una protezione impermeabile per lo zaino, sandali che si asciugano in fretta e uno strato caldo per Nuwara Eliya."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a novembre?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a novembre. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a novembre con un team locale",
@@ -7940,6 +8208,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w listopadzie?",
      "a": "Lekkie, szybkoschnące ubrania, składaną kurtkę przeciwdeszczową, wodoodporny pokrowiec na plecak, szybkoschnące sandały i ciepłą warstwę na Nuwara Eliya."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w listopadzie?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w listopadzie. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w listopadzie z lokalnym zespołem",
@@ -8041,6 +8313,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in november?",
      "a": "Lichte, snel drogende kleding, een compact regenjack, een waterdichte hoes voor je rugzak, snel drogende sandalen en een warme laag voor Nuwara Eliya."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in november?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in november. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in november met een lokaal team",
@@ -8142,6 +8418,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в ноябре?",
      "a": "Легкую быстросохнущую одежду, компактную куртку от дождя, водонепроницаемый чехол для рюкзака, быстросохнущие сандалии и теплую одежду для Нувара Элия."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в ноябре?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в ноябре. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в ноябре с местной командой",
@@ -8245,6 +8525,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Was packe ich für Sri Lanka im Dezember ein?",
      "a": "Leichte, schnell trocknende Kleidung, eine kompakte Regenjacke, ein wasserdichter Schutz für den Rucksack, schnell trocknende Sandalen und eine warme Schicht für Nuwara Eliya."
+    },
+    {
+     "q": "Wie buche ich eine private Sri Lanka Tour für Dezember?",
+     "a": "Senden Sie uns Ihre Reisedaten und Interessen per WhatsApp oder über das Formular auf der Website. Unser lokales Team antwortet mit einem kostenlosen Angebot für eine private Tour mit Chauffeur und Guide im Dezember. Sie buchen direkt bei uns, ohne Zwischenhändler."
     }
    ],
    "ctaTitle": "Ihre Sri Lanka Reise im Dezember mit einem lokalen Team planen",
@@ -8442,7 +8726,7 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
    ],
    "faq": [
     {
-     "q": "Le Sri Lanka est-il une bonne destination en décembre ?",
+     "q": "Le Sri Lanka est une bonne destination en décembre ?",
      "a": "En décembre, le temps est le plus souvent stable dans les principales régions touristiques : c’est l’une des meilleures périodes pour le Sri Lanka."
     },
     {
@@ -8450,12 +8734,16 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
      "a": "Le meilleur temps se trouve généralement dans : la côte ouest et la côte sud, les hautes terres et les parcs de safari."
     },
     {
-     "q": "Faut-il réserver tôt hôtels et chauffeur pour le Sri Lanka en décembre ?",
+     "q": "Il faut réserver tôt hôtels et chauffeur pour le Sri Lanka en décembre ?",
      "a": "En décembre, c’est la haute saison. Hôtels, bons chauffeurs et trains populaires sont complets tôt : réservez plusieurs mois à l’avance."
     },
     {
      "q": "Que mettre dans la valise pour le Sri Lanka en décembre ?",
      "a": "Des vêtements légers qui sèchent vite, une veste de pluie compacte, une protection étanche pour le sac, des sandales qui sèchent vite et une couche chaude pour Nuwara Eliya."
+    },
+    {
+     "q": "Comment réserver un circuit privé au Sri Lanka en décembre ?",
+     "a": "Envoyez vos dates et vos centres d’intérêt par WhatsApp ou via le formulaire du site. Notre équipe locale répond avec un devis gratuit pour un circuit privé avec chauffeur guide en décembre. Vous réservez directement chez nous, sans intermédiaire."
     }
    ],
    "ctaTitle": "Planifiez votre voyage au Sri Lanka en décembre avec une équipe locale",
@@ -8557,6 +8845,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "¿Qué llevar en la maleta para Sri Lanka en diciembre?",
      "a": "Ropa ligera de secado rápido, un impermeable compacto, una funda impermeable para la mochila, sandalias que se sequen rápido y una capa de abrigo para Nuwara Eliya."
+    },
+    {
+     "q": "¿Cómo reservo un circuito privado por Sri Lanka en diciembre?",
+     "a": "Envíenos sus fechas e intereses por WhatsApp o con el formulario de la web. Nuestro equipo local responde con un presupuesto gratuito para un circuito privado con conductor guía en diciembre. Reserva directamente con nosotros, sin intermediarios."
     }
    ],
    "ctaTitle": "Planifique su viaje a Sri Lanka en diciembre con un equipo local",
@@ -8658,6 +8950,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Cosa metto in valigia per lo Sri Lanka a dicembre?",
      "a": "Abiti leggeri ad asciugatura rapida, una giacca antipioggia compatta, una protezione impermeabile per lo zaino, sandali che si asciugano in fretta e uno strato caldo per Nuwara Eliya."
+    },
+    {
+     "q": "Come prenoto un tour privato in Sri Lanka a dicembre?",
+     "a": "Inviateci date e interessi su WhatsApp o tramite il modulo del sito. Il nostro team locale risponde con un preventivo gratuito per un tour privato con autista e guida a dicembre. Prenotate direttamente con noi, senza intermediari."
     }
    ],
    "ctaTitle": "Pianificate il vostro viaggio in Sri Lanka a dicembre con un team locale",
@@ -8759,6 +9055,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Co spakować na Sri Lankę w grudniu?",
      "a": "Lekkie, szybkoschnące ubrania, składaną kurtkę przeciwdeszczową, wodoodporny pokrowiec na plecak, szybkoschnące sandały i ciepłą warstwę na Nuwara Eliya."
+    },
+    {
+     "q": "Jak zarezerwować prywatną wycieczkę po Sri Lance w grudniu?",
+     "a": "Prześlij nam terminy i zainteresowania przez WhatsApp lub formularz na stronie. Nasz lokalny zespół odpowie bezpłatną wyceną prywatnej wycieczki z kierowcą przewodnikiem w grudniu. Rezerwujesz bezpośrednio u nas, bez pośredników."
     }
    ],
    "ctaTitle": "Zaplanuj podróż na Sri Lankę w grudniu z lokalnym zespołem",
@@ -8860,6 +9160,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Wat neem ik mee naar Sri Lanka in december?",
      "a": "Lichte, snel drogende kleding, een compact regenjack, een waterdichte hoes voor je rugzak, snel drogende sandalen en een warme laag voor Nuwara Eliya."
+    },
+    {
+     "q": "Hoe boek ik een privétour door Sri Lanka in december?",
+     "a": "Stuur uw data en interesses via WhatsApp of het formulier op de website. Ons lokale team antwoordt met een gratis offerte voor een privétour met chauffeur en gids in december. U boekt rechtstreeks bij ons, zonder tussenpersonen."
     }
    ],
    "ctaTitle": "Plan je reis naar Sri Lanka in december met een lokaal team",
@@ -8961,6 +9265,10 @@ export const MONTH_GUIDES: Record<string, ArticleContent> = {
     {
      "q": "Что взять с собой на Шри Ланку в декабре?",
      "a": "Легкую быстросохнущую одежду, компактную куртку от дождя, водонепроницаемый чехол для рюкзака, быстросохнущие сандалии и теплую одежду для Нувара Элия."
+    },
+    {
+     "q": "Как забронировать частный тур по Шри Ланке в декабре?",
+     "a": "Пришлите даты и интересы через WhatsApp или форму на сайте. Наша местная команда ответит бесплатным расчётом частного тура с водителем и гидом в декабре. Вы бронируете напрямую у нас, без посредников."
     }
    ],
    "ctaTitle": "Спланируйте поездку на Шри Ланку в декабре с местной командой",

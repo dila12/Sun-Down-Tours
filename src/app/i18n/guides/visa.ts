@@ -160,6 +160,10 @@ export const VISA_GUIDE: ArticleContent = {
         q: 'Wie plane ich meine Sri Lanka Rundreise, sobald die ETA genehmigt ist?',
         a: 'Schicken Sie uns Ihre Reisedaten und Wünsche per WhatsApp oder über das Formular auf der Website. Unser lokales Team in Sri Lanka erstellt eine private Route und sendet Ihnen ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
       },
+      {
+        q: 'Welche Einreiseregeln gelten für Inhaber eines britischen Reisepasses?',
+        a: 'Sie brauchen vor dem Flug eine ETA von eta.gov.lk. Ab dem 25. Mai 2026 ist die touristische ETA für britische Pässe für 30 Tage mit doppelter Einreise kostenlos, die Beantragung vorab ist aber weiterhin nötig.',
+      },
     ],
     ctaTitle: 'Wir helfen bei den praktischen Details',
     ctaBody: 'Sobald Ihre ETA genehmigt ist, planen wir eine private Rundreise rund um Ihre genauen Reisedaten, mit Flughafenabholung und einem privaten Fahrer ab der Landung. Buchen Sie direkt bei unserem lokalen Team: kostenloses Angebot, Fahrer und Guide in einem, keine Zwischenhändler.',

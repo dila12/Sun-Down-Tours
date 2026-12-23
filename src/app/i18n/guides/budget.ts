@@ -560,7 +560,7 @@ export const BUDGET_GUIDE: ArticleContent = {
 
   nl: {
     h1: 'Budget voor een reis naar Sri Lanka: realistische kosten van een privérondreis',
-    lead: 'Sri Lanka blijft een van de Aziatische bestemmingen met de beste prijs kwaliteitverhouding, maar het woord goedkoop hangt volledig af van hoe u reist. Een privérondreis met chauffeur gids valt niet in dezelfde categorie als een rugzakreis met de bus, en weten waar het geld naartoe gaat helpt u plannen zonder vervelende verrassingen.',
+    lead: 'Sri Lanka blijft een van de Aziatische bestemmingen met de beste verhouding tussen prijs en kwaliteit, maar het woord goedkoop hangt volledig af van hoe u reist. Een privérondreis met chauffeur gids valt niet in dezelfde categorie als een rugzakreis met de bus, en weten waar het geld naartoe gaat helpt u plannen zonder vervelende verrassingen.',
     heroAlt: 'Reizigers op een privérondreis door Sri Lanka met een beheerst budget',
     sections: [
       {
@@ -607,7 +607,7 @@ export const BUDGET_GUIDE: ArticleContent = {
       },
       {
         q: 'Wanneer zijn hotels op Sri Lanka goedkoper?',
-        a: 'Buiten december tot maart aan de zuid en westkust en weg van grote feestdagen dalen de tarieven. Het hoogseizoen aan de oostkust is anders: kies de strandzone op basis van het seizoen voor een betere prijs kwaliteitverhouding.',
+        a: 'Buiten december tot maart aan de zuid en westkust en weg van grote feestdagen dalen de tarieven. Het hoogseizoen aan de oostkust is anders: kies de strandzone op basis van het seizoen voor een betere verhouding tussen prijs en kwaliteit.',
       },
       {
         q: 'Met welke valuta betaalt u tijdens een rondreis door Sri Lanka?',

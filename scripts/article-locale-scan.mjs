@@ -97,7 +97,10 @@ function findLocalizedContent(sourcePath, pageId) {
       if (getProperty(declaration.initializer, 'en')) return declaration.initializer;
     }
   }
-  return getProperty(findVariable(sourceFile, 'SCAFFOLD_ARTICLES'), pageId);
+  return (
+    getProperty(findVariable(sourceFile, 'SCAFFOLD_ARTICLES'), pageId) ??
+    getProperty(findVariable(sourceFile, 'MONTH_GUIDES'), pageId)
+  );
 }
 
 function faqPairs(node) {

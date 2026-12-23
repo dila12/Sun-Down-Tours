@@ -484,7 +484,7 @@ export const KANDY_DAY: TourContent = {
           },
           {
             type: 'Tour guiado',
-            title: 'Fabrica y plantación de té',
+            title: 'Fábrica y plantación de té',
             description:
               'Explore una fábrica y plantación de té y descubra cómo se elabora el famoso té de Ceilán.',
           },

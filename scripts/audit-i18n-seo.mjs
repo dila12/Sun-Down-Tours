@@ -26,11 +26,8 @@ const EXPECTED_INDEX_LOCALES = {
   destColombo: EXPECTED_DESTINATION_LOCALES,
   destNegombo: EXPECTED_DESTINATION_LOCALES,
   destBentota: EXPECTED_DESTINATION_LOCALES,
-  destHiriketiya: ['en'],
   destWeligama: EXPECTED_DESTINATION_LOCALES,
   destTrincomalee: EXPECTED_DESTINATION_LOCALES,
-  guideWhaleWatching: ['en', 'de'],
-  guideLuxuryTours: ['en', 'de'],
   marketGermany: ['en', 'de'],
   marketFrance: ['en', 'fr'],
   marketItaly: ['en', 'it'],
@@ -39,7 +36,6 @@ const EXPECTED_INDEX_LOCALES = {
   marketRussia: ['en', 'ru'],
   marketNetherlands: ['en', 'nl'],
   marketUK: ['en'],
-  monthAugust: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru'],
 };
 
 const configurationIssues = [];
@@ -228,7 +224,10 @@ function findLocalizedContent(sourcePath, pageId) {
       if (getProperty(declaration.initializer, 'en')) return declaration.initializer;
     }
   }
-  return getProperty(findVariable(sourceFile, 'SCAFFOLD_ARTICLES'), pageId);
+  return (
+    getProperty(findVariable(sourceFile, 'SCAFFOLD_ARTICLES'), pageId) ??
+    getProperty(findVariable(sourceFile, 'MONTH_GUIDES'), pageId)
+  );
 }
 
 function auditAllArticleLocales() {

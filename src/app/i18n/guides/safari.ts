@@ -147,6 +147,10 @@ export const SAFARI_GUIDE: ArticleContent = {
         q: 'Wie buche ich eine private Safari in Sri Lanka direkt?',
         a: 'Nennen Sie uns Ihre Reisedaten und den gewünschten Park. Unser lokales Team organisiert Jeep, Tracker und Transfers und sendet ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
       },
+      {
+        q: 'Welcher ist der beste Nationalpark für eine Safari in Sri Lanka?',
+        a: 'Yala ist am besten für Leoparden und das klassische Safarierlebnis, Wilpattu ist ruhiger mit weniger Jeeps und guten Chancen auf Leoparden und Lippenbären, Udawalawe ist der verlässlichste Park für Elefanten, und Minneriya oder Kaudulla eignen sich am besten für die großen Elefantenversammlungen etwa von Juli bis September. Die meisten ersten Besuche umfassen einen Park, passend zur Route gewählt.',
+      },
     ],
     ctaTitle: 'Wir kümmern uns um die Jeepbuchungen auf Ihrer Route',
     ctaBody: 'Unsere privaten Rundreisen enthalten abgestimmte Parkeinlässe, seriöse Jeep Partner und sinnvolle Fahrzeiten, damit der Safaritag zwischen Kultur, Hochland und Küste reibungslos passt. Buchen Sie direkt bei unserem lokalen Team: kostenloses Angebot, Fahrer und Guide in einem, keine Zwischenhändler.',
@@ -222,6 +226,10 @@ export const SAFARI_GUIDE: ArticleContent = {
       {
         q: 'Comment réserver directement un safari privé au Sri Lanka ?',
         a: 'Indiquez vos dates et le parc souhaité. Notre équipe locale organise la jeep, le pisteur et les transferts, puis envoie un devis gratuit. Vous réservez en direct avec nous, sans intermédiaire.',
+      },
+      {
+        q: 'Quel est le meilleur parc national pour un safari au Sri Lanka ?',
+        a: 'Yala est idéal pour les léopards et le safari classique, Wilpattu est plus calme avec moins de jeeps et de bonnes chances de voir léopards et ours lippus, Udawalawe est le parc le plus fiable pour les éléphants, et Minneriya ou Kaudulla conviennent le mieux aux grands rassemblements d’éléphants environ de juillet à septembre. La plupart des premiers séjours incluent un parc, choisi selon l’itinéraire.',
       },
     ],
     ctaTitle: 'Nous nous occupons des réservations de jeep sur votre itinéraire',
@@ -299,6 +307,10 @@ export const SAFARI_GUIDE: ArticleContent = {
         q: 'Come prenoto direttamente un safari privato in Sri Lanka?',
         a: 'Indicateci le date e il parco desiderato. Il nostro team locale organizza jeep, tracker e transfer, poi invia un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
       },
+      {
+        q: 'Qual è il miglior parco nazionale per un safari in Sri Lanka?',
+        a: 'Yala è il migliore per i leopardi e per il safari classico, Wilpattu è più tranquillo con meno jeep e buone possibilità di vedere leopardi e orsi labiati, Udawalawe è il parco più affidabile per gli elefanti, e Minneriya o Kaudulla sono i migliori per i grandi raduni di elefanti più o meno da luglio a settembre. Nella maggior parte dei primi viaggi è incluso un parco, scelto in base all’itinerario.',
+      },
     ],
     ctaTitle: 'Ci occupiamo noi delle prenotazioni delle jeep sul vostro itinerario',
     ctaBody: 'I nostri tour privati includono ingressi ai parchi coordinati, partner jeep affidabili e orari di uscita ben scelti, così il giorno del safari si inserisce con naturalezza tra cultura, altopiani e costa. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista guida che parla inglese, nessun intermediario.',
@@ -374,6 +386,10 @@ export const SAFARI_GUIDE: ArticleContent = {
       {
         q: '¿Cómo reservo directamente un safari privado en Sri Lanka?',
         a: 'Indícanos las fechas y el parque deseado. Nuestro equipo local organiza jeep, rastreador y traslado, y después envía un presupuesto gratuito. Reservas directamente con nosotros, sin intermediarios.',
+      },
+      {
+        q: '¿Cuál es el mejor parque nacional para un safari en Sri Lanka?',
+        a: 'Yala es el mejor para leopardos y la experiencia clásica de safari, Wilpattu es más tranquilo con menos jeeps y buenas opciones de ver leopardos y osos perezosos, Udawalawe es el parque más fiable para elefantes, y Minneriya o Kaudulla son los mejores para las grandes concentraciones de elefantes aproximadamente de julio a septiembre. La mayoría de las primeras visitas incluye un parque, elegido según la ruta.',
       },
     ],
     ctaTitle: 'Nos ocupamos de las reservas de jeep en tu itinerario',
@@ -451,6 +467,10 @@ export const SAFARI_GUIDE: ArticleContent = {
         q: 'Jak bezpośrednio zarezerwować prywatne safari na Sri Lance?',
         a: 'Podaj terminy i wybrany park. Nasz lokalny zespół organizuje jeepa, trackera i transfer, a potem wysyła bezpłatną wycenę. Rezerwujesz bezpośrednio u nas, bez pośredników.',
       },
+      {
+        q: 'Który park narodowy jest najlepszy na safari na Sri Lance?',
+        a: 'Yala jest najlepsza na lamparty i klasyczne safari, Wilpattu jest spokojniejsze, z mniejszą liczbą dżipów i dobrymi szansami na lamparty i niedźwiedzie wargacze, Udawalawe to najpewniejszy park dla słoni, a Minneriya lub Kaudulla są najlepsze na duże zgromadzenia słoni mniej więcej od lipca do września. Większość pierwszych wizyt obejmuje jeden park, dobrany do trasy.',
+      },
     ],
     ctaTitle: 'Zajmiemy się rezerwacjami jeepów w Twojej trasie',
     ctaBody: 'Nasze prywatne wycieczki obejmują skoordynowane wejścia do parków, sprawdzonych partnerów jeepów i dobrze dobrane godziny wyjazdów, żeby dzień safari naturalnie wpisał się między kulturę, wyżyny i wybrzeże. Rezerwuj bezpośrednio u naszego lokalnego zespołu: bezpłatna wycena, kierowca przewodnik mówiący po angielsku, bez pośredników.',
@@ -527,6 +547,10 @@ export const SAFARI_GUIDE: ArticleContent = {
         q: 'Как напрямую забронировать частное сафари на Шри Ланке?',
         a: 'Укажите даты и выбранный парк. Наша местная команда организует джип, трекера и трансфер, а затем отправит бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
       },
+      {
+        q: 'Какой национальный парк лучше всего подходит для сафари на Шри Ланке?',
+        a: 'Яла лучше всего подходит для леопардов и классического сафари, Вилпатту спокойнее, там меньше джипов и хорошие шансы увидеть леопарда и медведя губача, Удавалаве самый надёжный парк для слонов, а Миннерия и Каудулла лучше всего подходят для больших скоплений слонов примерно с июля по сентябрь. В большинстве первых поездок входит один парк, выбранный под маршрут.',
+      },
     ],
     ctaTitle: 'Мы возьмём на себя бронирование джипов в вашем маршруте',
     ctaBody: 'Наши частные туры включают согласованные входы в парки, проверенных партнёров по джипам и хорошо подобранное время выездов, чтобы день сафари естественно вписался между культурой, нагорьем и побережьем. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель гид говорит по английски, без посредников.',
@@ -602,6 +626,10 @@ export const SAFARI_GUIDE: ArticleContent = {
       {
         q: 'Hoe boek ik rechtstreeks een privésafari op Sri Lanka?',
         a: 'Geef uw data en gekozen park door. Ons lokale team regelt de jeep, de tracker en het transfer en stuurt daarna een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
+      {
+        q: 'Welk nationaal park is het beste voor een safari in Sri Lanka?',
+        a: 'Yala is het beste voor luipaarden en de klassieke safari, Wilpattu is rustiger met minder jeeps en goede kansen op luipaarden en lippenberen, Udawalawe is het betrouwbaarste park voor olifanten, en Minneriya of Kaudulla zijn het beste voor de grote olifantenbijeenkomsten van ongeveer juli tot september. De meeste eerste bezoeken omvatten één park, gekozen op basis van de route.',
       },
     ],
     ctaTitle: 'Wij regelen de jeepreserveringen in uw route',

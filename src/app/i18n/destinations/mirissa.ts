@@ -103,7 +103,7 @@ export const MIRISSA_DEST: ArticleContent = {
   de: {
     h1: 'Mirissa, Sri Lanka: Walbeobachtung und Strände der Südküste',
     lead: 'Ein geschwungener Sandstrand, gesäumt von Kokospalmen. Mirissa ist die bekannteste Basis der Südküste für Walbeobachtung, mit warmem Badewasser, entspanntem Tempo einer Strandstadt und Galle Fort nah genug für einen einfachen Halbtagesausflug.',
-    heroAlt: 'Von Palmen gesaumter Sandstrand und Fischerboote an der Südküste bei Mirissa',
+    heroAlt: 'Von Palmen gesäumter Sandstrand und Fischerboote an der Südküste bei Mirissa',
     sections: [
       {
         title: 'Eine kleine Strandstadt rund um ihre Bucht',
@@ -220,7 +220,7 @@ export const MIRISSA_DEST: ArticleContent = {
       },
       {
         title: 'Visiter Mirissa avec Sundown Tours',
-        body: 'Une matinée d’observation des baleines implique un départ matinal, et c’est exactement le genre de logistique qu’un chauffeur privé prend en charge pour vous : prise en charge à l’hôtel alors qu’il fait encore nuit, attente au port pendant la sortie, et un programme flexible pour le reste de la journée une fois de retour à terre. Que cela signifie une sieste, un après midi tranquille à la plage ou directement une visite du fort de Galle, c’est entièrement à vous de choisir.\n\nNous integrons Mirissa dans des itinéraires de la côte sud aux côtés de Galle, Weligama et Yala, calés sur la saison d’observation des baleines lorsque cela correspond à vos dates, avec les prises en charge à l’hôtel et chaque transfert organisés à l’avance : le seul réveil matinal auquel vous devrez penser sera celui du bateau.',
+        body: 'Une matinée d’observation des baleines implique un départ matinal, et c’est exactement le genre de logistique qu’un chauffeur privé prend en charge pour vous : prise en charge à l’hôtel alors qu’il fait encore nuit, attente au port pendant la sortie, et un programme flexible pour le reste de la journée une fois de retour à terre. Que cela signifie une sieste, un après midi tranquille à la plage ou directement une visite du fort de Galle, c’est entièrement à vous de choisir.\n\nNous intégrons Mirissa dans des itinéraires de la côte sud aux côtés de Galle, Weligama et Yala, calés sur la saison d’observation des baleines lorsque cela correspond à vos dates, avec les prises en charge à l’hôtel et chaque transfert organisés à l’avance : le seul réveil matinal auquel vous devrez penser sera celui du bateau.',
       },
     ],
     faq: [

@@ -1063,6 +1063,7 @@ export const PAGES = [
     id: 'marketGermany',
     kind: 'guide',
     index: true,
+    indexLocales: ['en', 'de'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1080,6 +1081,7 @@ export const PAGES = [
     id: 'marketFrance',
     kind: 'guide',
     index: true,
+    indexLocales: ['en', 'fr'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1097,6 +1099,7 @@ export const PAGES = [
     id: 'marketItaly',
     kind: 'guide',
     index: true,
+    indexLocales: ['en', 'it'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1114,6 +1117,7 @@ export const PAGES = [
     id: 'marketSpain',
     kind: 'guide',
     index: true,
+    indexLocales: ['en', 'es'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1131,6 +1135,7 @@ export const PAGES = [
     id: 'marketPoland',
     kind: 'guide',
     index: true,
+    indexLocales: ['en', 'pl'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1148,6 +1153,7 @@ export const PAGES = [
     id: 'marketRussia',
     kind: 'guide',
     index: true,
+    indexLocales: ['en', 'ru'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1165,6 +1171,7 @@ export const PAGES = [
     id: 'marketNetherlands',
     kind: 'guide',
     index: true,
+    indexLocales: ['en', 'nl'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1182,6 +1189,7 @@ export const PAGES = [
     id: 'marketUK',
     kind: 'guide',
     index: true,
+    indexLocales: ['en'],
     priority: 0.92,
     changefreq: 'monthly',
     slugs: {
@@ -1244,7 +1252,6 @@ export const PAGES = [
       id,
       kind: 'guide',
       index: true,
-      indexLocales: undefined,
       priority: 0.78,
       changefreq: 'yearly',
       slugs: {

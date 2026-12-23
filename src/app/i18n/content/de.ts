@@ -25,13 +25,13 @@ export const de: Dict = {
     },
     footer: {
       tagline:
-        'Ihr vertrauenswürdiger Reisepartner in Sri Lanka: geführte Touren, Rundreisen und massgeschneiderte Urlaubserlebnisse mit zuverlassigem Service.',
+        'Ihr vertrauenswürdiger Reisepartner in Sri Lanka: geführte Touren, Rundreisen und massgeschneiderte Urlaubserlebnisse mit zuverlässigem Service.',
       followUs: 'Folgen Sie uns',
       servicesTitle: 'Unsere Leistungen',
       quickMenuTitle: 'Schnellmenü',
       contactTitle: 'Kontakt',
       newsletter: 'Newsletter',
-      emailPlaceholder: 'Ihre E-Mail',
+      emailPlaceholder: 'Ihre Email',
       rights: 'Alle Rechte vorbehalten.',
       dayTours: 'Sri Lanka Tagestouren',
       multiDayTours: 'Mehrtägige Rundreisen',
@@ -102,7 +102,7 @@ export const de: Dict = {
       relatedEyebrow: 'Das konnte Ihnen auch gefallen ...',
       relatedTitle: 'Besonders beliebte Touren',
       exploreGraphTitle: 'Diese Reise planen',
-      exploreGraphLead: 'Weiter mit Reisezielen, Reisefuhrern und Restaurants zu dieser Tour.',
+      exploreGraphLead: 'Weiter mit Reisezielen, Reiseführern und Restaurants zu dieser Tour.',
       exploreDestinations: 'Reiseziele auf dieser Route',
       exploreGuides: 'Hilfreiche Reiseführer',
       exploreRestaurants: 'Wo essen',
@@ -139,15 +139,15 @@ export const de: Dict = {
         'Für Gruppen ab 7 Reisenden ist keine Online Preisanzeige verfügbar. Unser Team erstellt Ihnen eine individuelle Reiseroute und bietet Ihnen den besten Gruppenpreis.',
       groupHintPre: 'Sofort buchen? Wahlen Sie oben',
       groupHintPost: 'Reisende oder weniger.',
-      emailTeam: 'Team per E-Mail',
+      emailTeam: 'Team per Email',
       whatsappUs: 'WhatsApp',
       firstName: 'Vorname',
       firstNamePh: 'Max',
       lastName: 'Nachname',
       lastNamePh: 'Mustermann',
       required: 'Erforderlich',
-      email: 'E-Mail',
-      emailInvalid: 'Gültige E-Mail erforderlich',
+      email: 'Email',
+      emailInvalid: 'Gültige Email erforderlich',
       phone: 'Telefon',
       phoneInvalid: 'Gültige Telefonnummer erforderlich',
       country: 'Land',
@@ -548,7 +548,7 @@ export const de: Dict = {
     lead: 'Erzählen Sie uns von Ihrem Traumurlaub in Sri Lanka und unser lokales Team antwortet innerhalb von 24 Stunden mit einer massgeschneiderten Reiseroute.',
     form: {
       name: 'Ihr Name',
-      email: 'Ihre E-Mail',
+      email: 'Ihre Email',
       phone: 'Ihre Telefonnummer',
       phonePlaceholder: '712345678',
       countryCode: 'Ländervorwahl',
@@ -560,7 +560,7 @@ export const de: Dict = {
       error: 'Beim Senden Ihrer Nachricht ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut.',
       errorToast: 'Nachricht konnte nicht gesendet werden',
       nameRequired: 'Bitte geben Sie Ihren Namen ein',
-      emailRequired: 'Bitte geben Sie eine gültige E-Mail-Adresse ein',
+      emailRequired: 'Bitte geben Sie eine gültige Emailadresse ein',
       phoneRequired: 'Bitte geben Sie eine gültige Telefonnummer ein (7 bis 15 Ziffern)',
       messageRequired: 'Bitte geben Sie Ihre Nachricht ein',
       trustReply: 'Antwort in 24 Std.',
@@ -574,7 +574,7 @@ export const de: Dict = {
       headquarters: 'Hauptsitz',
       phone: 'Telefon',
       whatsapp: 'WhatsApp',
-      email: 'E-Mail',
+      email: 'Email',
       hours: 'Geschäftszeiten',
       response: 'Antwortzeit',
     },
@@ -648,7 +648,7 @@ export const de: Dict = {
     s1: 'Anfragen sind kostenlos \u2014 keine Kosten vor der Bestätigung',
     s2: 'Eine Anzahlung kann erforderlich sein, um Ihre Termine zu sichern',
     s3: 'Kostenlose Stornierung bis 14 Tage vor Reisebeginn',
-    s4: 'Kontaktieren Sie uns per WhatsApp oder E-Mail, um Änderungen anzufragen',
+    s4: 'Kontaktieren Sie uns per WhatsApp oder Email, um Änderungen anzufragen',
     sec1Title: '1. Vor der Bestätigung Ihrer Buchung',
     sec1P1:
       'Eine Anfrage zu senden oder ein Angebot zu erhalten, verpflichtet Sie nicht zur Reise. Sie können jederzeit vor Zahlung einer Anzahlung kostenlos zurücktreten.',
@@ -661,7 +661,7 @@ export const de: Dict = {
       'Ihre Reise gilt als bestätigt, sobald wir die vereinbarte Anzahlung erhalten und eine schriftliche Bestätigung senden. Der Restbetrag ist in der Regel vor oder bei Reisebeginn fällig, wie in Ihrer Bestätigung angegeben.',
     sec3Title: '3. Stornierung durch Sie',
     sec3Intro:
-      'Wenn Sie eine bestätigte Buchung stornieren müssen, kontaktieren Sie uns bitte so schnell wie möglich. Ruckerstattungen richten sich danach, wie weit im Voraus Sie stornieren:',
+      'Wenn Sie eine bestätigte Buchung stornieren müssen, kontaktieren Sie uns bitte so schnell wie möglich. Rückerstattungen richten sich danach, wie weit im Voraus Sie stornieren:',
     tier1Label: '14 Tage oder mehr vor Reisebeginn:',
     tier1Text: 'volle Rückerstattung der geleisteten Anzahlung',
     tier2Label: '7\u201313 Tage vor Reisebeginn:',
@@ -682,15 +682,15 @@ export const de: Dict = {
     sec6P1:
       'Ereignisse ausserhalb unserer angemessenen Kontrolle \u2014 wie schwere Unwetter, Naturkatastrophen, Unruhen, Gesundheitsbeschränkungen oder staatliche Reiseverbote \u2014 können Ihre Reise oder unsere Fähigkeit, bestimmte Routen zu befahren, beeinträchtigen.',
     sec6P2:
-      'In solchen Fallen arbeiten wir nach besten Kräften mit Ihnen an einer Umplanung, sofern möglich. Ist eine Reise nicht durchführbar, werden Ruckerstattungen fair basierend auf bereits erbrachten Leistungen und nicht ruckholbären Kosten bei Anbietern gehandhabt.',
+      'In solchen Fallen arbeiten wir nach besten Kräften mit Ihnen an einer Umplanung, sofern möglich. Ist eine Reise nicht durchführbar, werden Rückerstattungen fair basierend auf bereits erbrachten Leistungen und nicht ruckholbären Kosten bei Anbietern gehandhabt.',
     sec7Title: '7. Reiseversicherung',
     sec7P1:
       'Wir empfehlen eine Reiseversicherung, die Stornierung, Heilbehandlungskosten und Reiseunterbrechung abdeckt. Versicherungsansprüche werden direkt zwischen Ihnen und Ihrem Versicherer geregelt; wir können bei Bedarf unterstützende Unterlagen bereitstellen.',
     sec8Title: '8. So beantragen Sie eine Änderung oder Stornierung',
     sec8P1:
-      'Bitte kontaktieren Sie uns, sobald sich Ihre Plane ändern. Der schnellste Weg, uns zu erreichen, ist WhatsApp; für schriftliche Nachweise ist E-Mail geeignet.',
+      'Bitte kontaktieren Sie uns, sobald sich Ihre Plane ändern. Der schnellste Weg, uns zu erreichen, ist WhatsApp; für schriftliche Nachweise ist Email geeignet.',
     whatsappLabel: 'WhatsApp:',
-    emailLabel: 'E-Mail:',
+    emailLabel: 'Email:',
     locationLabel: 'Standort:',
     sec8P2:
       'Geben Sie Ihren Namen, Ihre Reisedaten und Ihre Buchungsreferenz (falls vorhanden) an, damit wir schnell antworten können.',
@@ -705,7 +705,7 @@ export const de: Dict = {
       'Lesen Sie aktuelles Feedback von Reisenden, die private Chauffeur Rundreisen bei uns gebucht haben. Die Bewertungen stammen aus unserem Live Bewertungs Widget und unserem TripAdvisor Profil: wir erfinden keine Erfahrungsberichte oder Sternebewertungen auf dieser Seite.',
     attribution:
       'Jede Bewertung ist der Plattform zugeordnet, auf der sie veröffentlicht wurde. Wenn Bewertungsschema in Suchergebnissen erscheint, muss es sichtbaren Plattform Bewertungen entsprechen.',
-    ctaTripadvisor: 'TripAdvisor-Bewertungen oeffnen',
+    ctaTripadvisor: 'TripAdvisor Bewertungen oeffnen',
     ctaWhatsapp: 'Per WhatsApp fragen',
     ctaTours: 'Private Tourpakete ansehen',
     topicsHeading: 'Verwandte Touren und Guides',
@@ -716,17 +716,17 @@ export const de: Dict = {
       toursBody: 'Mehrtaegige private Routen, die Gaeste nach dem Lesen von Bewertungen haeufig buchen.',
       toursLink: 'Tourpakete ansehen',
       safariTitle: 'Safari-Erlebnisse',
-      safariBody: 'Planen Sie Yala- und Wildtiertage mit unserem Safari-Guide und klaeren Sie Details per WhatsApp.',
-      safariLink: 'Safari-Guide lesen',
+      safariBody: 'Planen Sie Yala- und Wildtiertage mit unserem Safariguide und klaeren Sie Details per WhatsApp.',
+      safariLink: 'Safariguide lesen',
       familyTitle: 'Familienreisen',
-      familyBody: 'Tempo-Tipps fuer private Familientouren mit Kindern unterschiedlichen Alters.',
-      familyLink: 'Familien-Touren Guide',
+      familyBody: 'Tempotipps fuer private Familientouren mit Kindern unterschiedlichen Alters.',
+      familyLink: 'Familientouren Guide',
       honeymoonTitle: 'Flitterwochen und Paare',
       honeymoonBody: 'Private Routen mit Kultur, Teeland und Strandzeit fuer Paare.',
       honeymoonLink: 'Flitterwochen-Guide',
       driverTitle: 'Privater Chauffeur',
-      driverBody: 'Was ein Fahrer-Guide-Service umfasst und wie europaeische Gaeste ihn typischerweise nutzen.',
-      driverLink: 'Privater Fahrer-Guide',
+      driverBody: 'Was ein Fahrerguide Service umfasst und wie europaeische Gaeste ihn typischerweise nutzen.',
+      driverLink: 'Privater Fahrerguide',
       destinationsTitle: 'Reiseziele',
       destinationsBody: 'Ausfuehrliche Zielseiten zu Sigiriya, Ella, Yala, Kandy, Dambulla und Galle.',
       destinationsLink: 'Reiseziele entdecken',
@@ -767,7 +767,7 @@ export const de: Dict = {
     h1: 'Essen in Sri Lanka: Küste, Galle Fort und Sundown Beach Restaurant',
     breadcrumb: 'Restaurants',
     intro:
-      'Gut essen in Sri Lanka heisst nicht eine einzige „Beste Restaurants“-Liste, sondern die Mahlzeit zur Küste, zur Uhrzeit und zur Reststrecke nach dem Abendessen passend zu wahlen. Reis und Curry ist das Alltagsgericht im Inland; gegrillter Fisch prägt Süd und Westküste; Galle Fort mischt koloniale Speisesale mit gutem Kaffee. Diese Seite erklärt, wo Privatreisende wirklich essen, und listet danach die komplette Karte des Sundown Beach Restaurant in Waskaduwaunsere Küchenstation zwischen Colombo und Galle.',
+      'Gut essen in Sri Lanka heisst nicht eine einzige „Beste Restaurants“-Liste, sondern die Mahlzeit zur Küste, zur Uhrzeit und zur Reststrecke nach dem Abendessen passend zu wahlen. Reis und Curry ist das Alltagsgericht im Inland; gegrillter Fisch prägt Süd und Westküste; Galle Fort mischt koloniale Speisesäle mit gutem Kaffee. Diese Seite erklärt, wo Privatreisende wirklich essen, und listet danach die komplette Karte des Sundown Beach Restaurant in Waskaduwaunsere Küchenstation zwischen Colombo und Galle.',
     aroundTitle: 'Essen während einer Rundreise',
     aroundBody:
       'Auf einer Chauffeur Rundreise ist das Mittagessen meist ein Reis und Curry Haus, gewählt nach Sauberkeit und Tempo, kein langer Gourmetstopp. Das Abendessen ist die echte Wahl: Hotelrestaurant, Strandgrill oder die Stadt, in der Sie übernachten. Klaren Sie vor ganzer Fisch- oder Krabbenbestellung, ob der Preis pro Kilo oder pro Portion giltdie häufigste Rechnungsüberraschung an der Südküste.\n\nVegetarier kommen gut klar, wenn sie Gemüsecurries ohne Maledivenfisch verlangen; Veganer sollten das klar sagen. Trinken Sie versiegeltes Wasser. 5 bis 10 % Trinkgeld reichen, wenn Service nicht schon enthalten ist.',
@@ -804,7 +804,7 @@ export const de: Dict = {
   bookingSuccess: {
     heroTitle: 'Buchung bestätigt!',
     thankYouPrefix: 'Vielen Dank,',
-    emailSentTo: 'Eine Bestatigungs-E-Mail wurde gesendet an',
+    emailSentTo: 'Eine Bestätigungsemail wurde gesendet an',
     tagline: 'Private Sri Lanka Touren',
     confirmedBadge: 'BESTÄTIGT',
     issued: 'Ausgestellt am',
@@ -812,7 +812,7 @@ export const de: Dict = {
     tourDetails: 'Tourdetails',
     paymentSummary: 'Zahlungsübersicht',
     name: 'Name',
-    email: 'E-Mail',
+    email: 'Email',
     phone: 'Telefon',
     country: 'Land',
     travelDate: 'Reisedatum',
@@ -845,9 +845,9 @@ export const de: Dict = {
 
   seo: {
     home: {
-      title: 'Privatreise Sri Lanka mit Fahrer | 5-10 Tage',
+      title: 'Privatreise Sri Lanka mit Fahrer | 5 bis 10 Tage',
       description:
-        'Private Rundreise Sri Lanka mit Fahrer für Reisende aus Europa. Flexible 5–10-Tage Routen, lokales Team seit 1992. Jetzt unverbindlich anfragen.',
+        'Private Rundreise Sri Lanka mit Fahrer für Reisende aus Europa. Flexible 5 bis 10 Tage Routen, lokales Team seit 1992. Jetzt unverbindlich anfragen.',
       keywords: 'Privatreise Sri Lanka, Rundreise mit Fahrer, Sri Lanka Urlaub privat',
     },
     tours: {
@@ -857,9 +857,9 @@ export const de: Dict = {
       keywords: 'Sri Lanka Rundreise, Sri Lanka Rundreise 7 Tage, Privatreise Sri Lanka mit Fahrer, Sri Lanka Reise 10 Tage',
     },
     services: {
-      title: 'Privater Chauffeur und Tour-Service | Sri Lanka',
+      title: 'Privater Chauffeur und Tourservice | Sri Lanka',
       description:
-        'Privatreisen mit Fahrer, maßgeschneiderte Rundreisen und Tagesausfluge auf Sri Lanka. Flexibles Tempo, Flughafentransfer. Jetzt anfragen. Flexibel planen.',
+        'Privatreisen mit Fahrer, maßgeschneiderte Rundreisen und Tagesausflüge auf Sri Lanka. Flexibles Tempo, Flughafentransfer. Jetzt anfragen. Flexibel planen.',
       keywords: 'Chauffeur Sri Lanka, privater Fahrer, maßgeschneiderte Tour, Tagesausflug Sri Lanka',
     },
     about: {
@@ -955,7 +955,7 @@ export const de: Dict = {
     guides: {
       title: 'Sri Lanka Reiseführer | Tipps für Privatreisen',
       description:
-        'Praktische Guides: beste Reisezeit, Tipps zum privaten Fahrer und Visa-Grundlagen für Europa. Besser planen. Jetzt anfragen. Lokales Team vor Ort.',
+        'Praktische Guides: beste Reisezeit, Tipps zum privaten Fahrer und Visagrundlagen für Europa. Besser planen. Jetzt anfragen. Lokales Team vor Ort.',
       keywords: 'Sri Lanka Reiseführer, beste Reisezeit, privater Fahrer Tipps, Visa Sri Lanka',
     },
     destSigiriya: {
@@ -995,21 +995,21 @@ export const de: Dict = {
       keywords: 'Galle Fort, Galle Sri Lanka, Galle Tagesausflug, Südküste Sri Lanka Rundreise, Galle Sehenswürdigkeiten',
     },
     guideBestTime: {
-      title: 'Beste Reisezeit Sri Lanka | Saison-Guide',
+      title: 'Beste Reisezeit Sri Lanka | Saisonguide',
       description:
-        'Wann Sri Lanka bereisen: Trockenfenster je Küste und Hügelland, Monsun-Hinweise und Routenwechsel. Jetzt anfragen für Ihre Daten. Fuer Gäste aus Europa.',
+        'Wann Sri Lanka bereisen: Trockenfenster je Küste und Hügelland, Monsunhinweise und Routenwechsel. Jetzt anfragen für Ihre Daten. Fuer Gäste aus Europa.',
       keywords: 'beste Reisezeit Sri Lanka, Wetter Sri Lanka, Monsun, Trockenzeit Tour',
     },
     guideVisa: {
-      title: 'Sri Lanka Visum und ETA | Kurz-Guide Europa',
+      title: 'Sri Lanka Visum und ETA | Kurzguide Europa',
       description:
-        'ETA und Einreise-Basics für Reisende aus Europa vor einer Privatreise. Praktische Hinweise, keine Rechtsberatung. Jetzt anfragen. Fuer Gäste aus Europa.',
+        'ETA und Einreisebasics für Reisende aus Europa vor einer Privatreise. Praktische Hinweise, keine Rechtsberatung. Jetzt anfragen. Fuer Gäste aus Europa.',
       keywords: 'Sri Lanka Visum, Sri Lanka ETA, Einreise Europa, Reisedokumente',
     },
     guidePrivateDriver: {
       title: 'Privater Fahrer Sri Lanka | Rundreise mit Fahrer: Tipps',
       description:
-        'Was ein privater Fahrer auf Sri Lanka umfasst: Fahrzeug, Tempo, Hotelstops und typische Abläufe für Europa-Gäste. Jetzt anfragen. Lokales Team vor Ort.',
+        'Was ein privater Fahrer auf Sri Lanka umfasst: Fahrzeug, Tempo, Hotelstops und typische Abläufe für Europagäste. Jetzt anfragen. Lokales Team vor Ort.',
       keywords: 'privater Fahrer Sri Lanka, Chauffeur Guide, Privatreise mit Fahrer',
     },
     guideBudget: {
@@ -1027,7 +1027,7 @@ export const de: Dict = {
     guideSafari: {
       title: 'Sri Lanka Safari Guide | Yala, Udawalawe und Jeep Tipps',
       description:
-        'Jeep Safari planen: Yala vs Udawalawe, Buchungstipps, Parkeintritt und was Sie bei einer morgendlichen oder nachmittaglichen Pirschfahrt erwartet.',
+        'Jeep Safari planen: Yala vs Udawalawe, Buchungstipps, Parkeintritt und was Sie bei einer morgendlichen oder nachmittäglichen Pirschfahrt erwartet.',
       keywords: 'Sri Lanka Safari, Yala Safari, Udawalawe Jeep Safari, Safari Buchung',
     },
     guideBeaches: {
@@ -1075,7 +1075,7 @@ export const de: Dict = {
     testimonials: {
       title: 'Kundenbewertungen | Sundown Tours Sri Lanka',
       description:
-        'Echte Bewertungen unserer privaten Rundreisen mit Fahrer von Gästen aus Europa. Live-Feedback und TripAdvisor. Sicher planen und jetzt anfragen.',
+        'Echte Bewertungen unserer privaten Rundreisen mit Fahrer von Gästen aus Europa. Live Feedback und TripAdvisor. Sicher planen und jetzt anfragen.',
       keywords: 'Kundenbewertungen Sri Lanka, Bewertungen Privatreise, Sundown Tours',
     },
     privacy: {

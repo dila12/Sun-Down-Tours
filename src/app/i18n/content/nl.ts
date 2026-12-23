@@ -25,7 +25,7 @@ export const nl: Dict = {
     },
     footer: {
       tagline:
-        'Uw betrouwbare reispartner in Sri Lanka: rondleidingen, privé-rondreizen en op maat gemaakte vakanties met betrouwbare service.',
+        'Uw betrouwbare reispartner in Sri Lanka: rondleidingen, privérondreizen en op maat gemaakte vakanties met betrouwbare service.',
       followUs: 'Volg ons',
       servicesTitle: 'Onze diensten',
       quickMenuTitle: 'Snelmenu',
@@ -206,7 +206,7 @@ export const nl: Dict = {
       peakText:
         'Zaterdagen zijn vaak vol voor privé meerdaagse tours. Stuur ons een bericht voor actuele beschikbaarheid.',
       confirmLead: 'Onder voorbehoud van bevestiging',
-      confirmDetail: 'We bevestigen je privechauffeur binnen 24 uur na boeking.',
+      confirmDetail: 'We bevestigen je privéchauffeur binnen 24 uur na boeking.',
       tryAnotherDate: 'Of kies hierboven een andere datum om online te boeken.',
       processing: 'Verwerken...',
       toastProcessing: 'Uw boeking wordt verwerkt...',
@@ -392,7 +392,7 @@ export const nl: Dict = {
     breadcrumb: 'Over ons',
     eyebrow: 'Over ons',
     title: 'Betrouwbaar Sri Lanka reisbureau sinds 1992',
-    p1: 'Sundown Tours Sri Lanka is een lokaal geregistreerde touroperator gevestigd in Waskaduwa aan de westkust. Sinds 1992 plannen wij privé rondreizen met chauffeur voor reizigers uit Nederland, Belgie, het VK, Europa en verder met duidelijke communicatie, gediplomeerde gidsen en itineraries die bij uw tempo passen, niet bij een vaste groepsplanning.',
+    p1: 'Sundown Tours Sri Lanka is een lokaal geregistreerde touroperator gevestigd in Waskaduwa aan de westkust. Sinds 1992 plannen wij privé rondreizen met chauffeur voor reizigers uit Nederland, België, het VK, Europa en verder met duidelijke communicatie, gediplomeerde gidsen en itineraries die bij uw tempo passen, niet bij een vaste groepsplanning.',
     p2: 'Onze routes bestrijken de Culturele Driehoek (Sigiriya, Dambulla, Anuradhapura), Kandy en het heuvelland (Ella, Nuwara Eliya), wildparken zoals Yala en Udawalawe, en de zuidwestkust rond Galle en Hikkaduwa. Elk pakket omvat een privé airconditioned voertuig, een Engelssprekende chauffeur gids, brandstof en chauffeurskosten hotels, entreetickets en safaris kunnen met transparante prijzen worden geregeld.',
     p3: 'Of u nu een eendaagse Sigiriya excursie nodig heeft of een tiendaagse eilandroute die eindigt aan het strand: u spreekt rechtstreeks met ons planningsteam via WhatsApp of e mail. Wij antwoorden binnen 24 uur met een voorgestelde route, realistische rijtijden en een duidelijke offerte geen callcenters, geen harde verkoop.',
     whyTitle: 'Waarom kiezen voor Sundown Tours',
@@ -413,7 +413,7 @@ export const nl: Dict = {
     founderName: 'Dilan Lakshitha',
     founderRole: 'Eigenaar en oprichter',
     founderBio:
-      'Oprichter van Sundown Tours Sri Lanka. Plant privé itineraries vanuit Waskaduwa en coordineert chauffeur gidsen in de Culturele Driehoek, het heuvelland, wildparken en de zuidwestkust.',
+      'Oprichter van Sundown Tours Sri Lanka. Plant privé itineraries vanuit Waskaduwa en coördineert chauffeur gidsen in de Culturele Driehoek, het heuvelland, wildparken en de zuidwestkust.',
     consultantName: 'Yohan Malshika',
     consultantRole: 'Senior consultant',
     consultantBio:
@@ -670,7 +670,7 @@ export const nl: Dict = {
       'Wij annuleren bevestigde rondreizen zelden. Als wij dat moeten doen vanwege pech met het voertuig, ziekte van de chauffeur of een ander probleem binnen onze controle, bieden wij een alternatieve chauffeur of voertuig, verzetten wij uw data, of verstrekken wij een volledige restitutie van bedragen die aan ons zijn betaald voor niet geleverde diensten.',
     sec6Title: '6. Overmacht',
     sec6P1:
-      'Gebeurtenissen buiten onze redelijke controle \u2014 zoals ernstig weer, natuurrampen, onlusten, volksgezondheidsbeperkingen of overheidsreisverboden \u2014 kunnen uw rondreis of onze mogelijkheid om bepaalde routes te rijden beinvloeden.',
+      'Gebeurtenissen buiten onze redelijke controle \u2014 zoals ernstig weer, natuurrampen, onlusten, volksgezondheidsbeperkingen of overheidsreisverboden \u2014 kunnen uw rondreis of onze mogelijkheid om bepaalde routes te rijden beïnvloeden.',
     sec6P2:
       'In zulke gevallen werken wij te goeder trouw met u samen om waar mogelijk te herplannen. Als reizen niet haalbaar is, worden restituties eerlijk afgehandeld op basis van reeds geleverde diensten en kosten die wij niet bij leveranciers kunnen terugkrijgen.',
     sec7Title: '7. Reisverzekering',
@@ -715,7 +715,7 @@ export const nl: Dict = {
       honeymoonBody: 'Privé routes die cultuur, theegebied en strand combineren voor stellen.',
       honeymoonLink: 'Huwelijksreisgids',
       driverTitle: 'Privé chauffeur',
-      driverBody: 'Wat een chauffeur-gidsdienst omvat en hoe Europese gasten die meestal gebruiken.',
+      driverBody: 'Wat een chauffeurgidsdienst omvat en hoe Europese gasten die meestal gebruiken.',
       driverLink: 'Gids privé chauffeur',
       destinationsTitle: 'Bestemmingen',
       destinationsBody: 'Uitgebreide bestemmingspaginas voor Sigiriya, Ella, Yala, Kandy, Dambulla en Galle.',
@@ -803,7 +803,7 @@ export const nl: Dict = {
       'Goed eten in Sri Lanka hangt minder af van een enkele lijst met beste restaurants en meer van de kust, het tijdstip en hoe ver u na het diner wilt rijden. Rijst met curry is het dagelijkse gerecht inland; gegrilde zeevruchten bepalen het zuiden en westen; Galle Fort mengt koloniale zalen met goede koffie. Deze pagina legt uit waar reizigers echt eten op een privé rondreis en toont het volledige menu van Sundown Beach Restaurant in Waskaduwa, onze kustkeuken tussen Colombo en Galle.',
     aroundTitle: 'Hoe eten werkt tijdens een Sri Lanka rondreis',
     aroundBody:
-      'Op een rondreis met chauffeur gids is de lunch meestal een rijst met curry zaak gekozen om netheid en tempo, geen lange restaurantstop. Bij het diner kiest u: hotelrestaurant, beach grill of het stadje waar u slaapt. Vraag of zeevruchten per kilo worden gerekend voordat u hele vis of krab bestelt; dat is de meest voorkomende rekeningverrassing aan de zuidkust.\n\nVegetariers eten makkelijk als u om groentecurrys zonder Maldive fish vraagt; veganisten moeten dat duidelijk zeggen. Drink water uit de fles. Fooi 5 tot 10 procent alleen als service niet al is inbegrepen.',
+      'Op een rondreis met chauffeur gids is de lunch meestal een rijst met curry zaak gekozen om netheid en tempo, geen lange restaurantstop. Bij het diner kiest u: hotelrestaurant, beach grill of het stadje waar u slaapt. Vraag of zeevruchten per kilo worden gerekend voordat u hele vis of krab bestelt; dat is de meest voorkomende rekeningverrassing aan de zuidkust.\n\nVegetariërs eten makkelijk als u om groentecurrys zonder Maldive fish vraagt; veganisten moeten dat duidelijk zeggen. Drink water uit de fles. Fooi 5 tot 10 procent alleen als service niet al is inbegrepen.',
     westTitle: 'Westkust: Negombo, Kalutara en Waskaduwa',
     westBody:
       'Aan de westkust landen de meeste Europese vluchten, dus de eerste en laatste maaltijd van de reis zijn vaak hier. Negombo heeft toeristische grills bij het strand; Colombo heeft hotels en sterke lokale rijst met curry. Tussen Kalutara en Waskaduwa is de vangst lokaal: tonijn, seer, garnalen en krab.\n\nSundown Beach Restaurant ligt op dit stuk (No 302, Mahawaskaduwa, Waskaduwa). Gasten op onze privé tours stoppen vaak voor een zeevruchtenlunch of een laatste diner voor vertrek vanaf CMB. Open van 8:00 tot 22:00 dagelijks; reserveer via +94 70 629 3585.',
@@ -927,13 +927,13 @@ export const nl: Dict = {
     guides: {
       title: 'Reisgidsen Sri Lanka | Tips privé rondreis',
       description:
-        'Praktische gidsen: beste reistijd, tips over privéchauffeur en visa-basics voor Europa. Beter plannen. Vraag een offerte. Lokaal team ter plaatse.',
+        'Praktische gidsen: beste reistijd, tips over privéchauffeur en visabasics voor Europa. Beter plannen. Vraag een offerte. Lokaal team ter plaatse.',
       keywords: 'reisgids Sri Lanka, beste reistijd, privéchauffeur tips, visa Sri Lanka',
     },
     destSigiriya: {
       title: 'Sigiriya beklimmen | Leeuwenrots met chauffeur',
       description:
-        'Sigiriya (Lion Rock) beklimmen met een privéchauffeur: timing, tickets, tips en combinatie met Dambulla. Boek rechtstreeks, gratis offerte.',
+        'Sigiriya (Lion Rock) beklimmen met een privéchauffeur: timing, tickets, tips en een combinatie met Dambulla. Boek rechtstreeks voor een gratis offerte.',
       keywords: 'Sigiriya beklimmen, Lion Rock Sri Lanka, Sigiriya tickets, privétour Sigiriya',
     },
     destElla: {
@@ -963,7 +963,7 @@ export const nl: Dict = {
     destGalle: {
       title: 'Galle Fort | Zuidkust met privéchauffeur',
       description:
-        'Galle Fort met een privéchauffeur: wallen, vuurtoren en de stranden van de zuidkust. Dagtocht of onderdeel van een route. Rechtstreeks boeken, gratis offerte.',
+        'Galle Fort met een privéchauffeur: wallen, vuurtoren en stranden aan de zuidkust. Dagtocht of onderdeel van een route. Rechtstreeks boeken, gratis offerte.',
       keywords: 'Galle Fort, Galle Sri Lanka, dagtocht Galle, zuidkust Sri Lanka',
     },
     guideBestTime: {
@@ -1170,10 +1170,10 @@ export const nl: Dict = {
       keywords: 'Sri Lanka Frankrijk, privé rondreis chauffeur, vanuit Frankrijk',
     },
     marketItaly: {
-      title: 'Sri Lanka rondreis vanuit Italie | chauffeur',
+      title: 'Sri Lanka rondreis vanuit Italië | chauffeur',
       description:
         'Privé rondreizen voor reizigers uit Italie: met chauffeur, flexibele routes, lokaal team sinds 1992. Vraag een gratis offerte. Lokaal team ter plaatse.',
-      keywords: 'Sri Lanka Italie, privé rondreis chauffeur, vanuit Italie',
+      keywords: 'Sri Lanka Italie, privé rondreis chauffeur, vanuit Italië',
     },
     marketSpain: {
       title: 'Sri Lanka rondreis vanuit Spanje | chauffeur',

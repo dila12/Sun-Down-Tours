@@ -393,7 +393,7 @@ export const fr: Dict = {
     breadcrumb: 'A propos',
     eyebrow: 'A propos de nous',
     title: 'Agence de voyage de confiance au Sri Lanka',
-    p1: "Sundown Tours Sri Lanka est une agence locale de confiance proposant des circuits privés, des séjours sur mesure et des circuits avec chauffeur à travers toute l'ile.",
+    p1: "Sundown Tours Sri Lanka est une agence locale de confiance proposant des circuits privés, des séjours sur mesure et des circuits avec chauffeur à travers toute l’île.",
     p2: "Explorez le meilleur du Sri Lanka : Sigiriya, Kandy, Ella, Nuwara Eliya, Galle et le parc national de Yala. Nous offrons des véhicules confortables, des chauffeur guides sympathiques et des voyages personnalisés pour les familles, les couples et les voyages de noces.",
     p3: 'Planifiez vos vacances parfaites au Sri Lanka avec un voyagiste local fiable et profitez de voyages sûrs, confortables et inoubliables.',
     features: {
@@ -625,7 +625,7 @@ export const fr: Dict = {
     sec4P1:
       "Les changements de dates, les ajustements d'itinéraire et les modifications de la taille du groupe sont souvent possibles si nous disposons d'un délai et d'une disponibilité suffisants. Les modifications mineures effectuées plus de 7 jours avant le départ sont généralement traitées sans frais supplémentaires.",
     sec4P2:
-      "Les modifications importantes proches de votre date de départ, ou celles nécessitant de réorganiser des services prepayes, peuvent entrainer des frais supplémentaires. Nous vous expliquerons toujours ces frais avant que vous ne confirmiez la modification.",
+      "Les modifications importantes proches de votre date de départ, ou celles nécessitant de réorganiser des services prepayes, peuvent entraîner des frais supplémentaires. Nous vous expliquerons toujours ces frais avant que vous ne confirmiez la modification.",
     sec5Title: '5. Annulation ou modifications par Sundown Tours',
     sec5P1:
       "Nous annulons rarement des circuits confirmés. Si nous devons le faire en raison d'une panne de véhicule, de la maladie du chauffeur ou d'un autre problème relevant de notre responsabilité, nous proposerons un chauffeur ou véhicule de remplacement, reporterons vos dates, ou rembourserons intégralement les sommes versées pour des services non fournis.",
@@ -653,7 +653,7 @@ export const fr: Dict = {
     eyebrow: 'Témoignage',
     title: 'Ce que disent nos clients',
     intro:
-      'Lisez les retours récents de voyageurs qui ont réserve des circuits privés avec chauffeur chez nous. Les avis ci-dessous proviennent de notre widget d avis en direct et de notre fiche TripAdvisor nous n inventons pas de témoignages ni de notes sur cette page.',
+      'Lisez les retours récents de voyageurs qui ont réserve des circuits privés avec chauffeur chez nous. Les avis plus bas proviennent de notre widget d avis en direct et de notre fiche TripAdvisor nous n inventons pas de témoignages ni de notes sur cette page.',
     attribution:
       'Chaque avis est attribue à la plateforme où il a été publie. Si un schéma d avis apparaît dans les résultats de recherche, il doit correspondre aux avis visibles sur la plateforme.',
     ctaTripadvisor: 'Voir les avis TripAdvisor',
@@ -673,7 +673,7 @@ export const fr: Dict = {
       familyBody: 'Conseils de rythme pour des circuits privés en famille avec enfants d âgés différents.',
       familyLink: 'Guide voyages en famille',
       honeymoonTitle: 'Lunes de miel et couples',
-      honeymoonBody: 'Itinéraires privés mêlant culture, région du the et plage pour les couples.',
+      honeymoonBody: 'Itinéraires privés mêlant culture, région du thé et plage pour les couples.',
       honeymoonLink: 'Guide lune de miel',
       driverTitle: 'Chauffeur privé',
       driverBody: 'Ce qu inclut un service de chauffeur guide et comment les voyageurs européens l utilisent.',
@@ -696,7 +696,7 @@ export const fr: Dict = {
     faqT: 'Questions sur les destinations du Sri Lanka',
     q1: 'Quels sont les meilleurs endroits à visiter au Sri Lanka ?',
     a1: 'Sigiriya, Kandy, Ella, le parc national de Yala, le fort de Galle et Mirissa sont les plus populaires, avec Nuwara Eliya, Polonnaruwa, Anuradhapura et Trincomalee en bons compléments. Nous les réunissons dans un circuit privé avec chauffeur, à réserver directement chez nous.',
-    q2: 'Combien de destinations peut-on visiter en 7 jours ?',
+    q2: 'Combien de destinations on peut visiter en 7 jours ?',
     a2: 'La plupart des voyageurs en visitent confortablement quatre ou cinq, par exemple Sigiriya, Kandy, Ella, Yala et la côte sud, avec une journée de route plus longue entre deux régions.',
     h1: 'Meilleures destinations au Sri Lanka',
     breadcrumb: 'Destinations',
@@ -718,13 +718,13 @@ export const fr: Dict = {
     h1: 'Ou manger au Sri Lanka : côte, fort de Galle et Sundown Beach Restaurant',
     breadcrumb: 'Restaurants',
     intro:
-      'Bien manger au Sri Lanka, ce n’est pas une liste unique des « meilleurs restaurants », mais d’accorder le repas à la côte, à l’heure et à la distance que vous voulez encore parcourir après diner. Le riz et curry est le quotidien à l’intérieur des terres ; les grillades de poisson définissent les côtes sud et ouest ; le fort de Galle mélange salles coloniales et bon café. Cette page explique où les voyageurs en circuit privé mangent vraiment, puis présente la carte complète du Sundown Beach Restaurant à Waskaduwanotre cuisine côtière entre Colombo et Galle.',
+      'Bien manger au Sri Lanka, ce n’est pas une liste unique des « meilleurs restaurants », mais d’accorder le repas à la côte, à l’heure et à la distance que vous voulez encore parcourir après dîner. Le riz et curry est le quotidien à l’intérieur des terres ; les grillades de poisson définissent les côtes sud et ouest ; le fort de Galle mélange salles coloniales et bon café. Cette page explique où les voyageurs en circuit privé mangent vraiment, puis présente la carte complète du Sundown Beach Restaurant à Waskaduwanotre cuisine côtière entre Colombo et Galle.',
     aroundTitle: 'Comment on mange pendant un circuit',
     aroundBody:
-      'En circuit avec chauffeur guide, le déjeuner est souvent un riz et curry choisi pour la propreté et le rythme, pas un long arrêt gastronomique. Le diner est le vrai choix : restaurant d’hôtel, grill de plage, ou ville où vous dormez. Avant de commander un poisson entier ou un crabe, confirmez si le tarif est au kilo ou à la portionla surprise de note la plus fréquente sur la côte sud.\n\nLes végétariens s’en sortent bien en demandant des currys de légumes sans poisson des Maldives ; les veganes doivent le dire clairement. Buvez de l’eau scellée. Un pourboire de 5 à 10 % suffit si le service n’est pas déjà inclus.',
+      'En circuit avec chauffeur guide, le déjeuner est souvent un riz et curry choisi pour la propreté et le rythme, pas un long arrêt gastronomique. Le dîner est le vrai choix : restaurant d’hôtel, grill de plage, ou ville où vous dormez. Avant de commander un poisson entier ou un crabe, confirmez si le tarif est au kilo ou à la portionla surprise de note la plus fréquente sur la côte sud.\n\nLes végétariens s’en sortent bien en demandant des currys de légumes sans poisson des Maldives ; les veganes doivent le dire clairement. Buvez de l’eau scellée. Un pourboire de 5 à 10 % suffit si le service n’est pas déjà inclus.',
     westTitle: 'Côte ouest : Negombo, Kalutara et Waskaduwa',
     westBody:
-      'La côte ouest est celle ou atterrissent la plupart des vols européens : le premier et le dernier repas d’un voyage ont souvent lieu ici. Negombo a des grills touristiques près de la plage ; Colombo offre la restauration d’hôtel et quelques bonnes salles de riz et curry. Entre Kalutara et Waskaduwa, la peche est localethon, thazard, crevettes et crabecuite le jour même.\n\nLe Sundown Beach Restaurant se trouve sur ce tronçon (n° 302, Mahawaskaduwa, Waskaduwa). Les voyageurs de nos circuits privés s’y arrêtent souvent pour un déjeuner de fruits de mer ou un dernier diner avant un départ de CMB. Ouvert tous les jours de 8h00 à 22h00 ; réservez au +94 70 629 3585.',
+      'La côte ouest est celle ou atterrissent la plupart des vols européens : le premier et le dernier repas d’un voyage ont souvent lieu ici. Negombo a des grills touristiques près de la plage ; Colombo offre la restauration d’hôtel et quelques bonnes salles de riz et curry. Entre Kalutara et Waskaduwa, la pêche est locale : thon, thazard, crevettes et crabe cuits le jour même.\n\nLe Sundown Beach Restaurant se trouve sur ce tronçon (n° 302, Mahawaskaduwa, Waskaduwa). Les voyageurs de nos circuits privés s’y arrêtent souvent pour un déjeuner de fruits de mer ou un dernier dîner avant un départ de CMB. Ouvert tous les jours de 8h00 à 22h00 ; réservez au +94 70 629 3585.',
     southTitle: 'Côte sud et fort de Galle',
     southBody:
       'Unawatuna, Mirissa et Tangalle excellent pour le poisson simplement grille au citron vert, piment et beurre à l’ail. Dans le fort de Galle, d’anciennes maisons néerlandaises servent épices sri lankaises et technique internationale ; les prix montent dans les remparts, la qualité est en général fiable. Combinez une matinée sur les remparts avec un déjeuner dans le fort, ou un repas plus tard sur la côte Kalutara à Waskaduwa si vous remontez vers le nord.\n\nPour un primer plus largehoppers, kottu, niveaux d’epiceslisez notre guide gastronomique. La carte ci dessous est celle du Sundown Beach Restaurant, pas une liste générique de toute l’ile.',
@@ -739,7 +739,7 @@ export const fr: Dict = {
       },
       {
         q: 'Ou diner le soir de l’arrivée a CMB ?',
-        a: 'La plupart des voyageurs restent près de Negombo ou sur la côte ouest (Kalutara/Waskaduwa) et dinent sur place plutôt que de rouler jusqu’à Galle le même soir. Le Sundown Beach Restaurant est un arrêt fruits de mer simple sur ce tronçon.',
+        a: 'La plupart des voyageurs restent près de Negombo ou sur la côte ouest (Kalutara/Waskaduwa) et dînent sur place plutôt que de rouler jusqu’à Galle le même soir. Le Sundown Beach Restaurant est un arrêt fruits de mer simple sur ce tronçon.',
       },
       {
         q: 'Les fruits de mer sont ils au tarif à la portion ou au kilo ?',
@@ -747,7 +747,7 @@ export const fr: Dict = {
       },
       {
         q: 'Pouvez vous inclure des arrêts restaurant dans un circuit privé ?',
-        a: 'Oui. Indiquez vos régimes à la réservation. Les déjeuners suivent le temps de route ; le diner peut être au Sundown Beach Restaurant si vous dormez sur la côte ouest, ou dans le fort de Galle / une ville balnéaire sur la côte sud.',
+        a: 'Oui. Indiquez vos régimes à la réservation. Les déjeuners suivent le temps de route ; le dîner peut être au Sundown Beach Restaurant si vous dormez sur la côte ouest, ou dans le fort de Galle / une ville balnéaire sur la côte sud.',
       },
     ],
   },
@@ -796,9 +796,9 @@ export const fr: Dict = {
 
   seo: {
     home: {
-      title: 'Circuits privés Sri Lanka avec chauffeur | 5-10 jours',
+      title: 'Circuits privés Sri Lanka avec chauffeur | 5 à 10 jours',
       description:
-        'Circuits privés Sri Lanka avec chauffeur pour voyageurs d’Europe. Itinéraires 5-10 jours, rythme flexible. Équipe depuis 1992. Demandez un devis.',
+        'Circuits privés Sri Lanka avec chauffeur pour voyageurs d’Europe. Itinéraires 5 à 10 jours, rythme flexible. Équipe depuis 1992. Demandez un devis.',
       keywords: 'circuits privés Sri Lanka, circuit avec chauffeur, voyage Sri Lanka',
     },
     tours: {
@@ -930,7 +930,7 @@ export const fr: Dict = {
     destKandy: {
       title: 'Kandy Sri Lanka | Temple de la Dent, circuit privé',
       description:
-        'Découvrir Kandy : temple de la Dent, lac, jardin botanique et Perahera. Circuit privé avec chauffeur, réservation directe, devis gratuit.',
+        'Découvrir Kandy : temple de la Dent, lac, jardin botanique et Perahera. Circuit privé avec chauffeur, réservation directe et devis gratuit rapide.',
       keywords: 'Kandy Sri Lanka, temple de la Dent, que voir à Kandy, excursion Kandy, Esala Perahera',
     },
     destDambulla: {
@@ -973,7 +973,7 @@ export const fr: Dict = {
       title: 'Guide faune Sri Lanka | Éléphants, léopards et baleines',
       description:
         'Ou observer éléphants, léopards, baleines et oiseaux au Sri Lanka parcs nationaux, saisons et meilleurs sites.',
-      keywords: 'faune Sri Lanka, éléphants Sri Lanka, safari leopard, observation baleines',
+      keywords: 'faune Sri Lanka, éléphants Sri Lanka, safari léopard, observation baleines',
     },
     guideSafari: {
       title: 'Safari Sri Lanka | Yala, Udawalawe et jeep',
@@ -1176,16 +1176,16 @@ export const fr: Dict = {
       keywords: 'Sri Lanka Russie, circuit privé chauffeur, voyage depuis Russie',
     },
     marketNetherlands: {
-      title: 'Circuits Sri Lanka depuis les Pays-Bas',
+      title: 'Circuits Sri Lanka depuis les Pays Bas',
       description:
-        'Circuits privés pour voyageurs des Pays-Bas: avec chauffeur, jours flexibles, accueil aéroport. Depuis 1992. Demandez un devis. Planifiez en confiance.',
-      keywords: 'Sri Lanka Pays-Bas, circuit privé chauffeur, voyage depuis Hollande',
+        'Circuits privés pour voyageurs des Pays Bas: avec chauffeur, jours flexibles, accueil aéroport. Depuis 1992. Demandez un devis. Planifiez en confiance.',
+      keywords: 'Sri Lanka Pays Bas, circuit privé chauffeur, voyage depuis Hollande',
     },
     marketUK: {
-      title: 'Circuits Sri Lanka depuis le Royaume-Uni',
+      title: 'Circuits Sri Lanka depuis le Royaume Uni',
       description:
-        'Circuits privés pour voyageurs du Royaume-Uni: avec chauffeur, jours flexibles, équipe locale depuis 1992. Demandez un devis.',
-      keywords: 'Sri Lanka UK, circuit privé chauffeur, voyage depuis Royaume-Uni',
+        'Circuits privés pour voyageurs du Royaume Uni: avec chauffeur, jours flexibles, équipe locale depuis 1992. Demandez un devis.',
+      keywords: 'Sri Lanka UK, circuit privé chauffeur, voyage depuis Royaume Uni',
     },
     marketAustria: {
       title: 'Voyage Sri Lanka depuis l’Autriche | Chauffeur privé',

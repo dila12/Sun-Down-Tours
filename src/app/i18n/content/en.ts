@@ -866,19 +866,19 @@ export const en: Dict = {
     tours: {
       title: 'Sri Lanka Private Tour Packages | 4 to 10 Days with Driver',
       description:
-        'Compare private Sri Lanka tour packages from 4 to 10 days with chauffeur guide, safari and beach time. Tailor-made, not group coaches. Get a free quote.',
+        'Compare private Sri Lanka tour packages from 4 to 10 days with chauffeur guide, safari and beach time. Tailor made, not group coaches. Get a free quote.',
       keywords: 'Sri Lanka tour packages, private Sri Lanka tour, round tour with driver, 7 day Sri Lanka tour, 10 day itinerary',
     },
     services: {
       title: 'Private Chauffeur and Tour Services | Sri Lanka',
       description:
-        'Private chauffeur tours, tailor-made holidays and day trips across Sri Lanka. Local drivers, flexible pacing, airport meet. Since 1992. Get a free quote.',
+        'Private chauffeur tours, tailor made holidays and day trips across Sri Lanka. Local drivers, flexible pacing, airport meet. Since 1992. Get a free quote.',
       keywords: 'Sri Lanka chauffeur service, private driver Sri Lanka, tailor made tours, day trips Sri Lanka',
     },
     about: {
       title: 'About Sundown Tours | Private Sri Lanka Since 1992',
       description:
-        'Sundown Tours has planned private chauffeur holidays in Sri Lanka since 1992. Local team, European travellers, tailor-made routes. Get a free quote.',
+        'Sundown Tours has planned private chauffeur holidays in Sri Lanka since 1992. Local team, European travellers, tailor made routes. Get a free quote.',
       keywords: 'Sundown Tours, Sri Lanka tour operator, private tours since 1992, local chauffeur guide',
     },
     contact: {
@@ -890,13 +890,13 @@ export const en: Dict = {
     tour7: {
       title: '7 Day Private Sri Lanka Tour | Wilpattu and Mirissa',
       description:
-        'Wilpattu safari, Sigiriya, Kandy, Ella and Mirissa beach with optional whale watching. 4-star hotels. From $788 per person. Get a free quote.',
+        'Wilpattu safari, Sigiriya, Kandy, Ella and Mirissa beach with optional whale watching. 4 star hotels. From $788 per person. Get a free quote.',
       keywords: '7 day Sri Lanka tour, Wilpattu Mirissa itinerary, private chauffeur tour',
     },
     tour10: {
       title: '10 Day Private Sri Lanka Tour | Full Island Circuit',
       description:
-        'Full-island highlights: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella and Hikkaduwa beach days. From $1100 per person. Get a free quote today.',
+        'Full island highlights: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella and Hikkaduwa beach days. From $1100 per person. Get a free quote today.',
       keywords: '10 day Sri Lanka tour, full island private circuit, Hikkaduwa beach itinerary',
     },
     tour8: {
@@ -908,13 +908,13 @@ export const en: Dict = {
     tour6: {
       title: '6 Day Private Sri Lanka Tour | Yala Safari and Beach',
       description:
-        'Sigiriya, Kandy, tea hills, Yala safari and south-west beach time with 4-star hotels. From $750 per person. Free cancel up to 14 days. Get a free quote.',
+        'Sigiriya, Kandy, tea hills, Yala safari and south west beach time with 4 star hotels. From $750 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '6 day Sri Lanka tour, Yala safari and beach, private tour with driver',
     },
     tour5: {
       title: '5 Day Private Sri Lanka Tour | Tea Country and Coast',
       description:
-        'Sigiriya, Kandy, Nuwara Eliya tea country, Ella and a south-coast finish with Madu River. 4-star hotels. From $700 per person. Get a free quote.',
+        'Sigiriya, Kandy, Nuwara Eliya tea country, Ella and a south coast finish with Madu River. 4 star hotels. From $700 per person. Get a free quote.',
       keywords: '5 day Sri Lanka tour, Nuwara Eliya tea country, private chauffeur itinerary',
     },
     tour4: {
@@ -926,13 +926,13 @@ export const en: Dict = {
     tour2ek: {
       title: '2 Day Private Sri Lanka Tour | Ella and Kandy',
       description:
-        'Short hill-country trip: Udawalawa, Ella highlights, then Kandy Temple of the Tooth with private driver. From $285 per person. Get a free quote today.',
+        'Short hill country trip: Udawalawa, Ella highlights, then Kandy Temple of the Tooth with private driver. From $285 per person. Get a free quote today.',
       keywords: '2 day Ella Kandy tour, private hill country Sri Lanka, Temple of the Tooth tour',
     },
     tour2ey: {
       title: '2 Day Private Sri Lanka Tour | Ella and Yala Safari',
       description:
-        'Ella hills plus a private Yala jeep safari weekend with chauffeur and 4-star hotel stay. From $275 per person. Free cancel up to 14 days. Get a free quote.',
+        'Ella hills plus a private Yala jeep safari weekend with chauffeur and 4 star hotel stay. From $275 per person. Free cancel up to 14 days. Get a free quote.',
       keywords: '2 day Ella Yala safari, private Yala tour, Ella safari weekend Sri Lanka',
     },
     ellaDay: {
@@ -944,7 +944,7 @@ export const en: Dict = {
     galleDay: {
       title: 'Galle Day Tour with Private Driver | Dutch Fort',
       description:
-        'Private Galle day tour: Dutch Fort walls, lighthouse and south-coast stops with chauffeur. From $95 per person. Get a free quote. Payment later.',
+        'Private Galle day tour: Dutch Fort walls, lighthouse and south coast stops with chauffeur. From $95 per person. Get a free quote. Payment later.',
       keywords: 'Galle day tour, Galle Fort private tour, south coast Sri Lanka chauffeur',
     },
     kandyDay: {
@@ -968,7 +968,7 @@ export const en: Dict = {
     guides: {
       title: 'Sri Lanka Travel Guides | Private Tour Tips',
       description:
-        'Sri Lanka travel guides from a local tour operator: best time to visit, ETA and visa, safety, wildlife and private driver tips. Book direct, get a free quote.',
+        'Sri Lanka travel guides from a local tour operator: best time, ETA and visa, safety, wildlife and private driver tips. Book direct for a free quote.',
       keywords: 'Sri Lanka travel guide, best time to visit Sri Lanka, Sri Lanka entry requirements, Sri Lanka ETA visa, is Sri Lanka safe, private driver Sri Lanka, Sri Lanka tour guide',
     },
     destSigiriya: {
@@ -1243,7 +1243,7 @@ export const en: Dict = {
     marketNetherlands: {
       title: 'Sri Lanka Tours from the Netherlands',
       description:
-        'Private Sri Lanka tours for travellers from the Netherlands: chauffeur-driven, flexible days, airport meet. Since 1992. Get a free quote today.',
+        'Private Sri Lanka tours for travellers from the Netherlands: chauffeur driven, flexible days, airport meet. Since 1992. Get a free quote today.',
       keywords: 'Sri Lanka vakantie Nederland, prive rondreis Sri Lanka, chauffeur Sri Lanka',
     },
     marketUK: {

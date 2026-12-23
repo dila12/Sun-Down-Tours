@@ -16,7 +16,7 @@ export const pl: Dict = {
       exploreTours: 'Zobacz wycieczki',
       viewMore: 'Zobacz więcej',
       loading: 'Lądowanie...',
-      planTour: 'Zaplanuj swoją podróż na Sri Lanke',
+      planTour: 'Zaplanuj swoją podróż na Sri Lankę',
       bookNow: 'Zarezerwuj teraz',
       readMore: 'Czytaj więcej',
       signUp: 'Zapisz się',
@@ -397,13 +397,13 @@ export const pl: Dict = {
     p2: 'Poznaj to, co najlepsze na Sri Lance: Sigiriya, Kandy, Elle, Nuwara Eliya, Galle i Park Narodowy Yala. Zapewniamy komfortowe pojazdy, przyjaznych kierowców przewodników i spersonalizowane podróże dla rodzin, par i podróży poslubnych.',
     p3: 'Zaplanuj idealne wakacje na Sri Lance z niezawodnym lokalnym organizatorem i ciesz się bezpiecznymi, komfortowymi i niezapomnianymi podróżami.',
     features: {
-      f1Title: 'Wycieczki na Sri Lanke w przystepnych cenach',
+      f1Title: 'Wycieczki na Sri Lankę w przystepnych cenach',
       f1Desc:
         'Oferujemy przystępne cenowo prywatne wycieczki, pakiety na miarę i podróże z kierowca dopasowane do każdego budżetu, bez kompromisów w zakresie komfortu, bezpieczeństwa i jakości.',
       f2Title: 'Profesjonalni kierowcy przewodnicy i indywidualna obsługa',
       f2Desc:
         'Nasi doświadczeni kierowcy przewodnicy i eksperci podróży zapewniają bezpieczne, komfortowe i spersonalizowane doświadczenie, obejmujące Sigiriya, Kandy, Elle, Yale i Galle.',
-      f3Title: 'Zaufani eksperci od podróży na Sri Lanke',
+      f3Title: 'Zaufani eksperci od podróży na Sri Lankę',
       f3Desc:
         'Jako zaufany lokalny organizator witamy podróżnych z całego świata i oferujemy wycieczki kulturowe, safari, wakacje na plaży oraz luksusowe prywatne objazdy po Sri Lance.',
     },
@@ -495,7 +495,7 @@ export const pl: Dict = {
     header: 'Kontakt',
     breadcrumb: 'Kontakt',
     eyebrow: 'Skontaktuj się z nami',
-    title: 'Zaplanuj swoją podróż na Sri Lanke',
+    title: 'Zaplanuj swoją podróż na Sri Lankę',
     lead: 'Opowiedz nam o swoich wymarzonych wakacjach na Sri Lance, a nasz lokalny zespół odpowie w ciągu 24 godzin, przesyłając plan szyty na miarę.',
     form: {
       name: 'Twoje imię',
@@ -566,7 +566,7 @@ export const pl: Dict = {
         a: 'Wycieczka obejmuje prywatnego kierowcę przewodnika, klimatyzowany pojazd, cały transport i elastyczna trasę obejmująca Sigiriya, Kandy, Elle i Park Narodowy Yala. Hotele można dodać w preferowanej kategorii.',
       },
       {
-        q: 'Czy 7 dni wystarczy, aby zobaczyć Sri Lanke?',
+        q: 'Czy 7 dni wystarczy, aby zobaczyć Sri Lankę?',
         a: 'Siedem dni to doskonale wprowadzenie do Sri Lanki, wygodnie łączące kulturę, górskie krajobrazy i safari bez pośpiechu.',
       },
       {
@@ -778,9 +778,9 @@ export const pl: Dict = {
   },
   seo: {
     home: {
-      title: 'Wycieczka prywatna Sri Lanka z kierowcą | 5-10 dni',
+      title: 'Wycieczka prywatna Sri Lanka z kierowcą | 5 do 10 dni',
       description:
-        'Prywatne wycieczki Sri Lanka z kierowcą dla podróżnych z Europy. Trasy 5-10 dni z lokalnym kierowcą. Zespół od 1992. Zapytaj o bezpłatną ofertę.',
+        'Prywatne wycieczki Sri Lanka z kierowcą dla podróżnych z Europy. Trasy 5 do 10 dni z lokalnym kierowcą. Zespół od 1992. Zapytaj o bezpłatną ofertę.',
       keywords: 'wycieczka prywatna Sri Lanka, z kierowcą, objazd Sri Lanka',
     },
     tours: {
@@ -928,9 +928,9 @@ export const pl: Dict = {
       keywords: 'Fort Galle, Galle Sri Lanka, Galle wycieczka jednodniowa, południowe wybrzeże Sri Lanka, co zobaczyć w Galle',
     },
     guideBestTime: {
-      title: 'Najlepszy czas na Sri Lanke | Przewodnik sezonów',
+      title: 'Najlepszy czas na Sri Lankę | Przewodnik sezonów',
       description:
-        'Kiedy jechać na Sri Lanke: okna suche wg wybrzeża i wzgórz, monsun i trasy dopasowane. Zapytaj o ofertę na Twoje daty. Lokalny zespół na miejscu.',
+        'Kiedy jechać na Sri Lankę: okna suche wg wybrzeża i wzgórz, monsun i trasy dopasowane. Zapytaj o ofertę na Twoje daty. Lokalny zespół na miejscu.',
       keywords: 'najlepszy czas Sri Lanka, pogoda Sri Lanka, monsun, pora sucha',
     },
     guideVisa: {
@@ -982,7 +982,7 @@ export const pl: Dict = {
       keywords: 'jedzenie Sri Lanka, ryż curry, jedzenie uliczne Sri Lanka, kuchnia lankijska',
     },
     guidePacking: {
-      title: 'Co spakować na Sri Lanke | Ubrania i niezbedniki',
+      title: 'Co spakować na Sri Lankę | Ubrania i niezbędniki',
       description:
         'Praktyczna lista bagażu: ubrania na upał i chłód wyżyn, strój do świątyń, sprzęt na safari i podstawowe rzeczy.',
       keywords: 'pakowanie Sri Lanka, co zabrać Sri Lanka, lista bagażu Sri Lanka',
@@ -1000,7 +1000,7 @@ export const pl: Dict = {
       keywords: 'anulowanie wycieczki Sri Lanka, darmowe 14 dni, polityka Sundown Tours',
     },
     restaurants: {
-      title: 'Gdzie jeść na Sri Lance | Wybrzeże i tipy tour',
+      title: 'Gdzie jeść na Sri Lance | Wybrzeże i wskazówki',
       description:
         'Gdzie jedzą podróżni na wycieczce prywatnej: owoce morza na wybrzeżu, ryż z curry oraz Sundown Beach Restaurant w Waskaduwa. Zapytaj o ofertę.',
       keywords: 'restauracje Sri Lanka, Sundown Beach Restaurant, jedzenie na wycieczce',

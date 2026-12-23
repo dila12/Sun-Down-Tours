@@ -181,7 +181,7 @@ export const TOUR7: TourContent = {
             type: 'Accommodation',
             title: { title: 'La Ella Breeze Hotel', icon: 'fa-hotel', color: '#16a085' },
             description:
-              'Accommodation in:La Ella Breeze Hotel or Similar hotel HB Basis',
+              'Accommodation at La Ella Breeze Hotel or similar, half board',
             image: 'assets/img/5daysTours/DJI_20240418061903_0457_D.png',
             extra: [
               'Hotel 4 stars (Premium)',

@@ -164,6 +164,10 @@ export const YALA_DEST: ArticleContent = {
         q: 'Wie buche ich eine private Tour mit Yala direkt?',
         a: 'Schreiben Sie uns Ihre Reisedaten über das Formular oder per WhatsApp. Unser lokales Team in Sri Lanka plant Route, Fahrer und Hotels und schickt Ihnen ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
       },
+      {
+        q: 'Was kostet eine Yala Safari?',
+        a: 'Rechnen Sie mit zwei Teilen: dem Jeep, meist etwa 30 bis 70 USD für einen privaten Halbtagesjeep mit bis zu 6 Plätzen, und dem Parkticket für ausländische Besucher von etwa 35 bis 45 USD pro Erwachsenem inklusive Steuern und Gebühren. Ganztagessafaris kosten mehr. Auf unseren privaten Touren buchen wir Jeep, Tracker und Einlasszeit für Sie, am Parktor müssen Sie also nichts organisieren.',
+      },
     ],
     ctaTitle: 'Yala in Ihrer privaten Sri Lanka Tour direkt buchen',
     ctaBody: 'Wir organisieren private Jeep Safaris in Yala mit lizenzierten Trackern, zeitlich auf das beste Morgen- oder Nachmittagslicht abgestimmt, und verbinden sie auf längeren privaten Rundreisen natürlich mit Ella, der Südküste oder dem Kulturdreieck. Direkt beim lokalen Team buchen: kostenloses Angebot, Chauffeur und Guide ohne Zwischenhändler.',
@@ -246,6 +250,10 @@ export const YALA_DEST: ArticleContent = {
       {
         q: 'Comment réserver directement un circuit privé avec Yala ?',
         a: 'Envoyez vos dates par le formulaire ou par WhatsApp. Notre équipe locale au Sri Lanka prépare l’itinéraire, le chauffeur et les hôtels, puis vous envoie un devis gratuit. Vous réservez directement chez nous, sans intermédiaire.',
+      },
+      {
+        q: 'Combien coûte un safari à Yala ?',
+        a: 'Comptez deux postes : la jeep, en général environ 30 à 70 USD pour une demi journée privée jusqu’à 6 places, et le billet du parc pour visiteur étranger, environ 35 à 45 USD par adulte, taxes et frais compris. Les safaris d’une journée complète coûtent plus cher. Sur nos circuits privés, nous réservons la jeep, le pisteur et l’heure d’entrée pour vous, vous n’avez donc rien à gérer à l’entrée du parc.',
       },
     ],
     ctaTitle: 'Réservez directement votre circuit privé : Yala',
@@ -330,6 +338,10 @@ export const YALA_DEST: ArticleContent = {
         q: 'Come posso prenotare direttamente un tour privato che include Yala?',
         a: 'Inviateci le date dal modulo o su WhatsApp. Il nostro team locale in Sri Lanka prepara itinerario, autista e hotel e vi manda un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
       },
+      {
+        q: 'Quanto costa un safari a Yala?',
+        a: 'Calcolate due voci: la jeep, di solito da 30 a 70 USD per una mezza giornata privata con fino a 6 posti, e il biglietto del parco per i visitatori stranieri, circa da 35 a 45 USD per adulto, tasse e commissioni incluse. I safari di una giornata intera costano di più. Nei nostri tour privati prenotiamo noi jeep, tracker e orario di ingresso, quindi non dovete organizzare nulla al cancello.',
+      },
     ],
     ctaTitle: 'Prenotate direttamente il vostro tour privato: Yala',
     ctaBody: 'Organizziamo safari privati in jeep a Yala con tracker autorizzati, programmati per la luce migliore del mattino o del pomeriggio, è li combiniamo naturalmente con Ella, la costa sud o il Triangolo Culturale nei tour privati più lunghi. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista e guida, senza intermediari.',
@@ -412,6 +424,10 @@ export const YALA_DEST: ArticleContent = {
       {
         q: '¿Cómo reservo directamente un circuito privado que incluya Yala?',
         a: 'Envíenos sus fechas desde el formulario o por WhatsApp. Nuestro equipo local en Sri Lanka prepara itinerario, chófer y hoteles y le envía un presupuesto gratuito. Reserve directamente con nosotros, sin intermediarios.',
+      },
+      {
+        q: '¿Cuánto cuesta un safari en Yala?',
+        a: 'Calcule dos partidas: el jeep, normalmente entre 30 y 70 USD por media jornada privada con hasta 6 plazas, y la entrada al parque para visitantes extranjeros, de unos 35 a 45 USD por adulto con impuestos y tasas incluidos. Los safaris de día completo cuestan más. En nuestros circuitos privados reservamos el jeep, el rastreador y la hora de entrada por usted, así que no tiene que gestionar nada en la puerta.',
       },
     ],
     ctaTitle: 'Reserve directamente su circuito privado: Yala',
@@ -496,6 +512,10 @@ export const YALA_DEST: ArticleContent = {
         q: 'Jak bezpośrednio zarezerwować prywatną wycieczkę, która obejmuje Yalę?',
         a: 'Wyślij nam terminy przez formularz lub WhatsApp. Nasz lokalny zespół na Sri Lance przygotuje trasę, kierowcę i hotele oraz wyśle bezpłatną wycenę. Rezerwujesz bezpośrednio z nami, bez pośredników.',
       },
+      {
+        q: 'Ile kosztuje safari w Yala?',
+        a: 'Należy liczyć dwie pozycje: dżip, zwykle od 30 do 70 USD za prywatne pół dnia dla maksymalnie 6 osób, oraz bilet do parku dla zagranicznych gości, około 35 do 45 USD za osobę dorosłą z podatkami i opłatami. Safari całodzienne kosztuje więcej. Na naszych prywatnych wycieczkach rezerwujemy dżip, trackera i godzinę wjazdu za Państwa, więc przy bramie nie trzeba niczego załatwiać.',
+      },
     ],
     ctaTitle: 'Zarezerwuj bezpośrednio prywatną wycieczkę: Yala',
     ctaBody: 'Organizujemy prywatne safari dżipem w Yali z licencjonowanymi tropicielami, zaplanowane na najlepsze światło poranne lub popołudniowe, i naturalnie łączymy je z Ellą, południowym wybrzeżem lub Trójkątem Kulturowym w dłuższych prywatnych wycieczkach. Rezerwuj bezpośrednio z naszym lokalnym zespołem: bezpłatna wycena, kierowca i przewodnik, bez pośredników.',
@@ -578,6 +598,10 @@ export const YALA_DEST: ArticleContent = {
       {
         q: 'Как напрямую забронировать частный тур, включающий Ялу?',
         a: 'Отправьте нам даты через форму на сайте или в WhatsApp. Наша местная команда на Шри Ланке подготовит маршрут, водителя и отели и пришлёт бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
+      },
+      {
+        q: 'Сколько стоит сафари в Яле?',
+        a: 'Считайте две части: джип, обычно от 30 до 70 USD за частное сафари на полдня до 6 мест, и билет в парк для иностранных гостей, примерно от 35 до 45 USD за взрослого с налогами и сборами. Сафари на целый день стоит дороже. На наших частных турах мы сами бронируем джип, трекера и время входа, поэтому у ворот ничего организовывать не нужно.',
       },
     ],
     ctaTitle: 'Забронируйте частный тур напрямую: Яла',
@@ -668,6 +692,10 @@ export const YALA_DEST: ArticleContent = {
       {
         q: 'Hoe boek ik rechtstreeks een privétour met Yala?',
         a: 'Stuur ons uw reisdata via het formulier op de website of via WhatsApp. Ons lokale team in Sri Lanka stelt een route met chauffeur en hotels samen en stuurt u een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
+      {
+        q: 'Wat kost een Yala safari?',
+        a: 'Reken op twee delen: de jeep, meestal ongeveer 30 tot 70 USD voor een privé halve dag met plaats voor maximaal 6 personen, en het parkticket voor buitenlandse bezoekers van ongeveer 35 tot 45 USD per volwassene inclusief belastingen en kosten. Safari’s van een hele dag kosten meer. Tijdens onze privétours boeken wij de jeep, de tracker en de toegangstijd voor u, dus aan de poort hoeft u niets te regelen.',
       },
     ],
     ctaTitle: 'Boek rechtstreeks uw privétour: Yala',

@@ -925,7 +925,7 @@ export const it: Dict = {
       title: 'Safari Yala | Leopardi in jeep privata',
       description:
         'Safari a Yala con autista e tracker: probabilità di vedere i leopardi, periodo migliore e abbinamento con Ella o costa sud. Prenotate direttamente.',
-      keywords: 'Yala parco nazionale, safari Yala, safari leopardi Sri Lanka, jeep safari Yala, safari privato Yala',
+      keywords: 'Yala parco nazionale, safari Yala, safari léopardi Sri Lanka, jeep safari Yala, safari privato Yala',
     },
     destKandy: {
       title: 'Kandy Sri Lanka | Tempio del Dente e tour',
@@ -942,7 +942,7 @@ export const it: Dict = {
     destGalle: {
       title: 'Forte di Galle | Costa sud con autista privato',
       description:
-        'Forte di Galle con autista: bastioni, faro e costa sud. Gita di un giorno o parte del tour, prenotate direttamente con il team locale.',
+        'Forte di Galle con autista privato: bastioni, faro e costa sud. Gita di un giorno o parte del tour, prenotate direttamente con il team locale.',
       keywords: 'Forte di Galle, Galle Sri Lanka, Galle gita di un giorno, costa sud Sri Lanka tour, cosa vedere a Galle',
     },
     guideBestTime: {
@@ -973,7 +973,7 @@ export const it: Dict = {
       title: 'Guida fauna Sri Lanka | Elefanti, leopardi e balene',
       description:
         'Dove vedere elefanti, leopardi, balene e uccelli in Sri Lanka parchi nazionali, stagioni e migliori spot.',
-      keywords: 'fauna Sri Lanka, elefanti Sri Lanka, safari leopardo, whale watching',
+      keywords: 'fauna Sri Lanka, elefanti Sri Lanka, safari léopardo, whale watching',
     },
     guideSafari: {
       title: 'Safari Sri Lanka | Yala, Udawalawe, Wilpattu e Minneriya',
@@ -1055,7 +1055,7 @@ export const it: Dict = {
     destMirissa: {
       title: 'Mirissa | Avvistamento balene e spiagge',
       description:
-        'Avvistamento balene a Mirissa da novembre ad aprile, spiaggia e Coconut Tree Hill. Costa sud con autista privato, prenotate direttamente.',
+        'Avvistamento balene a Mirissa da novembre ad aprile, spiaggia e Coconut Tree Hill. Costa sud con autista privato, prenotate direttamente con noi.',
       keywords: 'avvistamento balene Mirissa, Mirissa Sri Lanka, spiaggia Mirissa, balene Sri Lanka, tour costa sud',
     },
     destWeligama: {

@@ -278,21 +278,21 @@ export const NETHERLANDS_FROM_NL_GUIDE: ArticleContent = {
   ]
  },
  "fr": {
-  "h1": "Voyage au Sri Lanka depuis les Pays-Bas : vol, meilleure période et circuit privé",
-  "lead": "Vous préparez le Sri Lanka depuis les Pays-Bas ? Voici la durée des vols, les conseils d’arrivée, les formalités d’entrée, la meilleure saison et des idées de circuits privés, pensés pour les voyageurs depuis les Pays-Bas.",
-  "heroAlt": "Circuit privé au Sri Lanka avec chauffeur pour voyageurs depuis les Pays-Bas",
+  "h1": "Voyage au Sri Lanka depuis les Pays Bas : vol, meilleure période et circuit privé",
+  "lead": "Vous préparez le Sri Lanka depuis les Pays Bas ? Voici la durée des vols, les conseils d’arrivée, les formalités d’entrée, la meilleure saison et des idées de circuits privés, pensés pour les voyageurs depuis les Pays Bas.",
+  "heroAlt": "Circuit privé au Sri Lanka avec chauffeur pour voyageurs depuis les Pays Bas",
   "sections": [
    {
     "title": "À qui s’adresse ce guide",
-    "body": "Ce guide aide les voyageurs depuis les Pays-Bas à préparer un circuit privé au Sri Lanka avec un chauffeur local. Il couvre les vols, l’arrivée, l’entrée dans le pays, la meilleure saison et des idées d’itinéraire, pour décider avant de réserver."
+    "body": "Ce guide aide les voyageurs depuis les Pays Bas à préparer un circuit privé au Sri Lanka avec un chauffeur local. Il couvre les vols, l’arrivée, l’entrée dans le pays, la meilleure saison et des idées d’itinéraire, pour décider avant de réserver."
    },
    {
-    "title": "Vols vers le Sri Lanka depuis les Pays-Bas",
+    "title": "Vols vers le Sri Lanka depuis les Pays Bas",
     "body": "La plupart des voyageurs partent de Amsterdam vers Colombo (CMB). Le trajet dure généralement environ 11 à 14 heures avec escale, selon la compagnie et l’itinéraire. Le Sri Lanka a 4 h 30 en hiver et 3 h 30 en été d’avance, alors prévoyez une première journée tranquille après l’arrivée."
    },
    {
     "title": "Arrivée à l’aéroport de Colombo",
-    "body": "L’aéroport international Bandaranaike de Colombo (CMB) se trouve près de Negombo. L’immigration, les bagages et la marche jusqu’au point de rendez-vous prennent souvent 45 à 90 minutes après l’atterrissage. Votre chauffeur vous attend aux arrivées, et le transfert vers Negombo dure environ 20 à 40 minutes."
+    "body": "L’aéroport international Bandaranaike de Colombo (CMB) se trouve près de Negombo. L’immigration, les bagages et la marche jusqu’au point de rencontre prennent souvent 45 à 90 minutes après l’atterrissage. Votre chauffeur vous attend aux arrivées, et le transfert vers Negombo dure environ 20 à 40 minutes."
    },
    {
     "title": "Formalités d’entrée et visa",
@@ -309,11 +309,11 @@ export const NETHERLANDS_FROM_NL_GUIDE: ArticleContent = {
   ],
   "faq": [
    {
-    "q": "Combien de temps dure le vol vers le Sri Lanka depuis les Pays-Bas ?",
+    "q": "Combien de temps dure le vol vers le Sri Lanka depuis les Pays Bas ?",
     "a": "La plupart des voyageurs partent de Amsterdam vers Colombo (CMB). Le trajet dure généralement environ 11 à 14 heures avec escale, selon la compagnie et l’itinéraire. Le Sri Lanka a 4 h 30 en hiver et 3 h 30 en été d’avance, alors prévoyez une première journée tranquille après l’arrivée."
    },
    {
-    "q": "Faut-il un visa pour le Sri Lanka ?",
+    "q": "Un visa est nécessaire pour le Sri Lanka ?",
     "a": "La plupart des visiteurs ont besoin d’une autorisation de voyage électronique ou d’un visa avant l’arrivée, et d’un passeport valable au moins six mois. Les règles, frais et exemptions changent : vérifiez le site officiel de l’immigration avant de réserver, puis avant de partir."
    },
    {
@@ -321,7 +321,7 @@ export const NETHERLANDS_FROM_NL_GUIDE: ArticleContent = {
     "a": "La côte ouest et la côte sud (Colombo, Galle, Mirissa) sont à leur meilleur de décembre à mars. La côte est, le Triangle culturel et de nombreux parcs de safari sont plus favorables de mai à septembre. Les hautes terres sont plus agréables de janvier à mars."
    },
    {
-    "q": "Puis-je réserver un chauffeur privé pour tout le voyage ?",
+    "q": "Je peux réserver un chauffeur privé pour tout le voyage ?",
     "a": "Oui. Sundown Tours fournit un chauffeur privé pour tout l’itinéraire, avec des hôtels et un rythme à votre choix. Envoyez vos dates et la taille du groupe pour un devis gratuit."
    }
   ],

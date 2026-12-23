@@ -47,6 +47,22 @@ export class LayoutComponent {
   readonly logoSrcSet = `${withImageVersion(LOGO_64)} 64w, ${withImageVersion(LOGO_80)} 80w`;
   readonly logoSizes = '(max-width: 767px) 32px, 40px';
 
+  /** Home market landing page for the visitor's language, linked from every footer. */
+  private static readonly MARKET_LINKS: Record<Locale, { pageId: string; label: string }> = {
+    en: { pageId: 'marketUK', label: 'Sri Lanka tours from the UK' },
+    de: { pageId: 'marketGermany', label: 'Sri Lanka Rundreise aus Deutschland' },
+    fr: { pageId: 'marketFrance', label: 'Circuit Sri Lanka depuis la France' },
+    it: { pageId: 'marketItaly', label: 'Tour Sri Lanka dall’Italia' },
+    es: { pageId: 'marketSpain', label: 'Circuito Sri Lanka desde España' },
+    pl: { pageId: 'marketPoland', label: 'Wycieczki Sri Lanka z Polski' },
+    ru: { pageId: 'marketRussia', label: 'Туры на Шри Ланку из России' },
+    nl: { pageId: 'marketNetherlands', label: 'Rondreis Sri Lanka vanuit Nederland' },
+  };
+
+  get market(): { pageId: string; label: string } {
+    return LayoutComponent.MARKET_LINKS[this.i18n.locale()];
+  }
+
   /** Localized root-relative path for a page in the current locale. */
   path(pageId: string): string {
     return this.i18n.path(pageId);

@@ -278,6 +278,10 @@ export const ANURADHAPURA_DEST: ArticleContent = {
         q: 'Come posso prenotare direttamente un tour privato che include Anuradhapura?',
         a: 'Inviateci le date dal modulo o su WhatsApp. Il nostro team locale in Sri Lanka prepara itinerario, autista e hotel e vi manda un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
       },
+      {
+        q: 'Serve una guida ad Anuradhapura?',
+        a: 'Una guida è fortemente consigliata. I monumenti sono distribuiti su un’area molto ampia, quindi la guida spiega la storia e le usanze religiose mentre il vostro autista privato vi accompagna da un sito all’altro.',
+      },
     ],
     ctaTitle: 'Prenotate direttamente il vostro tour privato: Anuradhapura',
     ctaBody: 'Indicateci le date e quanta storia desiderate. Prepariamo un itinerario con autista, con l’orario di partenza e il ritmo giusti per le rovine. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista e guida, senza intermediari.',
@@ -346,6 +350,10 @@ export const ANURADHAPURA_DEST: ArticleContent = {
       {
         q: '¿Cómo reservo directamente un circuito privado que incluya Anuradhapura?',
         a: 'Envíenos sus fechas desde el formulario o por WhatsApp. Nuestro equipo local en Sri Lanka prepara itinerario, chófer y hoteles y le envía un presupuesto gratuito. Reserve directamente con nosotros, sin intermediarios.',
+      },
+      {
+        q: '¿Necesito un guía en Anuradhapura?',
+        a: 'Se recomienda mucho llevar guía. Los monumentos están repartidos por una zona muy amplia, así que el guía explica la historia y las costumbres religiosas mientras su conductor privado le lleva de un sitio a otro.',
       },
     ],
     ctaTitle: 'Reserve directamente su circuito privado: Anuradhapura',
@@ -416,6 +424,10 @@ export const ANURADHAPURA_DEST: ArticleContent = {
         q: 'Jak bezpośrednio zarezerwować prywatną wycieczkę, która obejmuje Anuradhapurę?',
         a: 'Wyślij nam terminy przez formularz lub WhatsApp. Nasz lokalny zespół na Sri Lance przygotuje trasę, kierowcę i hotele oraz wyśle bezpłatną wycenę. Rezerwujesz bezpośrednio z nami, bez pośredników.',
       },
+      {
+        q: 'Czy w Anuradhapurze potrzebny jest przewodnik?',
+        a: 'Przewodnik jest zdecydowanie zalecany. Zabytki są rozproszone na dużym obszarze, więc przewodnik wyjaśnia historię i zwyczaje religijne, a prywatny kierowca wozi Państwa między miejscami.',
+      },
     ],
     ctaTitle: 'Zarezerwuj bezpośrednio prywatną wycieczkę: Anuradhapura',
     ctaBody: 'Podaj terminy i ile historii chcesz zobaczyć. Przygotujemy trasę z kierowcą z właściwą godziną startu i tempem dla ruin. Rezerwuj bezpośrednio z naszym lokalnym zespołem: bezpłatna wycena, kierowca i przewodnik, bez pośredników.',
@@ -485,6 +497,10 @@ export const ANURADHAPURA_DEST: ArticleContent = {
         q: 'Как напрямую забронировать частный тур, включающий Анурадхапуру?',
         a: 'Отправьте нам даты через форму на сайте или в WhatsApp. Наша местная команда на Шри Ланке подготовит маршрут, водителя и отели и пришлёт бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
       },
+      {
+        q: 'Нужен ли гид в Анурадхапуре?',
+        a: 'Гид настоятельно рекомендуется. Памятники разбросаны на большой территории, поэтому гид рассказывает об истории и религиозных обычаях, а ваш частный водитель возит вас между объектами.',
+      },
     ],
     ctaTitle: 'Забронируйте частный тур напрямую: Анурадхапура',
     ctaBody: 'Напишите даты и сколько истории вы хотите увидеть. Мы составим маршрут с водителем с подходящим временем старта и темпом для руин. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель и гид, без посредников.',
@@ -553,6 +569,10 @@ export const ANURADHAPURA_DEST: ArticleContent = {
       {
         q: 'Hoe boek ik rechtstreeks een privétour met Anuradhapura?',
         a: 'Stuur ons uw reisdata via het formulier op de website of via WhatsApp. Ons lokale team in Sri Lanka stelt een route met chauffeur en hotels samen en stuurt u een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
+      {
+        q: 'Heb ik een gids nodig in Anuradhapura?',
+        a: 'Een gids wordt sterk aanbevolen. De monumenten liggen verspreid over een groot gebied, dus een gids vertelt over de geschiedenis en de religieuze gebruiken terwijl uw privéchauffeur u van plek naar plek brengt.',
       },
     ],
     ctaTitle: 'Boek rechtstreeks uw privétour: Anuradhapura',
