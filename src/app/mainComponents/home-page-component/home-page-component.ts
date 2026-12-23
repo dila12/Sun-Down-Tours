@@ -138,7 +138,7 @@ export class HomePageComponent implements OnInit, OnDestroy {
     { name: 'home.destinations.galle', src: toWebpSrc('assets/img/destination-6.jpg'), alt: 'home.destinations.galleAlt', pageId: 'destGalle' },
   ];
 
-  readonly aboutMainSrc = toWebpSrc('assets/img/7dayschange/Greece-5.jpeg');
+  readonly aboutMainSrc = toWebpSrc('assets/img/mainpage/about-sigiriya-elephant.jpg');
   readonly aboutGallery = [
     { src: toWebpSrc('assets/img/tour-galleries/seven-day/07.jpg'), alt: 'home.about.gallery1Alt' },
     { src: toWebpSrc('assets/img/tour-galleries/seven-day/06.jpg'), alt: 'home.about.gallery2Alt' },
