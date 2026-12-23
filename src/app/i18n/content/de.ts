@@ -1234,6 +1234,11 @@ export const de: Dict = {
         'Private Rundreisen für Gäste aus dem UK: mit Fahrer, flexible Tage, lokales Team seit 1992. Jetzt anfragen für Ihre Reise. Privater Chauffeur.',
       keywords: 'Sri Lanka UK, Privatreise mit Fahrer, Tour aus Grossbritannien',
     },
+    marketAustraliaNZ: {
+      title: "Sri Lanka Reise aus Australien und Neuseeland | Fahrer",
+      description: "Private Sri Lanka Rundreise für Reisende aus Australien und Neuseeland: Fahrer und Guide, kostenlose ETA, Flüge ab Melbourne und Sydney. Jetzt anfragen.",
+      keywords: "Sri Lanka Reise aus Australien, Sri Lanka Neuseeland Reise, privater Fahrer Sri Lanka",
+    },
     marketAustria: {
       title: 'Sri Lanka Rundreise aus Österreich | Privater Fahrer',
       description:

@@ -17,11 +17,24 @@ export interface RelatedLink {
   label: string;
 }
 
+export interface HeroGalleryImage {
+  src: string;
+  alt: string;
+  position?: string;
+}
+
+export interface ArticleHighlight {
+  value: string;
+  label: string;
+}
+
 export interface BaseArticle {
   h1: string;
   lead: string;
   heroImage: string;
   heroAlt: string;
+  heroGallery?: HeroGalleryImage[];
+  highlights?: ArticleHighlight[];
   sections: ArticleSection[];
   faq: FaqPair[];
   ctaTitle: string;

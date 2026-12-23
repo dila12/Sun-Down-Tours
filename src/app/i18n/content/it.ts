@@ -1187,6 +1187,11 @@ export const it: Dict = {
         'Tour privati per viaggiatori dal Regno Unito: con autista, giorni flessibili, team locale dal 1992. Richiedi un preventivo gratuito. Pianifica con fiducia.',
       keywords: 'Sri Lanka UK, tour privato autista, viaggio dal Regno Unito',
     },
+    marketAustraliaNZ: {
+      title: "Tour Sri Lanka da Australia e Nuova Zelanda | Autista",
+      description: "Tour privato in Sri Lanka da Australia e Nuova Zelanda: autista guida, ETA gratuita, voli da Melbourne e Sydney. Prenota direttamente, preventivo gratuito.",
+      keywords: "tour Sri Lanka da Australia, Sri Lanka Nuova Zelanda, autista privato Sri Lanka",
+    },
     marketAustria: {
       title: 'Viaggio Sri Lanka dall’Austria | Autista privato',
       description:

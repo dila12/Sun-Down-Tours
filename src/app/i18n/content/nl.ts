@@ -1205,6 +1205,11 @@ export const nl: Dict = {
         'Privé rondreizen voor reizigers uit het UK: met chauffeur, flexibele dagen, lokaal team sinds 1992. Vraag een gratis offerte. Plan met vertrouwen.',
       keywords: 'Sri Lanka UK, privé rondreis chauffeur, vanuit Verenigd Koninkrijk',
     },
+    marketAustraliaNZ: {
+      title: "Sri Lanka rondreis vanuit Australië en Nieuw Zeeland",
+      description: "Privé rondreis door Sri Lanka vanuit Australië en Nieuw Zeeland: chauffeur gids, gratis ETA, vluchten vanaf Melbourne en Sydney. Gratis offerte.",
+      keywords: "Sri Lanka rondreis vanuit Australië, Sri Lanka Nieuw Zeeland, privé chauffeur Sri Lanka",
+    },
     marketAustria: {
       title: 'Rondreis Sri Lanka vanuit Oostenrijk | Privéchauffeur',
       description:

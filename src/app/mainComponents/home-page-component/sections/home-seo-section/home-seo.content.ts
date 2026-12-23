@@ -440,7 +440,10 @@ const en: HomeSeoContent = {
     {
       q: 'Where is Sri Lanka located?',
       a: 'Sri Lanka is an island in the Indian Ocean, south of India. Its standard time is UTC+5:30, and most international visitors arrive through Bandaranaike International Airport near Colombo.',
-      links: [{ pageId: 'marketUK', label: 'Sri Lanka holidays from the UK' }],
+      links: [
+        { pageId: 'marketUK', label: 'Sri Lanka holidays from the UK' },
+        { pageId: 'marketAustraliaNZ', label: 'Sri Lanka tours from Australia and New Zealand' },
+      ],
     },
     {
       q: 'Can you tailor a Sri Lanka honeymoon or luxury tour?',

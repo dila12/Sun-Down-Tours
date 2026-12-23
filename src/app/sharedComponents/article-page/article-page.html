@@ -56,18 +56,35 @@
 
 @if (pageId === 'destinations') {
 <section class="container pb-5">
-  <div class="mx-auto" style="max-width: 820px;">
-    <h2 class="h3 mb-3">{{ 'destinationsHub.s1t' | t }}</h2>
-    <p>{{ 'destinationsHub.s1b' | t }}</p>
-    <h2 class="h3 mt-4 mb-3">{{ 'destinationsHub.s2t' | t }}</h2>
-    <p>{{ 'destinationsHub.s2b' | t }}</p>
-    <h2 class="h3 mt-4 mb-3">{{ 'destinationsHub.s3t' | t }}</h2>
-    <p>{{ 'destinationsHub.s3b' | t }}</p>
-    <h2 class="h3 mt-4 mb-3">{{ 'destinationsHub.faqT' | t }}</h2>
-    <h3 class="h5">{{ 'destinationsHub.q1' | t }}</h3>
-    <p class="aeo-answer">{{ 'destinationsHub.a1' | t }}</p>
-    <h3 class="h5">{{ 'destinationsHub.q2' | t }}</h3>
-    <p class="aeo-answer">{{ 'destinationsHub.a2' | t }}</p>
+  <div class="hub-info">
+    <div class="hub-info__grid">
+      <article class="hub-info__card">
+        <span class="hub-info__num">1</span>
+        <h2>{{ 'destinationsHub.s1t' | t }}</h2>
+        <p>{{ 'destinationsHub.s1b' | t }}</p>
+      </article>
+      <article class="hub-info__card">
+        <span class="hub-info__num">2</span>
+        <h2>{{ 'destinationsHub.s2t' | t }}</h2>
+        <p>{{ 'destinationsHub.s2b' | t }}</p>
+      </article>
+      <article class="hub-info__card">
+        <span class="hub-info__num">3</span>
+        <h2>{{ 'destinationsHub.s3t' | t }}</h2>
+        <p>{{ 'destinationsHub.s3b' | t }}</p>
+      </article>
+    </div>
+    <h2 class="hub-info__faqtitle">{{ 'destinationsHub.faqT' | t }}</h2>
+    <div class="hub-info__faq">
+      <div class="hub-info__qa">
+        <h3>{{ 'destinationsHub.q1' | t }}</h3>
+        <p class="aeo-answer">{{ 'destinationsHub.a1' | t }}</p>
+      </div>
+      <div class="hub-info__qa">
+        <h3>{{ 'destinationsHub.q2' | t }}</h3>
+        <p class="aeo-answer">{{ 'destinationsHub.a2' | t }}</p>
+      </div>
+    </div>
   </div>
 </section>
 }
@@ -77,7 +94,7 @@
   <div class="container-fluid page-header article-hero">
     <div class="container">
       <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 280px">
-        <h1 class="display-4 text-white mb-2">{{ article.h1 }}</h1>
+        <h1 class="article-hero__title text-white mb-3">{{ article.h1 }}</h1>
         <nav class="d-inline-flex text-white" aria-label="Breadcrumb">
           <a class="text-white text-uppercase" [routerLink]="path('home')">{{ 'common.breadcrumb.home' | t }}</a>
           <span class="px-3" aria-hidden="true">»</span>
@@ -92,29 +109,64 @@
   </div>
 
   <div class="container py-5">
-    <picture class="article-hero-img rounded shadow mb-4">
-      <source
-        type="image/avif"
-        [attr.srcset]="buildAvifSrcSet(toWebpSrc(article.heroImage)) || null"
-        sizes="(max-width: 768px) 100vw, 1120px" />
-      <source
-        type="image/webp"
-        [attr.srcset]="buildSrcSet(toWebpSrc(article.heroImage)) || null"
-        sizes="(max-width: 768px) 100vw, 1120px" />
-      <img
-        class="article-hero-img__img"
-        [src]="bestImageSrc(toWebpSrc(article.heroImage), 1280)"
-        [alt]="article.heroAlt"
-        width="960"
-        height="540"
-        loading="eager"
-        decoding="async"
-        fetchpriority="high"
-        [attr.data-img-base]="toWebpSrc(article.heroImage)"
-        (error)="onImageError($event)" />
-    </picture>
+  <div class="article-wrap">
+    @if (article.heroGallery?.length) {
+    <div class="hero-gallery" role="list">
+      @for (photo of article.heroGallery; track photo.src; let i = $index) {
+      <figure class="hero-gallery__item" role="listitem">
+        <picture>
+          <source type="image/avif" [attr.srcset]="bestImageSrc(toWebpSrc(photo.src), 800, 'avif')" />
+          <img
+            [src]="bestImageSrc(toWebpSrc(photo.src), 800)"
+            [alt]="photo.alt"
+            width="800"
+            height="1000"
+            [attr.loading]="i < 2 ? 'eager' : 'lazy'"
+            [attr.fetchpriority]="i === 0 ? 'high' : null"
+            decoding="async"
+            [style.object-position]="photo.position || '50% 50%'"
+            [attr.data-img-base]="toWebpSrc(photo.src)"
+            (error)="onImageError($event)" />
+        </picture>
+      </figure>
+      }
+    </div>
+    } @else {
+      <picture class="article-hero-img rounded shadow mb-4">
+        <source
+          type="image/avif"
+          [attr.srcset]="buildAvifSrcSet(toWebpSrc(article.heroImage)) || null"
+          sizes="(max-width: 768px) 100vw, 1120px" />
+        <source
+          type="image/webp"
+          [attr.srcset]="buildSrcSet(toWebpSrc(article.heroImage)) || null"
+          sizes="(max-width: 768px) 100vw, 1120px" />
+        <img
+          class="article-hero-img__img"
+          [src]="bestImageSrc(toWebpSrc(article.heroImage), 1280)"
+          [alt]="article.heroAlt"
+          width="960"
+          height="540"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+          [attr.data-img-base]="toWebpSrc(article.heroImage)"
+          (error)="onImageError($event)" />
+      </picture>
+    }
 
-    <p class="lead">{{ article.lead }}</p>
+    @if (article.highlights?.length) {
+    <ul class="article-highlights">
+      @for (item of article.highlights; track item.label) {
+      <li class="article-highlights__item">
+        <strong>{{ item.value }}</strong>
+        <span>{{ item.label }}</span>
+      </li>
+      }
+    </ul>
+    }
+
+    <p class="lead article-lead">{{ article.lead }}</p>
 
     @for (section of article.sections; track trackBySection($index, section)) {
     <section class="article-section" [attr.id]="section.id">
@@ -130,11 +182,11 @@
     </section>
     }
 
-    <section class="article-cta my-5 p-4 rounded">
+    <section class="article-cta my-5 p-4 p-md-5 rounded">
       <h2 class="h4">{{ article.ctaTitle }}</h2>
       <p>{{ article.ctaBody }}</p>
-      <a class="btn btn-primary" [routerLink]="path('contact')">{{ article.ctaLabel }}</a>
-      <a class="btn btn-outline-primary ml-2" [href]="whatsappUrl" rel="noopener">{{ 'common.cta.whatsapp' | t }}</a>
+      <a class="btn btn-light article-cta__primary" [routerLink]="path('contact')">{{ article.ctaLabel }}</a>
+      <a class="btn btn-outline-light ml-2" [href]="whatsappUrl" rel="noopener">{{ 'common.cta.whatsapp' | t }}</a>
     </section>
 
     @if (article.relatedTours.length) {
@@ -191,6 +243,7 @@
         }
       </div>
     </section>
+  </div>
   </div>
 </article>
 }

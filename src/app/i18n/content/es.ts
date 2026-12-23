@@ -1165,6 +1165,11 @@ export const es: Dict = {
         'Circuitos privados para viajeros del Reino Unido: con chofer, días flexibles, equipo local desde 1992. Pide un presupuesto. Planifica con confianza.',
       keywords: 'Sri Lanka UK, circuito privado chofer, viaje desde Reino Unido',
     },
+    marketAustraliaNZ: {
+      title: "Viaje a Sri Lanka desde Australia y Nueva Zelanda",
+      description: "Circuito privado por Sri Lanka desde Australia y Nueva Zelanda: chofer guía, ETA gratuita, vuelos desde Melbourne y Sydney. Presupuesto gratis.",
+      keywords: "viaje Sri Lanka desde Australia, Sri Lanka Nueva Zelanda, chofer privado Sri Lanka",
+    },
     marketAustria: {
       title: 'Viaje a Sri Lanka desde Austria | Chofer privado',
       description:

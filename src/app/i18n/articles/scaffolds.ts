@@ -238,6 +238,10 @@ export const SCAFFOLD_ARTICLES: Record<string, ArticleContent> = {
     h1: 'Sri Lanka Tours from the UK: Private Holidays with Local Experts',
     lead: 'UK travellers commonly combine Cultural Triangle, hill country and beach time on private tours with English speaking chauffeur guides.',
   }),
+  marketAustraliaNZ: stub({
+    h1: 'Sri Lanka Tours from Australia and New Zealand: Private Driver Holidays',
+    lead: 'Australian and New Zealand travellers can book private chauffeur guided tours in Sri Lanka directly with our local team, planned around flights from Melbourne and Sydney.',
+  }),
   marketAustria: stub({
     h1: 'Sri Lanka Tours from Austria: Private Rundreisen',
     lead: 'Austrian travellers often look for private Rundreisen covering culture and nature with reliable local drivers and flexible hotel choices.',

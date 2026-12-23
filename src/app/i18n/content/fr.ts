@@ -1187,6 +1187,11 @@ export const fr: Dict = {
         'Circuits privés pour voyageurs du Royaume Uni: avec chauffeur, jours flexibles, équipe locale depuis 1992. Demandez un devis.',
       keywords: 'Sri Lanka UK, circuit privé chauffeur, voyage depuis Royaume Uni',
     },
+    marketAustraliaNZ: {
+      title: "Circuit Sri Lanka depuis l'Australie et la Nouvelle Zélande",
+      description: "Circuit privé au Sri Lanka depuis l'Australie et la Nouvelle Zélande : chauffeur guide, ETA gratuite, vols depuis Melbourne et Sydney. Devis gratuit.",
+      keywords: "circuit Sri Lanka depuis Australie, Sri Lanka Nouvelle Zélande, chauffeur privé Sri Lanka",
+    },
     marketAustria: {
       title: 'Voyage Sri Lanka depuis l’Autriche | Chauffeur privé',
       description:

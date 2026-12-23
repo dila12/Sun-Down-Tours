@@ -1252,6 +1252,11 @@ export const en: Dict = {
         'Private Sri Lanka tours for UK travellers: chauffeur guided itineraries, flexible days, local team since 1992. Get a free quote for your trip.',
       keywords: 'Sri Lanka holidays UK, private driver Sri Lanka, Sri Lanka tour from UK',
     },
+    marketAustraliaNZ: {
+      title: "Private Sri Lanka Tours from Australia and NZ",
+      description: "Private Sri Lanka tours from Australia and New Zealand: chauffeur guide, free ETA, flights from Melbourne and Sydney. Book direct and get a free quote.",
+      keywords: "Sri Lanka tours from Australia, Sri Lanka private tour Australia, Sri Lanka holiday packages Australia, Sri Lanka tours from New Zealand, private driver Sri Lanka",
+    },
     marketAustria: {
       title: 'Sri Lanka Tours from Austria | Private Driver',
       description:

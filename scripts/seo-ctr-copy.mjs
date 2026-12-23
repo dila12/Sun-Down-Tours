@@ -205,6 +205,11 @@ export const SEO_CTR_COPY = {
       description: "Private Sri Lanka tours for UK travellers: chauffeur guided itineraries, flexible days, local team since 1992. Get a free quote for your trip.",
       keywords: "Sri Lanka holidays UK, private driver Sri Lanka, Sri Lanka tour from UK",
     },
+    marketAustraliaNZ: {
+      title: "Private Sri Lanka Tours from Australia and NZ",
+      description: "Private Sri Lanka tours from Australia and New Zealand: chauffeur guide, free ETA, flights from Melbourne and Sydney. Book direct and get a free quote.",
+      keywords: "Sri Lanka tours from Australia, Sri Lanka private tour Australia, Sri Lanka holiday packages Australia, Sri Lanka tours from New Zealand, private driver Sri Lanka",
+    },
   },
   de: {
     home: {
@@ -401,6 +406,11 @@ export const SEO_CTR_COPY = {
       title: "Sri Lanka Reisen aus UK | privat mit Fahrer",
       description: "Private Rundreisen für Gäste aus dem UK: mit Fahrer, flexible Tage, lokales Team seit 1992. Jetzt anfragen für Ihre Reise. Privater Chauffeur.",
       keywords: "Sri Lanka UK, Privatreise mit Fahrer, Tour aus Grossbritannien",
+    },
+    marketAustraliaNZ: {
+      title: "Sri Lanka Reise aus Australien und Neuseeland | Fahrer",
+      description: "Private Sri Lanka Rundreise für Reisende aus Australien und Neuseeland: Fahrer und Guide, kostenlose ETA, Flüge ab Melbourne und Sydney. Jetzt anfragen.",
+      keywords: "Sri Lanka Reise aus Australien, Sri Lanka Neuseeland Reise, privater Fahrer Sri Lanka",
     },
   },
   fr: {
@@ -599,6 +609,11 @@ export const SEO_CTR_COPY = {
       description: "Circuits privés pour voyageurs du Royaume-Uni: avec chauffeur, jours flexibles, équipe locale depuis 1992. Demandez un devis. Demandez un devis.",
       keywords: "Sri Lanka UK, circuit privé chauffeur, voyage depuis Royaume-Uni",
     },
+    marketAustraliaNZ: {
+      title: "Circuit Sri Lanka depuis l'Australie et la Nouvelle Zélande",
+      description: "Circuit privé au Sri Lanka depuis l'Australie et la Nouvelle Zélande : chauffeur guide, ETA gratuite, vols depuis Melbourne et Sydney. Devis gratuit.",
+      keywords: "circuit Sri Lanka depuis Australie, Sri Lanka Nouvelle Zélande, chauffeur privé Sri Lanka",
+    },
   },
   it: {
     home: {
@@ -795,6 +810,11 @@ export const SEO_CTR_COPY = {
       title: "Tour Sri Lanka dal Regno Unito | con autista",
       description: "Tour privati per viaggiatori dal Regno Unito: con autista, giorni flessibili, team locale dal 1992. Richiedi un preventivo gratuito. Pianifica con fiducia.",
       keywords: "Sri Lanka UK, tour privato autista, viaggio dal Regno Unito",
+    },
+    marketAustraliaNZ: {
+      title: "Tour Sri Lanka da Australia e Nuova Zelanda | Autista",
+      description: "Tour privato in Sri Lanka da Australia e Nuova Zelanda: autista guida, ETA gratuita, voli da Melbourne e Sydney. Prenota direttamente, preventivo gratuito.",
+      keywords: "tour Sri Lanka da Australia, Sri Lanka Nuova Zelanda, autista privato Sri Lanka",
     },
   },
   es: {
@@ -993,6 +1013,11 @@ export const SEO_CTR_COPY = {
       description: "Circuitos privados para viajeros del Reino Unido: con chofer, días flexibles, equipo local desde 1992. Pide un presupuesto. Planifica con confianza.",
       keywords: "Sri Lanka UK, circuito privado chofer, viaje desde Reino Unido",
     },
+    marketAustraliaNZ: {
+      title: "Viaje a Sri Lanka desde Australia y Nueva Zelanda",
+      description: "Circuito privado por Sri Lanka desde Australia y Nueva Zelanda: chofer guía, ETA gratuita, vuelos desde Melbourne y Sydney. Presupuesto gratis.",
+      keywords: "viaje Sri Lanka desde Australia, Sri Lanka Nueva Zelanda, chofer privado Sri Lanka",
+    },
   },
   pl: {
     home: {
@@ -1189,6 +1214,11 @@ export const SEO_CTR_COPY = {
       title: "Wycieczki Sri Lanka z UK | z kierowcą",
       description: "Prywatne wycieczki dla podróżnych z UK: z kierowcą, elastyczne dni, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę dzisiaj. Zapytaj o ofertę.",
       keywords: "Sri Lanka UK, wycieczka prywatna z kierowcą, podróż z Wielkiej Brytanii",
+    },
+    marketAustraliaNZ: {
+      title: "Wycieczka na Sri Lankę z Australii i Nowej Zelandii",
+      description: "Prywatna wycieczka po Sri Lance z Australii i Nowej Zelandii: kierowca przewodnik, bezpłatna ETA, loty z Melbourne i Sydney. Bezpłatna wycena.",
+      keywords: "wycieczka Sri Lanka z Australii, Sri Lanka Nowa Zelandia, prywatny kierowca Sri Lanka",
     },
   },
   ru: {
@@ -1387,6 +1417,11 @@ export const SEO_CTR_COPY = {
       description: "Частные туры для путешественников из UK: с водителем, гибкие дни, местная команда с 1992. Запросите бесплатный расчет. Встреча в аэропорту по запросу.",
       keywords: "Шри Ланка UK, частный тур с водителем, из Великобритании",
     },
+    marketAustraliaNZ: {
+      title: "Тур на Шри Ланку из Австралии и Новой Зеландии",
+      description: "Частный тур по Шри Ланке для путешественников из Австралии и Новой Зеландии: водитель гид, бесплатная ETA, рейсы из Мельбурна и Сиднея. Расчет бесплатно.",
+      keywords: "тур Шри Ланка из Австралии, Шри Ланка Новая Зеландия, частный водитель Шри Ланка",
+    },
   },
   nl: {
     home: {
@@ -1583,6 +1618,11 @@ export const SEO_CTR_COPY = {
       title: "Sri Lanka rondreis vanuit UK | met chauffeur",
       description: "Privé rondreizen voor reizigers uit het UK: met chauffeur, flexibele dagen, lokaal team sinds 1992. Vraag een gratis offerte. Plan met vertrouwen.",
       keywords: "Sri Lanka UK, privé rondreis chauffeur, vanuit Verenigd Koninkrijk",
+    },
+    marketAustraliaNZ: {
+      title: "Sri Lanka rondreis vanuit Australië en Nieuw Zeeland",
+      description: "Privé rondreis door Sri Lanka vanuit Australië en Nieuw Zeeland: chauffeur gids, gratis ETA, vluchten vanaf Melbourne en Sydney. Gratis offerte.",
+      keywords: "Sri Lanka rondreis vanuit Australië, Sri Lanka Nieuw Zeeland, privé chauffeur Sri Lanka",
     },
   },
 };

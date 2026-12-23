@@ -36,6 +36,7 @@ const EXPECTED_INDEX_LOCALES = {
   marketRussia: ['en', 'ru'],
   marketNetherlands: ['en', 'nl'],
   marketUK: ['en'],
+  marketAustraliaNZ: ['en'],
 };
 
 const configurationIssues = [];

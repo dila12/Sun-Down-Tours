@@ -1,0 +1,261 @@
+.about-intro {
+  background: #f7f9fa;
+}
+
+.about-photo {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(2, 45, 65, 0.18);
+  aspect-ratio: 4 / 5;
+  background: #e8eef1;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-text {
+  background: #fff;
+  border: 1px solid #e1e8ed;
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 8px 26px rgba(2, 45, 65, 0.07);
+}
+
+.about-eyebrow {
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.about-text h1 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #022d41;
+}
+
+.about-text p {
+  line-height: 1.8;
+  color: #3a4a54;
+}
+
+.about-minis img {
+  border-radius: 12px !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  width: 100%;
+}
+
+.about-features {
+  background: #f7f9fa;
+}
+
+.about-feature {
+  height: 100%;
+  background: #fff;
+  border: 1px solid #e1e8ed;
+  border-radius: 16px;
+  padding: 1.25rem;
+  gap: 1rem;
+  box-shadow: 0 6px 20px rgba(2, 45, 65, 0.06);
+}
+
+.about-feature__icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background: #022d41;
+  color: #fff;
+}
+
+.about-feature h3 {
+  color: #022d41;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.about-feature p {
+  color: #3a4a54;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.about-h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
+  color: #022d41;
+}
+
+.about-h2::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 0.7rem auto 1rem;
+  border-radius: 2px;
+  background: #c05305;
+}
+
+.about-why__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  margin-top: 2.5rem;
+}
+
+.about-card {
+  position: relative;
+  padding: 2.4rem 1.6rem 1.6rem;
+  background: #fff;
+  border: 1px solid #e1e8ed;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(2, 45, 65, 0.06);
+}
+
+.about-card__num {
+  position: absolute;
+  top: -18px;
+  left: 1.5rem;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #022d41;
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(2, 45, 65, 0.25);
+}
+
+.about-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #022d41;
+  margin-bottom: 0.7rem;
+}
+
+.about-card p {
+  margin: 0;
+  line-height: 1.75;
+  color: #3a4a54;
+}
+
+.about-details__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.about-panel {
+  padding: 1.6rem 1.8rem;
+  background: #fff;
+  border: 1px solid #e1e8ed;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(2, 45, 65, 0.05);
+}
+
+.about-panel--wide {
+  grid-column: 1 / -1;
+  background: #eef4f7;
+  border-left: 4px solid #022d41;
+}
+
+.about-panel h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #022d41;
+  margin-bottom: 0.7rem;
+}
+
+.about-panel h3::after {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 3px;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+  background: #c05305;
+}
+
+.about-panel p {
+  line-height: 1.75;
+  color: #3a4a54;
+}
+
+.about-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.about-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0.8rem;
+}
+
+.about-contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #022d41;
+}
+
+.about-contact i {
+  flex: 0 0 18px;
+  margin-top: 0.3rem;
+  text-align: center;
+  color: #c05305;
+}
+
+.about-contact span {
+  overflow-wrap: anywhere;
+}
+
+.about-note {
+  font-size: 0.88rem;
+  color: #5b6b75 !important;
+}
+
+.about-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+.about-pills a {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border: 1px solid #d9e3ea;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.about-pills a:hover {
+  background: #022d41;
+  color: #fff;
+}
+
+@media (max-width: 991.98px) {
+  .about-why__grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .about-details__grid {
+    grid-template-columns: 1fr;
+  }
+  .about-text {
+    padding: 1.5rem;
+  }
+}

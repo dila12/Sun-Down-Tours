@@ -33,6 +33,7 @@ export const GUIDE_PAGE_IDS = [
   'guideLuxuryTours',
   'guideAirportTransfers',
   'marketUK',
+  'marketAustraliaNZ',
   'marketGermany',
   'marketFrance',
   'marketItaly',
@@ -135,6 +136,11 @@ export const GUIDE_HUB_CARDS: GuideHubCardMeta[] = [
     pageId: 'marketUK',
     image: 'assets/img/tour-galleries/seven-day/10.webp',
     imageAlt: 'Sri Lanka holidays from the UK with a private chauffeur guide',
+  },
+  {
+    pageId: 'marketAustraliaNZ',
+    image: 'assets/img/package-3.webp',
+    imageAlt: 'Australian and New Zealand family meeting an elephant on a private Sri Lanka tour',
   },
   {
     pageId: 'marketGermany',

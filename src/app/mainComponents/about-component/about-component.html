@@ -13,28 +13,28 @@
 </div>
 
 <!-- About Start -->
-<div class="container-fluid py-5">
-    <div class="container pt-5">
+<div class="container-fluid py-5 about-intro">
+    <div class="container pt-4">
         <div class="row">
             <!-- Image Section -->
-            <div class="col-lg-5" style="min-height: 400px;">
-                <div class="position-relative h-100">
-                    <img class="position-absolute w-100 h-80" src="assets/img/7dayschange/Greece-5.jpeg"
-                        style="object-fit: cover;" [alt]="'about.title' | t">
+            <div class="col-lg-5 mb-4 mb-lg-0">
+                <div class="about-photo">
+                    <img src="assets/img/mainpage/about-sigiriya-elephant.webp" width="736" height="920"
+                        loading="eager" decoding="async" [alt]="'about.title' | t">
                 </div>
             </div>
 
             <!-- Text Section -->
             <div class="col-lg-6 pb-lg-5">
-                <div class="about-text bg-white  p-lg-5 my-lg-5">
-                    <h6 class="text-primary text-uppercase" style="letter-spacing: 5px;">{{ 'about.eyebrow' | t }}</h6>
+                <div class="about-text">
+                    <h6 class="about-eyebrow text-primary text-uppercase">{{ 'about.eyebrow' | t }}</h6>
                     <h1 class="mb-3">{{ 'about.title' | t }}</h1>
 
                     <p>{{ 'about.p1' | t }}</p>
 
                     <p>{{ 'about.p2' | t }}</p>
 
-                    <div class="row mb-4">
+                    <div class="row mb-4 about-minis">
                         <div class="col-6">
                             <img class="img-fluid rounded" src="assets/img/tour-galleries/seven-day/07.jpg"
                                 [alt]="'about.features.f1Title' | t">
@@ -58,15 +58,14 @@
 <!-- About End -->
 
 <!-- Feature End -->
-<div class="container-fluid pb-5" itemscope itemtype="https://schema.org/TravelAgency">
+<div class="container-fluid pb-5 about-features" itemscope itemtype="https://schema.org/TravelAgency">
     <div class="container pb-5">
         <div class="row">
 
             <!-- Competitive Pricing -->
-            <div class="col-md-4">
-                <div class="d-flex mb-4 mb-lg-0">
-                    <div class="d-flex flex-shrink-0 align-items-center justify-content-center bg-primary mr-3"
-                        style="height: 100px; width: 100px;">
+            <div class="col-md-4 mb-3 mb-md-0">
+                <div class="d-flex about-feature">
+                    <div class="d-flex flex-shrink-0 align-items-center justify-content-center about-feature__icon">
                         <i class="fa fa-2x fa-money-check-alt text-white"></i>
                     </div>
                     <div class="d-flex flex-column">
@@ -77,10 +76,9 @@
             </div>
 
             <!-- Best Services -->
-            <div class="col-md-4">
-                <div class="d-flex mb-4 mb-lg-0">
-                    <div class="d-flex flex-shrink-0 align-items-center justify-content-center bg-primary mr-3"
-                        style="height: 100px; width: 100px;">
+            <div class="col-md-4 mb-3 mb-md-0">
+                <div class="d-flex about-feature">
+                    <div class="d-flex flex-shrink-0 align-items-center justify-content-center about-feature__icon">
                         <i class="fa fa-2x fa-award text-white"></i>
                     </div>
                     <div class="d-flex flex-column">
@@ -91,10 +89,9 @@
             </div>
 
             <!-- Sri Lankan Hospitality -->
-            <div class="col-md-4">
-                <div class="d-flex mb-4 mb-lg-0">
-                    <div class="d-flex flex-shrink-0 align-items-center justify-content-center bg-primary mr-3"
-                        style="height: 100px; width: 100px;">
+            <div class="col-md-4 mb-3 mb-md-0">
+                <div class="d-flex about-feature">
+                    <div class="d-flex flex-shrink-0 align-items-center justify-content-center about-feature__icon">
                         <i class="fa fa-2x fa-globe text-white"></i>
                     </div>
                     <div class="d-flex flex-column">
@@ -108,52 +105,67 @@
     </div>
 </div>
 
-<section class="container py-5" aria-labelledby="why-choose-heading">
+<section class="container py-5 about-why" aria-labelledby="why-choose-heading">
   <div class="text-center mb-4">
-    <h2 id="why-choose-heading" class="h3">{{ 'about.whyTitle' | t }}</h2>
+    <h2 id="why-choose-heading" class="about-h2">{{ 'about.whyTitle' | t }}</h2>
     <p class="mx-auto" style="max-width: 720px;">{{ 'about.whyIntro' | t }}</p>
   </div>
-  <div class="row g-4">
-    <div class="col-md-4">
-      <h3 class="h5 text-primary">{{ 'about.why1Title' | t }}</h3>
+  <div class="about-why__grid">
+    <article class="about-card">
+      <span class="about-card__num">1</span>
+      <h3>{{ 'about.why1Title' | t }}</h3>
       <p>{{ 'about.why1Body' | t }}</p>
-    </div>
-    <div class="col-md-4">
-      <h3 class="h5 text-primary">{{ 'about.why2Title' | t }}</h3>
+    </article>
+    <article class="about-card">
+      <span class="about-card__num">2</span>
+      <h3>{{ 'about.why2Title' | t }}</h3>
       <p>{{ 'about.why2Body' | t }}</p>
-    </div>
-    <div class="col-md-4">
-      <h3 class="h5 text-primary">{{ 'about.why3Title' | t }}</h3>
+    </article>
+    <article class="about-card">
+      <span class="about-card__num">3</span>
+      <h3>{{ 'about.why3Title' | t }}</h3>
       <p>{{ 'about.why3Body' | t }}</p>
-    </div>
+    </article>
   </div>
 </section>
 
 <app-home-team-section />
 
-<section class="container py-5 border-top">
-  <div class="row">
-    <div class="col-lg-10 mx-auto">
-      <h3 class="h5">{{ 'about.driversTitle' | t }}</h3>
+<section class="container py-5 about-details">
+  <div class="about-details__grid">
+    <article class="about-panel">
+      <h3>{{ 'about.driversTitle' | t }}</h3>
       <p>{{ 'about.driversBody' | t }}</p>
-      <h3 class="h5 mt-4">{{ 'about.hqTitle' | t }}</h3>
+    </article>
+    <article class="about-panel about-panel--hq">
+      <h3>{{ 'about.hqTitle' | t }}</h3>
       <p>{{ 'about.hqBody' | t }}</p>
-      <p class="mb-1"><strong>{{ address }}</strong></p>
-      <p class="mb-1">{{ phoneDisplay }} · {{ email }}</p>
-      <p class="small text-muted">{{ hoursNote }}</p>
-      <h3 class="h5 mt-4">{{ 'about.successTitle' | t }}</h3>
+      <ul class="about-contact">
+        <li><i class="fa fa-map-marker-alt"></i><span>{{ address }}</span></li>
+        <li><i class="fa fa-phone-alt"></i><span>{{ phoneDisplay }}</span></li>
+        <li><i class="fa fa-envelope"></i><span>{{ email }}</span></li>
+      </ul>
+      <p class="about-note">{{ hoursNote }}</p>
+    </article>
+    <article class="about-panel">
+      <h3>{{ 'about.successTitle' | t }}</h3>
       <p>{{ 'about.successBody' | t }}</p>
-      <p>
+      <div class="about-pills">
         <a [href]="tripadvisorUrl" target="_blank" rel="noopener noreferrer">TripAdvisor</a>
-        ·
         <a [routerLink]="path('home')">Homepage reviews</a>
-      </p>
-      <h3 class="h5 mt-4">{{ 'about.partnershipsTitle' | t }}</h3>
+      </div>
+    </article>
+    <article class="about-panel">
+      <h3>{{ 'about.partnershipsTitle' | t }}</h3>
       <p>{{ 'about.partnershipsBody' | t }}</p>
-      <p><a [routerLink]="path('restaurants')">Sundown Beach Restaurant</a></p>
-      <h3 class="h5 mt-4">{{ 'about.credentialsTitle' | t }}</h3>
+      <div class="about-pills">
+        <a [routerLink]="path('restaurants')">Sundown Beach Restaurant</a>
+      </div>
+    </article>
+    <article class="about-panel about-panel--wide">
+      <h3>{{ 'about.credentialsTitle' | t }}</h3>
       <p>{{ 'about.credentialsBody' | t }}</p>
-    </div>
+    </article>
   </div>
 </section>
 

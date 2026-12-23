@@ -175,15 +175,15 @@
     <router-outlet></router-outlet>
 </main>
 <!-- Footer Start -->
-<div class="container-fluid bg-primary text-white py-5 px-sm-3 px-lg-5" style="margin-top: 90px;">
-    <div class="row pt-5">
+<div class="container-fluid bg-primary text-white site-footer px-sm-3 px-lg-5">
+    <div class="row site-footer__row">
         <div class="col-lg-3 col-md-6">
             <a class="navbar-brand">
                 <p class="footer-brand mb-0"><span class="text-white">{{ 'common.brand.short' | t }}</span></p>
             </a>
             <p>{{ 'common.footer.tagline' | t }}</p>
-            <p class="footer-subheading text-white text-uppercase mt-4 mb-3" style="letter-spacing: 5px; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.75rem;">{{ 'common.footer.followUs' | t }}</p>
-            <div class="d-flex justify-content-start">
+            <p class="footer-subheading text-white text-uppercase mt-4 mb-3">{{ 'common.footer.followUs' | t }}</p>
+            <div class="d-flex justify-content-start footer-social">
                 <a class="btn btn-square mr-2 text-white"
                     href="https://www.facebook.com/profile.php?id=61563992655756" target="_blank" rel="noopener noreferrer"
                     [attr.aria-label]="'common.a11y.facebook' | t">
@@ -227,8 +227,8 @@
             </div>
         </div>
         <div class="col-lg-3 col-md-6 mb-5">
-            <h3 class="footer-heading text-white text-uppercase mb-4" style="letter-spacing: 5px;">{{ 'common.footer.servicesTitle' | t }}</h3>
-            <div class="d-flex flex-column justify-content-start">
+            <h3 class="footer-heading text-white text-uppercase mb-4">{{ 'common.footer.servicesTitle' | t }}</h3>
+            <div class="d-flex flex-column justify-content-start footer-links">
                 <a class="text-white mb-2" [routerLink]="path('about')"><i class="fa fa-angle-right mr-2"></i>{{ 'common.nav.about' | t }}</a>
                 <a class="text-white mb-2" [routerLink]="path('destinations')"><i
                         class="fa fa-angle-right mr-2"></i>{{ 'common.footer.destination' | t }}</a>
@@ -244,9 +244,9 @@
                         class="fa fa-angle-right mr-2"></i>{{ 'testimonials.breadcrumb' | t }}</a>
             </div>
         </div>
-        <div class="col-lg-3 col-md-6 mb-5">
-            <h3 class="footer-heading text-white text-uppercase mb-4" style="letter-spacing: 5px;">{{ 'common.footer.quickMenuTitle' | t }}</h3>
-            <div class="d-flex flex-column justify-content-start">
+        <div class="col-lg-2 col-md-6 mb-5">
+            <h3 class="footer-heading text-white text-uppercase mb-4">{{ 'common.footer.quickMenuTitle' | t }}</h3>
+            <div class="d-flex flex-column justify-content-start footer-links">
                 <a class="text-white mb-2" [routerLink]="path('tours')"><i
                         class="fa fa-angle-right mr-2"></i>{{ 'common.footer.dayTours' | t }}</a>
                 <a class="text-white mb-2" [routerLink]="path('tours')"><i
@@ -257,28 +257,15 @@
                         class="fa fa-angle-right mr-2"></i>{{ 'common.footer.packages' | t }}</a>
             </div>
         </div>
-        <div class="col-lg-3 col-md-6 mb-5">
-            <h3 class="footer-heading text-white text-uppercase mb-4" style="letter-spacing: 5px;">{{ 'common.footer.contactTitle' | t }}</h3>
-            <p><i class="fa fa-map-marker-alt mr-2"></i> {{ siteAddress }}</p>
-            <p><i class="fa fa-phone-alt mr-2"></i>{{ sitePhone }}</p>
-            <p><i class="fa fa-envelope mr-2"></i>{{ siteEmail }}</p>
-            <p class="footer-subheading text-white text-uppercase mt-4 mb-3" style="letter-spacing: 5px; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.75rem;">{{ 'common.footer.newsletter' | t }}</p>
-            <div class="w-100">
-                <div class="input-group">
-                    <label for="newsletter-email" class="sr-only">{{ 'common.footer.emailPlaceholder' | t }}</label>
-                    <input id="newsletter-email" type="email" class="form-control border-light" style="padding: 25px;"
-                        [placeholder]="'common.footer.emailPlaceholder' | t" autocomplete="email">
-                    <div class="input-group-append">
-                        <button type="button" [routerLink]="path('contact')" class="btn btn-primary px-3"
-                            [attr.aria-label]="'common.a11y.newsletterSubmit' | t">{{ 'common.cta.signUp' | t }}</button>
-                    </div>
-                </div>
-            </div>
+        <div class="col-lg-4 col-md-6 mb-5">
+            <h3 class="footer-heading text-white text-uppercase mb-4">{{ 'common.footer.contactTitle' | t }}</h3>
+            <p class="footer-contact"><i class="fa fa-map-marker-alt"></i><span>{{ siteAddress }}</span></p>
+            <p class="footer-contact"><i class="fa fa-phone-alt"></i><a class="text-white" href="tel:{{ sitePhone }}">{{ sitePhone }}</a></p>
+            <p class="footer-contact"><i class="fa fa-envelope"></i><a class="text-white" href="mailto:{{ siteEmail }}">{{ siteEmail }}</a></p>
         </div>
     </div>
 </div>
-<div class="container-fluid bg-dark text-white border-top py-4 px-sm-3 px-md-5"
-    style="border-color: rgba(256, 256, 256, .1) !important;">
+<div class="container-fluid bg-dark text-white site-footer-bottom px-sm-3 px-md-5">
     <div class="row">
         <div class="col-lg-6 text-center text-md-left mb-3 mb-md-0">
             <p class="m-0 text-white">Copyright &copy; <a [routerLink]="path('home')" class="text-white">{{ 'common.brand.short' | t }}</a>. {{ 'common.footer.rights' | t }}

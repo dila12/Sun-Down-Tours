@@ -1169,6 +1169,11 @@ export const pl: Dict = {
         'Prywatne wycieczki dla podróżnych z UK: z kierowcą, elastyczne dni, lokalny zespół od 1992. Zapytaj o bezpłatna ofertę dzisiaj. Zapytaj o ofertę.',
       keywords: 'Sri Lanka UK, wycieczka prywatna z kierowcą, podróż z Wielkiej Brytanii',
     },
+    marketAustraliaNZ: {
+      title: "Wycieczka na Sri Lankę z Australii i Nowej Zelandii",
+      description: "Prywatna wycieczka po Sri Lance z Australii i Nowej Zelandii: kierowca przewodnik, bezpłatna ETA, loty z Melbourne i Sydney. Bezpłatna wycena.",
+      keywords: "wycieczka Sri Lanka z Australii, Sri Lanka Nowa Zelandia, prywatny kierowca Sri Lanka",
+    },
     marketAustria: {
       title: 'Sri Lanka z Austrii | Prywatna wycieczka',
       description:

@@ -365,6 +365,17 @@
       "statusCode": 308
     },
     {
+      "source": "/de/reisefuehrer/sri-lanka-reisen-aus-australien-neuseeland",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 308
+    },
+    {
       "source": "/de/restaurants-in-sri-lanka",
       "has": [
         {
@@ -739,6 +750,17 @@
       "statusCode": 308
     },
     {
+      "source": "/es/guias/circuitos-sri-lanka-desde-australia-nueva-zelanda",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 308
+    },
+    {
       "source": "/es/kandy-day-tour",
       "has": [
         {
@@ -1110,6 +1132,17 @@
         }
       ],
       "destination": "https://www.sundowntours.com/fr/excursion-galle-journee",
+      "statusCode": 308
+    },
+    {
+      "source": "/fr/guides/circuits-sri-lanka-depuis-australie-nouvelle-zelande",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
       "statusCode": 308
     },
     {
@@ -1517,6 +1550,17 @@
         }
       ],
       "destination": "https://www.sundowntours.com/it/escursione-giornaliera-galle",
+      "statusCode": 308
+    },
+    {
+      "source": "/it/guide/tour-sri-lanka-da-australia-nuova-zelanda",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
       "statusCode": 308
     },
     {
@@ -1949,6 +1993,17 @@
       "statusCode": 308
     },
     {
+      "source": "/nl/reisgidsen/sri-lanka-reizen-vanuit-australie-nieuw-zeeland",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 308
+    },
+    {
       "source": "/nl/restaurants-in-sri-lanka",
       "has": [
         {
@@ -2353,6 +2408,17 @@
         }
       ],
       "destination": "https://www.sundowntours.com/pl/polityka-prywatnosci",
+      "statusCode": 308
+    },
+    {
+      "source": "/pl/przewodniki/wycieczki-sri-lanka-z-australii-nowej-zelandii",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
       "statusCode": 308
     },
     {
@@ -2793,6 +2859,17 @@
         }
       ],
       "destination": "https://www.sundowntours.com/ru/politika-konfidencialnosti",
+      "statusCode": 308
+    },
+    {
+      "source": "/ru/putevoditel/tury-shri-lanka-iz-avstralii-novoy-zelandii",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
       "statusCode": 308
     },
     {
@@ -3349,6 +3426,11 @@
       "permanent": true
     },
     {
+      "source": "/de/reisefuehrer/sri-lanka-reisen-aus-australien-neuseeland",
+      "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
       "source": "/de/restaurants-in-sri-lanka",
       "destination": "/de/wo-essen-sri-lanka",
       "permanent": true
@@ -3519,6 +3601,11 @@
       "permanent": true
     },
     {
+      "source": "/es/guias/circuitos-sri-lanka-desde-australia-nueva-zelanda",
+      "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
       "source": "/es/kandy-day-tour",
       "destination": "/es/excursion-kandy-un-dia",
       "permanent": true
@@ -3687,6 +3774,11 @@
       "source": "/fr/galle-day-tour",
       "destination": "/fr/excursion-galle-journee",
       "permanent": true
+    },
+    {
+      "source": "/fr/guides/circuits-sri-lanka-depuis-australie-nouvelle-zelande",
+      "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
     },
     {
       "source": "/fr/kandy-day-tour",
@@ -3872,6 +3964,11 @@
       "source": "/it/galle-day-tour",
       "destination": "/it/escursione-giornaliera-galle",
       "permanent": true
+    },
+    {
+      "source": "/it/guide/tour-sri-lanka-da-australia-nuova-zelanda",
+      "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
     },
     {
       "source": "/it/guides/osservazione-balene-sri-lanka",
@@ -4069,6 +4166,11 @@
       "permanent": true
     },
     {
+      "source": "/nl/reisgidsen/sri-lanka-reizen-vanuit-australie-nieuw-zeeland",
+      "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
       "source": "/nl/restaurants-in-sri-lanka",
       "destination": "/nl/waar-eten-sri-lanka",
       "permanent": true
@@ -4252,6 +4354,11 @@
       "source": "/pl/privacy-policy",
       "destination": "/pl/polityka-prywatnosci",
       "permanent": true
+    },
+    {
+      "source": "/pl/przewodniki/wycieczki-sri-lanka-z-australii-nowej-zelandii",
+      "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
     },
     {
       "source": "/pl/restaurants-in-sri-lanka",
@@ -4452,6 +4559,11 @@
       "source": "/ru/privacy-policy",
       "destination": "/ru/politika-konfidencialnosti",
       "permanent": true
+    },
+    {
+      "source": "/ru/putevoditel/tury-shri-lanka-iz-avstralii-novoy-zelandii",
+      "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
     },
     {
       "source": "/ru/restaurants-in-sri-lanka",
