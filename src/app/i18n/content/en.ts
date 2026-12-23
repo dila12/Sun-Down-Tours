@@ -1041,7 +1041,7 @@ export const en: Dict = {
       title: 'Sri Lanka Safari Guide | Yala, Udawalawe and Jeep Tips',
       description:
         'Plan a jeep safari in Sri Lanka: Yala vs Udawalawe, booking tips, park fees and what to expect on a morning or afternoon game drive.',
-      keywords: 'Sri Lanka safari, Yala safari, Udawalawe jeep safari, safari booking tips',
+      keywords: 'Sri Lanka safari, safari in Sri Lanka, Yala safari, Wilpattu safari, Udawalawe jeep safari, Sri Lanka safari cost',
     },
     guideBeaches: {
       title: 'Sri Lanka Beaches | Mirissa, Hiriketiya and East Coast',
@@ -1310,7 +1310,7 @@ export const en: Dict = {
       title: 'Sri Lanka in August | Weather, East Coast and Triangle',
       description:
         'Sri Lanka in August: southwest monsoon vs east coast, Sigiriya and Kandy Perahera timing, Yala safari notes and private itinerary ideas for European travellers.',
-      keywords: 'sri lanka in august, weather in Sri Lanka August, August Sri Lanka holiday',
+      keywords: 'sri lanka weather august, sri lanka in august, August Sri Lanka holiday, east coast Sri Lanka August',
     },
     monthSeptember: {
       title: 'Sri Lanka in September | Weather and Travel Tips',

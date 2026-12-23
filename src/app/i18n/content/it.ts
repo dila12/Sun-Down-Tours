@@ -796,7 +796,7 @@ export const it: Dict = {
 
   seo: {
     home: {
-      title: 'Tour privato Sri Lanka con autista | 5-10 giorni',
+      title: 'Tour privati Sri Lanka con autista | Giri da 5 a 10 giorni',
       description:
         'Tour privati Sri Lanka con autista per viaggiatori europei. Itinerari da 5 a 10 giorni con autista locale. Team dal 1992. Richiedi un preventivo.',
       keywords: 'tour privato Sri Lanka, autista privato, itinerario Sri Lanka',
@@ -958,7 +958,7 @@ export const it: Dict = {
       keywords: 'visto Sri Lanka, ETA Sri Lanka, ingresso Europa, documenti viaggio',
     },
     guidePrivateDriver: {
-      title: 'Autista privato Sri Lanka | Guida pratica',
+      title: 'Autista privato Sri Lanka | Tour con autista: guida',
       description:
         'Cosa include un autista privato in Sri Lanka: veicolo, ritmo, hotel e abitudini degli ospiti europei. Richiedi un preventivo. Pianifica con fiducia.',
       keywords: 'autista privato Sri Lanka, guida con autista, tour con autista',

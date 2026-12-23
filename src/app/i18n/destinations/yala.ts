@@ -70,6 +70,10 @@ export const YALA_DEST: ArticleContent = {
         a: 'Yala is roughly 4 to 5 hours by road from Colombo and about 2 hours from the south coast beaches around Mirissa, making it a natural stop on a beach and safari itinerary rather than a standalone day trip from the capital.',
       },
       {
+        q: 'How much does a Yala safari cost?',
+        a: 'Expect two parts: the jeep, usually around USD 30 to 70 for a half day private jeep that seats up to 6, and the foreign visitor park ticket of roughly USD 35 to 45 per adult including taxes and fees. Full day safaris cost more. On our private tours we book the jeep, tracker and entry time for you, so there is nothing to arrange at the gate.',
+      },
+      {
         q: 'What should I wear and bring on a Yala safari?',
         a: 'Neutral, muted colours, a hat, sunscreen, and closed shoes for early cold mornings and dusty roads. Binoculars and a zoom lens matter far more than trying to get physically close to any animal.',
       },
