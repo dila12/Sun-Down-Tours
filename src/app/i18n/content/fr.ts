@@ -1192,6 +1192,11 @@ export const fr: Dict = {
       description: "Circuit privé au Sri Lanka depuis l'Australie et la Nouvelle Zélande : chauffeur guide, ETA gratuite, vols depuis Melbourne et Sydney. Devis gratuit.",
       keywords: "circuit Sri Lanka depuis Australie, Sri Lanka Nouvelle Zélande, chauffeur privé Sri Lanka",
     },
+    marketJapan: {
+      title: 'Circuits Sri Lanka depuis le Japon | Chauffeur privé',
+      description: 'Circuits privés au Sri Lanka depuis le Japon : vol direct Narita, ETA gratuite, chauffeur guide. Réservez en direct et obtenez un devis gratuit.',
+      keywords: 'circuit Sri Lanka depuis le Japon, vol Japon Sri Lanka, chauffeur privé Sri Lanka',
+    },
     marketAustria: {
       title: 'Voyage Sri Lanka depuis l’Autriche | Chauffeur privé',
       description:

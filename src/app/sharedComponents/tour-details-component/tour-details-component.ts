@@ -158,6 +158,7 @@ export class TourDetailsComponent implements OnInit, OnDestroy {
     pl: { quote: 'Bezpłatna wycena', wa: 'Napisz na WhatsApp' },
     ru: { quote: 'Бесплатный расчёт', wa: 'Написать в WhatsApp' },
     nl: { quote: 'Gratis offerte', wa: 'Chat via WhatsApp' },
+    ja: { quote: '無料でお見積もり', wa: 'WhatsAppで相談' },
   };
 
   get heroQuoteLabel(): string {

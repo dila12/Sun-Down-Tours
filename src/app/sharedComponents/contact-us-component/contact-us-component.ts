@@ -82,8 +82,24 @@ export class ContactUsComponent {
   readonly phoneDisplay = SITE_PHONE_DISPLAY;
   readonly phoneTel = SITE_PHONE_E164;
   readonly email = SITE_EMAIL;
-  readonly hoursLabel = SITE_HOURS_LABEL;
-  readonly hoursNote = SITE_HOURS_NOTE;
+  get hoursLabel(): string {
+    return this.i18n.locale() === 'ja' ? '8:00から20:00、年中無休' : SITE_HOURS_LABEL;
+  }
+  get hoursNote(): string {
+    return this.i18n.locale() === 'ja'
+      ? '営業時間は8:00から20:00（スリランカ時間）です。WhatsAppのメッセージは、いつでも歓迎します。通常は数時間以内にお返事します。'
+      : SITE_HOURS_NOTE;
+  }
+
+  /** Country names in the page language (Japanese uses the browser region names). */
+  countryName(c: DialCountry): string {
+    if (this.i18n.locale() !== 'ja') return c.name;
+    try {
+      return new Intl.DisplayNames(['ja'], { type: 'region' }).of(c.code) || c.name;
+    } catch {
+      return c.name;
+    }
+  }
   readonly whatsappUrl = SITE_WHATSAPP_URL;
   readonly tripadvisorUrl = SITE_TRIPADVISOR_URL;
   readonly mapsLinkUrl = SITE_MAPS_LINK_URL;

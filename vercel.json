@@ -79,7 +79,18 @@
       "statusCode": 308
     },
     {
-      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|ja|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)",
+      "source": "/ja/",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja",
+      "statusCode": 308
+    },
+    {
+      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)",
       "has": [
         {
           "type": "host",
@@ -90,7 +101,7 @@
       "statusCode": 308
     },
     {
-      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|ja|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)/",
+      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)/",
       "has": [
         {
           "type": "host",
@@ -101,7 +112,7 @@
       "statusCode": 308
     },
     {
-      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|ja|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)/:path*",
+      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)/:path*",
       "has": [
         {
           "type": "host",
@@ -373,6 +384,17 @@
         }
       ],
       "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 308
+    },
+    {
+      "source": "/de/reisefuehrer/sri-lanka-reisen-aus-japan",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 308
     },
     {
@@ -761,6 +783,17 @@
       "statusCode": 308
     },
     {
+      "source": "/es/guias/circuitos-sri-lanka-desde-japon",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-japan",
+      "statusCode": 308
+    },
+    {
       "source": "/es/kandy-day-tour",
       "has": [
         {
@@ -1143,6 +1176,17 @@
         }
       ],
       "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 308
+    },
+    {
+      "source": "/fr/guides/circuits-sri-lanka-depuis-japon",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 308
     },
     {
@@ -1564,6 +1608,17 @@
       "statusCode": 308
     },
     {
+      "source": "/it/guide/tour-sri-lanka-dal-giappone",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-japan",
+      "statusCode": 308
+    },
+    {
       "source": "/it/guides/osservazione-balene-sri-lanka",
       "has": [
         {
@@ -1784,6 +1839,589 @@
       "statusCode": 308
     },
     {
+      "source": "/ja/10-day-sri-lanka-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/10nichikan-sri-lanka-kashikiri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/2-day-ella-kandy-private-tour-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/2nichikan-ella-kandy-kashikiri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/2-day-ella-yala-private-tour-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/2nichikan-ella-yala-kashikiri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/4-day-sri-lanka-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/4nichikan-sri-lanka-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/5-day-sri-lanka-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/5nichikan-sri-lanka-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/6-day-sri-lanka-private-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/6nichikan-sri-lanka-kashikiri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/7-cay-sri-lanka-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/7nichikan-sri-lanka-kashikiri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/7-day-sri-lanka-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/7nichikan-sri-lanka-kashikiri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/8-day-sri-lanka-private-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/8nichikan-sri-lanka-kashikiri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/best-time-to-visit-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/besuto-shiizun",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/booking-policy",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/booking-policy",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/booking-success",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/yoyaku-kanryo",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/cancellation-policy",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/kyanseru-porishi",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/colombo-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/colombo-kankou",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/customer-testimonials",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/okyakusama-no-koe",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/dambulla-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/dambulla-kankou",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/destinations-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/kankouchi",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/ella-day-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ella-nichigaeri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/ella-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ella-kankou",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/galle-day-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/galle-nichigaeri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/galle-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/galle-kankou",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/kandy-day-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/kandy-nichigaeri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/kandy-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/kandy-kankou",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/privacy-policy",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/privacy-policy",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/restaurants-in-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/restaurants-in-sri-lanka",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sigiriya-day-tour",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/sigiriya-nichigaeri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sigiriya-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/sigiriya-kankou",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-beaches-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/biichi",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-budget-travel-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/ryokou-hiyou",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-food-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/ryouri-gaido",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-packing-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/mochimono",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-private-driver-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/senyousha-doraibaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-safari-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/safari",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-safety-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/chian-anzen",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-tea-country-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/kocha-no-sanchi",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-travel-guides",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-visa-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/nyuukoku-joken-eta",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/sri-lanka-wildlife-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/ryokou-gaido/yasei-doubutsu",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/terms-of-service",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/terms-of-service",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/tours",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/sri-lanka-kashikiri-tsuaa",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-austria",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-austria",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-france",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-france",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-germany",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-germany",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-italy",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-italy",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-netherlands",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-netherlands",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-poland",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-poland",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-russia",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-russia",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-spain",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-spain",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-switzerland",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-switzerland",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-uk",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-uk",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/welligama-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/weligama-kankou",
+      "statusCode": 308
+    },
+    {
+      "source": "/ja/yala-sri-lanka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/ja/yala-kankou",
+      "statusCode": 308
+    },
+    {
       "source": "/nl/10-day-sri-lanka-tour",
       "has": [
         {
@@ -2001,6 +2639,17 @@
         }
       ],
       "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 308
+    },
+    {
+      "source": "/nl/reisgidsen/sri-lanka-reizen-vanuit-japan",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 308
     },
     {
@@ -2419,6 +3068,17 @@
         }
       ],
       "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 308
+    },
+    {
+      "source": "/pl/przewodniki/wycieczki-sri-lanka-z-japonii",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 308
     },
     {
@@ -2873,6 +3533,17 @@
       "statusCode": 308
     },
     {
+      "source": "/ru/putevoditel/tury-shri-lanka-iz-yaponii",
+      "has": [
+        {
+          "type": "host",
+          "value": "sundowntours.com"
+        }
+      ],
+      "destination": "https://www.sundowntours.com/travel-guides/sri-lanka-tours-from-japan",
+      "statusCode": 308
+    },
+    {
       "source": "/ru/restaurants-in-sri-lanka",
       "has": [
         {
@@ -3291,22 +3962,22 @@
       "statusCode": 308
     },
     {
-      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|ja|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)",
+      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|ja|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)/",
+      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)/",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|ja|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)/:path*",
+      "source": "/:code(aa|ab|ae|af|ak|am|an|ar|as|av|ay|az|ba|be|bg|bh|bi|bm|bn|bo|br|bs|ca|ce|ch|co|cr|cs|cu|cv|cy|da|dv|dz|ee|el|en|eo|et|eu|fa|ff|fi|fj|fo|fy|ga|gd|gl|gn|gu|gv|ha|he|hi|ho|hr|ht|hu|hy|hz|ia|id|ie|ig|ii|ik|io|is|iu|jv|ka|kg|ki|kj|kk|kl|km|kn|ko|kr|ks|ku|kv|kw|ky|la|lb|lg|li|ln|lo|lt|lu|lv|mg|mh|mi|mk|ml|mn|mr|ms|mt|my|na|nb|nd|ne|ng|nn|no|nr|nv|ny|oc|oj|om|or|os|pa|pi|ps|pt|qu|rm|rn|ro|rw|sa|sc|sd|se|sg|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|ty|ug|uk|ur|uz|ve|vi|vo|wa|wo|xh|yi|yo|za|zh|zu)/:path*",
       "destination": "/:path*",
       "permanent": true
     },
     {
-      "source": "/:locale(de|fr|it|es|pl|ru|nl)/",
+      "source": "/:locale(de|fr|it|es|pl|ru|nl|ja)/",
       "destination": "/:locale",
       "permanent": true
     },
@@ -3428,6 +4099,11 @@
     {
       "source": "/de/reisefuehrer/sri-lanka-reisen-aus-australien-neuseeland",
       "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/reisefuehrer/sri-lanka-reisen-aus-japan",
+      "destination": "/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 301
     },
     {
@@ -3606,6 +4282,11 @@
       "statusCode": 301
     },
     {
+      "source": "/es/guias/circuitos-sri-lanka-desde-japon",
+      "destination": "/travel-guides/sri-lanka-tours-from-japan",
+      "statusCode": 301
+    },
+    {
       "source": "/es/kandy-day-tour",
       "destination": "/es/excursion-kandy-un-dia",
       "permanent": true
@@ -3778,6 +4459,11 @@
     {
       "source": "/fr/guides/circuits-sri-lanka-depuis-australie-nouvelle-zelande",
       "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/guides/circuits-sri-lanka-depuis-japon",
+      "destination": "/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 301
     },
     {
@@ -3971,6 +4657,11 @@
       "statusCode": 301
     },
     {
+      "source": "/it/guide/tour-sri-lanka-dal-giappone",
+      "destination": "/travel-guides/sri-lanka-tours-from-japan",
+      "statusCode": 301
+    },
+    {
       "source": "/it/guides/osservazione-balene-sri-lanka",
       "destination": "/travel-guides/sri-lanka-whale-watching",
       "permanent": true
@@ -4071,6 +4762,271 @@
       "permanent": true
     },
     {
+      "source": "/ja/10-day-sri-lanka-tour",
+      "destination": "/ja/10nichikan-sri-lanka-kashikiri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/2-day-ella-kandy-private-tour-sri-lanka",
+      "destination": "/ja/2nichikan-ella-kandy-kashikiri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/2-day-ella-yala-private-tour-sri-lanka",
+      "destination": "/ja/2nichikan-ella-yala-kashikiri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/4-day-sri-lanka-tour",
+      "destination": "/ja/4nichikan-sri-lanka-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/5-day-sri-lanka-tour",
+      "destination": "/ja/5nichikan-sri-lanka-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/6-day-sri-lanka-private-tour",
+      "destination": "/ja/6nichikan-sri-lanka-kashikiri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/7-cay-sri-lanka-tour",
+      "destination": "/ja/7nichikan-sri-lanka-kashikiri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/7-day-sri-lanka-tour",
+      "destination": "/ja/7nichikan-sri-lanka-kashikiri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/8-day-sri-lanka-private-tour",
+      "destination": "/ja/8nichikan-sri-lanka-kashikiri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/best-time-to-visit-sri-lanka",
+      "destination": "/ja/ryokou-gaido/besuto-shiizun",
+      "permanent": true
+    },
+    {
+      "source": "/ja/booking-policy",
+      "destination": "/booking-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/booking-success",
+      "destination": "/ja/yoyaku-kanryo",
+      "permanent": true
+    },
+    {
+      "source": "/ja/cancellation-policy",
+      "destination": "/ja/kyanseru-porishi",
+      "permanent": true
+    },
+    {
+      "source": "/ja/colombo-sri-lanka",
+      "destination": "/ja/colombo-kankou",
+      "permanent": true
+    },
+    {
+      "source": "/ja/customer-testimonials",
+      "destination": "/ja/okyakusama-no-koe",
+      "permanent": true
+    },
+    {
+      "source": "/ja/dambulla-sri-lanka",
+      "destination": "/ja/dambulla-kankou",
+      "permanent": true
+    },
+    {
+      "source": "/ja/destinations-sri-lanka",
+      "destination": "/ja/kankouchi",
+      "permanent": true
+    },
+    {
+      "source": "/ja/ella-day-tour",
+      "destination": "/ja/ella-nichigaeri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/ella-sri-lanka",
+      "destination": "/ja/ella-kankou",
+      "permanent": true
+    },
+    {
+      "source": "/ja/galle-day-tour",
+      "destination": "/ja/galle-nichigaeri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/galle-sri-lanka",
+      "destination": "/ja/galle-kankou",
+      "permanent": true
+    },
+    {
+      "source": "/ja/kandy-day-tour",
+      "destination": "/ja/kandy-nichigaeri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/kandy-sri-lanka",
+      "destination": "/ja/kandy-kankou",
+      "permanent": true
+    },
+    {
+      "source": "/ja/privacy-policy",
+      "destination": "/privacy-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/restaurants-in-sri-lanka",
+      "destination": "/restaurants-in-sri-lanka",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/sigiriya-day-tour",
+      "destination": "/ja/sigiriya-nichigaeri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sigiriya-sri-lanka",
+      "destination": "/ja/sigiriya-kankou",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-beaches-guide",
+      "destination": "/ja/ryokou-gaido/biichi",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-budget-travel-guide",
+      "destination": "/ja/ryokou-gaido/ryokou-hiyou",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-food-guide",
+      "destination": "/ja/ryokou-gaido/ryouri-gaido",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-packing-guide",
+      "destination": "/ja/ryokou-gaido/mochimono",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-private-driver-guide",
+      "destination": "/ja/ryokou-gaido/senyousha-doraibaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-safari-guide",
+      "destination": "/ja/ryokou-gaido/safari",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-safety-guide",
+      "destination": "/ja/ryokou-gaido/chian-anzen",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-tea-country-guide",
+      "destination": "/ja/ryokou-gaido/kocha-no-sanchi",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-travel-guides",
+      "destination": "/ja/ryokou-gaido",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-visa-guide",
+      "destination": "/ja/ryokou-gaido/nyuukoku-joken-eta",
+      "permanent": true
+    },
+    {
+      "source": "/ja/sri-lanka-wildlife-guide",
+      "destination": "/ja/ryokou-gaido/yasei-doubutsu",
+      "permanent": true
+    },
+    {
+      "source": "/ja/terms-of-service",
+      "destination": "/terms-of-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/tours",
+      "destination": "/ja/sri-lanka-kashikiri-tsuaa",
+      "permanent": true
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-austria",
+      "destination": "/travel-guides/sri-lanka-tours-from-austria",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-france",
+      "destination": "/travel-guides/sri-lanka-tours-from-france",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-germany",
+      "destination": "/travel-guides/sri-lanka-tours-from-germany",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-italy",
+      "destination": "/travel-guides/sri-lanka-tours-from-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-netherlands",
+      "destination": "/travel-guides/sri-lanka-tours-from-netherlands",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-poland",
+      "destination": "/travel-guides/sri-lanka-tours-from-poland",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-russia",
+      "destination": "/travel-guides/sri-lanka-tours-from-russia",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-spain",
+      "destination": "/travel-guides/sri-lanka-tours-from-spain",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-switzerland",
+      "destination": "/travel-guides/sri-lanka-tours-from-switzerland",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/travel-guides/sri-lanka-tours-from-uk",
+      "destination": "/travel-guides/sri-lanka-tours-from-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/welligama-sri-lanka",
+      "destination": "/ja/weligama-kankou",
+      "permanent": true
+    },
+    {
+      "source": "/ja/yala-sri-lanka",
+      "destination": "/ja/yala-kankou",
+      "permanent": true
+    },
+    {
       "source": "/nl/10-day-sri-lanka-tour",
       "destination": "/nl/10-daagse-sri-lanka-rondreis",
       "permanent": true
@@ -4168,6 +5124,11 @@
     {
       "source": "/nl/reisgidsen/sri-lanka-reizen-vanuit-australie-nieuw-zeeland",
       "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
+      "source": "/nl/reisgidsen/sri-lanka-reizen-vanuit-japan",
+      "destination": "/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 301
     },
     {
@@ -4358,6 +5319,11 @@
     {
       "source": "/pl/przewodniki/wycieczki-sri-lanka-z-australii-nowej-zelandii",
       "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
+      "source": "/pl/przewodniki/wycieczki-sri-lanka-z-japonii",
+      "destination": "/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 301
     },
     {
@@ -4563,6 +5529,11 @@
     {
       "source": "/ru/putevoditel/tury-shri-lanka-iz-avstralii-novoy-zelandii",
       "destination": "/travel-guides/sri-lanka-tours-from-australia-new-zealand",
+      "statusCode": 301
+    },
+    {
+      "source": "/ru/putevoditel/tury-shri-lanka-iz-yaponii",
+      "destination": "/travel-guides/sri-lanka-tours-from-japan",
       "statusCode": 301
     },
     {

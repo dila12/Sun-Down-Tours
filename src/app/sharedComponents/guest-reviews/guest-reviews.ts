@@ -26,6 +26,7 @@ const LABELS: Record<string, Labels> = {
   pl: { heading: 'Co mówią nasi goście', read: 'Przeczytaj oryginalną opinię', leave: 'Napisz opinię na TripAdvisor', reviews: 'opinii', kicker: 'Prawdziwe opinie', more: 'Pokaż więcej opinii', less: 'Pokaż mniej opinii', translated: 'Przetłumaczone przez TripAdvisor z', readMore: 'Czytaj więcej', readLess: 'Mniej' },
   ru: { heading: 'Что говорят наши гости', read: 'Читать оригинальный отзыв', leave: 'Оставить отзыв на TripAdvisor', reviews: 'отзывов', kicker: 'Настоящие отзывы', more: 'Показать больше отзывов', less: 'Показать меньше', translated: 'Переведено TripAdvisor с', readMore: 'Читать далее', readLess: 'Свернуть' },
   nl: { heading: 'Wat onze gasten zeggen', read: 'Lees de originele review', leave: 'Schrijf een review op TripAdvisor', reviews: 'reviews', kicker: 'Echte reviews', more: 'Meer reviews tonen', less: 'Minder reviews tonen', translated: 'Vertaald door TripAdvisor uit het', readMore: 'Lees meer', readLess: 'Minder' },
+  ja: { heading: 'お客様の声', read: '元の口コミを読む', leave: 'TripAdvisorで口コミを書く', reviews: '件の口コミ', kicker: '実際の口コミ', more: '口コミをもっと見る', less: '口コミを少なく表示', translated: 'TripAdvisorによる翻訳、元の言語：', readMore: '続きを読む', readLess: '閉じる' },
 };
 
 const INITIAL_VISIBLE = 9;

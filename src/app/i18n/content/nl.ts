@@ -1210,6 +1210,11 @@ export const nl: Dict = {
       description: "Privé rondreis door Sri Lanka vanuit Australië en Nieuw Zeeland: chauffeur gids, gratis ETA, vluchten vanaf Melbourne en Sydney. Gratis offerte.",
       keywords: "Sri Lanka rondreis vanuit Australië, Sri Lanka Nieuw Zeeland, privé chauffeur Sri Lanka",
     },
+    marketJapan: {
+      title: 'Sri Lanka reizen vanuit Japan | Privéchauffeur',
+      description: 'Privérondreizen door Sri Lanka voor gasten uit Japan: directe vlucht vanaf Narita, gratis ETA, chauffeur gids. Boek direct en ontvang een gratis offerte.',
+      keywords: 'Sri Lanka reizen vanuit Japan, vlucht Japan Sri Lanka, privéchauffeur Sri Lanka',
+    },
     marketAustria: {
       title: 'Rondreis Sri Lanka vanuit Oostenrijk | Privéchauffeur',
       description:

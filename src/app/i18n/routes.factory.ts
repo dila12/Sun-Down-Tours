@@ -11,6 +11,7 @@ import {
   LEGACY_TOUR_REDIRECTS,
   buildPath,
   getPage,
+  JA_READY_PAGE_IDS,
 } from './site-data.mjs';
 
 function notFoundRoute(locale?: Locale): Route {
@@ -67,6 +68,15 @@ export function buildRoutes(): Routes {
   // Prefixed locales with translated slugs.
   for (const locale of NON_DEFAULT_LOCALES) {
     const localeChildren: Routes = REGISTRY.map((page) => {
+      // Japanese pages that are not translated yet send visitors to the English page.
+      if (locale === 'ja' && !JA_READY_PAGE_IDS.has(page.id)) {
+        const englishPath = page.slugs[DEFAULT_LOCALE];
+        return {
+          path: page.slugs[locale],
+          redirectTo: englishPath ? `/${englishPath}` : '/',
+          pathMatch: 'full',
+        } as Route;
+      }
       return {
         path: page.slugs[locale],
         loadComponent: page.load,

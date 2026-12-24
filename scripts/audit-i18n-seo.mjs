@@ -15,13 +15,14 @@ import {
   buildUrl,
   getIndexableLocalesForPage,
   isPageIndexable,
+  JA_READY_PAGE_IDS,
 } from '../src/app/i18n/site-data.mjs';
 import { buildEdgeRedirectMap } from '../src/app/i18n/edge-redirects.mjs';
 import { INCOMPLETE_LOCALE_REDIRECTS } from '../src/app/i18n/incomplete-locale-redirects.mjs';
 import { scanArticleLocales } from './article-locale-scan.mjs';
 
-const EXPECTED_LOCALES = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl'];
-const EXPECTED_DESTINATION_LOCALES = ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl'];
+const EXPECTED_LOCALES = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl', 'ja'];
+const EXPECTED_DESTINATION_LOCALES = ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'];
 const EXPECTED_INDEX_LOCALES = {
   destColombo: EXPECTED_DESTINATION_LOCALES,
   destNegombo: EXPECTED_DESTINATION_LOCALES,
@@ -37,6 +38,7 @@ const EXPECTED_INDEX_LOCALES = {
   marketNetherlands: ['en', 'nl'],
   marketUK: ['en'],
   marketAustraliaNZ: ['en'],
+  marketJapan: ['en', 'ja'],
 };
 
 const configurationIssues = [];
@@ -320,7 +322,7 @@ function auditIndexableTours() {
     const base = getProperty(content, 'en');
     if (!base) continue;
 
-    for (const locale of LOCALES.filter((code) => code !== 'en')) {
+    for (const locale of LOCALES.filter((code) => code !== 'en' && (code !== 'ja' || JA_READY_PAGE_IDS.has(page.id)))) {
       const overlay = getProperty(content, locale);
       const missing = fields.filter(
         (field) => getProperty(base, field) !== undefined && getProperty(overlay, field) === undefined,
@@ -364,6 +366,8 @@ function auditLocalizedMetadata() {
   const issues = [];
   for (const page of PAGES) {
     for (const locale of LOCALES) {
+      // Japanese content is added page by page (JA_READY_PAGE_IDS in site-data.mjs).
+      if (locale === 'ja' && !JA_READY_PAGE_IDS.has(page.id)) continue;
       const metadata = getProperty(dictionaries.get(locale), page.id);
       const titleNode = getProperty(metadata, 'title');
       const descriptionNode = getProperty(metadata, 'description');

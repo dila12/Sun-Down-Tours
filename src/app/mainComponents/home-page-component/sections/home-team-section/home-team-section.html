@@ -1,9 +1,9 @@
 <section class="team-section" aria-labelledby="team-heading">
   <div class="container">
     <header class="team-header">
-      <p class="team-eyebrow">Team</p>
-      <h2 id="team-heading" class="team-title">Our Global Associates</h2>
-      <p class="team-lead">Speak directly with our local expertsfast replies, personal itineraries, no call centres.</p>
+      <p class="team-eyebrow">{{ l.eyebrow }}</p>
+      <h2 id="team-heading" class="team-title">{{ l.title }}</h2>
+      <p class="team-lead">{{ l.lead }}</p>
     </header>
 
     <ul class="team-grid" role="list">
@@ -15,7 +15,7 @@
             [srcset]="buildSrcSet(team1Src)"
             sizes="(max-width: 575px) 160px, 180px"
             [attr.data-img-base]="team1Src"
-            alt="Dilan Lakshitha Founder of Sundown Tours"
+            [attr.alt]="l.alt1"
             width="180"
             height="180"
             loading="lazy"
@@ -24,32 +24,32 @@
             (error)="onImageError($event)" />
           <span class="team-status" role="status">
             <span class="team-status-dot" aria-hidden="true"></span>
-            Available
+            {{ l.available }}
           </span>
         </div>
 
         <div class="team-body">
           <h3 class="team-name">Dilan Lakshitha</h3>
-          <p class="team-role">Owner &amp; Founder</p>
+          <p class="team-role">{{ l.founderRole }}</p>
           <p class="team-country">
             <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-            <span>Sri Lanka</span>
+            <span>{{ l.lk }}</span>
           </p>
 
-          <ul class="team-meta" aria-label="Profile details">
+          <ul class="team-meta" [attr.aria-label]="l.profile">
             <li>
-              <span class="team-meta-label">Languages</span>
-              <span class="team-meta-value">English, Sinhala</span>
+              <span class="team-meta-label">{{ l.languages }}</span>
+              <span class="team-meta-value">{{ l.langValue }}</span>
             </li>
             <li>
-              <span class="team-meta-label">Experience</span>
-              <span class="team-meta-value">8+ years</span>
+              <span class="team-meta-label">{{ l.experience }}</span>
+              <span class="team-meta-value">{{ l.exp1 }}</span>
             </li>
           </ul>
 
           <p class="team-reply">
             <i class="fas fa-clock" aria-hidden="true"></i>
-            Usually replies within 10 minutes
+            {{ l.reply }}
           </p>
 
           <a
@@ -57,9 +57,9 @@
             target="_blank"
             rel="noopener noreferrer"
             class="team-whatsapp-btn"
-            aria-label="Chat with Dilan Lakshitha on WhatsApp">
+            [attr.aria-label]="l.chatAria + ' Dilan Lakshitha'">
             <app-social-icon name="whatsapp" />
-            <span>Chat on WhatsApp</span>
+            <span>{{ l.chat }}</span>
           </a>
         </div>
       </li>
@@ -72,7 +72,7 @@
             [srcset]="buildSrcSet(team2Src)"
             sizes="(max-width: 575px) 160px, 180px"
             [attr.data-img-base]="team2Src"
-            alt="Yohan Malshika Senior Consultant"
+            [attr.alt]="l.alt2"
             width="180"
             height="180"
             loading="lazy"
@@ -81,32 +81,32 @@
             (error)="onImageError($event)" />
           <span class="team-status" role="status">
             <span class="team-status-dot" aria-hidden="true"></span>
-            Available
+            {{ l.available }}
           </span>
         </div>
 
         <div class="team-body">
           <h3 class="team-name">Yohan Malshika</h3>
-          <p class="team-role">Senior Consultant</p>
+          <p class="team-role">{{ l.consultantRole }}</p>
           <p class="team-country">
             <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-            <span>Malaysia</span>
+            <span>{{ l.my }}</span>
           </p>
 
-          <ul class="team-meta" aria-label="Profile details">
+          <ul class="team-meta" [attr.aria-label]="l.profile">
             <li>
-              <span class="team-meta-label">Languages</span>
-              <span class="team-meta-value">English, Sinhala</span>
+              <span class="team-meta-label">{{ l.languages }}</span>
+              <span class="team-meta-value">{{ l.langValue }}</span>
             </li>
             <li>
-              <span class="team-meta-label">Experience</span>
-              <span class="team-meta-value">6+ years</span>
+              <span class="team-meta-label">{{ l.experience }}</span>
+              <span class="team-meta-value">{{ l.exp2 }}</span>
             </li>
           </ul>
 
           <p class="team-reply">
             <i class="fas fa-clock" aria-hidden="true"></i>
-            Usually replies within 10 minutes
+            {{ l.reply }}
           </p>
 
           <a
@@ -114,9 +114,9 @@
             target="_blank"
             rel="noopener noreferrer"
             class="team-whatsapp-btn"
-            aria-label="Chat with Yohan Malshika on WhatsApp">
+            [attr.aria-label]="l.chatAria + ' Yohan Malshika'">
             <app-social-icon name="whatsapp" />
-            <span>Chat on WhatsApp</span>
+            <span>{{ l.chat }}</span>
           </a>
         </div>
       </li>

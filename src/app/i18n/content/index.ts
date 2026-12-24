@@ -7,6 +7,7 @@ import { es } from './es';
 import { pl } from './pl';
 import { ru } from './ru';
 import { nl } from './nl';
+import { ja } from './ja';
 
 /**
  * All bundled translation dictionaries. Bundled (not HTTP loaded) so they are
@@ -15,6 +16,6 @@ import { nl } from './nl';
  *
  * Dutch UI and search indexing are both active (`INDEXABLE_LOCALES` includes `nl`).
  */
-export const TRANSLATIONS: Translations = { en, de, fr, it, es, pl, ru, nl };
+export const TRANSLATIONS: Translations = { en, de, fr, it, es, pl, ru, nl, ja };
 
 export type { Dict, DictValue, FaqItem, SeoEntry, Translations } from './types';

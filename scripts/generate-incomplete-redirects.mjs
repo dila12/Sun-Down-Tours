@@ -5,6 +5,7 @@
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { scanArticleLocales } from './article-locale-scan.mjs';
+import { PAGES, JA_READY_PAGE_IDS, buildPath } from '../src/app/i18n/site-data.mjs';
 
 const { incomplete } = scanArticleLocales();
 const redirects = {};
@@ -20,6 +21,19 @@ for (const row of incomplete) {
     continue;
   }
   redirects[row.from] = row.to;
+}
+
+// Japanese pages that are not translated yet go to the same English page.
+for (const page of PAGES) {
+  if (JA_READY_PAGE_IDS.has(page.id)) continue;
+  const from = buildPath(page.id, 'ja');
+  const to = buildPath(page.id, 'en');
+  if (from === to || to === '/') continue;
+  if (redirects[from] && redirects[from] !== to) {
+    problems.push(`${from}: conflicting targets`);
+    continue;
+  }
+  redirects[from] = to;
 }
 
 if (problems.length) {

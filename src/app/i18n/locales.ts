@@ -43,6 +43,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   pl: { code: 'pl', label: 'Polski', flag: 'pl', ogLocale: 'pl_PL', htmlLang: 'pl-PL' },
   ru: { code: 'ru', label: 'Русский', flag: 'ru', ogLocale: 'ru_RU', htmlLang: 'ru-RU' },
   nl: { code: 'nl', label: 'Nederlands', flag: 'nl', ogLocale: 'nl_NL', htmlLang: 'nl-NL' },
+  ja: { code: 'ja', label: '日本語', flag: 'jp', ogLocale: 'ja_JP', htmlLang: 'ja-JP' },
 };
 
 export function isLocale(value: string | null | undefined): value is Locale {

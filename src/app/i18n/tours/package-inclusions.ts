@@ -19,6 +19,17 @@ const deExcludes = [
 
 /** Shared include list for multi day packages (not day tours). */
 export const PACKAGE_INCLUDES: Record<Locale, string[]> = {
+  ja: [
+    'ツアー中ずっと、エアコン付きの専用車',
+    '英語を話す専用ドライバーが常に同行',
+    '英語、ドイツ語、ポーランド語、ロシア語の言語ガイドをオプションで手配可能',
+    '空港での送迎',
+    '朝食と夕食付きの宿泊（ご希望により3つ星または4つ星ホテル）',
+    '燃料、駐車料金、高速道路料金',
+    '移動中のミネラルウォーター',
+    'ナヌオヤからエッラまでの景色のよい列車の旅',
+    '列車の切符（空席状況によります）',
+  ],
   en: [
     'Private air conditioned vehicle throughout the tour',
     'Private English speaking driver always included',
@@ -101,6 +112,10 @@ export const PACKAGE_INCLUDES: Record<Locale, string[]> = {
 
 /** Shared exclude list for multi day packages (not day tours). */
 export const PACKAGE_EXCLUDES: Record<Locale, string[]> = {
+  ja: [
+    '観光地の入場料（現地で旅行者が直接お支払い）',
+    '昼食',
+  ],
   en: [
     'Admission / entrance fees to attractions (required to be paid directly on site by travelers)',
     'Lunch',

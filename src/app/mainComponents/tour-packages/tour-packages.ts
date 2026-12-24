@@ -19,6 +19,7 @@ const HUB_LABELS: Record<string, { from: string; pp: string; quote: string; wa: 
   pl: { from: 'Od', pp: 'za osobę', quote: 'Bezpłatna wycena', wa: 'Napisz na WhatsApp', ctaTitle: 'Nie wiedzą Państwo, którą wycieczkę wybrać?', ctaBody: 'Prosimy podać daty i liczbę osób. Odpowiemy bezpłatną wyceną i prywatnym planem.' },
   ru: { from: 'От', pp: 'с человека', quote: 'Бесплатный расчёт', wa: 'Написать в WhatsApp', ctaTitle: 'Не знаете, какой тур выбрать?', ctaBody: 'Напишите даты и число людей. Мы ответим бесплатным расчётом и частным маршрутом.' },
   nl: { from: 'Vanaf', pp: 'per persoon', quote: 'Gratis offerte', wa: 'Chat via WhatsApp', ctaTitle: 'Weet u niet welke rondreis bij u past?', ctaBody: 'Geef ons uw data en groepsgrootte. Wij antwoorden met een gratis offerte en een privéplan.' },
+  ja: { from: '最安', pp: '/ 1名', quote: '無料でお見積もり', wa: 'WhatsAppで相談', ctaTitle: 'どのツアーが合うか迷っていますか？', ctaBody: '日程と人数をお知らせください。無料のお見積もりと、貸切の旅程プランをお返しします。' },
 };
 
 @Component({

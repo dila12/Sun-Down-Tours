@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.sundowntours.com/travel-guides</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Sri Lanka Travel Guides | Private Tour Tips</image:title>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Sri Lanka Reiseführer | Tipps für Privatreisen</image:title>
@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Guides voyage Sri Lanka | Conseils circuit privé</image:title>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Guide di viaggio Sri Lanka | Consigli tour privato</image:title>
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Guías de viaje Sri Lanka | Consejos tour privado</image:title>
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Przewodniki Sri Lanka | Wskazówki wycieczki prywatnej</image:title>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Гиды по Шри Ланке | Советы для частного тура</image:title>
@@ -59,15 +59,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Reisgidsen Sri Lanka | Tips privé rondreis</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
+      <image:title>スリランカ旅行ガイド | 時期、費用、ビザ、持ち物</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/best-time-to-visit-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Best Time to Visit Sri Lanka | Season Guide</image:title>
@@ -75,7 +83,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/beste-reisezeit-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Beste Reisezeit Sri Lanka | Saisonguide</image:title>
@@ -83,7 +91,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/meilleure-periode-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Meilleure période Sri Lanka | Guide saisons</image:title>
@@ -91,7 +99,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/periodo-migliore-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Periodo migliore Sri Lanka | Guida alle stagioni</image:title>
@@ -99,7 +107,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/mejor-epoca-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Mejor época Sri Lanka | Guía de temporadas</image:title>
@@ -107,7 +115,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/najlepszy-czas-na-sri-lanke</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Najlepszy czas na Sri Lankę | Przewodnik sezonów</image:title>
@@ -115,7 +123,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/luchshee-vremya-dlya-shri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Лучшее время на Шри Ланке | Сезонный гид</image:title>
@@ -123,15 +131,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/beste-reistijd-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
       <image:title>Beste reistijd Sri Lanka | Seizoensgids</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/best-time-to-visit-sri-lanka</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/mainpage/1.webp</image:loc>
+      <image:title>スリランカのベストシーズン | 月別ガイドと地域別の時期</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-visa-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
       <image:title>Sri Lanka Visa and ETA Guide for Travellers</image:title>
@@ -139,7 +155,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/sri-lanka-visum</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
       <image:title>Sri Lanka Visum und ETA | Kurzguide Europa</image:title>
@@ -147,7 +163,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/visa-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
       <image:title>Visa et ETA Sri Lanka | Guide voyageurs Europe</image:title>
@@ -155,7 +171,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/visto-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
       <image:title>Visto ed ETA Sri Lanka | Guida viaggiatori Europa</image:title>
@@ -163,7 +179,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/visado-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
       <image:title>Visado y ETA Sri Lanka | Guía viajeros Europa</image:title>
@@ -171,7 +187,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/wiza-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
       <image:title>Wiza i ETA Sri Lanka | Przewodnik dla Europy</image:title>
@@ -179,7 +195,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/viza-shri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
       <image:title>Виза и ETA Шри Ланка | Гид для Европы</image:title>
@@ -187,15 +203,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/sri-lanka-visum</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
       <image:title>Visa en ETA Sri Lanka | Gids voor Europa</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-visa-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/mainpage/2.webp</image:loc>
+      <image:title>スリランカの入国条件 | ETA申請方法と滞在期間</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-private-driver-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
       <image:title>Private Driver Sri Lanka | Chauffeur Guide Tours with Driver</image:title>
@@ -203,7 +227,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/privater-fahrer-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
       <image:title>Privater Fahrer Sri Lanka | Rundreise mit Fahrer: Tipps</image:title>
@@ -211,7 +235,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/chauffeur-prive-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
       <image:title>Chauffeur privé Sri Lanka | Guide pratique</image:title>
@@ -219,7 +243,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/autista-privato-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
       <image:title>Autista privato Sri Lanka | Tour con autista: guida</image:title>
@@ -227,7 +251,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/conductor-privado-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
       <image:title>Conductor privado Sri Lanka | Chófer guía y consejos</image:title>
@@ -235,7 +259,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/prywatny-kierowca-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
       <image:title>Prywatny kierowca Sri Lanka | Praktyczny przewodnik</image:title>
@@ -243,7 +267,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/chastnyy-voditel-shri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
       <image:title>Частный водитель Шри Ланка | Практический гид</image:title>
@@ -251,15 +275,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/prive-chauffeur-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
       <image:title>Privé chauffeur Sri Lanka | Rondreis met chauffeur: gids</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-private-driver-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/mainpage/3.webp</image:loc>
+      <image:title>スリランカの専用車ドライバー | 料金、時間、選び方</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-budget-travel-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
       <image:title>Sri Lanka Budget Travel Guide | Costs and Money Tips</image:title>
@@ -267,7 +299,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/sri-lanka-reisebudget</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
       <image:title>Sri Lanka Budget Reiseführer | Kosten und Geld Tipps</image:title>
@@ -275,7 +307,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/budget-voyage-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
       <image:title>Budget et monnaie Sri Lanka | Roupie (LKR) et coûts</image:title>
@@ -283,7 +315,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/budget-viaggio-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
       <image:title>Cambio euro Sri Lanka | Rupia (LKR) e costi</image:title>
@@ -291,7 +323,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/presupuesto-viaje-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
       <image:title>Presupuesto y moneda Sri Lanka | Rupia (LKR) y costes</image:title>
@@ -299,7 +331,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/budzet-podrozy-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
       <image:title>Waluta Sri Lanka | Rupia (LKR) i budżet wycieczki</image:title>
@@ -307,7 +339,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/byudzhet-puteshestviya-shri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
       <image:title>Бюджетный путеводитель Шри Ланка | Расходы и деньги</image:title>
@@ -315,15 +347,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/budget-reizen-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
       <image:title>Sri Lanka budget reisgids | Kosten en geldtips</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-budget-travel-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/mainpage/4.webp</image:loc>
+      <image:title>スリランカ旅行の費用ガイド | 1日の予算と節約のコツ</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-wildlife-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
       <image:title>Sri Lanka Wildlife Guide | Elephants, Leopards and Whales</image:title>
@@ -331,7 +371,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/sri-lanka-wildtier-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
       <image:title>Sri Lanka Wildlife Guide | Elefanten, Leoparden und Wale</image:title>
@@ -339,7 +379,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/faune-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
       <image:title>Guide faune Sri Lanka | Éléphants, léopards et baleines</image:title>
@@ -347,7 +387,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/fauna-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
       <image:title>Guida fauna Sri Lanka | Elefanti, leopardi e balene</image:title>
@@ -355,7 +395,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/fauna-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
       <image:title>Guía de fauna Sri Lanka | Elefantes, leopardos y ballenas</image:title>
@@ -363,7 +403,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/przyroda-sri-lanki</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
       <image:title>Przyroda Sri Lanki | Słonie, lamparty i wieloryby</image:title>
@@ -371,7 +411,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/dikaya-priroda-shri-lanki</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
       <image:title>Путеводитель по дикой природе | Слоны, леопарды и киты</image:title>
@@ -379,15 +419,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/wildlife-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
       <image:title>Sri Lanka wildlife gids | Olifanten, luipaarden en walvissen</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-wildlife-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/5daysTours/45.webp</image:loc>
+      <image:title>スリランカの野生動物 | ゾウ、ヒョウ、クジラの見られる場所</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-safari-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
       <image:title>Sri Lanka Safari Guide | Yala, Udawalawe and Jeep Tips</image:title>
@@ -395,7 +443,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/sri-lanka-safari</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
       <image:title>Sri Lanka Safari Guide | Yala, Udawalawe und Jeep Tipps</image:title>
@@ -403,7 +451,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/safari-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
       <image:title>Safari Sri Lanka | Yala, Udawalawe et jeep</image:title>
@@ -411,7 +459,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/safari-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
       <image:title>Safari Sri Lanka | Yala, Udawalawe, Wilpattu e Minneriya</image:title>
@@ -419,7 +467,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/safari-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
       <image:title>Safari Sri Lanka | Yala, Wilpattu, Minneriya y jeep</image:title>
@@ -427,7 +475,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/safari-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
       <image:title>Safari Sri Lanka | Yala, Udawalawe i jeep</image:title>
@@ -435,7 +483,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/safari-shri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
       <image:title>Путеводитель по сафари | Яла, Удавалаве и советы по джипам</image:title>
@@ -443,15 +491,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/safari-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
       <image:title>Sri Lanka safari gids | Yala, Udawalawe en jeep tips</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-safari-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/5daysTours/33.webp</image:loc>
+      <image:title>スリランカのサファリ | ジープ、国立公園、予約方法</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-beaches-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
       <image:title>Sri Lanka Beaches | Mirissa, Hiriketiya and East Coast</image:title>
@@ -459,7 +515,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/sri-lanka-straende</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
       <image:title>Sri Lanka Strande | Süd, West und Ostküste</image:title>
@@ -467,7 +523,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/plages-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
       <image:title>Plage Sri Lanka | Sud, ouest, est, Mirissa et Weligama</image:title>
@@ -475,7 +531,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/spiagge-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
       <image:title>Mare e spiagge Sri Lanka | Sud, Mirissa, Weligama, est</image:title>
@@ -483,7 +539,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/playas-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
       <image:title>Playas Sri Lanka | Sur, oeste, este, Mirissa y Weligama</image:title>
@@ -491,7 +547,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/plaze-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
       <image:title>Plażę Sri Lanka | Bentota, Mirissa, Weligama i Tangalle</image:title>
@@ -499,7 +555,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/plyazhi-shri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
       <image:title>Пляжи Шри Ланки | Хиккадува, Мирисса, Негомбо</image:title>
@@ -507,15 +563,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/stranden-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
       <image:title>Beste stranden Sri Lanka | Zuid, west en oostkust</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-beaches-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Galle/1.webp</image:loc>
+      <image:title>スリランカのビーチ | 季節別のおすすめと安全な泳ぎ方</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-tea-country-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
       <image:title>Sri Lanka Tea Country Guide | Hill Country and Plantations</image:title>
@@ -523,7 +587,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/teeanbaugebiet-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
       <image:title>Sri Lanka Tee Land Guide | Hochland und Plantagen</image:title>
@@ -531,7 +595,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/region-the-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
       <image:title>Pays du thé Sri Lanka | Hautes terres et plantations</image:title>
@@ -539,7 +603,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/regione-del-te-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
       <image:title>Guida al paese del te Sri Lanka | Altopiani e piantagioni</image:title>
@@ -547,7 +611,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/region-del-te-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
       <image:title>Guía del país del te Sri Lanka | Montaña y plantaciones</image:title>
@@ -555,7 +619,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/region-herbaty-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
       <image:title>Przewodnik po kraju herbaty Sri Lanka | Wyżyna i plantacje</image:title>
@@ -563,7 +627,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/chaynye-plantatsii-shri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
       <image:title>Чайная страна Шри Ланки | Горный регион и плантации</image:title>
@@ -571,15 +635,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/theeplantages-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
       <image:title>Sri Lanka theeland gids | Heuvelland en plantages</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-tea-country-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/mainpage/6.webp</image:loc>
+      <image:title>スリランカの紅茶の産地 | 農園、列車、高原の町</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-food-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
       <image:title>Sri Lanka Food Guide | Rice and Curry, Spices and Street Food</image:title>
@@ -587,7 +659,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/sri-lanka-kueche</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
       <image:title>Essens Guide Sri Lanka | Reis Curry und Streetfood</image:title>
@@ -595,7 +667,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/cuisine-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
       <image:title>Gastronomie Sri Lanka | Riz curry, épices, cuisine de rue</image:title>
@@ -603,7 +675,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/cucina-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
       <image:title>Gastronomia Sri Lanka | Riso curry e cibo di strada</image:title>
@@ -611,7 +683,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/comida-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
       <image:title>Gastronomía Sri Lanka | Arroz curry y comida callejera</image:title>
@@ -619,7 +691,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/kuchnia-sri-lanki</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
       <image:title>Kuchnia Sri Lanki | Ryż curry i jedzenie uliczne</image:title>
@@ -627,7 +699,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/kukhnya-shri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
       <image:title>Гастрономия Шри Ланки | Рис с карри, специи, уличная еда</image:title>
@@ -635,15 +707,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/eten-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
       <image:title>Sri Lanka eetgids | Rijst met curry, kruiden en streetfood</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-food-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/5daysTours/9.webp</image:loc>
+      <image:title>スリランカ料理ガイド | 食べるべき料理と衛生のコツ</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-packing-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
       <image:title>What to Pack for Sri Lanka | Clothing and Essentials</image:title>
@@ -651,7 +731,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/packliste-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
       <image:title>Packliste Sri Lanka | Kleidung und Reise Utensilien</image:title>
@@ -659,7 +739,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/liste-de-bagages-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
       <image:title>Valise Sri Lanka | Vêtements et essentiels de voyage</image:title>
@@ -667,7 +747,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/cosa-portare-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
       <image:title>Valigia Sri Lanka | Abbigliamento e essenziali di viaggio</image:title>
@@ -675,7 +755,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/que-llevar-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
       <image:title>Que llevar a Sri Lanka | Ropa y artículos esenciales</image:title>
@@ -683,7 +763,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/co-spakowac-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
       <image:title>Co spakować na Sri Lankę | Ubrania i niezbędniki</image:title>
@@ -691,7 +771,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/chto-vzyat-v-shri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
       <image:title>Что взять на Шри Ланку | Одежда и необходимые вещи</image:title>
@@ -699,15 +779,23 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/paklijst-sri-lanka</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
       <image:title>Paklijst Sri Lanka | Kleding en essentials</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-packing-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/5daysTours/17.webp</image:loc>
+      <image:title>スリランカの持ち物ガイド | 服装、靴、必需品</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-safety-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
       <image:title>Is Sri Lanka Safe to Travel? | Safety Guide for Visitors</image:title>
@@ -715,7 +803,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/sicherheit-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
       <image:title>Sri Lanka Sicherheit | Ist die Reise sicher?</image:title>
@@ -723,7 +811,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/securite-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
       <image:title>Guide sécurité Sri Lanka | Conseils pour les visiteurs</image:title>
@@ -731,7 +819,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/sicurezza-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
       <image:title>Viaggiare sicuri in Sri Lanka | Consigli pratici</image:title>
@@ -739,7 +827,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/seguridad-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
       <image:title>Guía de seguridad Sri Lanka | Consejos para visitantes</image:title>
@@ -747,7 +835,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/bezpieczenstwo-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
       <image:title>Przewodnik bezpieczeństwa Sri Lanka | Porady dla turystów</image:title>
@@ -755,7 +843,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/bezopasnost-shri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
       <image:title>Безопасность на Шри Ланке | Советы для туристов</image:title>
@@ -763,10 +851,18 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/veiligheid-sri-lanka</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
       <image:title>Sri Lanka reisveiligheid | Tips voor bezoekers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-safety-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/5daysTours/26.webp</image:loc>
+      <image:title>スリランカは安全？ 旅行の注意点と詐欺への対策</image:title>
     </image:image>
   </url>
   <url>
@@ -891,7 +987,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/travel-guides/sri-lanka-in-august</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
       <image:title>Sri Lanka in August | Weather, East Coast and Triangle</image:title>
@@ -899,7 +995,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/de/reisefuehrer/sri-lanka-im-august</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
       <image:title>Sri Lanka im August | Wetter, Ostküste und Kulturdreieck</image:title>
@@ -907,7 +1003,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/fr/guides/sri-lanka-en-aout</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
       <image:title>Sri Lanka en août | Météo, côte est et Triangle Culturel</image:title>
@@ -915,7 +1011,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/it/guide/sri-lanka-a-agosto</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
       <image:title>Sri Lanka ad agosto | Meteo, costa est e safari</image:title>
@@ -923,7 +1019,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/es/guias/sri-lanka-en-agosto</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
       <image:title>Sri Lanka en agosto | Tiempo, costa este y Triángulo</image:title>
@@ -931,7 +1027,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/pl/przewodniki/sri-lanka-w-sierpien</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
       <image:title>Sri Lanka w sierpniu | Pogoda, wschód i Trójkąt Kulturowy</image:title>
@@ -939,7 +1035,7 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/ru/putevoditel/shri-lanka-v-avgust</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
       <image:title>Шри Ланка в августе | Погода, восток и сафари</image:title>
@@ -947,10 +1043,18 @@
   </url>
   <url>
     <loc>https://www.sundowntours.com/nl/reisgidsen/sri-lanka-in-augustus</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
       <image:title>Sri Lanka in augustus | Weer en reistips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.sundowntours.com/ja/travel-guides/sri-lanka-in-august</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.sundowntours.com/assets/img/onedayTour/Sigiriya/1.webp</image:loc>
+      <image:title>8月のスリランカ旅行 | 天気、地域、おすすめの過ごし方</image:title>
     </image:image>
   </url>
 </urlset>

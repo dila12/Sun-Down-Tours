@@ -57,6 +57,7 @@ export class LayoutComponent {
     pl: { pageId: 'marketPoland', label: 'Wycieczki Sri Lanka z Polski' },
     ru: { pageId: 'marketRussia', label: 'Туры на Шри Ланку из России' },
     nl: { pageId: 'marketNetherlands', label: 'Rondreis Sri Lanka vanuit Nederland' },
+    ja: { pageId: 'marketJapan', label: '日本発のスリランカ旅行ガイド' },
   };
 
   get market(): { pageId: string; label: string } {

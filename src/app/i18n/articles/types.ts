@@ -49,6 +49,8 @@ export interface ArticleL10n {
   h1?: string;
   lead?: string;
   heroAlt?: string;
+  heroGallery?: HeroGalleryImage[];
+  highlights?: ArticleHighlight[];
   sections?: Partial<ArticleSection>[];
   faq?: FaqPair[];
   ctaTitle?: string;
@@ -84,6 +86,8 @@ export function localizeArticle(base: BaseArticle, l10n?: ArticleL10n): BaseArti
     h1: l10n.h1 ?? base.h1,
     lead: l10n.lead ?? base.lead,
     heroAlt: l10n.heroAlt ?? base.heroAlt,
+    heroGallery: l10n.heroGallery ?? base.heroGallery,
+    highlights: l10n.highlights ?? base.highlights,
     ctaTitle: l10n.ctaTitle ?? base.ctaTitle,
     ctaBody: l10n.ctaBody ?? base.ctaBody,
     ctaLabel: l10n.ctaLabel ?? base.ctaLabel,

@@ -1174,6 +1174,11 @@ export const pl: Dict = {
       description: "Prywatna wycieczka po Sri Lance z Australii i Nowej Zelandii: kierowca przewodnik, bezpłatna ETA, loty z Melbourne i Sydney. Bezpłatna wycena.",
       keywords: "wycieczka Sri Lanka z Australii, Sri Lanka Nowa Zelandia, prywatny kierowca Sri Lanka",
     },
+    marketJapan: {
+      title: 'Wycieczki Sri Lanka z Japonii | Prywatny kierowca',
+      description: 'Prywatne wycieczki po Sri Lance dla gości z Japonii: lot bezpośredni z Narity, bezpłatna ETA, kierowca przewodnik. Zarezerwuj bezpośrednio i uzyskaj wycenę.',
+      keywords: 'wycieczki Sri Lanka z Japonii, lot Japonia Sri Lanka, prywatny kierowca Sri Lanka',
+    },
     marketAustria: {
       title: 'Sri Lanka z Austrii | Prywatna wycieczka',
       description:

@@ -222,7 +222,7 @@
                 (mousedown)="loadAllCountries()"
                 required>
                 @for (country of countriesList; track country.code) {
-                <option [value]="country.code">{{ country.name }} ({{ country.dial_code }})</option>
+                <option [value]="country.code">{{ countryName(country) }} ({{ country.dial_code }})</option>
                 }
               </select>
               <input

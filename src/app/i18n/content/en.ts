@@ -1257,6 +1257,11 @@ export const en: Dict = {
       description: "Private Sri Lanka tours from Australia and New Zealand: chauffeur guide, free ETA, flights from Melbourne and Sydney. Book direct and get a free quote.",
       keywords: "Sri Lanka tours from Australia, Sri Lanka private tour Australia, Sri Lanka holiday packages Australia, Sri Lanka tours from New Zealand, private driver Sri Lanka",
     },
+    marketJapan: {
+      title: 'Sri Lanka Tours from Japan | Private Driver, Free ETA',
+      description: 'Private Sri Lanka tours from Japan: nonstop Narita flights, free ETA, chauffeur guide. Book direct with our local team and get a free quote today.',
+      keywords: 'Sri Lanka tours from Japan, Japan to Sri Lanka flights, Sri Lanka private tour Japan, Sri Lanka ETA Japan, private driver Sri Lanka',
+    },
     marketAustria: {
       title: 'Sri Lanka Tours from Austria | Private Driver',
       description:

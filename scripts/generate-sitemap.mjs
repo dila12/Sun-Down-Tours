@@ -13,7 +13,7 @@ import {
 function loadSeoTitlesFallback() {
   /** @type {Map<string, string>} */
   const map = new Map();
-  const locales = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl'];
+  const locales = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl', 'ja'];
   for (const locale of locales) {
     const text = readFileSync(join(ROOT_DIR, 'src/app/i18n/content', `${locale}.ts`), 'utf8');
     const seoStart = text.indexOf('seo: {');

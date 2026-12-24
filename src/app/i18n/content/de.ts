@@ -1239,6 +1239,11 @@ export const de: Dict = {
       description: "Private Sri Lanka Rundreise für Reisende aus Australien und Neuseeland: Fahrer und Guide, kostenlose ETA, Flüge ab Melbourne und Sydney. Jetzt anfragen.",
       keywords: "Sri Lanka Reise aus Australien, Sri Lanka Neuseeland Reise, privater Fahrer Sri Lanka",
     },
+    marketJapan: {
+      title: 'Sri Lanka Reisen aus Japan | Privatfahrer, kostenlose ETA',
+      description: 'Private Sri Lanka Reisen für Gäste aus Japan: Nonstop Flug ab Narita, kostenlose ETA, Fahrer Guide. Direkt bei uns buchen und kostenloses Angebot erhalten.',
+      keywords: 'Sri Lanka Reisen aus Japan, Japan Sri Lanka Flug, privater Fahrer Sri Lanka',
+    },
     marketAustria: {
       title: 'Sri Lanka Rundreise aus Österreich | Privater Fahrer',
       description:

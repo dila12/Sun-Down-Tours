@@ -230,9 +230,11 @@ for (const page of PAGES) {
 
     if (description) {
       if (CTR_PAGE_IDS.has(page.id)) {
-        if (description.length < 140 || description.length > 155) {
+        // Japanese packs far more meaning into each character, so it uses a shorter range.
+        const [minLen, maxLen] = locale === 'ja' ? [55, 125] : [140, 155];
+        if (description.length < minLen || description.length > maxLen) {
           failures.push(
-            `${page.id}/${locale}: description length ${description.length} outside 140-155`,
+            `${page.id}/${locale}: description length ${description.length} outside ${minLen}-${maxLen}`,
           );
         }
       } else if (description.length > 160) {

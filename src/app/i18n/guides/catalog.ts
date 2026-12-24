@@ -34,6 +34,7 @@ export const GUIDE_PAGE_IDS = [
   'guideAirportTransfers',
   'marketUK',
   'marketAustraliaNZ',
+  'marketJapan',
   'marketGermany',
   'marketFrance',
   'marketItaly',
@@ -141,6 +142,11 @@ export const GUIDE_HUB_CARDS: GuideHubCardMeta[] = [
     pageId: 'marketAustraliaNZ',
     image: 'assets/img/package-3.webp',
     imageAlt: 'Australian and New Zealand family meeting an elephant on a private Sri Lanka tour',
+  },
+  {
+    pageId: 'marketJapan',
+    image: 'assets/img/mainpage/au-nz-hero-1.webp',
+    imageAlt: 'Sri Lanka private tour from Japan with an elephant and Sigiriya Lion Rock',
   },
   {
     pageId: 'marketGermany',

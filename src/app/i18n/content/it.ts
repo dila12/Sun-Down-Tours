@@ -1192,6 +1192,11 @@ export const it: Dict = {
       description: "Tour privato in Sri Lanka da Australia e Nuova Zelanda: autista guida, ETA gratuita, voli da Melbourne e Sydney. Prenota direttamente, preventivo gratuito.",
       keywords: "tour Sri Lanka da Australia, Sri Lanka Nuova Zelanda, autista privato Sri Lanka",
     },
+    marketJapan: {
+      title: 'Tour Sri Lanka dal Giappone | Autista privato',
+      description: 'Tour privati in Sri Lanka dal Giappone: volo diretto da Narita, ETA gratuita, autista guida. Prenota direttamente e ricevi un preventivo gratuito.',
+      keywords: 'tour Sri Lanka dal Giappone, volo Giappone Sri Lanka, autista privato Sri Lanka',
+    },
     marketAustria: {
       title: 'Viaggio Sri Lanka dall’Austria | Autista privato',
       description:

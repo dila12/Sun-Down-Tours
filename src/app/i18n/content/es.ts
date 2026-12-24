@@ -1170,6 +1170,11 @@ export const es: Dict = {
       description: "Circuito privado por Sri Lanka desde Australia y Nueva Zelanda: chofer guía, ETA gratuita, vuelos desde Melbourne y Sydney. Presupuesto gratis.",
       keywords: "viaje Sri Lanka desde Australia, Sri Lanka Nueva Zelanda, chofer privado Sri Lanka",
     },
+    marketJapan: {
+      title: 'Circuitos Sri Lanka desde Japón | Chófer privado',
+      description: 'Circuitos privados en Sri Lanka desde Japón: vuelo directo desde Narita, ETA gratuita, chófer guía. Reserva directo y recibe un presupuesto gratuito.',
+      keywords: 'circuitos Sri Lanka desde Japón, vuelo Japón Sri Lanka, chófer privado Sri Lanka',
+    },
     marketAustria: {
       title: 'Viaje a Sri Lanka desde Austria | Chofer privado',
       description:

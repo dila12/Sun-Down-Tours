@@ -12,7 +12,7 @@ export const BASE_URL = 'https://www.sundowntours.com';
  * All UI + routing locales (including Dutch). The language switcher shows every
  * entry here so travellers can still open `/nl/...` pages.
  */
-export const LOCALES = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl'];
+export const LOCALES = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl', 'ja'];
 
 /**
  * Locales emitted in sitemaps, hreflang and index,follow robots.
@@ -71,6 +71,7 @@ export const HREFLANG = {
   pl: 'pl-PL',
   ru: 'ru-RU',
   nl: 'nl-NL',
+  ja: 'ja-JP',
 };
 
 /** Helper: same slug across every locale (only the language prefix differs). */
@@ -559,7 +560,7 @@ export const PAGES = [
     id: 'destColombo',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
     priority: 0.85,
     changefreq: 'monthly',
     slugs: {
@@ -577,7 +578,7 @@ export const PAGES = [
     id: 'destNegombo',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
     priority: 0.82,
     changefreq: 'monthly',
     slugs: {
@@ -595,7 +596,7 @@ export const PAGES = [
     id: 'destBentota',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
     priority: 0.82,
     changefreq: 'monthly',
     slugs: {
@@ -647,7 +648,7 @@ export const PAGES = [
     id: 'destWeligama',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
     priority: 0.84,
     changefreq: 'monthly',
     slugs: {
@@ -716,7 +717,7 @@ export const PAGES = [
     id: 'destTrincomalee',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
     priority: 0.82,
     changefreq: 'monthly',
     slugs: {
@@ -1222,6 +1223,25 @@ export const PAGES = [
     },
   },
   {
+    id: 'marketJapan',
+    kind: 'guide',
+    index: true,
+    indexLocales: ['en', 'ja'],
+    priority: 0.92,
+    changefreq: 'monthly',
+    slugs: {
+      en: 'travel-guides/sri-lanka-tours-from-japan',
+      de: 'reisefuehrer/sri-lanka-reisen-aus-japan',
+      fr: 'guides/circuits-sri-lanka-depuis-japon',
+      it: 'guide/tour-sri-lanka-dal-giappone',
+      es: 'guias/circuitos-sri-lanka-desde-japon',
+      pl: 'przewodniki/wycieczki-sri-lanka-z-japonii',
+      ru: 'putevoditel/tury-shri-lanka-iz-yaponii',
+      nl: 'reisgidsen/sri-lanka-reizen-vanuit-japan',
+      ja: 'ryokou-gaido/nihon-hatsu-sri-lanka-tsuaa',
+    },
+  },
+  {
     id: 'marketAustria',
     kind: 'guide',
     index: true,
@@ -1369,6 +1389,164 @@ export const PAGES = [
 ];
 
 /**
+ * Japanese (ja) rollout. Pages listed in JA_READY_PAGE_IDS have a complete
+ * Japanese translation and are indexed and listed in hreflang. Every other
+ * page keeps a `/ja/<english slug>` path that 301 redirects to the English
+ * page (see generate-incomplete-redirects.mjs) and stays out of the sitemap.
+ * Add a page id here once its Japanese content is complete.
+ */
+export const JA_READY_PAGE_IDS = new Set([
+  'home',
+  'tours',
+  'services',
+  'about',
+  'contact',
+  'cancellation',
+  'bookingSuccess',
+  'marketJapan',
+  'tour7',
+  'tour10',
+  'tour8',
+  'tour6',
+  'tour5',
+  'tour4',
+  'tour2ek',
+  'tour2ey',
+  'ellaDay',
+  'galleDay',
+  'kandyDay',
+  'sigiriyaDay',
+  'destSigiriya',
+  'destElla',
+  'destYala',
+  'destKandy',
+  'destDambulla',
+  'destGalle',
+  'destColombo',
+  'destNegombo',
+  'destBentota',
+  'destMirissa',
+  'destHiriketiya',
+  'destWeligama',
+  'destNuwaraEliya',
+  'destAnuradhapura',
+  'destPolonnaruwa',
+  'destTrincomalee',
+  'destArugamBay',
+  'destKalpitiya',
+  'destinations',
+  'testimonials',
+  'guides',
+  'guideBestTime',
+  'guideVisa',
+  'guidePrivateDriver',
+  'guideBudget',
+  'guideWildlife',
+  'guideSafari',
+  'guideBeaches',
+  'guideTeaCountry',
+  'guideFood',
+  'guidePacking',
+  'guideSafety',
+  'guideWhaleWatching',
+  'guideTrainJourneys',
+  'guideHoneymoon',
+  'guideFamilyTours',
+  'guideLuxuryTours',
+  'guideAirportTransfers',
+  'monthJanuary',
+  'monthFebruary',
+  'monthMarch',
+  'monthApril',
+  'monthMay',
+  'monthJune',
+  'monthJuly',
+  'monthAugust',
+  'monthSeptember',
+  'monthOctober',
+  'monthNovember',
+  'monthDecember',
+]);
+
+/** Romaji slugs for Japanese pages that are ready (others reuse the English slug). */
+const JA_SLUGS = {
+  tours: 'sri-lanka-kashikiri-tsuaa',
+  services: 'sabisu',
+  about: 'kaisha-annai',
+  contact: 'otoiawase',
+  cancellation: 'kyanseru-porishi',
+  bookingSuccess: 'yoyaku-kanryo',
+  destinations: 'kankouchi',
+  guides: 'ryokou-gaido',
+  testimonials: 'okyakusama-no-koe',
+  tour7: '7nichikan-sri-lanka-kashikiri-tsuaa',
+  tour10: '10nichikan-sri-lanka-kashikiri-tsuaa',
+  tour8: '8nichikan-sri-lanka-kashikiri-tsuaa',
+  tour6: '6nichikan-sri-lanka-kashikiri-tsuaa',
+  tour5: '5nichikan-sri-lanka-tsuaa',
+  tour4: '4nichikan-sri-lanka-tsuaa',
+  tour2ek: '2nichikan-ella-kandy-kashikiri-tsuaa',
+  tour2ey: '2nichikan-ella-yala-kashikiri-tsuaa',
+  ellaDay: 'ella-nichigaeri-tsuaa',
+  galleDay: 'galle-nichigaeri-tsuaa',
+  kandyDay: 'kandy-nichigaeri-tsuaa',
+  sigiriyaDay: 'sigiriya-nichigaeri-tsuaa',
+  destSigiriya: 'sigiriya-kankou',
+  destElla: 'ella-kankou',
+  destYala: 'yala-kankou',
+  destKandy: 'kandy-kankou',
+  destDambulla: 'dambulla-kankou',
+  destGalle: 'galle-kankou',
+  destColombo: 'colombo-kankou',
+  destNegombo: 'negombo-kankou',
+  destBentota: 'bentota-kankou',
+  destMirissa: 'mirissa-kankou',
+  destHiriketiya: 'hiriketiya-kankou',
+  destWeligama: 'weligama-kankou',
+  destNuwaraEliya: 'nuwara-eliya-kankou',
+  destAnuradhapura: 'anuradhapura-kankou',
+  destPolonnaruwa: 'polonnaruwa-kankou',
+  destTrincomalee: 'trincomalee-kankou',
+  destArugamBay: 'arugam-bay-kankou',
+  destKalpitiya: 'kalpitiya-kankou',
+  guideBestTime: 'ryokou-gaido/besuto-shiizun',
+  guideVisa: 'ryokou-gaido/nyuukoku-joken-eta',
+  guidePrivateDriver: 'ryokou-gaido/senyousha-doraibaa',
+  guideBudget: 'ryokou-gaido/ryokou-hiyou',
+  guideWildlife: 'ryokou-gaido/yasei-doubutsu',
+  guideSafari: 'ryokou-gaido/safari',
+  guideBeaches: 'ryokou-gaido/biichi',
+  guideTeaCountry: 'ryokou-gaido/kocha-no-sanchi',
+  guideFood: 'ryokou-gaido/ryouri-gaido',
+  guidePacking: 'ryokou-gaido/mochimono',
+  guideSafety: 'ryokou-gaido/chian-anzen',
+  guideWhaleWatching: 'ryokou-gaido/hoeeru-wotchingu',
+  guideTrainJourneys: 'ryokou-gaido/ressha-no-tabi',
+  guideHoneymoon: 'ryokou-gaido/hanemuun',
+  guideFamilyTours: 'ryokou-gaido/kazoku-ryokou',
+  guideLuxuryTours: 'ryokou-gaido/koukyuu-tsuaa',
+  guideAirportTransfers: 'ryokou-gaido/kuukou-soukei',
+  monthJanuary: 'ryokou-gaido/1gatsu-no-sri-lanka',
+  monthFebruary: 'ryokou-gaido/2gatsu-no-sri-lanka',
+  monthMarch: 'ryokou-gaido/3gatsu-no-sri-lanka',
+  monthApril: 'ryokou-gaido/4gatsu-no-sri-lanka',
+  monthMay: 'ryokou-gaido/5gatsu-no-sri-lanka',
+  monthJune: 'ryokou-gaido/6gatsu-no-sri-lanka',
+  monthJuly: 'ryokou-gaido/7gatsu-no-sri-lanka',
+  monthAugust: 'ryokou-gaido/8gatsu-no-sri-lanka',
+  monthSeptember: 'ryokou-gaido/9gatsu-no-sri-lanka',
+  monthOctober: 'ryokou-gaido/10gatsu-no-sri-lanka',
+  monthNovember: 'ryokou-gaido/11gatsu-no-sri-lanka',
+  monthDecember: 'ryokou-gaido/12gatsu-no-sri-lanka',
+};
+
+for (const page of PAGES) {
+  if (page.slugs.ja === undefined) {
+    page.slugs.ja = JA_SLUGS[page.id] ?? page.slugs.en;
+  }
+}
+
+/**
  * Legacy flat English guide/hub slugs → current page ids.
  * Used for permanent redirects so indexed URLs keep equity.
  * @type {Record<string, string>}
@@ -1488,7 +1666,8 @@ export function getIndexableLocalesForPage(page) {
   const allowed = page.indexLocales?.length
     ? page.indexLocales.filter((l) => INDEXABLE_LOCALES.includes(l))
     : INDEXABLE_LOCALES;
-  return allowed;
+  // Japanese is listed only for pages whose Japanese translation is complete.
+  return allowed.filter((l) => l !== 'ja' || JA_READY_PAGE_IDS.has(page.id));
 }
 
 /**
