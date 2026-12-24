@@ -71,6 +71,7 @@ const ARTICLE_LOADERS: Record<string, ArticleLoader> = {
   marketUK: () => import('../guides/ukFromUk').then((m) => m.UK_FROM_UK_GUIDE),
   marketAustraliaNZ: () => import('../guides/australiaNewZealand').then((m) => m.AUSTRALIA_NZ_GUIDE),
   marketJapan: () => import('../guides/japanFromJp').then((m) => m.JAPAN_GUIDE),
+  marketTaiwanHongKong: () => import('../guides/taiwanHongKong').then((m) => m.TAIWAN_HK_GUIDE),
   marketAustria: () => import('../guides/austriaFromAt').then((m) => m.AUSTRIA_FROM_AT_GUIDE),
   marketSwitzerland: () => import('../guides/switzerlandFromCh').then((m) => m.SWITZERLAND_FROM_CH_GUIDE),
   monthJanuary: () => import('../guides/months').then((m) => m.MONTH_GUIDES['monthJanuary']),

@@ -35,6 +35,7 @@ export const GUIDE_PAGE_IDS = [
   'marketUK',
   'marketAustraliaNZ',
   'marketJapan',
+  'marketTaiwanHongKong',
   'marketGermany',
   'marketFrance',
   'marketItaly',
@@ -147,6 +148,11 @@ export const GUIDE_HUB_CARDS: GuideHubCardMeta[] = [
     pageId: 'marketJapan',
     image: 'assets/img/mainpage/au-nz-hero-1.webp',
     imageAlt: 'Sri Lanka private tour from Japan with an elephant and Sigiriya Lion Rock',
+  },
+  {
+    pageId: 'marketTaiwanHongKong',
+    image: 'assets/img/mainpage/au-nz-hero-2.webp',
+    imageAlt: 'Sri Lanka private tour from Taiwan and Hong Kong with elephants on a sunset safari',
   },
   {
     pageId: 'marketGermany',

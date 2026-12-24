@@ -19,6 +19,17 @@ const deExcludes = [
 
 /** Shared include list for multi day packages (not day tours). */
 export const PACKAGE_INCLUDES: Record<Locale, string[]> = {
+  zh: [
+    '全程專屬冷氣車輛',
+    '一律由會說英語的專屬司機陪同',
+    '可選擇英語、德語、波蘭語與俄語的語言導遊',
+    '機場接機與送機',
+    '含早餐與晚餐的住宿（可依需求安排三星或四星飯店）',
+    '燃料、停車費與高速公路通行費',
+    '接送途中提供瓶裝水',
+    '從努沃勒埃利耶附近的納努奧亞前往艾拉的風景火車之旅',
+    '火車票（依座位情況而定）',
+  ],
   ja: [
     'ツアー中ずっと、エアコン付きの専用車',
     '英語を話す専用ドライバーが常に同行',
@@ -112,6 +123,10 @@ export const PACKAGE_INCLUDES: Record<Locale, string[]> = {
 
 /** Shared exclude list for multi day packages (not day tours). */
 export const PACKAGE_EXCLUDES: Record<Locale, string[]> = {
+  zh: [
+    '景點門票（由旅客在現場直接支付）',
+    '午餐',
+  ],
   ja: [
     '観光地の入場料（現地で旅行者が直接お支払い）',
     '昼食',

@@ -1215,6 +1215,11 @@ export const nl: Dict = {
       description: 'Privérondreizen door Sri Lanka voor gasten uit Japan: directe vlucht vanaf Narita, gratis ETA, chauffeur gids. Boek direct en ontvang een gratis offerte.',
       keywords: 'Sri Lanka reizen vanuit Japan, vlucht Japan Sri Lanka, privéchauffeur Sri Lanka',
     },
+    marketTaiwanHongKong: {
+      title: 'Sri Lanka reizen vanuit Taiwan en Hongkong | Chauffeur',
+      description: 'Privérondreizen door Sri Lanka vanuit Taiwan en Hongkong: vluchten, tijdsverschil, ETA controleren, chauffeur gids. Boek direct, gratis offerte.',
+      keywords: 'Sri Lanka reizen vanuit Taiwan, Sri Lanka reizen vanuit Hongkong, privéchauffeur Sri Lanka',
+    },
     marketAustria: {
       title: 'Rondreis Sri Lanka vanuit Oostenrijk | Privéchauffeur',
       description:

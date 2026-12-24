@@ -1,4 +1,4 @@
-export type Locale = 'en' | 'de' | 'fr' | 'it' | 'es' | 'pl' | 'ru' | 'nl' | 'ja';
+export type Locale = 'en' | 'de' | 'fr' | 'it' | 'es' | 'pl' | 'ru' | 'nl' | 'ja' | 'zh';
 
 export type PageKind =
   | 'home'
@@ -59,3 +59,5 @@ export function buildUrl(id: string, locale: Locale): string;
 export function buildAlternates(id: string): Alternate[];
 
 export const JA_READY_PAGE_IDS: Set<string>;
+export const ZH_READY_PAGE_IDS: Set<string>;
+export function isPageReadyInLocale(pageId: string, locale: Locale): boolean;

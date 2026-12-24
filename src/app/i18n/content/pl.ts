@@ -1179,6 +1179,11 @@ export const pl: Dict = {
       description: 'Prywatne wycieczki po Sri Lance dla gości z Japonii: lot bezpośredni z Narity, bezpłatna ETA, kierowca przewodnik. Zarezerwuj bezpośrednio i uzyskaj wycenę.',
       keywords: 'wycieczki Sri Lanka z Japonii, lot Japonia Sri Lanka, prywatny kierowca Sri Lanka',
     },
+    marketTaiwanHongKong: {
+      title: 'Wycieczki Sri Lanka z Tajwanu i Hongkongu | Kierowca',
+      description: 'Prywatne wycieczki po Sri Lance z Tajwanu i Hongkongu: loty, różnica czasu, sprawdzenie ETA, kierowca przewodnik. Rezerwuj bezpośrednio, wycena gratis.',
+      keywords: 'wycieczki Sri Lanka z Tajwanu, wycieczki Sri Lanka z Hongkongu, prywatny kierowca Sri Lanka',
+    },
     marketAustria: {
       title: 'Sri Lanka z Austrii | Prywatna wycieczka',
       description:

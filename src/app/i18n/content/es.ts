@@ -1175,6 +1175,11 @@ export const es: Dict = {
       description: 'Circuitos privados en Sri Lanka desde Japón: vuelo directo desde Narita, ETA gratuita, chófer guía. Reserva directo y recibe un presupuesto gratuito.',
       keywords: 'circuitos Sri Lanka desde Japón, vuelo Japón Sri Lanka, chófer privado Sri Lanka',
     },
+    marketTaiwanHongKong: {
+      title: 'Circuitos Sri Lanka desde Taiwán y Hong Kong | Chófer',
+      description: 'Circuitos privados en Sri Lanka desde Taiwán y Hong Kong: vuelos, diferencia horaria, ETA por verificar, chófer guía. Reserva directo, presupuesto gratis.',
+      keywords: 'circuitos Sri Lanka desde Taiwán, circuitos Sri Lanka desde Hong Kong, chófer privado Sri Lanka',
+    },
     marketAustria: {
       title: 'Viaje a Sri Lanka desde Austria | Chofer privado',
       description:

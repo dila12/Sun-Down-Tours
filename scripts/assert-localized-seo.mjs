@@ -231,7 +231,7 @@ for (const page of PAGES) {
     if (description) {
       if (CTR_PAGE_IDS.has(page.id)) {
         // Japanese packs far more meaning into each character, so it uses a shorter range.
-        const [minLen, maxLen] = locale === 'ja' ? [55, 125] : [140, 155];
+        const [minLen, maxLen] = locale === 'ja' ? [55, 125] : locale === 'zh' ? [50, 110] : [140, 155];
         if (description.length < minLen || description.length > maxLen) {
           failures.push(
             `${page.id}/${locale}: description length ${description.length} outside ${minLen}-${maxLen}`,

@@ -83,19 +83,28 @@ export class ContactUsComponent {
   readonly phoneTel = SITE_PHONE_E164;
   readonly email = SITE_EMAIL;
   get hoursLabel(): string {
-    return this.i18n.locale() === 'ja' ? '8:00から20:00、年中無休' : SITE_HOURS_LABEL;
+    const code = this.i18n.locale();
+    if (code === 'ja') return '8:00から20:00、年中無休';
+    if (code === 'zh') return '每天8:00至20:00，全年無休';
+    return SITE_HOURS_LABEL;
   }
   get hoursNote(): string {
-    return this.i18n.locale() === 'ja'
-      ? '営業時間は8:00から20:00（スリランカ時間）です。WhatsAppのメッセージは、いつでも歓迎します。通常は数時間以内にお返事します。'
-      : SITE_HOURS_NOTE;
+    const code = this.i18n.locale();
+    if (code === 'ja') {
+      return '営業時間は8:00から20:00（スリランカ時間）です。WhatsAppのメッセージは、いつでも歓迎します。通常は数時間以内にお返事します。';
+    }
+    if (code === 'zh') {
+      return '營業時間為每天8:00至20:00（斯里蘭卡時間）。隨時歡迎用 WhatsApp 傳訊，我們通常會在數小時內回覆。';
+    }
+    return SITE_HOURS_NOTE;
   }
 
   /** Country names in the page language (Japanese uses the browser region names). */
   countryName(c: DialCountry): string {
-    if (this.i18n.locale() !== 'ja') return c.name;
+    const code = this.i18n.locale();
+    if (code !== 'ja' && code !== 'zh') return c.name;
     try {
-      return new Intl.DisplayNames(['ja'], { type: 'region' }).of(c.code) || c.name;
+      return new Intl.DisplayNames([code === 'zh' ? 'zh-Hant' : 'ja'], { type: 'region' }).of(c.code) || c.name;
     } catch {
       return c.name;
     }

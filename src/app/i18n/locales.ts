@@ -44,6 +44,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   ru: { code: 'ru', label: 'Русский', flag: 'ru', ogLocale: 'ru_RU', htmlLang: 'ru-RU' },
   nl: { code: 'nl', label: 'Nederlands', flag: 'nl', ogLocale: 'nl_NL', htmlLang: 'nl-NL' },
   ja: { code: 'ja', label: '日本語', flag: 'jp', ogLocale: 'ja_JP', htmlLang: 'ja-JP' },
+  zh: { code: 'zh', label: '繁體中文', flag: 'tw', ogLocale: 'zh_TW', htmlLang: 'zh-Hant' },
 };
 
 export function isLocale(value: string | null | undefined): value is Locale {

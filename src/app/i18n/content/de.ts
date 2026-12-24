@@ -1244,6 +1244,11 @@ export const de: Dict = {
       description: 'Private Sri Lanka Reisen für Gäste aus Japan: Nonstop Flug ab Narita, kostenlose ETA, Fahrer Guide. Direkt bei uns buchen und kostenloses Angebot erhalten.',
       keywords: 'Sri Lanka Reisen aus Japan, Japan Sri Lanka Flug, privater Fahrer Sri Lanka',
     },
+    marketTaiwanHongKong: {
+      title: 'Sri Lanka Reisen aus Taiwan und Hongkong | Privatfahrer',
+      description: 'Private Sri Lanka Reisen für Gäste aus Taiwan und Hongkong: Flug, Zeitverschiebung, ETA prüfen, Fahrer Guide. Direkt bei uns buchen, kostenloses Angebot.',
+      keywords: 'Sri Lanka Reisen aus Taiwan, Sri Lanka Reisen aus Hongkong, privater Fahrer Sri Lanka',
+    },
     marketAustria: {
       title: 'Sri Lanka Rundreise aus Österreich | Privater Fahrer',
       description:

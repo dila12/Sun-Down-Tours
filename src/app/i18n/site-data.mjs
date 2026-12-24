@@ -12,7 +12,7 @@ export const BASE_URL = 'https://www.sundowntours.com';
  * All UI + routing locales (including Dutch). The language switcher shows every
  * entry here so travellers can still open `/nl/...` pages.
  */
-export const LOCALES = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl', 'ja'];
+export const LOCALES = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl', 'ja', 'zh'];
 
 /**
  * Locales emitted in sitemaps, hreflang and index,follow robots.
@@ -72,6 +72,8 @@ export const HREFLANG = {
   ru: 'ru-RU',
   nl: 'nl-NL',
   ja: 'ja-JP',
+  // Traditional Chinese for Taiwan and Hong Kong (one URL set, script level hreflang).
+  zh: 'zh-Hant',
 };
 
 /** Helper: same slug across every locale (only the language prefix differs). */
@@ -1242,6 +1244,25 @@ export const PAGES = [
     },
   },
   {
+    id: 'marketTaiwanHongKong',
+    kind: 'guide',
+    index: true,
+    indexLocales: ['en', 'zh'],
+    priority: 0.92,
+    changefreq: 'monthly',
+    slugs: {
+      en: 'travel-guides/sri-lanka-tours-from-taiwan-hong-kong',
+      de: 'reisefuehrer/sri-lanka-reisen-aus-taiwan-hongkong',
+      fr: 'guides/circuits-sri-lanka-depuis-taiwan-hong-kong',
+      it: 'guide/tour-sri-lanka-da-taiwan-hong-kong',
+      es: 'guias/circuitos-sri-lanka-desde-taiwan-hong-kong',
+      pl: 'przewodniki/wycieczki-sri-lanka-z-tajwanu-hongkongu',
+      ru: 'putevoditel/tury-shri-lanka-iz-tayvanya-gonkonga',
+      nl: 'reisgidsen/sri-lanka-reizen-vanuit-taiwan-hongkong',
+      ja: 'ryokou-gaido/taiwan-honkon-hatsu-sri-lanka-tsuaa',
+    },
+  },
+  {
     id: 'marketAustria',
     kind: 'guide',
     index: true,
@@ -1468,6 +1489,92 @@ export const JA_READY_PAGE_IDS = new Set([
   'monthDecember',
 ]);
 
+/**
+ * Traditional Chinese (zh, Taiwan and Hong Kong) rollout. Same rules as
+ * JA_READY_PAGE_IDS: only listed pages are indexed, listed in hreflang and
+ * served in zh; every other `/zh/<english slug>` 301s to the English page.
+ */
+export const ZH_READY_PAGE_IDS = new Set([
+  'home',
+  'tours',
+  'services',
+  'about',
+  'contact',
+  'cancellation',
+  'bookingSuccess',
+  'marketTaiwanHongKong',
+  'tour7',
+  'tour10',
+  'tour8',
+  'tour6',
+  'tour5',
+  'tour4',
+  'tour2ek',
+  'tour2ey',
+  'ellaDay',
+  'galleDay',
+  'kandyDay',
+  'sigiriyaDay',
+  'destinations',
+  'destSigiriya',
+  'destElla',
+  'destYala',
+  'destKandy',
+  'destDambulla',
+  'destGalle',
+  'destColombo',
+  'destNegombo',
+  'destBentota',
+  'destMirissa',
+  'destHiriketiya',
+  'destWeligama',
+  'destNuwaraEliya',
+  'destAnuradhapura',
+  'destPolonnaruwa',
+  'destTrincomalee',
+  'destArugamBay',
+  'destKalpitiya',
+  'guides',
+  'guideBestTime',
+  'guideVisa',
+  'guidePrivateDriver',
+  'guideBudget',
+  'guideWildlife',
+  'guideSafari',
+  'guideBeaches',
+  'guideTeaCountry',
+  'guideFood',
+  'guidePacking',
+  'guideSafety',
+  'guideWhaleWatching',
+  'guideTrainJourneys',
+  'guideHoneymoon',
+  'guideFamilyTours',
+  'guideLuxuryTours',
+  'guideAirportTransfers',
+  'monthJanuary',
+  'monthFebruary',
+  'monthMarch',
+  'monthApril',
+  'monthMay',
+  'monthJune',
+  'monthJuly',
+  'monthAugust',
+  'monthSeptember',
+  'monthOctober',
+  'monthNovember',
+  'monthDecember',
+]);
+
+/** Page readiness per rollout locale (locales not listed here are always ready). */
+export const LOCALE_READY_PAGE_IDS = { ja: JA_READY_PAGE_IDS, zh: ZH_READY_PAGE_IDS };
+
+/** True when the page has real content in this locale. */
+export function isPageReadyInLocale(pageId, locale) {
+  const set = LOCALE_READY_PAGE_IDS[locale];
+  return !set || set.has(pageId);
+}
+
 /** Romaji slugs for Japanese pages that are ready (others reuse the English slug). */
 const JA_SLUGS = {
   tours: 'sri-lanka-kashikiri-tsuaa',
@@ -1540,9 +1647,84 @@ const JA_SLUGS = {
   monthDecember: 'ryokou-gaido/12gatsu-no-sri-lanka',
 };
 
+/** Pinyin slugs for Traditional Chinese pages that are ready (others reuse the English slug). */
+const ZH_SLUGS = {
+  tours: 'sili-lanka-baoche-lvyou',
+  services: 'fuwu',
+  about: 'guanyu-women',
+  contact: 'lianxi-women',
+  cancellation: 'quxiao-zhengce',
+  bookingSuccess: 'yuding-chenggong',
+  tour7: '7tian-sili-lanka-baoche-lvyou',
+  tour10: '10tian-sili-lanka-baoche-lvyou',
+  tour8: '8tian-sili-lanka-baoche-lvyou',
+  tour6: '6tian-sili-lanka-baoche-lvyou',
+  tour5: '5tian-sili-lanka-baoche-lvyou',
+  tour4: '4tian-sili-lanka-baoche-lvyou',
+  tour2ek: '2tian-aila-kangti-baoche-lvyou',
+  tour2ey: '2tian-aila-yala-baoche-lvyou',
+  ellaDay: 'aila-yiriyou',
+  galleDay: 'jiale-yiriyou',
+  kandyDay: 'kangti-yiriyou',
+  sigiriyaDay: 'xijiliye-yiriyou',
+  destinations: 'jingdian',
+  marketTaiwanHongKong: 'taiwan-xianggang-chufa-sili-lanka-baoche',
+  destSigiriya: 'xijiliye-jingdian',
+  destElla: 'aila-jingdian',
+  destYala: 'yala-guojia-gongyuan',
+  destKandy: 'kangti-jingdian',
+  destDambulla: 'danbule-shikusi',
+  destGalle: 'jiale-gubao',
+  destColombo: 'kelunpo-jingdian',
+  destNegombo: 'nigangbu-jingdian',
+  destBentota: 'bentuota-jingdian',
+  destMirissa: 'miruisha-jingdian',
+  destHiriketiya: 'hilikeitiya-jingdian',
+  destWeligama: 'weiliajiama-jingdian',
+  destNuwaraEliya: 'nuwoleaiyiliye-jingdian',
+  destAnuradhapura: 'anuladepule-jingdian',
+  destPolonnaruwa: 'bolongnaluwa-jingdian',
+  destTrincomalee: 'tingkemali-jingdian',
+  destArugamBay: 'aluganwan-jingdian',
+  destKalpitiya: 'kaerpidiya-jingdian',
+  guides: 'lvyou-zhinan',
+  guideBestTime: 'lvyou-zhinan/zuijia-shijian',
+  guideVisa: 'lvyou-zhinan/rujing-eta',
+  guidePrivateDriver: 'lvyou-zhinan/zhuanshu-siji',
+  guideBudget: 'lvyou-zhinan/yusuan-zhinan',
+  guideWildlife: 'lvyou-zhinan/yesheng-dongwu',
+  guideSafari: 'lvyou-zhinan/yesheng-dongwu-you',
+  guideBeaches: 'lvyou-zhinan/haitan-zhinan',
+  guideTeaCountry: 'lvyou-zhinan/chaxiang-zhinan',
+  guideFood: 'lvyou-zhinan/meishi-zhinan',
+  guidePacking: 'lvyou-zhinan/xingli-dabao',
+  guideSafety: 'lvyou-zhinan/anquan-zhinan',
+  guideWhaleWatching: 'lvyou-zhinan/saijing',
+  guideTrainJourneys: 'lvyou-zhinan/huoche-zhi-lv',
+  guideHoneymoon: 'lvyou-zhinan/miyue-xingcheng',
+  guideFamilyTours: 'lvyou-zhinan/jiating-xingcheng',
+  guideLuxuryTours: 'lvyou-zhinan/haohua-xingcheng',
+  guideAirportTransfers: 'lvyou-zhinan/jichang-jiesong',
+  monthJanuary: 'lvyou-zhinan/1yue-sili-lanka',
+  monthFebruary: 'lvyou-zhinan/2yue-sili-lanka',
+  monthMarch: 'lvyou-zhinan/3yue-sili-lanka',
+  monthApril: 'lvyou-zhinan/4yue-sili-lanka',
+  monthMay: 'lvyou-zhinan/5yue-sili-lanka',
+  monthJune: 'lvyou-zhinan/6yue-sili-lanka',
+  monthJuly: 'lvyou-zhinan/7yue-sili-lanka',
+  monthAugust: 'lvyou-zhinan/8yue-sili-lanka',
+  monthSeptember: 'lvyou-zhinan/9yue-sili-lanka',
+  monthOctober: 'lvyou-zhinan/10yue-sili-lanka',
+  monthNovember: 'lvyou-zhinan/11yue-sili-lanka',
+  monthDecember: 'lvyou-zhinan/12yue-sili-lanka',
+};
+
 for (const page of PAGES) {
   if (page.slugs.ja === undefined) {
     page.slugs.ja = JA_SLUGS[page.id] ?? page.slugs.en;
+  }
+  if (page.slugs.zh === undefined) {
+    page.slugs.zh = ZH_SLUGS[page.id] ?? page.slugs.en;
   }
 }
 
@@ -1667,7 +1849,7 @@ export function getIndexableLocalesForPage(page) {
     ? page.indexLocales.filter((l) => INDEXABLE_LOCALES.includes(l))
     : INDEXABLE_LOCALES;
   // Japanese is listed only for pages whose Japanese translation is complete.
-  return allowed.filter((l) => l !== 'ja' || JA_READY_PAGE_IDS.has(page.id));
+  return allowed.filter((l) => isPageReadyInLocale(page.id, l));
 }
 
 /**

@@ -32,6 +32,17 @@ const TEAM_JA: TeamLabels = {
   chatAria: 'WhatsAppで相談：',
 };
 
+const TEAM_ZH: TeamLabels = {
+  eyebrow: '團隊', title: '我們的團隊',
+  lead: '直接與我們的當地專家交談：回覆迅速、行程量身規劃，沒有客服中心。',
+  available: '可聯絡', languages: '使用語言', experience: '經驗',
+  reply: '通常10分鐘內回覆', chat: '用 WhatsApp 聊聊',
+  founderRole: '負責人兼創辦人', consultantRole: '資深顧問', lk: '斯里蘭卡', my: '馬來西亞',
+  langValue: '英語、僧伽羅語', exp1: '8年以上', exp2: '6年以上', profile: '個人簡介',
+  alt1: 'Sundown Tours 創辦人 Dilan Lakshitha', alt2: '資深顧問 Yohan Malshika',
+  chatAria: '用 WhatsApp 聯絡：',
+};
+
 @Component({
   selector: 'app-home-team-section',
   standalone: true,
@@ -43,7 +54,8 @@ const TEAM_JA: TeamLabels = {
 export class HomeTeamSectionComponent {
   private readonly i18n = inject(LocaleService);
   get l(): TeamLabels {
-    return this.i18n.locale() === 'ja' ? TEAM_JA : TEAM_EN;
+    const code = this.i18n.locale();
+    return code === 'ja' ? TEAM_JA : code === 'zh' ? TEAM_ZH : TEAM_EN;
   }
 
   readonly onImageError = onImageError;

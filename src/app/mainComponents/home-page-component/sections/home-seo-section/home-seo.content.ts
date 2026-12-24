@@ -3392,4 +3392,184 @@ const ja: HomeSeoContent = {
   ],
 };
 
-export const HOME_SEO: Record<Locale, HomeSeoContent> = { en, de, fr, it, es, pl, ru, nl, ja };
+const zh: HomeSeoContent = {
+  tag: '旅遊指南',
+  title: '斯里蘭卡包車旅遊：專屬司機導遊的私人行程',
+  subtitle:
+    '這裡整理了規劃斯里蘭卡旅行的重點：專屬包車行程、一日遊、野生動物遊獵，以及家庭與蜜月旅行。由自1992年起深耕當地的團隊為您安排。',
+  tocLabel: '本頁內容',
+  seeAlsoLabel: '延伸閱讀',
+  toc: [
+    { label: '為什麼選斯里蘭卡', anchor: 'why-sri-lanka' },
+    { label: '最佳旅遊季節', anchor: 'best-time' },
+    { label: '專屬司機包車', anchor: 'chauffeur-tours' },
+    { label: '行程方案', anchor: 'tour-packages' },
+    { label: '台灣與香港旅客須知', anchor: 'from-taiwan-hongkong' },
+    { label: '選擇我們的原因', anchor: 'why-choose-us' },
+    { label: '常見問題', anchor: 'faq-heading' },
+  ],
+  sections: [
+    {
+      anchor: 'why-sri-lanka',
+      heading: '為什麼選擇斯里蘭卡',
+      intro: [
+        '斯里蘭卡是亞洲少數不必搭國內線飛機，就能體驗多種風貌的島嶼。一趟旅程中，您可以攀登<strong>錫吉里耶獅子岩</strong>、參觀康提的<strong>佛牙寺</strong>、搭乘穿越高地茶園的艾拉火車、在亞拉國家公園尋找花豹，最後在南部海岸的海灘放鬆。',
+        '島嶼不大，所以一個規劃得宜的<strong>斯里蘭卡包車行程</strong>，可以用輕鬆的步調，在7至14天內走遍文化三角、高地、國家公園與南部海岸。',
+        '物價也很親民。精品飯店、美味餐點與世界級的野生動物觀察，從平實到高級的預算都能找到合適的選擇。',
+      ],
+      cards: [
+        { icon: 'fa-landmark', text: '有8處聯合國教科文組織世界遺產，包括錫吉里耶、康提與加勒古堡。' },
+        { icon: 'fa-globe', text: '全年都適合旅行。兩個季風各影響不同的海岸，總有天氣晴朗的海岸可去。' },
+        { icon: 'fa-route', text: '島嶼緊湊，主要景點之間多半在3至5小時的車程內。' },
+        { icon: 'fa-paw', text: '野生動物豐富，有大象、花豹、藍鯨與熱帶鳥類。' },
+        { icon: 'fa-utensils', text: '以香料、椰子、海鮮與高地蔬菜入菜的道地料理。' },
+        { icon: 'fa-car', text: '專屬司機導遊與專屬車輛，沒有擁擠的團體遊覽車。' },
+      ],
+      cardCols: 2,
+      seeAlso: [
+        { pageId: 'destinations', label: '斯里蘭卡景點指南' },
+        { pageId: 'tours', label: '斯里蘭卡行程方案' },
+        { pageId: 'guidePrivateDriver', label: '專屬司機指南' },
+      ],
+    },
+    {
+      anchor: 'best-time',
+      heading: '斯里蘭卡最佳旅遊季節',
+      intro: [
+        '斯里蘭卡全年都可以旅行。兩個季風在不同時期影響不同的海岸，所以幾乎總有天氣好的地區。重點是依照您的旅行時間，選擇合適的海岸。',
+      ],
+      cards: [
+        { icon: 'fa-umbrella-beach', title: '西部與南部海岸', meta: '11月至4月', text: '想在冬季尋找溫暖陽光的旅客，這是最熱門的時期。可倫坡、加勒、米瑞莎、本托塔與希克杜沃海面平靜、晴天多。' },
+        { icon: 'fa-water', title: '東部海岸', meta: '5月至9月', text: '西南季風為其他地區帶來雨水時，亭可馬里、帕西庫達與阿魯甘灣的天氣最好。' },
+        { icon: 'fa-mountain', title: '高地', meta: '全年', text: '康提、艾拉、努沃勒埃利耶、錫吉里耶與丹布勒全年都可造訪，早晨多半天氣晴朗。' },
+      ],
+      cardCols: 3,
+      subsections: [
+        {
+          heading: '配合台灣與香港的假期安排',
+          paras: [
+            '農曆新年與年末假期，適合安排西部與南部海岸。清明連假、暑假等較晚的假期，則適合結合東部海岸與文化三角的路線。告訴我們您的日期，我們會把路線調整到降雨最少的地區。',
+          ],
+        },
+      ],
+      seeAlso: [
+        { pageId: 'galleDay', label: '加勒一日遊' },
+        { pageId: 'ellaDay', label: '艾拉一日遊' },
+        { pageId: 'kandyDay', label: '康提一日遊' },
+      ],
+    },
+    {
+      anchor: 'chauffeur-tours',
+      heading: '斯里蘭卡專屬司機包車旅遊',
+      intro: [
+        '<strong>斯里蘭卡的專屬司機</strong>不只是計程車。對想在斯里蘭卡找司機的旅客來說，持有執照的司機導遊是每天的行程規劃者、文化的翻譯，也是在陌生道路上的安心保障。',
+        '冷氣車輛的舒適、自由的出發時間，以及隨時停下來拍照、參觀茶園或臨時想去的寺廟，就是包車旅遊的魅力。您不必被團體時程綁住。',
+      ],
+      subsections: [{ heading: '包車行程包含的項目' }],
+      list: [
+        '全程專屬車輛，以及持有執照的司機導遊',
+        '在可倫坡（CMB）等機場接機與送機',
+        '燃料、停車費與司機的住宿費，事先清楚報價',
+        '對道路、景點、餐廳與季節狀況的在地了解',
+        '協助安排飯店入住、野生動物吉普車與火車票',
+        '可自由調整的每日行程',
+      ],
+      seeAlso: [
+        { pageId: 'about', label: '關於 Sundown Tours' },
+        { pageId: 'services', label: '斯里蘭卡旅遊服務' },
+      ],
+    },
+    {
+      anchor: 'tour-packages',
+      heading: '斯里蘭卡行程方案：4至10天專屬行程',
+      intro: [
+        '<strong>斯里蘭卡行程</strong>需要幾天，取決於您想走多深入。一日遊適合時間緊湊的行程，較長的方案則能輕鬆結合文化、野生動物與海灘。',
+      ],
+      cards: [
+        { icon: 'fa-clock', title: '較短的專屬行程', meta: '4至6天', text: '以精簡的環線，走訪錫吉里耶、康提、艾拉與亞拉。', linkPageId: 'tour4', linkLabel: '4天斯里蘭卡行程' },
+        { icon: 'fa-calendar-alt', title: '一週行程', meta: '7至8天', text: '最受歡迎的方案。涵蓋文化三角、茶園、亞拉野生動物遊獵與南部海灘。', linkPageId: 'tour7', linkLabel: '7天斯里蘭卡行程' },
+        { icon: 'fa-calendar-alt', title: '深度環島行程', meta: '10天以上', text: '包含中北部古城、多次野生動物遊獵、高地健行，以及悠閒的海灘時光。', linkPageId: 'tour10', linkLabel: '10天斯里蘭卡行程' },
+      ],
+      cardCols: 3,
+      seeAlso: [{ pageId: 'tours', label: '查看所有行程方案' }],
+    },
+    {
+      anchor: 'from-taiwan-hongkong',
+      heading: '台灣與香港旅客須知',
+      intro: [
+        '斯里蘭卡的時間比台灣與香港慢2小時30分鐘，時差輕微，抵達後很快就能適應。多數旅客會經由轉機前往可倫坡，航班與班次請向航空公司確認。',
+        '入境規定可能隨時調整，且台灣與香港護照的規定不同。出發前，請務必到斯里蘭卡政府的官方網站查詢最新的入境與電子旅行許可規定，也可以向航空公司確認。我們無法代替官方提供入境許可的資訊。',
+        '農曆新年與連假期間，機票與飯店都很搶手。確定日期後，請儘早與我們聯絡。',
+      ],
+      seeAlso: [
+        { pageId: 'guideVisa', label: '斯里蘭卡入境須知' },
+        { pageId: 'guideBestTime', label: '最佳旅遊季節指南' },
+      ],
+    },
+    {
+      anchor: 'why-choose-us',
+      heading: '為什麼選擇 Sundown Tours',
+      intro: [
+        'Sundown Tours 是自1992年起在斯里蘭卡經營專屬行程的當地旅遊公司。您不需要透過旅遊網站，可以直接用 WhatsApp 或電子郵件，與安排路線的當地團隊聯絡。',
+      ],
+      list: [
+        '自1992年起，累積在當地經營專屬行程的經驗',
+        '免費書面報價，清楚列出車輛、司機導遊與飯店',
+        '依照您的日期與人數量身規劃，而不是固定的團體出發日',
+        '24小時內回覆，透過 WhatsApp 通常更快',
+      ],
+    },
+  ],
+  faqEyebrow: '常見問題',
+  faqHeading: '常見問題',
+  faqs: [
+    {
+      q: '如何預訂斯里蘭卡包車行程？',
+      a: '請透過 WhatsApp 或聯絡表單，告訴我們日期、人數與喜好。我們會在24小時內寄上行程與報價。',
+      links: [{ pageId: 'contact', label: '聯絡我們' }],
+    },
+    {
+      q: '去斯里蘭卡需要幾天？',
+      a: '多數旅客選擇7至10天。7天可以走訪錫吉里耶、康提、茶園與海灘，10天則能再加入野生動物遊獵與艾拉。',
+      links: [{ pageId: 'tour7', label: '7天行程' }],
+    },
+    {
+      q: '從台灣或香港到斯里蘭卡要多久？',
+      a: '飛行時間依航線與轉機而定，請向航空公司確認最新的航班與時刻。斯里蘭卡比台灣與香港慢2小時30分鐘。',
+    },
+    {
+      q: '台灣或香港旅客去斯里蘭卡需要簽證嗎？',
+      a: '入境規定會調整，台灣與香港護照的規定也不同。請在出發前到斯里蘭卡政府官方網站查詢最新規定，並向航空公司確認。',
+      links: [{ pageId: 'guideVisa', label: '入境須知指南' }],
+    },
+    {
+      q: '斯里蘭卡最佳旅遊季節是什麼時候？',
+      a: '12月至3月適合西部與南部海岸，4月至9月適合東部海岸與文化三角。我們會依您的日期，把路線調整到降雨最少的地區。',
+      links: [{ pageId: 'guideBestTime', label: '最佳旅遊季節指南' }],
+    },
+    {
+      q: '專屬司機服務包含哪些項目？',
+      a: '包含專屬車輛、持有執照的司機導遊、燃料、停車費與司機的住宿費，並包含機場接送。',
+      links: [{ pageId: 'guidePrivateDriver', label: '專屬司機指南' }],
+    },
+    {
+      q: '行程可以自由調整嗎？',
+      a: '可以。所有行程都是量身規劃。告訴我們日期、步調與興趣，我們就依此設計路線。',
+    },
+    {
+      q: '有說中文的導遊嗎？',
+      a: '我們的司機與導遊說英語，其他歐洲語言可依需求安排。目前不提供說中文的導遊。若您有語言上的需求，請在預訂前告訴我們，我們會確認您的日期可以安排哪些服務。',
+      links: [{ pageId: 'contact', label: '聯絡我們' }],
+    },
+    {
+      q: '適合家庭旅行或蜜月旅行嗎？',
+      a: '適合。我們會規劃適合孩子步調的家庭行程，或住宿浪漫的蜜月行程，並由專屬車輛與司機導遊陪同。',
+    },
+    {
+      q: '是跟團還是專屬行程？',
+      a: '主要是只有您的家人或朋友同行的專屬行程，有專屬車輛與專屬導遊，不是與陌生人共乘的大型遊覽車。',
+    },
+  ],
+};
+
+export const HOME_SEO: Record<Locale, HomeSeoContent> = { en, de, fr, it, es, pl, ru, nl, ja, zh };

@@ -58,6 +58,7 @@ export class LayoutComponent {
     ru: { pageId: 'marketRussia', label: 'Туры на Шри Ланку из России' },
     nl: { pageId: 'marketNetherlands', label: 'Rondreis Sri Lanka vanuit Nederland' },
     ja: { pageId: 'marketJapan', label: '日本発のスリランカ旅行ガイド' },
+    zh: { pageId: 'marketTaiwanHongKong', label: '台灣香港出發的斯里蘭卡包車旅遊' },
   };
 
   get market(): { pageId: string; label: string } {

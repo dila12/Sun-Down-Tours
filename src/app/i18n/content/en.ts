@@ -1262,6 +1262,11 @@ export const en: Dict = {
       description: 'Private Sri Lanka tours from Japan: nonstop Narita flights, free ETA, chauffeur guide. Book direct with our local team and get a free quote today.',
       keywords: 'Sri Lanka tours from Japan, Japan to Sri Lanka flights, Sri Lanka private tour Japan, Sri Lanka ETA Japan, private driver Sri Lanka',
     },
+    marketTaiwanHongKong: {
+      title: 'Sri Lanka Tours from Taiwan and Hong Kong | Private Driver',
+      description: 'Private Sri Lanka tours from Taiwan and Hong Kong: flights, time difference, ETA checks and a chauffeur guide. Book direct and get a free quote today.',
+      keywords: 'Sri Lanka tours from Taiwan, Sri Lanka tours from Hong Kong, Sri Lanka private tour, Hong Kong to Colombo flights, private driver Sri Lanka',
+    },
     marketAustria: {
       title: 'Sri Lanka Tours from Austria | Private Driver',
       description:

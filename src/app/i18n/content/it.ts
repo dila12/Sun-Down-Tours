@@ -1197,6 +1197,11 @@ export const it: Dict = {
       description: 'Tour privati in Sri Lanka dal Giappone: volo diretto da Narita, ETA gratuita, autista guida. Prenota direttamente e ricevi un preventivo gratuito.',
       keywords: 'tour Sri Lanka dal Giappone, volo Giappone Sri Lanka, autista privato Sri Lanka',
     },
+    marketTaiwanHongKong: {
+      title: 'Tour Sri Lanka da Taiwan e Hong Kong | Autista privato',
+      description: 'Tour privati in Sri Lanka da Taiwan e Hong Kong: voli, fuso orario, ETA da verificare, autista guida. Prenota direttamente, preventivo gratuito.',
+      keywords: 'tour Sri Lanka da Taiwan, tour Sri Lanka da Hong Kong, autista privato Sri Lanka',
+    },
     marketAustria: {
       title: 'Viaggio Sri Lanka dall’Austria | Autista privato',
       description:

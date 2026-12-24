@@ -43,8 +43,9 @@ const cases = [
   ['/de/tours', '/de/sri-lanka-rundreise'],
   ['/twodaystours', '/sri-lanka-private-tour'],
   ['/2-day-sri-lanka-tour', '/2-day-ella-kandy-private-tour-sri-lanka'],
-  ['/zh', '/'],
-  ['/zh/', '/'],
+  ['/ko', '/'],
+  ['/ko/', '/'],
+  ['/zh/', '/zh'],
   [
     '/it/guides/osservazione-balene-sri-lanka',
     '/travel-guides/sri-lanka-whale-watching',
@@ -157,7 +158,7 @@ const expectedApexLocaleHomes = NON_DEFAULT_LOCALES.length;
 if (
   apexShortcuts.length !== expectedApexLocaleHomes + 3 ||
   !apexShortcuts.some((r) => r.source === '/pl/' && r.destination === 'https://www.sundowntours.com/pl') ||
-  !apexShortcuts.some((r) => r.source.includes('zh') && r.destination === 'https://www.sundowntours.com/')
+  !apexShortcuts.some((r) => r.source.includes('ko') && r.destination === 'https://www.sundowntours.com/')
 ) {
   failed += 1;
   console.error('FAIL Vercel apex shortcut redirects');
@@ -169,7 +170,8 @@ const apexCases = [
   ['/pl/', 'https://www.sundowntours.com/pl'],
   ['/it/', 'https://www.sundowntours.com/it'],
   ['/ru/', 'https://www.sundowntours.com/ru'],
-  ['/zh/', 'https://www.sundowntours.com/'],
+  ['/ko/', 'https://www.sundowntours.com/'],
+  ['/zh/', 'https://www.sundowntours.com/zh'],
   ['/index.html', 'https://www.sundowntours.com/'],
   ['/contact', 'https://www.sundowntours.com/contact-us'],
   ['/de/5-day-sri-lanka-tour', 'https://www.sundowntours.com/de/5-tage-sri-lanka-rundreise'],

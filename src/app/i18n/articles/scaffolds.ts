@@ -246,6 +246,10 @@ export const SCAFFOLD_ARTICLES: Record<string, ArticleContent> = {
     h1: 'Sri Lanka Tours from Japan: Private Driver Holidays',
     lead: 'Travellers from Japan can book private chauffeur guided tours in Sri Lanka directly with our local team, planned around nonstop flights from Tokyo Narita.',
   }),
+  marketTaiwanHongKong: stub({
+    h1: 'Sri Lanka Tours from Taiwan and Hong Kong: Private Driver Holidays',
+    lead: 'Travellers from Taiwan and Hong Kong can book private chauffeur guided tours in Sri Lanka directly with our local team, planned around your flights and holidays.',
+  }),
   marketAustria: stub({
     h1: 'Sri Lanka Tours from Austria: Private Rundreisen',
     lead: 'Austrian travellers often look for private Rundreisen covering culture and nature with reliable local drivers and flexible hotel choices.',

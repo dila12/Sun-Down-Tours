@@ -685,6 +685,81 @@ const ja: CardDict = {
   },
 };
 
+const zh: CardDict = {
+  ellaDay: {
+    title: '艾拉一日遊：從斯里蘭卡各地出發',
+    days: '1天',
+    persons: '1至20位旅客',
+    imageAlt: '遊覽九孔橋與高地風景的艾拉一日遊',
+  },
+  galleDay: {
+    title: '加勒一日遊：從斯里蘭卡各地出發',
+    days: '1天',
+    persons: '1至20位旅客',
+    imageAlt: '遊覽斯里蘭卡南部海岸加勒古堡的一日遊',
+  },
+  kandyDay: {
+    title: '康提一日遊：從斯里蘭卡各地出發',
+    days: '1天',
+    persons: '1至20位旅客',
+    imageAlt: '參觀佛牙寺的康提一日遊',
+  },
+  sigiriyaDay: {
+    title: '錫吉里耶一日遊：從斯里蘭卡各地出發',
+    days: '1天',
+    persons: '1至20位旅客',
+    imageAlt: '遊覽文化三角錫吉里耶獅子岩的一日遊',
+  },
+  tour2ey: {
+    title: '2天艾拉與亞拉野生動物遊獵：四星飯店與專屬車輛',
+    days: '2天',
+    persons: '1至20位旅客',
+    imageAlt: '遊覽艾拉與亞拉國家公園的2天專屬行程',
+  },
+  tour2ek: {
+    title: '2天艾拉與康提專屬行程：四星飯店與專屬車輛',
+    days: '2天',
+    persons: '1至20位旅客',
+    imageAlt: '遊覽艾拉與康提的2天專屬行程',
+  },
+  tour4: {
+    title: '4天斯里蘭卡專屬行程：康提、艾拉與亞拉野生動物遊獵',
+    days: '4天',
+    persons: '1至20位旅客',
+    imageAlt: '遊覽康提、艾拉與亞拉的4天專屬行程',
+  },
+  tour5: {
+    title: '5天斯里蘭卡行程：四星飯店、野生動物遊獵與海灘住宿',
+    days: '5天',
+    persons: '1至20位旅客',
+    imageAlt: '含野生動物遊獵與海灘住宿的5天斯里蘭卡行程',
+  },
+  tour6: {
+    title: '6天斯里蘭卡專屬行程：四星飯店、野生動物遊獵與海灘住宿',
+    days: '6天',
+    persons: '1至20位旅客',
+    imageAlt: '含野生動物遊獵與海灘住宿的6天斯里蘭卡專屬行程',
+  },
+  tour7: {
+    title: '7天斯里蘭卡行程：四星飯店、野生動物遊獵與海灘住宿',
+    days: '7天',
+    persons: '1至20位旅客',
+    imageAlt: '含野生動物遊獵與海灘住宿的7天斯里蘭卡行程',
+  },
+  tour8: {
+    title: '8天斯里蘭卡專屬行程：四星飯店、野生動物遊獵與海灘住宿',
+    days: '8天',
+    persons: '1至20位旅客',
+    imageAlt: '含野生動物遊獵與海灘住宿的8天斯里蘭卡專屬行程',
+  },
+  tour10: {
+    title: '10天斯里蘭卡行程：四星飯店與專屬車輛',
+    days: '10天',
+    persons: '1至20位旅客',
+    imageAlt: '環遊斯里蘭卡全島的10天行程',
+  },
+};
+
 export const TOUR_CARDS: Record<Locale, CardDict> = {
   en,
   de,
@@ -695,4 +770,5 @@ export const TOUR_CARDS: Record<Locale, CardDict> = {
   ru,
   nl,
   ja,
+  zh,
 };

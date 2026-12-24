@@ -137,6 +137,7 @@ export const PAGE_LOADERS: Record<string, ComponentLoader> = {
   marketUK: () => import('../sharedComponents/article-page/article-page').then((m) => m.ArticlePageComponent),
   marketAustraliaNZ: () => import('../sharedComponents/article-page/article-page').then((m) => m.ArticlePageComponent),
   marketJapan: () => import('../sharedComponents/article-page/article-page').then((m) => m.ArticlePageComponent),
+  marketTaiwanHongKong: () => import('../sharedComponents/article-page/article-page').then((m) => m.ArticlePageComponent),
   marketAustria: () => import('../sharedComponents/article-page/article-page').then((m) => m.ArticlePageComponent),
   marketSwitzerland: () =>
     import('../sharedComponents/article-page/article-page').then((m) => m.ArticlePageComponent),
