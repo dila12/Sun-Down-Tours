@@ -50,7 +50,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Overnight Stay Topaz Hotel in Kandy', icon: 'fa-hotel', color: '#16a085' },
+            title: { title: 'Overnight Stay Thilanka Hotel in Kandy', icon: 'fa-hotel', color: '#16a085' },
             description: 'Stay overnight in a comfortable star class hotel in Kandy on a half board basis.',
             extra: ['Dinner Included', 'Private Room'],
           },
@@ -262,7 +262,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Übernachtung im Topaz Hotel in Kandy',
+            title: 'Übernachtung im Thilanka Hotel in Kandy',
             description: 'Übernachtung in einem komfortablen 4 Sterne Hotel in Kandy auf Halbpension.',
             extra: ['Abendessen inklusive', 'Privatzimmer'],
           },
@@ -426,7 +426,7 @@ export const TOUR4: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Nuit au Topaz Hotel à Kandy',
+ title: 'Nuit au Thilanka Hotel à Kandy',
  description: 'Nuit dans un hôtel confortable de standing à Kandy, petit déjeuner et dîner inclus.',
  extra: ['Dîner inclus', 'Chambre privée'],
  },
@@ -588,7 +588,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Alloggio',
-            title: 'Pernottamento al Topaz Hotel a Kandy',
+            title: 'Pernottamento al Thilanka Hotel a Kandy',
             description: 'Pernottamento in un confortevole hotel 4 stelle a Kandy con colazione e cena.',
             extra: ['Cena inclusa', 'Camera privata'],
           },
@@ -745,7 +745,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Noche en el Hotel Topaz en Kandy',
+            title: 'Noche en el Hotel Thilanka en Kandy',
             description: 'Alojamiento en un cómodo hotel de 4 estrellas en Kandy, con desayuno y cena.',
             extra: ['Cena incluida', 'Habitación privada'],
           },
@@ -902,7 +902,7 @@ export const TOUR4: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Nocleg w Topaz Hotel w Kandy',
+ title: 'Nocleg w Thilanka Hotel w Kandy',
  description: 'Nocleg w komfortowym hotelu w Kandy ze śniadaniem i kolacją.',
  extra: ['Kolacja wliczona w cenę', 'Prywatny pokój'],
  },
@@ -1059,7 +1059,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Ночь в отеле Topaz в Канди',
+            title: 'Ночь в отеле Thilanka в Канди',
             description: 'Ночь в комфортабельном отеле 4 звезды в Канди с завтраком и ужином.',
             extra: ['Ужин включён', 'Отдельный номер'],
           },
@@ -1218,7 +1218,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Overnachting in Hotel Topaz in Kandy',
+            title: 'Overnachting in Hotel Thilanka in Kandy',
             description: 'U overnacht in een comfortabel hotel met 4 sterren in Kandy, inclusief ontbijt en avondeten.',
             extra: ['Avondeten inbegrepen', 'Privékamer'],
           },
@@ -1385,7 +1385,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'キャンディのホテル・トパーズに宿泊',
+            title: 'Thilanka Hotel Kandyに宿泊',
             description:
               'キャンディの快適な星付きホテルに、2食付きで宿泊します。',
             extra: ['夕食付き', '専用ルーム'],
@@ -1548,7 +1548,7 @@ export const TOUR4: TourContent = {
           },
           {
             type: '住宿',
-            title: '夜宿康提Topaz Hotel',
+            title: '夜宿康提Thilanka Hotel',
             description: '夜宿康提舒適的星級飯店，含早餐與晚餐。',
             extra: ['含晚餐', '私人客房'],
           },

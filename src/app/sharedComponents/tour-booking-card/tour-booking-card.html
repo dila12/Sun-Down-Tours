@@ -1,6 +1,7 @@
 <div class="booking-card">
   <div class="booking-card__top">
     <h3 class="booking-card__title"><i class="fa fa-calendar-check"></i> {{ 'common.booking.title' | t }}</h3>
+    <p class="booking-card__plan" *ngIf="planLabel"><i class="fa fa-route"></i> {{ planLabel }}</p>
     <div class="booking-card__trust">
       <span><i class="fa fa-check"></i> {{ 'common.booking.freeCancel' | t }}</span>
       <span><i class="fa fa-shield-alt"></i> {{ 'common.booking.payLater' | t }}</span>

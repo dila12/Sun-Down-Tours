@@ -58,20 +58,63 @@
     <div class="row g-4">
       <!-- Left: overview, itinerary, includes/excludes -->
       <div class="col-lg-8 order-lg-1">
+        <div *ngIf="hasAltPlan" class="tour-content-panel plan-switch bg-white p-3 shadow-sm rounded-3 my-lg-3" role="group" aria-label="Plan">
+          <div class="plan-switch__buttons">
+            <button type="button" class="plan-switch__btn" [class.plan-switch__btn--active]="selectedPlan === 'a'" [attr.aria-pressed]="selectedPlan === 'a'" (click)="selectPlan('a')">
+              <i class="fas fa-route" aria-hidden="true"></i> {{ tour.altPlan!.labels[0] }}
+            </button>
+            <button type="button" class="plan-switch__btn" [class.plan-switch__btn--active]="selectedPlan === 'b'" [attr.aria-pressed]="selectedPlan === 'b'" (click)="selectPlan('b')">
+              <i class="fas fa-route" aria-hidden="true"></i> {{ tour.altPlan!.labels[1] }}
+            </button>
+          </div>
+          <p class="plan-switch__note mb-0"><i class="fas fa-tag" aria-hidden="true"></i> {{ tour.altPlan!.note }}</p>
+        </div>
+        <div *ngIf="activeItinerary?.length" class="tour-content-panel route-glance bg-white p-3 p-lg-4 my-lg-3 shadow-sm rounded-3">
+          <div class="route-snake" role="list" aria-label="{{ 'common.tourUi.plan' | t }}">
+            <div *ngFor="let row of routeRows; let lastRow = last" class="route-snake__row" [class.route-snake__row--rev]="row.reverse">
+              <ng-container *ngFor="let s of row.items; let lastIn = last">
+                <button *ngIf="s.kind === 'day'" type="button" role="listitem"
+                  class="route-snake__stop" [class.has-next]="!lastIn" [class.has-down]="lastIn && !lastRow"
+                  [class.route-snake__stop--active]="routeDay === s.day"
+                  [attr.aria-pressed]="routeDay === s.day" (click)="selectRouteDay(s.day)">
+                  <span class="route-snake__dot">{{ s.day }}</span>
+                  <span class="route-snake__label">{{ s.title }}</span>
+                </button>
+                <div *ngIf="s.kind !== 'day'" role="listitem" class="route-snake__stop route-snake__stop--edge"
+                  [class.has-next]="!lastIn" [class.has-down]="lastIn && !lastRow">
+                  <span class="route-snake__dot route-snake__dot--edge"><i class="fas" [ngClass]="s.kind === 'start' ? 'fa-play' : 'fa-flag-checkered'" aria-hidden="true"></i></span>
+                  <span class="route-snake__label route-snake__label--edge">{{ s.kind === 'start' ? routeStartLabel : routeEndLabel }}</span>
+                </div>
+              </ng-container>
+            </div>
+          </div>
+          <div *ngIf="routeDayData as d" class="route-glance__detail">
+            <h3 class="text-primary">{{ 'common.tourUi.day' | t }} {{ d.day }}: {{ d.title }}</h3>
+            <div *ngFor="let activity of d.activities" class="mb-2">
+              <p class="text activity-title mb-1">
+                <i class="fas {{ activity.title.icon || 'fa-circle' }} me-2" [style.color]="activity.title.color"></i>
+                {{ activity.title.title }}
+              </p>
+              <div *ngIf="activity.description" class="small">{{ activity.description }}</div>
+            </div>
+            <button type="button" class="tour-jump__more" (click)="goToDay(d.day)"><span>{{ 'common.tourUi.plan' | t }}</span><i class="fas fa-arrow-down" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
         <div class="tour-content-panel bg-white p-4 p-lg-5 my-lg-3 shadow-sm rounded-3">
           <h2 class="tour-section-heading text-primary">{{ 'common.tourUi.overview' | t }}</h2>
           <p class="tour-body-text" [class.mb-0]="!tour.seoIntro">{{ tour.overview }}</p>
           <p *ngIf="tour.seoIntro" class="tour-body-text mb-0 mt-3">{{ tour.seoIntro }}</p>
-          <nav *ngIf="relatedGraph" class="tour-explore-inline mt-4" aria-label="Related destinations and guides">
-            <p class="tour-explore-inline__lead mb-2">{{ relatedGraph.context }}</p>
-            <div class="tour-explore-chips">
-              <a *ngFor="let link of relatedGraph.destinations; trackBy: trackByRelated"
-                class="tour-explore-chip"
-                [routerLink]="path(link.pageId)">{{ link.label }}</a>
-              <a *ngFor="let link of relatedGraph.guides; trackBy: trackByRelated"
-                class="tour-explore-chip tour-explore-chip--guide"
-                [routerLink]="path(link.pageId)">{{ link.label }}</a>
-            </div>
+          <nav class="tour-jump mt-4" aria-label="Tour sections">
+            <button type="button" class="tour-jump__btn tour-jump__btn--primary" *ngIf="activeItinerary" (click)="scrollToSection('tour-plan')">
+              <i class="fas fa-route" aria-hidden="true"></i><span>{{ 'common.tourUi.plan' | t }}</span>
+            </button>
+            <button type="button" class="tour-jump__btn" (click)="scrollToSection('tour-included')">
+              <i class="fas fa-check-circle" aria-hidden="true"></i><span>{{ 'common.tourUi.included' | t }}</span>
+            </button>
+            <button type="button" class="tour-jump__btn" *ngIf="tour.faq?.length" (click)="scrollToSection('tour-faq')">
+              <i class="fas fa-question-circle" aria-hidden="true"></i><span>{{ 'common.faqTitle' | t }}</span>
+            </button>
           </nav>
         </div>
 
@@ -87,24 +130,9 @@
           <p class="tour-body-text mb-0">{{ tour.whoIsFor }}</p>
         </div>
 
-        <div *ngIf="tour.bestTimeNote" class="tour-content-panel bg-white p-4 p-lg-5 my-lg-3 shadow-sm rounded-3">
-          <h2 class="tour-section-heading text-primary">{{ 'common.tourUi.bestTimeNote' | t }}</h2>
-          <p class="tour-body-text mb-0">{{ tour.bestTimeNote }}</p>
-        </div>
-
-        <div *ngIf="tour.faq?.length" class="tour-content-panel bg-white p-4 p-lg-5 my-lg-3 shadow-sm rounded-3">
-          <h2 class="tour-section-heading text-primary mb-3">{{ 'common.faqTitle' | t }}</h2>
-          <div class="faq-inline">
-            <details *ngFor="let item of tour.faq; trackBy: trackByFaq" class="faq-item">
-              <summary>{{ item.q }}</summary>
-              <p>{{ item.a }}</p>
-            </details>
-          </div>
-        </div>
-
-        <div class="bg-white p-2 p-lg-5 shadow-sm rounded-3 mb-4" *ngIf="tour.itinerary">
+        <div id="tour-plan" class="bg-white p-2 p-lg-5 shadow-sm rounded-3 mb-4" *ngIf="activeItinerary">
           <h3 class="tour-section-heading text-primary mb-3">{{ 'common.tourUi.plan' | t }}</h3>
-          <div *ngFor="let day of tour.itinerary; trackBy: trackByDay" class="border-bottom">
+          <div *ngFor="let day of activeItinerary; trackBy: trackByDay" class="border-bottom" [id]="'tour-day-' + day.day">
             <h4 (click)="toggleDay(day.day)" class="itinerary-header">
               <i class="fas fa-map-marker-alt location-icon me-2"></i>
               <span class="mx-2">{{ 'common.tourUi.day' | t }} {{ day.day }}: {{ day.title }}</span>
@@ -140,7 +168,9 @@
           </div>
         </div>
 
-        <div class="tour-split-grid mb-4">
+        <app-guest-reviews [tour]="tour?.filecode ?? 'none'" />
+
+        <div id="tour-included" class="tour-split-grid mb-4">
           <section class="tour-split-card tour-split-card--include" aria-labelledby="tour-included-heading">
             <header class="tour-split-card__head">
               <span class="tour-split-card__badge" aria-hidden="true">
@@ -175,6 +205,21 @@
             </ul>
           </section>
         </div>
+
+        <div *ngIf="tour.bestTimeNote" class="tour-content-panel bg-white p-4 p-lg-5 my-lg-3 shadow-sm rounded-3">
+          <h2 class="tour-section-heading text-primary">{{ 'common.tourUi.bestTimeNote' | t }}</h2>
+          <p class="tour-body-text mb-0">{{ tour.bestTimeNote }}</p>
+        </div>
+
+        <div id="tour-faq" *ngIf="tour.faq?.length" class="tour-content-panel bg-white p-4 p-lg-5 my-lg-3 shadow-sm rounded-3">
+          <h2 class="tour-section-heading text-primary mb-3">{{ 'common.faqTitle' | t }}</h2>
+          <div class="faq-inline">
+            <details *ngFor="let item of tour.faq; trackBy: trackByFaq" class="faq-item">
+              <summary>{{ item.q }}</summary>
+              <p>{{ item.a }}</p>
+            </details>
+          </div>
+        </div>
       </div>
 
       <!-- Right: booking card (desktop onlymobile uses sticky bar + sheet) -->
@@ -191,6 +236,7 @@
             [filecode]="filecode!"
             [image]="image!"
             [pageId]="tour.pageId"
+            [planLabel]="selectedPlanLabel"
             [priceList]="prices"
             [autoLoadPrices]="false">
           </app-tour-booking-card>
@@ -205,8 +251,6 @@
         </div>
       </div>
     </div>
-
-    <app-guest-reviews [tour]="tour?.filecode ?? 'none'" />
 
     <section *ngIf="relatedGraph" class="tour-explore-panel mt-4 mb-5" aria-labelledby="tour-explore-heading">
       <h2 id="tour-explore-heading" class="h4 text-primary mb-2">{{ 'common.tourUi.exploreGraphTitle' | t }}</h2>
@@ -298,6 +342,7 @@
         [filecode]="filecode!"
         [image]="image!"
         [pageId]="tour.pageId"
+        [planLabel]="selectedPlanLabel"
         [priceList]="prices"
         [autoLoadPrices]="false">
       </app-tour-booking-card>

@@ -120,6 +120,8 @@ export class TourBookingCardComponent implements OnInit, OnChanges {
   @Input({ required: true }) image!: string;
   /** Same id listing cards use (e.g. tour2ek) so default date/warning match the card. */
   @Input() pageId?: string;
+  /** Selected itinerary plan (same price). Sent with the booking so we know which route the guest chose. */
+  @Input() planLabel?: string;
   @Input() priceList: Record<string, number> | null = null;
   @Input() autoLoadPrices = true;
 
@@ -762,7 +764,8 @@ export class TourBookingCardComponent implements OnInit, OnChanges {
       phone: this.fullPhone,
       country: this.country,
       travelers: this.travelers,
-      tour: this.tour,
+      tour: this.planLabel ? { ...this.tour, title: `${this.tour?.title ?? ''} (${this.planLabel})` } : this.tour,
+      tourPlan: this.planLabel ?? null,
       orderNumber: this.orderNumber,
       total: this.total,
       packageSubtotal: this.packageSubtotal,
@@ -795,7 +798,7 @@ export class TourBookingCardComponent implements OnInit, OnChanges {
             orderNumber: this.orderNumber,
             value: this.total,
             currency: 'USD',
-            tourTitle: this.tour?.title,
+            tourTitle: this.planLabel ? `${this.tour?.title ?? ''} (${this.planLabel})` : this.tour?.title,
             travelers: this.travelers,
           });
 

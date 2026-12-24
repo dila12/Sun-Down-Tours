@@ -34,8 +34,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Fresco Water Villa', icon: 'fa-hotel', color: '#27ae60' },
-            description: 'Accommodation at Hotel Fresco Water Villa or similar, half board',
+            title: { title: 'Kassapa Lions Rock, 4 star hotel', icon: 'fa-hotel', color: '#27ae60' },
+            description: 'Accommodation at Hotel Kassapa Lions Rock, 4 star hotel or similar, half board',
             image: 'assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg',
             extra: ['Hotel 4 stars (Premium)', 'Private bathroom', 'Dinner'],
           },
@@ -75,7 +75,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Fresco Water Villa', icon: 'fa-hotel', color: '#27ae60' },
+            title: { title: 'Kassapa Lions Rock, 4 star hotel', icon: 'fa-hotel', color: '#27ae60' },
             description: 'Overnight stay on half board basis',
             image: 'assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg',
             extra: ['Breakfast', 'Dinner'],
@@ -116,8 +116,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Hotel Topaz', icon: 'fa-hotel', color: '#27ae60' },
-            description: 'Accommodation at Hotel Topaz or similar, half board',
+            title: { title: 'Thilanka Hotel Kandy, 4 star hotel', icon: 'fa-hotel', color: '#27ae60' },
+            description: 'Accommodation at Thilanka Hotel Kandy, 4 star hotel or similar, half board',
             image: 'assets/img/7dayschange/sxapeujg7mpergbd5nic.jpg',
             extra: ['Hotel 4 stars (Premium)', 'Private bathroom'],
           },
@@ -395,8 +395,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Fresco Water Villa',
-            description: 'Übernachtung im Hotel Fresco Water Villa (oder ähnlich): Halbpension.',
+            title: 'Kassapa Lions Rock, 4 Sterne Hotel',
+            description: 'Übernachtung im Hotel Kassapa Lions Rock, 4 Sterne Hotel (oder ähnlich): Halbpension.',
             extra: ['4 Sterne Hotel (Premium)', 'Eigenes Bad', 'Abendessen'],
           },
         ],
@@ -430,7 +430,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Fresco Water Villa',
+            title: 'Kassapa Lions Rock, 4 Sterne Hotel',
             description: 'Übernachtung mit Halbpension.',
             extra: ['Frühstück', 'Abendessen'],
           },
@@ -465,8 +465,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Hotel Topaz',
-            description: 'Übernachtung im Hotel Topaz (oder ähnlich): Halbpension.',
+            title: 'Thilanka Hotel Kandy, 4 Sterne Hotel',
+            description: 'Übernachtung im Thilanka Hotel Kandy, 4 Sterne Hotel (oder ähnlich): Halbpension.',
             extra: ['4 Sterne Hotel (Premium)', 'Eigenes Bad'],
           },
         ],
@@ -681,8 +681,8 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Fresco Water Villa',
- description: 'Hébergement à l’hôtel Fresco Water Villa (ou similaire), petit déjeuner et dîner inclus.',
+ title: 'Kassapa Lions Rock, hôtel 4 étoiles',
+ description: 'Hébergement à l’hôtel Kassapa Lions Rock, hôtel 4 étoiles (ou similaire), petit déjeuner et dîner inclus.',
  extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée', 'Dîner'],
  },
  ],
@@ -716,7 +716,7 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Fresco Water Villa',
+ title: 'Kassapa Lions Rock, hôtel 4 étoiles',
  description: 'Nuit, petit déjeuner et dîner inclus.',
  extra: ['Petit déjeuner', 'Dîner'],
  },
@@ -751,8 +751,8 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Hôtel Topaz',
- description: 'Hébergement à l’Hôtel Topaz (ou similaire), petit déjeuner et dîner inclus.',
+ title: 'Thilanka Hotel Kandy, hôtel 4 étoiles',
+ description: 'Hébergement au Thilanka Hotel Kandy, hôtel 4 étoiles (ou similaire), petit déjeuner et dîner inclus.',
  extra: ['Hôtel 4 étoiles (Premium)', 'Salle de bain privée'],
  },
  ],
@@ -967,8 +967,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Fresco Water Villa',
-            description: 'Pernottamento presso l’Hotel Fresco Water Villa (o simile), con colazione e cena.',
+            title: 'Kassapa Lions Rock, hotel 4 stelle',
+            description: 'Pernottamento presso l’Hotel Kassapa Lions Rock, hotel 4 stelle (o simile), con colazione e cena.',
             extra: ['Hotel 4 stelle (Premium)', 'Bagno privato', 'Cena'],
           },
         ],
@@ -1002,7 +1002,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Fresco Water Villa',
+            title: 'Kassapa Lions Rock, hotel 4 stelle',
             description: 'Pernottamento con colazione e cena.',
             extra: ['Colazione', 'Cena'],
           },
@@ -1037,8 +1037,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Hotel Topaz',
-            description: 'Pernottamento all’Hotel Topaz (o simile), con colazione e cena.',
+            title: 'Thilanka Hotel Kandy, hotel 4 stelle',
+            description: 'Pernottamento al Thilanka Hotel Kandy, hotel 4 stelle (o simile), con colazione e cena.',
             extra: ['Hotel 4 stelle (Premium)', 'Bagno privato'],
           },
         ],
@@ -1253,8 +1253,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Fresco Water Villa',
-            description: 'Alojamiento en el Hotel Fresco Water Villa (o similar), con desayuno y cena.',
+            title: 'Kassapa Lions Rock, hotel de 4 estrellas',
+            description: 'Alojamiento en el Hotel Kassapa Lions Rock, hotel de 4 estrellas (o similar), con desayuno y cena.',
             extra: ['Hotel 4 estrellas (Premium)', 'Baño privado', 'Cena'],
           },
         ],
@@ -1288,7 +1288,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Fresco Water Villa',
+            title: 'Kassapa Lions Rock, hotel de 4 estrellas',
             description: 'Noche con desayuno y cena.',
             extra: ['Desayuno', 'Cena'],
           },
@@ -1323,8 +1323,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Hotel Topaz',
-            description: 'Alojamiento en el Hotel Topaz (o similar), con desayuno y cena.',
+            title: 'Thilanka Hotel Kandy, hotel de 4 estrellas',
+            description: 'Alojamiento en Thilanka Hotel Kandy, hotel de 4 estrellas (o similar), con desayuno y cena.',
             extra: ['Hotel 4 estrellas (Premium)', 'Baño privado'],
           },
         ],
@@ -1479,7 +1479,7 @@ export const TOUR8: TourContent = {
             description:
               'Disfrute de un pintoresco safari en barco por los manglares y pequeñas islas del río Madu, descubriendo el cultivo local de canela y una diversa fauna de humedales.',
           },
-          { type: 'Salida', title: 'Prywatna wycieczka objazdowa po Sri Lance 8 dni | Safari, kultura, wyżyny i plaża' },
+          { type: 'Salida', title: 'Traslado de salida' },
         ],
       },
     ],
@@ -1539,8 +1539,8 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Fresco Water Villa',
- description: 'Nocleg w hotelu Fresco Water Villa (lub podobnym), ze śniadaniem i kolacją.',
+ title: 'Kassapa Lions Rock, hotel 4 gwiazdki',
+ description: 'Nocleg w hotelu Kassapa Lions Rock, hotel 4 gwiazdki (lub podobnym), ze śniadaniem i kolacją.',
  extra: ['Hotel czterogwiazdkowy (premium)', 'Prywatna łazienka', 'Kolacja'],
  },
  ],
@@ -1574,7 +1574,7 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Fresco Water Villa',
+ title: 'Kassapa Lions Rock, hotel 4 gwiazdki',
  description: 'Nocleg ze śniadaniem i kolacją.',
  extra: ['Śniadanie', 'Kolacja'],
  },
@@ -1609,8 +1609,8 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Hotel Topaz',
- description: 'Nocleg w Hotelu Topaz (lub podobnym), ze śniadaniem i kolacją.',
+ title: 'Thilanka Hotel Kandy, hotel 4 gwiazdki',
+ description: 'Nocleg w Thilanka Hotel Kandy, hotel 4 gwiazdki (lub podobnym), ze śniadaniem i kolacją.',
  extra: ['Hotel czterogwiazdkowy (premium)', 'Prywatna łazienka'],
  },
  ],
@@ -1825,8 +1825,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Fresco Water Villa',
-            description: 'Проживание в отеле Fresco Water Villa (или подобном) с завтраком и ужином.',
+            title: 'Kassapa Lions Rock, отель 4 звезды',
+            description: 'Проживание в отеле Kassapa Lions Rock, отель 4 звезды (или подобном) с завтраком и ужином.',
             extra: ['Отель 4 звезды (Премиум)', 'Собственная ванная комната', 'Ужин'],
           },
         ],
@@ -1860,7 +1860,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Fresco Water Villa',
+            title: 'Kassapa Lions Rock, отель 4 звезды',
             description: 'Ночь с завтраком и ужином.',
             extra: ['Завтрак', 'Ужин'],
           },
@@ -1895,8 +1895,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Hotel Topaz',
-            description: 'Проживание в отеле Topaz (или подобном) с завтраком и ужином.',
+            title: 'Thilanka Hotel Kandy, отель 4 звезды',
+            description: 'Проживание в Thilanka Hotel Kandy, отель 4 звезды (или подобном) с завтраком и ужином.',
             extra: ['Отель 4 звезды (Премиум)', 'Собственная ванная комната'],
           },
         ],
@@ -2111,9 +2111,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Fresco Water Villa',
+            title: 'Kassapa Lions Rock, 4 sterren hotel',
             description:
-              'Overnachting in Hotel Fresco Water Villa of een vergelijkbaar hotel, inclusief ontbijt en avondeten.',
+              'Overnachting in Hotel Kassapa Lions Rock, 4 sterren hotel of een vergelijkbaar hotel, inclusief ontbijt en avondeten.',
             extra: ['Hotel met 4 sterren (premium)', 'Eigen badkamer', 'Diner'],
           },
         ],
@@ -2147,7 +2147,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Fresco Water Villa',
+            title: 'Kassapa Lions Rock, 4 sterren hotel',
             description: 'Overnachting inclusief ontbijt en avondeten.',
             extra: ['Ontbijt', 'Diner'],
           },
@@ -2182,8 +2182,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Hotel Topaz',
-            description: 'Overnachting in Hotel Topaz of een vergelijkbaar hotel, inclusief ontbijt en avondeten.',
+            title: 'Thilanka Hotel Kandy, 4 sterren hotel',
+            description: 'Overnachting in Thilanka Hotel Kandy, 4 sterren hotel of een vergelijkbaar hotel, inclusief ontbijt en avondeten.',
             extra: ['Hotel met 4 sterren (premium)', 'Eigen badkamer'],
           },
         ],
@@ -2403,9 +2403,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'フレスコ・ウォーター・ヴィラ',
+            title: 'Kassapa Lions Rock（4つ星ホテル）',
             description:
-              'ホテル・フレスコ・ウォーター・ヴィラ（または同等のホテル）に宿泊。2食付き。',
+              'Kassapa Lions Rock（4つ星ホテル）または同等クラスのホテルに宿泊。2食付き。',
             extra: ['4つ星ホテル（プレミアム）', '専用バスルーム', '夕食'],
           },
         ],
@@ -2439,7 +2439,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'フレスコ・ウォーター・ヴィラ',
+            title: 'Kassapa Lions Rock（4つ星ホテル）',
             description:
               '2食付きで宿泊',
             extra: ['朝食', '夕食'],
@@ -2475,9 +2475,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'ホテル・トパーズ',
+            title: 'Thilanka Hotel Kandy（4つ星ホテル）',
             description:
-              'ホテル・トパーズ（または同等のホテル）に宿泊。2食付き。',
+              'Thilanka Hotel Kandy（4つ星ホテル）または同等クラスのホテルに宿泊。2食付き。',
             extra: ['4つ星ホテル（プレミアム）', '専用バスルーム'],
           },
         ],
@@ -2698,8 +2698,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Fresco Water Villa',
-            description: '入住Hotel Fresco Water Villa或同等級飯店，含早餐與晚餐',
+            title: 'Kassapa Lions Rock，4星級飯店',
+            description: '入住Hotel Kassapa Lions Rock，4星級飯店或同等級飯店，含早餐與晚餐',
             extra: ['4星級飯店（高級）', '私人浴室', '晚餐'],
           },
         ],
@@ -2733,7 +2733,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Fresco Water Villa',
+            title: 'Kassapa Lions Rock，4星級飯店',
             description: '住宿含早餐與晚餐',
             extra: ['早餐', '晚餐'],
           },
@@ -2768,8 +2768,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Hotel Topaz',
-            description: '入住Hotel Topaz或同等級飯店，含早餐與晚餐',
+            title: 'Thilanka Hotel Kandy，4星級飯店',
+            description: '入住Thilanka Hotel Kandy，4星級飯店或同等級飯店，含早餐與晚餐',
             extra: ['4星級飯店（高級）', '私人浴室'],
           },
         ],

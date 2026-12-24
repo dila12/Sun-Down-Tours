@@ -76,6 +76,8 @@ export interface TourDetails {
   bestTimeNote?: string;
   faq?: TourFaqItem[];
   itinerary?: ItineraryDay[];
+  /** Optional second route sold at the same price (Plan B). */
+  altPlan?: { labels: [string, string]; note: string; itinerary: ItineraryDay[] };
   includes?: string[];
   excludes?: string[];
   filecode?: string;
@@ -108,6 +110,35 @@ export class TourDetailsComponent implements OnInit, OnDestroy {
   @ViewChild('galleryThumbStrip') galleryThumbStrip?: ElementRef<HTMLElement>;
 
   expandedDays: { [key: number]: boolean } = {};
+
+  /** Which route is shown: 'a' is the main itinerary, 'b' is the optional second plan. */
+  selectedPlan: 'a' | 'b' = 'a';
+
+  get hasAltPlan(): boolean {
+    return !!this.tour?.altPlan?.itinerary?.length;
+  }
+
+  /** Itinerary for the plan the guest picked (same price for both plans). */
+  get activeItinerary(): ItineraryDay[] | undefined {
+    if (this.selectedPlan === 'b' && this.hasAltPlan) {
+      return this.tour.altPlan!.itinerary;
+    }
+    return this.tour?.itinerary;
+  }
+
+  /** Label of the selected plan, passed to the booking form. Empty when the tour has one plan only. */
+  get selectedPlanLabel(): string | undefined {
+    if (!this.hasAltPlan) return undefined;
+    return this.tour.altPlan!.labels[this.selectedPlan === 'b' ? 1 : 0];
+  }
+
+  selectPlan(plan: 'a' | 'b'): void {
+    if (this.selectedPlan === plan) return;
+    this.selectedPlan = plan;
+    this.expandedDays = {};
+    this.routeDay = null;
+    this.cdr.markForCheck();
+  }
   prices: Record<string, number> = {};
   isLoadingPrices = false;
 
@@ -265,7 +296,7 @@ export class TourDetailsComponent implements OnInit, OnDestroy {
 
   get galleryItems(): ItineraryGalleryItem[] {
     const items: ItineraryGalleryItem[] = [];
-    for (const day of this.tour?.itinerary ?? []) {
+    for (const day of this.activeItinerary ?? []) {
       for (const activity of day.activities ?? []) {
         if (!activity.image) continue;
         items.push({
@@ -374,6 +405,68 @@ export class TourDetailsComponent implements OnInit, OnDestroy {
 
   galleryThumbSrcSet(path: string): string {
     return buildCappedSrcSet(path, 320);
+  }
+
+  routeDay: number | null = null;
+
+  private readonly routeLabels: Record<string, { start: string; end: string }> = {
+    en: { start: 'Start', end: 'End' },
+    de: { start: 'Start', end: 'Ende' },
+    fr: { start: 'Départ', end: 'Arrivée' },
+    it: { start: 'Partenza', end: 'Arrivo' },
+    es: { start: 'Inicio', end: 'Fin' },
+    pl: { start: 'Start', end: 'Koniec' },
+    ru: { start: 'Старт', end: 'Финиш' },
+    nl: { start: 'Start', end: 'Einde' },
+    ja: { start: 'スタート', end: 'ゴール' },
+    zh: { start: '出發', end: '終點' },
+  };
+
+  get routeStartLabel(): string {
+    return (this.routeLabels[this.i18n.locale()] ?? this.routeLabels['en']).start;
+  }
+
+  get routeEndLabel(): string {
+    return (this.routeLabels[this.i18n.locale()] ?? this.routeLabels['en']).end;
+  }
+
+  /** Days laid out as a snake: 3 stops per row, every second row runs right to left. */
+  get routeRows(): { reverse: boolean; items: any[] }[] {
+    const stops: any[] = [
+      { kind: 'start' },
+      ...(this.activeItinerary ?? []).map((d: any) => ({ kind: 'day', day: d.day, title: d.title })),
+      { kind: 'end' },
+    ];
+    const rows: { reverse: boolean; items: any[] }[] = [];
+    for (let i = 0; i < stops.length; i += 3) {
+      rows.push({ reverse: rows.length % 2 === 1, items: stops.slice(i, i + 3) });
+    }
+    return rows;
+  }
+
+  get routeDayData(): any {
+    if (this.routeDay === null) return null;
+    return (this.activeItinerary ?? []).find((d: any) => d.day === this.routeDay) ?? null;
+  }
+
+  selectRouteDay(day: number): void {
+    this.routeDay = this.routeDay === day ? null : day;
+    this.cdr.markForCheck();
+  }
+
+  goToDay(day: number): void {
+    this.expandedDays = { [day]: true };
+    this.cdr.markForCheck();
+    if (!this.isBrowser) return;
+    setTimeout(() => this.scrollToSection('tour-day-' + day), 50);
+  }
+
+  scrollToSection(id: string): void {
+    if (!this.isBrowser) return;
+    const el = this.doc.getElementById(id);
+    if (!el) return;
+    const top = el.getBoundingClientRect().top + window.scrollY - 90;
+    window.scrollTo({ top, behavior: 'smooth' });
   }
 
   toggleDay(day: number): void {

@@ -23,6 +23,12 @@ export interface TourFaqItem {
   a: string;
 }
 
+export interface TourAltPlanL10n {
+  labels?: [string, string];
+  note?: string;
+  days?: TourDayL10n[];
+}
+
 export interface TourL10n {
   title?: string;
   description?: string;
@@ -38,6 +44,7 @@ export interface TourL10n {
   bestTimeNote?: string;
   faq?: TourFaqItem[];
   days?: TourDayL10n[];
+  altPlan?: TourAltPlanL10n;
 }
 
 export interface BaseActivity {
@@ -54,6 +61,13 @@ export interface BaseDay {
   activities: BaseActivity[];
 }
 
+/** Optional second route (Plan B) sold at the same price as the main itinerary (Plan A). */
+export interface BaseAltPlan {
+  labels: [string, string];
+  note: string;
+  itinerary: BaseDay[];
+}
+
 export interface BaseTour {
   title: string;
   description: string;
@@ -67,6 +81,7 @@ export interface BaseTour {
   bestTimeNote?: string;
   faq?: TourFaqItem[];
   itinerary?: BaseDay[];
+  altPlan?: BaseAltPlan;
   includes?: string[];
   excludes?: string[];
   filecode?: string;
@@ -102,28 +117,39 @@ export function localizeTour(base: BaseTour, l10n?: TourL10n): BaseTour {
     whoIsFor: l10n.whoIsFor ?? base.whoIsFor,
     bestTimeNote: l10n.bestTimeNote ?? base.bestTimeNote,
     faq: l10n.faq ?? base.faq,
-    itinerary: base.itinerary?.map((day, di) => {
-      const dl = l10n.days?.[di];
-      if (!dl) {
-        return day;
-      }
-      return {
-        ...day,
-        title: dl.title ?? day.title,
-        activities: day.activities?.map((act, ai) => {
-          const al = dl.activities?.[ai];
-          if (!al) {
-            return act;
-          }
-          return {
-            ...act,
-            type: al.type ?? act.type,
-            title: { ...act.title, title: al.title ?? act.title?.title },
-            description: al.description ?? act.description,
-            extra: al.extra ?? act.extra,
-          };
-        }),
-      };
-    }),
+    itinerary: localizeDays(base.itinerary, l10n.days),
+    altPlan: base.altPlan
+      ? {
+          labels: l10n.altPlan?.labels ?? base.altPlan.labels,
+          note: l10n.altPlan?.note ?? base.altPlan.note,
+          itinerary: localizeDays(base.altPlan.itinerary, l10n.altPlan?.days) ?? base.altPlan.itinerary,
+        }
+      : undefined,
   };
+}
+
+function localizeDays(base: BaseDay[] | undefined, l10nDays: TourDayL10n[] | undefined): BaseDay[] | undefined {
+  return base?.map((day, di) => {
+    const dl = l10nDays?.[di];
+    if (!dl) {
+      return day;
+    }
+    return {
+      ...day,
+      title: dl.title ?? day.title,
+      activities: day.activities?.map((act, ai) => {
+        const al = dl.activities?.[ai];
+        if (!al) {
+          return act;
+        }
+        return {
+          ...act,
+          type: al.type ?? act.type,
+          title: { ...act.title, title: al.title ?? act.title?.title },
+          description: al.description ?? act.description,
+          extra: al.extra ?? act.extra,
+        };
+      }),
+    };
+  });
 }

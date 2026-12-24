@@ -7,6 +7,232 @@ import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
  */
 export const TOUR7: TourContent = {
   en: {
+    altPlan: {
+      labels: [
+        'Plan A: Wilpattu, Sigiriya, Kandy, Ella, Mirissa',
+        'Plan B: Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa',
+      ],
+      note: 'Choose your route. Both plans are 7 days and the price is the same.',
+      itinerary: [
+        {
+          day: 1,
+          title: 'Airport, Sigiriya',
+          activities: [
+            {
+              type: 'Transfer',
+              title: {
+                title: 'Airport Pickup and Drive to Sigiriya',
+                icon: 'fa-plane-arrival',
+                color: '#2c3e50',
+              },
+              description: 'Meet your English speaking driver at Bandaranaike International Airport and travel to Sigiriya in your private air conditioned vehicle. The drive takes about 4 to 5 hours.',
+            },
+            {
+              type: 'Wellness',
+              title: { title: 'Ayurvedic Massage', icon: 'fa-spa', color: '#8e44ad' },
+              description: 'After checking in, unwind with a traditional Ayurvedic massage at a local spa. It lasts about 1 to 1.5 hours and is subject to availability.',
+              image: 'assets/img/5daysTours/43.jpg',
+            },
+            {
+              type: 'Scenic Hike',
+              title: { title: 'Pidurangala Rock Sunset Climb', icon: 'fa-mountain', color: '#e74c3c' },
+              description: 'Climb Pidurangala Rock in the late afternoon for sunset views over the jungle and Sigiriya Lion Rock. The path has steep sections, so wear walking shoes. The climb depends on the weather.',
+              image: 'assets/img/5daysTours/41.jpg',
+            },
+            {
+              type: 'Accommodation',
+              title: { title: 'Kassapa Lions Rock, 4 star hotel', icon: 'fa-hotel', color: '#16a085' },
+              description: 'Overnight stay at Kassapa Lions Rock, 4 star hotel (or similar). Half board basis.',
+              image: 'assets/img/5daysTours/c.jpg',
+              extra: ['Breakfast and Dinner Included'],
+            },
+          ],
+        },
+        {
+          day: 2,
+          title: 'Sigiriya',
+          activities: [
+            {
+              type: 'Culture',
+              title: { title: 'Sigiriya Lion Rock Climb', icon: 'fa-mountain', color: '#c0392b' },
+              description: 'Climb the UNESCO listed Sigiriya Rock Fortress. Walk through the water gardens, see the frescoes and pass the Lion’s Paw before reaching the summit. Allow about 3 hours.',
+              image: 'assets/img/5daysTours/42.jpg',
+            },
+            {
+              type: 'Culture',
+              title: { title: 'Habarana Village Tour', icon: 'fa-tractor', color: '#43bb26' },
+              description: 'Experience rural Sri Lankan life around Habarana. Depending on the arrangement, it can include a catamaran ride and a village meal or cooking demonstration. Allow 2 to 3 hours.',
+              image: 'assets/img/5daysTours/36.jpg',
+            },
+            {
+              type: 'Safari',
+              title: { title: 'Minneriya National Park Jeep Safari', icon: 'fa-paw', color: '#27ae60' },
+              description: 'Take a 4x4 jeep safari through forest, grassland and reservoir scenery to look for wild Asian elephants, deer and birds. Sightings cannot be guaranteed.',
+              image: 'assets/img/5daysTours/24.jpg',
+            },
+            {
+              type: 'Accommodation',
+              title: { title: 'Kassapa Lions Rock, 4 star hotel', icon: 'fa-hotel', color: '#16a085' },
+              description: 'Overnight stay at Kassapa Lions Rock, 4 star hotel (or similar). Half board basis.',
+              image: 'assets/img/5daysTours/c.jpg',
+              extra: ['Breakfast and Dinner Included'],
+            },
+          ],
+        },
+        {
+          day: 3,
+          title: 'Sigiriya to Kandy',
+          activities: [
+            {
+              type: 'Culture',
+              title: { title: 'Matale Spice Garden', icon: 'fa-seedling', color: '#c0392b' },
+              description: 'Stop at a Matale spice garden to learn about cinnamon, cardamom, pepper and cloves, and how Sri Lankan cooking uses them. Allow about 1 hour.',
+              image: 'assets/img/5daysTours/kt2ugiesd68bdog5kdab.jpg',
+            },
+            {
+              type: 'Culture',
+              title: { title: 'Kandy Cultural Dance Show', icon: 'fa-music', color: '#c72943' },
+              description: 'Enjoy an evening of traditional Kandyan dancing, drumming and colourful costumes. The show lasts about 1 hour.',
+              image: 'assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg',
+            },
+            {
+              type: 'Nature',
+              title: { title: 'Kandy View Point', icon: 'fa-camera', color: '#967b06' },
+              description: 'Stop at the Kandy View Point for wide views over the city, the green hills and Kandy Lake, then check in to your hotel.',
+              image: 'assets/img/5daysTours/476465443_947365727374414_5703532547629723678_n.jpg',
+            },
+            {
+              type: 'Accommodation',
+              title: { title: 'Thilanka Hotel Kandy, 4 star hotel', icon: 'fa-hotel', color: '#16a085' },
+              description: 'Overnight stay at Thilanka Hotel Kandy, 4 star hotel (or similar). Half board basis.',
+              image: 'assets/img/5daysTours/25.jpg',
+              extra: ['Breakfast and Dinner Included'],
+            },
+          ],
+        },
+        {
+          day: 4,
+          title: 'Kandy to Nuwara Eliya',
+          activities: [
+            {
+              type: 'Culture',
+              title: { title: 'Gem Museum Visit', icon: 'fa-gem', color: '#17777a' },
+              description: 'Learn about Sri Lanka’s famous sapphires and other gemstones, from mining to cutting and jewellery making. Any purchase is optional. Allow about 1 hour.',
+              image: 'assets/img/5daysTours/47.jpg',
+            },
+            {
+              type: 'Nature',
+              title: { title: 'Ramboda Waterfall', icon: 'fa-water', color: '#1a64a1' },
+              description: 'Stop at Ramboda Falls, one of the tallest waterfalls in Sri Lanka, set in green hills. Enjoy lunch with mountain views nearby.',
+              image: 'assets/img/5daysTours/27.jpg',
+            },
+            {
+              type: 'Nature',
+              title: { title: 'Tea Plantation and Factory Visit', icon: 'fa-seedling', color: '#2980b9' },
+              description: 'Walk through green tea estates, see how Ceylon tea is made and enjoy a fresh cup, subject to factory availability. Then continue to Nuwara Eliya, known as Little England.',
+              image: 'assets/img/5daysTours/28.png',
+            },
+            {
+              type: 'Accommodation',
+              title: {
+                title: 'Oak Ray Summer Hill Breeze Hotel, 4 star hotel',
+                icon: 'fa-hotel',
+                color: '#16a085',
+              },
+              description: 'Overnight stay at Oak Ray Summer Hill Breeze Hotel, 4 star hotel (or similar). Half board basis.',
+              extra: ['Breakfast and Dinner Included'],
+            },
+          ],
+        },
+        {
+          day: 5,
+          title: 'Nuwara Eliya to Ella',
+          activities: [
+            {
+              type: 'Train Ride',
+              title: { title: 'Scenic Train Ride, Nanu Oya to Ella', icon: 'fa-train', color: '#33138b' },
+              description: 'After breakfast, transfer to Nanu Oya station and ride the famous hill country train to Ella (about 3 hours) past tea estates, tunnels and villages. We include this ride free of charge, subject to ticket availability and confirmation. Your driver meets you at Ella station.',
+              image: 'assets/img/5daysTours/6.jpg',
+            },
+            {
+              type: 'Culture',
+              title: { title: 'Nine Arch Bridge', icon: 'fa-mountain', color: '#bdcf16' },
+              description: 'Visit the Nine Arch Bridge, a colonial era railway bridge surrounded by tea hills and jungle. Take a scenic walk and photos.',
+              image: 'assets/img/5daysTours/beqnuxidbmckapjcag2m.jpg',
+            },
+            {
+              type: 'Scenic Hike',
+              title: { title: 'Little Adam’s Peak', icon: 'fa-mountain', color: '#079e78' },
+              description: 'Take an easy hike through tea plantations to Little Adam’s Peak for wide views of the Ella hills. It depends on the weather and daylight.',
+              image: 'assets/img/5daysTours/9.jpg',
+            },
+            {
+              type: 'Accommodation',
+              title: { title: 'La Ella Breeze Hotel, 5 star hotel', icon: 'fa-hotel', color: '#16a085' },
+              description: 'Overnight stay at La Ella Breeze Hotel, 5 star hotel (or similar). Half board basis.',
+              image: 'assets/img/5daysTours/DJI_20240418061903_0457_D.png',
+              extra: ['Breakfast and Dinner Included'],
+            },
+          ],
+        },
+        {
+          day: 6,
+          title: 'Ella, Yala, Mirissa',
+          activities: [
+            {
+              type: 'Nature',
+              title: { title: 'Ravana Falls', icon: 'fa-water', color: '#3498db' },
+              description: 'After breakfast in Ella, stop at Ravana Falls to see the water cascade down the rocks and take photos, then drive south towards Yala.',
+              image: 'assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg',
+            },
+            {
+              type: 'Safari',
+              title: { title: 'Yala National Park Jeep Safari', icon: 'fa-paw', color: '#27ae60' },
+              description: 'After lunch near Yala, join a 3 to 4 hour 4x4 jeep safari to look for leopards, elephants, crocodiles, deer and birds. Sightings cannot be guaranteed. Afterwards drive 2 to 3 hours to the south coast.',
+              image: 'assets/img/5daysTours/xj7qybc2bk5bwnxdkubp.jpg',
+            },
+            {
+              type: 'Accommodation',
+              title: {
+                title: 'Beach hotel in Mirissa or Unawatuna, 4 star hotel',
+                icon: 'fa-hotel',
+                color: '#16a085',
+              },
+              description: 'Overnight stay at Beach hotel in Mirissa or Unawatuna, 4 star hotel (or similar). Half board basis.',
+              extra: ['Breakfast and Dinner Included'],
+            },
+          ],
+        },
+        {
+          day: 7,
+          title: 'Mirissa and Departure',
+          activities: [
+            {
+              type: 'Nature',
+              title: { title: 'Mirissa Whale Watching', icon: 'fa-water', color: '#3498db' },
+              description: 'Board an early morning whale watching boat in Mirissa (around 6:00 AM) and look out for blue whales, sperm whales and dolphins on the Indian Ocean. Sightings cannot be guaranteed.',
+              image: 'assets/img/5daysTours/Mirissa-Whale-Watching-1.jpg',
+            },
+            {
+              type: 'Nature',
+              title: { title: 'Coconut Tree Hill, Mirissa', icon: 'fa-camera', color: '#27ae60' },
+              description: 'Visit the famous Coconut Tree Hill for views of the Indian Ocean framed by coconut palms and holiday photos.',
+              image: 'assets/img/5daysTours/loepkav24dt36ngebdpp.jpg',
+            },
+            {
+              type: 'Culture',
+              title: { title: 'Ahangama Stilt Fishermen', icon: 'fa-fish', color: '#16a085' },
+              description: 'Continue along the south coast to Ahangama to see Sri Lanka’s traditional stilt fishing against the coastal backdrop.',
+            },
+            {
+              type: 'Departure',
+              title: { title: 'Departure Transfer', icon: 'fa-plane', color: '#2c3e50' },
+              description: 'Private transfer from Mirissa to Bandaranaike International Airport for your flight home. You can add extra beach nights in Unawatuna on request.',
+            },
+          ],
+        },
+      ],
+    },
     title: '7 Day Sri Lanka Private Tour | Wilpattu, Sigiriya, Kandy, Ella and Yala',
     description:
       '7 day private Sri Lanka tour with driver: Wilpattu safari, Sigiriya, Kandy, Ella train, Yala and the coast. Book direct and get a free quote.',
@@ -32,9 +258,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Thimbiri Wewa Resort: Wilpattu', icon: 'fa-hotel', color: '#16a085' },
+            title: { title: 'Thimbiri Wewa Resort Wilpattu or Eagle Wilpattu Resort or Silimir Hotel, 4 star hotel', icon: 'fa-hotel', color: '#16a085' },
             description:
-              'Overnight stay at Thimbiri Wewa Resort Wilpattu (or similar). half board basis.',
+              'Overnight stay at Thimbiri Wewa Resort Wilpattu or Eagle Wilpattu Resort or Silimir Hotel, 4 star hotel (or similar). half board basis.',
             image: 'assets/img/5daysTours/38.jpg',
             extra: ['Dinner Included', 'Star Class Hotel'],
           },
@@ -74,9 +300,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Fresco Water Villa: Sigiriya', icon: 'fa-hotel', color: '#16a085' },
+            title: { title: 'Kassapa Lions Rock, 4 star hotel', icon: 'fa-hotel', color: '#16a085' },
             description:
-              'Overnight stay at Fresco Water Villa (or similar).',
+              'Overnight stay at Kassapa Lions Rock, 4 star hotel (or similar).',
             image: 'assets/img/5daysTours/c.jpg',
             extra: ['Breakfast and Dinner Included'],
           },
@@ -130,9 +356,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Hotel Topaz: Kandy', icon: 'fa-hotel', color: '#16a085' },
+            title: { title: 'Thilanka Hotel Kandy, 4 star hotel', icon: 'fa-hotel', color: '#16a085' },
             description:
-              'Overnight stay at Hotel Topaz (or similar).',
+              'Overnight stay at Thilanka Hotel Kandy, 4 star hotel (or similar).',
             image: 'assets/img/5daysTours/25.jpg',
             extra: ['Breakfast and Dinner Included', '4 Star Hotel'],
           },
@@ -392,6 +618,191 @@ export const TOUR7: TourContent = {
 ],
   },
   de: {
+    altPlan: {
+      labels: [
+        'Plan A: Wilpattu, Sigiriya, Kandy, Ella, Mirissa',
+        'Plan B: Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa',
+      ],
+      note: 'Wählen Sie Ihre Route. Beide Pläne dauern 7 Tage und kosten dasselbe.',
+      days: [
+        {
+          title: 'Flughafen, Sigiriya',
+          activities: [
+            {
+              type: 'Transfer',
+              title: 'Flughafenabholung und Fahrt nach Sigiriya',
+              description: 'Ihr englischsprachiger Fahrer begrüßt Sie am Bandaranaike International Airport. Danach fahren Sie im privaten klimatisierten Fahrzeug nach Sigiriya (etwa 4 bis 5 Stunden).',
+            },
+            {
+              type: 'Wellness',
+              title: 'Ayurveda Massage',
+              description: 'Nach dem Einchecken entspannen Sie bei einer traditionellen Ayurveda Massage in einem örtlichen Spa. Sie dauert etwa 1 bis 1,5 Stunden und hängt von der Verfügbarkeit ab.',
+            },
+            {
+              type: 'Wanderung',
+              title: 'Sonnenuntergang auf dem Pidurangala Rock',
+              description: 'Steigen Sie am späten Nachmittag auf den Pidurangala Rock und genießen Sie den Sonnenuntergang über dem Dschungel und dem Löwenfelsen. Der Weg hat steile Abschnitte, daher sind Wanderschuhe ratsam. Der Aufstieg hängt vom Wetter ab.',
+            },
+            {
+              type: 'Unterkunft',
+              title: 'Kassapa Lions Rock, 4 Sterne Hotel',
+              description: 'Übernachtung im Kassapa Lions Rock, 4 Sterne Hotel (oder ähnlich). Auf Halbpension.',
+              extra: ['Frühstück und Abendessen inklusive'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya',
+          activities: [
+            {
+              type: 'Kultur',
+              title: 'Aufstieg auf den Löwenfelsen Sigiriya',
+              description: 'Besteigen Sie die Felsenfestung Sigiriya, ein UNESCO Welterbe. Sie gehen durch die Wassergärten, sehen die Fresken und passieren die Löwenpranken, bevor Sie den Gipfel erreichen. Planen Sie etwa 3 Stunden ein.',
+            },
+            {
+              type: 'Kultur',
+              title: 'Dorftour in Habarana',
+              description: 'Erleben Sie das ländliche Leben Sri Lankas rund um Habarana. Je nach Programm gehören eine Katamaranfahrt und ein Dorfessen oder eine Kochvorführung dazu. Planen Sie 2 bis 3 Stunden ein.',
+            },
+            {
+              type: 'Safari',
+              title: 'Jeepsafari im Minneriya Nationalpark',
+              description: 'Auf einer Jeepsafari durch Wald, Grasland und Stauseelandschaft halten Sie Ausschau nach wilden asiatischen Elefanten, Hirschen und Vögeln. Tiersichtungen können nicht garantiert werden.',
+            },
+            {
+              type: 'Unterkunft',
+              title: 'Kassapa Lions Rock, 4 Sterne Hotel',
+              description: 'Übernachtung im Kassapa Lions Rock, 4 Sterne Hotel (oder ähnlich). Auf Halbpension.',
+              extra: ['Frühstück und Abendessen inklusive'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya nach Kandy',
+          activities: [
+            {
+              type: 'Kultur',
+              title: 'Gewürzgarten in Matale',
+              description: 'Besuchen Sie einen Gewürzgarten in Matale und erfahren Sie mehr über Zimt, Kardamom, Pfeffer und Nelken und ihre Rolle in der Küche Sri Lankas. Planen Sie etwa 1 Stunde ein.',
+            },
+            {
+              type: 'Kultur',
+              title: 'Kulturelle Tanzshow in Kandy',
+              description: 'Erleben Sie am Abend traditionelle kandyische Tänze, Trommelmusik und farbenprächtige Kostüme. Die Show dauert etwa 1 Stunde.',
+            },
+            {
+              type: 'Natur',
+              title: 'Aussichtspunkt in Kandy',
+              description: 'Am Aussichtspunkt in Kandy genießen Sie den weiten Blick über die Stadt, die grünen Hügel und den Kandy See. Danach checken Sie im Hotel ein.',
+            },
+            {
+              type: 'Unterkunft',
+              title: 'Thilanka Hotel Kandy, 4 Sterne Hotel',
+              description: 'Übernachtung im Thilanka Hotel Kandy, 4 Sterne Hotel (oder ähnlich). Auf Halbpension.',
+              extra: ['Frühstück und Abendessen inklusive'],
+            },
+          ],
+        },
+        {
+          title: 'Kandy nach Nuwara Eliya',
+          activities: [
+            {
+              type: 'Kultur',
+              title: 'Edelsteinmuseum',
+              description: 'Erfahren Sie mehr über Sri Lankas berühmte Saphire und andere Edelsteine, vom Abbau über das Schleifen bis zur Schmuckherstellung. Ein Kauf ist freiwillig. Planen Sie etwa 1 Stunde ein.',
+            },
+            {
+              type: 'Natur',
+              title: 'Ramboda Wasserfall',
+              description: 'Halten Sie an den Ramboda Fällen, einem der höchsten Wasserfälle Sri Lankas inmitten grüner Hügel. In der Nähe genießen Sie ein Mittagessen mit Bergblick.',
+            },
+            {
+              type: 'Natur',
+              title: 'Teeplantage und Teefabrik',
+              description: 'Spazieren Sie durch grüne Teeplantagen, sehen Sie, wie Ceylon Tee hergestellt wird, und genießen Sie eine frische Tasse, je nach Verfügbarkeit der Fabrik. Danach geht es weiter nach Nuwara Eliya, dem „Little England“.',
+            },
+            {
+              type: 'Unterkunft',
+              title: 'Oak Ray Summer Hill Breeze Hotel, 4 Sterne Hotel',
+              description: 'Übernachtung im Oak Ray Summer Hill Breeze Hotel, 4 Sterne Hotel (oder ähnlich). Auf Halbpension.',
+              extra: ['Frühstück und Abendessen inklusive'],
+            },
+          ],
+        },
+        {
+          title: 'Nuwara Eliya nach Ella',
+          activities: [
+            {
+              type: 'Zugfahrt',
+              title: 'Panoramazugfahrt von Nanu Oya nach Ella',
+              description: 'Nach dem Frühstück bringen wir Sie zum Bahnhof Nanu Oya. Dort fahren Sie mit dem berühmten Hochlandzug nach Ella (etwa 3 Stunden), vorbei an Teeplantagen, Tunneln und Dörfern. Diese Fahrt ist kostenlos enthalten, vorbehaltlich Ticketverfügbarkeit und Bestätigung. Ihr Fahrer wartet am Bahnhof Ella.',
+            },
+            {
+              type: 'Kultur',
+              title: 'Nine Arch Bridge',
+              description: 'Besuchen Sie die Nine Arch Bridge, eine Eisenbahnbrücke aus der Kolonialzeit zwischen Teehügeln und Dschungel. Ein schöner Spaziergang mit Fotomotiven.',
+            },
+            {
+              type: 'Wanderung',
+              title: 'Little Adam’s Peak',
+              description: 'Wandern Sie leicht durch Teeplantagen zum Little Adam’s Peak und genießen Sie den weiten Blick auf die Hügel von Ella. Die Wanderung hängt von Wetter und Tageslicht ab.',
+            },
+            {
+              type: 'Unterkunft',
+              title: 'La Ella Breeze Hotel, 5 Sterne Hotel',
+              description: 'Übernachtung im La Ella Breeze Hotel, 5 Sterne Hotel (oder ähnlich). Auf Halbpension.',
+              extra: ['Frühstück und Abendessen inklusive'],
+            },
+          ],
+        },
+        {
+          title: 'Ella, Yala, Mirissa',
+          activities: [
+            {
+              type: 'Natur',
+              title: 'Ravana Wasserfälle',
+              description: 'Nach dem Frühstück in Ella halten Sie an den Ravana Fällen, sehen das Wasser über die Felsen stürzen und machen Fotos. Danach fahren Sie nach Süden Richtung Yala.',
+            },
+            {
+              type: 'Safari',
+              title: 'Jeepsafari im Yala Nationalpark',
+              description: 'Nach dem Mittagessen bei Yala folgt eine 3 bis 4 stündige Jeepsafari (4x4) auf der Suche nach Leoparden, Elefanten, Krokodilen, Hirschen und Vögeln. Tiersichtungen können nicht garantiert werden. Danach fahren Sie 2 bis 3 Stunden an die Südküste.',
+            },
+            {
+              type: 'Unterkunft',
+              title: 'Strandhotel in Mirissa oder Unawatuna, 4 Sterne Hotel',
+              description: 'Übernachtung im Strandhotel in Mirissa oder Unawatuna, 4 Sterne Hotel (oder ähnlich). Auf Halbpension.',
+              extra: ['Frühstück und Abendessen inklusive'],
+            },
+          ],
+        },
+        {
+          title: 'Mirissa und Abreise',
+          activities: [
+            {
+              type: 'Natur',
+              title: 'Walbeobachtung in Mirissa',
+              description: 'Gehen Sie am frühen Morgen (gegen 6:00 Uhr) in Mirissa an Bord eines Walbeobachtungsbootes und halten Sie auf dem Indischen Ozean nach Blauwalen, Pottwalen und Delfinen Ausschau. Sichtungen können nicht garantiert werden.',
+            },
+            {
+              type: 'Natur',
+              title: 'Coconut Tree Hill, Mirissa',
+              description: 'Besuchen Sie den berühmten Coconut Tree Hill mit Blick auf den Indischen Ozean zwischen Kokospalmen. Ein tolles Fotomotiv.',
+            },
+            {
+              type: 'Kultur',
+              title: 'Stelzenfischer in Ahangama',
+              description: 'Fahren Sie die Südküste entlang nach Ahangama und sehen Sie die traditionellen Stelzenfischer Sri Lankas vor der Küstenkulisse.',
+            },
+            {
+              type: 'Abreise',
+              title: 'Transfer zur Abreise',
+              description: 'Privater Transfer von Mirissa zum Bandaranaike International Airport für Ihren Heimflug. Auf Wunsch können Sie zusätzliche Strandnächte in Unawatuna anhängen.',
+            },
+          ],
+        },
+      ],
+    },
     title: '7 Tage Sri Lanka Privatrundreise | Wilpattu, Sigiriya, Kandy, Ella und Yala',
     description:
       '7 Tage Sri Lanka Privatrundreise mit Fahrer: Wilpattu Safari, Sigiriya, Kandy, Ella, Yala und Küste. Direkt buchen, kostenloses Angebot.',
@@ -449,8 +860,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Thimbiri Wewa Resort, Wilpattu',
-            description: 'Übernachtung im Thimbiri Wewa Resort Wilpattu (oder ähnlich). Auf Halbpension.',
+            title: 'Thimbiri Wewa Resort Wilpattu oder Eagle Wilpattu Resort oder Silimir Hotel, 4 Sterne Hotel',
+            description: 'Übernachtung im Thimbiri Wewa Resort Wilpattu oder Eagle Wilpattu Resort oder Silimir Hotel, 4 Sterne Hotel (oder ähnlich). Auf Halbpension.',
             extra: ['Abendessen inklusive', 'Sterne Hotel'],
           },
         ],
@@ -484,8 +895,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Fresco Water Villa, Sigiriya',
-            description: 'Übernachtung in der Fresco Water Villa (oder ähnlich).',
+            title: 'Kassapa Lions Rock, 4 Sterne Hotel',
+            description: 'Übernachtung im Kassapa Lions Rock, 4 Sterne Hotel (oder ähnlich).',
             extra: ['Frühstück und Abendessen inklusive'],
           },
         ],
@@ -531,8 +942,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Hotel Topaz, Kandy',
-            description: 'Übernachtung im Hotel Topaz (oder ähnlich).',
+            title: 'Thilanka Hotel Kandy, 4 Sterne Hotel',
+            description: 'Übernachtung im Thilanka Hotel Kandy, 4 Sterne Hotel (oder ähnlich).',
             extra: ['Frühstück und Abendessen inklusive', '4 Sterne Hotel'],
           },
         ],
@@ -680,6 +1091,191 @@ export const TOUR7: TourContent = {
   },
 
   fr: {
+    altPlan: {
+      labels: [
+        'Option A : Wilpattu, Sigiriya, Kandy, Ella, Mirissa',
+        'Option B : Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa',
+      ],
+      note: 'Choisissez votre itinéraire. Les deux options durent 7 jours et le prix est identique.',
+      days: [
+        {
+          title: 'Aéroport, Sigiriya',
+          activities: [
+            {
+              type: 'Transfert',
+              title: 'Accueil à l’aéroport et route vers Sigiriya',
+              description: 'Votre chauffeur anglophone vous accueille à l’aéroport international Bandaranaike, puis vous roulez vers Sigiriya en véhicule privé climatisé (environ 4 à 5 heures).',
+            },
+            {
+              type: 'Bien-être',
+              title: 'Massage ayurvédique',
+              description: 'Après l’installation, détendez-vous avec un massage ayurvédique traditionnel dans un spa local (environ 1 à 1,5 heure, selon les disponibilités).',
+            },
+            {
+              type: 'Randonnée',
+              title: 'Coucher de soleil au Pidurangala Rock',
+              description: 'Montez au Pidurangala Rock en fin d’après-midi pour admirer le coucher de soleil sur la jungle et le Rocher du Lion. Le sentier comporte des passages raides : prévoyez de bonnes chaussures. L’ascension dépend de la météo.',
+            },
+            {
+              type: 'Hébergement',
+              title: 'Kassapa Lions Rock, hôtel 4 étoiles',
+              description: 'Nuit en hébergement : Kassapa Lions Rock, hôtel 4 étoiles (ou similaire). Petit déjeuner et dîner inclus.',
+              extra: ['Petit déjeuner et dîner inclus'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya',
+          activities: [
+            {
+              type: 'Culture',
+              title: 'Ascension du Rocher du Lion de Sigiriya',
+              description: 'Montez à la forteresse de Sigiriya, classée à l’UNESCO. Traversez les jardins d’eau, admirez les fresques et passez les Pattes du Lion avant d’atteindre le sommet. Comptez environ 3 heures.',
+            },
+            {
+              type: 'Culture',
+              title: 'Visite d’un village à Habarana',
+              description: 'Découvrez la vie rurale srilankaise autour d’Habarana. Selon l’organisation, la visite peut inclure un tour en catamaran et un repas au village ou une démonstration de cuisine. Comptez 2 à 3 heures.',
+            },
+            {
+              type: 'Safari',
+              title: 'Safari en jeep au parc national de Minneriya',
+              description: 'Partez en jeep 4x4 à travers forêt, prairies et paysages de réservoir à la recherche d’éléphants d’Asie sauvages, de cerfs et d’oiseaux. Les observations ne sont pas garanties.',
+            },
+            {
+              type: 'Hébergement',
+              title: 'Kassapa Lions Rock, hôtel 4 étoiles',
+              description: 'Nuit en hébergement : Kassapa Lions Rock, hôtel 4 étoiles (ou similaire). Petit déjeuner et dîner inclus.',
+              extra: ['Petit déjeuner et dîner inclus'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya à Kandy',
+          activities: [
+            {
+              type: 'Culture',
+              title: 'Jardin d’épices de Matale',
+              description: 'Arrêtez-vous dans un jardin d’épices de Matale pour découvrir la cannelle, la cardamome, le poivre et le clou de girofle, et leur place dans la cuisine srilankaise. Comptez environ 1 heure.',
+            },
+            {
+              type: 'Culture',
+              title: 'Spectacle de danse culturelle à Kandy',
+              description: 'Assistez en soirée à un spectacle de danse kandyenne traditionnelle, avec tambours et costumes colorés. Le spectacle dure environ 1 heure.',
+            },
+            {
+              type: 'Nature',
+              title: 'Point de vue de Kandy',
+              description: 'Arrêtez-vous au point de vue de Kandy pour contempler la ville, les collines vertes et le lac de Kandy, puis installez-vous à l’hôtel.',
+            },
+            {
+              type: 'Hébergement',
+              title: 'Thilanka Hotel Kandy, hôtel 4 étoiles',
+              description: 'Nuit en hébergement : Thilanka Hotel Kandy, hôtel 4 étoiles (ou similaire). Petit déjeuner et dîner inclus.',
+              extra: ['Petit déjeuner et dîner inclus'],
+            },
+          ],
+        },
+        {
+          title: 'Kandy à Nuwara Eliya',
+          activities: [
+            {
+              type: 'Culture',
+              title: 'Musée des gemmes',
+              description: 'Découvrez les célèbres saphirs du Sri Lanka et d’autres pierres, de l’extraction à la taille et à la joaillerie. Tout achat est facultatif. Comptez environ 1 heure.',
+            },
+            {
+              type: 'Nature',
+              title: 'Cascade de Ramboda',
+              description: 'Arrêtez-vous aux chutes de Ramboda, l’une des plus hautes cascades du Sri Lanka, au milieu de collines vertes. Déjeuner à proximité avec vue sur les montagnes.',
+            },
+            {
+              type: 'Nature',
+              title: 'Plantation et usine de thé',
+              description: 'Parcourez les plantations de thé, découvrez la fabrication du thé de Ceylan et dégustez une tasse fraîche, selon la disponibilité de l’usine. Route ensuite vers Nuwara Eliya, surnommée la « Petite Angleterre ».',
+            },
+            {
+              type: 'Hébergement',
+              title: 'Oak Ray Summer Hill Breeze Hotel, hôtel 4 étoiles',
+              description: 'Nuit en hébergement : Oak Ray Summer Hill Breeze Hotel, hôtel 4 étoiles (ou similaire). Petit déjeuner et dîner inclus.',
+              extra: ['Petit déjeuner et dîner inclus'],
+            },
+          ],
+        },
+        {
+          title: 'Nuwara Eliya à Ella',
+          activities: [
+            {
+              type: 'Trajet en train',
+              title: 'Train panoramique de Nanu Oya à Ella',
+              description: 'Après le petit déjeuner, transfert à la gare de Nanu Oya, puis trajet à bord du célèbre train des hautes terres jusqu’à Ella (environ 3 heures), entre plantations de thé, tunnels et villages. Ce trajet est offert, sous réserve de disponibilité et de confirmation des billets. Votre chauffeur vous attend à la gare d’Ella.',
+            },
+            {
+              type: 'Culture',
+              title: 'Pont aux Neuf Arches',
+              description: 'Visitez le pont aux Neuf Arches, un pont ferroviaire de l’époque coloniale entouré de collines de thé et de jungle. Balade panoramique et photos.',
+            },
+            {
+              type: 'Randonnée',
+              title: 'Little Adam’s Peak',
+              description: 'Faites une randonnée facile à travers les plantations de thé jusqu’au Little Adam’s Peak pour une vue étendue sur les collines d’Ella. La balade dépend de la météo et de la lumière.',
+            },
+            {
+              type: 'Hébergement',
+              title: 'La Ella Breeze Hotel, hôtel 5 étoiles',
+              description: 'Nuit en hébergement : La Ella Breeze Hotel, hôtel 5 étoiles (ou similaire). Petit déjeuner et dîner inclus.',
+              extra: ['Petit déjeuner et dîner inclus'],
+            },
+          ],
+        },
+        {
+          title: 'Ella, Yala, Mirissa',
+          activities: [
+            {
+              type: 'Nature',
+              title: 'Chutes de Ravana',
+              description: 'Après le petit déjeuner à Ella, arrêtez-vous aux chutes de Ravana pour voir l’eau dévaler les rochers et prendre des photos, puis roulez vers le sud en direction de Yala.',
+            },
+            {
+              type: 'Safari',
+              title: 'Safari en jeep au parc national de Yala',
+              description: 'Après le déjeuner près de Yala, partez pour un safari en jeep 4x4 de 3 à 4 heures à la recherche de léopards, d’éléphants, de crocodiles, de cerfs et d’oiseaux. Les observations ne sont pas garanties. Ensuite, 2 à 3 heures de route vers la côte sud.',
+            },
+            {
+              type: 'Hébergement',
+              title: 'Hôtel de plage à Mirissa ou Unawatuna, hôtel 4 étoiles',
+              description: 'Nuit en hébergement : Hôtel de plage à Mirissa ou Unawatuna, hôtel 4 étoiles (ou similaire). Petit déjeuner et dîner inclus.',
+              extra: ['Petit déjeuner et dîner inclus'],
+            },
+          ],
+        },
+        {
+          title: 'Mirissa et départ',
+          activities: [
+            {
+              type: 'Nature',
+              title: 'Observation des baleines à Mirissa',
+              description: 'Embarquez tôt le matin (vers 6h00) à Mirissa sur un bateau d’observation et guettez les baleines bleues, les cachalots et les dauphins sur l’océan Indien. Les observations ne sont pas garanties.',
+            },
+            {
+              type: 'Nature',
+              title: 'Coconut Tree Hill, Mirissa',
+              description: 'Visitez le célèbre Coconut Tree Hill pour sa vue sur l’océan Indien encadrée de cocotiers, idéale pour de belles photos.',
+            },
+            {
+              type: 'Culture',
+              title: 'Pêcheurs sur échasses d’Ahangama',
+              description: 'Poursuivez le long de la côte sud jusqu’à Ahangama pour voir la pêche traditionnelle sur échasses du Sri Lanka, avec la côte en toile de fond.',
+            },
+            {
+              type: 'Départ',
+              title: 'Transfert de départ',
+              description: 'Transfert privé de Mirissa à l’aéroport international Bandaranaike pour votre vol retour. Des nuits de plage supplémentaires à Unawatuna peuvent être ajoutées sur demande.',
+            },
+          ],
+        },
+      ],
+    },
  title: 'Circuit privé de 7 jours au Sri Lanka | Wilpattu, Sigiriya, Kandy, Ella et Yala',
  description:
  'Circuit privé de 7 jours au Sri Lanka avec chauffeur : safari à Wilpattu, Sigiriya, Kandy, Ella, Yala et la côte. Réservez en direct, devis gratuit.',
@@ -737,8 +1333,8 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Thimbiri Wewa Resort, Wilpattu',
- description: 'Nuit au Thimbiri Wewa Resort Wilpattu (ou similaire), petit déjeuner et dîner inclus.',
+ title: 'Thimbiri Wewa Resort Wilpattu ou Eagle Wilpattu Resort ou Silimir Hotel, hôtel 4 étoiles',
+ description: 'Nuit au Thimbiri Wewa Resort Wilpattu ou Eagle Wilpattu Resort ou Silimir Hotel, hôtel 4 étoiles (ou similaire), petit déjeuner et dîner inclus.',
  extra: ['Dîner inclus', 'Hôtel de standing'],
  },
  ],
@@ -772,8 +1368,8 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Fresco Water Villa, Sigiriya',
- description: 'Nuit à la Fresco Water Villa (ou similaire).',
+ title: 'Kassapa Lions Rock, hôtel 4 étoiles',
+ description: 'Nuit au Kassapa Lions Rock, hôtel 4 étoiles (ou similaire).',
  extra: ['Petit déjeuner et dîner inclus'],
  },
  ],
@@ -819,8 +1415,8 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Hôtel Topaz, Kandy',
- description: 'Nuit à l’hôtel Topaz (ou similaire).',
+ title: 'Thilanka Hotel Kandy, hôtel 4 étoiles',
+ description: 'Nuit au Thilanka Hotel Kandy, hôtel 4 étoiles (ou similaire).',
  extra: ['Petit déjeuner et dîner inclus', 'Hôtel 4 étoiles'],
  },
  ],
@@ -960,7 +1556,7 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Départ',
- title: 'Tour privato di 7 giorni in Sri Lanka | Wilpattu, Sigiriya, Kandy, Ella e Yala',
+ title: 'Transfert de départ',
  },
  ],
  },
@@ -968,6 +1564,191 @@ export const TOUR7: TourContent = {
  },
 
   it: {
+    altPlan: {
+      labels: [
+        'Piano A: Wilpattu, Sigiriya, Kandy, Ella, Mirissa',
+        'Piano B: Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa',
+      ],
+      note: 'Scegliete il vostro percorso. Entrambi i piani durano 7 giorni e il prezzo è lo stesso.',
+      days: [
+        {
+          title: 'Aeroporto, Sigiriya',
+          activities: [
+            {
+              type: 'Trasferimento',
+              title: 'Accoglienza in aeroporto e viaggio verso Sigiriya',
+              description: 'Il vostro autista che parla inglese vi accoglie all’aeroporto internazionale Bandaranaike, poi si viaggia verso Sigiriya in auto privata con aria condizionata (circa 4 o 5 ore).',
+            },
+            {
+              type: 'Benessere',
+              title: 'Massaggio ayurvedico',
+              description: 'Dopo il check in, rilassatevi con un massaggio ayurvedico tradizionale in una spa locale (circa 1 o 1,5 ore, secondo disponibilità).',
+            },
+            {
+              type: 'Escursione',
+              title: 'Tramonto sul Pidurangala Rock',
+              description: 'Salite sul Pidurangala Rock nel tardo pomeriggio per il tramonto sulla giungla e sulla Roccia del Leone. Il sentiero ha tratti ripidi, quindi servono scarpe da camminata. La salita dipende dal meteo.',
+            },
+            {
+              type: 'Sistemazione',
+              title: 'Kassapa Lions Rock, hotel 4 stelle',
+              description: 'Pernottamento: Kassapa Lions Rock, hotel 4 stelle (o simile). Con colazione e cena.',
+              extra: ['Colazione e cena incluse'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya',
+          activities: [
+            {
+              type: 'Cultura',
+              title: 'Salita alla Roccia del Leone di Sigiriya',
+              description: 'Salite alla fortezza di Sigiriya, patrimonio UNESCO. Attraversate i giardini d’acqua, ammirate gli affreschi e passate le Zampe del Leone prima di arrivare in cima. Calcolate circa 3 ore.',
+            },
+            {
+              type: 'Cultura',
+              title: 'Visita a un villaggio di Habarana',
+              description: 'Scoprite la vita rurale dello Sri Lanka intorno a Habarana. Secondo l’organizzazione, può includere un giro in catamarano e un pasto al villaggio o una dimostrazione di cucina. Calcolate 2 o 3 ore.',
+            },
+            {
+              type: 'Safari',
+              title: 'Safari in jeep al Parco Nazionale di Minneriya',
+              description: 'Un safari in jeep 4x4 tra foresta, praterie e paesaggi del bacino alla ricerca di elefanti asiatici selvatici, cervi e uccelli. Gli avvistamenti non sono garantiti.',
+            },
+            {
+              type: 'Sistemazione',
+              title: 'Kassapa Lions Rock, hotel 4 stelle',
+              description: 'Pernottamento: Kassapa Lions Rock, hotel 4 stelle (o simile). Con colazione e cena.',
+              extra: ['Colazione e cena incluse'],
+            },
+          ],
+        },
+        {
+          title: 'Da Sigiriya a Kandy',
+          activities: [
+            {
+              type: 'Cultura',
+              title: 'Giardino delle spezie di Matale',
+              description: 'Fermatevi in un giardino delle spezie di Matale per scoprire cannella, cardamomo, pepe e chiodi di garofano e il loro uso nella cucina dello Sri Lanka. Calcolate circa 1 ora.',
+            },
+            {
+              type: 'Cultura',
+              title: 'Spettacolo di danze culturali a Kandy',
+              description: 'Una serata di danze tradizionali kandyane, tamburi e costumi colorati. Lo spettacolo dura circa 1 ora.',
+            },
+            {
+              type: 'Natura',
+              title: 'Belvedere di Kandy',
+              description: 'Fermatevi al belvedere di Kandy per ammirare la città, le colline verdi e il lago di Kandy, poi fate il check in in hotel.',
+            },
+            {
+              type: 'Sistemazione',
+              title: 'Thilanka Hotel Kandy, hotel 4 stelle',
+              description: 'Pernottamento: Thilanka Hotel Kandy, hotel 4 stelle (o simile). Con colazione e cena.',
+              extra: ['Colazione e cena incluse'],
+            },
+          ],
+        },
+        {
+          title: 'Da Kandy a Nuwara Eliya',
+          activities: [
+            {
+              type: 'Cultura',
+              title: 'Museo delle gemme',
+              description: 'Scoprite i celebri zaffiri dello Sri Lanka e altre pietre preziose, dall’estrazione al taglio fino alla gioielleria. Ogni acquisto è facoltativo. Calcolate circa 1 ora.',
+            },
+            {
+              type: 'Natura',
+              title: 'Cascata di Ramboda',
+              description: 'Fermatevi alle cascate di Ramboda, tra le più alte dello Sri Lanka, immerse nelle colline verdi. Pranzo nelle vicinanze con vista sulle montagne.',
+            },
+            {
+              type: 'Natura',
+              title: 'Piantagione e fabbrica di tè',
+              description: 'Passeggiate tra le piantagioni di tè, scoprite come si produce il tè di Ceylon e gustate una tazza fresca, secondo la disponibilità della fabbrica. Poi si prosegue per Nuwara Eliya, detta la “Piccola Inghilterra”.',
+            },
+            {
+              type: 'Sistemazione',
+              title: 'Oak Ray Summer Hill Breeze Hotel, hotel 4 stelle',
+              description: 'Pernottamento: Oak Ray Summer Hill Breeze Hotel, hotel 4 stelle (o simile). Con colazione e cena.',
+              extra: ['Colazione e cena incluse'],
+            },
+          ],
+        },
+        {
+          title: 'Da Nuwara Eliya a Ella',
+          activities: [
+            {
+              type: 'Viaggio in treno',
+              title: 'Treno panoramico da Nanu Oya a Ella',
+              description: 'Dopo colazione, trasferimento alla stazione di Nanu Oya e viaggio sul celebre treno delle montagne fino a Ella (circa 3 ore), tra piantagioni di tè, gallerie e villaggi. Questo viaggio è offerto, salvo disponibilità e conferma dei biglietti. L’autista vi aspetta alla stazione di Ella.',
+            },
+            {
+              type: 'Cultura',
+              title: 'Ponte dei Nove Archi',
+              description: 'Visitate il Ponte dei Nove Archi, un ponte ferroviario dell’epoca coloniale circondato da colline di tè e giungla. Passeggiata panoramica e foto.',
+            },
+            {
+              type: 'Escursione',
+              title: 'Little Adam’s Peak',
+              description: 'Una facile escursione tra le piantagioni di tè fino al Little Adam’s Peak, con ampia vista sulle colline di Ella. Dipende dal meteo e dalla luce del giorno.',
+            },
+            {
+              type: 'Sistemazione',
+              title: 'La Ella Breeze Hotel, hotel 5 stelle',
+              description: 'Pernottamento: La Ella Breeze Hotel, hotel 5 stelle (o simile). Con colazione e cena.',
+              extra: ['Colazione e cena incluse'],
+            },
+          ],
+        },
+        {
+          title: 'Ella, Yala, Mirissa',
+          activities: [
+            {
+              type: 'Natura',
+              title: 'Cascate di Ravana',
+              description: 'Dopo colazione a Ella, fermatevi alle cascate di Ravana per vedere l’acqua scendere tra le rocce e fare foto, poi proseguite verso sud in direzione di Yala.',
+            },
+            {
+              type: 'Safari',
+              title: 'Safari in jeep al Parco Nazionale di Yala',
+              description: 'Dopo il pranzo vicino a Yala, un safari in jeep 4x4 di 3 o 4 ore alla ricerca di leopardi, elefanti, coccodrilli, cervi e uccelli. Gli avvistamenti non sono garantiti. Poi 2 o 3 ore di viaggio verso la costa sud.',
+            },
+            {
+              type: 'Sistemazione',
+              title: 'Hotel sulla spiaggia a Mirissa o Unawatuna, hotel 4 stelle',
+              description: 'Pernottamento: Hotel sulla spiaggia a Mirissa o Unawatuna, hotel 4 stelle (o simile). Con colazione e cena.',
+              extra: ['Colazione e cena incluse'],
+            },
+          ],
+        },
+        {
+          title: 'Mirissa e partenza',
+          activities: [
+            {
+              type: 'Natura',
+              title: 'Whale watching a Mirissa',
+              description: 'Salite di buon mattino (verso le 6:00) su una barca per l’avvistamento delle balene a Mirissa e cercate balenottere azzurre, capodogli e delfini nell’Oceano Indiano. Gli avvistamenti non sono garantiti.',
+            },
+            {
+              type: 'Natura',
+              title: 'Coconut Tree Hill, Mirissa',
+              description: 'Visitate la famosa Coconut Tree Hill, con vista sull’Oceano Indiano tra le palme da cocco, perfetta per le foto.',
+            },
+            {
+              type: 'Cultura',
+              title: 'Pescatori sui trampoli di Ahangama',
+              description: 'Proseguite lungo la costa sud fino ad Ahangama per vedere la tradizionale pesca sui trampoli dello Sri Lanka con la costa sullo sfondo.',
+            },
+            {
+              type: 'Partenza',
+              title: 'Trasferimento di partenza',
+              description: 'Trasferimento privato da Mirissa all’aeroporto internazionale Bandaranaike per il volo di rientro. Su richiesta si possono aggiungere notti extra al mare a Unawatuna.',
+            },
+          ],
+        },
+      ],
+    },
     title: 'Tour privato in Sri Lanka di 7 giorni | Wilpattu, Sigiriya, Kandy, Ella e Yala',
     description:
       'Tour privato di 7 giorni in Sri Lanka con autista: safari a Wilpattu, Sigiriya, Kandy, Ella, Yala e costa. Prenota direttamente, preventivo gratuito.',
@@ -1025,8 +1806,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Thimbiri Wewa Resort, Wilpattu',
-            description: 'Pernottamento al Thimbiri Wewa Resort Wilpattu (o simile), con colazione e cena.',
+            title: 'Thimbiri Wewa Resort Wilpattu o Eagle Wilpattu Resort o Silimir Hotel, hotel 4 stelle',
+            description: 'Pernottamento al Thimbiri Wewa Resort Wilpattu o Eagle Wilpattu Resort o Silimir Hotel, hotel 4 stelle (o simile), con colazione e cena.',
             extra: ['Cena inclusa', 'Hotel di categoria'],
           },
         ],
@@ -1060,8 +1841,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Fresco Water Villa, Sigiriya',
-            description: 'Pernottamento alla Fresco Water Villa (o simile).',
+            title: 'Kassapa Lions Rock, hotel 4 stelle',
+            description: 'Pernottamento al Kassapa Lions Rock, hotel 4 stelle (o simile).',
             extra: ['Colazione e cena incluse'],
           },
         ],
@@ -1107,8 +1888,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Hotel Topaz, Kandy',
-            description: 'Pernottamento all’Hotel Topaz (o simile).',
+            title: 'Thilanka Hotel Kandy, hotel 4 stelle',
+            description: 'Pernottamento al Thilanka Hotel Kandy, hotel 4 stelle (o simile).',
             extra: ['Colazione e cena incluse', 'Hotel 4 stelle'],
           },
         ],
@@ -1248,7 +2029,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Partenza',
-            title: 'Tour privado de 7 días por Sri Lanka | Wilpattu, Sigiriya, Kandy, Ella y Yala',
+            title: 'Trasferimento di partenza',
           },
         ],
       },
@@ -1256,6 +2037,191 @@ export const TOUR7: TourContent = {
   },
 
   es: {
+    altPlan: {
+      labels: [
+        'Plan A: Wilpattu, Sigiriya, Kandy, Ella, Mirissa',
+        'Plan B: Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa',
+      ],
+      note: 'Elija su ruta. Ambos planes duran 7 días y el precio es el mismo.',
+      days: [
+        {
+          title: 'Aeropuerto, Sigiriya',
+          activities: [
+            {
+              type: 'Traslado',
+              title: 'Recogida en el aeropuerto y viaje a Sigiriya',
+              description: 'Su conductor de habla inglesa le recibe en el aeropuerto internacional Bandaranaike y viajan a Sigiriya en un vehículo privado con aire acondicionado (unas 4 o 5 horas).',
+            },
+            {
+              type: 'Bienestar',
+              title: 'Masaje ayurvédico',
+              description: 'Tras el registro en el hotel, relájese con un masaje ayurvédico tradicional en un spa local (de 1 a 1,5 horas, según disponibilidad).',
+            },
+            {
+              type: 'Senderismo',
+              title: 'Atardecer en Pidurangala Rock',
+              description: 'Suba a Pidurangala Rock a última hora de la tarde para ver el atardecer sobre la selva y la Roca del León. El camino tiene tramos empinados, así que lleve calzado cómodo. La subida depende del tiempo.',
+            },
+            {
+              type: 'Alojamiento',
+              title: 'Kassapa Lions Rock, hotel de 4 estrellas',
+              description: 'Noche en Kassapa Lions Rock, hotel de 4 estrellas (o similar). Con desayuno y cena.',
+              extra: ['Desayuno y cena incluidos'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya',
+          activities: [
+            {
+              type: 'Cultura',
+              title: 'Ascenso a la Roca del León de Sigiriya',
+              description: 'Suba a la fortaleza de Sigiriya, Patrimonio de la Humanidad de la UNESCO. Recorra los jardines de agua, vea los frescos y cruce las Garras del León antes de llegar a la cima. Cuente unas 3 horas.',
+            },
+            {
+              type: 'Cultura',
+              title: 'Visita a una aldea en Habarana',
+              description: 'Conozca la vida rural de Sri Lanka en los alrededores de Habarana. Según la organización, puede incluir un paseo en catamarán y una comida en la aldea o una demostración de cocina. Cuente de 2 a 3 horas.',
+            },
+            {
+              type: 'Safari',
+              title: 'Safari en jeep por el Parque Nacional de Minneriya',
+              description: 'Un safari en jeep 4x4 entre bosque, praderas y paisajes del embalse para buscar elefantes asiáticos salvajes, ciervos y aves. No se garantizan los avistamientos.',
+            },
+            {
+              type: 'Alojamiento',
+              title: 'Kassapa Lions Rock, hotel de 4 estrellas',
+              description: 'Noche en Kassapa Lions Rock, hotel de 4 estrellas (o similar). Con desayuno y cena.',
+              extra: ['Desayuno y cena incluidos'],
+            },
+          ],
+        },
+        {
+          title: 'De Sigiriya a Kandy',
+          activities: [
+            {
+              type: 'Cultura',
+              title: 'Jardín de especias de Matale',
+              description: 'Visite un jardín de especias en Matale y descubra la canela, el cardamomo, la pimienta y el clavo, y cómo se usan en la cocina de Sri Lanka. Cuente aproximadamente 1 hora.',
+            },
+            {
+              type: 'Cultura',
+              title: 'Espectáculo cultural de danza en Kandy',
+              description: 'Disfrute por la tarde de la danza tradicional kandiana, los tambores y los trajes de colores. El espectáculo dura aproximadamente 1 hora.',
+            },
+            {
+              type: 'Naturaleza',
+              title: 'Mirador de Kandy',
+              description: 'Pare en el mirador de Kandy para disfrutar de las vistas de la ciudad, las colinas verdes y el lago de Kandy, y después regístrese en el hotel.',
+            },
+            {
+              type: 'Alojamiento',
+              title: 'Thilanka Hotel Kandy, hotel de 4 estrellas',
+              description: 'Noche en Thilanka Hotel Kandy, hotel de 4 estrellas (o similar). Con desayuno y cena.',
+              extra: ['Desayuno y cena incluidos'],
+            },
+          ],
+        },
+        {
+          title: 'De Kandy a Nuwara Eliya',
+          activities: [
+            {
+              type: 'Cultura',
+              title: 'Museo de gemas',
+              description: 'Conozca los famosos zafiros de Sri Lanka y otras piedras preciosas, desde la extracción hasta el tallado y la joyería. Cualquier compra es opcional. Cuente aproximadamente 1 hora.',
+            },
+            {
+              type: 'Naturaleza',
+              title: 'Cascada de Ramboda',
+              description: 'Pare en las cascadas de Ramboda, de las más altas de Sri Lanka, rodeadas de colinas verdes. Almuerzo cercano con vistas a las montañas.',
+            },
+            {
+              type: 'Naturaleza',
+              title: 'Plantación y fábrica de té',
+              description: 'Pasee por las plantaciones de té, vea cómo se elabora el té de Ceilán y disfrute de una taza recién hecha, según la disponibilidad de la fábrica. Después continúe a Nuwara Eliya, conocida como la “Pequeña Inglaterra”.',
+            },
+            {
+              type: 'Alojamiento',
+              title: 'Oak Ray Summer Hill Breeze Hotel, hotel de 4 estrellas',
+              description: 'Noche en Oak Ray Summer Hill Breeze Hotel, hotel de 4 estrellas (o similar). Con desayuno y cena.',
+              extra: ['Desayuno y cena incluidos'],
+            },
+          ],
+        },
+        {
+          title: 'De Nuwara Eliya a Ella',
+          activities: [
+            {
+              type: 'Viaje en tren',
+              title: 'Tren panorámico de Nanu Oya a Ella',
+              description: 'Tras el desayuno, traslado a la estación de Nanu Oya y viaje en el famoso tren de las tierras altas hasta Ella (unas 3 horas), entre plantaciones de té, túneles y aldeas. Este viaje se incluye sin coste, sujeto a disponibilidad y confirmación de billetes. Su conductor le espera en la estación de Ella.',
+            },
+            {
+              type: 'Cultura',
+              title: 'Puente de los Nueve Arcos',
+              description: 'Visite el Puente de los Nueve Arcos, un puente ferroviario de la época colonial rodeado de colinas de té y selva. Paseo panorámico y fotos.',
+            },
+            {
+              type: 'Senderismo',
+              title: 'Little Adam’s Peak',
+              description: 'Una caminata fácil entre plantaciones de té hasta Little Adam’s Peak, con amplias vistas de las colinas de Ella. Depende del tiempo y de la luz del día.',
+            },
+            {
+              type: 'Alojamiento',
+              title: 'La Ella Breeze Hotel, hotel de 5 estrellas',
+              description: 'Noche en La Ella Breeze Hotel, hotel de 5 estrellas (o similar). Con desayuno y cena.',
+              extra: ['Desayuno y cena incluidos'],
+            },
+          ],
+        },
+        {
+          title: 'Ella, Yala, Mirissa',
+          activities: [
+            {
+              type: 'Naturaleza',
+              title: 'Cascadas de Ravana',
+              description: 'Tras el desayuno en Ella, pare en las cascadas de Ravana para ver el agua caer entre las rocas y hacer fotos. Después siga hacia el sur en dirección a Yala.',
+            },
+            {
+              type: 'Safari',
+              title: 'Safari en jeep por el Parque Nacional de Yala',
+              description: 'Tras el almuerzo cerca de Yala, un safari en jeep 4x4 de 3 a 4 horas para buscar leopardos, elefantes, cocodrilos, ciervos y aves. No se garantizan los avistamientos. Después, de 2 a 3 horas de viaje hasta la costa sur.',
+            },
+            {
+              type: 'Alojamiento',
+              title: 'Hotel de playa en Mirissa o Unawatuna, hotel de 4 estrellas',
+              description: 'Noche en Hotel de playa en Mirissa o Unawatuna, hotel de 4 estrellas (o similar). Con desayuno y cena.',
+              extra: ['Desayuno y cena incluidos'],
+            },
+          ],
+        },
+        {
+          title: 'Mirissa y salida',
+          activities: [
+            {
+              type: 'Naturaleza',
+              title: 'Avistamiento de ballenas en Mirissa',
+              description: 'Suba temprano (hacia las 6:00) a un barco de avistamiento de ballenas en Mirissa y busque ballenas azules, cachalotes y delfines en el océano Índico. No se garantizan los avistamientos.',
+            },
+            {
+              type: 'Naturaleza',
+              title: 'Coconut Tree Hill, Mirissa',
+              description: 'Visite la famosa Coconut Tree Hill, con vistas al océano Índico entre cocoteros, ideal para fotos.',
+            },
+            {
+              type: 'Cultura',
+              title: 'Pescadores sobre zancos de Ahangama',
+              description: 'Continúe por la costa sur hasta Ahangama para ver la pesca tradicional sobre zancos de Sri Lanka con la costa de fondo.',
+            },
+            {
+              type: 'Salida',
+              title: 'Traslado de salida',
+              description: 'Traslado privado de Mirissa al aeropuerto internacional Bandaranaike para su vuelo de regreso. Si lo desea, puede añadir noches extra de playa en Unawatuna.',
+            },
+          ],
+        },
+      ],
+    },
     title: 'Tour privado por Sri Lanka de 7 días | Wilpattu, Sigiriya, Kandy, Ella y Yala',
     description:
       'Tour privado de 7 días por Sri Lanka con conductor: safari en Wilpattu, Sigiriya, Kandy, Ella, Yala y costa. Reserve directo, presupuesto gratis.',
@@ -1313,8 +2279,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Thimbiri Wewa Resort, Wilpattu',
-            description: 'Noche en el Thimbiri Wewa Resort Wilpattu (o similar), con desayuno y cena.',
+            title: 'Thimbiri Wewa Resort Wilpattu o Eagle Wilpattu Resort o Silimir Hotel, hotel de 4 estrellas',
+            description: 'Noche en el Thimbiri Wewa Resort Wilpattu o Eagle Wilpattu Resort o Silimir Hotel, hotel de 4 estrellas (o similar), con desayuno y cena.',
             extra: ['Cena incluida', 'Hotel de 4 estrellas'],
           },
         ],
@@ -1348,8 +2314,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Fresco Water Villa, Sigiriya',
-            description: 'Noche en Fresco Water Villa (o similar).',
+            title: 'Kassapa Lions Rock, hotel de 4 estrellas',
+            description: 'Noche en Kassapa Lions Rock, hotel de 4 estrellas (o similar).',
             extra: ['Desayuno y cena incluidos'],
           },
         ],
@@ -1395,8 +2361,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Hotel Topaz, Kandy',
-            description: 'Noche en el Hotel Topaz (o similar).',
+            title: 'Thilanka Hotel Kandy, hotel de 4 estrellas',
+            description: 'Noche en Thilanka Hotel Kandy, hotel de 4 estrellas (o similar).',
             extra: ['Desayuno y cena incluidos', 'Hotel 4 estrellas'],
           },
         ],
@@ -1536,7 +2502,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Salida',
-            title: 'Prywatna wycieczka objazdowa po Sri Lance 7 dni | Wilpattu, Sigiriya, Kandy, Ella i Yala',
+            title: 'Traslado de salida',
           },
         ],
       },
@@ -1544,6 +2510,191 @@ export const TOUR7: TourContent = {
   },
 
   pl: {
+    altPlan: {
+      labels: [
+        'Plan A: Wilpattu, Sigiriya, Kandy, Ella, Mirissa',
+        'Plan B: Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa',
+      ],
+      note: 'Wybierzcie trasę. Oba plany trwają 7 dni, a cena jest taka sama.',
+      days: [
+        {
+          title: 'Lotnisko, Sigiriya',
+          activities: [
+            {
+              type: 'Transfer',
+              title: 'Odbiór z lotniska i przejazd do Sigiriyi',
+              description: 'Anglojęzyczny kierowca czeka na Was na lotnisku Bandaranaike, a potem jedziecie prywatnym klimatyzowanym autem do Sigiriyi (około 4 do 5 godzin).',
+            },
+            {
+              type: 'Wellness',
+              title: 'Masaż ajurwedyjski',
+              description: 'Po zameldowaniu zrelaksujcie się podczas tradycyjnego masażu ajurwedyjskiego w lokalnym spa (około 1 do 1,5 godziny, w zależności od dostępności).',
+            },
+            {
+              type: 'Wędrówka',
+              title: 'Zachód słońca na Pidurangala Rock',
+              description: 'Późnym popołudniem wejdźcie na Pidurangala Rock, skąd zobaczycie zachód słońca nad dżunglą i Lwią Skałą. Na szlaku są strome odcinki, więc załóżcie wygodne buty. Wejście zależy od pogody.',
+            },
+            {
+              type: 'Nocleg',
+              title: 'Kassapa Lions Rock, hotel 4 gwiazdki',
+              description: 'Nocleg: Kassapa Lions Rock, hotel 4 gwiazdki (lub podobny). Ze śniadaniem i kolacją.',
+              extra: ['Śniadanie i kolacja w cenie'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya',
+          activities: [
+            {
+              type: 'Kultura',
+              title: 'Wejście na Lwią Skałę w Sigiriyi',
+              description: 'Wejdźcie na twierdzę Sigiriya, wpisaną na listę UNESCO. Przejdziecie przez ogrody wodne, zobaczycie freski i miniecie Łapy Lwa przed dotarciem na szczyt. Zaplanujcie około 3 godzin.',
+            },
+            {
+              type: 'Kultura',
+              title: 'Wizyta we wsi koło Habarany',
+              description: 'Poznajcie wiejskie życie na Sri Lance w okolicach Habarany. W zależności od ustaleń może obejmować rejs katamaranem oraz posiłek we wsi lub pokaz gotowania. Zaplanujcie 2 do 3 godzin.',
+            },
+            {
+              type: 'Safari',
+              title: 'Safari jeepem w Parku Narodowym Minneriya',
+              description: 'Safari jeepem 4x4 przez las, łąki i okolice zbiornika, podczas którego wypatrujecie dzikich słoni azjatyckich, jeleni i ptaków. Obserwacje zwierząt nie są gwarantowane.',
+            },
+            {
+              type: 'Nocleg',
+              title: 'Kassapa Lions Rock, hotel 4 gwiazdki',
+              description: 'Nocleg: Kassapa Lions Rock, hotel 4 gwiazdki (lub podobny). Ze śniadaniem i kolacją.',
+              extra: ['Śniadanie i kolacja w cenie'],
+            },
+          ],
+        },
+        {
+          title: 'Z Sigiriyi do Kandy',
+          activities: [
+            {
+              type: 'Kultura',
+              title: 'Ogród przypraw w Matale',
+              description: 'Zatrzymajcie się w ogrodzie przypraw w Matale, aby poznać cynamon, kardamon, pieprz i goździki oraz ich rolę w kuchni Sri Lanki. Zaplanujcie około 1 godziny.',
+            },
+            {
+              type: 'Kultura',
+              title: 'Pokaz tańca kulturowego w Kandy',
+              description: 'Wieczór z tradycyjnym tańcem kandyjskim, bębnami i kolorowymi strojami. Pokaz trwa około 1 godziny.',
+            },
+            {
+              type: 'Przyroda',
+              title: 'Punkt widokowy w Kandy',
+              description: 'Zatrzymajcie się na punkcie widokowym w Kandy, skąd widać miasto, zielone wzgórza i jezioro Kandy, a potem zameldujcie się w hotelu.',
+            },
+            {
+              type: 'Nocleg',
+              title: 'Thilanka Hotel Kandy, hotel 4 gwiazdki',
+              description: 'Nocleg: Thilanka Hotel Kandy, hotel 4 gwiazdki (lub podobny). Ze śniadaniem i kolacją.',
+              extra: ['Śniadanie i kolacja w cenie'],
+            },
+          ],
+        },
+        {
+          title: 'Z Kandy do Nuwara Eliya',
+          activities: [
+            {
+              type: 'Kultura',
+              title: 'Muzeum kamieni szlachetnych',
+              description: 'Poznajcie słynne szafiry Sri Lanki i inne kamienie szlachetne, od wydobycia po szlifowanie i jubilerstwo. Zakupy są dobrowolne. Zaplanujcie około 1 godziny.',
+            },
+            {
+              type: 'Przyroda',
+              title: 'Wodospad Ramboda',
+              description: 'Zatrzymajcie się przy wodospadzie Ramboda, jednym z najwyższych na Sri Lance, wśród zielonych wzgórz. W pobliżu zjecie lunch z widokiem na góry.',
+            },
+            {
+              type: 'Przyroda',
+              title: 'Plantacja i fabryka herbaty',
+              description: 'Przejdźcie się po zielonych plantacjach, zobaczcie, jak powstaje herbata ceylońska, i wypijcie świeżą filiżankę, o ile fabryka będzie dostępna. Potem jedziecie do Nuwara Eliya, zwanej „Małą Anglią”.',
+            },
+            {
+              type: 'Nocleg',
+              title: 'Oak Ray Summer Hill Breeze Hotel, hotel 4 gwiazdki',
+              description: 'Nocleg: Oak Ray Summer Hill Breeze Hotel, hotel 4 gwiazdki (lub podobny). Ze śniadaniem i kolacją.',
+              extra: ['Śniadanie i kolacja w cenie'],
+            },
+          ],
+        },
+        {
+          title: 'Z Nuwara Eliya do Elli',
+          activities: [
+            {
+              type: 'Przejazd pociągiem',
+              title: 'Widokowy przejazd pociągiem z Nanu Oya do Elli',
+              description: 'Po śniadaniu transfer na stację Nanu Oya i przejazd słynnym pociągiem przez góry do Elli (około 3 godzin), obok plantacji herbaty, tuneli i wiosek. Przejazd jest w cenie, o ile bilety będą dostępne i potwierdzone. Kierowca czeka na Was na stacji w Elli.',
+            },
+            {
+              type: 'Kultura',
+              title: 'Most Dziewięciu Łuków',
+              description: 'Odwiedźcie Most Dziewięciu Łuków, kolonialny most kolejowy wśród herbacianych wzgórz i dżungli. Spacer z pięknymi widokami i zdjęciami.',
+            },
+            {
+              type: 'Wędrówka',
+              title: 'Little Adam’s Peak',
+              description: 'Łatwa wędrówka przez plantacje herbaty na Little Adam’s Peak z szerokim widokiem na wzgórza Elli. Zależy od pogody i światła dziennego.',
+            },
+            {
+              type: 'Nocleg',
+              title: 'La Ella Breeze Hotel, hotel 5 gwiazdek',
+              description: 'Nocleg: La Ella Breeze Hotel, hotel 5 gwiazdek (lub podobny). Ze śniadaniem i kolacją.',
+              extra: ['Śniadanie i kolacja w cenie'],
+            },
+          ],
+        },
+        {
+          title: 'Ella, Yala, Mirissa',
+          activities: [
+            {
+              type: 'Przyroda',
+              title: 'Wodospady Ravana',
+              description: 'Po śniadaniu w Elli zatrzymajcie się przy wodospadach Ravana, aby zobaczyć spadającą po skałach wodę i zrobić zdjęcia. Potem jedziecie na południe w stronę Yali.',
+            },
+            {
+              type: 'Safari',
+              title: 'Safari jeepem w Parku Narodowym Yala',
+              description: 'Po lunchu koło Yali czeka Was 3 do 4 godzinne safari jeepem 4x4, podczas którego wypatrujecie lampartów, słoni, krokodyli, jeleni i ptaków. Obserwacje nie są gwarantowane. Potem 2 do 3 godziny jazdy na południowe wybrzeże.',
+            },
+            {
+              type: 'Nocleg',
+              title: 'Hotel na plaży w Mirissie lub Unawatunie, hotel 4 gwiazdki',
+              description: 'Nocleg: Hotel na plaży w Mirissie lub Unawatunie, hotel 4 gwiazdki (lub podobny). Ze śniadaniem i kolacją.',
+              extra: ['Śniadanie i kolacja w cenie'],
+            },
+          ],
+        },
+        {
+          title: 'Mirissa i wylot',
+          activities: [
+            {
+              type: 'Przyroda',
+              title: 'Obserwacja wielorybów w Mirissie',
+              description: 'Wczesnym rankiem (około 6:00) wejdźcie na łódź do obserwacji wielorybów w Mirissie i wypatrujcie płetwali błękitnych, kaszalotów i delfinów na Oceanie Indyjskim. Obserwacje nie są gwarantowane.',
+            },
+            {
+              type: 'Przyroda',
+              title: 'Coconut Tree Hill, Mirissa',
+              description: 'Odwiedźcie słynne Coconut Tree Hill z widokiem na Ocean Indyjski wśród palm kokosowych, idealne na zdjęcia.',
+            },
+            {
+              type: 'Kultura',
+              title: 'Rybacy na palach w Ahangamie',
+              description: 'Jedźcie dalej wzdłuż południowego wybrzeża do Ahangamy, aby zobaczyć tradycyjne łowienie ryb z pali na tle wybrzeża.',
+            },
+            {
+              type: 'Wylot',
+              title: 'Transfer na wylot',
+              description: 'Prywatny transfer z Mirissy na lotnisko Bandaranaike na lot powrotny. Na życzenie można dodać dodatkowe noce na plaży w Unawatunie.',
+            },
+          ],
+        },
+      ],
+    },
  title: 'Prywatna wycieczka objazdowa po Sri Lance 7 dni | Wilpattu, Sigiriya, Kandy, Ella i Yala',
  description:
  'Prywatna wycieczka po Sri Lance na 7 dni z kierowcą: safari w Wilpattu, Sigiriya, Kandy, Ella, Yala i wybrzeże. Rezerwacja bezpośrednia, bezpłatna wycena.',
@@ -1601,8 +2752,8 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Thimbiri Wewa Resort, Wilpattu',
- description: 'Nocleg w Thimbiri Wewa Resort Wilpattu (lub podobnym), ze śniadaniem i kolacją.',
+ title: 'Thimbiri Wewa Resort Wilpattu lub Eagle Wilpattu Resort lub Silimir Hotel, hotel 4 gwiazdki',
+ description: 'Nocleg w Thimbiri Wewa Resort Wilpattu lub Eagle Wilpattu Resort lub Silimir Hotel, hotel 4 gwiazdki (lub podobnym), ze śniadaniem i kolacją.',
  extra: ['Kolacja w cenie', 'Hotel wyższej klasy'],
  },
  ],
@@ -1636,8 +2787,8 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Fresco Water Villa, Sigiriya',
- description: 'Nocleg we Fresco Water Villa (lub podobnym).',
+ title: 'Kassapa Lions Rock, hotel 4 gwiazdki',
+ description: 'Nocleg w Kassapa Lions Rock, hotel 4 gwiazdki (lub podobnym).',
  extra: ['Śniadanie i kolacja w cenie'],
  },
  ],
@@ -1683,8 +2834,8 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Hotel Topaz, Kandy',
- description: 'Nocleg w Hotelu Topaz (lub podobnym).',
+ title: 'Thilanka Hotel Kandy, hotel 4 gwiazdki',
+ description: 'Nocleg w Thilanka Hotel Kandy, hotel 4 gwiazdki (lub podobnym).',
  extra: ['Śniadanie i kolacja w cenie', 'Hotel 4 gwiazdki'],
  },
  ],
@@ -1832,6 +2983,191 @@ export const TOUR7: TourContent = {
  },
 
   ru: {
+    altPlan: {
+      labels: [
+        'План A: Вилпатту, Сигирия, Канди, Элла, Мирисса',
+        'План B: Сигирия, Канди, Нувара Элия, Элла, Яла, Мирисса',
+      ],
+      note: 'Выберите маршрут. Оба плана рассчитаны на 7 дней, цена одинаковая.',
+      days: [
+        {
+          title: 'Аэропорт, Сигирия',
+          activities: [
+            {
+              type: 'Трансфер',
+              title: 'Встреча в аэропорту и дорога в Сигирию',
+              description: 'Англоговорящий водитель встретит вас в аэропорту Бандаранаике, затем вы поедете в Сигирию на частном автомобиле с кондиционером (около 4 до 5 часов).',
+            },
+            {
+              type: 'Велнес',
+              title: 'Аюрведический массаж',
+              description: 'После заселения расслабьтесь на традиционном аюрведическом массаже в местном спа (около 1 до 1,5 часа, в зависимости от наличия мест).',
+            },
+            {
+              type: 'Поход',
+              title: 'Закат на скале Пидурангала',
+              description: 'Поднимитесь на скалу Пидурангала ближе к вечеру, чтобы увидеть закат над джунглями и Львиной скалой. На тропе есть крутые участки, поэтому нужна удобная обувь. Подъём зависит от погоды.',
+            },
+            {
+              type: 'Проживание',
+              title: 'Kassapa Lions Rock, отель 4 звезды',
+              description: 'Ночь: Kassapa Lions Rock, отель 4 звезды (или подобный). С завтраком и ужином.',
+              extra: ['Завтрак и ужин включены'],
+            },
+          ],
+        },
+        {
+          title: 'Сигирия',
+          activities: [
+            {
+              type: 'Культура',
+              title: 'Подъём на Львиную скалу Сигирия',
+              description: 'Поднимитесь на крепость Сигирия, объект Всемирного наследия ЮНЕСКО. Вы пройдёте через водные сады, увидите фрески и минуете Лапы Льва, а затем выйдете на вершину. Закладывайте около 3 часов.',
+            },
+            {
+              type: 'Культура',
+              title: 'Поездка в деревню возле Хабараны',
+              description: 'Познакомьтесь с сельской жизнью Шри-Ланки возле Хабараны. В зависимости от программы могут быть прогулка на катамаране и обед в деревне или кулинарный мастер-класс. Закладывайте от 2 до 3 часов.',
+            },
+            {
+              type: 'Сафари',
+              title: 'Джип сафари в национальном парке Миннерия',
+              description: 'Сафари на джипе 4x4 по лесам, лугам и берегам водохранилища: вы будете искать диких азиатских слонов, оленей и птиц. Встречи с животными не гарантируются.',
+            },
+            {
+              type: 'Проживание',
+              title: 'Kassapa Lions Rock, отель 4 звезды',
+              description: 'Ночь: Kassapa Lions Rock, отель 4 звезды (или подобный). С завтраком и ужином.',
+              extra: ['Завтрак и ужин включены'],
+            },
+          ],
+        },
+        {
+          title: 'Из Сигирии в Канди',
+          activities: [
+            {
+              type: 'Культура',
+              title: 'Сад специй в Матале',
+              description: 'Остановитесь в саду специй в Матале, чтобы узнать о корице, кардамоне, перце и гвоздике и об их роли в кухне Шри-Ланки. Закладывайте около 1 часа.',
+            },
+            {
+              type: 'Культура',
+              title: 'Культурное шоу танцев в Канди',
+              description: 'Вечер традиционных кандийских танцев, барабанов и ярких костюмов. Шоу длится около 1 часа.',
+            },
+            {
+              type: 'Природа',
+              title: 'Смотровая площадка Канди',
+              description: 'Остановитесь на смотровой площадке Канди, откуда открывается вид на город, зелёные холмы и озеро Канди, а затем заселитесь в отель.',
+            },
+            {
+              type: 'Проживание',
+              title: 'Thilanka Hotel Kandy, отель 4 звезды',
+              description: 'Ночь: Thilanka Hotel Kandy, отель 4 звезды (или подобный). С завтраком и ужином.',
+              extra: ['Завтрак и ужин включены'],
+            },
+          ],
+        },
+        {
+          title: 'Из Канди в Нувара Элию',
+          activities: [
+            {
+              type: 'Культура',
+              title: 'Музей драгоценных камней',
+              description: 'Узнайте о знаменитых сапфирах Шри-Ланки и других камнях: от добычи до огранки и ювелирного дела. Покупки по желанию. Закладывайте около 1 часа.',
+            },
+            {
+              type: 'Природа',
+              title: 'Водопад Рамбода',
+              description: 'Остановитесь у водопада Рамбода, одного из самых высоких на Шри-Ланке, среди зелёных холмов. Рядом вас ждёт обед с видом на горы.',
+            },
+            {
+              type: 'Природа',
+              title: 'Чайная плантация и фабрика',
+              description: 'Пройдитесь по зелёным чайным плантациям, посмотрите, как делают цейлонский чай, и выпейте свежую чашку, если фабрика примет гостей. Затем дорога в Нувара Элию, которую называют «Маленькой Англией».',
+            },
+            {
+              type: 'Проживание',
+              title: 'Oak Ray Summer Hill Breeze Hotel, отель 4 звезды',
+              description: 'Ночь: Oak Ray Summer Hill Breeze Hotel, отель 4 звезды (или подобный). С завтраком и ужином.',
+              extra: ['Завтрак и ужин включены'],
+            },
+          ],
+        },
+        {
+          title: 'Из Нувара Элии в Эллу',
+          activities: [
+            {
+              type: 'Поездка на поезде',
+              title: 'Живописная поездка на поезде из Нану Ойя в Эллу',
+              description: 'После завтрака трансфер на станцию Нану Ойя и поездка на знаменитом горном поезде в Эллу (около 3 часов) мимо чайных плантаций, тоннелей и деревень. Поездка включена бесплатно при наличии и подтверждении билетов. Водитель встретит вас на станции Элла.',
+            },
+            {
+              type: 'Культура',
+              title: 'Мост Девять арок',
+              description: 'Посетите мост Девять арок, железнодорожный мост колониальной эпохи среди чайных холмов и джунглей. Живописная прогулка и фотографии.',
+            },
+            {
+              type: 'Поход',
+              title: 'Литл Адамс Пик',
+              description: 'Лёгкий поход через чайные плантации на Литл Адамс Пик с широким видом на холмы Эллы. Зависит от погоды и светлого времени суток.',
+            },
+            {
+              type: 'Проживание',
+              title: 'La Ella Breeze Hotel, отель 5 звёзд',
+              description: 'Ночь: La Ella Breeze Hotel, отель 5 звёзд (или подобный). С завтраком и ужином.',
+              extra: ['Завтрак и ужин включены'],
+            },
+          ],
+        },
+        {
+          title: 'Элла, Яла, Мирисса',
+          activities: [
+            {
+              type: 'Природа',
+              title: 'Водопады Равана',
+              description: 'После завтрака в Элле остановитесь у водопадов Равана, чтобы увидеть, как вода падает по скалам, и сделать фото. Затем дорога на юг к Яле.',
+            },
+            {
+              type: 'Сафари',
+              title: 'Джип сафари в национальном парке Яла',
+              description: 'После обеда возле Ялы вас ждёт сафари на джипе 4x4 на 3 до 4 часов: вы будете искать леопардов, слонов, крокодилов, оленей и птиц. Встречи с животными не гарантируются. Затем 2 до 3 часов пути к южному побережью.',
+            },
+            {
+              type: 'Проживание',
+              title: 'Пляжный отель в Мириссе или Унаватуне, отель 4 звезды',
+              description: 'Ночь: Пляжный отель в Мириссе или Унаватуне, отель 4 звезды (или подобный). С завтраком и ужином.',
+              extra: ['Завтрак и ужин включены'],
+            },
+          ],
+        },
+        {
+          title: 'Мирисса и вылет',
+          activities: [
+            {
+              type: 'Природа',
+              title: 'Наблюдение за китами в Мириссе',
+              description: 'Рано утром (около 6:00) выйдите в Мириссе на лодке для наблюдения за китами и ищите синих китов, кашалотов и дельфинов в Индийском океане. Встречи не гарантируются.',
+            },
+            {
+              type: 'Природа',
+              title: 'Холм кокосовых пальм, Мирисса',
+              description: 'Посетите знаменитый холм с кокосовыми пальмами: вид на Индийский океан в обрамлении пальм, отличные кадры для фото.',
+            },
+            {
+              type: 'Культура',
+              title: 'Рыбаки на шестах в Ахангаме',
+              description: 'Продолжите путь вдоль южного побережья в Ахангаму, чтобы увидеть традиционную ловлю рыбы с шестов на фоне берега.',
+            },
+            {
+              type: 'Вылет',
+              title: 'Трансфер на вылет',
+              description: 'Частный трансфер из Мириссы в аэропорт Бандаранаике к обратному рейсу. По запросу можно добавить дополнительные ночи на пляже в Унаватуне.',
+            },
+          ],
+        },
+      ],
+    },
     title: 'Частный тур по Шри Ланке на 7 дней | Вилпатту, Сигирия, Канди, Элла и Яла',
     description:
       'Частный тур по Шри Ланке на 7 дней с водителем: сафари в Вилпатту, Сигирия, Канди, Элла, Яла и побережье. Бронь напрямую, расчёт бесплатно.',
@@ -1889,8 +3225,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Thimbiri Wewa Resort, Вилпатту',
-            description: 'Ночь в Thimbiri Wewa Resort Вилпатту (или подобном), с завтраком и ужином.',
+            title: 'Thimbiri Wewa Resort Wilpattu или Eagle Wilpattu Resort или Silimir Hotel, отель 4 звезды',
+            description: 'Ночь в Thimbiri Wewa Resort Wilpattu или Eagle Wilpattu Resort или Silimir Hotel, отель 4 звезды (или подобном), с завтраком и ужином.',
             extra: ['Ужин включён', 'Отель 4 звезды'],
           },
         ],
@@ -1924,8 +3260,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Fresco Water Villa, Сигирия',
-            description: 'Ночь в Fresco Water Villa (или подобном).',
+            title: 'Kassapa Lions Rock, отель 4 звезды',
+            description: 'Ночь в Kassapa Lions Rock, отель 4 звезды (или подобном).',
             extra: ['Завтрак и ужин включены'],
           },
         ],
@@ -1971,8 +3307,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Hotel Topaz, Канди',
-            description: 'Ночь в Hotel Topaz (или подобном).',
+            title: 'Thilanka Hotel Kandy, отель 4 звезды',
+            description: 'Ночь в Thilanka Hotel Kandy, отель 4 звезды (или подобном).',
             extra: ['Завтрак и ужин включены', 'Отель 4 звезды'],
           },
         ],
@@ -2119,6 +3455,191 @@ export const TOUR7: TourContent = {
     ],
   },
   nl: {
+    altPlan: {
+      labels: [
+        'Plan A: Wilpattu, Sigiriya, Kandy, Ella, Mirissa',
+        'Plan B: Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa',
+      ],
+      note: 'Kies uw route. Beide plannen duren 7 dagen en kosten hetzelfde.',
+      days: [
+        {
+          title: 'Luchthaven, Sigiriya',
+          activities: [
+            {
+              type: 'Transfer',
+              title: 'Ophalen op de luchthaven en rit naar Sigiriya',
+              description: 'Uw Engelssprekende chauffeur verwelkomt u op Bandaranaike International Airport. Daarna rijdt u in uw privévoertuig met airco naar Sigiriya (ongeveer 4 tot 5 uur).',
+            },
+            {
+              type: 'Wellness',
+              title: 'Ayurvedische massage',
+              description: 'Na het inchecken ontspant u met een traditionele ayurvedische massage in een lokale spa (ongeveer 1 tot 1,5 uur, afhankelijk van beschikbaarheid).',
+            },
+            {
+              type: 'Wandeling',
+              title: 'Zonsondergang op Pidurangala Rock',
+              description: 'Beklim aan het eind van de middag Pidurangala Rock voor de zonsondergang boven de jungle en de Leeuwenrots. Het pad heeft steile stukken, dus draag wandelschoenen. De klim hangt af van het weer.',
+            },
+            {
+              type: 'Overnachting',
+              title: 'Kassapa Lions Rock, 4 sterren hotel',
+              description: 'Overnachting: Kassapa Lions Rock, 4 sterren hotel (of vergelijkbaar). Inclusief ontbijt en avondeten.',
+              extra: ['Ontbijt en avondeten inbegrepen'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya',
+          activities: [
+            {
+              type: 'Cultuur',
+              title: 'Beklimming van de Leeuwenrots Sigiriya',
+              description: 'Beklim het UNESCO werelderfgoed Sigiriya. U loopt door de watertuinen, ziet de fresco’s en passeert de Leeuwenklauwen voordat u de top bereikt. Reken op ongeveer 3 uur.',
+            },
+            {
+              type: 'Cultuur',
+              title: 'Dorpstour bij Habarana',
+              description: 'Maak kennis met het plattelandsleven van Sri Lanka rond Habarana. Afhankelijk van de afspraak kan een katamaranrit en een dorpsmaaltijd of kookdemonstratie erbij horen. Reken op 2 tot 3 uur.',
+            },
+            {
+              type: 'Safari',
+              title: 'Jeepsafari in Nationaal Park Minneriya',
+              description: 'Tijdens een 4x4 jeepsafari door bos, grasland en reservoirlandschap zoekt u naar wilde Aziatische olifanten, herten en vogels. Wildwaarnemingen kunnen niet worden gegarandeerd.',
+            },
+            {
+              type: 'Overnachting',
+              title: 'Kassapa Lions Rock, 4 sterren hotel',
+              description: 'Overnachting: Kassapa Lions Rock, 4 sterren hotel (of vergelijkbaar). Inclusief ontbijt en avondeten.',
+              extra: ['Ontbijt en avondeten inbegrepen'],
+            },
+          ],
+        },
+        {
+          title: 'Sigiriya naar Kandy',
+          activities: [
+            {
+              type: 'Cultuur',
+              title: 'Kruidentuin in Matale',
+              description: 'Stop bij een kruidentuin in Matale en leer over kaneel, kardemom, peper en kruidnagel en hun rol in de Sri Lankaanse keuken. Reken op ongeveer 1 uur.',
+            },
+            {
+              type: 'Cultuur',
+              title: 'Culturele dansshow in Kandy',
+              description: 'Geniet in de avond van traditionele Kandyaanse dans, trommels en kleurrijke kostuums. De show duurt ongeveer 1 uur.',
+            },
+            {
+              type: 'Natuur',
+              title: 'Uitkijkpunt van Kandy',
+              description: 'Stop bij het uitkijkpunt van Kandy voor een weids uitzicht over de stad, de groene heuvels en het meer van Kandy. Daarna checkt u in bij uw hotel.',
+            },
+            {
+              type: 'Overnachting',
+              title: 'Thilanka Hotel Kandy, 4 sterren hotel',
+              description: 'Overnachting: Thilanka Hotel Kandy, 4 sterren hotel (of vergelijkbaar). Inclusief ontbijt en avondeten.',
+              extra: ['Ontbijt en avondeten inbegrepen'],
+            },
+          ],
+        },
+        {
+          title: 'Kandy naar Nuwara Eliya',
+          activities: [
+            {
+              type: 'Cultuur',
+              title: 'Edelsteenmuseum',
+              description: 'Leer over de beroemde saffieren van Sri Lanka en andere edelstenen, van winning tot slijpen en juwelen maken. Een aankoop is vrijblijvend. Reken op ongeveer 1 uur.',
+            },
+            {
+              type: 'Natuur',
+              title: 'Ramboda waterval',
+              description: 'Stop bij de Ramboda watervallen, een van de hoogste van Sri Lanka, te midden van groene heuvels. In de buurt geniet u van een lunch met uitzicht op de bergen.',
+            },
+            {
+              type: 'Natuur',
+              title: 'Theeplantage en theefabriek',
+              description: 'Wandel door groene theeplantages, zie hoe Ceylonthee wordt gemaakt en geniet van een verse kop, afhankelijk van de beschikbaarheid van de fabriek. Daarna rijdt u verder naar Nuwara Eliya, bekend als Little England.',
+            },
+            {
+              type: 'Overnachting',
+              title: 'Oak Ray Summer Hill Breeze Hotel, 4 sterren hotel',
+              description: 'Overnachting: Oak Ray Summer Hill Breeze Hotel, 4 sterren hotel (of vergelijkbaar). Inclusief ontbijt en avondeten.',
+              extra: ['Ontbijt en avondeten inbegrepen'],
+            },
+          ],
+        },
+        {
+          title: 'Nuwara Eliya naar Ella',
+          activities: [
+            {
+              type: 'Treinrit',
+              title: 'Panoramische treinrit van Nanu Oya naar Ella',
+              description: 'Na het ontbijt brengen we u naar station Nanu Oya voor de beroemde bergtrein naar Ella (ongeveer 3 uur), langs theeplantages, tunnels en dorpjes. Deze rit is gratis inbegrepen, onder voorbehoud van beschikbaarheid en bevestiging van de tickets. Uw chauffeur wacht op u bij station Ella.',
+            },
+            {
+              type: 'Cultuur',
+              title: 'Nine Arch Bridge',
+              description: 'Bezoek de Nine Arch Bridge, een spoorbrug uit de koloniale tijd tussen theeheuvels en jungle. Een mooie wandeling met veel fotomomenten.',
+            },
+            {
+              type: 'Wandeling',
+              title: 'Little Adam’s Peak',
+              description: 'Een makkelijke wandeling door theeplantages naar Little Adam’s Peak met een weids uitzicht over de heuvels van Ella. Afhankelijk van weer en daglicht.',
+            },
+            {
+              type: 'Overnachting',
+              title: 'La Ella Breeze Hotel, 5 sterren hotel',
+              description: 'Overnachting: La Ella Breeze Hotel, 5 sterren hotel (of vergelijkbaar). Inclusief ontbijt en avondeten.',
+              extra: ['Ontbijt en avondeten inbegrepen'],
+            },
+          ],
+        },
+        {
+          title: 'Ella, Yala, Mirissa',
+          activities: [
+            {
+              type: 'Natuur',
+              title: 'Ravana watervallen',
+              description: 'Na het ontbijt in Ella stopt u bij de Ravana watervallen om het water over de rotsen te zien storten en foto’s te maken. Daarna rijdt u zuidwaarts richting Yala.',
+            },
+            {
+              type: 'Safari',
+              title: 'Jeepsafari in Nationaal Park Yala',
+              description: 'Na de lunch bij Yala volgt een 4x4 jeepsafari van 3 tot 4 uur op zoek naar luipaarden, olifanten, krokodillen, herten en vogels. Wildwaarnemingen kunnen niet worden gegarandeerd. Daarna rijdt u 2 tot 3 uur naar de zuidkust.',
+            },
+            {
+              type: 'Overnachting',
+              title: 'Strandhotel in Mirissa of Unawatuna, 4 sterren hotel',
+              description: 'Overnachting: Strandhotel in Mirissa of Unawatuna, 4 sterren hotel (of vergelijkbaar). Inclusief ontbijt en avondeten.',
+              extra: ['Ontbijt en avondeten inbegrepen'],
+            },
+          ],
+        },
+        {
+          title: 'Mirissa en vertrek',
+          activities: [
+            {
+              type: 'Natuur',
+              title: 'Walvissen spotten in Mirissa',
+              description: 'Ga vroeg in de ochtend (rond 6:00 uur) in Mirissa aan boord van een walvisboot en zoek op de Indische Oceaan naar blauwe vinvissen, potvissen en dolfijnen. Waarnemingen kunnen niet worden gegarandeerd.',
+            },
+            {
+              type: 'Natuur',
+              title: 'Coconut Tree Hill, Mirissa',
+              description: 'Bezoek de beroemde Coconut Tree Hill met uitzicht op de Indische Oceaan tussen de kokospalmen, een prachtige fotolocatie.',
+            },
+            {
+              type: 'Cultuur',
+              title: 'Stelt vissers in Ahangama',
+              description: 'Rij langs de zuidkust naar Ahangama om de traditionele steltvissers van Sri Lanka te zien tegen de achtergrond van de kust.',
+            },
+            {
+              type: 'Vertrek',
+              title: 'Vertrektransfer',
+              description: 'Privétransfer van Mirissa naar Bandaranaike International Airport voor uw terugvlucht. Op verzoek kunt u extra strandnachten in Unawatuna toevoegen.',
+            },
+          ],
+        },
+      ],
+    },
     title: 'Privérondreis van 7 dagen door Sri Lanka | Wilpattu, Sigiriya, Kandy, Ella en Yala',
     description:
       'Privérondreis van 7 dagen door Sri Lanka met chauffeur: safari in Wilpattu, Sigiriya, Kandy, Ella, Yala en kust. Boek rechtstreeks, gratis offerte.',
@@ -2176,9 +3697,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Thimbiri Wewa Resort Wilpattu',
+            title: 'Thimbiri Wewa Resort Wilpattu of Eagle Wilpattu Resort of Silimir Hotel, 4 sterren hotel',
             description:
-              'Overnachting in Thimbiri Wewa Resort Wilpattu (of vergelijkbaar), inclusief ontbijt en avondeten.',
+              'Overnachting in Thimbiri Wewa Resort Wilpattu of Eagle Wilpattu Resort of Silimir Hotel, 4 sterren hotel (of vergelijkbaar), inclusief ontbijt en avondeten.',
             extra: ['Avondeten inbegrepen', 'Sterrenhotel'],
           },
         ],
@@ -2212,8 +3733,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Fresco Water Villa Sigiriya',
-            description: 'Overnachting in Fresco Water Villa (of vergelijkbaar).',
+            title: 'Kassapa Lions Rock, 4 sterren hotel',
+            description: 'Overnachting in Kassapa Lions Rock, 4 sterren hotel (of vergelijkbaar).',
             extra: ['Ontbijt en avondeten inbegrepen'],
           },
         ],
@@ -2259,8 +3780,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Hotel Topaz Kandy',
-            description: 'Overnachting in Hotel Topaz (of vergelijkbaar).',
+            title: 'Thilanka Hotel Kandy, 4 sterren hotel',
+            description: 'Overnachting in Thilanka Hotel Kandy, 4 sterren hotel (of vergelijkbaar).',
             extra: ['Ontbijt en avondeten inbegrepen', 'Hotel met 4 sterren'],
           },
         ],
@@ -2413,6 +3934,188 @@ export const TOUR7: TourContent = {
   },
 
   ja: {
+    altPlan: {
+      labels: ['プランA：ウィルパットゥ、シーギリヤ、キャンディ、エッラ、ミリッサ', 'プランB：シーギリヤ、キャンディ、ヌワラエリヤ、エッラ、ヤーラ、ミリッサ'],
+      note: 'ルートをお選びください。どちらのプランも7日間で、料金は同じです。',
+      days: [
+        {
+          title: '空港からシーギリヤへ',
+          activities: [
+            {
+              type: '送迎',
+              title: '空港でのお出迎えとシーギリヤへの移動',
+              description: 'バンダラナイケ国際空港で英語を話すドライバーがお迎えし、専用のエアコン付き車でシーギリヤへ向かいます。所要時間は約4〜5時間です。',
+            },
+            {
+              type: 'ウェルネス',
+              title: 'アーユルヴェーダ・マッサージ',
+              description: 'チェックイン後は、地元のスパで伝統的なアーユルヴェーダ・マッサージをお楽しみください。所要時間は約1〜1.5時間で、空き状況によります。',
+            },
+            {
+              type: 'ハイキング',
+              title: 'ピドゥランガラ・ロックの夕日ハイキング',
+              description: '夕方にピドゥランガラ・ロックへ登り、ジャングルとシーギリヤ・ロックに沈む夕日を眺めます。急な場所があるため、歩きやすい靴をご用意ください。天候によっては変更になる場合があります。',
+            },
+            {
+              type: '宿泊',
+              title: 'Kassapa Lions Rock（4つ星ホテル）',
+              description: 'Kassapa Lions Rock（4つ星ホテル）または同等クラスのホテルに宿泊します。2食付きです。',
+              extra: ['朝食と夕食付き'],
+            },
+          ],
+        },
+        {
+          title: 'シーギリヤ',
+          activities: [
+            {
+              type: '文化体験',
+              title: 'シーギリヤ・ロックの登頂',
+              description: '世界遺産のシーギリヤ要塞に登ります。水の庭園やフレスコ画、ライオンの足を通って山頂を目指します。所要時間は約3時間です。',
+            },
+            {
+              type: '文化体験',
+              title: 'ハバラナの村めぐり',
+              description: 'ハバラナ周辺でスリランカの農村の暮らしに触れます。内容により、カタマランの乗船や村での食事、料理デモが含まれる場合があります。所要時間は約2〜3時間です。',
+            },
+            {
+              type: 'サファリ',
+              title: 'ミンネリヤ国立公園のジープ・サファリ',
+              description: '森や草原、貯水池の景色の中を4x4ジープで巡り、野生のアジアゾウやシカ、野鳥を探します。動物との遭遇は保証されません。',
+            },
+            {
+              type: '宿泊',
+              title: 'Kassapa Lions Rock（4つ星ホテル）',
+              description: 'Kassapa Lions Rock（4つ星ホテル）または同等クラスのホテルに宿泊します。2食付きです。',
+              extra: ['朝食と夕食付き'],
+            },
+          ],
+        },
+        {
+          title: 'シーギリヤからキャンディへ',
+          activities: [
+            {
+              type: '文化体験',
+              title: 'マータレーのスパイスガーデン',
+              description: 'マータレーのスパイスガーデンに立ち寄り、シナモンやカルダモン、胡椒、クローブについて学びます。スリランカ料理での使い方も知ることができます。所要時間は約1時間です。',
+            },
+            {
+              type: '文化体験',
+              title: 'キャンディの伝統舞踊ショー',
+              description: '夕方に、キャンディ伝統の踊りと太鼓、色鮮やかな衣装のショーをお楽しみください。所要時間は約1時間です。',
+            },
+            {
+              type: '自然',
+              title: 'キャンディ展望台',
+              description: 'キャンディ展望台に立ち寄り、街と緑の丘、キャンディ湖の景色を楽しんだ後、ホテルにチェックインします。',
+            },
+            {
+              type: '宿泊',
+              title: 'Thilanka Hotel Kandy（4つ星ホテル）',
+              description: 'Thilanka Hotel Kandy（4つ星ホテル）または同等クラスのホテルに宿泊します。2食付きです。',
+              extra: ['朝食と夕食付き'],
+            },
+          ],
+        },
+        {
+          title: 'キャンディからヌワラエリヤへ',
+          activities: [
+            {
+              type: '文化体験',
+              title: '宝石博物館',
+              description: 'スリランカで有名なサファイアなどの宝石について、採掘からカット、ジュエリー作りまで学びます。購入は任意です。所要時間は約1時間です。',
+            },
+            {
+              type: '自然',
+              title: 'ランボダの滝',
+              description: 'スリランカ屈指の高さを誇るランボダの滝に立ち寄ります。緑の丘に囲まれた景色です。近くで山の眺めを楽しみながら昼食をとります。',
+            },
+            {
+              type: '自然',
+              title: '茶畑と紅茶工場の見学',
+              description: '緑の茶畑を歩き、セイロンティーの製造工程を見学して、淹れたての紅茶をいただきます（工場の都合によります）。その後、「リトル・イングランド」と呼ばれるヌワラエリヤへ向かいます。',
+            },
+            {
+              type: '宿泊',
+              title: 'Oak Ray Summer Hill Breeze Hotel（4つ星ホテル）',
+              description: 'Oak Ray Summer Hill Breeze Hotel（4つ星ホテル）または同等クラスのホテルに宿泊します。2食付きです。',
+              extra: ['朝食と夕食付き'],
+            },
+          ],
+        },
+        {
+          title: 'ヌワラエリヤからエッラへ',
+          activities: [
+            {
+              type: '列車の旅',
+              title: 'ナヌオヤからエッラへの絶景列車の旅',
+              description: '朝食後、ナヌオヤ駅へ送迎し、有名な高原列車でエッラへ向かいます（約3時間）。茶畑やトンネル、村々を眺める旅です。この乗車は無料で含まれますが、チケットの空き状況と確認によります。エッラ駅でドライバーがお待ちしています。',
+            },
+            {
+              type: '文化体験',
+              title: 'ナインアーチ橋',
+              description: '茶畑とジャングルに囲まれた、植民地時代の鉄道橋ナインアーチ橋を訪れます。景色の良い散策と写真撮影をお楽しみください。',
+            },
+            {
+              type: 'ハイキング',
+              title: 'リトル・アダムス・ピーク',
+              description: '茶畑を抜ける軽いハイキングで、エッラの丘を見渡すリトル・アダムス・ピークへ向かいます。天候と日没時間によります。',
+            },
+            {
+              type: '宿泊',
+              title: 'La Ella Breeze Hotel（5つ星ホテル）',
+              description: 'La Ella Breeze Hotel（5つ星ホテル）または同等クラスのホテルに宿泊します。2食付きです。',
+              extra: ['朝食と夕食付き'],
+            },
+          ],
+        },
+        {
+          title: 'エッラ、ヤーラ、ミリッサ',
+          activities: [
+            {
+              type: '自然',
+              title: 'ラーヴァナの滝',
+              description: 'エッラで朝食後、ラーヴァナの滝に立ち寄り、岩を流れ落ちる水を眺めて写真を撮ります。その後、南へヤーラ方面に向かいます。',
+            },
+            {
+              type: 'サファリ',
+              title: 'ヤーラ国立公園のジープ・サファリ',
+              description: 'ヤーラ周辺での昼食後、3〜4時間の4x4ジープ・サファリでヒョウやゾウ、ワニ、シカ、野鳥を探します。動物との遭遇は保証されません。その後、約2〜3時間かけて南海岸へ向かいます。',
+            },
+            {
+              type: '宿泊',
+              title: 'ミリッサまたはウナワトゥナのビーチホテル（4つ星ホテル）',
+              description: 'ミリッサまたはウナワトゥナのビーチホテル（4つ星ホテル）または同等クラスのホテルに宿泊します。2食付きです。',
+              extra: ['朝食と夕食付き'],
+            },
+          ],
+        },
+        {
+          title: 'ミリッサから出発',
+          activities: [
+            {
+              type: '自然',
+              title: 'ミリッサのホエールウォッチング',
+              description: '早朝（午前6時頃）にミリッサでホエールウォッチングの船に乗り、インド洋でシロナガスクジラやマッコウクジラ、イルカを探します。遭遇は保証されません。',
+            },
+            {
+              type: '自然',
+              title: 'ココナッツ・ツリー・ヒル（ミリッサ）',
+              description: 'ヤシの木に囲まれてインド洋を望む、有名なココナッツ・ツリー・ヒルを訪れます。写真撮影にぴったりのスポットです。',
+            },
+            {
+              type: '文化体験',
+              title: 'アハンガマの棒釣り漁師',
+              description: '南海岸を進んでアハンガマへ向かい、海岸を背景にスリランカ伝統の棒釣り漁を見学します。',
+            },
+            {
+              type: '出発',
+              title: '出発の送迎',
+              description: 'ミリッサからバンダラナイケ国際空港まで、帰国便に合わせて専用車でお送りします。ご希望により、ウナワトゥナでのビーチ延泊も追加できます。',
+            },
+          ],
+        },
+      ],
+    },
     title: '7日間 スリランカ貸切ツアー | ウィルパットゥ、シーギリヤ、キャンディ、エッラ、ヤーラ',
     description: 'ドライバー付き7日間のスリランカ貸切ツアー。ウィルパットゥのサファリ、シーギリヤ、キャンディ、エッラの列車、ヤーラ、海岸まで。直接予約で無料お見積もり。',
     duration: '7日間',
@@ -2469,9 +4172,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'ティンビリ・ウェワ・リゾート（ウィルパットゥ）',
+            title: 'Thimbiri Wewa Resort Wilpattu、Eagle Wilpattu Resort、またはSilimir Hotel（4つ星ホテル）',
             description:
-              'ティンビリ・ウェワ・リゾート・ウィルパットゥ（または同等のホテル）に宿泊。2食付き。',
+              'Thimbiri Wewa Resort Wilpattu、Eagle Wilpattu Resort、またはSilimir Hotel（4つ星ホテル）または同等クラスのホテルに宿泊。2食付き。',
             extra: ['夕食付き', '星付きホテル'],
           },
         ],
@@ -2505,9 +4208,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'フレスコ・ウォーター・ヴィラ（シーギリヤ）',
+            title: 'Kassapa Lions Rock（4つ星ホテル）',
             description:
-              'フレスコ・ウォーター・ヴィラ（または同等のホテル）に宿泊。',
+              'Kassapa Lions Rock（4つ星ホテル）または同等クラスのホテルに宿泊。',
             extra: ['朝食と夕食付き'],
           },
         ],
@@ -2553,9 +4256,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'ホテル・トパーズ（キャンディ）',
+            title: 'Thilanka Hotel Kandy（4つ星ホテル）',
             description:
-              'ホテル・トパーズ（または同等のホテル）に宿泊。',
+              'Thilanka Hotel Kandy（4つ星ホテル）または同等クラスのホテルに宿泊。',
             extra: ['朝食と夕食付き', '4つ星ホテル'],
           },
         ],
@@ -2704,6 +4407,148 @@ export const TOUR7: TourContent = {
     ],
   },
   zh: {
+    altPlan: {
+      labels: ['方案A：威爾帕圖、錫吉里耶、康提、艾拉、米瑞莎', '方案B：錫吉里耶、康提、努沃勒埃利耶、艾拉、亞拉、米瑞莎'],
+      note: '請選擇路線。兩個方案皆為7天，價格相同。',
+      days: [
+        {
+          title: '機場、錫吉里耶',
+          activities: [
+            {
+              type: '接送',
+              title: '機場接機與前往錫吉里耶',
+              description: '英語司機在班達拉奈克國際機場迎接您，接著搭乘私人冷氣車前往錫吉里耶，車程約4至5小時。',
+            },
+            { type: '養生', title: '阿育吠陀按摩', description: '入住後，在當地水療中心享受傳統阿育吠陀按摩，約1至1.5小時，視預約情況而定。' },
+            {
+              type: '健行',
+              title: '皮杜蘭加拉岩日落健行',
+              description: '傍晚攀登皮杜蘭加拉岩，眺望叢林與獅子岩的日落美景。途中有陡峭路段，請穿著舒適的步行鞋。行程視天氣而定。',
+            },
+            {
+              type: '住宿',
+              title: 'Kassapa Lions Rock（4星級飯店）',
+              description: '入住Kassapa Lions Rock（4星級飯店）或同等級飯店，含早餐與晚餐。',
+              extra: ['含早餐與晚餐'],
+            },
+          ],
+        },
+        {
+          title: '錫吉里耶',
+          activities: [
+            {
+              type: '文化體驗',
+              title: '攀登錫吉里耶獅子岩',
+              description: '攀登聯合國教科文組織世界遺產錫吉里耶岩城。途經水上花園、欣賞壁畫並穿過獅爪入口，最後登上山頂，約需3小時。',
+            },
+            {
+              type: '文化體驗',
+              title: '哈巴拉納村莊體驗',
+              description: '在哈巴拉納周邊體驗斯里蘭卡的鄉村生活。視安排而定，可能包含雙體舟遊湖，以及村莊餐點或烹飪示範，約需2至3小時。',
+            },
+            {
+              type: '野生動物',
+              title: '米內里亞國家公園吉普車野生動物之旅',
+              description: '搭乘四輪傳動吉普車穿越森林、草原與水庫風光，尋找野生亞洲象、鹿與鳥類。無法保證一定看到野生動物。',
+            },
+            {
+              type: '住宿',
+              title: 'Kassapa Lions Rock（4星級飯店）',
+              description: '入住Kassapa Lions Rock（4星級飯店）或同等級飯店，含早餐與晚餐。',
+              extra: ['含早餐與晚餐'],
+            },
+          ],
+        },
+        {
+          title: '錫吉里耶至康提',
+          activities: [
+            {
+              type: '文化體驗',
+              title: '馬塔萊香料園',
+              description: '在馬塔萊香料園停留，認識肉桂、小荳蔻、胡椒與丁香，了解它們在斯里蘭卡料理中的用途，約需1小時。',
+            },
+            { type: '文化體驗', title: '康提傳統舞蹈表演', description: '傍晚欣賞康提傳統舞蹈、鼓樂與色彩繽紛的服飾，表演約1小時。' },
+            { type: '自然', title: '康提觀景台', description: '在康提觀景台俯瞰城市、綠色山丘與康提湖的景色，之後前往飯店辦理入住。' },
+            {
+              type: '住宿',
+              title: 'Thilanka Hotel Kandy（4星級飯店）',
+              description: '入住Thilanka Hotel Kandy（4星級飯店）或同等級飯店，含早餐與晚餐。',
+              extra: ['含早餐與晚餐'],
+            },
+          ],
+        },
+        {
+          title: '康提至努沃勒埃利耶',
+          activities: [
+            {
+              type: '文化體驗',
+              title: '寶石博物館',
+              description: '認識斯里蘭卡著名的藍寶石與各種寶石，從開採、切割到珠寶製作。是否購買由您自行決定，約需1小時。',
+            },
+            { type: '自然', title: '蘭博達瀑布', description: '在斯里蘭卡最高瀑布之一的蘭博達瀑布停留，四周是綠色山丘。附近可享用山景午餐。' },
+            {
+              type: '自然',
+              title: '茶園與製茶工廠參觀',
+              description: '漫步翠綠茶園，了解錫蘭紅茶的製作過程，並品嚐現泡茶（視工廠情況而定）。之後前往有「小英格蘭」之稱的努沃勒埃利耶。',
+            },
+            {
+              type: '住宿',
+              title: 'Oak Ray Summer Hill Breeze Hotel（4星級飯店）',
+              description: '入住Oak Ray Summer Hill Breeze Hotel（4星級飯店）或同等級飯店，含早餐與晚餐。',
+              extra: ['含早餐與晚餐'],
+            },
+          ],
+        },
+        {
+          title: '努沃勒埃利耶至艾拉',
+          activities: [
+            {
+              type: '火車之旅',
+              title: '納努奧亞至艾拉景觀火車',
+              description: '早餐後接送至納努奧亞車站，搭乘著名的高地火車前往艾拉，約3小時，沿途經過茶園、隧道與村莊。此段火車免費贈送，需視車票供應與確認而定。司機將在艾拉車站與您會合。',
+            },
+            { type: '文化體驗', title: '九孔橋', description: '參觀被茶園山丘與叢林環繞的殖民時期鐵路橋九孔橋，漫步其間並拍攝美景。' },
+            { type: '健行', title: '小亞當峰', description: '沿著茶園輕鬆健行至小亞當峰，眺望艾拉群山。行程視天氣與日照時間而定。' },
+            {
+              type: '住宿',
+              title: 'La Ella Breeze Hotel（5星級飯店）',
+              description: '入住La Ella Breeze Hotel（5星級飯店）或同等級飯店，含早餐與晚餐。',
+              extra: ['含早餐與晚餐'],
+            },
+          ],
+        },
+        {
+          title: '艾拉、亞拉、米瑞莎',
+          activities: [
+            { type: '自然', title: '拉瓦納瀑布', description: '在艾拉用過早餐後，前往拉瓦納瀑布欣賞水流沿岩壁傾瀉而下並拍照，接著向南前往亞拉。' },
+            {
+              type: '野生動物',
+              title: '亞拉國家公園吉普車野生動物之旅',
+              description: '在亞拉附近享用午餐後，搭乘四輪傳動吉普車進行3至4小時的野生動物之旅，尋找豹、大象、鱷魚、鹿與鳥類。無法保證一定看到野生動物。之後前往南部海岸，車程約2至3小時。',
+            },
+            {
+              type: '住宿',
+              title: '米瑞莎或烏納瓦圖納的海灘飯店（4星級飯店）',
+              description: '入住米瑞莎或烏納瓦圖納的海灘飯店（4星級飯店）或同等級飯店，含早餐與晚餐。',
+              extra: ['含早餐與晚餐'],
+            },
+          ],
+        },
+        {
+          title: '米瑞莎與離境',
+          activities: [
+            {
+              type: '自然',
+              title: '米瑞莎賞鯨',
+              description: '清晨（約早上6點）在米瑞莎登上賞鯨船，於印度洋尋找藍鯨、抹香鯨與海豚。無法保證一定看到鯨魚。',
+            },
+            { type: '自然', title: '椰子樹山丘（米瑞莎）', description: '造訪著名的椰子樹山丘，椰林環抱印度洋景色，是絕佳的拍照地點。' },
+            { type: '文化體驗', title: '阿杭加馬高蹺漁夫', description: '沿南部海岸前往阿杭加馬，欣賞斯里蘭卡傳統的高蹺捕魚，以海岸為背景。' },
+            { type: '離境', title: '離境接送', description: '由米瑞莎專車送往班達拉奈克國際機場搭乘回程班機。如有需要，可加訂烏納瓦圖納的海灘住宿。' },
+          ],
+        },
+      ],
+    },
     title: '7天斯里蘭卡專屬包車之旅｜威爾帕圖、錫吉里耶、康提、艾拉與亞拉',
     description: '7天斯里蘭卡專屬司機包車行程：威爾帕圖野生動物遊、錫吉里耶、康提、艾拉火車、亞拉與海岸。直接預訂，免費報價。',
     duration: '7天',
@@ -2757,8 +4602,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Thimbiri Wewa Resort（威爾帕圖）',
-            description: '入住威爾帕圖Thimbiri Wewa Resort（或同等級飯店），含早餐與晚餐。',
+            title: 'Thimbiri Wewa Resort、Eagle Wilpattu Resort或Silimir Hotel，4星級飯店（威爾帕圖）',
+            description: '入住威爾帕圖Thimbiri Wewa Resort、Eagle Wilpattu Resort或Silimir Hotel，4星級飯店（或同等級飯店），含早餐與晚餐。',
             extra: ['含晚餐', '星級飯店'],
           },
         ],
@@ -2792,8 +4637,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Fresco Water Villa（錫吉里耶）',
-            description: '入住Fresco Water Villa（或同等級飯店）。',
+            title: 'Kassapa Lions Rock，4星級飯店',
+            description: '入住Kassapa Lions Rock，4星級飯店（或同等級飯店）。',
             extra: ['含早餐與晚餐'],
           },
         ],
@@ -2839,8 +4684,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Hotel Topaz（康提）',
-            description: '入住Hotel Topaz（或同等級飯店）。',
+            title: 'Thilanka Hotel Kandy，4星級飯店',
+            description: '入住Thilanka Hotel Kandy，4星級飯店（或同等級飯店）。',
             extra: ['含早餐與晚餐', '4星級飯店'],
           },
         ],

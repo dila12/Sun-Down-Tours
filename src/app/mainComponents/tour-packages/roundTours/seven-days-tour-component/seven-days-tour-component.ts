@@ -66,6 +66,7 @@ export class SevenDaysTourComponent implements OnInit {
       bestTimeNote: t.bestTimeNote,
       faq: t.faq,
       itinerary: t.itinerary as TourDetails['itinerary'],
+      altPlan: t.altPlan as TourDetails['altPlan'],
       includes: t.includes,
       excludes: t.excludes,
       pageId: 'tour7',

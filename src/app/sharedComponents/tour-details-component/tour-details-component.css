@@ -1317,3 +1317,336 @@ ul {
     flex: 1 1 100%;
   }
 }
+
+/* Mobile: keep stacked cards visibly separate */
+.tour-content-panel,
+.tour-details-body .tour-split-grid {
+  margin-bottom: 1rem;
+}
+
+/* Route at a glance: clickable day timeline */
+.route-glance__track {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  padding: 0.25rem 0 0.75rem;
+  scrollbar-width: thin;
+}
+
+.route-glance__stop {
+  flex: 0 0 auto;
+  width: 92px;
+  position: relative;
+  background: none;
+  border: 0;
+  padding: 0 4px;
+  text-align: center;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+}
+
+.route-glance__stop::before {
+  content: "";
+  position: absolute;
+  top: 17px;
+  left: -50%;
+  width: 100%;
+  height: 3px;
+  background: #cfd8dc;
+  z-index: 0;
+}
+
+.route-glance__stop:first-child::before {
+  display: none;
+}
+
+.route-glance__dot {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #0b4f6c;
+  color: #0b4f6c;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.route-glance__stop--active .route-glance__dot {
+  background: #0b4f6c;
+  color: #fff;
+}
+
+.route-glance__label {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  line-height: 1.3;
+  color: #3a454d;
+}
+
+.route-glance__detail {
+  border-top: 1px solid #e3e8eb;
+  padding-top: 0.85rem;
+}
+
+.route-glance__detail h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Route snake: whole trip in one card, no scrolling */
+.route-snake {
+  --rs-row: 82px;
+  --rs-line: #b8c7ce;
+  padding: 0.25rem 0 0.5rem;
+}
+
+.route-snake__row {
+  display: flex;
+  min-height: var(--rs-row);
+}
+
+.route-snake__row:last-child {
+  min-height: 0;
+}
+
+.route-snake__row--rev {
+  flex-direction: row-reverse;
+}
+
+.route-snake__stop {
+  position: relative;
+  flex: 0 0 33.3333%;
+  max-width: 33.3333%;
+  background: none;
+  border: 0;
+  padding: 0 4px;
+  text-align: center;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+}
+
+.route-snake__stop--edge {
+  cursor: default;
+}
+
+.route-snake__dot {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #0b4f6c;
+  color: #0b4f6c;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.route-snake__dot--edge {
+  background: #2e7d32;
+  border-color: #2e7d32;
+  color: #fff;
+  font-size: 0.7rem;
+}
+
+.route-snake__stop--edge:last-child .route-snake__dot--edge {
+  background: #0b4f6c;
+  border-color: #0b4f6c;
+}
+
+.route-snake__stop--active .route-snake__dot {
+  background: #0b4f6c;
+  color: #fff;
+}
+
+.route-snake__label {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 0.2rem;
+  font-size: 0.66rem;
+  line-height: 1.25;
+  color: #3a454d;
+}
+
+.route-snake__label--edge {
+  font-weight: 600;
+}
+
+/* Straight connector to the next stop in the row */
+.route-snake__stop.has-next::after {
+  content: "";
+  position: absolute;
+  top: 13px;
+  left: calc(50% + 18px);
+  width: calc(100% - 36px);
+  height: 3px;
+  background: var(--rs-line);
+}
+
+.route-snake__row--rev .route-snake__stop.has-next::after {
+  left: auto;
+  right: calc(50% + 18px);
+}
+
+.route-snake__stop.has-next::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  right: calc(-50% + 18px);
+  border-left: 8px solid var(--rs-line);
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+}
+
+.route-snake__row--rev .route-snake__stop.has-next::before {
+  right: auto;
+  left: calc(-50% + 18px);
+  border-left: 0;
+  border-right: 8px solid var(--rs-line);
+}
+
+/* Curved connector down to the next row */
+.route-snake__stop.has-down::after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  left: calc(50% + 18px);
+  right: 0;
+  height: var(--rs-row);
+  border-top: 3px solid var(--rs-line);
+  border-right: 3px solid var(--rs-line);
+  border-bottom: 3px solid var(--rs-line);
+  border-radius: 0 22px 22px 0;
+  box-sizing: border-box;
+}
+
+.route-snake__row--rev .route-snake__stop.has-down::after {
+  left: 0;
+  right: calc(50% + 18px);
+  border-right: 0;
+  border-left: 3px solid var(--rs-line);
+  border-radius: 22px 0 0 22px;
+}
+
+.route-snake__stop.has-down::before {
+  content: "";
+  position: absolute;
+  top: calc(14px + var(--rs-row) - 5px);
+  left: calc(50% + 18px);
+  border-right: 8px solid var(--rs-line);
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+}
+
+.route-snake__row--rev .route-snake__stop.has-down::before {
+  left: auto;
+  right: calc(50% + 18px);
+  border-right: 0;
+  border-left: 8px solid var(--rs-line);
+}
+
+/* Section jump bar */
+.tour-jump {
+  display: flex;
+  border: 1px solid #d5dfe4;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.tour-jump__btn {
+  flex: 1 1 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 0;
+  padding: 0.6rem 0.4rem;
+  background: #fff;
+  border: 0;
+  border-left: 1px solid #d5dfe4;
+  color: #0b4f6c;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tour-jump__btn:first-child {
+  border-left: 0;
+}
+
+.tour-jump__btn span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tour-jump__btn:hover,
+.tour-jump__btn:focus-visible {
+  background: #eaf3f7;
+}
+
+.tour-jump__btn--primary {
+  background: #0b4f6c;
+  color: #fff;
+}
+
+.tour-jump__btn--primary:hover,
+.tour-jump__btn--primary:focus-visible {
+  background: #083d54;
+}
+
+.tour-jump__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid #0b4f6c;
+  border-radius: 999px;
+  background: #fff;
+  color: #0b4f6c;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tour-jump__more:hover {
+  background: #0b4f6c;
+  color: #fff;
+}
+
+
+/* Plan A / Plan B switch (same price) */
+.plan-switch__buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+.plan-switch__btn {
+  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.7rem 0.8rem; border: 2px solid #d5dde5; border-radius: 0.6rem;
+  background: #fff; color: #1f3a4d; font-weight: 600; font-size: 0.85rem; line-height: 1.25; text-align: left;
+  cursor: pointer; transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+.plan-switch__btn:hover { border-color: #0d6e8a; }
+.plan-switch__btn--active { border-color: #0d6e8a; background: #0d6e8a; color: #fff; }
+.plan-switch__note { margin-top: 0.7rem; font-size: 0.82rem; color: #4b5d6b; }
+.plan-switch__note i { color: #0d6e8a; margin-right: 0.3rem; }
+@media (max-width: 575.98px) {
+  .plan-switch__buttons { grid-template-columns: 1fr; }
+}
