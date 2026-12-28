@@ -22,7 +22,7 @@ import { INCOMPLETE_LOCALE_REDIRECTS } from '../src/app/i18n/incomplete-locale-r
 import { scanArticleLocales } from './article-locale-scan.mjs';
 
 const EXPECTED_LOCALES = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru', 'nl', 'ja', 'zh'];
-const EXPECTED_DESTINATION_LOCALES = ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'];
+const EXPECTED_DESTINATION_LOCALES = ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja', 'zh'];
 const EXPECTED_INDEX_LOCALES = {
   destColombo: EXPECTED_DESTINATION_LOCALES,
   destNegombo: EXPECTED_DESTINATION_LOCALES,
