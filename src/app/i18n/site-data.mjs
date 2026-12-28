@@ -562,7 +562,7 @@ export const PAGES = [
     id: 'destColombo',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja', 'zh'],
     priority: 0.85,
     changefreq: 'monthly',
     slugs: {
@@ -580,7 +580,7 @@ export const PAGES = [
     id: 'destNegombo',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja', 'zh'],
     priority: 0.82,
     changefreq: 'monthly',
     slugs: {
@@ -598,7 +598,7 @@ export const PAGES = [
     id: 'destBentota',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja', 'zh'],
     priority: 0.82,
     changefreq: 'monthly',
     slugs: {
@@ -650,7 +650,7 @@ export const PAGES = [
     id: 'destWeligama',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja', 'zh'],
     priority: 0.84,
     changefreq: 'monthly',
     slugs: {
@@ -719,7 +719,7 @@ export const PAGES = [
     id: 'destTrincomalee',
     kind: 'destination',
     index: true,
-    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja'],
+    indexLocales: ['en', 'de', 'fr', 'es', 'pl', 'it', 'ru', 'nl', 'ja', 'zh'],
     priority: 0.82,
     changefreq: 'monthly',
     slugs: {
