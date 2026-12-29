@@ -6,7 +6,7 @@ import type { TourContent } from './localize';
  */
 export const KANDY_DAY: TourContent = {
   en: {
-    title: 'Private One Day Tour to Kandy, Sri Lanka',
+    title: 'Private Kandy Day Tour from Colombo',
     description:
       'Experience the cultural heart of Sri Lanka with a full day guided tour to Kandy, including elephants, temples, tea, and scenic views.',
     duration: 'One Day',
@@ -98,14 +98,13 @@ export const KANDY_DAY: TourContent = {
     ],
 
     includes: [
-      'All attraction entrance fees',
       'Highway tickets and parking fees',
       'English speaking professional driver',
       'Private air conditioned vehicle',
     ],
     excludes: ['Food and Drinks', 'Entrance and Activities Fees'],
     seoIntro:
-      'Kandy day tours distil Sri Lanka\'s last royal capital into a single cultural immersion: elephants, sacred Buddhist ritual and Ceylon tea in the hills. Visit the Millennium Elephant Foundation or Pinnawala Elephant Orphanage en route, then enter the Temple of the Sacred Tooth Relic where daily puja ceremonies surround Buddha\'s revered tooth relic. A working tea factory and plantation visit explains how world famous Ceylon tea is rolled, oxidised and tasted, while Kandy Lake and the upper viewpoint deliver postcard panoramas of the lake city. An optional spice and herbal garden stop introduces cinnamon, pepper and ayurvedic plants if time allows. Sundown Tours covers attraction entrances, highway tolls and private air conditioned transport with an English speaking driver guide. Lunch is flexible near the lake or at a plantation bungalow. Perfect for travellers based in Colombo, Negombo or Kandy hotels who want depth without an overnight in the hills.',
+      'Kandy day tours distil Sri Lanka\'s last royal capital into a single cultural immersion: elephants, sacred Buddhist ritual and Ceylon tea in the hills. Visit the Millennium Elephant Foundation or Pinnawala Elephant Orphanage en route, then enter the Temple of the Sacred Tooth Relic where daily puja ceremonies surround Buddha\'s revered tooth relic. A working tea factory and plantation visit explains how world famous Ceylon tea is rolled, oxidised and tasted, while Kandy Lake and the upper viewpoint deliver postcard panoramas of the lake city. An optional spice and herbal garden stop introduces cinnamon, pepper and ayurvedic plants if time allows. Entrance fees are paid on site. Sundown Tours covers highway tolls, parking and private air conditioned transport with an English speaking driver guide. Lunch is flexible near the lake or at a plantation bungalow. Perfect for travellers based in Colombo, Negombo or Kandy hotels who want depth without an overnight in the hills.',
     highlights: [
       'Millennium Elephant Foundation or Pinnawala Elephant Orphanage visit',
       'Temple of the Sacred Tooth Relic with Kandyan architecture and lake views',
@@ -123,8 +122,8 @@ export const KANDY_DAY: TourContent = {
         a: 'We choose based on your pickup point and timing. Pinnawala suits routes from Colombo; Millennium Elephant Foundation works well if you are already near Kandy. Tell us your preference when booking.',
       },
       {
-        q: 'Is the Temple of the Sacred Tooth Relic entrance included?',
-        a: 'Yes, listed attraction entrances, highway tickets and parking are covered. Modest dress covering shoulders and knees is required for temple entry.',
+        q: 'Are entrance fees included?',
+        a: 'No. Entrance fees are not included and are paid on site. The tour price covers the private vehicle, driver, highway tolls and parking. Modest dress covering shoulders and knees is required for the temple.',
       },
       {
         q: 'Can this day tour start from Colombo and return the same evening?',
@@ -147,14 +146,13 @@ export const KANDY_DAY: TourContent = {
     overview:
       'Diese eintägige Reise nach Kandy führt Sie durch die kulturelle Hauptstadt Sri Lankas. Besuchen Sie die Millennium Elephant Foundation oder das Pinnawala Elephant Orphanage, erkunden Sie den heiligen Zahntempel, genießen Sie den Besuch einer Teefabrik und Plantage, entspannen Sie am Kandy See mit Aussichtspunkt und machen Sie optional einen Abstecher zu einem Kräuter- und Gewürzgarten. Perfekt für Reisende, die Kultur, Natur und Tradition an einem einzigen Tag erleben möchten.',
     includes: [
-      'Alle Eintrittsgebühren für Attraktionen',
       'Autobahngebühren und Parkgebühren',
       'Englischsprachiger professioneller Fahrer',
       'Klimatisiertes Privatfahrzeug',
     ],
     excludes: ['Speisen und Getränke', 'Eintritts- und Aktivitätsgebühren'],
     seoIntro:
-      'Tagestouren nach Kandy bündeln Sri Lankas letzte Königsstadt in ein einziges kulturelles Erlebnis: Elefanten, heilige buddhistische Rituale und Ceylon Tee in den Bergen. Besuchen Sie auf dem Weg die Millennium Elephant Foundation oder das Pinnawala Elephant Orphanage und betreten Sie anschließend den Zahntempel, in dem täglich Pujazeremonien um die verehrte Zahnreliquie Buddhas stattfinden. Der Besuch einer aktiven Teefabrik und Plantage zeigt, wie der weltberühmte Ceylon Tee gerollt, oxidiert und verkostet wird, während der Kandy See und der obere Aussichtspunkt malerische Panoramen der Seestadt bieten. Ein optionaler Halt in einem Gewürz- und Kräutergarten stellt bei ausreichender Zeit Zimt, Pfeffer und ayurvedische Pflanzen vor. Sundown Tours übernimmt Eintrittsgebühren, Autobahngebühren und den privaten klimatisierten Transport mit einem englischsprachigen Fahrerguide. Das Mittagessen ist flexibel am See oder in einem Plantagenbungalow möglich. Perfekt für Reisende mit Standort in Colombo, Negombo oder Kandy, die Tiefe erleben möchten, ohne in den Bergen zu übernachten.',
+      'Tagestouren nach Kandy bündeln Sri Lankas letzte Königsstadt in ein einziges kulturelles Erlebnis: Elefanten, heilige buddhistische Rituale und Ceylon Tee in den Bergen. Besuchen Sie auf dem Weg die Millennium Elephant Foundation oder das Pinnawala Elephant Orphanage und betreten Sie anschließend den Zahntempel, in dem täglich Pujazeremonien um die verehrte Zahnreliquie Buddhas stattfinden. Der Besuch einer aktiven Teefabrik und Plantage zeigt, wie der weltberühmte Ceylon Tee gerollt, oxidiert und verkostet wird, während der Kandy See und der obere Aussichtspunkt malerische Panoramen der Seestadt bieten. Ein optionaler Halt in einem Gewürz- und Kräutergarten stellt bei ausreichender Zeit Zimt, Pfeffer und ayurvedische Pflanzen vor. Eintrittsgebühren zahlen Sie vor Ort. Sundown Tours übernimmt Autobahngebühren, Parkgebühren und den privaten klimatisierten Transport mit einem englischsprachigen Fahrerguide. Das Mittagessen ist flexibel am See oder in einem Plantagenbungalow möglich. Perfekt für Reisende mit Standort in Colombo, Negombo oder Kandy, die Tiefe erleben möchten, ohne in den Bergen zu übernachten.',
     highlights: [
       'Besuch der Millennium Elephant Foundation oder des Pinnawala Elephant Orphanage',
       'Zahntempel mit kandyanischer Architektur und Seeblick',
@@ -172,8 +170,8 @@ export const KANDY_DAY: TourContent = {
         a: 'Wir wählen je nach Abholort und Zeitplan. Pinnawala passt gut zu Routen ab Colombo; die Millennium Elephant Foundation eignet sich, wenn Sie bereits in der Nähe von Kandy sind. Teilen Sie uns Ihre Präferenz bei der Buchung mit.',
       },
       {
-        q: 'Ist der Eintritt zum Zahntempel enthalten?',
-        a: 'Ja, die aufgeführten Eintrittsgebühren, Autobahngebühren und Parkgebühren sind enthalten. Für den Tempelbesuch ist bescheidene Kleidung mit bedeckten Schultern und Knien erforderlich.',
+        q: 'Sind die Eintrittsgebühren enthalten?',
+        a: 'Nein. Eintrittsgebühren sind nicht enthalten und werden vor Ort bezahlt. Der Tourpreis umfasst Privatfahrzeug, Fahrer, Autobahngebühren und Parkgebühren. Für den Tempelbesuch ist Kleidung erforderlich, die Schultern und Knie bedeckt.',
       },
       {
         q: 'Kann diese Tagestour ab Colombo starten und am selben Abend zurückkehren?',
@@ -239,14 +237,13 @@ export const KANDY_DAY: TourContent = {
  overview:
  'Cette excursion d’une journée à Kandy vous emmène à travers la capitale culturelle du Sri Lanka. Visitez la Millennium Elephant Foundation ou l’orphelinat d’éléphants de Pinnawala, explorez le sacré Temple de la Dent, profitez de la visite d’une fabrique et d’une plantation de thé, profitez de la détente au lac de Kandy et à son point de vue, puis faites une halte optionnelle dans un jardin d’épices et de plantes. Idéal pour les voyageurs en quête de culture, de nature et de traditions en une seule journée.',
  includes: [
- 'Tous les frais d’entrée aux sites',
- 'Péages d’autoroute et frais de parking',
- 'Chauffeur professionnel anglophone',
- 'Véhicule privé climatisé',
- ],
+      'Péages d’autoroute et frais de parking',
+      'Chauffeur professionnel anglophone',
+      'Véhicule privé climatisé',
+    ],
  excludes: ['Repas et boissons', 'Entrées et frais d’activités'],
  seoIntro:
- 'Les excursions d’une journée à Kandy résument la dernière capitale royale du Sri Lanka en une seule immersion culturelle : éléphants, rituel bouddhiste sacré et thé de Ceylan dans les collines. Visitez en chemin la Millennium Elephant Foundation ou l’orphelinat d’éléphants de Pinnawala, puis entrez dans le Temple de la Dent sacrée, où des cérémonies de puja quotidiennes entourent la relique vénérée de la dent de Bouddha. La visite d’une fabrique et d’une plantation de thé en activité explique comment le célèbre thé de Ceylan est roulé, oxydé et dégusté, tandis que le lac de Kandy et son point de vue supérieur offrent des panoramas de carte postale sur la ville lacustre. Une halte optionnelle dans un jardin d’épices et de plantes permet de découvrir cannelle, poivre et plantes ayurvédiques si le temps le permet. Sundown Tours prend en charge les droits d’entrée, les péages et le transport privé climatisé avec un chauffeur guide anglophone. Le déjeuner est flexible, près du lac ou dans un bungalow de plantation. Idéal pour les voyageurs basés à Colombo, Negombo ou Kandy souhaitant approfondir leur découverte sans nuitée dans les collines.',
+ 'Les excursions d’une journée à Kandy résument la dernière capitale royale du Sri Lanka en une seule immersion culturelle : éléphants, rituel bouddhiste sacré et thé de Ceylan dans les collines. Visitez en chemin la Millennium Elephant Foundation ou l’orphelinat d’éléphants de Pinnawala, puis entrez dans le Temple de la Dent sacrée, où des cérémonies de puja quotidiennes entourent la relique vénérée de la dent de Bouddha. La visite d’une fabrique et d’une plantation de thé en activité explique comment le célèbre thé de Ceylan est roulé, oxydé et dégusté, tandis que le lac de Kandy et son point de vue supérieur offrent des panoramas de carte postale sur la ville lacustre. Une halte optionnelle dans un jardin d’épices et de plantes permet de découvrir cannelle, poivre et plantes ayurvédiques si le temps le permet. Les droits d’entrée se paient sur place. Sundown Tours prend en charge les péages, le stationnement et le transport privé climatisé avec un chauffeur guide anglophone. Le déjeuner est flexible, près du lac ou dans un bungalow de plantation. Idéal pour les voyageurs basés à Colombo, Negombo ou Kandy souhaitant approfondir leur découverte sans nuitée dans les collines.',
  highlights: [
  'Visite de la Millennium Elephant Foundation ou de l’orphelinat d’éléphants de Pinnawala',
  'Temple de la Dent sacrée avec architecture kandyenne et vue sur le lac',
@@ -264,8 +261,8 @@ export const KANDY_DAY: TourContent = {
  a: 'Nous choisissons selon votre point de départ et l’horaire. Pinnawala convient aux itinéraires depuis Colombo ; la Millennium Elephant Foundation est adaptée si vous êtes déjà près de Kandy. Précisez votre préférence lors de la réservation.',
  },
  {
- q: 'L’entrée au Temple de la Dent sacrée est incluse ?',
- a: 'Oui, les droits d’entrée des sites listés, les péages et le stationnement sont couverts. Une tenue modeste couvrant épaules et genoux est requise pour entrer dans le temple.',
+ q: 'Les droits d’entrée sont ils inclus ?',
+ a: 'Non. Les droits d’entrée ne sont pas inclus et se paient sur place. Le prix couvre le véhicule privé, le chauffeur, les péages et le stationnement. Une tenue couvrant épaules et genoux est requise pour entrer dans le temple.',
  },
  {
  q: 'Cette excursion peut partir de Colombo et revenir le même soir ?',
@@ -331,14 +328,13 @@ export const KANDY_DAY: TourContent = {
     overview:
       'Questo tour di un giorno a Kandy vi porta attraverso la capitale culturale dello Sri Lanka. Visitate la Millennium Elephant Foundation o l’orfanotrofio degli elefanti di Pinnawala, esplora il sacro Tempio del Dente, godetevi la visita a una fabbrica e piantagione di tè, rilassatevi al Lago di Kandy e al suo punto panoramico, con una sosta opzionale in un giardino di erbe e spezie. Perfetto per i viaggiatori in cerca di cultura, natura e tradizione in un’unica giornata.',
     includes: [
-      'Tutti gli ingressi alle attrazioni',
       'Pedaggi autostradali e parcheggi',
       'Autista professionista di lingua inglese',
       'Veicolo privato climatizzato',
     ],
     excludes: ['Cibo e bevande', 'Ingressi e costi delle attività'],
     seoIntro:
-      'Le escursioni di un giorno a Kandy racchiudono l’ultima capitale reale dello Sri Lanka in un’unica immersione culturale: elefanti, rituali buddisti sacri e tè di Ceylon sulle colline. Visitate lungo il percorso la Millennium Elephant Foundation o l’orfanotrofio degli elefanti di Pinnawala, poi entrate nel Tempio del Dente del Buddha, dove ogni giorno si svolgono cerimonie di puja attorno alla venerata reliquia del dente del Buddha. La visita a una fabbrica e piantagione di tè in funzione spiega come il famoso tè di Ceylon viene arrotolato, ossidato e degustato, mentre il Lago di Kandy e il punto panoramico superiore offrono viste da cartolina sulla città lacustre. Una sosta opzionale in un giardino di erbe e spezie permette di conoscere cannella, pepe e piante ayurvediche, tempo permettendo. Sundown Tours copre gli ingressi alle attrazioni, i pedaggi autostradali e il trasporto privato climatizzato con un autista di lingua inglese. Il pranzo è flessibile, vicino al lago o in un bungalow di piantagione. Perfetta per i viaggiatori con base a Colombo, Negombo o Kandy che vogliono approfondire senza pernottare sulle colline.',
+      'Le escursioni di un giorno a Kandy racchiudono l’ultima capitale reale dello Sri Lanka in un’unica immersione culturale: elefanti, rituali buddisti sacri e tè di Ceylon sulle colline. Visitate lungo il percorso la Millennium Elephant Foundation o l’orfanotrofio degli elefanti di Pinnawala, poi entrate nel Tempio del Dente del Buddha, dove ogni giorno si svolgono cerimonie di puja attorno alla venerata reliquia del dente del Buddha. La visita a una fabbrica e piantagione di tè in funzione spiega come il famoso tè di Ceylon viene arrotolato, ossidato e degustato, mentre il Lago di Kandy e il punto panoramico superiore offrono viste da cartolina sulla città lacustre. Una sosta opzionale in un giardino di erbe e spezie permette di conoscere cannella, pepe e piante ayurvediche, tempo permettendo. Gli ingressi si pagano sul posto. Sundown Tours copre i pedaggi autostradali, il parcheggio e il trasporto privato climatizzato con un autista di lingua inglese. Il pranzo è flessibile, vicino al lago o in un bungalow di piantagione. Perfetta per i viaggiatori con base a Colombo, Negombo o Kandy che vogliono approfondire senza pernottare sulle colline.',
     highlights: [
       'Visita alla Millennium Elephant Foundation o all’orfanotrofio degli elefanti di Pinnawala',
       'Tempio del Dente del Buddha con architettura kandyana e vista sul lago',
@@ -356,8 +352,8 @@ export const KANDY_DAY: TourContent = {
         a: 'Scegliamo in base al punto di ritiro e agli orari. Pinnawala è adatta agli itinerari da Colombo; la Millennium Elephant Foundation è comoda se siete già vicini a Kandy. Comunicateci la vostra preferenza al momento della prenotazione.',
       },
       {
-        q: 'L’ingresso al Tempio del Dente del Buddha è incluso?',
-        a: 'Sì, gli ingressi alle attrazioni indicate, i pedaggi autostradali e il parcheggio sono coperti. Per l’ingresso al tempio è richiesto un abbigliamento decoroso che copra spalle e ginocchia.',
+        q: 'Gli ingressi alle attrazioni sono inclusi?',
+        a: 'No. Gli ingressi non sono inclusi e si pagano sul posto. Il prezzo comprende veicolo privato, autista, pedaggi autostradali e parcheggio. Per l’ingresso al tempio serve un abbigliamento che copra spalle e ginocchia.',
       },
       {
         q: 'Questa escursione può partire da Colombo e tornare la stessa sera?',
@@ -423,14 +419,13 @@ export const KANDY_DAY: TourContent = {
     overview:
       'Este viaje de un día a Kandy le lleva a través de la capital cultural de Sri Lanka. Visite la Millennium Elephant Foundation o el orfanato de elefantes de Pinnawala, explore el sagrado Templo del Diente, disfrute de la visita a una fábrica y plantación de té, relájese en el Lago Kandy y su mirador, y haga una parada opcional en un jardín de hierbas y especias. Perfecto para viajeros que buscan cultura, naturaleza y tradición en un solo día.',
     includes: [
-      'Todas las entradas a las atracciones',
       'Peajes de autopista y aparcamiento',
       'Chofer profesional de habla inglesa',
       'Vehículo privado con aire acondicionado',
     ],
     excludes: ['Comidas y bebidas', 'Entradas y costes de actividades'],
     seoIntro:
-      'Las excursiones de un día a Kandy condensan la última capital real de Sri Lanka en una sola inmersión cultural: elefantes, ritual budista sagrado y té de Ceilán en las colinas. Visite en el camino la Millennium Elephant Foundation o el orfanato de elefantes de Pinnawala, y luego entre en el Templo del Diente de Buda, donde a diario se celebran ceremonias de puja alrededor de la venerada reliquia del diente de Buda. La visita a una fábrica y plantación de té en funcionamiento explica como se enrolla, oxida y cata el famoso té de Ceilán, mientras que el Lago Kandy y el mirador superior ofrecen panorámicas de postal de la ciudad lacustre. Una parada opcional en un jardín de hierbas y especias presenta canela, pimienta y plantas ayurvédicas si el tiempo lo permite. Sundown Tours cubre las entradas a las atracciones, los peajes y el transporte privado con aire acondicionado con un chofer de habla inglesa. El almuerzo es flexible, cerca del lago o en un bungalow de plantación. Perfecta para viajeros alojados en Colombo, Negombo o Kandy que desean profundizar sin pasar la noche en las colinas.',
+      'Las excursiones de un día a Kandy condensan la última capital real de Sri Lanka en una sola inmersión cultural: elefantes, ritual budista sagrado y té de Ceilán en las colinas. Visite en el camino la Millennium Elephant Foundation o el orfanato de elefantes de Pinnawala, y luego entre en el Templo del Diente de Buda, donde a diario se celebran ceremonias de puja alrededor de la venerada reliquia del diente de Buda. La visita a una fábrica y plantación de té en funcionamiento explica como se enrolla, oxida y cata el famoso té de Ceilán, mientras que el Lago Kandy y el mirador superior ofrecen panorámicas de postal de la ciudad lacustre. Una parada opcional en un jardín de hierbas y especias presenta canela, pimienta y plantas ayurvédicas si el tiempo lo permite. Las entradas se pagan en el lugar. Sundown Tours cubre los peajes, el aparcamiento y el transporte privado con aire acondicionado con un chofer de habla inglesa. El almuerzo es flexible, cerca del lago o en un bungalow de plantación. Perfecta para viajeros alojados en Colombo, Negombo o Kandy que desean profundizar sin pasar la noche en las colinas.',
     highlights: [
       'Visita a la Millennium Elephant Foundation o al orfanato de elefantes de Pinnawala',
       'Templo del Diente de Buda con arquitectura kandiana y vistas al lago',
@@ -448,8 +443,8 @@ export const KANDY_DAY: TourContent = {
         a: 'Elegimos según su punto de recogida y el horario. Pinnawala es adecuada para rutas desde Colombo; la Millennium Elephant Foundation conviene si ya está cerca de Kandy. Indíquenos su preferencia al reservar.',
       },
       {
-        q: '¿Está incluida la entrada al Templo del Diente de Buda?',
-        a: 'Sí, las entradas a las atracciones indicadas, los peajes y el aparcamiento están cubiertos. Se requiere ropa modesta que cubra hombros y rodillas para entrar al templo.',
+        q: '¿Están incluidas las entradas?',
+        a: 'No. Las entradas no están incluidas y se pagan en el lugar. El precio cubre el vehículo privado, el conductor, los peajes y el aparcamiento. Para entrar al templo se requiere ropa que cubra hombros y rodillas.',
       },
       {
         q: '¿Puede esta excursión salir de Colombo y regresar la misma noche?',
@@ -515,14 +510,13 @@ export const KANDY_DAY: TourContent = {
  overview:
  'Ta jednodniowa wycieczka do Kandy prowadzi przez kulturalną stolicę Sri Lanki. Odwiedzisz Millennium Elephant Foundation lub sierociniec słoni w Pinnawali, zwiedzisz świętą Świątynię Zęba Buddy, odbędziesz wizytę w fabryce i na plantacji herbaty, odpoczniesz nad Jeziorem Kandy przy punkcie widokowym, a opcjonalnie zajrzysz do ogrodu ziół i przypraw. Idealna dla podróżnych szukających kultury, natury i tradycji w jednym dniu.',
  includes: [
- 'Wszystkie bilety wstępu do atrakcji',
- 'Opłaty autostradowe i parkingowe',
- 'Profesjonalny kierowca mówiący po angielsku',
- 'Klimatyzowany prywatny pojazd',
- ],
+      'Opłaty autostradowe i parkingowe',
+      'Profesjonalny kierowca mówiący po angielsku',
+      'Klimatyzowany prywatny pojazd',
+    ],
  excludes: ['Jedzenie i napoje', 'Bilety wstępu i opłaty za atrakcje'],
  seoIntro:
- 'Jednodniowa wycieczka do Kandy łączy w jednym kulturowym doświadczeniu ostatnią królewską stolicę Sri Lanki, słonie, święty rytuał buddyjski i cejlońską herbatę z gór. Po drodze odwiedzą Państwo Millennium Elephant Foundation lub sierociniec słoni w Pinnawali, a następnie wejdą Państwo do Świątyni Zęba Buddy, gdzie codziennie odbywają się ceremonie puja wokół czczonej relikwii zęba Buddy. Wizyta w działającej fabryce i na plantacji herbaty pokazuje, jak słynna cejlońska herbata jest zwijana, poddawana oksydacji i degustowana, a Jezioro Kandy oraz górny punkt widokowy oferują widokowe panoramy miasta nad jeziorem. Opcjonalny przystanek w ogrodzie ziół i przypraw pozwala, jeśli czas pozwoli, poznać cynamon, pieprz i rośliny ajurwedyjskie. Sundown Tours pokrywa bilety wstępu, opłaty autostradowe i prywatny klimatyzowany transport z anglojęzycznym kierowcą przewodnikiem. Lunch można zjeść elastycznie nad jeziorem lub w bungalowie na plantacji. Idealna dla podróżnych zatrzymujących się w Colombo, Negombo lub Kandy, którzy chcą głębiej poznać miasto bez noclegu w górach.',
+ 'Jednodniowa wycieczka do Kandy łączy w jednym kulturowym doświadczeniu ostatnią królewską stolicę Sri Lanki, słonie, święty rytuał buddyjski i cejlońską herbatę z gór. Po drodze odwiedzą Państwo Millennium Elephant Foundation lub sierociniec słoni w Pinnawali, a następnie wejdą Państwo do Świątyni Zęba Buddy, gdzie codziennie odbywają się ceremonie puja wokół czczonej relikwii zęba Buddy. Wizyta w działającej fabryce i na plantacji herbaty pokazuje, jak słynna cejlońska herbata jest zwijana, poddawana oksydacji i degustowana, a Jezioro Kandy oraz górny punkt widokowy oferują widokowe panoramy miasta nad jeziorem. Opcjonalny przystanek w ogrodzie ziół i przypraw pozwala, jeśli czas pozwoli, poznać cynamon, pieprz i rośliny ajurwedyjskie. Bilety wstępu płaci się na miejscu. Sundown Tours pokrywa opłaty autostradowe, parking i prywatny klimatyzowany transport z anglojęzycznym kierowcą przewodnikiem. Lunch można zjeść elastycznie nad jeziorem lub w bungalowie na plantacji. Idealna dla podróżnych zatrzymujących się w Colombo, Negombo lub Kandy, którzy chcą głębiej poznać miasto bez noclegu w górach.',
  highlights: [
  'Wizyta w Millennium Elephant Foundation lub sierocińcu słoni w Pinnawali',
  'Świątynia Zęba Buddy z kandyjską architekturą i widokiem na jezioro',
@@ -540,8 +534,8 @@ export const KANDY_DAY: TourContent = {
  a: 'Wybieramy w zależności od miejsca odbioru i harmonogramu. Pinnawala pasuje do trasy z Colombo; Millennium Elephant Foundation sprawdza się, jeśli są Państwo już w pobliżu Kandy. Prosimy podać preferencję przy rezerwacji.',
  },
  {
- q: 'Czy wstęp do Świątyni Zęba Buddy jest wliczony w cenę?',
- a: 'Tak, wymienione bilety wstępu, opłaty autostradowe i parking są wliczone. Do wejścia do świątyni wymagany jest skromny strój zakrywający ramiona i kolana.',
+ q: 'Czy bilety wstępu są wliczone w cenę?',
+ a: 'Nie. Bilety wstępu nie są wliczone i płaci się za nie na miejscu. Cena obejmuje prywatny pojazd, kierowcę, opłaty autostradowe i parking. Do wejścia do świątyni wymagany jest strój zakrywający ramiona i kolana.',
  },
  {
  q: 'Czy ta wycieczka może zaczynać się w Colombo i wracać tego samego wieczoru?',
@@ -607,14 +601,13 @@ export const KANDY_DAY: TourContent = {
     overview:
       'Эта однодневная поездка в Канди познакомит вас с культурной столицей Шри Ланки. Посетите Millennium Elephant Foundation или приют слонов Пиннавела, побывайте в священном Храме Зуба Будды, насладитесь визитом на чайную фабрику и плантацию, отдохните у озера Канди со смотровой площадкой и по желанию заглянете в сад трав и специй. Идеально для путешественников, ищущих культуру, природу и традиции за один день.',
     includes: [
-      'Все входные билеты на достопримечательности',
       'Дорожные сборы и парковка',
       'Профессиональный англоговорящий водитель',
       'Частный автомобиль с кондиционером',
     ],
     excludes: ['Еда и напитки', 'Входные билеты и оплата активностей'],
     seoIntro:
-      'Однодневные туры в Канди объединяют последнюю королевскую столицу Шри Ланки в одно культурное погружение слоны, священный буддийский ритуал и цейлонский чай среди гор. По пути посетите Millennium Elephant Foundation или приют слонов Пиннавела, а затем зайдите в Храм Зуба Будды, где ежедневно проходят церемонии пуджи вокруг почитаемой реликвии зуба Будды. Посещение действующей чайной фабрики и плантации показывает, как всемирно известный цейлонский чай скручивают, окисляют и дегустируют, а озеро Канди и верхняя смотровая площадка предлагают открыточные панорамы города у озера. Дополнительная остановка в саду трав и специй знакомит с корицей, перцем и аюрведическими растениями, если позволяет время. Sundown Tours берёт на себя входные билеты, дорожные сборы и частный транспорт с кондиционером и англоговорящим водителем и гидом. Обед можно устроить гибко у озера или в плантационном бунгало. Идеально для путешественников, проживающих в Коломбо, Негомбо или Канди, которые хотят глубже познакомиться с городом без ночёвки в горах.',
+      'Однодневные туры в Канди объединяют последнюю королевскую столицу Шри Ланки в одно культурное погружение слоны, священный буддийский ритуал и цейлонский чай среди гор. По пути посетите Millennium Elephant Foundation или приют слонов Пиннавела, а затем зайдите в Храм Зуба Будды, где ежедневно проходят церемонии пуджи вокруг почитаемой реликвии зуба Будды. Посещение действующей чайной фабрики и плантации показывает, как всемирно известный цейлонский чай скручивают, окисляют и дегустируют, а озеро Канди и верхняя смотровая площадка предлагают открыточные панорамы города у озера. Дополнительная остановка в саду трав и специй знакомит с корицей, перцем и аюрведическими растениями, если позволяет время. Входные билеты оплачиваются на месте. Sundown Tours берёт на себя дорожные сборы, парковку и частный транспорт с кондиционером и англоговорящим водителем и гидом. Обед можно устроить гибко у озера или в плантационном бунгало. Идеально для путешественников, проживающих в Коломбо, Негомбо или Канди, которые хотят глубже познакомиться с городом без ночёвки в горах.',
     highlights: [
       'Посещение Millennium Elephant Foundation или приюта слонов Пиннавела',
       'Храм Зуба Будды с кандийской архитектурой и видом на озеро',
@@ -632,8 +625,8 @@ export const KANDY_DAY: TourContent = {
         a: 'Мы выбираем в зависимости от места посадки и расписания. Пиннавела удобна для маршрутов из Коломбо; Millennium Elephant Foundation подходит, если вы уже находитесь рядом с Канди. Сообщите нам своё предпочтение при бронировании.',
       },
       {
-        q: 'Включён ли вход в Храм Зуба Будды?',
-        a: 'Да, указанные входные билеты, дорожные сборы и парковка включены. Для посещения храма требуется скромная одежда, закрывающая плечи и колени.',
+        q: 'Включены ли входные билеты в стоимость?',
+        a: 'Нет. Входные билеты не включены и оплачиваются на месте. В стоимость входят частный автомобиль, водитель, дорожные сборы и парковка. Для посещения храма нужна одежда, закрывающая плечи и колени.',
       },
       {
         q: 'Может ли этот однодневный тур начаться в Коломбо и вернуться туда же вечером?',
@@ -698,14 +691,13 @@ export const KANDY_DAY: TourContent = {
     overview:
       'Deze eendaagse tocht naar Kandy voert u door de culturele hoofdstad van Sri Lanka. U bezoekt de Millennium Elephant Foundation of het olifantenweeshuis van Pinnawala, verkent de heilige Tempel van de Tand, geniet van een bezoek aan een theefabriek en een plantage, ontspant bij het meer van Kandy en het uitzichtpunt, en stopt desgewenst bij een tuin met kruiden en specerijen. De dag past bij reizigers die cultuur, natuur en traditie op één dag willen beleven.',
     includes: [
-      'Alle entreegelden voor de bezienswaardigheden',
       'Snelwegtickets en parkeerkosten',
       'Professionele Engelssprekende chauffeur',
       'Privévoertuig met airconditioning',
     ],
     excludes: ['Eten en drinken', 'Entreegelden en kosten voor activiteiten'],
     seoIntro:
-      'Dagtochten naar Kandy vatten de laatste koningsstad van Sri Lanka samen in één culturele ervaring, met olifanten, heilige boeddhistische rituelen en Ceylonthee in de bergen. Onderweg bezoekt u de Millennium Elephant Foundation of het olifantenweeshuis van Pinnawala. Daarna gaat u de Tempel van de Tand binnen, waar dagelijks een pujaceremonie plaatsvindt rond de vereerde tandreliek van Boeddha. Een bezoek aan een werkende theefabriek en plantage laat zien hoe de wereldberoemde Ceylonthee wordt gerold, geoxideerd en geproefd. Het meer van Kandy en het hogere uitzichtpunt bieden schilderachtige uitzichten over de merenstad. Een optionele stop in een tuin met specerijen en kruiden laat, als de tijd het toelaat, kaneel, peper en ayurvedische planten zien. Sundown Tours regelt de entreegelden, de snelwegkosten en het vervoer in een privévoertuig met airconditioning en een Engelssprekende chauffeur gids. De lunch is flexibel bij het meer of in een bungalow bij een plantage. De dag past bij reizigers die in Colombo, Negombo of Kandy verblijven en meer diepgang willen, zonder in de bergen te overnachten.',
+      'Dagtochten naar Kandy vatten de laatste koningsstad van Sri Lanka samen in één culturele ervaring, met olifanten, heilige boeddhistische rituelen en Ceylonthee in de bergen. Onderweg bezoekt u de Millennium Elephant Foundation of het olifantenweeshuis van Pinnawala. Daarna gaat u de Tempel van de Tand binnen, waar dagelijks een pujaceremonie plaatsvindt rond de vereerde tandreliek van Boeddha. Een bezoek aan een werkende theefabriek en plantage laat zien hoe de wereldberoemde Ceylonthee wordt gerold, geoxideerd en geproefd. Het meer van Kandy en het hogere uitzichtpunt bieden schilderachtige uitzichten over de merenstad. Een optionele stop in een tuin met specerijen en kruiden laat, als de tijd het toelaat, kaneel, peper en ayurvedische planten zien. De entreegelden betaalt u ter plaatse. Sundown Tours regelt de snelwegkosten, het parkeren en het vervoer in een privévoertuig met airconditioning en een Engelssprekende chauffeur gids. De lunch is flexibel bij het meer of in een bungalow bij een plantage. De dag past bij reizigers die in Colombo, Negombo of Kandy verblijven en meer diepgang willen, zonder in de bergen te overnachten.',
     highlights: [
       'Bezoek aan de Millennium Elephant Foundation of het olifantenweeshuis van Pinnawala',
       'Tempel van de Tand, met Kandyaanse architectuur en uitzicht op het meer',
@@ -723,8 +715,8 @@ export const KANDY_DAY: TourContent = {
         a: 'Wij kiezen op basis van uw ophaalplaats en het tijdschema. Pinnawala past goed bij routes vanuit Colombo. De Millennium Elephant Foundation is geschikt als u al in de buurt van Kandy bent. Geef uw voorkeur door bij de boeking.',
       },
       {
-        q: 'Is de toegang tot de Tempel van de Tand inbegrepen?',
-        a: 'Ja. De genoemde entreegelden, de snelwegtickets en de parkeerkosten zijn inbegrepen. Voor het tempelbezoek draagt u bescheiden kleding die schouders en knieën bedekt.',
+        q: 'Zijn de entreegelden inbegrepen?',
+        a: 'Nee. Entreegelden zijn niet inbegrepen en betaalt u ter plaatse. De prijs dekt het privévoertuig, de chauffeur, de snelwegtickets en de parkeerkosten. Voor het tempelbezoek draagt u kleding die schouders en knieën bedekt.',
       },
       {
         q: 'Kan deze dagtocht vanuit Colombo starten en dezelfde avond terugkeren?',
@@ -789,14 +781,13 @@ export const KANDY_DAY: TourContent = {
     overview:
       'キャンディへの日帰りの旅で、スリランカの文化の古都を巡ります。\n\nミレニアム・エレファント・ファウンデーションまたはピンナワラの象の孤児院を訪ね、聖なる仏歯寺を見学し、紅茶工場と茶畑を訪れ、キャンディ湖と展望台でくつろぎ、オプションでハーブとスパイスの庭にも立ち寄ります。\n\n1日で、文化、自然、伝統を味わいたい旅行者に最適です。',
     includes: [
-      'すべての見どころの入場料',
       '高速道路料金と駐車料金',
       '英語を話すプロのドライバー',
       'エアコン付きの専用車',
     ],
     excludes: ['お食事と飲み物', '入場料とアクティビティ料金'],
     seoIntro:
-      'キャンディの日帰りツアーは、スリランカ最後の王都を、ゾウ、神聖な仏教の儀式、高原のセイロンティーという、1日の文化体験に凝縮します。途中で、ミレニアム・エレファント・ファウンデーションまたはピンナワラの象の孤児院を訪ね、毎日プージャの儀式が行われる、釈迦の聖なる歯の遺物を祀る仏歯寺に入ります。現役の紅茶工場と茶畑の見学で、世界的に有名なセイロンティーが揉まれ、酸化され、試飲される過程を学び、キャンディ湖と上の展望台では、湖の古都の絵はがきのようなパノラマが広がります。時間があれば、オプションのスパイスとハーブの庭で、シナモン、コショウ、アーユルヴェーダの薬草を知ります。Sundown Toursの料金には、見どころの入場料、高速道路料金、英語を話すドライバーガイド付きのエアコン付き専用車が含まれます。昼食は、湖畔または農園のバンガローで自由に選べます。コロンボ、ネゴンボ、キャンディのホテルに滞在し、高原で泊まらずに深く楽しみたい旅行者に最適です。',
+      'キャンディの日帰りツアーは、スリランカ最後の王都を、ゾウ、神聖な仏教の儀式、高原のセイロンティーという、1日の文化体験に凝縮します。途中で、ミレニアム・エレファント・ファウンデーションまたはピンナワラの象の孤児院を訪ね、毎日プージャの儀式が行われる、釈迦の聖なる歯の遺物を祀る仏歯寺に入ります。現役の紅茶工場と茶畑の見学で、世界的に有名なセイロンティーが揉まれ、酸化され、試飲される過程を学び、キャンディ湖と上の展望台では、湖の古都の絵はがきのようなパノラマが広がります。時間があれば、オプションのスパイスとハーブの庭で、シナモン、コショウ、アーユルヴェーダの薬草を知ります。入場料は現地でお支払いいただきます。Sundown Toursの料金には、高速道路料金、駐車料金、英語を話すドライバーガイド付きのエアコン付き専用車が含まれます。昼食は、湖畔または農園のバンガローで自由に選べます。コロンボ、ネゴンボ、キャンディのホテルに滞在し、高原で泊まらずに深く楽しみたい旅行者に最適です。',
     highlights: [
       'ミレニアム・エレファント・ファウンデーションまたはピンナワラの象の孤児院の訪問',
       'キャンディ様式の建築と湖の眺めがある、仏歯寺',
@@ -814,8 +805,8 @@ export const KANDY_DAY: TourContent = {
         a: 'お迎えの場所と時間に合わせて選びます。ピンナワラはコロンボからのルートに向き、ミレニアム・エレファント・ファウンデーションは、すでにキャンディ付近にいる場合に向いています。ご予約の際に、ご希望をお知らせください。',
       },
       {
-        q: '仏歯寺の入場料は含まれますか？',
-        a: 'はい。記載の見どころの入場料、高速道路料金、駐車料金が含まれます。寺院に入るには、肩と膝を隠す控えめな服装が必要です。',
+        q: '入場料は含まれていますか？',
+        a: 'いいえ。入場料は含まれておらず、現地でお支払いいただきます。料金には、専用車、ドライバー、高速道路料金、駐車料金が含まれます。寺院に入るには、肩と膝を隠す服装が必要です。',
       },
       {
         q: 'この日帰りツアーは、コロンボから出発し、同じ日の夕方に戻れますか？',
@@ -878,10 +869,14 @@ export const KANDY_DAY: TourContent = {
     tourType: '一日遊',
     overview:
       '這趟康提一日遊帶您走進斯里蘭卡的文化古都。參觀千禧大象基金會或品納瓦拉大象孤兒院，探索神聖的佛牙寺，造訪茶廠與茶園，在康提湖與觀景台放鬆，也可選擇停靠草本與香料園。非常適合想在一天內體驗文化、自然與傳統的旅客。',
-    includes: ['所有景點門票', '高速公路通行費與停車費', '專業英語司機', '有空調的專屬車輛'],
+    includes: [
+      '高速公路通行費與停車費',
+      '專業英語司機',
+      '有空調的專屬車輛',
+    ],
     excludes: ['餐飲', '門票與活動費用'],
     seoIntro:
-      '康提一日遊把斯里蘭卡最後一座王都濃縮成一次文化沉浸：大象、神聖的佛教儀式與高地的錫蘭茶。沿途參觀千禧大象基金會或品納瓦拉大象孤兒院，然後進入佛牙寺，每日的普迦儀式圍繞著受人崇敬的佛陀聖牙舍利。造訪營運中的茶廠與茶園，了解舉世聞名的錫蘭茶如何揉捻、氧化與品嘗，而康提湖與上方觀景台則呈現湖畔古城的明信片般全景。若時間允許，可選擇停靠香料與草本園，認識肉桂、胡椒與阿育吠陀植物。Sundown Tours包含景點門票、高速公路通行費，以及配有英語司機兼導遊、有空調的專屬交通。午餐可彈性安排在湖畔附近或茶園別墅。非常適合住在可倫坡、尼甘布或康提飯店、想要深度體驗又不必在高地過夜的旅客。',
+      '康提一日遊把斯里蘭卡最後一座王都濃縮成一次文化沉浸：大象、神聖的佛教儀式與高地的錫蘭茶。沿途參觀千禧大象基金會或品納瓦拉大象孤兒院，然後進入佛牙寺，每日的普迦儀式圍繞著受人崇敬的佛陀聖牙舍利。造訪營運中的茶廠與茶園，了解舉世聞名的錫蘭茶如何揉捻、氧化與品嘗，而康提湖與上方觀景台則呈現湖畔古城的明信片般全景。若時間允許，可選擇停靠香料與草本園，認識肉桂、胡椒與阿育吠陀植物。門票在現場支付。Sundown Tours的價格包含高速公路通行費、停車費，以及配有英語司機兼導遊、有空調的專屬交通。午餐可彈性安排在湖畔附近或茶園別墅。非常適合住在可倫坡、尼甘布或康提飯店、想要深度體驗又不必在高地過夜的旅客。',
     highlights: [
       '參觀千禧大象基金會或品納瓦拉大象孤兒院',
       '佛牙寺，欣賞康提建築與湖畔景色',
@@ -897,8 +892,8 @@ export const KANDY_DAY: TourContent = {
         a: '我們會依您的接送地點與時間而定。品納瓦拉適合從可倫坡出發的路線；若您已在康提附近，千禧大象基金會更合適。預訂時請告訴我們您的偏好。',
       },
       {
-        q: '包含佛牙寺的門票嗎？',
-        a: '包含，所列景點的門票、高速公路費用與停車費均已包含。進入寺廟需穿著端莊、遮蓋肩膀與膝蓋的服裝。',
+        q: '門票包含在內嗎？',
+        a: '不包含，門票需在現場支付。行程價格包含專屬車輛、司機、高速公路費用與停車費。進入寺廟需穿著遮蓋肩膀與膝蓋的服裝。',
       },
       {
         q: '這個一日遊可以從可倫坡出發，並在當晚返回嗎？',

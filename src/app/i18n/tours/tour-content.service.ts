@@ -10,6 +10,7 @@ import {
 } from './catalog';
 import { TOUR_CARDS, type TourCardCopy } from './cards';
 import { localizeTour, type BaseTour, type TourContent } from './localize';
+import { tourPriceFaq } from './price-faq';
 
 /**
  * Localized tour card ready for PackageItemComponent / lists.
@@ -57,6 +58,7 @@ const TOUR_DETAIL_LOADERS: Record<string, TourDetailLoader> = {
 export class TourContentService {
   private readonly i18n = inject(LocaleService);
   private readonly entries = new Map<string, TourContent>();
+  private readonly details = new Map<string, BaseTour>();
   private readonly inflight = new Map<string, Promise<TourContent | undefined>>();
 
   /** Structural meta for a page id. */
@@ -128,10 +130,16 @@ export class TourContentService {
     if (!content?.en) {
       return undefined;
     }
-    if (locale === 'en') {
-      return content.en;
+    const key = `${pageId}|${locale}`;
+    const cached = this.details.get(key);
+    if (cached) {
+      return cached;
     }
-    return localizeTour(content.en, content[locale]);
+    const tour = locale === 'en' ? content.en : localizeTour(content.en, content[locale]);
+    const price = tourPriceFaq(pageId, getTourMeta(pageId)?.filecode, locale);
+    const detail: BaseTour = price ? { ...tour, faq: [price, ...(tour.faq ?? [])] } : tour;
+    this.details.set(key, detail);
+    return detail;
   }
 
   /** Preload detail dictionaries for a tour page (route resolver / SSR). */

@@ -121,6 +121,52 @@ export const PACKAGE_INCLUDES: Record<Locale, string[]> = {
   ],
 };
 
+/**
+ * Same list without the last two lines (Nanu Oya to Ella train and train tickets),
+ * for tours whose route does not include that train ride.
+ */
+export const PACKAGE_INCLUDES_NO_TRAIN = Object.fromEntries(
+  Object.entries(PACKAGE_INCLUDES).map(([locale, items]) => [locale, items.slice(0, -2)]),
+) as Record<Locale, string[]>;
+
+/** The shared list with another train line in place of Nanu Oya to Ella. */
+function withTrain(line: Record<Locale, string>): Record<Locale, string[]> {
+  return Object.fromEntries(
+    Object.entries(PACKAGE_INCLUDES).map(([locale, items]) => [
+      locale,
+      [...items.slice(0, -2), line[locale as Locale], ...items.slice(-1)],
+    ]),
+  ) as Record<Locale, string[]>;
+}
+
+/** 4 day tour: train from Hali Ela to Ella. */
+export const PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA = withTrain({
+  en: 'A Scenic Train Ride from Hali Ela to Ella',
+  de: 'Eine Panoramazugfahrt von Hali Ela nach Ella',
+  fr: 'Un trajet panoramique en train de Hali Ela à Ella',
+  it: 'Un viaggio panoramico in treno da Hali Ela a Ella',
+  es: 'Un viaje panorámico en tren de Hali Ela a Ella',
+  pl: 'Panoramiczna przejażdżka pociągiem z Hali Ela do Elli',
+  ru: 'Панорамная поездка на поезде из Хали Элы в Эллу',
+  nl: 'Een panoramische treinrit van Hali Ela naar Ella',
+  ja: 'ハリエラからエッラまでの景色のよい列車の旅',
+  zh: '從哈利艾拉前往艾拉的風景火車之旅',
+});
+
+/** 5 and 8 day tours: train from Nanu Oya to Hali Ela. */
+export const PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA = withTrain({
+  en: 'A Scenic Train Ride from Nanu Oya to Hali Ela',
+  de: 'Eine Panoramazugfahrt von Nanu Oya nach Hali Ela',
+  fr: 'Un trajet panoramique en train de Nanu Oya à Hali Ela',
+  it: 'Un viaggio panoramico in treno da Nanu Oya a Hali Ela',
+  es: 'Un viaje panorámico en tren de Nanu Oya a Hali Ela',
+  pl: 'Panoramiczna przejażdżka pociągiem z Nanu Oya do Hali Ela',
+  ru: 'Панорамная поездка на поезде из Нану Ойя в Хали Элу',
+  nl: 'Een panoramische treinrit van Nanu Oya naar Hali Ela',
+  ja: 'ナヌオヤからハリエラまでの景色のよい列車の旅',
+  zh: '從納努奧亞前往哈利艾拉的風景火車之旅',
+});
+
 /** Shared exclude list for multi day packages (not day tours). */
 export const PACKAGE_EXCLUDES: Record<Locale, string[]> = {
   zh: [

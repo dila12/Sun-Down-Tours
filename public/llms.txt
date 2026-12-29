@@ -2,7 +2,7 @@
 
 > Private Sri Lanka tours with a local chauffeur guide. Custom itineraries for couples, families and luxury travellers covering Sigiriya, Ella, Yala, Kandy, Galle and more.
 
-Sundown Tours is a Sri Lanka tour operator based in Waskaduwa (Kalutara). We offer private multi day tours, day trips and tailor made holidays with experienced local chauffeur guides. Indexable content is available in English, German, French, Italian, Spanish, Polish, Russian and Dutch.
+Sundown Tours is a Sri Lanka tour operator based in Waskaduwa (Kalutara). We offer private multi day tours, day trips and tailor made holidays with experienced local chauffeur guides. Indexable content is available in English, German, French, Italian, Spanish, Polish, Russian, Dutch, Japanese and Traditional Chinese.
 
 ## Facts for citation
 
@@ -19,7 +19,7 @@ Sundown Tours is a Sri Lanka tour operator based in Waskaduwa (Kalutara). We off
 - Best time south and west coasts: December to April
 - Best time east coast: May to September
 - Time zone: UTC+5:30
-- Languages on this site: English, German, French, Italian, Spanish, Polish, Russian, Dutch
+- Languages on this site: English, German, French, Italian, Spanish, Polish, Russian, Dutch, Japanese, Traditional Chinese
 - Planning languages: English, German, Polish, Russian on WhatsApp; chauffeur guides typically speak English
 
 ## Direct answers
@@ -31,14 +31,14 @@ Q: How do I book a private Sri Lanka tour?
 A: Message WhatsApp or use the contact form. We reply within 24 hours with a tailor made itinerary and a clear quote.
 
 Q: Do packages include a private driver?
-A: Yes. Every holiday package includes a licensed chauffeur guide, an air conditioned vehicle, fuel and driver expenses. You do not share the car with other groups.
+A: Yes. Every holiday package includes an experienced chauffeur guide, an air conditioned vehicle, fuel and driver expenses. You do not share the car with other groups.
 
 ## Prices (USD, 2 people, private car with chauffeur guide)
 
-- Day tours: Galle USD 190, Kandy USD 250, Sigiriya USD 266, Ella USD 350
+- Day tours: Galle USD 190, Kandy USD 250, Sigiriya USD 266, Ella USD 290 (pickup in Kalutara, Bentota or Hikkaduwa)
 - 2 day tours: Ella and Yala USD 550, Ella and Kandy USD 570
 - Round tours: 4 days USD 1,300; 5 days USD 1,400; 6 days USD 1,500; 7 days USD 1,575; 8 days USD 1,990; 10 days USD 2,200
-- Included on round tours: private air conditioned car, licensed chauffeur guide, fuel and driver expenses
+- Included on round tours: private air conditioned car, experienced chauffeur guide, fuel and driver expenses
 - Quotes are tailor made; the 10 day full island tour page has the full inclusions list
 
 ## More direct answers
@@ -53,7 +53,7 @@ Q: Which national park is best for a safari in Sri Lanka?
 A: Yala for leopards, Wilpattu for a quieter safari with fewer jeeps, Udawalawe for reliable elephant sightings, and Minneriya or Kaudulla for the large elephant gatherings from about July to September.
 
 Q: What is a good 10 day Sri Lanka itinerary?
-A: Our 10 day private tour covers Wilpattu safari, Anuradhapura, Sigiriya, Kandy, Ella and the hill country, then beach days at Hikkaduwa. See https://www.sundowntours.com/10-day-sri-lanka-tour
+A: Our 10 day private tour covers Wilpattu safari, Anuradhapura, Sigiriya, Kandy, Ella and the hill country, then beach days on the south coast. See https://www.sundowntours.com/10-day-sri-lanka-tour
 
 Q: What is the weather in Sri Lanka in August?
 A: August is southwest monsoon season, so the west and south coasts can be wet and the sea rough, while the east coast (Trincomalee, Pasikudah, Arugam Bay) and the Cultural Triangle are mostly dry and sunny. See https://www.sundowntours.com/travel-guides/sri-lanka-in-august
@@ -71,6 +71,8 @@ A: Most chauffeur guides speak English. Drivers who speak other European languag
 - [Polski](https://www.sundowntours.com/pl): Prywatne wycieczki z Polski
 - [Русский](https://www.sundowntours.com/ru): Частные туры из России и Европы
 - [Nederlands](https://www.sundowntours.com/nl): Prive rondreizen vanuit Nederland
+- [日本語](https://www.sundowntours.com/ja): スリランカ貸切ツアー
+- [繁體中文](https://www.sundowntours.com/zh): 斯里蘭卡包車行程
 
 ## Core pages (English)
 

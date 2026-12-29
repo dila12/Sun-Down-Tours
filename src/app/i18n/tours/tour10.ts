@@ -383,7 +383,7 @@ export const TOUR10: TourContent = {
         },
       ],
     },
-    title: '10 Day Sri Lanka Private Tour | Safari, Culture, Hill Country and Beach',
+    title: '10 Day Sri Lanka Private Tour with Driver',
     description:
       'An unforgettable 10 day private Sri Lanka tour covering Wilpattu Safari, Anuradhapura, Sigiriya, Kandy, Ella adventures and a relaxing southern beach stay.',
     duration: '10 Days',
@@ -722,7 +722,7 @@ export const TOUR10: TourContent = {
     seoIntro:
       'Ten days lets you absorb Sri Lanka at a human pace from leopard country in Wilpattu and the sacred bodhi tree of Anuradhapura through Sigiriya, Kandy, Ella\'s Nine Arch Bridge and extended south coast beach days to a Colombo city finale. This private round tour layers two wildlife safaris, Ayurvedic wellness, tea country waterfalls and unhurried Mirissa beach time with Madu River mangroves, turtle hatcheries and capital landmarks like Gangaramaya Temple and Galle Face Green. Sundown Tours includes nine nights of half board 4 Star accommodation, airport transfers and an English speaking chauffeur in a private air conditioned vehicle. Entrance fees and lunches remain flexible so you control optional stops. The extra days versus a week long itinerary mean less driving per highlight, room for spontaneous spice garden visits and enough beach mornings that you actually relax not just photograph the ocean and move on.',
     highlights: [
-      'Wilpattu and Minneriya jeep safaris plus Yala style wildlife in the south',
+      'Wilpattu and Minneriya jeep safaris, with Yala in Plan B',
       'Anuradhapura sacred sites, Sigiriya Lion Rock and Kandy Tooth Relic temple',
       'Ella Nine Arch Bridge, tea factories, Ramboda Falls and hill country scenery',
       'Extended Mirissa beach stays with turtle conservation visits',

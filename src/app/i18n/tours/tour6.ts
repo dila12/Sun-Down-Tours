@@ -1,5 +1,5 @@
 import type { TourContent } from './localize';
-import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
+import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES_NO_TRAIN } from './package-inclusions';
 
 /**
  * 6 day Sri Lanka round tour (id: tour6).
@@ -7,7 +7,7 @@ import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
  */
 export const TOUR6: TourContent = {
   en: {
-    title: '6 Day Sri Lanka Private Tour | Cultural Triangle, Tea Country, Yala Safari and South Coast',
+    title: '6 Day Sri Lanka Private Tour: Sigiriya, Kandy, Yala and Mirissa',
     description:
       '6 day private Sri Lanka tour with driver: Sigiriya, Kandy, tea country, Yala safari and the south west coast. Book direct and get a free quote.',
     duration: '6 Days',
@@ -197,7 +197,7 @@ export const TOUR6: TourContent = {
         ],
       },
     ],
-    includes: PACKAGE_INCLUDES.en,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.en,
     excludes: PACKAGE_EXCLUDES.en,
     seoIntro:
       'Six days gives you Sri Lanka\'s cultural triangle, misty tea country, leopard territory and the palm fringed south coast without the pace of a marathon week. This private round tour opens with Pinnawala elephants and a Minneriya jeep safari near Sigiriya, then climbs the Lion Rock fortress and Kandy\'s Sacred Tooth Relic before winding through Peradeniya Gardens, Ramboda Falls and working tea estates in Nuwara Eliya. Day four delivers a Yala National Park 4x4 safari; the final stretch swaps wildlife for Mirissa viewpoints, Dondra Head lighthouse, sea turtle conservation and a Madu River mangrove boat ride. Sundown Tours schedules driving to protect your energy at rock climbs and early safari starts. Your English speaking chauffeur handles navigation in a private air conditioned vehicle with unlimited mileage. Hotels are arranged on half board in selected 4 star properties; entrance fees and lunches stay flexible so you choose which temples, parks and restaurants matter most.',
@@ -240,7 +240,7 @@ export const TOUR6: TourContent = {
     tourType: 'Rundreise',
     overview:
       'Erleben Sie die Highlights Sri Lankas auf dieser ausgewogenen Privatrundreise über 6 Tage. Reisen Sie durch das Kulturdreieck, erkunden Sie die Felsenfestung Sigiriya, besuchen Sie den heiligen Zahntempel in Kandy, fahren Sie durch die nebligen Teeplantagen von Nuwara Eliya, erleben Sie eine spannende Safari im Yala Nationalpark und entspannen Sie an der wunderschönen Südwestküste. Mit privatem Transport, einem erfahrenen englischsprachigen Fahrer und komfortablen Unterkünften bietet diese Reise die ideale Mischung aus Kultur, Natur, Tierwelt und Erholung, perfekt für Paare, Familien und kleine Gruppen.',
-    includes: PACKAGE_INCLUDES.de,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
       'Sechs Tage bieten Ihnen Sri Lankas Kulturdreieck, das nebelige Teeland, Leopardengebiete und die von Palmen gesäumte Südküste, ohne das Tempo einer Marathonwoche. Diese private Rundreise beginnt mit den Elefanten von Pinnawala und einer Jeepsafari in Minneriya bei Sigiriya, führt dann zum Aufstieg auf den Löwenfelsen und zur heiligen Zahnreliquie in Kandy, bevor es weiter durch die Botanischen Gärten von Peradeniya, die Ramboda Wasserfälle und aktive Teeplantagen in Nuwara Eliya geht. Am vierten Tag folgt eine 4x4 Safari im Yala Nationalpark; auf der letzten Etappe stehen statt Tierwelt die Aussichtspunkte von Mirissa, der Leuchtturm Dondra Head, der Schutz von Meeresschildkröten und eine Bootstour durch die Mangroven des Madu Flusses auf dem Programm. Sundown Tours plant die Fahrzeiten so, dass Ihre Energie für die Felsbesteigung und die frühen Safaristarts erhalten bleibt. Ihr englischsprachiger Chauffeur übernimmt die Navigation in einem privaten klimatisierten Fahrzeug mit unbegrenzter Kilometerleistung. Die Hotels werden auf Halbpension in ausgewählten 4 Sterne Häusern gebucht; Eintrittsgebühren und Mittagessen bleiben flexibel, sodass Sie entscheiden, welche Tempel, Parks und Restaurants Ihnen am wichtigsten sind.',
@@ -438,7 +438,7 @@ export const TOUR6: TourContent = {
  tourType: 'Circuit',
  overview:
  'Découvrez les incontournables du Sri Lanka lors de ce circuit privé de 6 jours parfaitement équilibre. Traversez le Triangle Culturel, explorez la forteresse rocheuse de Sigiriya, découvrez le sacré Temple de la Dent à Kandy, parcourez les plantations de thé brumeuses de Nuwara Eliya, profitez d’un safari palpitant dans le parc national de Yala et profitez de la détente le long de la magnifique côte sud ouest. Avec un transport privé, un chauffeur guide anglophone expérimenté et des hébergements confortables, ce circuit offre la combinaison idéale de culture, de nature, de faune et de détente, parfait pour les couples, les familles et les petits groupes.',
- includes: PACKAGE_INCLUDES.fr,
+ includes: PACKAGE_INCLUDES_NO_TRAIN.fr,
  excludes: PACKAGE_EXCLUDES.fr,
  seoIntro:
  'Six jours permettent de découvrir le triangle culturel du Sri Lanka, le pays du thé embrumé, le territoire des léopards et la côte sud bordée de palmiers, sans le rythme d’une semaine marathon. Ce circuit privé débute avec les éléphants de Pinnawala et un safari en jeep à Minneriya près de Sigiriya, puis l’ascension de la forteresse du Rocher du Lion et la Relique de la Dent Sacrée à Kandy, avant de traverser les jardins de Peradeniya, les chutes de Ramboda et des plantations de thé en activité à Nuwara Eliya. Le quatrième jour propose un safari en 4x4 dans le parc national de Yala ; la dernière étape remplace la faune par les points de vue de Mirissa, le phare de Dondra Head, la conservation des tortues marines et une balade en bateau dans les mangroves de la rivière Madu. Sundown Tours planifie les trajets pour préserver votre énergie lors des ascensions et des départs matinaux en safari. Votre chauffeur anglophone gère la navigation dans un véhicule privé climatisé au kilométrage illimité. Nous réservons des hôtels 4 étoiles sélectionnés, petit déjeuner et dîner inclus ; les frais d’entrée et les déjeuners restent flexibles afin que vous choisissiez les temples, parcs et restaurants qui vous tiennent le plus à cœur.',
@@ -635,7 +635,7 @@ export const TOUR6: TourContent = {
     tourType: 'Tour',
     overview:
       'Scoprite le meraviglie dello Sri Lanka in questo tour privato di 6 giorni perfettamente equilibrato. Attraversate il Triangolo Culturale, esplorate la Fortezza Rocciosa di Sigiriya, visitate il sacro Tempio del Dente del Buddha a Kandy, percorrete le nebbiose piantagioni di tè di Nuwara Eliya, godetevi un emozionante safari nel Parco Nazionale di Yala e rilassatevi lungo la splendida costa sudoccidentale. Con trasporto privato, un autista di lingua inglese esperto e hotel 4 stelle selezionati con colazione e cena, questo tour offre la combinazione ideale di cultura, natura, fauna selvatica e relax, perfetto per coppie, famiglie e piccoli gruppi.',
-    includes: PACKAGE_INCLUDES.it,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
       'Sei giorni vi regalano il triangolo culturale dello Sri Lanka, le nebbiose piantagioni di tè, il territorio dei leopardi e la costa meridionale orlata di palme, senza il ritmo di una settimana maratona. Questo tour privato inizia con gli elefanti di Pinnawala e un safari in jeep a Minneriya vicino a Sigiriya, poi sale alla fortezza del Lion Rock e al Tempio del Dente del Buddha a Kandy, prima di attraversare i Giardini di Peradeniya, le cascate di Ramboda e le piantagioni di tè attive di Nuwara Eliya. Il quarto giorno offre un safari in 4x4 nel Parco Nazionale di Yala; l’ultima tappa sostituisce la fauna con i punti panoramici di Mirissa, il faro di Dondra Head, la conservazione delle tartarughe marine e una gita in barca tra le mangrovie del fiume Madu. Sundown Tours pianifica i trasferimenti per preservare le vostre energie durante le scalate e le partenze anticipate per il safari. Il vostro autista di lingua inglese gestisce la navigazione in un veicolo privato climatizzato con chilometraggio illimitato. Gli hotel 4 stelle sono selezionati da noi, con colazione e cena incluse; i biglietti d’ingresso e i pranzi restano flessibili, così potete scegliere quali templi, parchi e ristoranti preferite.',
@@ -832,7 +832,7 @@ export const TOUR6: TourContent = {
     tourType: 'Circuito',
     overview:
       'Descubra lo más destacado de Sri Lanka en este circuito privado de 6 días perfectamente equilibrado. Recorra el Triángulo Cultural, explore la Fortaleza Rocosa de Sigiriya, visite el sagrado Templo de la Reliquia del Diente en Kandy, atraviese las neblinosas plantaciones de té de Nuwara Eliya, disfrute de un emocionante safari en el Parque Nacional de Yala y relájese en la hermosa costa suroeste. Con transporte privado, un conductor de habla inglesa experimentado y hoteles de 4 estrellas seleccionados con desayuno y cena, este circuito ofrece la combinación ideal de cultura, naturaleza, fauna y relax, perfecto para parejas, familias y grupos pequeños.',
-    includes: PACKAGE_INCLUDES.es,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
       'Seis días le ofrecen el triángulo cultural de Sri Lanka, las neblinosas montañas del té, el territorio de los leopardos y la costa sur bordeada de palmeras, sin el ritmo de una semana maratón. Este circuito privado comienza con los elefantes de Pinnawala y un safari en jeep en Minneriya cerca de Sigiriya, después asciende a la fortaleza del Lion Rock y al Templo del Diente de Buda en Kandy, antes de recorrer los Jardines de Peradeniya, las cataratas de Ramboda y plantaciones de té en activo en Nuwara Eliya. El cuarto día ofrece un safari en 4x4 por el Parque Nacional de Yala; el último tramo sustituye la fauna por los miradores de Mirissa, el faro de Dondra Head, la conservación de tortugas marinas y un paseo en barco por los manglares del río Madu. Sundown Tours planifica los trayectos para preservar su energía en las subidas y las salidas tempranas de safari. Su chofer de habla inglesa se encarga de la navegación en un vehículo privado con aire acondicionado y kilometraje ilimitado. Los hoteles son de 4 estrellas, con desayuno y cena incluidos; las entradas y los almuerzos se mantienen flexibles para que usted decida qué templos, parques y restaurantes le interesan más.',
@@ -1029,7 +1029,7 @@ export const TOUR6: TourContent = {
  tourType: 'Wycieczka',
  overview:
  'Odkryj najważniejsze atrakcje Sri Lanki podczas tej idealnie zbalansowanej sześciodniowej prywatnej wycieczki. Przemierz Trójkąt Kulturowy, zwiedź Skalną Fortecę Sigiriya, odwiedź świętą Świątynię Zęba Buddy w Kandy, przejedź przez mgliste plantacje herbaty w Nuwara Eliya, przeżyj emocjonujące safari w Parku Narodowym Yala i odpocznij na przepięknym południowo zachodnim wybrzeżu. Dzięki prywatnemu transportowi, doświadczonemu kierowcy przewodnikowi mówiącemu po angielsku oraz komfortowym opcjom noclegowym ta wycieczka oferuje idealne połączenie kultury, natury, dzikiej przyrody i relaksu. To doskonały wybór dla par, rodzin i małych grup.',
- includes: PACKAGE_INCLUDES.pl,
+ includes: PACKAGE_INCLUDES_NO_TRAIN.pl,
  excludes: PACKAGE_EXCLUDES.pl,
  seoIntro:
  'Sześć dni to Trójkąt Kulturowy Sri Lanki, mgliste krainy herbaty, terytorium lampartów i południowe wybrzeże otoczone palmami, bez tempa maratońskiego tygodnia. Ta prywatna wycieczka zaczyna się od słoni w Pinnawali i safari jeepem w Minneriya blisko Sigiriya, następnie prowadzi na szczyt fortecy Lion Rock i do Świątyni Zęba Buddy w Kandy, a potem przez Ogrody Peradeniya, wodospady Ramboda i działające plantacje herbaty w Nuwara Eliya. Czwarty dzień to safari 4x4 w Parku Narodowym Yala; ostatni etap zamienia dziką przyrodę na punkty widokowe w Mirissie, latarnię morską Dondra Head, ochronę żółwi morskich i przejażdżkę łodzią przez namorzyny rzeki Madu. Sundown Tours planuje trasy tak, by zachować Państwa energię na wspinaczki i wczesne wyjazdy na safari. Anglojęzyczny kierowca zajmuje się nawigacją w prywatnym klimatyzowanym pojeździe z nielimitowanym przebiegiem. Hotele czterogwiazdkowe ze śniadaniem i kolacją są wliczone w cenę pakietu; opłaty za wstęp i lunch pozostają elastyczne, dzięki czemu sami wybierają Państwo, które świątynie, parki i restauracje są dla Państwa najważniejsze.',
@@ -1226,7 +1226,7 @@ export const TOUR6: TourContent = {
     tourType: 'Тур',
     overview:
       'Откройте для себя главные достопримечательности Шри Ланки в этом идеально сбалансированном частном туре на 6 дней. Проедьте через Культурный треугольник, исследуйте скальную крепость Сигирия, посетите священный Храм Зуба Будды в Канди, пройдитесь по туманным чайным плантациям Нувара Элии, насладитесь увлекательным сафари в национальном парке Яла и отдохните на прекрасном юго западном побережье. Благодаря частному транспорту, опытному англоговорящему водителю и гиду и отелям категории 4 звезды с завтраком и ужином этот тур предлагает идеальное сочетание культуры, природы, дикой природы и отдыха: идеально для пар, семей и небольших групп.',
-    includes: PACKAGE_INCLUDES.ru,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.ru,
     excludes: PACKAGE_EXCLUDES.ru,
     seoIntro:
       'Шесть дней дают вам Культурный треугольник Шри Ланки, туманные чайные горы, территорию леопардов и южное побережье, окружённое пальмами, без темпа марафонской недели. Этот частный тур начинается со слонов Пиннавелы и джип сафари в Миннерии рядом с Сигирией, затем идёт восхождение на крепость Львиная скала и к Храму Зуба Будды в Канди, а после через сады Перадении, водопады Рамбода и действующие чайные плантации в Нувара Элии. Четвёртый день предлагает джип сафари 4x4 в национальном парке Яла; на последнем этапе дикую природу сменяют смотровые площадки Мириссы, маяк Дондра Хед, охрана морских черепах и прогулка на лодке по мангровым зарослям реки Маду. Sundown Tours планирует переезды так, чтобы сохранить ваши силы для восхождений и ранних выездов на сафари. Ваш англоговорящий шофёр берёт на себя навигацию в частном кондиционированном автомобиле с неограниченным пробегом. Отели категории 4 звезды подбираем мы, завтрак и ужин включены; входные билеты и обеды остаются гибкими, чтобы вы сами выбирали, какие храмы, парки и рестораны для вас важнее.',
@@ -1423,7 +1423,7 @@ export const TOUR6: TourContent = {
     tourType: 'Rondreis',
     overview:
       'Ontdek de hoogtepunten van Sri Lanka tijdens deze evenwichtige privérondreis van 6 dagen. U reist door de Culturele Driehoek, beklimt de rotsvesting van Sigiriya, bezoekt de heilige Tempel van de Tand in Kandy, rijdt door de nevelige theeplantages van Nuwara Eliya, maakt een spannende safari in Nationaal Park Yala en komt tot rust aan de mooie zuidwestkust. Met een privévoertuig, een ervaren Engelssprekende chauffeurgids en comfortabele hotels biedt deze reis de ideale mix van cultuur, natuur, wilde dieren en ontspanning. Ideaal voor stellen, gezinnen en kleine groepen.',
-    includes: PACKAGE_INCLUDES.nl,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.nl,
     excludes: PACKAGE_EXCLUDES.nl,
     seoIntro:
       'In zes dagen ziet u de Culturele Driehoek van Sri Lanka, het nevelige theeland, luipaardgebied en de door palmen omzoomde zuidkust, zonder het hoge tempo van een overvolle week. Deze privérondreis begint met de olifanten van Pinnawala en een jeepsafari in Minneriya bij Sigiriya. Daarna beklimt u de Leeuwenrots en bezoekt u de Tempel van de Tand in Kandy, gevolgd door de tuinen van Peradeniya, de watervallen van Ramboda en werkende theeplantages in Nuwara Eliya. Op dag vier staat een 4x4 safari in Nationaal Park Yala op het programma. Het laatste deel ruilt wilde dieren in voor uitzichtpunten bij Mirissa, de vuurtoren van Dondra Head, de bescherming van zeeschildpadden en een boottocht door de mangroven van de Madurivier. Sundown Tours plant de ritten zo dat u energie overhoudt voor de beklimmingen en de vroege safaristarts. Uw Engelssprekende chauffeur verzorgt de navigatie in een privévoertuig met airconditioning en een onbeperkt aantal kilometers. Wij regelen hotels met 4 sterren, inclusief ontbijt en avondeten. Toegangsprijzen en de lunch blijven flexibel, zodat u zelf kiest welke tempels, parken en restaurants voor u het belangrijkst zijn.',
@@ -1622,7 +1622,7 @@ export const TOUR6: TourContent = {
     tourType: '周遊ツアー',
     overview:
       'バランスのよい6日間の貸切周遊で、スリランカの見どころを巡ります。\n\n文化三角地帯を抜け、シーギリヤ・ロックを探検し、キャンディの仏歯寺を訪ね、ヌワラエリヤの霧の茶畑を旅し、ヤーラ国立公園のサファリを楽しみ、美しい南西海岸でくつろぎます。\n\n専用車、経験豊富な英語を話すドライバーガイド、快適な宿泊で、文化、自然、野生動物、くつろぎをバランスよく味わえ、カップル、ご家族、少人数のグループに最適です。',
-    includes: PACKAGE_INCLUDES.ja,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.ja,
     excludes: PACKAGE_EXCLUDES.ja,
     seoIntro:
       '6日間あれば、スリランカの文化三角地帯、霧の茶畑、ヒョウの生息地、ヤシの並ぶ南海岸を、マラソンのような強行軍にならずに巡れます。この貸切周遊は、ピンナワラのゾウとシーギリヤ近くのミンネリヤのジープサファリで始まり、シーギリヤ・ロックの要塞とキャンディの仏歯寺に登り、ペラデニヤの植物園、ランボダの滝、ヌワラエリヤの現役の茶園を巡ります。4日目はヤーラ国立公園の4x4サファリ、最終日はミリッサの展望台、ドンドラ岬の灯台、ウミガメの保護施設、マドゥ川のマングローブのボートクルーズです。Sundown Toursは、岩の登りや早朝のサファリに備えて、運転の計画を立てます。英語を話すドライバーが、走行距離無制限のエアコン付き専用車で案内します。ホテルは、厳選した4つ星ホテルの2食付きで、入場料と昼食は含まれず、訪ねたい寺院、公園、レストランを自由に選べます。',
@@ -1827,7 +1827,7 @@ export const TOUR6: TourContent = {
     tourType: '環島行程',
     overview:
       '在這趟均衡規劃的6天專屬環島行程中，探索斯里蘭卡的精華。穿越文化三角區，探索錫吉里耶岩石堡壘，造訪康提神聖的佛牙寺，穿過努沃勒埃利耶雲霧繚繞的茶園，體驗刺激的亞拉國家公園野生動物遊，並在美麗的西南海岸放鬆身心。有專屬交通、經驗豐富的英語司機兼導遊與舒適的住宿選擇，這趟行程將文化、自然、野生動物與放鬆結合得恰到好處，非常適合情侶、家庭與小團體。',
-    includes: PACKAGE_INCLUDES.zh,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.zh,
     excludes: PACKAGE_EXCLUDES.zh,
     seoIntro:
       '六天的行程，讓您體驗斯里蘭卡的文化三角區、雲霧茶鄉、豹的棲息地與椰影成排的南部海岸，又不必像馬拉松一樣趕行程。這趟專屬環島行程一開始是品納瓦拉的大象與錫吉里耶附近的明尼里亞吉普車野生動物遊，接著攀登獅子岩堡壘並參訪康提佛牙寺，再蜿蜒經過佩拉德尼亞植物園、藍博達瀑布與努沃勒埃利耶營運中的茶園。第四天是亞拉國家公園4x4野生動物遊，最後一段則以米瑞莎觀景點、多德拉角燈塔、海龜保育與馬杜河紅樹林遊船取代野生動物。Sundown Tours安排車程時，會顧及您在攀岩與清晨野生動物遊時的體力。您的英語司機負責導航，乘坐有空調的專屬車輛，里程不限。飯店安排在精選4星級住宿，含早餐與晚餐，門票與午餐保持彈性，讓您自行選擇最重要的寺廟、公園與餐廳。',

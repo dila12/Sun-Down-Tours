@@ -1,5 +1,5 @@
 import type { TourContent } from './localize';
-import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
+import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA } from './package-inclusions';
 
 /**
  * 8 day Sri Lanka round tour (id: tour8).
@@ -7,9 +7,9 @@ import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
  */
 export const TOUR8: TourContent = {
   en: {
-    title: '8 Day Sri Lanka Private Tour | Safari, Culture, Hill Country and Beach',
+    title: '8 Day Sri Lanka Private Tour: Sigiriya, Ella, Yala and Mirissa',
     description:
-      'An unforgettable 8 day private Sri Lanka tour covering Wilpattu Safari, Anuradhapura, Sigiriya, Kandy, Ella adventures and a relaxing southern beach stay.',
+      'Private 8 day Sri Lanka tour with driver: Pidurangala, Sigiriya, Kandy, tea country, Ella, a Yala safari and two nights in Mirissa. Book direct, free quote.',
     duration: '8 Days',
     persons: '1 to 20 Persons',
     filecode: '8-day-sri-lanka-private-tour',
@@ -170,17 +170,24 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Guided tour',
-            title: { title: 'Nine Arch Bridge', icon: 'fa-bridge', color: '#c0392b' },
-            description:
-              'Visit the iconic Nine Arch Bridge, one of Sri Lanka’s most photographed landmarks and a masterpiece of colonial era railway engineering. Nestled amidst lush tea plantations and tropical forests in Ella, this magnificent stone bridge was constructed entirely without steel and remains an active railway bridge to this day. Admire its impressive architecture, capture stunning photographs, and witness the famous blue train passing through one of the most scenic landscapes in Sri Lanka’s hill country.',
-            image: 'assets/img/7dayschange/yka3mpx2nahiftrb0lpu.jpg',
-          },
-          {
-            type: 'Guided tour',
             title: { title: 'Lake Gregory', icon: 'fa-water', color: '#2980b9' },
             description:
               'Enjoy a relaxing visit to the picturesque Lake Gregory, one of Nuwara Eliya’s most popular recreational attractions. Surrounded by beautiful mountain scenery and cool hill country weather, the lake offers a peaceful atmosphere ideal for sightseeing, photography, and leisure activities. Visitors can enjoy stunning lakeside views, boat rides, walking paths, and family friendly attractions while experiencing the charm of Sri Lanka’s famous hill station.',
             image: 'assets/img/7dayschange/sd3y8zh2cskrddig22n7.jpg',
+          },
+          {
+            type: 'Train Ride',
+            title: { title: 'Scenic Train Ride, Nanu Oya to Hali Ela', icon: 'fa-train', color: '#33138b' },
+            description:
+              'Board the train at Nanu Oya and ride past tea plantations, misty mountains and tunnels, through Ella and over the Nine Arch Bridge, to Hali Ela. Your driver meets you at Hali Ela. The train ticket is included, subject to availability.',
+            image: 'assets/img/5daysTours/6.jpg',
+          },
+          {
+            type: 'Guided tour',
+            title: { title: 'Nine Arch Bridge', icon: 'fa-bridge', color: '#c0392b' },
+            description:
+              'Visit the iconic Nine Arch Bridge, one of Sri Lanka’s most photographed landmarks and a masterpiece of colonial era railway engineering. Nestled amidst lush tea plantations and tropical forests in Ella, this magnificent stone bridge was constructed entirely without steel and remains an active railway bridge to this day. Admire its impressive architecture, capture stunning photographs, and witness the famous blue train passing through one of the most scenic landscapes in Sri Lanka’s hill country.',
+            image: 'assets/img/7dayschange/yka3mpx2nahiftrb0lpu.jpg',
           },
           {
             type: 'Guided tour',
@@ -218,9 +225,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Mandara Resort Hotel', icon: 'fa-hotel', color: '#0f4572' },
+            title: { title: 'Randiya Sea View Hotel', icon: 'fa-hotel', color: '#0f4572' },
             description: 'Overnight stay in Mirissa.',
-            image: 'assets/img/5daysTours/mandara-resort.jpg',
             extra: ['Breakfast and Dinner Included', '4 Star Hotel'],
           },
         ],
@@ -235,13 +241,6 @@ export const TOUR8: TourContent = {
             description:
               'Embark on an unforgettable whale and dolphin watching adventure in Mirissa, Sri Lanka’s premier marine wildlife destination. Cruise into the deep waters of the Indian Ocean in search of magnificent Blue Whales, Sperm Whales, Bryde’s Whales, and large pods of playful dolphins. Mirissa is recognized as one of the best whale watching locations in the world, offering visitors a rare opportunity to witness these gentle giants in their natural habitat while enjoying breathtaking ocean views and a memorable wildlife experience.',
             image: 'assets/img/5daysTours/Mirissa-Whale-Watching-1.jpg',
-          },
-          {
-            type: 'Snorkeling',
-            title: { title: 'Mirissa Whale Snorkeling Experience', icon: 'fa-mask-snorkel', color: '#1abc9c' },
-            description:
-              'Discover the vibrant underwater world of Mirissa through an exciting snorkeling experience in crystal clear tropical waters. Explore colorful coral formations, tropical reef fish, and diverse marine ecosystems along Sri Lanka’s southern coastline. This activity is perfect for ocean lovers seeking an immersive marine adventure surrounded by stunning natural beauty and rich biodiversity.',
-            image: 'assets/img/5daysTours/images.jpg',
           },
           {
             type: 'Snorkeling',
@@ -266,10 +265,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Mandara Resort Hotel', icon: 'fa-hotel', color: '#16a085' },
+            title: { title: 'Randiya Sea View Hotel', icon: 'fa-hotel', color: '#16a085' },
             description:
-              'Enjoy a comfortable overnight stay at Mandara Resort Hotel or a similar premium beachfront property in Mirissa. Located close to the beach and major attractions, the hotel offers modern amenities, spacious rooms, excellent hospitality, and a relaxing atmosphere. The package includes half board accommodation with breakfast and dinner, ensuring a pleasant and memorable stay on Sri Lanka’s beautiful southern coast.',
-            image: 'assets/img/5daysTours/mandara-resort.jpg',
+              'Overnight stay at Randiya Sea View Hotel in Mirissa (or similar), with breakfast and dinner included.',
             extra: ['Hotel 4 Stars (Premium)', 'Breakfast Included', 'Private Bathroom', 'Dinner Included'],
           },
         ],
@@ -306,14 +304,14 @@ export const TOUR8: TourContent = {
         ],
       },
     ],
-    includes: PACKAGE_INCLUDES.en,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.en,
     excludes: PACKAGE_EXCLUDES.en,
     seoIntro:
       'Eight days is the sweet spot when you want ancient kingdoms, hill country drama and a proper beach finale without rushing. This private Sri Lanka round tour pairs Pidurangala sunset views and Sigiriya Lion Rock with Dambulla cave temples, Kandy\'s Tooth Relic rituals and Ambuluwawa Tower panoramas above the tea estates. Ella delivers Nine Arch Bridge, Little Adam\'s Peak and Ravana Falls before a Yala leopard safari and two nights on the Mirissa coast for whale watching, turtle snorkeling and sunset kayaking. Sundown Tours includes seven nights of half board 4 Star hotels, airport transfers and an English speaking chauffeur with unlimited mileage in your private vehicle. Entrance fees and optional marine activities stay at your discretion so you can lean into wildlife or beach time. Each day balances UNESCO heritage with hands on experiences such as village catamaran rides, spice markets and cinnamon boat safaris that coach tours often skip.',
     highlights: [
       'Pidurangala sunset, Sigiriya Lion Rock and Dambulla Cave Temple UNESCO sites',
       'Kandy Sacred Tooth Relic, cultural dance show and Ambuluwawa Tower viewpoints',
-      'Ella Nine Arch Bridge, Little Adam\'s Peak and Yala National Park jeep safari',
+      'Nanu Oya to Hali Ela train ride, Nine Arch Bridge, Little Adam\'s Peak and Yala jeep safari',
       'Mirissa whale and dolphin watching, turtle snorkeling and sunset water activities',
       'Seven nights half board in carefully selected 4 Star hotels, with private chauffeur and airport transfers',
     ],
@@ -343,20 +341,20 @@ export const TOUR8: TourContent = {
   de: {
     title: '8 Tage Sri Lanka Privatrundreise | Safari, Kultur, Bergland und Strand',
     description:
-      'Eine unvergessliche Sri Lanka Privatrundreise über 8 Tage mit Wilpattu Safari, Anuradhapura, Sigiriya, Kandy, Abenteuern in Ella und einem entspannten Aufenthalt an der Südküste.',
+      'Private Sri Lanka Rundreise über 8 Tage mit Fahrer: Pidurangala, Sigiriya, Kandy, Teeland, Ella, Yala Safari und zwei Nächte in Mirissa. Direkt buchen, kostenloses Angebot.',
     duration: '8 Tage',
     persons: '1 bis 20 Personen',
     tourType: 'Rundreise',
     overview:
       'Entdecken Sie Sri Lankas Tierwelt, antike Königreiche, malerische Berge und goldene Strände auf dieser perfekt ausbalancierten Reise über 8 Tage. Diese Rundreise verbindet Safariabenteuer, UNESCO Welterbestätten, Berglandschaften, Teeplantagen, Wasserfälle und entspannte Küstenerlebnisse mit Halbpension und privatem Transport.',
-    includes: PACKAGE_INCLUDES.de,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
       'Acht Tage sind der ideale Zeitrahmen für antike Königreiche, das dramatische Hügelland und einen richtigen Strandabschluss, ohne Eile. Diese private Sri Lanka Rundreise verbindet den Sonnenuntergang am Pidurangala und den Löwenfelsen Sigiriya mit den Höhlentempeln von Dambulla, den Zahnreliquienritualen in Kandy und den Panoramen des Ambuluwawa Turms über den Teeplantagen. In Ella erwarten Sie die Nine Arch Bridge, Little Adam\'s Peak und die Ravana Wasserfälle, bevor eine Leopardensafari in Yala und zwei Nächte an der Küste von Mirissa mit Whale Watching, Schildkrötenschnorcheln und Sonnenuntergangskajaktouren folgen. Sundown Tours beinhaltet sieben Nächte Halbpension in 4 Sterne Hotels, Flughafentransfers und einen englischsprachigen Chauffeur mit unbegrenzter Kilometerleistung in Ihrem Privatfahrzeug. Eintrittsgebühren und optionale Wasseraktivitäten bleiben Ihnen selbst überlassen, sodass Sie sich stärker auf Tierwelt oder Strandzeit konzentrieren können. Jeder Tag verbindet UNESCO Kulturerbe mit hautnahen Erlebnissen: Katamaranfahrten im Dorf, Gewürzmärkte und Bootssafaris an Zimtplantagen, die bei Bustouren oft fehlen.',
     highlights: [
       'Sonnenuntergang am Pidurangala, Löwenfelsen Sigiriya und UNESCO Höhlentempel von Dambulla',
       'Heilige Zahnreliquie in Kandy, kulturelle Tanzshow und Aussichtspunkte am Ambuluwawa Turm',
-      'Nine Arch Bridge in Ella, Little Adam\'s Peak und Jeepsafari im Yala Nationalpark',
+      'Zugfahrt von Nanu Oya nach Hali Ela, Nine Arch Bridge, Little Adam’s Peak und Jeepsafari in Yala',
       'Wal- und Delfinbeobachtung in Mirissa, Schildkrötenschnorcheln und Wasseraktivitäten bei Sonnenuntergang',
       'Sieben Nächte Halbpension in sorgfältig ausgewählten 4 Sterne Hotels, mit privatem Chauffeur und Flughafentransfers',
     ],
@@ -511,15 +509,21 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Geführte Tour',
-            title: 'Nine Arch Bridge',
-            description:
-              'Besuchen Sie die berühmte Nine Arch Bridge, eines der meistfotografierten Wahrzeichen Sri Lankas und ein Meisterwerk kolonialer Eisenbahnbaukunst. Die aus Stein errichtete Brücke inmitten von Teeplantagen ist bis heute in Betrieb.',
-          },
-          {
-            type: 'Geführte Tour',
             title: 'Lake Gregory',
             description:
               'Genießen Sie einen entspannten Besuch am malerischen Lake Gregory, einer der beliebtesten Freizeitattraktionen von Nuwara Eliya. Umgeben von Berglandschaften und kühlem Hochlandklima lädt der See zu Bootsfahrten, Spaziergängen und Fotografie ein.',
+          },
+          {
+            type: 'Zugfahrt',
+            title: 'Zugfahrt von Nanu Oya nach Hali Ela',
+            description:
+              'Steigen Sie in Nanu Oya in den Zug und fahren Sie vorbei an Teeplantagen, Nebelbergen und Tunneln, durch Ella und über die Nine Arch Bridge bis Hali Ela. Ihr Fahrer erwartet Sie in Hali Ela. Die Fahrkarte ist nach Verfügbarkeit inklusive.',
+          },
+          {
+            type: 'Geführte Tour',
+            title: 'Nine Arch Bridge',
+            description:
+              'Besuchen Sie die berühmte Nine Arch Bridge, eines der meistfotografierten Wahrzeichen Sri Lankas und ein Meisterwerk kolonialer Eisenbahnbaukunst. Die aus Stein errichtete Brücke inmitten von Teeplantagen ist bis heute in Betrieb.',
           },
           {
             type: 'Geführte Tour',
@@ -552,7 +556,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Übernachtung in Mirissa.',
             extra: ['Frühstück und Abendessen inklusive', '4 Sterne Hotel'],
           },
@@ -566,12 +570,6 @@ export const TOUR8: TourContent = {
             title: 'Wal- und Delfinbeobachtung in Mirissa',
             description:
               'Erleben Sie ein unvergessliches Abenteuer mit Wal- und Delfinbeobachtung in Mirissa, Sri Lankas führendem Ziel für Meereswildtiere. Fahren Sie hinaus in den Indischen Ozean auf der Suche nach Blauwalen, Pottwalen, Brydewalen und verspielten Delfinschulen.',
-          },
-          {
-            type: 'Schnorcheln',
-            title: 'Schnorchelerlebnis in Mirissa',
-            description:
-              'Entdecken Sie die farbenfrohe Unterwasserwelt Mirissas bei einem spannenden Schnorchelausflug in kristallklarem, tropischem Wasser. Erkunden Sie bunte Korallenformationen und eine vielfältige Rifftierwelt entlang der Südküste Sri Lankas.',
           },
           {
             type: 'Schnorcheln',
@@ -593,9 +591,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Verbringen Sie eine komfortable Übernachtung im Mandara Resort Hotel oder einem ähnlichen Strandhotel in Mirissa. Das Paket beinhaltet Halbpension mit Frühstück und Abendessen für einen angenehmen Aufenthalt an Sri Lankas schöner Südküste.',
+              'Verbringen Sie eine komfortable Übernachtung im Randiya Sea View Hotel oder einem ähnlichen Strandhotel in Mirissa. Das Paket beinhaltet Halbpension mit Frühstück und Abendessen für einen angenehmen Aufenthalt an Sri Lankas schöner Südküste.',
             extra: ['4 Sterne Hotel (Premium)', 'Frühstück inklusive', 'Eigenes Bad', 'Abendessen inklusive'],
           },
         ],
@@ -629,20 +627,20 @@ export const TOUR8: TourContent = {
   fr: {
  title: 'Circuit privé de 8 jours au Sri Lanka | Safari, culture, montagnes et plage',
  description:
- 'Un circuit privé inoubliable de 8 jours au Sri Lanka, avec le safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, les aventures d’Ella et un séjour reposant sur la côte sud.',
+ 'Circuit privé de 8 jours au Sri Lanka avec chauffeur : Pidurangala, Sigiriya, Kandy, pays du thé, Ella, safari à Yala et deux nuits à Mirissa. Réservez en direct, devis gratuit.',
  duration: '8 jours',
  persons: '1 à 20 personnes',
  tourType: 'Circuit',
  overview:
  'Découvrez la faune, les royaumes antiques, les montagnes pittoresques et les plages dorées du Sri Lanka lors de ce circuit de 8 jours parfaitement équilibre. Ce voyage combine safari, sites classés UNESCO, paysages de montagne, plantations de thé, cascades et détente côtière, avec hébergement, petit déjeuner et dîner inclus, et transport privé.',
- includes: PACKAGE_INCLUDES.fr,
+ includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.fr,
  excludes: PACKAGE_EXCLUDES.fr,
  seoIntro:
  'Huit jours, c’est la durée idéale pour découvrir des royaumes anciens, le spectaculaire pays des collines et une vraie conclusion en bord de mer, sans se presser. Ce circuit privé au Sri Lanka associe le coucher de soleil sur Pidurangala et le Rocher du Lion de Sigiriya aux temples grottes de Dambulla, aux rituels de la Relique de la Dent à Kandy et aux panoramas de la tour d’Ambuluwawa au dessus des plantations de thé. Ella offre le pont Nine Arch, Little Adam’s Peak et les chutes de Ravana, avant un safari aux léopards à Yala et deux nuits sur la côte de Mirissa pour l’observation des baleines, la plongée avec les tortues et le kayak au coucher du soleil. Sundown Tours inclut sept nuits dans des hôtels 4 étoiles, petit déjeuner et dîner inclus, les transferts aéroport et un chauffeur anglophone au kilométrage illimité dans votre véhicule privé. Les frais d’entrée et les activités nautiques optionnelles restent à votre discrétion, afin que vous puissiez privilégier la faune ou le temps de plage. Chaque jour associe patrimoine UNESCO et expériences immersives : sorties en catamaran au village, marchés d’épices et safaris en bateau près des plantations de cannelle, que les circuits en autocar omettent souvent.',
  highlights: [
  'Coucher de soleil à Pidurangala, Rocher du Lion de Sigiriya et temples grottes UNESCO de Dambulla',
  'Relique de la Dent Sacrée à Kandy, spectacle de danse traditionnelle et points de vue de la tour d’Ambuluwawa',
- 'Nine Arch Bridge à Ella, Little Adam’s Peak et safari en jeep dans le parc national de Yala',
+ 'Train de Nanu Oya à Hali Ela, Nine Arch Bridge, Little Adam’s Peak et safari en jeep à Yala',
  'Observation des baleines et dauphins à Mirissa, plongée avec les tortues et activités nautiques au coucher du soleil',
  'Sept nuits dans des hôtels 4 étoiles soigneusement sélectionnés, petit déjeuner et dîner inclus, avec chauffeur privé et transferts aéroport',
  ],
@@ -797,15 +795,21 @@ export const TOUR8: TourContent = {
  activities: [
  {
  type: 'Visite guidée',
- title: 'Nine Arch Bridge',
- description:
- 'Visitez l’emblématique Nine Arch Bridge, l’un des sites les plus photographiés du Sri Lanka et un chef d’œuvre de l’ingénierie ferroviaire coloniale. Ce pont de pierre, construit sans acier au cœur des plantations de thé d’Ella, reste aujourd’hui un pont ferroviaire actif.',
- },
- {
- type: 'Visite guidée',
  title: 'Lake Gregory',
  description:
  'Profitez d’une visite reposante au pittoresque lac Gregory, l’une des attractions les plus populaires de Nuwara Eliya. Entouré de paysages montagneux et d’un climat frais, il invite à la balade, la photographie et les activités nautiques.',
+ },
+ {
+   type: 'Trajet en train',
+   title: 'Train panoramique de Nanu Oya à Hali Ela',
+   description:
+     'Prenez le train à Nanu Oya et traversez plantations de thé, montagnes brumeuses et tunnels, en passant par Ella et le pont Nine Arch, jusqu’à Hali Ela. Votre chauffeur vous retrouve à Hali Ela. Le billet est inclus, sous réserve de disponibilité.',
+ },
+ {
+ type: 'Visite guidée',
+ title: 'Nine Arch Bridge',
+ description:
+ 'Visitez l’emblématique Nine Arch Bridge, l’un des sites les plus photographiés du Sri Lanka et un chef d’œuvre de l’ingénierie ferroviaire coloniale. Ce pont de pierre, construit sans acier au cœur des plantations de thé d’Ella, reste aujourd’hui un pont ferroviaire actif.',
  },
  {
  type: 'Visite guidée',
@@ -838,7 +842,7 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Mandara Resort Hotel',
+ title: 'Randiya Sea View Hotel',
  description: 'Nuit à Mirissa.',
  extra: ['Petit déjeuner et dîner inclus', 'Hôtel 4 étoiles'],
  },
@@ -852,12 +856,6 @@ export const TOUR8: TourContent = {
  title: 'Observation des baleines et dauphins de Mirissa',
  description:
  'Partez pour une inoubliable sortie d’observation des baleines et dauphins à Mirissa, la destination phare du Sri Lanka pour la faune marine. Naviguez en haute mer à la recherche de baleines bleues, cachalots, baleines de Bryde et de bancs de dauphins joueurs.',
- },
- {
- type: 'Plongée avec tuba',
- title: 'Snorkeling sur les sites de baleines de Mirissa',
- description:
- 'Découvrez les fonds marins colorés de Mirissa lors d’une séance de snorkeling dans des eaux tropicales cristallines. Explorez formations coralliennes et poissons de récif le long de la côte sud du Sri Lanka.',
  },
  {
  type: 'Plongée avec tuba',
@@ -879,9 +877,9 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Mandara Resort Hotel',
+ title: 'Randiya Sea View Hotel',
  description:
- 'Profitez d’une nuit confortable au Mandara Resort Hotel ou dans un établissement balnéaire similaire à Mirissa. Le forfait comprend le petit déjeuner et le dîner pour un séjour agréable sur la magnifique côte sud du Sri Lanka.',
+ 'Profitez d’une nuit confortable au Randiya Sea View Hotel ou dans un établissement balnéaire similaire à Mirissa. Le forfait comprend le petit déjeuner et le dîner pour un séjour agréable sur la magnifique côte sud du Sri Lanka.',
  extra: ['Hôtel 4 étoiles (Premium)', 'Petit déjeuner inclus', 'Salle de bain privée', 'Dîner inclus'],
  },
  ],
@@ -915,20 +913,20 @@ export const TOUR8: TourContent = {
   it: {
     title: 'Tour privato di 8 giorni in Sri Lanka | Safari, cultura, montagne e mare',
     description:
-      'Un indimenticabile tour privato di 8 giorni in Sri Lanka con il safari a Wilpattu, Anuradhapura, Sigiriya, Kandy, le avventure di Ella e un relax finale sulla costa meridionale.',
+      'Tour privato di 8 giorni in Sri Lanka con autista: Pidurangala, Sigiriya, Kandy, terre del tè, Ella, safari a Yala e due notti a Mirissa. Prenota direttamente, preventivo gratuito.',
     duration: '8 giorni',
     persons: '1 a 20 persone',
     tourType: 'Tour completo',
     overview:
       'Scoprite la fauna selvatica, gli antichi regni, le montagne panoramiche e le spiagge dorate dello Sri Lanka in questo tour di 8 giorni perfettamente equilibrato. Il viaggio unisce safari, siti UNESCO, paesaggi di montagna, piantagioni di tè, cascate ed esperienze costiere rilassanti, con pernottamento con colazione e cena e trasporto privato.',
-    includes: PACKAGE_INCLUDES.it,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
       'Otto giorni sono la durata ideale per antichi regni, il fascino drammatico delle colline e un vero finale in spiaggia, senza fretta. Questo tour privato in Sri Lanka abbina il tramonto a Pidurangala e il Lion Rock di Sigiriya ai templi rupestri di Dambulla, ai rituali della Reliquia del Dente a Kandy e ai panorami della Torre di Ambuluwawa sopra le piantagioni di tè. Ella offre il ponte Nine Arch, Little Adam’s Peak e le cascate di Ravana, prima di un safari ai leopardi a Yala e due notti sulla costa di Mirissa per l’osservazione delle balene, lo snorkeling con le tartarughe e il kayak al tramonto. Sundown Tours include sette notti con colazione e cena in hotel 4 stelle, i transfer aeroportuali e un autista di lingua inglese con chilometraggio illimitato nel vostro veicolo privato. I biglietti d’ingresso e le attività marine opzionali restano a vostra discrezione, così potete concentrarvi maggiormente sulla fauna selvatica o sul tempo in spiaggia. Ogni giorno unisce patrimonio UNESCO ed esperienze pratiche: gite in catamarano nei villaggi, mercati delle spezie e safari in barca tra le piantagioni di cannella che i tour in autobus spesso saltano.',
     highlights: [
       'Tramonto a Pidurangala, Lion Rock di Sigiriya e templi rupestri UNESCO di Dambulla',
       'Sacra Reliquia del Dente a Kandy, spettacolo di danza tradizionale e panorami dalla Torre di Ambuluwawa',
-      'Nine Arch Bridge a Ella, Little Adam’s Peak e safari in jeep nel Parco Nazionale di Yala',
+      'Treno da Nanu Oya a Hali Ela, Nine Arch Bridge, Little Adam’s Peak e safari in jeep a Yala',
       'Osservazione di balene e delfini a Mirissa, snorkeling con le tartarughe e attività acquatiche al tramonto',
       'Sette notti con colazione e cena in hotel da 4 stelle attentamente selezionati, con autista privato e transfer aeroportuali',
     ],
@@ -1083,15 +1081,21 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Tour guidato',
-            title: 'Nine Arch Bridge',
-            description:
-              'Visitate l’iconico Nine Arch Bridge, uno dei luoghi più fotografati dello Sri Lanka e un capolavoro dell’ingegneria ferroviaria coloniale. Costruito in pietra senza acciaio tra le piantagioni di tè di Ella, e ancora oggi un ponte ferroviario attivo.',
-          },
-          {
-            type: 'Tour guidato',
             title: 'Lake Gregory',
             description:
               'Concedetevi una visita rilassante al pittoresco Lake Gregory, una delle attrazioni più amate di Nuwara Eliya. Circondato da paesaggi montani e clima fresco, invita a passeggiate, fotografia e gite in barca.',
+          },
+          {
+            type: 'Viaggio in treno',
+            title: 'Treno panoramico da Nanu Oya a Hali Ela',
+            description:
+              'Salite sul treno a Nanu Oya e viaggiate tra piantagioni di tè, montagne nebbiose e gallerie, passando per Ella e sul Nine Arch Bridge, fino a Hali Ela. Il vostro autista vi aspetta a Hali Ela. Il biglietto è incluso, secondo disponibilità.',
+          },
+          {
+            type: 'Tour guidato',
+            title: 'Nine Arch Bridge',
+            description:
+              'Visitate l’iconico Nine Arch Bridge, uno dei luoghi più fotografati dello Sri Lanka e un capolavoro dell’ingegneria ferroviaria coloniale. Costruito in pietra senza acciaio tra le piantagioni di tè di Ella, e ancora oggi un ponte ferroviario attivo.',
           },
           {
             type: 'Tour guidato',
@@ -1124,7 +1128,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Pernottamento a Mirissa.',
             extra: ['Colazione e cena incluse', 'Hotel 4 stelle'],
           },
@@ -1138,12 +1142,6 @@ export const TOUR8: TourContent = {
             title: 'Whale e dolphin watching a Mirissa',
             description:
               'Vivete un’indimenticabile avventura di avvistamento delle balene a Mirissa, la principale destinazione dello Sri Lanka per la fauna marina. Naviga al largo alla ricerca di balenottere azzurre, capodogli, balenottere di Bryde e allegri branchi di delfini.',
-          },
-          {
-            type: 'Snorkeling',
-            title: 'Snorkeling sui siti delle balene di Mirissa',
-            description:
-              'Scoprite il vivace mondo sottomarino di Mirissa con un’emozionante esperienza di snorkeling in acque tropicali cristalline, tra formazioni coralline e pesci di barriera lungo la costa meridionale.',
           },
           {
             type: 'Snorkeling',
@@ -1165,9 +1163,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Godetevi un comodo pernottamento al Mandara Resort Hotel o in una struttura balneare simile a Mirissa. Il pacchetto include la colazione e cena con colazione e cena per un soggiorno piacevole sulla splendida costa meridionale.',
+              'Godetevi un comodo pernottamento al Randiya Sea View Hotel o in una struttura balneare simile a Mirissa. Il pacchetto include la colazione e cena con colazione e cena per un soggiorno piacevole sulla splendida costa meridionale.',
             extra: ['Hotel 4 stelle (Premium)', 'Colazione inclusa', 'Bagno privato', 'Cena inclusa'],
           },
         ],
@@ -1201,20 +1199,20 @@ export const TOUR8: TourContent = {
   es: {
     title: 'Tour privado de 8 días por Sri Lanka | Safari, cultura, montañas y playa',
     description:
-      'Un inolvidable tour privado de 8 días por Sri Lanka que incluye el safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, aventuras en Ella y una relajante estancia en la costa sur.',
+      'Tour privado de 8 días por Sri Lanka con conductor: Pidurangala, Sigiriya, Kandy, tierras del té, Ella, safari en Yala y dos noches en Mirissa. Reserve directo, presupuesto gratis.',
     duration: '8 días',
     persons: 'de 1 a 20 personas',
     tourType: 'Circuito',
     overview:
       'Descubra la fauna, los antiguos reinos, las montañas escénicas y las playas doradas de Sri Lanka en este circuito de 8 días perfectamente equilibrado. El viaje combina safari, sitios declarados Patrimonio de la Humanidad, paisajes de montaña, plantaciones de té, cascadas y experiencias costeras relajantes, con alojamiento con desayuno y cena y transporte privado.',
-    includes: PACKAGE_INCLUDES.es,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
       'Ocho días son la duración perfecta para reinos antiguos, el espectacular paisaje de las colinas y un auténtico final de playa, sin prisas. Este circuito privado por Sri Lanka combina el atardecer en Pidurangala y el Lion Rock de Sigiriya con los templos rupestres de Dambulla, los rituales de la Reliquia del Diente en Kandy y las vistas panorámicas de la Torre de Ambuluwawa sobre las plantaciones de té. Ella ofrece el puente Nine Arch, Little Adam’s Peak y las cataratas de Ravana, antes de un safari de leopardos en Yala y dos noches en la costa de Mirissa para el avistamiento de ballenas, el esnorquel con tortugas y el kayak al atardecer. Sundown Tours incluye siete noches con desayuno y cena en hoteles de 4 estrellas, traslados al aeropuerto y un chofer de habla inglesa con kilometraje ilimitado en su vehículo privado. Las entradas y las actividades marinas opcionales quedan a su discreción, para que pueda centrarse más en la fauna o en el tiempo de playa. Cada día combina patrimonio UNESCO con experiencias prácticas: paseos en catamarán por pueblos, mercados de especias y safaris en barco entre plantaciones de canela, que los tours en autobús suelen omitir.',
     highlights: [
       'Atardecer en Pidurangala, Lion Rock de Sigiriya y templos rupestres UNESCO de Dambulla',
       'Templo del Diente de Buda en Kandy, espectáculo de danza tradicional y vistas desde la Torre de Ambuluwawa',
-      'Nine Arch Bridge en Ella, Little Adam’s Peak y safari en jeep por el Parque Nacional de Yala',
+      'Tren de Nanu Oya a Hali Ela, Nine Arch Bridge, Little Adam’s Peak y safari en jeep en Yala',
       'Avistamiento de ballenas y delfines en Mirissa, esnorquel con tortugas y actividades acuáticas al atardecer',
       'Siete noches con desayuno y cena en hoteles de 4 estrellas cuidadosamente seleccionados, con chofer privado y traslados al aeropuerto',
     ],
@@ -1369,15 +1367,21 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Visite guiada',
-            title: 'Nine Arch Bridge',
-            description:
-              'Visite el icónico Nine Arch Bridge, uno de los lugares más fotografiados de Sri Lanka y una obra maestra de la ingeniería ferroviaria colonial. Construido en piedra sin usar acero entre las plantaciones de té de Ella, sigue siendo un puente ferroviario activo.',
-          },
-          {
-            type: 'Visite guiada',
             title: 'Lake Gregory',
             description:
               'Disfrute de una visita relajante al pintoresco Lake Gregory, una de las atracciones más populares de Nuwara Eliya. Rodeado de paisajes montañosos y clima fresco, invita a paseos, fotografía y paseos en bote.',
+          },
+          {
+            type: 'Viaje en tren',
+            title: 'Tren panorámico de Nanu Oya a Hali Ela',
+            description:
+              'Suba al tren en Nanu Oya y viaje entre plantaciones de té, montañas neblinosas y túneles, pasando por Ella y el Nine Arch Bridge, hasta Hali Ela. Su conductor le espera en Hali Ela. El billete está incluido, según disponibilidad.',
+          },
+          {
+            type: 'Visite guiada',
+            title: 'Nine Arch Bridge',
+            description:
+              'Visite el icónico Nine Arch Bridge, uno de los lugares más fotografiados de Sri Lanka y una obra maestra de la ingeniería ferroviaria colonial. Construido en piedra sin usar acero entre las plantaciones de té de Ella, sigue siendo un puente ferroviario activo.',
           },
           {
             type: 'Visite guiada',
@@ -1410,7 +1414,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Noche en Mirissa.',
             extra: ['Desayuno y cena incluidos', 'Hotel 4 estrellas'],
           },
@@ -1424,12 +1428,6 @@ export const TOUR8: TourContent = {
             title: 'Avistamiento de ballenas y delfines en Mirissa',
             description:
               'Viva una inolvidable aventura de avistamiento de ballenas y delfines en Mirissa, el principal destino de Sri Lanka para la fauna marina. Navegue mar adentro en busca de ballenas azules, cachalotes, ballenas de Bryde y juguetones grupos de delfines.',
-          },
-          {
-            type: 'Buceo con tubo',
-            title: 'Esnorquel en los puntos de avistamiento de ballenas de Mirissa',
-            description:
-              'Descubra el vibrante mundo submarino de Mirissa con una emocionante experiencia de esnorquel en aguas tropicales cristalinas, entre formaciones de coral y peces de arrecife en la costa sur.',
           },
           {
             type: 'Buceo con tubo',
@@ -1451,9 +1449,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Disfrute de una cómoda noche en el Mandara Resort Hotel o en un establecimiento frente a la playa similar en Mirissa. El paquete incluye desayuno y cena para una estancia agradable en la hermosa costa sur de Sri Lanka.',
+              'Disfrute de una cómoda noche en el Randiya Sea View Hotel o en un establecimiento frente a la playa similar en Mirissa. El paquete incluye desayuno y cena para una estancia agradable en la hermosa costa sur de Sri Lanka.',
             extra: ['Hotel 4 estrellas (Premium)', 'Desayuno incluido', 'Baño privado', 'Cena incluida'],
           },
         ],
@@ -1487,20 +1485,20 @@ export const TOUR8: TourContent = {
   pl: {
  title: 'Prywatna wycieczka po Sri Lance 8 dni | Safari, kultura, wyżyny i plaża',
  description:
- 'Niezapomniana ośmiodniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapurę, Sigiriyę, Kandy, przygody w Elli oraz relaksujący pobyt na południowym wybrzeżu.',
+ 'Prywatna wycieczka po Sri Lance na 8 dni z kierowcą: Pidurangala, Sigiriya, Kandy, kraina herbaty, Ella, safari w Yali i dwie noce w Mirissie. Rezerwacja bezpośrednia, bezpłatna wycena.',
  duration: '8 dni',
  persons: '1 do 20 osób',
  tourType: 'Wycieczka objazdowa',
  overview:
  'Odkryj dziką przyrodę, starożytne królestwa, malownicze góry i złote plaże Sri Lanki podczas tej doskonale zbalansowanej ośmiodniowej podróży. Wycieczka łączy przygodę safari, obiekty UNESCO, krajobrazy wyżynne, plantacje herbaty, wodospady i relaksujące doświadczenia nadmorskie, z zakwaterowaniem ze śniadaniem i kolacją oraz prywatnym transportem.',
- includes: PACKAGE_INCLUDES.pl,
+ includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.pl,
  excludes: PACKAGE_EXCLUDES.pl,
  seoIntro:
  'Osiem dni to idealny czas na starożytne królestwa, dramatyczne krajobrazy górskie i prawdziwy finał na plaży, bez pośpiechu. Ta prywatna wycieczka po Sri Lance łączy zachód słońca na Pidurangali i Lion Rock w Sigiriya z jaskiniowymi świątyniami Dambulli, rytuałami Relikwii Zęba w Kandy oraz panoramami z wieży Ambuluwawa nad plantacjami herbaty. Ella oferuje most Nine Arch, Little Adam’s Peak i wodospady Ravana, a potem safari z lampartami w Yali oraz dwie noce na wybrzeżu Mirissy z obserwacją wielorybów, snorkelingiem z żółwiami i kajakami o zachodzie słońca. Sundown Tours obejmuje siedem nocy ze śniadaniem i kolacją w hotelach czterogwiazdkowych, transfery na lotnisko oraz anglojęzycznego kierowcę z nielimitowanym przebiegiem w Państwa prywatnym pojeździe. Opłaty za wstęp i opcjonalne aktywności morskie pozostają do Państwa decyzji, dzięki czemu można skupić się bardziej na dzikiej przyrodzie lub czasie na plaży. Każdy dzień łączy dziedzictwo UNESCO z praktycznymi doświadczeniami: rejsami katamaranem po wioskach, targami przypraw i safari łodzią wśród plantacji cynamonu, które w wycieczkach autokarowych często są pomijane.',
  highlights: [
  'Zachód słońca na Pidurangali, Lion Rock w Sigiriya i jaskiniowa świątynia UNESCO w Dambulli',
  'Świątynia Zęba Buddy w Kandy, tradycyjny pokaz tańca i panoramy z wieży Ambuluwawa',
- 'Most Nine Arch w Elli, Little Adam’s Peak i safari jeepem w Parku Narodowym Yala',
+ 'Pociąg z Nanu Oya do Hali Ela, most Nine Arch, Little Adam’s Peak i safari jeepem w Yali',
  'Obserwacja wielorybów i delfinów w Mirissie, snorkeling z żółwiami i aktywności wodne o zachodzie słońca',
  'Siedem nocy ze śniadaniem i kolacją w starannie wybranych hotelach czterogwiazdkowych, z prywatnym kierowcą i transferami na lotnisko',
  ],
@@ -1655,15 +1653,21 @@ export const TOUR8: TourContent = {
  activities: [
  {
  type: 'Wycieczka z przewodnikiem',
- title: 'Most Nine Arch',
- description:
- 'Odwiedź ikoniczny most Nine Arch, jedno z najczęściej fotografowanych miejsc na Sri Lance i arcydzieło kolonialnej inżynierii kolejowej. Zbudowany z kamienia bez użycia stali most wśród plantacji herbaty Elli wciąż służy jako czynna linia kolejowa.',
- },
- {
- type: 'Wycieczka z przewodnikiem',
  title: 'Jezioro Gregory',
  description:
  'Skorzystaj z relaksującej wizyty przy malowniczym Jeziorze Gregory, jednej z najpopularniejszych atrakcji Nuwara Eliya. Otoczone górskim krajobrazem i chłodnym klimatem, zaprasza do spacerów, fotografii i przejażdżek łódką.',
+ },
+ {
+   type: 'Przejazd pociągiem',
+   title: 'Widokowy pociąg z Nanu Oya do Hali Ela',
+   description:
+     'Wsiądź do pociągu w Nanu Oya i jedź wśród plantacji herbaty, mglistych gór i tuneli, przez Ellę i most Nine Arch, do Hali Ela. Kierowca czeka na Ciebie w Hali Ela. Bilet jest w cenie, w zależności od dostępności.',
+ },
+ {
+ type: 'Wycieczka z przewodnikiem',
+ title: 'Most Nine Arch',
+ description:
+ 'Odwiedź ikoniczny most Nine Arch, jedno z najczęściej fotografowanych miejsc na Sri Lance i arcydzieło kolonialnej inżynierii kolejowej. Zbudowany z kamienia bez użycia stali most wśród plantacji herbaty Elli wciąż służy jako czynna linia kolejowa.',
  },
  {
  type: 'Wycieczka z przewodnikiem',
@@ -1696,7 +1700,7 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Mandara Resort Hotel',
+ title: 'Randiya Sea View Hotel',
  description: 'Nocleg w Mirissie.',
  extra: ['Śniadanie i kolacja w cenie', 'Hotel czterogwiazdkowy'],
  },
@@ -1710,12 +1714,6 @@ export const TOUR8: TourContent = {
  title: 'Obserwacja wielorybów i delfinów w Mirissie',
  description:
  'Wyrusz na niezapomnianą wyprawę obserwacji wielorybów i delfinów w Mirissie, głównym ośrodku fauny morskiej Sri Lanki. Wypłyń na wody Oceanu Indyjskiego w poszukiwaniu płetwali błękitnych, kaszalotów, płetwali Brydego oraz swobodnych stad delfinów.',
- },
- {
- type: 'Snorkeling',
- title: 'Snorkeling w miejscach obserwacji wielorybów w Mirissie',
- description:
- 'Odkryj kolorowy podwodny świat Mirissy podczas snorkelingu w krystalicznie czystych tropikalnych wodach, wśród formacji koralowych i ryb rafowych na południowym wybrzeżu.',
  },
  {
  type: 'Snorkeling',
@@ -1737,9 +1735,9 @@ export const TOUR8: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Mandara Resort Hotel',
+ title: 'Randiya Sea View Hotel',
  description:
- 'Ciesz się komfortowym noclegiem w Mandara Resort Hotel lub podobnym obiekcie przy plaży w Mirissie. Pakiet obejmuje śniadanie i kolację, zapewniając przyjemny pobyt na przepięknym południowym wybrzeżu Sri Lanki.',
+ 'Ciesz się komfortowym noclegiem w Randiya Sea View Hotel lub podobnym obiekcie przy plaży w Mirissie. Pakiet obejmuje śniadanie i kolację, zapewniając przyjemny pobyt na przepięknym południowym wybrzeżu Sri Lanki.',
  extra: ['Hotel czterogwiazdkowy (premium)', 'Śniadanie w cenie', 'Prywatna łazienka', 'Kolacja w cenie'],
  },
  ],
@@ -1773,20 +1771,20 @@ export const TOUR8: TourContent = {
   ru: {
     title: 'Частный тур по Шри Ланке на 8 дней | Сафари, культура, горы и пляж',
     description:
-      'Незабываемый частный тур по Шри Ланке на 8 дней с сафари в Вилпатту, Анурадхапурой, Сигирией, Канди, приключениями в Элле и отдыхом на южном побережье.',
+      'Частный тур по Шри Ланке на 8 дней с водителем: Пидурангала, Сигирия, Канди, чайный край, Элла, сафари в Яле и две ночи в Мириссе. Бронь напрямую, расчёт бесплатно.',
     duration: '8 дней',
     persons: 'от 1 до 20 человек',
     tourType: 'Обзорный тур',
     overview:
       'Откройте для себя дикую природу, древние королевства, живописные горы и золотые пляжи Шри Ланки в этом идеально сбалансированном туре на 8 дней. Путешествие сочетает сафари, объекты ЮНЕСКО, горные пейзажи, чайные плантации, водопады и отдых на побережье, с проживанием с завтраком и ужином и частным транспортом.',
-    includes: PACKAGE_INCLUDES.ru,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.ru,
     excludes: PACKAGE_EXCLUDES.ru,
     seoIntro:
       'Восемь дней составляют оптимальную продолжительность для древних королевств, впечатляющей горной страны и настоящего пляжного финала без спешки. Этот частный тур по Шри Ланке сочетает закат на Пидурангале и Львиную скалу в Сигирии с пещерными храмами Дамбулла, ритуалами Реликвии Зуба в Канди и панорамами башни Амбулувава над чайными плантациями. В Элле вас ждут мост Девяти Арок, Малый пик Адама и водопады Равана, а затем сафари на леопардов в Яле и две ночи на побережье Мириссы с наблюдением за китами, снорклингом с черепахами и катанием на каяках на закате. Sundown Tours включает семь ночей с завтраком и ужином в отелях категории 4 звезды, трансферы из аэропорта и в аэропорт и англоговорящего шофёра с неограниченным пробегом в вашем частном автомобиле. Входные билеты и дополнительные морские активности остаются на ваш выбор, чтобы вы могли уделить больше внимания дикой природе или пляжному отдыху. Каждый день сочетает наследие ЮНЕСКО с живыми впечатлениями: катамаранные прогулки в деревнях, рынки специй и лодочные сафари среди плантаций корицы, которые автобусные туры часто пропускают.',
     highlights: [
       'Закат на Пидурангалу, Львиная скала в Сигирии и пещерные храмы ЮНЕСКО в Дамбулле',
       'Храм Зуба Будды в Канди, культурное танцевальное шоу и панорамы башни Амбулувава',
-      'Мост Девяти Арок в Элле, Малый пик Адама и джип сафари в национальном парке Яла',
+      'Поезд из Нану Ойя в Хали Элу, мост Девяти Арок, Малый пик Адама и джип сафари в Яле',
       'Наблюдение за китами и дельфинами в Мириссе, снорклинг с черепахами и водные активности на закате',
       'Семь ночей с завтраком и ужином в тщательно отобранных отелях категории 4 звезды, с частным шофёром и трансферами из аэропорта и в аэропорт',
     ],
@@ -1941,15 +1939,21 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Экскурсия с гидом',
-            title: 'Мост Девяти Арок',
-            description:
-              'Посетите знаменитый мост Девяти Арок, одну из самых фотографируемых достопримечательностей Шри Ланки и шедевр колониальной железнодорожной инженерии. Построенный из камня без использования стали среди чайных плантаций Эллы, он до сих пор остаётся действующим железнодорожным мостом.',
-          },
-          {
-            type: 'Экскурсия с гидом',
             title: 'Озеро Грегори',
             description:
               'Насладитесь спокойным отдыхом у живописного озера Грегори, одной из самых популярных достопримечательностей Нувара Элии. Окружённое горными пейзажами и прохладным климатом высокогорья, озеро располагает к прогулкам, фотографии и лодочным прогулкам.',
+          },
+          {
+            type: 'Поездка на поезде',
+            title: 'Поезд из Нану Ойя в Хали Элу',
+            description:
+              'Сядьте на поезд в Нану Ойя и проедьте мимо чайных плантаций, туманных гор и через тоннели, через Эллу и по мосту Девяти Арок до Хали Элы. Водитель встретит вас в Хали Эле. Билет включён при наличии мест.',
+          },
+          {
+            type: 'Экскурсия с гидом',
+            title: 'Мост Девяти Арок',
+            description:
+              'Посетите знаменитый мост Девяти Арок, одну из самых фотографируемых достопримечательностей Шри Ланки и шедевр колониальной железнодорожной инженерии. Построенный из камня без использования стали среди чайных плантаций Эллы, он до сих пор остаётся действующим железнодорожным мостом.',
           },
           {
             type: 'Экскурсия с гидом',
@@ -1959,8 +1963,8 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'La Элла Breeze Hotel',
-            description: 'Проживание в отеле La Элла Breeze Hotel (или подобном) с завтраком и ужином.',
+            title: 'La Ella Breeze Hotel',
+            description: 'Проживание в отеле La Ella Breeze Hotel (или подобном) с завтраком и ужином.',
             extra: ['Отель 4 звезды (Премиум)', 'Завтрак', 'Собственная ванная комната', 'Ужин'],
           },
         ],
@@ -1982,7 +1986,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Ночь в Мириссе.',
             extra: ['Завтрак и ужин включены', 'Отель 4 звезды'],
           },
@@ -1996,12 +2000,6 @@ export const TOUR8: TourContent = {
             title: 'Наблюдение за китами и дельфинами в Мириссе',
             description:
               'Отправьтесь в незабываемое путешествие по наблюдению за китами и дельфинами в Мириссе главном месте Шри Ланки для встречи с морской фауной. Выйдите в открытый океан в поисках синих китов, кашалотов, китов Брайда и весёлых стай дельфинов.',
-          },
-          {
-            type: 'Снорклинг',
-            title: 'Снорклинг у мест наблюдения за китами в Мириссе',
-            description:
-              'Откройте для себя яркий подводный мир Мириссы во время увлекательного плавания с маской в кристально чистых тропических водах, среди коралловых образований и рыб южного побережья.',
           },
           {
             type: 'Снорклинг',
@@ -2023,9 +2021,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Насладитесь комфортной ночью в отеле Mandara Resort или подобном пляжном отеле в Мириссе. Пакет включает завтрак и ужин с завтраком и ужином для приятного отдыха на прекрасном южном побережье Шри Ланки.',
+              'Насладитесь комфортной ночью в отеле Randiya Sea View или подобном пляжном отеле в Мириссе. Пакет включает завтрак и ужин с завтраком и ужином для приятного отдыха на прекрасном южном побережье Шри Ланки.',
             extra: ['Отель 4 звезды (Премиум)', 'Завтрак включён', 'Собственная ванная комната', 'Ужин включён'],
           },
         ],
@@ -2059,20 +2057,20 @@ export const TOUR8: TourContent = {
   nl: {
     title: 'Privérondreis van 8 dagen door Sri Lanka | Safari, cultuur, heuvelland en strand',
     description:
-      'Een onvergetelijke privérondreis van 8 dagen door Sri Lanka, met safari in Wilpattu, Anuradhapura, Sigiriya, Kandy, avonturen in Ella en een ontspannen verblijf aan de zuidkust.',
+      'Privérondreis van 8 dagen door Sri Lanka met chauffeur: Pidurangala, Sigiriya, Kandy, theeland, Ella, safari in Yala en twee nachten in Mirissa. Boek rechtstreeks, gratis offerte.',
     duration: '8 dagen',
     persons: '1 tot 20 personen',
     tourType: 'Rondreis',
     overview:
       'Ontdek de wilde dieren, de oude koninkrijken, de groene bergen en de gouden stranden van Sri Lanka in één evenwichtige reis van 8 dagen. Deze rondreis combineert safari, UNESCO werelderfgoed, landschappen in het heuvelland, theeplantages, watervallen en ontspannen tijd aan de kust, met verblijf inclusief ontbijt en avondeten en privévervoer.',
-    includes: PACKAGE_INCLUDES.nl,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.nl,
     excludes: PACKAGE_EXCLUDES.nl,
     seoIntro:
       'Acht dagen is de ideale lengte als u oude koninkrijken, het indrukwekkende heuvelland en een volwaardige afsluiting aan het strand wilt, zonder haast. Deze privérondreis door Sri Lanka brengt de zonsondergang bij Pidurangala en de Leeuwenrots van Sigiriya samen met de grottempels van Dambulla, de rituelen rond de tandrelikwie in Kandy en het panorama vanaf de toren van Ambuluwawa boven de theeplantages. In Ella ziet u de Nine Arch Bridge, Little Adam’s Peak en de Ravana Falls. Daarna volgen een luipaardensafari in Nationaal Park Yala en twee nachten aan de kust van Mirissa, voor walvissen kijken, snorkelen met schildpadden en kajakken bij zonsondergang. Sundown Tours verzorgt zeven nachten halfpension in hotels met 4 sterren, het ophalen en terugbrengen op de luchthaven en een Engelstalige chauffeur met een onbeperkt aantal kilometers in uw privévoertuig. Toegangsprijzen en optionele wateractiviteiten blijven voor uw rekening, zodat u zelf kunt kiezen voor meer tijd bij de dieren of aan het strand. Elke dag koppelt erfgoed van UNESCO aan ervaringen van dichtbij, zoals een catamaranvaart in het dorp, specerijenmarkten en een bootsafari langs kaneeltuinen. Een groepsreis per bus slaat die vaak over.',
     highlights: [
       'Zonsondergang bij Pidurangala, Leeuwenrots van Sigiriya en grottempel van Dambulla (UNESCO)',
       'Tempel van de Tand in Kandy, culturele dansshow en uitzichtpunten bij de toren van Ambuluwawa',
-      'Nine Arch Bridge in Ella, Little Adam’s Peak en een jeepsafari in Nationaal Park Yala',
+      'Treinrit van Nanu Oya naar Hali Ela, Nine Arch Bridge, Little Adam’s Peak en jeepsafari in Yala',
       'Walvissen en dolfijnen kijken in Mirissa, snorkelen met schildpadden en wateractiviteiten bij zonsondergang',
       'Zeven nachten met ontbijt en avondeten in zorgvuldig gekozen hotels met 4 sterren, met privéchauffeur en vervoer van en naar de luchthaven',
     ],
@@ -2229,15 +2227,21 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'Rondleiding',
-            title: 'Nine Arch Bridge',
-            description:
-              'Bezoek de beroemde Nine Arch Bridge, een van de meest gefotografeerde herkenningspunten van Sri Lanka en een meesterwerk van koloniale spoorwegbouw. De stenen brug in Ella is volledig zonder staal gebouwd, ligt tussen theeplantages en tropisch bos, en is nog altijd in gebruik.',
-          },
-          {
-            type: 'Rondleiding',
             title: 'Lake Gregory',
             description:
               'Geniet van een rustig bezoek aan Lake Gregory, een van de geliefdste plekken voor ontspanning in Nuwara Eliya. In het koele heuvelland, tussen de bergen, leent het meer zich voor een boottocht, een wandeling en fotografie.',
+          },
+          {
+            type: 'Treinrit',
+            title: 'Treinrit van Nanu Oya naar Hali Ela',
+            description:
+              'U stapt in Nanu Oya op de trein en reist langs theeplantages, nevelige bergen en door tunnels, via Ella en over de Nine Arch Bridge, naar Hali Ela. Uw chauffeur wacht u op in Hali Ela. Het treinkaartje is inbegrepen, afhankelijk van beschikbaarheid.',
+          },
+          {
+            type: 'Rondleiding',
+            title: 'Nine Arch Bridge',
+            description:
+              'Bezoek de beroemde Nine Arch Bridge, een van de meest gefotografeerde herkenningspunten van Sri Lanka en een meesterwerk van koloniale spoorwegbouw. De stenen brug in Ella is volledig zonder staal gebouwd, ligt tussen theeplantages en tropisch bos, en is nog altijd in gebruik.',
           },
           {
             type: 'Rondleiding',
@@ -2271,7 +2275,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Overnachting in Mirissa.',
             extra: ['Ontbijt en avondeten inbegrepen', 'Hotel met 4 sterren'],
           },
@@ -2285,12 +2289,6 @@ export const TOUR8: TourContent = {
             title: 'Walvissen en dolfijnen kijken in Mirissa',
             description:
               'Vanuit Mirissa vaart u de Indische Oceaan op, op zoek naar blauwe vinvissen, potvissen, Brydevinvissen en grote groepen speelse dolfijnen. Mirissa is een van de beste plekken ter wereld om deze dieren in het wild te zien.',
-          },
-          {
-            type: 'Snorkelen',
-            title: 'Snorkelervaring met walvissen in Mirissa',
-            description:
-              'Ontdek de kleurrijke onderwaterwereld van Mirissa tijdens het snorkelen in helder tropisch water. U ziet koraal en tropische rifvissen langs de zuidkust van Sri Lanka.',
           },
           {
             type: 'Snorkelen',
@@ -2312,9 +2310,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Breng een comfortabele nacht door in het Mandara Resort Hotel of een vergelijkbaar strandhotel in Mirissa, dicht bij het strand en de belangrijkste plekken in de buurt. Uw verblijf is inclusief ontbijt en avondeten.',
+              'Breng een comfortabele nacht door in het Randiya Sea View Hotel of een vergelijkbaar strandhotel in Mirissa, dicht bij het strand en de belangrijkste plekken in de buurt. Uw verblijf is inclusief ontbijt en avondeten.',
             extra: ['Hotel met 4 sterren (premium)', 'Ontbijt inbegrepen', 'Eigen badkamer', 'Avondeten inbegrepen'],
           },
         ],
@@ -2348,20 +2346,20 @@ export const TOUR8: TourContent = {
 
   ja: {
     title: '8日間 スリランカ貸切ツアー | サファリ、文化、高原地帯、ビーチ',
-    description: 'ウィルパットゥのサファリ、アヌラーダプラ、シーギリヤ、キャンディ、エッラでの冒険、南海岸のビーチ滞在を巡る、忘れられない8日間のスリランカ貸切ツアーです。',
+    description: 'ドライバー付き8日間のスリランカ貸切ツアー。ピドゥランガラ、シーギリヤ、キャンディ、紅茶の産地、エッラ、ヤーラのサファリ、ミリッサ2泊。直接予約で無料お見積もり。',
     duration: '8日間',
     persons: '1名から20名',
     tourType: '周遊ツアー',
     overview:
       'スリランカの野生動物、古代の王国、美しい山々、黄金のビーチを、バランスのよい8日間の旅で味わいます。\n\nこのツアーは、サファリ、ユネスコ世界遺産、高原地帯の景色、茶畑、滝、海岸でのくつろぎを組み合わせ、2食付きの宿泊と専用車が含まれます。',
-    includes: PACKAGE_INCLUDES.ja,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.ja,
     excludes: PACKAGE_EXCLUDES.ja,
     seoIntro:
       '古代の王国、高原地帯の迫力、そして急がないビーチでの締めくくりを求めるなら、8日間が最適です。この貸切周遊は、ピドゥランガラの夕日とシーギリヤ・ロックに、ダンブッラの石窟寺院、キャンディの仏歯寺の儀式、茶畑を見渡すアンブルワワ・タワーのパノラマを組み合わせます。エッラでは、ナインアーチブリッジ、リトル・アダムスピーク、ラーヴァナの滝を巡り、その後ヤーラでヒョウのサファリ、ミリッサの海岸で2泊し、ホエールウォッチング、ウミガメのシュノーケリング、夕日のカヤックを楽しみます。Sundown Toursの料金には、2食付きの4つ星ホテルでの7泊、空港送迎、走行距離無制限の専用車と英語を話すドライバーが含まれます。入場料とオプションのマリンアクティビティは、お客様のご判断で選べます。毎日、ユネスコ世界遺産と、村でのカタマランの船旅、スパイス市場、シナモンのボートサファリなど、団体バスが省きがちな体験を組み合わせています。',
     highlights: [
       'ピドゥランガラの夕日、シーギリヤ・ロック、ダンブッラ石窟寺院のユネスコ世界遺産',
       'キャンディの仏歯寺、文化舞踊ショー、アンブルワワ・タワーの展望台',
-      'エッラのナインアーチブリッジ、リトル・アダムスピーク、ヤーラ国立公園のジープサファリ',
+      'ナヌオヤからハリエラへの列車の旅、ナインアーチブリッジ、リトル・アダムスピーク、ヤーラのジープサファリ',
       'ミリッサのホエールウォッチングとイルカ観察、ウミガメのシュノーケリング、サンセットのウォーターアクティビティ',
       '厳選した4つ星ホテルで2食付き7泊、専用ドライバーと空港送迎付き',
     ],
@@ -2523,15 +2521,21 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: 'ガイド付きツアー',
-            title: 'ナインアーチブリッジ',
-            description:
-              'スリランカで最も多く撮影される名所の一つ、ナインアーチブリッジを訪ねます。エッラの茶畑と熱帯の森の中にある、植民地時代の鉄道技術の傑作で、鉄を使わずに造られ、今も現役の鉄道橋です。有名なブルートレインが通る様子を撮影できます。',
-          },
-          {
-            type: 'ガイド付きツアー',
             title: 'グレゴリー湖',
             description:
               'ヌワラエリヤで最も人気のあるレジャースポットの一つ、グレゴリー湖でくつろぎます。山の景色と涼しい高原の気候に囲まれ、湖畔の眺め、ボート、遊歩道を楽しめます。ご家族にも向いています。',
+          },
+          {
+            type: '列車の旅',
+            title: 'ナヌオヤからハリエラへの列車の旅',
+            description:
+              'ナヌオヤで列車に乗り、茶畑、霧に包まれた山々、トンネルを抜け、エッラを通ってナインアーチブリッジを渡り、ハリエラへ向かいます。ドライバーはハリエラでお待ちしています。切符は空席状況に応じて料金に含まれます。',
+          },
+          {
+            type: 'ガイド付きツアー',
+            title: 'ナインアーチブリッジ',
+            description:
+              'スリランカで最も多く撮影される名所の一つ、ナインアーチブリッジを訪ねます。エッラの茶畑と熱帯の森の中にある、植民地時代の鉄道技術の傑作で、鉄を使わずに造られ、今も現役の鉄道橋です。有名なブルートレインが通る様子を撮影できます。',
           },
           {
             type: 'ガイド付きツアー',
@@ -2565,7 +2569,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'マンダラ・リゾート・ホテル',
+            title: 'ランディヤ・シービュー・ホテル',
             description:
               'ミリッサに宿泊。',
             extra: ['朝食と夕食付き', '4つ星ホテル'],
@@ -2580,12 +2584,6 @@ export const TOUR8: TourContent = {
             title: 'ミリッサのホエールウォッチングとイルカ観察',
             description:
               'スリランカ屈指の海の野生動物の名所、ミリッサで、ホエールウォッチングとイルカ観察のクルーズに出かけます。インド洋の沖合で、シロナガスクジラ、マッコウクジラ、ニタリクジラ、イルカの群れを探します。ミリッサは世界有数のホエールウォッチングの地として知られています。',
-          },
-          {
-            type: 'シュノーケリング',
-            title: 'ミリッサのシュノーケリング体験',
-            description:
-              '透明度の高い熱帯の海で、シュノーケリングを楽しみます。スリランカ南海岸の、色とりどりのサンゴや熱帯魚を観察します。',
           },
           {
             type: 'シュノーケリング',
@@ -2607,9 +2605,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'マンダラ・リゾート・ホテル',
+            title: 'ランディヤ・シービュー・ホテル',
             description:
-              'マンダラ・リゾート・ホテル、またはミリッサの同等のプレミアムなビーチフロントのホテルに宿泊します。ビーチと主な見どころに近く、モダンな設備と広い客室があります。朝食と夕食付きの2食付きプランです。',
+              'ランディヤ・シービュー・ホテル、またはミリッサの同等のプレミアムなビーチフロントのホテルに宿泊します。ビーチと主な見どころに近く、モダンな設備と広い客室があります。朝食と夕食付きの2食付きプランです。',
             extra: ['4つ星ホテル（プレミアム）', '朝食付き', '専用バスルーム', '夕食付き'],
           },
         ],
@@ -2645,20 +2643,20 @@ export const TOUR8: TourContent = {
   },
   zh: {
     title: '8天斯里蘭卡專屬包車之旅｜野生動物、文化、高地與海灘',
-    description: '難忘的8天斯里蘭卡專屬包車行程，涵蓋威爾帕圖野生動物遊、阿努拉德普勒、錫吉里耶、康提、艾拉冒險，以及輕鬆的南部海灘住宿。',
+    description: '8天斯里蘭卡專屬司機包車行程：皮杜朗加拉、錫吉里耶、康提、茶鄉、艾拉、亞拉野生動物遊與米瑞莎兩晚住宿。直接預訂，免費報價。',
     duration: '8天',
     persons: '1至20位',
     tourType: '環島行程',
     overview:
       '在一趟均衡規劃的8天旅程中，探索斯里蘭卡的野生動物、古老王國、風景山岳與金色海灘。這趟行程結合野生動物遊、聯合國教科文組織世界遺產、高地風光、茶園、瀑布與悠閒的海岸體驗，提供含早餐與晚餐的住宿與專屬交通。',
-    includes: PACKAGE_INCLUDES.zh,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.zh,
     excludes: PACKAGE_EXCLUDES.zh,
     seoIntro:
       '如果您想不趕行程地體驗古老王國、高地的壯闊景色，再以海灘為完美收尾，8天是最理想的長度。這趟斯里蘭卡專屬環島行程結合皮杜朗加拉日落景色與錫吉里耶獅子岩、丹布勒石窟寺、康提佛牙寺儀式，以及茶園上方的安布盧瓦瓦塔全景。艾拉有九孔橋、小亞當峰與羅波那瀑布，接著是亞拉豹野生動物遊，以及在米瑞莎海岸的兩晚，可賞鯨、海龜浮潛與日落獨木舟。Sundown Tours包含7晚含早餐與晚餐的4星級飯店、機場接送，以及乘坐專屬車輛、里程不限的英語司機。門票與選擇性的海上活動由您自行決定，讓您可以多花時間在野生動物或海灘上。每一天都兼顧聯合國教科文組織世界遺產與親身參與的體驗，例如村莊雙體船、香料市集與肉桂遊船，這些是巴士團常略過的內容。',
     highlights: [
       '皮杜朗加拉日落、錫吉里耶獅子岩與丹布勒石窟寺等世界遺產',
       '康提佛牙寺、文化舞蹈表演與安布盧瓦瓦塔觀景台',
-      '艾拉九孔橋、小亞當峰與亞拉國家公園吉普車野生動物遊',
+      '納努奧亞至哈利艾拉火車之旅、九孔橋、小亞當峰與亞拉吉普車野生動物遊',
       '米瑞莎賞鯨與賞海豚、海龜浮潛與日落水上活動',
       '入住精選4星級飯店7晚，含早餐與晚餐，並有專屬司機與機場接送',
     ],
@@ -2814,15 +2812,21 @@ export const TOUR8: TourContent = {
         activities: [
           {
             type: '導覽行程',
-            title: '九孔橋',
-            description:
-              '參觀代表性的九孔橋，這是斯里蘭卡最常被拍攝的地標之一，也是殖民時期鐵路工程的傑作。這座壯觀的石橋坐落在艾拉蒼翠的茶園與熱帶森林之間，完全不使用鋼材興建，至今仍是運行中的鐵路橋。您可以欣賞其宏偉的建築、拍下精彩照片，並看著著名的藍色火車穿越斯里蘭卡高地最美的風景之一。',
-          },
-          {
-            type: '導覽行程',
             title: '格雷戈里湖',
             description:
               '輕鬆造訪風景如畫的格雷戈里湖，這是努沃勒埃利耶最受歡迎的休閒景點之一。湖泊四周是優美的山景與涼爽的高地氣候，氣氛寧靜，適合觀光、攝影與休閒活動。遊客可以欣賞湖畔美景、搭船、沿步道散步，並享受適合家庭的景點，感受斯里蘭卡著名山城的魅力。',
+          },
+          {
+            type: '火車之旅',
+            title: '納努奧亞至哈利艾拉火車之旅',
+            description:
+              '在納努奧亞搭上火車，穿越茶園、雲霧繚繞的山巒與隧道，途經艾拉並駛過九孔橋，抵達哈利艾拉（Hali Ela）。司機會在哈利艾拉等候您。火車票已包含在內，視座位情況而定。',
+          },
+          {
+            type: '導覽行程',
+            title: '九孔橋',
+            description:
+              '參觀代表性的九孔橋，這是斯里蘭卡最常被拍攝的地標之一，也是殖民時期鐵路工程的傑作。這座壯觀的石橋坐落在艾拉蒼翠的茶園與熱帶森林之間，完全不使用鋼材興建，至今仍是運行中的鐵路橋。您可以欣賞其宏偉的建築、拍下精彩照片，並看著著名的藍色火車穿越斯里蘭卡高地最美的風景之一。',
           },
           {
             type: '導覽行程',
@@ -2855,7 +2859,7 @@ export const TOUR8: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: '夜宿米瑞莎。',
             extra: ['含早餐與晚餐', '4星級飯店'],
           },
@@ -2869,12 +2873,6 @@ export const TOUR8: TourContent = {
             title: '米瑞莎賞鯨與賞海豚',
             description:
               '在斯里蘭卡首屈一指的海洋野生動物勝地米瑞莎，展開難忘的賞鯨與賞海豚之旅。乘船前往印度洋深處，尋找壯麗的藍鯨、抹香鯨、布氏鯨與成群嬉戲的海豚。米瑞莎被公認為世界上最佳的賞鯨地點之一，讓遊客有難得的機會，在欣賞絕美海景的同時，看到這些溫和巨獸在自然棲地的模樣，留下難忘的野生動物體驗。',
-          },
-          {
-            type: '浮潛',
-            title: '米瑞莎浮潛體驗',
-            description:
-              '在清澈的熱帶海水中，透過刺激的浮潛體驗探索米瑞莎繽紛的水下世界。沿著斯里蘭卡南部海岸線，欣賞色彩豐富的珊瑚、熱帶礁魚與多樣的海洋生態系。這項活動非常適合熱愛海洋的旅客，在絕美的自然風光與豐富的生物多樣性中，展開沉浸式的海洋冒險。',
           },
           {
             type: '浮潛',
@@ -2896,9 +2894,9 @@ export const TOUR8: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              '在米瑞莎的Mandara Resort Hotel或同等級的高級海灘飯店舒適過夜。飯店鄰近海灘與主要景點，提供現代化設施、寬敞客房、周到的服務與放鬆的氛圍。住宿含早餐與晚餐，讓您在斯里蘭卡美麗的南部海岸度過愉快難忘的時光。',
+              '入住米瑞莎的Randiya Sea View Hotel（或同等級飯店），含早餐與晚餐。',
             extra: ['4星級飯店（高級）', '含早餐', '私人浴室', '含晚餐'],
           },
         ],

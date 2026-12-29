@@ -1,5 +1,5 @@
 import type { TourContent } from './localize';
-import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
+import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA } from './package-inclusions';
 
 /**
  * 5 day Sri Lanka round tour (id: tour5).
@@ -7,7 +7,7 @@ import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
  */
 export const TOUR5: TourContent = {
   en: {
-    title: '5 Day Sri Lanka Private Tour | Cultural Heritage, Hill Country and Wildlife Safari',
+    title: '5 Day Sri Lanka Private Tour: Sigiriya, Kandy, Tea Country and Ella',
     description:
       '5 day private Sri Lanka tour with driver: Sigiriya, Kandy, tea country, Ella, Udawalawe safari and the south west coast. Book direct, free quote.',
     duration: '5 Days',
@@ -124,6 +124,13 @@ export const TOUR5: TourContent = {
         title: 'Nuwara Eliya to Ella, Mountain Scenery',
         activities: [
           {
+            type: 'Train Ride',
+            title: { title: 'Scenic Train Ride, Nanu Oya to Hali Ela', icon: 'fa-train', color: '#33138b' },
+            description:
+              'Board the train at Nanu Oya and ride past tea plantations, misty mountains and tunnels, through Ella and over the Nine Arch Bridge, to Hali Ela. Your driver meets you at Hali Ela. The train ticket is included, subject to availability.',
+            image: 'assets/img/5daysTours/6.jpg',
+          },
+          {
             type: 'Guided tour',
             title: { title: 'Nine Arch Bridge', icon: 'fa-bridge', color: '#c0392b' },
             description:
@@ -148,8 +155,22 @@ export const TOUR5: TourContent = {
       },
       {
         day: 5,
-        title: 'Udawalawe to South West Coast: River and Conservation',
+        title: 'Ella to Udawalawe Safari and South West Coast',
         activities: [
+          {
+            type: 'Waterfall',
+            title: { title: 'Ravana Falls', icon: 'fa-water', color: '#3498db' },
+            description:
+              'Stop at Ravana Falls, one of Sri Lanka’s most picturesque waterfalls located along the Ella to Wellawaya road.',
+            image: 'assets/img/5daysTours/n0oxsxmicxgleixkq2rx.jpg',
+          },
+          {
+            type: 'Safari',
+            title: { title: 'Udawalawe National Park Safari', icon: 'fa-paw', color: '#27ae60' },
+            description:
+              'Take a jeep safari in Udawalawe National Park, one of the best places in Sri Lanka to see wild elephants all year round, along with buffalo, crocodiles and many birds. Jeep hire and park entrance are paid on site.',
+            image: 'assets/img/5daysTours/xj7qybc2bk5bwnxdkubp.jpg',
+          },
           {
             type: 'Conservation',
             title: { title: 'Sea Turtle Conservation Project', icon: 'fa-water', color: '#2980b9' },
@@ -157,25 +178,18 @@ export const TOUR5: TourContent = {
               'Visit a sea turtle conservation center along the south coast and learn about marine wildlife protection, hatchery programs and rehabilitation efforts.',
             image: 'assets/img/5daysTours/31.jpg',
           },
-          {
-            type: 'Boat Safari',
-            title: { title: 'Madu River Safari', icon: 'fa-ship', color: '#3498db' },
-            description:
-              'Enjoy a scenic boat safari through the mangrove forests and small islands of the Madu River. Discover local cinnamon cultivation and diverse wetland wildlife.',
-            image: 'assets/img/5daysTours/32.jpg',
-          },
         ],
       },
     ],
-    includes: PACKAGE_INCLUDES.en,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.en,
     excludes: PACKAGE_EXCLUDES.en,
     seoIntro:
-      'Five days unlock Sri Lanka\'s cultural triangle, hill country and wildlife corridor in a single private journey. From Pinnawala elephants and Minneriya gatherings near Sigiriya to the Lion Rock ascent, Kandy\'s Tooth Relic ceremonies, Nuwara Eliya tea estates and an Udawalawe or south coast safari, this Sundown Tours route balances UNESCO heritage with hands on experiences. Your chauffeur guide handles the winding mountain roads and early safari starts while you travel in an air conditioned vehicle with unlimited mileage. Accommodation is arranged in selected 4 star hotels on half board; we keep entrance fees separate so you control optional stops. Perfect for couples and families who want more depth than a four day sampler without committing to a full week.',
+      'Five days unlock Sri Lanka\'s cultural triangle, hill country and wildlife corridor in a single private journey. From Pinnawala elephants and Minneriya gatherings near Sigiriya to the Lion Rock ascent, Kandy\'s Tooth Relic ceremonies, Nuwara Eliya tea estates and an Udawalawe jeep safari, this Sundown Tours route balances UNESCO heritage with hands on experiences. Your chauffeur guide handles the winding mountain roads and early safari starts while you travel in an air conditioned vehicle with unlimited mileage. Accommodation is arranged in selected 4 star hotels on half board; we keep entrance fees separate so you control optional stops. Perfect for couples and families who want more depth than a four day sampler without committing to a full week.',
     highlights: [
       'Sigiriya Rock Fortress, Minneriya elephant safari and Cultural Triangle highlights',
       'Kandy Temple of the Tooth, spice gardens and traditional dance performance',
-      'Nuwara Eliya tea country, Ramboda Falls and scenic highland viewpoints',
-      'Udawalawe or south coast wildlife safari and turtle conservation visit',
+      'Nanu Oya to Hali Ela train ride, Nuwara Eliya tea country and Ramboda Falls',
+      'Udawalawe National Park jeep safari and turtle conservation visit',
       'Flexible private transport with English speaking driver guide and unlimited mileage',
     ],
     whoIsFor:
@@ -188,8 +202,8 @@ export const TOUR5: TourContent = {
         a: 'Yes. Selected 4 Star hotels with daily breakfast and dinner (Half Board) are included in the package.',
       },
       {
-        q: 'Which safari park do we visit: Minneriya, Udawalawe or Yala?',
-        a: 'Day 1 features Minneriya or Kaudulla for elephant gatherings when seasonal. Later days use Udawalawe or a south coast park depending on your route and park closures, and we confirm the best fit for your travel dates.',
+        q: 'Which safari parks do we visit on this tour?',
+        a: 'Two. Day 1 is Minneriya or Kaudulla, depending on where the elephants are gathering. Day 5 is Udawalawe National Park. Jeep hire and park entrance are paid on site.',
       },
       {
         q: 'How much driving is involved between Sigiriya, Kandy and the south coast?',
@@ -210,15 +224,15 @@ export const TOUR5: TourContent = {
     tourType: 'Rundreise',
     overview:
       'Erleben Sie die Highlights Sri Lankas auf dieser ausgewogenen Privatrundreise über 5 Tage. Reisen Sie durch das Kulturdreieck, erkunden Sie die Felsenfestung Sigiriya, besuchen Sie den heiligen Zahntempel in Kandy, fahren Sie durch die nebligen Teeplantagen von Nuwara Eliya, erleben Sie eine spannende Safari im Udawalawe Nationalpark und entspannen Sie an der wunderschönen Südwestküste. Mit privatem Transport, einem erfahrenen englischsprachigen Fahrer und komfortablen Unterkünften bietet diese Reise die ideale Mischung aus Kultur, Natur, Tierwelt und Erholung, perfekt für Paare, Familien und kleine Gruppen.',
-    includes: PACKAGE_INCLUDES.de,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
-      'Fünf Tage erschließen Sri Lankas Kulturdreieck, das Hügelland und den Wildtierkorridor auf einer einzigen privaten Reise. Von den Elefanten in Pinnawala und den Ansammlungen in Minneriya bei Sigiriya über den Aufstieg zum Löwenfelsen, die Zahntempelzeremonien in Kandy, die Teeplantagen von Nuwara Eliya bis zu einer Safari in Udawalawe oder an der Südküste verbindet diese Route von Sundown Tours UNESCO Kulturerbe mit hautnahen Erlebnissen. Ihr Fahrerguide übernimmt die kurvigen Bergstraßen und die frühen Safaristarts, während Sie in einem klimatisierten Fahrzeug mit unbegrenzter Kilometerleistung reisen. Die Unterkunft erfolgt in ausgewählten 4 Sterne Hotels auf Halbpension; Eintrittsgebühren halten wir separat, damit Sie die optionalen Stopps selbst steuern. Perfekt für Paare und Familien, die mehr Tiefgang als bei einer Viertagestour wünschen, ohne sich für eine ganze Woche zu binden.',
+      'Fünf Tage erschließen Sri Lankas Kulturdreieck, das Hügelland und den Wildtierkorridor auf einer einzigen privaten Reise. Von den Elefanten in Pinnawala und den Ansammlungen in Minneriya bei Sigiriya über den Aufstieg zum Löwenfelsen, die Zahntempelzeremonien in Kandy, die Teeplantagen von Nuwara Eliya bis zu einer Jeepsafari in Udawalawe verbindet diese Route von Sundown Tours UNESCO Kulturerbe mit hautnahen Erlebnissen. Ihr Fahrerguide übernimmt die kurvigen Bergstraßen und die frühen Safaristarts, während Sie in einem klimatisierten Fahrzeug mit unbegrenzter Kilometerleistung reisen. Die Unterkunft erfolgt in ausgewählten 4 Sterne Hotels auf Halbpension; Eintrittsgebühren halten wir separat, damit Sie die optionalen Stopps selbst steuern. Perfekt für Paare und Familien, die mehr Tiefgang als bei einer Viertagestour wünschen, ohne sich für eine ganze Woche zu binden.',
     highlights: [
       'Sigiriya Felsenfestung, Elefantensafari in Minneriya und Höhepunkte des Kulturdreiecks',
       'Zahntempel in Kandy, Gewürzgarten und traditionelle Tanzvorführung',
-      'Teeland Nuwara Eliya, Ramboda Wasserfälle und malerische Aussichtspunkte im Hochland',
-      'Wildtier Safari in Udawalawe oder an der Südküste sowie Besuch eines Schildkrötenschutzprojekts',
+      'Zugfahrt von Nanu Oya nach Hali Ela, Teeland Nuwara Eliya und Ramboda Wasserfälle',
+      'Jeepsafari im Udawalawe Nationalpark und Besuch eines Schildkrötenschutzprojekts',
       'Flexibler Privattransport mit englischsprachigem Fahrerguide und unbegrenzter Kilometerleistung',
     ],
     whoIsFor:
@@ -231,8 +245,8 @@ export const TOUR5: TourContent = {
         a: 'Ja. Ausgewählte 4 Sterne Hotels mit täglichem Frühstück und Abendessen (Halbpension) sind im Paket enthalten.',
       },
       {
-        q: 'Welchen Safaripark besuchen wir: Minneriya, Udawalawe oder Yala?',
-        a: 'Tag 1 führt je nach Saison nach Minneriya oder Kaudulla für Elefantenansammlungen. An späteren Tagen nutzen wir Udawalawe oder einen Park an der Südküste, abhängig von Ihrer Route und möglichen Parkschließungen. Wir bestätigen die beste Option für Ihre Reisedaten.',
+        q: 'Welche Safariparks besuchen wir auf dieser Tour?',
+        a: 'Zwei. An Tag 1 geht es nach Minneriya oder Kaudulla, je nachdem, wo sich die Elefanten sammeln. An Tag 5 besuchen wir den Udawalawe Nationalpark. Jeep und Parkeintritt werden vor Ort bezahlt.',
       },
       {
         q: 'Wie viel Fahrzeit liegt zwischen Sigiriya, Kandy und der Südküste?',
@@ -335,6 +349,12 @@ export const TOUR5: TourContent = {
         title: 'Nuwara Eliya nach Ella, Bergpanorama',
         activities: [
           {
+            type: 'Zugfahrt',
+            title: 'Zugfahrt von Nanu Oya nach Hali Ela',
+            description:
+              'Steigen Sie in Nanu Oya in den Zug und fahren Sie vorbei an Teeplantagen, Nebelbergen und Tunneln, durch Ella und über die Nine Arch Bridge bis Hali Ela. Ihr Fahrer erwartet Sie in Hali Ela. Die Fahrkarte ist nach Verfügbarkeit inklusive.',
+          },
+          {
             type: 'Geführte Tour',
             title: 'Nine Arch Bridge',
             description:
@@ -355,19 +375,25 @@ export const TOUR5: TourContent = {
         ],
       },
       {
-        title: 'Udawalawe zur Südwestküste: Fluss und Naturschutz',
+        title: 'Ella, Safari in Udawalawe und Südwestküste',
         activities: [
+          {
+            type: 'Wasserfall',
+            title: 'Ravana Wasserfälle',
+            description:
+              'Halten Sie an den Ravana Wasserfällen, einem der malerischsten Wasserfälle Sri Lankas an der Straße zwischen Ella und Wellawaya.',
+          },
+          {
+            type: 'Safari',
+            title: 'Safari im Udawalawe Nationalpark',
+            description:
+              'Jeepsafari im Udawalawe Nationalpark, einem der besten Orte Sri Lankas, um das ganze Jahr über wilde Elefanten zu sehen, dazu Büffel, Krokodile und viele Vögel. Jeep und Parkeintritt werden vor Ort bezahlt.',
+          },
           {
             type: 'Naturschutz',
             title: 'Meeresschildkröten Schutzprojekt',
             description:
               'Besuchen Sie ein Meeresschildkrötenschutzzentrum an der Südküste und erfahren Sie mehr über den Schutz der Meeresfauna, Brutprogramme und Rehabilitationsmaßnahmen.',
-          },
-          {
-            type: 'Bootssafari',
-            title: 'Bootssafari auf dem Madu Fluss',
-            description:
-              'Genießen Sie eine malerische Bootssafari durch die Mangrovenwälder und kleinen Inseln des Madu Flusses. Entdecken Sie den lokalen Zimtanbau und die vielfältige Feuchtgebietswelt.',
           },
         ],
       },
@@ -382,15 +408,15 @@ export const TOUR5: TourContent = {
  tourType: 'Circuit',
  overview:
  'Découvrez les incontournables du Sri Lanka lors de ce circuit privé de 5 jours parfaitement équilibre. Traversez le Triangle Culturel, explorez la forteresse rocheuse de Sigiriya, découvrez le sacré Temple de la Dent à Kandy, parcourez les plantations de thé brumeuses de Nuwara Eliya, profitez d’un safari palpitant dans le parc national d’Udawalawe et profitez de la détente le long de la magnifique côte sud ouest. Avec un transport privé, un chauffeur guide anglophone expérimenté et des hébergements confortables, ce circuit offre la combinaison idéale de culture, de nature, de faune et de détente, parfait pour les couples, les familles et les petits groupes.',
- includes: PACKAGE_INCLUDES.fr,
+ includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.fr,
  excludes: PACKAGE_EXCLUDES.fr,
  seoIntro:
- 'Cinq jours permettent de découvrir le triangle culturel, les hauts plateaux et le corridor faunique du Sri Lanka au cours d’un seul voyage privé. Des éléphants de Pinnawala et des rassemblements de Minneriya près de Sigiriya à l’ascension du Rocher du Lion, aux cérémonies du Temple de la Dent à Kandy, aux plantations de thé de Nuwara Eliya et à un safari à Udawalawe ou sur la côte sud, cet itinéraire de Sundown Tours allie patrimoine UNESCO et expériences immersives. Votre chauffeur guide gère les routes de montagne sinueuses et les départs matinaux pour le safari, tandis que vous voyagez dans un véhicule climatisé au kilométrage illimité. L’hébergement se fait dans des hôtels 4 étoiles sélectionnés, petit déjeuner et dîner inclus ; nous conservons les frais d’entrée séparément afin que vous gardiez le contrôle des arrêts optionnels. Parfait pour les couples et les familles qui souhaitent plus de profondeur qu’un aperçu de quatre jours sans s’engager sur une semaine complète.',
+ 'Cinq jours permettent de découvrir le triangle culturel, les hauts plateaux et le corridor faunique du Sri Lanka au cours d’un seul voyage privé. Des éléphants de Pinnawala et des rassemblements de Minneriya près de Sigiriya à l’ascension du Rocher du Lion, aux cérémonies du Temple de la Dent à Kandy, aux plantations de thé de Nuwara Eliya et à un safari en jeep à Udawalawe, cet itinéraire de Sundown Tours allie patrimoine UNESCO et expériences immersives. Votre chauffeur guide gère les routes de montagne sinueuses et les départs matinaux pour le safari, tandis que vous voyagez dans un véhicule climatisé au kilométrage illimité. L’hébergement se fait dans des hôtels 4 étoiles sélectionnés, petit déjeuner et dîner inclus ; nous conservons les frais d’entrée séparément afin que vous gardiez le contrôle des arrêts optionnels. Parfait pour les couples et les familles qui souhaitent plus de profondeur qu’un aperçu de quatre jours sans s’engager sur une semaine complète.',
  highlights: [
  'Forteresse rocheuse de Sigiriya, safari aux éléphants à Minneriya et points forts du Triangle culturel',
  'Temple de la Dent à Kandy, jardins d’épices et spectacle de danse traditionnelle',
- 'Pays du thé de Nuwara Eliya, chutes de Ramboda et points de vue panoramiques sur les hauts plateaux',
- 'Safari faunique à Udawalawe ou sur la côte sud et visite d’un centre de conservation des tortues',
+ 'Train de Nanu Oya à Hali Ela, pays du thé de Nuwara Eliya et chutes de Ramboda',
+ 'Safari en jeep au parc national d’Udawalawe et visite d’un centre de conservation des tortues',
  'Transport privé flexible avec chauffeur guide anglophone et kilométrage illimité',
  ],
  whoIsFor:
@@ -403,8 +429,8 @@ export const TOUR5: TourContent = {
  a: 'Oui. Des hôtels 4 étoiles sélectionnés avec petit déjeuner et dîner sont inclus dans le forfait.',
  },
  {
- q: 'Quel parc de safari est au programme : Minneriya, Udawalawe ou Yala ?',
- a: 'Le jour 1 propose Minneriya ou Kaudulla pour les rassemblements d’éléphants selon la saison. Les jours suivants utilisent Udawalawe ou un parc de la côte sud selon votre itinéraire et les fermetures de parcs ; nous confirmons la meilleure option pour vos dates de voyage.',
+ q: 'Quels parcs de safari visitons nous pendant ce circuit ?',
+ a: 'Deux. Le jour 1, Minneriya ou Kaudulla, selon l’endroit où les éléphants se rassemblent. Le jour 5, le parc national d’Udawalawe. La jeep et l’entrée des parcs se paient sur place.',
  },
  {
  q: 'Combien de temps de route entre Sigiriya, Kandy et la côte sud ?',
@@ -507,6 +533,12 @@ export const TOUR5: TourContent = {
  title: 'De Nuwara Eliya à Ella, Panoramas de montagne',
  activities: [
  {
+   type: 'Trajet en train',
+   title: 'Train panoramique de Nanu Oya à Hali Ela',
+   description:
+     'Prenez le train à Nanu Oya et traversez plantations de thé, montagnes brumeuses et tunnels, en passant par Ella et le pont Nine Arch, jusqu’à Hali Ela. Votre chauffeur vous retrouve à Hali Ela. Le billet est inclus, sous réserve de disponibilité.',
+ },
+ {
  type: 'Visite guidée',
  title: 'Nine Arch Bridge',
  description:
@@ -527,19 +559,25 @@ export const TOUR5: TourContent = {
  ],
  },
  {
- title: 'D’Udawalawe à la côte sud ouest : Rivière et préservation',
+ title: 'D’Ella au safari d’Udawalawe et à la côte sud ouest',
  activities: [
+ {
+   type: 'Cascade',
+   title: 'Chutes de Ravana',
+   description:
+     'Arrêt aux chutes de Ravana, l’une des cascades les plus pittoresques du Sri Lanka, située sur la route entre Ella et Wellawaya.',
+ },
+ {
+   type: 'Safari',
+   title: 'Safari au parc national d’Udawalawe',
+   description:
+     'Safari en jeep dans le parc national d’Udawalawe, l’un des meilleurs endroits du Sri Lanka pour voir des éléphants sauvages toute l’année, ainsi que des buffles, des crocodiles et de nombreux oiseaux. La jeep et l’entrée du parc se paient sur place.',
+ },
  {
  type: 'Préservation',
  title: 'Projet de conservation des tortues marines',
  description:
  'Visitez un centre de conservation des tortues marines sur la côte sud et découvrez la protection de la faune marine, les programmes d’élevage et les efforts de réhabilitation.',
- },
- {
- type: 'Safari fluvial',
- title: 'Safari sur la rivière Madu',
- description:
- 'Profitez d’un safari en bateau pittoresque à travers les mangroves et petites îles de la rivière Madu. Découvrez la culture locale de la cannelle et la faune variée des zones humides.',
  },
  ],
  },
@@ -554,15 +592,15 @@ export const TOUR5: TourContent = {
     tourType: 'Tour',
     overview:
       'Scoprite le meraviglie dello Sri Lanka in questo tour privato di 5 giorni perfettamente equilibrato. Attraversate il Triangolo Culturale, esplorate la Fortezza Rocciosa di Sigiriya, visitate il sacro Tempio del Dente del Buddha a Kandy, percorrete le nebbiose piantagioni di tè di Nuwara Eliya, godetevi un emozionante safari nel Parco Nazionale di Udawalawe e rilassatevi lungo la splendida costa sudoccidentale. Con trasporto privato, un autista di lingua inglese esperto e hotel 4 stelle selezionati con colazione e cena, questo tour offre la combinazione ideale di cultura, natura, fauna selvatica e relax, perfetto per coppie, famiglie e piccoli gruppi.',
-    includes: PACKAGE_INCLUDES.it,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
-      'Cinque giorni permettono di scoprire il triangolo culturale, l’altopiano centrale e il corridoio della fauna selvatica dello Sri Lanka in un unico viaggio privato. Dagli elefanti di Pinnawala e i raduni di Minneriya vicino a Sigiriya, alla salita al Lion Rock, alle cerimonie del Tempio del Dente a Kandy, alle piantagioni di tè di Nuwara Eliya, fino a un safari a Udawalawe o sulla costa meridionale, questo itinerario di Sundown Tours unisce patrimonio UNESCO ed esperienze pratiche. Il vostro autista gestisce le tortuose strade di montagna e le partenze mattutine per il safari, mentre viaggiate in un veicolo climatizzato con chilometraggio illimitato. L’alloggio è in hotel 4 stelle selezionati, con colazione e cena incluse; teniamo i biglietti d’ingresso separati così potete gestire le soste opzionali. Perfetto per coppie e famiglie che desiderano maggiore profondità rispetto a un tour di quattro giorni senza impegnarsi per un’intera settimana.',
+      'Cinque giorni permettono di scoprire il triangolo culturale, l’altopiano centrale e il corridoio della fauna selvatica dello Sri Lanka in un unico viaggio privato. Dagli elefanti di Pinnawala e i raduni di Minneriya vicino a Sigiriya, alla salita al Lion Rock, alle cerimonie del Tempio del Dente a Kandy, alle piantagioni di tè di Nuwara Eliya, fino a un safari in jeep a Udawalawe, questo itinerario di Sundown Tours unisce patrimonio UNESCO ed esperienze pratiche. Il vostro autista gestisce le tortuose strade di montagna e le partenze mattutine per il safari, mentre viaggiate in un veicolo climatizzato con chilometraggio illimitato. L’alloggio è in hotel 4 stelle selezionati, con colazione e cena incluse; teniamo i biglietti d’ingresso separati così potete gestire le soste opzionali. Perfetto per coppie e famiglie che desiderano maggiore profondità rispetto a un tour di quattro giorni senza impegnarsi per un’intera settimana.',
     highlights: [
       'Fortezza rocciosa di Sigiriya, safari agli elefanti a Minneriya e punti salienti del Triangolo Culturale',
       'Tempio del Dente a Kandy, giardini di spezie e spettacolo di danza tradizionale',
-      'Terra del tè di Nuwara Eliya, cascate di Ramboda e punti panoramici sull’altopiano',
-      'Safari a Udawalawe o sulla costa meridionale e visita a un centro di conservazione delle tartarughe',
+      'Treno da Nanu Oya a Hali Ela, terra del tè di Nuwara Eliya e cascate di Ramboda',
+      'Safari in jeep nel Parco Nazionale di Udawalawe e visita a un centro di conservazione delle tartarughe',
       'Trasporto privato flessibile con autista di lingua inglese e chilometraggio illimitato',
     ],
     whoIsFor:
@@ -575,8 +613,8 @@ export const TOUR5: TourContent = {
         a: 'Sì. Hotel 4 stelle selezionati con colazione e cena sono inclusi nel pacchetto.',
       },
       {
-        q: 'Quale parco safari visitiamo: Minneriya, Udawalawe o Yala?',
-        a: 'Il primo giorno prevede Minneriya o Kaudulla per i raduni di elefanti in base alla stagione. Nei giorni successivi si utilizza Udawalawe o un parco della costa meridionale in base al vostro percorso e alle chiusure dei parchi: confermiamo l’opzione migliore per le vostre date di viaggio.',
+        q: 'Quali parchi safari visitiamo in questo tour?',
+        a: 'Due. Il giorno 1 Minneriya o Kaudulla, secondo dove si radunano gli elefanti. Il giorno 5 il Parco Nazionale di Udawalawe. Jeep e ingressi ai parchi si pagano sul posto.',
       },
       {
         q: 'Quanto tempo di guida c’è tra Sigiriya, Kandy e la costa meridionale?',
@@ -679,6 +717,12 @@ export const TOUR5: TourContent = {
         title: 'Da Nuwara Eliya a Ella, Panorami di Montagna',
         activities: [
           {
+            type: 'Viaggio in treno',
+            title: 'Treno panoramico da Nanu Oya a Hali Ela',
+            description:
+              'Salite sul treno a Nanu Oya e viaggiate tra piantagioni di tè, montagne nebbiose e gallerie, passando per Ella e sul Nine Arch Bridge, fino a Hali Ela. Il vostro autista vi aspetta a Hali Ela. Il biglietto è incluso, secondo disponibilità.',
+          },
+          {
             type: 'Tour guidato',
             title: 'Nine Arch Bridge',
             description:
@@ -699,19 +743,25 @@ export const TOUR5: TourContent = {
         ],
       },
       {
-        title: 'Da Udawalawe alla costa sudoccidentale: fiume e conservazione',
+        title: 'Da Ella al safari di Udawalawe e alla costa sudoccidentale',
         activities: [
+          {
+            type: 'Cascata',
+            title: 'Cascate di Ravana',
+            description:
+              'Sosta alle cascate di Ravana, una delle più suggestive dello Sri Lanka, lungo la strada tra Ella e Wellawaya.',
+          },
+          {
+            type: 'Safari',
+            title: 'Safari nel Parco Nazionale di Udawalawe',
+            description:
+              'Safari in jeep nel Parco Nazionale di Udawalawe, uno dei luoghi migliori dello Sri Lanka per vedere elefanti selvatici tutto l’anno, oltre a bufali, coccodrilli e molti uccelli. Jeep e ingresso al parco si pagano sul posto.',
+          },
           {
             type: 'Conservazione',
             title: 'Progetto di conservazione delle tartarughe marine',
             description:
               'Visitate un centro di conservazione delle tartarughe marine sulla costa meridionale e scoprite la protezione della fauna marina, i programmi di incubazione e gli interventi di riabilitazione.',
-          },
-          {
-            type: 'Safari in barca',
-            title: 'Safari sul fiume Madu',
-            description:
-              'Godetevi un pittoresco safari in barca tra le foreste di mangrovie e le piccole isole del fiume Madu. Scoprite la coltivazione locale della cannella e la variegata fauna delle zone umide.',
           },
         ],
       },
@@ -726,15 +776,15 @@ export const TOUR5: TourContent = {
     tourType: 'Circuito',
     overview:
       'Descubra lo más destacado de Sri Lanka en este circuito privado de 5 días perfectamente equilibrado. Recorra el Triángulo Cultural, explore la Fortaleza Rocosa de Sigiriya, visite el sagrado Templo de la Reliquia del Diente en Kandy, atraviese las neblinosas plantaciones de té de Nuwara Eliya, disfrute de un emocionante safari en el Parque Nacional de Udawalawe y relájese en la hermosa costa suroeste. Con transporte privado, un conductor de habla inglesa experimentado y hoteles de 4 estrellas seleccionados con desayuno y cena, este circuito ofrece la combinación ideal de cultura, naturaleza, fauna y relax, perfecto para parejas, familias y grupos pequeños.',
-    includes: PACKAGE_INCLUDES.es,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
-      'Cinco días permiten descubrir el triángulo cultural, las montañas del té y el corredor de fauna de Sri Lanka en un único viaje privado. Desde los elefantes de Pinnawala y las concentraciones de Minneriya cerca de Sigiriya, hasta la ascensión al Lion Rock, las ceremonias del Templo del Diente en Kandy, las plantaciones de té de Nuwara Eliya y un safari en Udawalawe o en la costa sur, esta ruta de Sundown Tours combina patrimonio UNESCO con experiencias prácticas. Su chofer se encarga de las carreteras de montaña sinuosas y las salidas tempranas para el safari, mientras usted viaja en un vehículo con aire acondicionado y kilometraje ilimitado. El alojamiento puede organizarse en la categoría de estrellas que prefiera con desayuno y cena; mantenemos las entradas por separado para que usted controle las paradas opcionales. Perfecto para parejas y familias que buscan más profundidad que en un circuito de cuatro días, sin comprometerse a una semana completa.',
+      'Cinco días permiten descubrir el triángulo cultural, las montañas del té y el corredor de fauna de Sri Lanka en un único viaje privado. Desde los elefantes de Pinnawala y las concentraciones de Minneriya cerca de Sigiriya, hasta la ascensión al Lion Rock, las ceremonias del Templo del Diente en Kandy, las plantaciones de té de Nuwara Eliya y un safari en jeep en Udawalawe, esta ruta de Sundown Tours combina patrimonio UNESCO con experiencias prácticas. Su chofer se encarga de las carreteras de montaña sinuosas y las salidas tempranas para el safari, mientras usted viaja en un vehículo con aire acondicionado y kilometraje ilimitado. El alojamiento puede organizarse en la categoría de estrellas que prefiera con desayuno y cena; mantenemos las entradas por separado para que usted controle las paradas opcionales. Perfecto para parejas y familias que buscan más profundidad que en un circuito de cuatro días, sin comprometerse a una semana completa.',
     highlights: [
       'Fortaleza rocosa de Sigiriya, safari de elefantes en Minneriya y lo más destacado del Triángulo Cultural',
       'Templo del Diente en Kandy, jardines de especias y espectáculo de danza tradicional',
-      'País del té de Nuwara Eliya, cataratas de Ramboda y miradores panorámicos en las tierras altas',
-      'Safari de fauna en Udawalawe o en la costa sur y visite a un centro de conservación de tortugas',
+      'Tren de Nanu Oya a Hali Ela, país del té de Nuwara Eliya y cataratas de Ramboda',
+      'Safari en jeep en el Parque Nacional de Udawalawe y visita a un centro de conservación de tortugas',
       'Transporte privado flexible con chofer de habla inglesa y kilometraje ilimitado',
     ],
     whoIsFor:
@@ -747,8 +797,8 @@ export const TOUR5: TourContent = {
         a: 'Sí. Hoteles de 4 estrellas seleccionados con desayuno y cena están incluidos en el paquete.',
       },
       {
-        q: '¿Qué parque de safari visitamos: Minneriya, Udawalawe o Yala?',
-        a: 'El primer día incluye Minneriya o Kaudulla para las concentraciones de elefantes según la temporada. Los días siguientes se utiliza Udawalawe o un parque de la costa sur según su ruta y los cierres de parques; confirmamos la mejor opción para sus fechas de viaje.',
+        q: '¿Qué parques de safari visitamos en este tour?',
+        a: 'Dos. El día 1, Minneriya o Kaudulla, según dónde se concentren los elefantes. El día 5, el Parque Nacional de Udawalawe. El jeep y las entradas a los parques se pagan en el lugar.',
       },
       {
         q: '¿Cuánto tiempo de conducción hay entre Sigiriya, Kandy y la costa sur?',
@@ -851,6 +901,12 @@ export const TOUR5: TourContent = {
         title: 'De Nuwara Eliya a Ella: paisajes de montaña',
         activities: [
           {
+            type: 'Viaje en tren',
+            title: 'Tren panorámico de Nanu Oya a Hali Ela',
+            description:
+              'Suba al tren en Nanu Oya y viaje entre plantaciones de té, montañas neblinosas y túneles, pasando por Ella y el Nine Arch Bridge, hasta Hali Ela. Su conductor le espera en Hali Ela. El billete está incluido, según disponibilidad.',
+          },
+          {
             type: 'Visite guiada',
             title: 'Nine Arch Bridge',
             description:
@@ -871,19 +927,25 @@ export const TOUR5: TourContent = {
         ],
       },
       {
-        title: 'De Udawalawe a la costa suroeste: río y conservación',
+        title: 'De Ella al safari en Udawalawe y la costa suroeste',
         activities: [
+          {
+            type: 'Cascada',
+            title: 'Cataratas de Ravana',
+            description:
+              'Parada en las cataratas de Ravana, una de las más pintorescas de Sri Lanka, en la carretera entre Ella y Wellawaya.',
+          },
+          {
+            type: 'Safari',
+            title: 'Safari en el Parque Nacional de Udawalawe',
+            description:
+              'Safari en jeep por el Parque Nacional de Udawalawe, uno de los mejores lugares de Sri Lanka para ver elefantes salvajes todo el año, además de búfalos, cocodrilos y muchas aves. El jeep y la entrada al parque se pagan en el lugar.',
+          },
           {
             type: 'Conservación',
             title: 'Proyecto de conservación de tortugas marinas',
             description:
               'Visite un centro de conservación de tortugas marinas en la costa sur y conozca la protección de la fauna marina, los programas de incubación y los esfuerzos de rehabilitación.',
-          },
-          {
-            type: 'Safari en barco',
-            title: 'Safari por el Río Madu',
-            description:
-              'Disfrute de un pintoresco safari en barco por los manglares y pequeñas islas del río Madu. Descubra el cultivo local de canela y la variada fauna de los humedales.',
           },
         ],
       },
@@ -898,15 +960,15 @@ export const TOUR5: TourContent = {
  tourType: 'Wycieczka',
  overview:
  'Odkryj najważniejsze atrakcje Sri Lanki podczas tej idealnie zbalansowanej pięciodniowej prywatnej wycieczki. Przemierz Trójkąt Kulturowy, zwiedź Skalną Fortecę Sigiriya, odwiedź świętą Świątynię Zęba Buddy w Kandy, przejedź przez mgliste plantacje herbaty w Nuwara Eliya, przeżyj emocjonujące safari w Parku Narodowym Udawalawe i odpocznij na przepięknym południowo zachodnim wybrzeżu. Dzięki prywatnemu transportowi, doświadczonemu kierowcy przewodnikowi mówiącemu po angielsku oraz komfortowym opcjom noclegowym ta wycieczka oferuje idealne połączenie kultury, natury, dzikiej przyrody i relaksu. To doskonały wybór dla par, rodzin i małych grup.',
- includes: PACKAGE_INCLUDES.pl,
+ includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.pl,
  excludes: PACKAGE_EXCLUDES.pl,
  seoIntro:
- 'Pięć dni pozwala odkryć Trójkąt Kulturowy, wyżyny herbaciane i korytarz dzikiej przyrody Sri Lanki podczas jednej prywatnej podróży. Od słoni w Pinnawali i zgromadzeń w Minneriya blisko Sigiriya, przez wspinaczkę na Lion Rock, ceremonie w Świątyni Zęba w Kandy, plantacje herbaty w Nuwara Eliya, aż po safari w Udawalawe lub na południowym wybrzeżu, ta trasa Sundown Tours łączy dziedzictwo UNESCO z praktycznymi doświadczeniami. Kierowca przewodnik zajmuje się krętymi górskimi drogami i wczesnymi wyjazdami na safari, a Państwo podróżują klimatyzowanym pojazdem z nielimitowanym przebiegiem. Nocleg w hotelach czterogwiazdkowych ze śniadaniem i kolacją jest wliczony w cenę pakietu; opłaty za wstęp trzymamy osobno, dzięki czemu sami decydują Państwo o opcjonalnych przystankach. Idealne dla par i rodzin, które chcą więcej niż w czterodniowym wyjeździe, ale nie chcą poświęcać całego tygodnia.',
+ 'Pięć dni pozwala odkryć Trójkąt Kulturowy, wyżyny herbaciane i korytarz dzikiej przyrody Sri Lanki podczas jednej prywatnej podróży. Od słoni w Pinnawali i zgromadzeń w Minneriya blisko Sigiriya, przez wspinaczkę na Lion Rock, ceremonie w Świątyni Zęba w Kandy, plantacje herbaty w Nuwara Eliya, aż po safari jeepem w Udawalawe, ta trasa Sundown Tours łączy dziedzictwo UNESCO z praktycznymi doświadczeniami. Kierowca przewodnik zajmuje się krętymi górskimi drogami i wczesnymi wyjazdami na safari, a Państwo podróżują klimatyzowanym pojazdem z nielimitowanym przebiegiem. Nocleg w hotelach czterogwiazdkowych ze śniadaniem i kolacją jest wliczony w cenę pakietu; opłaty za wstęp trzymamy osobno, dzięki czemu sami decydują Państwo o opcjonalnych przystankach. Idealne dla par i rodzin, które chcą więcej niż w czterodniowym wyjeździe, ale nie chcą poświęcać całego tygodnia.',
  highlights: [
  'Skalna forteca Sigiriya, safari ze słoniami w Minneriya i najważniejsze punkty Trójkąta Kulturowego',
  'Świątynia Zęba w Kandy, ogrody przypraw i tradycyjny pokaz tańca',
- 'Kraina herbaty Nuwara Eliya, wodospady Ramboda i widokowe punkty w górach',
- 'Safari z dziką przyrodą w Udawalawe lub na południowym wybrzeżu oraz wizyta w ośrodku ochrony żółwi',
+ 'Pociąg z Nanu Oya do Hali Ela, kraina herbaty Nuwara Eliya i wodospady Ramboda',
+ 'Safari jeepem w Parku Narodowym Udawalawe i wizyta w ośrodku ochrony żółwi',
  'Elastyczny prywatny transport z anglojęzycznym kierowcą przewodnikiem i nielimitowanym przebiegiem',
  ],
  whoIsFor:
@@ -919,8 +981,8 @@ export const TOUR5: TourContent = {
  a: 'Tak. Wybrane hotele czterogwiazdkowe ze śniadaniem i kolacją są wliczone w cenę pakietu.',
  },
  {
- q: 'Który park safari odwiedzamy: Minneriya, Udawalawe czy Yala?',
- a: 'Pierwszego dnia odwiedzamy Minneriya lub Kaudulla, gdzie gromadzą się słonie, zależnie od sezonu. W kolejnych dniach korzystamy z Udawalawe lub parku na południowym wybrzeżu, w zależności od trasy i zamknięć parków; najlepszą opcję potwierdzimy dla Państwa terminu podróży.',
+ q: 'Które parki safari odwiedzamy podczas tej wycieczki?',
+ a: 'Dwa. Pierwszego dnia Minneriya lub Kaudulla, zależnie od tego, gdzie gromadzą się słonie. Piątego dnia Park Narodowy Udawalawe. Za jeepa i wstęp do parków płaci się na miejscu.',
  },
  {
  q: 'Ile czasu zajmuje jazda między Sigiriya, Kandy i południowym wybrzeżem?',
@@ -1023,6 +1085,12 @@ export const TOUR5: TourContent = {
  title: 'Z Nuwara Eliya do Elli: górskie panoramy',
  activities: [
  {
+   type: 'Przejazd pociągiem',
+   title: 'Widokowy pociąg z Nanu Oya do Hali Ela',
+   description:
+     'Wsiądź do pociągu w Nanu Oya i jedź wśród plantacji herbaty, mglistych gór i tuneli, przez Ellę i most Nine Arch, do Hali Ela. Kierowca czeka na Ciebie w Hali Ela. Bilet jest w cenie, w zależności od dostępności.',
+ },
+ {
  type: 'Wycieczka z przewodnikiem',
  title: 'Most Nine Arch',
  description:
@@ -1043,19 +1111,25 @@ export const TOUR5: TourContent = {
  ],
  },
  {
- title: 'Z Udawalawe na południowo zachodnie wybrzeże: rzeka i ochrona przyrody',
+ title: 'Z Elli na safari w Udawalawe i południowo zachodnie wybrzeże',
  activities: [
+ {
+   type: 'Wodospad',
+   title: 'Wodospad Ravana',
+   description:
+     'Zatrzymaj się przy wodospadzie Ravana, jednym z najbardziej malowniczych wodospadów Sri Lanki, przy drodze między Ellą a Wellawayą.',
+ },
+ {
+   type: 'Safari',
+   title: 'Safari w Parku Narodowym Udawalawe',
+   description:
+     'Safari jeepem w Parku Narodowym Udawalawe, jednym z najlepszych miejsc na Sri Lance do oglądania dzikich słoni przez cały rok, a także bawołów, krokodyli i wielu ptaków. Za jeepa i wstęp do parku płaci się na miejscu.',
+ },
  {
  type: 'Ochrona przyrody',
  title: 'Projekt Ochrony Żółwi Morskich',
  description:
  'Odwiedź centrum ochrony żółwi morskich na południowym wybrzeżu i poznaj programy ochrony fauny morskiej, wylęgarnie i działania rehabilitacyjne.',
- },
- {
- type: 'Safari łodzią',
- title: 'Safari na Rzece Madu',
- description:
- 'Skorzystaj z malowniczego safari łodzią przez lasy namorzynowe i małe wyspy rzeki Madu. Poznaj lokalne uprawy cynamonu i bogatą przyrodę terenów podmokłych.',
  },
  ],
  },
@@ -1070,15 +1144,15 @@ export const TOUR5: TourContent = {
     tourType: 'Тур',
     overview:
       'Откройте для себя главные достопримечательности Шри Ланки в этом идеально сбалансированном частном туре на 5 дней. Проедьте через Культурный треугольник, исследуйте скальную крепость Сигирия, посетите священный Храм Зуба Будды в Канди, пройдитесь по туманным чайным плантациям Нувара Элии, насладитесь увлекательным сафари в национальном парке Удавалаве и отдохните на прекрасном юго западном побережье. Благодаря частному транспорту, опытному англоговорящему водителю и гиду и отелям категории 4 звезды с завтраком и ужином этот тур предлагает идеальное сочетание культуры, природы, дикой природы и отдыха: идеально для пар, семей и небольших групп.',
-    includes: PACKAGE_INCLUDES.ru,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.ru,
     excludes: PACKAGE_EXCLUDES.ru,
     seoIntro:
-      'Пять дней открывают Культурный треугольник, чайные горы и коридор дикой природы Шри Ланки в рамках одной частной поездки. От слонов Пиннавелы и скоплений в Миннерии рядом с Сигирией, через восхождение на Львиную скалу, церемонии в Храме Зуба в Канди, чайные плантации Нувара Элии и сафари в Удавалаве или на южном побережье этот маршрут Sundown Tours сочетает наследие ЮНЕСКО с живыми впечатлениями. Ваш водитель и гид берёт на себя извилистые горные дороги и ранние выезды на сафари, пока вы путешествуете в кондиционированном автомобиле с неограниченным пробегом. Проживание в отелях категории 4 звезды с завтраком и ужином включено; входные билеты мы держим отдельно, чтобы вы сами управляли дополнительными остановками. Идеально для пар и семей, которым нужно больше глубины, чем в четырёхдневном туре, но без обязательств на целую неделю.',
+      'Пять дней открывают Культурный треугольник, чайные горы и коридор дикой природы Шри Ланки в рамках одной частной поездки. От слонов Пиннавелы и скоплений в Миннерии рядом с Сигирией, через восхождение на Львиную скалу, церемонии в Храме Зуба в Канди, чайные плантации Нувара Элии и джип сафари в Удавалаве этот маршрут Sundown Tours сочетает наследие ЮНЕСКО с живыми впечатлениями. Ваш водитель и гид берёт на себя извилистые горные дороги и ранние выезды на сафари, пока вы путешествуете в кондиционированном автомобиле с неограниченным пробегом. Проживание в отелях категории 4 звезды с завтраком и ужином включено; входные билеты мы держим отдельно, чтобы вы сами управляли дополнительными остановками. Идеально для пар и семей, которым нужно больше глубины, чем в четырёхдневном туре, но без обязательств на целую неделю.',
     highlights: [
       'Скальная крепость Сигирия, слоновье сафари в Миннерии и главные достопримечательности Культурного треугольника',
       'Храм Зуба в Канди, сады специй и традиционное танцевальное представление',
-      'Чайный край Нувара Элия, водопады Рамбода и живописные смотровые площадки в горах',
-      'Сафари в поисках диких животных в Удавалаве или на южном побережье и визит в центр по охране черепах',
+      'Поезд из Нану Ойя в Хали Элу, чайный край Нувара Элия и водопады Рамбода',
+      'Джип сафари в национальном парке Удавалаве и визит в центр по охране черепах',
       'Гибкий частный транспорт с англоговорящим водителем и гидом и неограниченным пробегом',
     ],
     whoIsFor:
@@ -1091,8 +1165,8 @@ export const TOUR5: TourContent = {
         a: 'Да. Выбранные отели 4 звезды с завтраком и ужином включены в пакет.',
       },
       {
-        q: 'Какой парк для сафари мы посещаем: Миннерию, Удавалаве или Ялу?',
-        a: 'В первый день, в зависимости от сезона, используется Миннерия или Каудулла для наблюдения за скоплениями слонов. В последующие дни используется Удавалаве или парк на южном побережье в зависимости от маршрута и закрытий парков: мы подтверждаем оптимальный вариант для ваших дат поездки.',
+        q: 'Какие парки для сафари мы посещаем в этом туре?',
+        a: 'Два. В день 1 это Миннерия или Каудулла, в зависимости от того, где собираются слоны. В день 5 это национальный парк Удавалаве. Джип и вход в парки оплачиваются на месте.',
       },
       {
         q: 'Сколько времени занимает дорога между Сигирией, Канди и южным побережьем?',
@@ -1195,6 +1269,12 @@ export const TOUR5: TourContent = {
         title: 'От Нувара Элии до Эллы: горные пейзажи',
         activities: [
           {
+            type: 'Поездка на поезде',
+            title: 'Поезд из Нану Ойя в Хали Элу',
+            description:
+              'Сядьте на поезд в Нану Ойя и проедьте мимо чайных плантаций, туманных гор и через тоннели, через Эллу и по мосту Девяти Арок до Хали Элы. Водитель встретит вас в Хали Эле. Билет включён при наличии мест.',
+          },
+          {
             type: 'Экскурсия с гидом',
             title: 'Мост Девяти Арок',
             description:
@@ -1215,19 +1295,25 @@ export const TOUR5: TourContent = {
         ],
       },
       {
-        title: 'От Удавалаве до юго западного побережья: река и охрана природы',
+        title: 'Из Эллы на сафари в Удавалаве и юго западное побережье',
         activities: [
+          {
+            type: 'Водопад',
+            title: 'Водопад Равана',
+            description:
+              'Остановка у водопада Равана, одного из самых живописных водопадов Шри Ланки на дороге между Эллой и Веллавайей.',
+          },
+          {
+            type: 'Сафари',
+            title: 'Сафари в национальном парке Удавалаве',
+            description:
+              'Джип сафари в национальном парке Удавалаве, одном из лучших мест Шри Ланки, где диких слонов можно увидеть круглый год, а также буйволов, крокодилов и множество птиц. Джип и вход в парк оплачиваются на месте.',
+          },
           {
             type: 'Охрана природы',
             title: 'Проект по охране морских черепах',
             description:
               'Посетите центр по охране морских черепах на южном побережье и узнайте о защите морской фауны, программах инкубации и мерах по восстановлению популяции.',
-          },
-          {
-            type: 'Лодочное сафари',
-            title: 'Сафари на реке Маду',
-            description:
-              'Насладитесь живописным лодочным сафари через мангровые леса и небольшие острова реки Маду. Познакомьтесь с местным выращиванием корицы и разнообразной флорой и фауной заболоченных угодий.',
           },
         ],
       },
@@ -1242,15 +1328,15 @@ export const TOUR5: TourContent = {
     tourType: 'Rondreis',
     overview:
       'Ontdek de hoogtepunten van Sri Lanka tijdens deze evenwichtige privérondreis van 5 dagen. Reis door de Culturele Driehoek, beklim de rotsvesting van Sigiriya, bezoek de heilige Tempel van de Tand in Kandy, rijd door de nevelige theeplantages van Nuwara Eliya, maak een spannende safari in Nationaal Park Udawalawe en kom tot rust aan de mooie zuidwestkust. Met privévervoer, een ervaren Engelssprekende chauffeurgids en comfortabele overnachtingen biedt deze reis de juiste mix van cultuur, natuur, wilde dieren en ontspanning. Geschikt voor stellen, gezinnen en kleine groepen.',
-    includes: PACKAGE_INCLUDES.nl,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.nl,
     excludes: PACKAGE_EXCLUDES.nl,
     seoIntro:
-      'In vijf dagen ziet u de Culturele Driehoek, het heuvelland en het wildgebied van Sri Lanka in één privéreis. Van de olifanten in Pinnawala en de samenkomsten in Minneriya bij Sigiriya tot de beklimming van de Leeuwenrots, de ceremonies rond de tandrelikwie in Kandy, de theeplantages van Nuwara Eliya en een safari in Udawalawe of aan de zuidkust: deze route van Sundown Tours verbindt werelderfgoed van UNESCO met ervaringen van dichtbij. Uw chauffeurgids neemt de bochtige bergwegen en het vroege vertrek voor de safari voor zijn rekening, terwijl u reist in een privévoertuig met airconditioning en een onbeperkt aantal kilometers. De overnachtingen zijn inclusief ontbijt en avondeten in hotels met 4 sterren. Entreegelden houden wij apart, zodat u zelf bepaalt welke stops u maakt. Geschikt voor stellen en gezinnen. U krijgt meer diepgang dan bij een kennismaking van vier dagen, zonder u voor een volle week vast te leggen.',
+      'In vijf dagen ziet u de Culturele Driehoek, het heuvelland en het wildgebied van Sri Lanka in één privéreis. Van de olifanten in Pinnawala en de samenkomsten in Minneriya bij Sigiriya tot de beklimming van de Leeuwenrots, de ceremonies rond de tandrelikwie in Kandy, de theeplantages van Nuwara Eliya en een jeepsafari in Udawalawe: deze route van Sundown Tours verbindt werelderfgoed van UNESCO met ervaringen van dichtbij. Uw chauffeurgids neemt de bochtige bergwegen en het vroege vertrek voor de safari voor zijn rekening, terwijl u reist in een privévoertuig met airconditioning en een onbeperkt aantal kilometers. De overnachtingen zijn inclusief ontbijt en avondeten in hotels met 4 sterren. Entreegelden houden wij apart, zodat u zelf bepaalt welke stops u maakt. Geschikt voor stellen en gezinnen. U krijgt meer diepgang dan bij een kennismaking van vier dagen, zonder u voor een volle week vast te leggen.',
     highlights: [
       'Rotsvesting van Sigiriya, olifantensafari in Minneriya en hoogtepunten van de Culturele Driehoek',
       'Tempel van de Tand in Kandy, specerijentuinen en een traditionele dansvoorstelling',
-      'Theeland van Nuwara Eliya, Ramboda Falls en mooie uitzichtpunten in het hoogland',
-      'Safari in Udawalawe of aan de zuidkust, en een bezoek aan een project voor zeeschildpadden',
+      'Treinrit van Nanu Oya naar Hali Ela, theeland Nuwara Eliya en de Ramboda watervallen',
+      'Jeepsafari in Nationaal Park Udawalawe en een bezoek aan een project voor zeeschildpadden',
       'Flexibel privévervoer met een Engelssprekende chauffeurgids en een onbeperkt aantal kilometers',
     ],
     whoIsFor:
@@ -1263,8 +1349,8 @@ export const TOUR5: TourContent = {
         a: 'Ja. Geselecteerde hotels met 4 sterren, met dagelijks ontbijt en avondeten, zijn in het pakket inbegrepen.',
       },
       {
-        q: 'Welk safaripark bezoeken wij: Minneriya, Udawalawe of Yala?',
-        a: 'Op dag 1 gaat u naar Minneriya of Kaudulla voor de samenkomst van olifanten, wanneer het seizoen dat toelaat. Op latere dagen gaan wij naar Udawalawe of een park aan de zuidkust, afhankelijk van uw route en van sluitingen van parken. Wij bevestigen wat het best past bij uw reisdata.',
+        q: 'Welke safariparken bezoeken wij tijdens deze reis?',
+        a: 'Twee. Op dag 1 gaat u naar Minneriya of Kaudulla, afhankelijk van waar de olifanten samenkomen. Op dag 5 bezoekt u Nationaal Park Udawalawe. De jeep en de toegang tot de parken betaalt u ter plaatse.',
       },
       {
         q: 'Hoeveel rijtijd zit er tussen Sigiriya, Kandy en de zuidkust?',
@@ -1367,6 +1453,12 @@ export const TOUR5: TourContent = {
         title: 'Van Nuwara Eliya naar Ella: berglandschap',
         activities: [
           {
+            type: 'Treinrit',
+            title: 'Treinrit van Nanu Oya naar Hali Ela',
+            description:
+              'U stapt in Nanu Oya op de trein en reist langs theeplantages, nevelige bergen en door tunnels, via Ella en over de Nine Arch Bridge, naar Hali Ela. Uw chauffeur wacht u op in Hali Ela. Het treinkaartje is inbegrepen, afhankelijk van beschikbaarheid.',
+          },
+          {
             type: 'Rondleiding',
             title: 'Nine Arch Bridge',
             description:
@@ -1387,19 +1479,25 @@ export const TOUR5: TourContent = {
         ],
       },
       {
-        title: 'Van Udawalawe naar de zuidwestkust: rivier en natuurbehoud',
+        title: 'Van Ella naar de safari in Udawalawe en de zuidwestkust',
         activities: [
+          {
+            type: 'Waterval',
+            title: 'Ravana Falls',
+            description:
+              'Stop bij Ravana Falls, een van de mooiste watervallen van Sri Lanka, langs de weg van Ella naar Wellawaya.',
+          },
+          {
+            type: 'Safari',
+            title: 'Safari in Nationaal Park Udawalawe',
+            description:
+              'Jeepsafari in Nationaal Park Udawalawe, een van de beste plekken in Sri Lanka om het hele jaar wilde olifanten te zien, en ook buffels, krokodillen en veel vogels. De jeep en de toegang tot het park betaalt u ter plaatse.',
+          },
           {
             type: 'Natuurbehoud',
             title: 'Beschermingsproject voor zeeschildpadden',
             description:
               'Bezoek een centrum voor zeeschildpadden aan de zuidkust. U hoort meer over de bescherming van het zeeleven, het uitbroeden van eieren en de revalidatie van dieren.',
-          },
-          {
-            type: 'Boottocht',
-            title: 'Boottocht op de Madurivier',
-            description:
-              'Maak een mooie boottocht door de mangrovebossen en de kleine eilanden van de Madurivier. Ontdek de lokale kaneelteelt en de dieren van dit waterrijke gebied.',
           },
         ],
       },
@@ -1414,15 +1512,15 @@ export const TOUR5: TourContent = {
     tourType: '周遊ツアー',
     overview:
       'バランスのよい5日間の貸切周遊で、スリランカの見どころを巡ります。\n\n文化三角地帯を抜け、シーギリヤ・ロックを探検し、キャンディの仏歯寺を訪ね、ヌワラエリヤの霧の茶畑を旅し、ウダワラウェ国立公園のサファリを楽しみ、美しい南西海岸でくつろぎます。\n\n専用車、経験豊富な英語を話すドライバーガイド、快適な宿泊で、文化、自然、野生動物、くつろぎをバランスよく味わえ、カップル、ご家族、少人数のグループに最適です。',
-    includes: PACKAGE_INCLUDES.ja,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.ja,
     excludes: PACKAGE_EXCLUDES.ja,
     seoIntro:
-      '5日間で、スリランカの文化三角地帯、高原地帯、野生動物の回廊を、1回の貸切の旅で巡れます。ピンナワラのゾウとシーギリヤ近くのミンネリヤの群れから、シーギリヤ・ロックの登頂、キャンディの仏歯寺の儀式、ヌワラエリヤの茶園、ウダワラウェまたは南海岸のサファリまで、このSundown Toursのルートは、ユネスコ世界遺産と体験をバランスよく組み合わせます。ドライバーガイドが、曲がりくねった山道と早朝のサファリを担当し、エアコン付きの走行距離無制限の車で移動します。宿泊は、厳選した4つ星ホテルの2食付きで、入場料は別なので、立ち寄り先を自由に選べます。4日間の入門より深く、1週間まではかけたくないカップルとご家族に最適です。',
+      '5日間で、スリランカの文化三角地帯、高原地帯、野生動物の回廊を、1回の貸切の旅で巡れます。ピンナワラのゾウとシーギリヤ近くのミンネリヤの群れから、シーギリヤ・ロックの登頂、キャンディの仏歯寺の儀式、ヌワラエリヤの茶園、ウダワラウェのジープサファリまで、このSundown Toursのルートは、ユネスコ世界遺産と体験をバランスよく組み合わせます。ドライバーガイドが、曲がりくねった山道と早朝のサファリを担当し、エアコン付きの走行距離無制限の車で移動します。宿泊は、厳選した4つ星ホテルの2食付きで、入場料は別なので、立ち寄り先を自由に選べます。4日間の入門より深く、1週間まではかけたくないカップルとご家族に最適です。',
     highlights: [
       'シーギリヤ・ロックの要塞、ミンネリヤのゾウのサファリ、文化三角地帯の見どころ',
       'キャンディの仏歯寺、スパイスガーデン、伝統舞踊のショー',
-      'ヌワラエリヤの紅茶の産地、ランボダの滝、高原の景色のよい展望台',
-      'ウダワラウェまたは南海岸の野生動物のサファリと、ウミガメの保護施設の見学',
+      'ナヌオヤからハリエラへの列車の旅、ヌワラエリヤの紅茶の産地、ランボダの滝',
+      'ウダワラウェ国立公園のジープサファリと、ウミガメの保護施設の見学',
       '英語を話すドライバーガイド付きの、自由な専用車（走行距離無制限）',
     ],
     whoIsFor:
@@ -1435,8 +1533,8 @@ export const TOUR5: TourContent = {
         a: 'はい。厳選した4つ星ホテルの、毎日の朝食と夕食付き（2食付き）の宿泊が、パッケージに含まれます。',
       },
       {
-        q: 'どのサファリの公園に行きますか？ミンネリヤ、ウダワラウェ、ヤーラのどれですか？',
-        a: '1日目は、時期によって、ミンネリヤまたはカウドゥッラで、ゾウの群れを見ます。後半は、ルートと公園の閉鎖状況に応じて、ウダワラウェまたは南海岸の公園を使い、日程に合う最適な場所を確認します。',
+        q: 'このツアーでは、どのサファリの公園に行きますか？',
+        a: '2か所です。1日目は、ゾウの群れが集まる場所に応じて、ミンネリヤまたはカウドゥッラへ行きます。5日目はウダワラウェ国立公園です。ジープ代と入園料は現地払いです。',
       },
       {
         q: 'シーギリヤ、キャンディ、南海岸の間の運転は、どのくらいですか？',
@@ -1542,6 +1640,12 @@ export const TOUR5: TourContent = {
         title: 'ヌワラエリヤからエッラへ：山の景色',
         activities: [
           {
+            type: '列車の旅',
+            title: 'ナヌオヤからハリエラへの列車の旅',
+            description:
+              'ナヌオヤで列車に乗り、茶畑、霧に包まれた山々、トンネルを抜け、エッラを通ってナインアーチブリッジを渡り、ハリエラへ向かいます。ドライバーはハリエラでお待ちしています。切符は空席状況に応じて料金に含まれます。',
+          },
+          {
             type: 'ガイド付きツアー',
             title: 'ナインアーチブリッジ',
             description:
@@ -1563,19 +1667,25 @@ export const TOUR5: TourContent = {
         ],
       },
       {
-        title: 'ウダワラウェから南西海岸へ：川と自然保護',
+        title: 'エッラからウダワラウェのサファリと南西海岸へ',
         activities: [
+          {
+            type: '滝',
+            title: 'ラーヴァナの滝',
+            description:
+              'エッラからウェラワヤへ向かう道沿いにある、スリランカで最も絵になる滝の一つ、ラーヴァナの滝に立ち寄ります。',
+          },
+          {
+            type: 'サファリ',
+            title: 'ウダワラウェ国立公園のサファリ',
+            description:
+              '一年を通して野生のゾウが見られる、スリランカでも特におすすめのウダワラウェ国立公園で、ジープサファリを楽しみます。水牛、ワニ、多くの野鳥も見られます。ジープ代と入園料は現地払いです。',
+          },
           {
             type: '保護活動',
             title: 'ウミガメ保護プロジェクト',
             description:
               '南海岸のウミガメの保護施設を訪ね、海の野生動物の保護、孵化の取り組み、回復の活動を学びます。',
-          },
-          {
-            type: 'ボートサファリ',
-            title: 'マドゥ川のサファリ',
-            description:
-              'マドゥ川のマングローブの森と小さな島々を、ボートで巡ります。地元のシナモン栽培と、湿地の多様な野生動物を知ります。',
           },
         ],
       },
@@ -1589,15 +1699,15 @@ export const TOUR5: TourContent = {
     tourType: '環島行程',
     overview:
       '在這趟均衡規劃的5天專屬環島行程中，探索斯里蘭卡的精華。穿越文化三角區，探索錫吉里耶岩石堡壘，造訪康提神聖的佛牙寺，穿過努沃勒埃利耶雲霧繚繞的茶園，體驗刺激的烏達瓦拉韋國家公園野生動物遊，並在美麗的西南海岸放鬆身心。有專屬交通、經驗豐富的英語司機兼導遊與舒適的住宿選擇，這趟行程將文化、自然、野生動物與放鬆結合得恰到好處，非常適合情侶、家庭與小團體。',
-    includes: PACKAGE_INCLUDES.zh,
+    includes: PACKAGE_INCLUDES_TRAIN_NANU_OYA_HALI_ELA.zh,
     excludes: PACKAGE_EXCLUDES.zh,
     seoIntro:
-      '五天的專屬旅程，就能解鎖斯里蘭卡的文化三角區、高地與野生動物走廊。從錫吉里耶附近的品納瓦拉大象與明尼里亞大象聚集，到攀登獅子岩、康提佛牙寺儀式、努沃勒埃利耶茶園，再到烏達瓦拉韋或南部海岸野生動物遊，Sundown Tours這條路線兼顧世界遺產與親身參與的體驗。您的司機兼導遊負責蜿蜒的山路與清晨出發的野生動物遊，您則乘坐有空調、里程不限的車輛。住宿安排在精選4星級飯店，含早餐與晚餐，門票另計，讓您自行決定選擇性景點。非常適合想要比4天行程更深入、但又不想安排整整一週的情侶與家庭。',
+      '五天的專屬旅程，就能解鎖斯里蘭卡的文化三角區、高地與野生動物走廊。從錫吉里耶附近的品納瓦拉大象與明尼里亞大象聚集，到攀登獅子岩、康提佛牙寺儀式、努沃勒埃利耶茶園，再到烏達瓦拉韋吉普車野生動物遊，Sundown Tours這條路線兼顧世界遺產與親身參與的體驗。您的司機兼導遊負責蜿蜒的山路與清晨出發的野生動物遊，您則乘坐有空調、里程不限的車輛。住宿安排在精選4星級飯店，含早餐與晚餐，門票另計，讓您自行決定選擇性景點。非常適合想要比4天行程更深入、但又不想安排整整一週的情侶與家庭。',
     highlights: [
       '錫吉里耶岩石堡壘、明尼里亞大象野生動物遊與文化三角區亮點',
       '康提佛牙寺、香料園與傳統舞蹈表演',
-      '努沃勒埃利耶茶鄉、藍博達瀑布與風景優美的高地觀景點',
-      '烏達瓦拉韋或南部海岸野生動物遊，以及海龜保育參觀',
+      '納努奧亞至哈利艾拉火車之旅、努沃勒埃利耶茶鄉與藍博達瀑布',
+      '烏達瓦拉韋國家公園吉普車野生動物遊，以及海龜保育參觀',
       '彈性的專屬交通，配有英語司機兼導遊，里程不限',
     ],
     whoIsFor: '適合初訪旅客、想在五天內體驗文化、高地與野生動物的家庭與情侶。錫吉里耶需要陡峭攀登，中等體能會比較輕鬆，也可依需求改為皮杜朗加拉或較輕鬆的路線。',
@@ -1608,8 +1718,8 @@ export const TOUR5: TourContent = {
         a: '包含。行程價格含精選4星級飯店，每日提供早餐與晚餐（含早晚餐）。',
       },
       {
-        q: '我們會去哪個野生動物園區：明尼里亞、烏達瓦拉韋還是亞拉？',
-        a: '第1天在季節適合時，會前往明尼里亞或考杜拉看大象聚集。後面幾天則依您的路線與公園關閉情況，前往烏達瓦拉韋或南部海岸的公園，我們會依您的旅行日期確認最合適的安排。',
+        q: '這個行程會去哪些野生動物園區？',
+        a: '共兩個。第1天依大象聚集的地點，前往明尼里亞或考杜拉。第5天前往烏達瓦拉韋國家公園。吉普車與公園門票在現場支付。',
       },
       {
         q: '錫吉里耶、康提與南部海岸之間要開多久的車？',
@@ -1703,6 +1813,12 @@ export const TOUR5: TourContent = {
         title: '努沃勒埃利耶前往艾拉，山景風光',
         activities: [
           {
+            type: '火車之旅',
+            title: '納努奧亞至哈利艾拉火車之旅',
+            description:
+              '在納努奧亞搭上火車，穿越茶園、雲霧繚繞的山巒與隧道，途經艾拉並駛過九孔橋，抵達哈利艾拉（Hali Ela）。司機會在哈利艾拉等候您。火車票已包含在內，視座位情況而定。',
+          },
+          {
             type: '導覽行程',
             title: '九孔橋',
             description: '艾拉與德莫達拉車站之間的雄偉九孔橋，是20世紀初最偉大的工程奇蹟之一。',
@@ -1721,17 +1837,24 @@ export const TOUR5: TourContent = {
         ],
       },
       {
-        title: '烏達瓦拉韋前往西南海岸：河流與保育',
+        title: '艾拉前往烏達瓦拉韋野生動物遊與西南海岸',
         activities: [
+          {
+            type: '瀑布',
+            title: '羅波那瀑布',
+            description:
+              '停靠羅波那瀑布，這是斯里蘭卡最如畫的瀑布之一，位於艾拉前往韋拉瓦亞的公路旁。',
+          },
+          {
+            type: '野生動物遊',
+            title: '烏達瓦拉韋國家公園野生動物遊',
+            description:
+              '在烏達瓦拉韋國家公園搭乘吉普車遊覽，這裡是斯里蘭卡全年觀賞野生大象的最佳地點之一，還能看到水牛、鱷魚與許多鳥類。吉普車與公園門票在現場支付。',
+          },
           {
             type: '保育',
             title: '海龜保育計畫',
             description: '參觀南部海岸的海龜保育中心，了解海洋野生動物保護、孵化計畫與復育工作。',
-          },
-          {
-            type: '乘船遊覽',
-            title: '馬杜河野生動物遊船',
-            description: '搭船穿越馬杜河的紅樹林與小島，欣賞沿途風光。了解當地的肉桂種植，並觀察多樣的濕地野生動物。',
           },
         ],
       },

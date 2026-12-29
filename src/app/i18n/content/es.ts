@@ -111,21 +111,26 @@ export const es: Dict = {
       previewAlt: 'Vista previa de la foto del circuito',
       bookNow: 'Reservar este circuito',
       chatWhatsApp: 'Chatear por WhatsApp',
-      trustFreeCancel: 'Cancelación gratuita',
+      trustFreeCancel: 'Cancelación gratuita hasta 1 día antes',
       trustPayLater: 'Pagar después',
       trustLocal: 'Equipo local desde 1992',
+      directTitle: '¿Por qué reservar directamente con Sundown Tours?',
+      direct1: 'Planificas el viaje con el equipo local que lo realiza.',
+      direct2: 'La ruta, los hoteles y el ritmo se adaptan a ti.',
+      direct3: 'Recibes el precio total por escrito antes de pagar.',
+      direct4: 'Puedes escribirnos por WhatsApp antes y durante el viaje.',
       reviewsTripAdvisor: 'Leer opiniones en TripAdvisor',
       mobileBookBar: 'Listo para reservar?',
     },
     card: {
       perPerson: '/ persona',
-      freeCancel: 'Cancelación gratuita',
-      instantConfirm: 'Confirmación inmediata',
+      freeCancel: 'Cancelación gratuita hasta 1 día antes',
+      instantConfirm: 'Confirmación en 24 horas',
       payLater: 'Pago posterior',
     },
     booking: {
       title: 'Reservar este circuito',
-      freeCancel: 'Cancelación gratuita',
+      freeCancel: 'Cancelación gratuita hasta 1 día antes',
       payLater: 'Pago posterior',
       travelers: 'Viajeros',
       travelersWord: 'viajeros',
@@ -337,7 +342,7 @@ export const es: Dict = {
       kdhWhiteAlt: 'Furgoneta Toyota techo alto blanca para viajes en familia en Sri Lanka',
       kdhSilver: 'Furgoneta techo alto plateada',
       kdhSilverAlt: 'Furgoneta Toyota techo alto plateada para grupos en Sri Lanka',
-      note: 'Aire acondicionado · Chofer con licencia · Matrículas difuminadas por privacidad',
+      note: 'Aire acondicionado · Chofer con experiencia · Matrículas difuminadas por privacidad',
     },
     faqTitle: 'Preguntas frecuentes',
     faq: [
@@ -347,7 +352,7 @@ export const es: Dict = {
       },
       {
         q: '¿Los paquetes vacacionales incluyen conductor privado?',
-        a: 'Sí. Cada paquete privado incluye un chofer guía autorizado de habla inglesa, un vehículo con aire acondicionado, combustible y todos los gastos del conductor. No compartes el coche con otros grupos.',
+        a: 'Sí. Cada paquete privado incluye un chofer guía con experiencia de habla inglesa, un vehículo con aire acondicionado, combustible y todos los gastos del conductor. No compartes el coche con otros grupos.',
       },
       {
         q: '¿Puedo personalizar mis vacaciones en Sri Lanka?',
@@ -410,8 +415,8 @@ export const es: Dict = {
         a: 'Creamos circuitos privados por Sri Lanka desde 1992, con más de 30 años de experiencia local y miles de viajeros europeos satisfechos.',
       },
       {
-        q: 'Sois un operador local autorizado?',
-        a: 'Si, Sundown Tours es un operador turístico de Sri Lanka registrado y autorizado, con conductores guía profesionales aprobados por el gobierno.',
+        q: '¿Es Sundown Tours una empresa local registrada?',
+        a: 'Sí. Sundown Tours es una empresa registrada en Sri Lanka con sede en Waskaduwa, Kalutara. Planificas el viaje directamente con nuestro equipo local y viajas con un conductor guía con experiencia.',
       },
       {
         q: 'Que idiomas hablan vuestros guías?',
@@ -430,7 +435,7 @@ export const es: Dict = {
       s1Title: 'Circuitos privados por Sri Lanka',
       s1Desc: 'Circuitos privados de varios días con conductor guía exclusivo: cultura, fauna, montañas y playas.',
       s2Title: 'Servicio de conductor privado',
-      s2Desc: 'Vehículos cómodos con aire acondicionado y conductor autorizado que habla inglés durante todo el viaje.',
+      s2Desc: 'Vehículos cómodos con aire acondicionado y conductor con experiencia que habla inglés durante todo el viaje.',
       s3Title: 'Paquetes de vacaciones a medida',
       s3Desc: 'Itinerarios totalmente personalizados según tus fechas, intereses, ritmo y presupuesto.',
       s4Title: 'Safaris',
@@ -444,7 +449,7 @@ export const es: Dict = {
     faq: [
       {
         q: 'Que incluye vuestro servicio de conductor?',
-        a: 'Nuestro servicio de conductor incluye un vehículo moderno con aire acondicionado, un conductor guía autorizado que habla inglés, combustible, aparcamiento y el alojamiento y las comidas del conductor.',
+        a: 'Nuestro servicio de conductor incluye un vehículo moderno con aire acondicionado, un conductor guía con experiencia que habla inglés, combustible, aparcamiento y el alojamiento y las comidas del conductor.',
       },
       {
         q: 'Ofreceis recogida en el aeropuerto?',
@@ -482,7 +487,7 @@ export const es: Dict = {
       },
       {
         q: 'Puedo reservar solo un conductor privado, sin paquete de hoteles?',
-        a: 'Si. Elige un paquete completo con hoteles, o solo el chofer guía si reservas tu las noches. Ambas opciones incluyen un chofer guía autorizado.',
+        a: 'Si. Elige un paquete completo con hoteles, o solo el chofer guía si reservas tu las noches. Ambas opciones incluyen un chofer guía con experiencia.',
       },
     ],
   },
@@ -589,12 +594,12 @@ export const es: Dict = {
     h1: 'Política de cancelación',
     heroText:
       'Esta página explica como Sundown Tours Sri Lanka gestiona los cambios de reserva, los depósitos y las cancelaciones para circuitos privados y servicios de chofer.',
-    lastUpdated: 'Última actualización: 18 de julio de 2026',
+    lastUpdated: 'Última actualización: 29 de diciembre de 2026',
     backLink: 'Volver al inicio',
     summaryTitle: 'De un vistazo',
     s1: 'Las consultas son gratuitas \u2014 sin coste antes de la confirmación',
     s2: 'Puede requerirse un depósito para reservar sus fechas',
-    s3: 'Cancelación gratuita hasta 14 días antes del inicio del circuito',
+    s3: 'Cancelación gratuita hasta 1 día antes del inicio del circuito',
     s4: 'Contáctenos por WhatsApp o correo electrónico para solicitar cambios',
     sec1Title: '1. Antes de confirmar su reserva',
     sec1P1:
@@ -609,11 +614,9 @@ export const es: Dict = {
     sec3Title: '3. Cancelación por su parte',
     sec3Intro:
       'Si necesita cancelar una reserva confirmada, póngase en contacto con nosotros lo antes posible. Los reembolsos dependen de con cuanta antelación cancele:',
-    tier1Label: '14 días o más antes de la fecha de inicio del circuito:',
+    tier1Label: '1 día o más antes de la fecha de inicio del circuito:',
     tier1Text: 'reembolso completo de cualquier depósito pagado',
-    tier2Label: 'De 7 a 13 días antes de la fecha de inicio del circuito:',
-    tier2Text: '50% de reembolso del depósito',
-    tier3Label: 'Menos de 7 días antes de la fecha de inicio, o no presentación:',
+    tier3Label: 'Menos de 1 día antes de la fecha de inicio, o no presentación:',
     tier3Text: 'el depósito no es reembolsable',
     sec3Note:
       'Las comisiones bancarias o del proveedor de pagos ya incurridas pueden deducirse de cualquier reembolso. Los costes de terceros que hayamos prepagado en su nombre (entradas a parques, depósitos de hotel, jeeps de safari, etc.) solo se reembolsan si esos proveedores lo permiten.',
@@ -812,7 +815,7 @@ export const es: Dict = {
     tour10: {
       title: 'Circuito Sri Lanka 10 días privado | Vuelta a la isla',
       description:
-        'Viaje Sri Lanka 10 días privado con chofer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella y playa de Hikkaduwa. Pide un presupuesto. Equipo desde 1992.',
+        'Viaje Sri Lanka 10 días privado con chofer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella y playa de Mirissa. Pide un presupuesto. Equipo desde 1992.',
       keywords: 'circuito Sri Lanka 10 días, viaje a Sri Lanka 10 días, tour privado con chofer',
     },
     tour8: {
@@ -842,7 +845,7 @@ export const es: Dict = {
     tour2ek: {
       title: 'Circuito Sri Lanka 2 días privado | Ella y Kandy',
       description:
-        'Viaje Sri Lanka 2 días privado con chofer: Ella, Kandy y safari en Udawalawa, traslado al aeropuerto. Pide un presupuesto. Equipo desde 1992.',
+        'Viaje Sri Lanka 2 días privado con chofer: Ella, Kandy y elefantes en Udawalawe, traslado al aeropuerto. Pide un presupuesto. Equipo desde 1992.',
       keywords: 'circuito Sri Lanka 2 días, viaje a Sri Lanka 2 días, tour privado con chofer',
     },
     tour2ey: {
@@ -866,7 +869,7 @@ export const es: Dict = {
     kandyDay: {
       title: 'Excursión Kandy Sri Lanka con chofer | Templo del Diente',
       description:
-        'Excursión Kandy Sri Lanka con chofer: templo del Diente, lago de Kandy y jardín botánico. Ritmo flexible, grupo privado. Pide un presupuesto.',
+        'Excursión Kandy Sri Lanka con chofer: templo del Diente, lago de Kandy y plantación de té. Ritmo flexible, grupo privado. Pide un presupuesto.',
       keywords: 'excursión Kandy Sri Lanka, Kandy en un día con chofer, tour privado Sri Lanka',
     },
     sigiriyaDay: {
@@ -992,8 +995,8 @@ export const es: Dict = {
     cancellation: {
       title: 'Política de cancelación | Sundown Tours',
       description:
-        'Términos de cancelación para circuitos privados Sri Lanka. Cancelación gratis suele ser posible hasta 14 días antes. Lee y pide un presupuesto.',
-      keywords: 'cancelación tour Sri Lanka, gratis 14 días, política Sundown Tours',
+        'Condiciones de cancelación de tours privados en Sri Lanka: cancelación gratuita hasta 1 día antes del inicio. Depósito, reembolso y cambios explicados.',
+      keywords: 'cancelación tour Sri Lanka, gratis 1 día antes, política Sundown Tours',
     },
     restaurants: {
       title: 'Dónde comer en Sri Lanka | Costa y tips de tour',

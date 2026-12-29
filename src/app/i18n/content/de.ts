@@ -111,21 +111,26 @@ export const de: Dict = {
       previewAlt: 'Vorschau des Tourfotos',
       bookNow: 'Diese Tour buchen',
       chatWhatsApp: 'Per WhatsApp chatten',
-      trustFreeCancel: 'Kostenlose Stornierung',
+      trustFreeCancel: 'Kostenlose Stornierung bis 1 Tag vorher',
       trustPayLater: 'Später zahlen',
       trustLocal: 'Lokales Team seit 1992',
+      directTitle: 'Warum direkt bei Sundown Tours buchen?',
+      direct1: 'Sie planen Ihre Reise mit dem lokalen Team, das sie auch durchführt.',
+      direct2: 'Route, Hotels und Tempo lassen sich an Ihre Wünsche anpassen.',
+      direct3: 'Sie erhalten den Gesamtpreis schriftlich, bevor Sie zahlen.',
+      direct4: 'Sie erreichen uns vor und während der Reise per WhatsApp.',
       reviewsTripAdvisor: 'TripAdvisor Bewertungen lesen',
       mobileBookBar: 'Bereit zu buchen?',
     },
     card: {
       perPerson: '/ Person',
-      freeCancel: 'Kostenlose Stornierung',
-      instantConfirm: 'Sofortige Bestätigung',
+      freeCancel: 'Kostenlose Stornierung bis 1 Tag vorher',
+      instantConfirm: 'Bestätigung innerhalb von 24 Stunden',
       payLater: 'Später zahlen',
     },
     booking: {
       title: 'Diese Tour buchen',
-      freeCancel: 'Kostenlose Stornierung',
+      freeCancel: 'Kostenlose Stornierung bis 1 Tag vorher',
       payLater: 'Später zahlen',
       travelers: 'Reisende',
       travelersWord: 'Reisende',
@@ -337,7 +342,7 @@ export const de: Dict = {
       kdhWhiteAlt: 'Weißer Toyota Van mit Hochdach für Familienreisen in Sri Lanka',
       kdhSilver: 'Silberner Van mit Hochdach',
       kdhSilverAlt: 'Silberner Toyota Van mit Hochdach für Gruppenreisen in Sri Lanka',
-      note: 'Klimaanlage · Lizenzierter Fahrer · Kennzeichen aus Datenschutzgründen unkenntlich',
+      note: 'Klimaanlage · Erfahrener Fahrer · Kennzeichen aus Datenschutzgründen unkenntlich',
     },
     faqTitle: 'Häufig gestellte Fragen',
     faq: [
@@ -347,7 +352,7 @@ export const de: Dict = {
       },
       {
         q: 'Sind Fahrer und Fahrzeug in den Reisepaketen enthalten?',
-        a: 'Ja. Jedes private Urlaubspaket umfasst einen lizenzierten, englischsprachigen Fahrerguide, ein klimatisiertes Fahrzeug, Kraftstoff und alle Fahrerkosten. Sie teilen das Auto nicht mit anderen Gruppen.',
+        a: 'Ja. Jedes private Urlaubspaket umfasst einen erfahrenen, englischsprachigen Fahrerguide, ein klimatisiertes Fahrzeug, Kraftstoff und alle Fahrerkosten. Sie teilen das Auto nicht mit anderen Gruppen.',
       },
       {
         q: 'Kann ich meinen Sri Lanka Urlaub individuell planen?',
@@ -450,8 +455,8 @@ export const de: Dict = {
         a: 'Wir gestalten seit 1992 private Rundreisen in Sri Lanka  mit über 30 Jahren lokaler Erfahrung und tausenden zufriedenen Reisenden aus ganz Europa.',
       },
       {
-        q: 'Sind Sie ein lizenzierter lokaler Reiseveranstalter?',
-        a: 'Ja, Sundown Tours ist ein lokal registrierter und lizenzierter Reiseveranstalter mit professionellen, staatlich anerkannten Fahrer Guides.',
+        q: 'Ist Sundown Tours ein registriertes lokales Unternehmen?',
+        a: 'Ja. Sundown Tours ist ein in Sri Lanka registriertes Unternehmen mit Sitz in Waskaduwa, Kalutara. Sie planen Ihre Reise direkt mit unserem lokalen Team und reisen mit einem erfahrenen Fahrer Guide.',
       },
       {
         q: 'Welche Sprachen sprechen Ihre Guides?',
@@ -471,7 +476,7 @@ export const de: Dict = {
       s1Desc:
         'Mehrtägige private Rundreisen mit persönlichem Fahrer Guide durch Kultur, Tierwelt, Bergland und Strande.',
       s2Title: 'Fahrerservice',
-      s2Desc: 'Komfortable klimatisierte Fahrzeuge mit lizenziertem englischsprachigem Fahrer für die gesamte Reise.',
+      s2Desc: 'Komfortable klimatisierte Fahrzeuge mit erfahrenem englischsprachigem Fahrer für die gesamte Reise.',
       s3Title: 'Massgeschneiderte Urlaubspakete',
       s3Desc: 'Vollständig individuelle Reiserouten nach Ihren Daten, Interessen, Ihrem Tempo und Budget.',
       s4Title: 'Safari Touren',
@@ -485,7 +490,7 @@ export const de: Dict = {
     faq: [
       {
         q: 'Was ist im Fahrerservice enthalten?',
-        a: 'Unser Fahrerservice umfasst ein modernes klimatisiertes Fahrzeug, einen lizenzierten englischsprachigen Fahrer Guide, Kraftstoff, Parkgebühren sowie Unterkunft und Verpflegung des Fahrers.',
+        a: 'Unser Fahrerservice umfasst ein modernes klimatisiertes Fahrzeug, einen erfahrenen englischsprachigen Fahrer Guide, Kraftstoff, Parkgebühren sowie Unterkunft und Verpflegung des Fahrers.',
       },
       {
         q: 'Bieten Sie einen Flughafentransfer an?',
@@ -523,7 +528,7 @@ export const de: Dict = {
       },
       {
         q: 'Kann ich nur einen privaten Fahrer buchen, ohne Hotelpaket?',
-        a: 'Ja. Wahlen Sie ein komplettes Reisepaket mit Hotels oder nur den Fahrer Guide, wenn Sie Unterkünfte selbst buchen. Beide Varianten beinhalten einen lizenzierten privaten Fahrer Guide.',
+        a: 'Ja. Wahlen Sie ein komplettes Reisepaket mit Hotels oder nur den Fahrer Guide, wenn Sie Unterkünfte selbst buchen. Beide Varianten beinhalten einen erfahrenen privaten Fahrer Guide.',
       },
       {
         q: 'Was bedeuten urlaub sri lanka kosten?',
@@ -642,12 +647,12 @@ export const de: Dict = {
     h1: 'Stornierungsbedingungen',
     heroText:
       'Diese Seite erklärt, wie Sundown Tours Sri Lanka mit Buchungsänderungen, Anzahlungen und Stornierungen für Privatreisen und Fahrerservices umgeht.',
-    lastUpdated: 'Zuletzt aktualisiert: 18. Juli 2026',
+    lastUpdated: 'Zuletzt aktualisiert: 29. Dezember 2026',
     backLink: 'Zurück zur Startseite',
     summaryTitle: 'Auf einen Blick',
     s1: 'Anfragen sind kostenlos \u2014 keine Kosten vor der Bestätigung',
     s2: 'Eine Anzahlung kann erforderlich sein, um Ihre Termine zu sichern',
-    s3: 'Kostenlose Stornierung bis 14 Tage vor Reisebeginn',
+    s3: 'Kostenlose Stornierung bis 1 Tag vor Reisebeginn',
     s4: 'Kontaktieren Sie uns per WhatsApp oder Email, um Änderungen anzufragen',
     sec1Title: '1. Vor der Bestätigung Ihrer Buchung',
     sec1P1:
@@ -662,11 +667,9 @@ export const de: Dict = {
     sec3Title: '3. Stornierung durch Sie',
     sec3Intro:
       'Wenn Sie eine bestätigte Buchung stornieren müssen, kontaktieren Sie uns bitte so schnell wie möglich. Rückerstattungen richten sich danach, wie weit im Voraus Sie stornieren:',
-    tier1Label: '14 Tage oder mehr vor Reisebeginn:',
+    tier1Label: '1 Tag oder mehr vor Reisebeginn:',
     tier1Text: 'volle Rückerstattung der geleisteten Anzahlung',
-    tier2Label: '7\u201313 Tage vor Reisebeginn:',
-    tier2Text: '50 % Rückerstattung der Anzahlung',
-    tier3Label: 'Weniger als 7 Tage vor Reisebeginn oder Nichterscheinen:',
+    tier3Label: 'Weniger als 1 Tag vor Reisebeginn oder Nichterscheinen:',
     tier3Text: 'die Anzahlung ist nicht erstattungsfahig',
     sec3Note:
       'Bereits angefallene Bank- oder Zahlungsanbietergebühren können von jeder Rückerstattung abgezogen werden. Für Sie vorausbezahlte Kosten bei Dritten (Parktickets, Hotelanzahlungen, Safari Jeeps usw.) werden nur erstattet, wenn diese Anbieter eine Rückerstattung zulassen.',
@@ -883,7 +886,7 @@ export const de: Dict = {
     tour10: {
       title: 'Sri Lanka Rundreise 10 Tage privat | Ganze Insel Highlights',
       description:
-        'Sri Lanka Rundreise 10 Tage privat mit Fahrer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella und Hikkaduwa Strand. Jetzt Angebot anfragen. Team seit 1992.',
+        'Sri Lanka Rundreise 10 Tage privat mit Fahrer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella und Mirissa Strand. Jetzt Angebot anfragen. Team seit 1992.',
       keywords: 'Sri Lanka Rundreise 10 Tage, Sri Lanka 10 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour8: {
@@ -913,7 +916,7 @@ export const de: Dict = {
     tour2ek: {
       title: 'Sri Lanka Rundreise 2 Tage privat | Ella und Kandy',
       description:
-        'Sri Lanka Rundreise 2 Tage privat mit Fahrer: Ella, Kandy und Udawalawa Safari, Flughafentransfer. Privater Fahrer, 4 Sterne Hotels. Team seit 1992.',
+        'Sri Lanka Rundreise 2 Tage privat mit Fahrer: Ella, Kandy und Elefanten in Udawalawe, Flughafentransfer. Privater Fahrer, 4 Sterne Hotels. Team seit 1992.',
       keywords: 'Sri Lanka Rundreise 2 Tage, Sri Lanka 2 Tage Privatreise, Rundreise mit Fahrer',
     },
     tour2ey: {
@@ -937,7 +940,7 @@ export const de: Dict = {
     kandyDay: {
       title: 'Sri Lanka Tagesausflug Kandy mit Fahrer | Zahntempel',
       description:
-        'Sri Lanka Tagesausflug Kandy mit Fahrer: Zahntempel, Kandy See und Botanischer Garten. Flexibler Ablauf, nur Ihre Gruppe. Jetzt Angebot anfragen.',
+        'Sri Lanka Tagesausflug Kandy mit Fahrer: Zahntempel, Kandy See und Teefabrik mit Plantage. Flexibler Ablauf, nur Ihre Gruppe. Jetzt Angebot anfragen.',
       keywords: 'Sri Lanka Tagesausflug Kandy, Kandy Tagestour mit Fahrer, Privattour Sri Lanka',
     },
     sigiriyaDay: {
@@ -1063,8 +1066,8 @@ export const de: Dict = {
     cancellation: {
       title: 'Stornobedingungen | Sundown Tours Sri Lanka',
       description:
-        'Stornoregeln für private Sri Lanka Touren. Kostenlose Stornierung ist oft bis 14 Tage vor Start möglich. Details lesen, dann anfragen. Sicher planen.',
-      keywords: 'Storno Sri Lanka Tour, kostenlos stornieren 14 Tage, Sundown Tours Policy',
+        'Stornoregeln für private Sri Lanka Touren: kostenlose Stornierung bis 1 Tag vor Reisebeginn. Anzahlung, Erstattung und Änderungen einfach und klar erklärt.',
+      keywords: 'Storno Sri Lanka Tour, kostenlos stornieren 1 Tag, Sundown Tours Policy',
     },
     restaurants: {
       title: 'Essen auf Sri Lanka | Küste und Tour Tipps',

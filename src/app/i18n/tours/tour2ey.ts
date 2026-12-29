@@ -1,5 +1,5 @@
 import type { TourContent } from './localize';
-import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
+import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES_NO_TRAIN } from './package-inclusions';
 
 /**
  * 2 day Ella + Yala Sri Lanka round tour (id: tour2ey).
@@ -7,9 +7,9 @@ import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
  */
 export const TOUR2EY: TourContent = {
   en: {
-    title: '2 Day Sri Lanka Private Tour: Ella and Yala Safari | Airport Drop',
+    title: '2 Day Ella and Yala Safari Private Tour',
     description:
-      'Discover Sri Lanka’s wildlife and scenic hill country on this 2 day private tour ending at the airport or your hotel.',
+      'Private 2 day tour to Ella and Yala with your own driver: Nine Arch Bridge, Little Adam’s Peak, Ravana Falls and a morning jeep safari. Ends at the airport or your hotel.',
     duration: '2 Days',
     persons: 'Private Tour (1 to 20 Persons)',
     filecode: '2-day-ella-yala-private-tour-sri-lanka',
@@ -80,7 +80,7 @@ export const TOUR2EY: TourContent = {
         ],
       },
     ],
-    includes: PACKAGE_INCLUDES.en,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.en,
     excludes: PACKAGE_EXCLUDES.en,
     seoIntro:
       'Combine Ella\'s misty ridges with a Yala leopard safari in just two private days, the classic pairing of hill country and wildlife without a full week itinerary. Day one explores Nine Arch Bridge, Little Adam\'s Peak, optional Flying Ravana zip lining and Ravana Falls, with half board accommodation near Ella Gap. Day two descends to Yala National Park for a morning 4x4 jeep safari among elephants, crocodiles and, with luck, leopards, then revisits Ravana Falls from the low country side before your onward transfer. Sundown Tours aligns safari entry times and train viewpoints while your English speaking driver navigates the steep Ella to Yala road in a private air conditioned vehicle with unlimited mileage. Park jeep hire and entrance fees are paid locally so you can extend the safari or add a beach drop on the south coast.',
@@ -124,7 +124,7 @@ export const TOUR2EY: TourContent = {
     tourType: 'Rundreise',
     overview:
       'Erleben Sie eine Reise über 2 Tage durch Ellas Bergland und die Tierwelt von Yala. Am ersten Tag entdecken Sie die Nine Arch Bridge, Little Adam’s Peak, Flying Ravana und die Ravana Wasserfälle und übernachten nahe dem Ella Gap. Am zweiten Tag folgt eine morgendliche Jeepsafari im Yala Nationalpark, danach noch einmal die Ravana Wasserfälle vor Ihrem Weitertransfer. Diese Privatrundreise endet am Flughafen oder in Ihrem Hotel.',
-    includes: PACKAGE_INCLUDES.de,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
       'Verbinden Sie die nebligen Hügel von Ella mit einer Leopardensafari in Yala an nur zwei privaten Tagen, die klassische Kombination aus Hügelland und Tierwelt, ohne eine ganze Woche Reisezeit. Tag eins erkundet die Nine Arch Bridge, Little Adam\'s Peak, das optionale Flying Ravana Zipline Abenteuer und die Ravana Wasserfälle, mit Übernachtung auf Halbpension nahe dem Ella Gap. Tag zwei führt hinab zum Yala Nationalpark für eine morgendliche 4x4 Jeepsafari zwischen Elefanten, Krokodilen und, mit etwas Glück, Leoparden. Danach besuchen Sie die Ravana Wasserfälle noch einmal von der Tieflandseite, bevor Ihr Weitertransfer beginnt. Sundown Tours stimmt die Safarizeiten und die Zugblicke aufeinander ab, während Ihr englischsprachiger Fahrer die steile Straße zwischen Ella und Yala in einem privaten klimatisierten Fahrzeug mit unbegrenzter Kilometerleistung sicher befährt. Die Jeepmiete im Park und die Eintrittsgebühren werden vor Ort bezahlt, sodass Sie die Safari verlängern oder einen Strandstopp an der Südküste hinzufügen können.',
@@ -222,7 +222,7 @@ export const TOUR2EY: TourContent = {
  tourType: 'Circuit',
  overview:
  'Vivez un voyage de 2 jours entre les hautes terres d’Ella et la faune de Yala. Le premier jour, découvrez le Nine Arch Bridge, le Little Adam’s Peak, Flying Ravana et les chutes de Ravana, avec une nuit près d’Ella Gap. Le deuxième jour, partez en safari matinal dans le parc national de Yala, puis revoyez les chutes de Ravana avant votre transfert. Ce circuit privé se termine à l’aéroport ou à votre hôtel.',
- includes: PACKAGE_INCLUDES.fr,
+ includes: PACKAGE_INCLUDES_NO_TRAIN.fr,
  excludes: PACKAGE_EXCLUDES.fr,
  seoIntro:
  'Associez les crêtes brumeuses d’Ella à un safari aux léopards à Yala en seulement deux jours privés : le duo classique hauts plateaux et faune, sans itinéraire d’une semaine complète. Le premier jour explore le pont Nine Arch, Little Adam’s Peak, la tyrolienne optionnelle Flying Ravana et les chutes de Ravana, avec une nuit près d’Ella Gap, petit déjeuner et dîner inclus. Le second jour descend vers le parc national de Yala pour un safari matinal en jeep 4x4 parmi les éléphants, les crocodiles et, avec un peu de chance, les léopards, avant de revisiter les chutes de Ravana depuis le côté des basses terres, puis de poursuivre vers votre transfert. Sundown Tours coordonne les horaires d’entrée au safari et les passages du train, tandis que votre chauffeur anglophone gère la route escarpée entre Ella et Yala dans un véhicule privé climatisé au kilométrage illimité. La location de la jeep du parc et les frais d’entrée sont payés sur place, ce qui vous permet de prolonger le safari ou d’ajouter une escale plage sur la côte sud.',
@@ -320,7 +320,7 @@ export const TOUR2EY: TourContent = {
     tourType: 'Tour completo',
     overview:
       'Vivete un viaggio di 2 giorni tra le colline di Ella e la fauna di Yala. Il primo giorno scoprite il Nine Arch Bridge, il Little Adam’s Peak, Flying Ravana e le cascate di Ravana, con pernottamento vicino a Ella Gap. Il secondo giorno fate un safari al mattino nel Parco Nazionale di Yala e rivedete le cascate di Ravana prima del trasferimento. Questo tour privato si conclude in aeroporto o nel vostro hotel.',
-    includes: PACKAGE_INCLUDES.it,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
       'Unite le colline avvolte nella nebbia di Ella a un safari ai leopardi a Yala in soli due giorni privati: l’abbinamento classico tra altopiano e fauna selvatica senza un itinerario di un’intera settimana. Il primo giorno esplorate il ponte Nine Arch, Little Adam’s Peak, la tirolesa opzionale Flying Ravana e le cascate di Ravana, con alloggio con colazione e cena vicino a Ella Gap. Il secondo giorno scende verso il Parco Nazionale di Yala per un safari mattutino in jeep 4x4 tra elefanti, coccodrilli e, con un po’ di fortuna, leopardi, per poi rivisitare le cascate di Ravana dal lato delle pianure prima del vostro trasferimento successivo. Sundown Tours coordina gli orari di ingresso al safari e i punti panoramici del treno, mentre il vostro autista di lingua inglese percorre la strada tortuosa tra Ella e Yala in un veicolo privato climatizzato con chilometraggio illimitato. Il noleggio della jeep del parco e i biglietti d’ingresso si pagano in loco, così potete prolungare il safari o aggiungere una sosta in spiaggia sulla costa meridionale.',
@@ -418,7 +418,7 @@ export const TOUR2EY: TourContent = {
     tourType: 'Circuito',
     overview:
       'Viva un viaje de 2 días entre las tierras altas de Ella y la fauna de Yala. El primer día explora el Nine Arch Bridge, el Little Adam’s Peak, Flying Ravana y las cascadas de Ravana, con noche cerca de Ella Gap. El segundo día haz un safari por la mañana en el Parque Nacional de Yala y vuelva a las cascadas de Ravana antes del traslado. Este tour privado termina en el aeropuerto o en su hotel.',
-    includes: PACKAGE_INCLUDES.es,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
       'Combine las colinas neblinosas de Ella con un safari de leopardos en Yala en solo dos días privados: la clásica combinación de tierras altas y fauna sin un itinerario de una semana completa. El primer día explora el puente Nine Arch, Little Adam’s Peak, la tirolina opcional Flying Ravana y las cataratas de Ravana, con alojamiento con desayuno y cena cerca de Ella Gap. El segundo día baja al Parque Nacional de Yala para un safari matutino en jeep 4x4 entre elefantes, cocodrilos y, con suerte, leopardos, para después volver a visitar las cataratas de Ravana desde el lado de las tierras bajas antes de su traslado posterior. Sundown Tours coordina los horarios de entrada al safari y los miradores del tren, mientras su conductor de habla inglesa recorre la empinada carretera entre Ella y Yala en un vehículo privado con aire acondicionado y kilometraje ilimitado. El alquiler del jeep del parque y las entradas se pagan in situ, de modo que puede ampliar el safari o añadir una parada de playa en la costa sur.',
@@ -516,7 +516,7 @@ export const TOUR2EY: TourContent = {
  tourType: 'Wycieczka objazdowa',
  overview:
  'Przeżyj dwudniową podróż przez wzgórza Elli i dziką przyrodę Yali. Pierwszego dnia zobaczysz Nine Arch Bridge, Little Adam’s Peak, Flying Ravana i wodospady Ravana, z noclegiem przy Ella Gap. Drugiego dnia czeka poranne safari w Parku Narodowym Yala, a potem ponownie wodospady Ravana przed dalszym transferem. Ta prywatna wycieczka kończy się na lotnisku lub w hotelu.',
- includes: PACKAGE_INCLUDES.pl,
+ includes: PACKAGE_INCLUDES_NO_TRAIN.pl,
  excludes: PACKAGE_EXCLUDES.pl,
  seoIntro:
  'Połącz mgliste wzgórza Elli z safari na lamparty w Yali w ciągu zaledwie dwóch prywatnych dni: to klasyczne połączenie wyżyn i dzikiej przyrody bez tygodniowego planu podróży. Pierwszy dzień obejmuje most Nine Arch, Little Adam’s Peak, opcjonalną tyrolkę Flying Ravana i wodospady Ravana, z noclegiem ze śniadaniem i kolacją blisko Ella Gap. Drugi dzień prowadzi do Parku Narodowego Yala na poranne safari jeepem 4x4 wśród słoni, krokodyli i, z odpowiednią dozą szczęścia, lampartów, a następnie ponowną wizytę przy wodospadach Ravana przed dalszym transferem. Sundown Tours koordynuje godziny wejścia na safari i punkty widokowe przy torach, podczas gdy anglojęzyczny kierowca prowadzi krętymi drogami między Ellą a Yalą prywatnym klimatyzowanym pojazdem z nielimitowanym przebiegiem. Wynajem jeepa w parku i opłaty za wstęp płaci się na miejscu, dzięki czemu można wydłużyć safari lub dodać przystanek na plaży południowego wybrzeża.',
@@ -614,7 +614,7 @@ export const TOUR2EY: TourContent = {
     tourType: 'Обзорный тур',
     overview:
       'Совершите путешествие на 2 дня по холмам Эллы и дикой природе Ялы. В первый день вы увидите мост Девяти Арок, Малый пик Адама, Flying Ravana и водопады Равана и переночуете у Элла Гэп. На второй день вас ждёт утреннее сафари в национальном парке Яла, затем снова водопад Равана перед трансфером. Этот частный тур завершается в аэропорту или в вашем отеле.',
-    includes: PACKAGE_INCLUDES.ru,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.ru,
     excludes: PACKAGE_EXCLUDES.ru,
     seoIntro:
       'Совместите туманные гряды Эллы с сафари на леопардов в Яле всего за два частных дня: это классическое сочетание горной страны и дикой природы без недельного маршрута. Первый день включает мост Девяти Арок, Малый пик Адама, опциональный зиплайн Flying Ravana и водопады Равана, с проживанием с завтраком и ужином рядом с Элла Гэп. Второй день ведёт в национальный парк Яла для утреннего джип сафари 4x4 среди слонов, крокодилов и, при удаче, леопардов, а затем повторное посещение водопадов Равана со стороны низменности перед вашим дальнейшим трансфером. Sundown Tours согласовывает время входа на сафари и смотровые точки поезда, пока ваш англоговорящий водитель ведёт машину по крутой дороге между Эллой и Ялой в частном кондиционированном автомобиле с неограниченным пробегом. Аренда джипа в парке и входные билеты оплачиваются на месте, что позволяет продлить сафари или добавить остановку на пляже южного побережья.',
@@ -711,7 +711,7 @@ export const TOUR2EY: TourContent = {
     tourType: 'Rondreis',
     overview:
       'Beleef een reis van 2 dagen door het heuvelland van Ella en de wilde dieren van Yala. Op de eerste dag verkent u de Nine Arch Bridge, Little Adam’s Peak, Flying Ravana en Ravana Falls, en overnacht u bij Ella Gap. Op de tweede dag maakt u een ochtendsafari in Nationaal Park Yala en bezoekt u daarna opnieuw Ravana Falls, vóór de verdere transfer. Deze privétour eindigt op de luchthaven of bij uw hotel.',
-    includes: PACKAGE_INCLUDES.nl,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.nl,
     excludes: PACKAGE_EXCLUDES.nl,
     seoIntro:
       'Combineer de nevelige bergkammen van Ella met een luipaardensafari in Yala in slechts twee privédagen: de klassieke combinatie van heuvelland en wilde dieren, zonder een programma van een volle week. Op de eerste dag verkent u de Nine Arch Bridge, Little Adam’s Peak, de optionele tokkelbaan van Flying Ravana en Ravana Falls, met een overnachting inclusief ontbijt en avondeten bij Ella Gap. Op de tweede dag daalt u af naar Nationaal Park Yala voor een ochtendlijke jeepsafari met een 4x4, tussen olifanten en krokodillen, en met wat geluk ook luipaarden. Daarna bezoekt u Ravana Falls opnieuw, vanaf de kant van het laagland, vóór uw verdere transfer. Sundown Tours stemt de toegangstijden van de safari en de uitzichtpunten bij de trein op elkaar af, terwijl uw Engelssprekende chauffeur de steile weg van Ella naar Yala rijdt in een privévoertuig met airconditioning en een onbeperkt aantal kilometers. De huur van de jeep in het park en de entreegelden betaalt u ter plaatse. U kunt de safari verlengen of na afloop nog een strandstop aan de zuidkust toevoegen.',
@@ -808,7 +808,7 @@ export const TOUR2EY: TourContent = {
     tourType: '周遊ツアー',
     overview:
       'エッラの高原地帯とヤーラの野生動物を巡る、2日間の旅です。\n\n1日目は、ナインアーチブリッジ、リトル・アダムスピーク、フライング・ラーヴァナ、ラーヴァナの滝を探検し、エッラ・ギャップの近くに宿泊します。\n\n2日目は、ヤーラ国立公園で朝のジープサファリを楽しみ、その後、再びラーヴァナの滝を訪ねてから、次の目的地へ移動します。\n\n貸切ツアーは、空港またはホテルで終わります。',
-    includes: PACKAGE_INCLUDES.ja,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.ja,
     excludes: PACKAGE_EXCLUDES.ja,
     seoIntro:
       'エッラの霧の尾根と、ヤーラのヒョウのサファリを、2日間の貸切で組み合わせます。1週間かけずに、高原地帯と野生動物を楽しむ、定番の組み合わせです。1日目は、ナインアーチブリッジ、リトル・アダムスピーク、オプションのフライング・ラーヴァナのジップライン、ラーヴァナの滝を巡り、エッラ・ギャップ近くに2食付きで宿泊します。2日目は、ヤーラ国立公園へ下り、朝の4x4ジープサファリで、ゾウ、ワニ、運がよければヒョウを探し、低地側から再びラーヴァナの滝を訪ねてから、次の目的地へ向かいます。Sundown Toursは、サファリの入園時間と列車の撮影スポットを調整し、英語を話すドライバーが、エアコン付きで走行距離無制限の専用車で、エッラからヤーラへの急な道を走ります。ジープの手配と入園料は現地払いなので、サファリを延長したり、南海岸でビーチに降りたりもできます。',
@@ -905,7 +905,7 @@ export const TOUR2EY: TourContent = {
     tourType: '環島行程',
     overview:
       '體驗2天的艾拉高地與亞拉野生動物之旅。第一天探索九孔橋、小亞當峰、飛行羅波那與羅波那瀑布，並夜宿艾拉隘口附近。第二天在亞拉國家公園進行早晨吉普車野生動物遊，之後再次造訪羅波那瀑布，然後前往下一個接送地點。這趟專屬行程結束於機場或您的飯店。',
-    includes: PACKAGE_INCLUDES.zh,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.zh,
     excludes: PACKAGE_EXCLUDES.zh,
     seoIntro:
       '只要兩天專屬行程，就能把艾拉雲霧繚繞的山脊與亞拉的豹野生動物遊結合，是高地與野生動物的經典組合，不必安排整整一週。第一天探索九孔橋、小亞當峰、選擇性的飛行羅波那高空滑索與羅波那瀑布，並住宿於艾拉隘口附近，含早餐與晚餐。第二天下山前往亞拉國家公園，進行早晨4x4吉普車野生動物遊，尋找大象、鱷魚，運氣好的話還能看到豹，然後從低地一側再次造訪羅波那瀑布，接著前往下一個接送地點。Sundown Tours會配合野生動物遊進場時間與火車觀景點，您的英語司機則在有空調的專屬車輛中，負責陡峭的艾拉至亞拉公路，里程不限。公園吉普車租用與門票在當地支付，讓您可以延長野生動物遊，或在南部海岸加入海灘落腳點。',

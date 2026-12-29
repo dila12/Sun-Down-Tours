@@ -154,12 +154,12 @@ const en: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Sri Lanka Private Driver and Chauffeur Tours',
       intro: [
-        'A <strong>Sri Lanka private driver</strong> is more than a taxi. Travellers who want a driver in Sri Lanka usually need a licensed chauffeur guide: daily planner, cultural interpreter and safety net on unfamiliar roads. Every Sundown Tours private tour includes an experienced chauffeur guide who speaks clear English, with German, Polish and Russian speaking guides on request.',
+        'A <strong>Sri Lanka private driver</strong> is more than a taxi. Travellers who want a driver in Sri Lanka usually need an experienced chauffeur guide: daily planner, cultural interpreter and safety net on unfamiliar roads. Every Sundown Tours private tour includes an experienced chauffeur guide who speaks clear English, with German, Polish and Russian speaking guides on request.',
         'European travellers value air conditioned comfort, flexible departure times and the freedom to stop for photographs, a tea plantation or a spontaneous temple visit. You are never bound to a group schedule.',
       ],
       subsections: [{ heading: 'What Is Included in a Private Chauffeur Tour?' }],
       list: [
-        'Dedicated vehicle and licensed chauffeur guide for the full itinerary',
+        'Dedicated vehicle and experienced chauffeur guide for the full itinerary',
         'Airport pickup and drop off at Colombo (CMB) or other airports',
         'Fuel, parking and driver accommodation, all quoted clearly upfront',
         'Local knowledge of roads, attractions, restaurants and seasonal conditions',
@@ -362,7 +362,7 @@ const en: HomeSeoContent = {
       heading: 'Trusted Local Experts Since 1992',
       cards: [
         { icon: 'fa-clock', title: 'Since 1992', text: 'More than three decades of trusted service to international travellers.' },
-        { icon: 'fa-user', title: 'Licensed Guides', text: 'Licensed chauffeur guides with deep local knowledge.' },
+        { icon: 'fa-user', title: 'Experienced Guides', text: 'Experienced chauffeur guides with deep local knowledge.' },
         { icon: 'fa-heart', title: 'Happy Travellers', text: 'Thousands of happy travellers from across Europe and beyond.' },
         { icon: 'fa-map-marker-alt', title: 'Tailor Made', text: 'Every itinerary is tailor made. We do not run one size fits all coach tours.' },
       ],
@@ -399,7 +399,7 @@ const en: HomeSeoContent = {
         {
           heading: 'Is Sri Lanka Safe for Tourists?',
           paras: [
-            'Sri Lanka is generally safe and welcoming, and millions of visitors travel here each year. Touring with a licensed chauffeur guide from an established operator removes most worries about transport, pricing and route planning.',
+            'Sri Lanka is generally safe and welcoming, and millions of visitors travel here each year. Touring with an experienced chauffeur guide from an established operator removes most worries about transport, pricing and route planning.',
           ],
         },
       ],
@@ -422,7 +422,7 @@ const en: HomeSeoContent = {
     },
     {
       q: 'Is a Sri Lanka chauffeur guide worth the cost?',
-      a: 'Yes. Road conditions, unmarked turns and busy town traffic make self driving stressful. A licensed chauffeur guide saves time, explains the culture at each site, helps with tickets and adapts the day when the weather changes.',
+      a: 'Yes. Road conditions, unmarked turns and busy town traffic make self driving stressful. An experienced chauffeur guide saves time, explains the culture at each site, helps with tickets and adapts the day when the weather changes.',
     },
     {
       q: 'When is the best time for a Yala safari?',
@@ -477,7 +477,7 @@ const en: HomeSeoContent = {
     },
     {
       q: 'Can I hire a private driver in Sri Lanka without a full tour package?',
-      a: 'Yes. Many guests book a chauffeur only itinerary and arrange their own hotels. You still get a licensed local driver guide, airport pickup and a flexible daily plan.',
+      a: 'Yes. Many guests book a chauffeur only itinerary and arrange their own hotels. You still get an experienced local driver guide, airport pickup and a flexible daily plan.',
       links: [{ pageId: 'guidePrivateDriver', label: 'Private driver guide' }],
     },
     {
@@ -576,12 +576,12 @@ const de: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Privater Fahrer Sri Lanka und Rundreise mit Chauffeur',
       intro: [
-        'Ein <strong>Fahrerguide in Sri Lanka</strong> ist weit mehr als ein Fahrer. Er ist Ihr täglicher Planer, kultureller Dolmetscher und Sicherheitsnetz auf fremden Straßen. Jede private Sundown Tours Reise umfasst einen lizenzierten, erfahrenen Fahrerguide, der klar Englisch spricht (weitere Sprachen auf Anfrage).',
+        'Ein <strong>Fahrerguide in Sri Lanka</strong> ist weit mehr als ein Fahrer. Er ist Ihr täglicher Planer, kultureller Dolmetscher und Sicherheitsnetz auf fremden Straßen. Jede private Sundown Tours Reise umfasst einen erfahrenen Fahrerguide, der klar Englisch spricht (weitere Sprachen auf Anfrage).',
         'Europäische Reisende schätzen klimatisierten Komfort, flexible Startzeiten und die Freiheit, für Fotos, eine Teeplantage oder einen spontanen Tempelbesuch anzuhalten. Sie sind an keinen Gruppenplan gebunden.',
       ],
       subsections: [{ heading: 'Was ist in einer privaten Rundreise mit Fahrer enthalten?' }],
       list: [
-        'Eigenes Fahrzeug und lizenzierter Fahrerguide für die gesamte Route',
+        'Eigenes Fahrzeug und erfahrener Fahrerguide für die gesamte Route',
         'Flughafenabholung und Rückfahrt zum Flughafen in Colombo (CMB) oder an einem anderen Flughafen',
         'Kraftstoff, Parkgebühren und Fahrerunterkunft, alles klar im Voraus kalkuliert',
         'Ortskenntnis zu Straßen, Sehenswürdigkeiten, Restaurants und Saison',
@@ -768,7 +768,7 @@ const de: HomeSeoContent = {
       heading: 'Vertrauenswürdige lokale Experten seit 1992',
       cards: [
         { icon: 'fa-clock', title: 'Seit 1992', text: 'Über drei Jahrzehnte verlässlicher Service für internationale Reisende.' },
-        { icon: 'fa-user', title: 'Lizenzierte Guides', text: 'Lizenzierte Fahrerguides mit fundierter Ortskenntnis.' },
+        { icon: 'fa-user', title: 'Erfahrene Guides', text: 'Erfahrene Fahrerguides mit fundierter Ortskenntnis.' },
         { icon: 'fa-heart', title: 'Zufriedene Reisende', text: 'Tausende zufriedene Reisende aus ganz Europa und darüber hinaus.' },
         { icon: 'fa-map-marker-alt', title: 'Maßgeschneidert', text: 'Jede Route ist individuell, wir fahren keine Bustouren von der Stange.' },
       ],
@@ -828,7 +828,7 @@ const de: HomeSeoContent = {
     },
     {
       q: 'Lohnt sich ein Fahrerguide in Sri Lanka?',
-      a: 'Ja. Straßenverhältnisse, unbeschilderte Abzweigungen und dichter Stadtverkehr machen Selbstfahren stressig. Ein lizenzierter Guide spart Zeit, erklärt die Kultur, kümmert sich um Tickets und passt die Route bei Wetteränderungen an.',
+      a: 'Ja. Straßenverhältnisse, unbeschilderte Abzweigungen und dichter Stadtverkehr machen Selbstfahren stressig. Ein erfahrener Guide spart Zeit, erklärt die Kultur, kümmert sich um Tickets und passt die Route bei Wetteränderungen an.',
     },
     {
       q: 'Wann ist die beste Zeit für eine Yala Safari?',
@@ -957,12 +957,12 @@ const fr: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Chauffeur privé au Sri Lanka et circuits avec agence locale',
       intro: [
-        'Un <strong>chauffeur guide au Sri Lanka</strong> est bien plus qu’un conducteur : il organise vos journées, vous explique la culture et vous rassure sur des routes inconnues. Chaque circuit privé Sundown Tours inclut un chauffeur guide agréé et expérimenté, qui parle un anglais clair (d’autres langues sur demande).',
+        'Un <strong>chauffeur guide au Sri Lanka</strong> est bien plus qu’un conducteur : il organise vos journées, vous explique la culture et vous rassure sur des routes inconnues. Chaque circuit privé Sundown Tours inclut un chauffeur guide expérimenté, qui parle un anglais clair (d’autres langues sur demande).',
         'Les voyageurs européens apprécient le confort de la climatisation, la souplesse des horaires et la liberté de s’arrêter pour une photo, une plantation de thé ou un temple. Vous n’êtes jamais lié à un programme de groupe.',
       ],
       subsections: [{ heading: 'Que comprend un circuit privé avec chauffeur ?' }],
       list: [
-        'Un véhicule dédié et un chauffeur guide agréé pour tout l’itinéraire',
+        'Un véhicule dédié et un chauffeur guide expérimenté pour tout l’itinéraire',
         'Transferts à l’aéroport de Colombo (CMB) ou à un autre aéroport',
         'Carburant, parking et hébergement du chauffeur, avec un prix clair dès le départ',
         'Une bonne connaissance des routes, des sites, des restaurants et des saisons',
@@ -1149,7 +1149,7 @@ const fr: HomeSeoContent = {
       heading: 'Des experts locaux de confiance depuis 1992',
       cards: [
         { icon: 'fa-clock', title: 'Depuis 1992', text: 'Plus de trois décennies de service fiable auprès des voyageurs du monde entier.' },
-        { icon: 'fa-user', title: 'Guides agréés', text: 'Des chauffeurs guides agréés, qui connaissent très bien le pays.' },
+        { icon: 'fa-user', title: 'Guides expérimentés', text: 'Des chauffeurs guides expérimentés, qui connaissent très bien le pays.' },
         { icon: 'fa-heart', title: 'Voyageurs satisfaits', text: 'Des milliers de voyageurs satisfaits venus de toute l’Europe.' },
         { icon: 'fa-map-marker-alt', title: 'Sur mesure', text: 'Chaque itinéraire est personnalisé, sans autocar standardisé.' },
       ],
@@ -1186,7 +1186,7 @@ const fr: HomeSeoContent = {
         {
           heading: 'Le Sri Lanka est sûr pour les touristes ?',
           paras: [
-            'Le Sri Lanka est globalement sûr et accueillant, et des millions de visiteurs s’y rendent chaque année. Voyager avec un chauffeur guide agréé d’une agence établie supprime la plupart des soucis liés au transport, aux prix et à l’organisation.',
+            'Le Sri Lanka est globalement sûr et accueillant, et des millions de visiteurs s’y rendent chaque année. Voyager avec un chauffeur guide expérimenté d’une agence établie supprime la plupart des soucis liés au transport, aux prix et à l’organisation.',
           ],
         },
       ],
@@ -1209,7 +1209,7 @@ const fr: HomeSeoContent = {
     },
     {
       q: 'Un chauffeur guide au Sri Lanka, ça vaut la peine ?',
-      a: 'Oui. L’état des routes, les virages mal signalés et la circulation dense rendent la conduite stressante. Un chauffeur guide agréé fait gagner du temps, explique la culture, s’occupe des billets et adapte l’itinéraire selon la météo.',
+      a: 'Oui. L’état des routes, les virages mal signalés et la circulation dense rendent la conduite stressante. Un chauffeur guide expérimenté fait gagner du temps, explique la culture, s’occupe des billets et adapte l’itinéraire selon la météo.',
     },
     {
       q: 'Quelle est la meilleure période pour un safari à Yala ?',
@@ -1339,12 +1339,12 @@ const it: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Autista privato in Sri Lanka e tour organizzato',
       intro: [
-        'Un <strong>autista guida in Sri Lanka</strong> è molto più di un conducente: organizza le tue giornate, ti racconta la cultura e ti dà sicurezza su strade sconosciute. Ogni tour privato Sundown Tours include un autista guida autorizzato ed esperto, che parla un inglese chiaro (altre lingue su richiesta).',
+        'Un <strong>autista guida in Sri Lanka</strong> è molto più di un conducente: organizza le tue giornate, ti racconta la cultura e ti dà sicurezza su strade sconosciute. Ogni tour privato Sundown Tours include un autista guida esperto, che parla un inglese chiaro (altre lingue su richiesta).',
         'I viaggiatori europei apprezzano il comfort dell’aria condizionata, gli orari flessibili e la libertà di fermarsi per una foto, una piantagione di tè o un tempio. Non sei mai vincolato a un programma di gruppo.',
       ],
       subsections: [{ heading: 'Cosa include un tour privato con autista?' }],
       list: [
-        'Veicolo dedicato e autista guida autorizzato per tutto l’itinerario',
+        'Veicolo dedicato e autista guida esperto per tutto l’itinerario',
         'Transfer da e per l’aeroporto di Colombo (CMB) o un altro aeroporto',
         'Carburante, parcheggio e alloggio dell’autista, con un prezzo chiaro fin dall’inizio',
         'Conoscenza di strade, attrazioni, ristoranti e condizioni stagionali',
@@ -1531,7 +1531,7 @@ const it: HomeSeoContent = {
       heading: 'Esperti locali di fiducia dal 1992',
       cards: [
         { icon: 'fa-clock', title: 'Dal 1992', text: 'Oltre trent’anni di servizio affidabile per i viaggiatori internazionali.' },
-        { icon: 'fa-user', title: 'Guide autorizzate', text: 'Autisti guida autorizzati, con una profonda conoscenza del territorio.' },
+        { icon: 'fa-user', title: 'Guide esperte', text: 'Autisti guida esperti, con una profonda conoscenza del territorio.' },
         { icon: 'fa-heart', title: 'Viaggiatori felici', text: 'Migliaia di viaggiatori soddisfatti da tutta Europa.' },
         { icon: 'fa-map-marker-alt', title: 'Su misura', text: 'Ogni itinerario è personalizzato, mai un tour in pullman standard.' },
       ],
@@ -1568,7 +1568,7 @@ const it: HomeSeoContent = {
         {
           heading: 'Lo Sri Lanka è sicuro per i turisti?',
           paras: [
-            'Lo Sri Lanka è generalmente sicuro e accogliente, e ogni anno milioni di visitatori vi si recano. Viaggiare con un autista guida autorizzato di un operatore affermato elimina gran parte delle preoccupazioni su trasporti, prezzi e organizzazione.',
+            'Lo Sri Lanka è generalmente sicuro e accogliente, e ogni anno milioni di visitatori vi si recano. Viaggiare con un autista guida esperto di un operatore affermato elimina gran parte delle preoccupazioni su trasporti, prezzi e organizzazione.',
           ],
         },
       ],
@@ -1592,7 +1592,7 @@ const it: HomeSeoContent = {
     },
     {
       q: 'Vale la pena avere un autista guida in Sri Lanka?',
-      a: 'Sì. Condizioni stradali, svolte non segnalate e traffico rendono stressante guidare da soli. Un autista guida autorizzato fa risparmiare tempo, racconta la cultura, gestisce i biglietti e adatta l’itinerario al meteo.',
+      a: 'Sì. Condizioni stradali, svolte non segnalate e traffico rendono stressante guidare da soli. Un autista guida esperto fa risparmiare tempo, racconta la cultura, gestisce i biglietti e adatta l’itinerario al meteo.',
     },
     {
       q: 'Qual è il periodo migliore per un safari a Yala?',
@@ -1643,7 +1643,7 @@ const es: HomeSeoContent = {
   tag: 'GUÍA DE VIAJE',
   title: 'Circuito privado por Sri Lanka con chofer guía y viajes a medida',
   subtitle:
-    'Escrita por los expertos locales de Sundown Tours Sri Lanka: choferes guía autorizados, itinerarios a medida y miles de viajeros satisfechos de España, América Latina y toda Europa desde 1992.',
+    'Escrita por los expertos locales de Sundown Tours Sri Lanka: choferes guía con experiencia, itinerarios a medida y miles de viajeros satisfechos de España, América Latina y toda Europa desde 1992.',
   tocLabel: 'En esta página',
   seeAlsoLabel: 'Ver también',
   toc: [
@@ -1727,12 +1727,12 @@ const es: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Circuito privado con chofer guía por Sri Lanka',
       intro: [
-        'Un <strong>chofer guía en Sri Lanka</strong> es mucho más que un conductor: es tu organizador diario, intérprete cultural y seguridad en carreteras desconocidas. Cada circuito privado de Sundown Tours incluye un chofer guía autorizado y experimentado que habla un inglés claro (otros idiomas bajo petición).',
+        'Un <strong>chofer guía en Sri Lanka</strong> es mucho más que un conductor: es tu organizador diario, intérprete cultural y seguridad en carreteras desconocidas. Cada circuito privado de Sundown Tours incluye un chofer guía con experiencia que habla un inglés claro (otros idiomas bajo petición).',
         'Los viajeros europeos valoran el confort del aire acondicionado, los horarios flexibles y la libertad de parar para una foto, una plantación de té o un templo; nunca estás atado a un programa de grupo.',
       ],
       subsections: [{ heading: '¿Qué incluye un circuito privado con chofer?' }],
       list: [
-        'Vehículo propio y chofer guía autorizado para todo el itinerario',
+        'Vehículo propio y chofer guía con experiencia para todo el itinerario',
         'Traslados de aeropuerto en Colombo (CMB) o aeropuertos regionales',
         'Combustible, aparcamiento y alojamiento del chofer, con precio transparente',
         'Conocimiento de carreteras, lugares, restaurantes y condiciones de temporada',
@@ -1919,7 +1919,7 @@ const es: HomeSeoContent = {
       heading: 'Expertos locales de confianza desde 1992',
       cards: [
         { icon: 'fa-clock', title: 'Desde 1992', text: 'Más de tres décadas de servicio fiable a viajeros internacionales.' },
-        { icon: 'fa-user', title: 'Guías autorizados', text: 'Choferes guía autorizados con profundo conocimiento local.' },
+        { icon: 'fa-user', title: 'Guías con experiencia', text: 'Choferes guía con experiencia con profundo conocimiento local.' },
         { icon: 'fa-heart', title: 'Viajeros felices', text: 'Miles de viajeros satisfechos de toda Europa.' },
         { icon: 'fa-map-marker-alt', title: 'A medida', text: 'Cada itinerario es personalizado, nunca autobuses estándar.' },
       ],
@@ -1979,7 +1979,7 @@ const es: HomeSeoContent = {
     },
     {
       q: '¿Merece la pena un chofer guía en Sri Lanka?',
-      a: 'Sí. El estado de las carreteras, los cruces sin señalizar y el tráfico hacen estresante conducir uno mismo. Un guía autorizado ahorra tiempo, explica la cultura, gestiona las entradas y adapta la ruta según el clima.',
+      a: 'Sí. El estado de las carreteras, los cruces sin señalizar y el tráfico hacen estresante conducir uno mismo. Un guía con experiencia ahorra tiempo, explica la cultura, gestiona las entradas y adapta la ruta según el clima.',
     },
     {
       q: '¿Cuál es la mejor época para un safari en Yala?',
@@ -2025,7 +2025,7 @@ const pl: HomeSeoContent = {
   tag: 'PRZEWODNIK',
   title: 'Prywatne wycieczki po Sri Lance z kierowcą i wakacje na miarę',
   subtitle:
-    'Napisany przez lokalnych ekspertów Sundown Tours Sri Lanka: licencjonowani kierowcy przewodnicy, trasy na miarę i tysiące zadowolonych podróżnych z Polski i całej Europy od 1992 roku.',
+    'Napisany przez lokalnych ekspertów Sundown Tours Sri Lanka: doświadczeni kierowcy przewodnicy, trasy na miarę i tysiące zadowolonych podróżnych z Polski i całej Europy od 1992 roku.',
   tocLabel: 'Na tej stronie',
   seeAlsoLabel: 'Zobacz też',
   toc: [
@@ -2109,12 +2109,12 @@ const pl: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Prywatne wycieczki z kierowcą przewodnikiem',
       intro: [
-        '<strong>Kierowca przewodnik na Sri Lance</strong> to znacznie więcej niż kierowca: to Twój codzienny organizator, tłumacz kultury i wsparcie na nieznanych drogach. Każda prywatna wycieczka Sundown Tours obejmuje licencjonowanego, doświadczonego kierowcę przewodnika, który mówi wyraźnie po angielsku (inne języki na życzenie).',
+        '<strong>Kierowca przewodnik na Sri Lance</strong> to znacznie więcej niż kierowca: to Twój codzienny organizator, tłumacz kultury i wsparcie na nieznanych drogach. Każda prywatna wycieczka Sundown Tours obejmuje doświadczonego kierowcę przewodnika, który mówi wyraźnie po angielsku (inne języki na życzenie).',
         'Europejscy podróżni cenią klimatyzowany komfort, elastyczne godziny i swobodę zatrzymania się na zdjęcie, w plantacji herbaty czy w świątyni. Nigdy nie jesteś związany planem grupy.',
       ],
       subsections: [{ heading: 'Co obejmuje prywatna wycieczka z kierowcą?' }],
       list: [
-        'Dedykowany pojazd i licencjonowany kierowca przewodnik na całą trasę',
+        'Dedykowany pojazd i doświadczony kierowca przewodnik na całą trasę',
         'Transfery z lotniska w Kolombo (CMB) lub z lotnisk regionalnych',
         'Paliwo, parking i nocleg kierowcy, z przejrzystą wyceną z góry',
         'Znajomość dróg, atrakcji, restauracji i warunków sezonowych',
@@ -2301,7 +2301,7 @@ const pl: HomeSeoContent = {
       heading: 'Zaufani lokalni eksperci od 1992 roku',
       cards: [
         { icon: 'fa-clock', title: 'Od 1992', text: 'Ponad trzy dekady rzetelnej obsługi podróżnych z całego świata.' },
-        { icon: 'fa-user', title: 'Licencjonowani przewodnicy', text: 'Licencjonowani kierowcy przewodnicy z głęboką wiedzą lokalną.' },
+        { icon: 'fa-user', title: 'Doświadczeni przewodnicy', text: 'Doświadczeni kierowcy przewodnicy z głęboką wiedzą lokalną.' },
         { icon: 'fa-heart', title: 'Zadowoleni podróżni', text: 'Tysiące zadowolonych podróżnych z całej Europy.' },
         { icon: 'fa-map-marker-alt', title: 'Na miarę', text: 'Każda trasa jest indywidualna, bez standardowych autokarów.' },
       ],
@@ -2361,7 +2361,7 @@ const pl: HomeSeoContent = {
     },
     {
       q: 'Czy kierowca przewodnik na Sri Lance się opłaca?',
-      a: 'Tak. Stan dróg, nieoznakowane zjazdy i ruch w miastach sprawiają, że samodzielna jazda jest stresująca. Licencjonowany przewodnik oszczędza czas, opowiada o kulturze, załatwia bilety i dostosowuje trasę do pogody.',
+      a: 'Tak. Stan dróg, nieoznakowane zjazdy i ruch w miastach sprawiają, że samodzielna jazda jest stresująca. Doświadczony przewodnik oszczędza czas, opowiada o kulturze, załatwia bilety i dostosowuje trasę do pogody.',
     },
     {
       q: 'Kiedy jest najlepszy czas na safari w Yali?',
@@ -2486,12 +2486,12 @@ const ru: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Частные туры с водителем и гидом',
       intro: [
-        '<strong>Водитель и гид на Шри Ланке</strong> в одном лице: это ваш ежедневный организатор, переводчик культуры и опора на незнакомых дорогах. Каждый частный тур Sundown Tours включает лицензированного опытного водителя и гида, который ясно говорит на английском (другие языки по запросу).',
+        '<strong>Водитель и гид на Шри Ланке</strong> в одном лице: это ваш ежедневный организатор, переводчик культуры и опора на незнакомых дорогах. Каждый частный тур Sundown Tours включает опытного водителя и гида, который ясно говорит на английском (другие языки по запросу).',
         'Европейские путешественники ценят комфорт кондиционера, гибкое время выезда и свободу остановиться ради фото, чайной плантации или храма. Вы не связаны групповым графиком.',
       ],
       subsections: [{ heading: 'Что входит в частный тур с водителем?' }],
       list: [
-        'Отдельный автомобиль и лицензированный водитель и гид на весь маршрут',
+        'Отдельный автомобиль и опытный водитель и гид на весь маршрут',
         'Трансферы из аэропорта Коломбо (CMB) или региональных аэропортов',
         'Топливо, парковка и проживание водителя, всё прозрачно рассчитано заранее',
         'Знание дорог, достопримечательностей, ресторанов и сезонных условий',
@@ -2678,7 +2678,7 @@ const ru: HomeSeoContent = {
       heading: 'Надёжные местные эксперты с 1992 года',
       cards: [
         { icon: 'fa-clock', title: 'С 1992 года', text: 'Более трёх десятилетий надёжного сервиса для путешественников со всего мира.' },
-        { icon: 'fa-user', title: 'Лицензированные гиды', text: 'Лицензированные водители и гиды с глубоким знанием региона.' },
+        { icon: 'fa-user', title: 'Опытные гиды', text: 'Опытные водители и гиды с глубоким знанием региона.' },
         { icon: 'fa-heart', title: 'Довольные путешественники', text: 'Тысячи довольных путешественников со всей Европы.' },
         { icon: 'fa-map-marker-alt', title: 'На заказ', text: 'Каждый маршрут индивидуален, без шаблонных автобусных туров.' },
       ],
@@ -2739,7 +2739,7 @@ const ru: HomeSeoContent = {
     },
     {
       q: 'Стоит ли брать водителя и гида на Шри Ланке?',
-      a: 'Да. Состояние дорог, неотмеченные повороты и плотное движение делают самостоятельное вождение стрессовым. Лицензированный гид экономит время, рассказывает о культуре, занимается билетами и корректирует маршрут при смене погоды.',
+      a: 'Да. Состояние дорог, неотмеченные повороты и плотное движение делают самостоятельное вождение стрессовым. Опытный гид экономит время, рассказывает о культуре, занимается билетами и корректирует маршрут при смене погоды.',
     },
     {
       q: 'Когда лучшее время для сафари в Яле?',
@@ -2761,7 +2761,7 @@ const ru: HomeSeoContent = {
     },
     {
       q: 'Это аренда машины или турпакет с гидом?',
-      a: 'Это частный тур с лицензированным водителем и гидом и автомобилем, а не самостоятельное вождение. Мы встречаем вас в аэропорту, возим на осмотры, сафари и на пляж, а отели на западном побережье можем включить в маршрут.',
+      a: 'Это частный тур с опытным водителем и гидом и автомобилем, а не самостоятельное вождение. Мы встречаем вас в аэропорту, возим на осмотры, сафари и на пляж, а отели на западном побережье можем включить в маршрут.',
       links: [{ pageId: 'guidePrivateDriver', label: 'Авто с водителем' }],
     },
     {
@@ -2879,12 +2879,12 @@ const nl: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'Privéchauffeur en chauffeurgids voor rondreizen op Sri Lanka',
       intro: [
-        'Een <strong>privéchauffeur op Sri Lanka</strong> is meer dan een taxi. Wie een chauffeur op Sri Lanka zoekt, heeft meestal een erkende chauffeurgids nodig: dagplanner, cultureel tolk en vangnet op onbekende wegen. Elke privé rondreis van Sundown Tours omvat een ervaren chauffeurgids die duidelijk Engels spreekt (andere talen op aanvraag).',
+        'Een <strong>privéchauffeur op Sri Lanka</strong> is meer dan een taxi. Wie een chauffeur op Sri Lanka zoekt, heeft meestal een ervaren chauffeurgids nodig: dagplanner, cultureel tolk en vangnet op onbekende wegen. Elke privé rondreis van Sundown Tours omvat een ervaren chauffeurgids die duidelijk Engels spreekt (andere talen op aanvraag).',
         'Europese reizigers waarderen het comfort van airco, flexibele vertrektijden en de vrijheid om te stoppen voor een foto, een theeplantage of een spontaan tempelbezoek. U zit nooit vast aan een groepsprogramma.',
       ],
       subsections: [{ heading: 'Wat is inbegrepen bij een privé rondreis met chauffeur?' }],
       list: [
-        'Eigen voertuig en erkende chauffeurgids voor de hele route',
+        'Eigen voertuig en ervaren chauffeurgids voor de hele route',
         'Ophalen en terugbrengen bij de luchthaven van Colombo (CMB) of andere luchthavens',
         'Brandstof, parkeren en verblijf van de chauffeur, alles vooraf duidelijk geprijsd',
         'Kennis van wegen, bezienswaardigheden, restaurants en seizoensomstandigheden',
@@ -3087,7 +3087,7 @@ const nl: HomeSeoContent = {
       heading: 'Vertrouwde lokale experts sinds 1992',
       cards: [
         { icon: 'fa-clock', title: 'Sinds 1992', text: 'Meer dan drie decennia betrouwbare service aan internationale reizigers.' },
-        { icon: 'fa-user', title: 'Erkende gidsen', text: 'Erkende chauffeurgidsen met diepgaande lokale kennis.' },
+        { icon: 'fa-user', title: 'Ervaren gidsen', text: 'Ervaren chauffeurgidsen met diepgaande lokale kennis.' },
         { icon: 'fa-heart', title: 'Tevreden reizigers', text: 'Duizenden tevreden reizigers uit heel Europa en daarbuiten.' },
         { icon: 'fa-map-marker-alt', title: 'Op maat', text: 'Elke route is op maat gemaakt. Wij organiseren geen standaard groepsreizen.' },
       ],
@@ -3124,7 +3124,7 @@ const nl: HomeSeoContent = {
         {
           heading: 'Is Sri Lanka veilig voor toeristen?',
           paras: [
-            'Sri Lanka is over het algemeen veilig en gastvrij, en miljoenen bezoekers reizen er elk jaar. Een rondreis met een erkende chauffeurgids van een gevestigde organisator neemt de meeste zorgen over vervoer, prijzen en routeplanning weg.',
+            'Sri Lanka is over het algemeen veilig en gastvrij, en miljoenen bezoekers reizen er elk jaar. Een rondreis met een ervaren chauffeurgids van een gevestigde organisator neemt de meeste zorgen over vervoer, prijzen en routeplanning weg.',
           ],
         },
       ],
@@ -3147,7 +3147,7 @@ const nl: HomeSeoContent = {
     },
     {
       q: 'Is een chauffeurgids op Sri Lanka het geld waard?',
-      a: 'Ja. De staat van de wegen, onduidelijke afslagen en druk stadsverkeer maken zelf rijden stressvol. Een erkende chauffeurgids bespaart tijd, legt de cultuur bij elke plek uit, helpt met tickets en past de dag aan als het weer verandert.',
+      a: 'Ja. De staat van de wegen, onduidelijke afslagen en druk stadsverkeer maken zelf rijden stressvol. Een ervaren chauffeurgids bespaart tijd, legt de cultuur bij elke plek uit, helpt met tickets en past de dag aan als het weer verandert.',
     },
     {
       q: 'Wanneer is de beste tijd voor een safari in Yala?',
@@ -3199,7 +3199,7 @@ const nl: HomeSeoContent = {
     },
     {
       q: 'Kan ik een privéchauffeur op Sri Lanka huren zonder een volledig reispakket?',
-      a: 'Ja. Veel gasten boeken alleen een route met chauffeur en regelen zelf hun hotels. U krijgt nog steeds een erkende lokale chauffeurgids, ophaalservice op de luchthaven en een flexibel dagplan.',
+      a: 'Ja. Veel gasten boeken alleen een route met chauffeur en regelen zelf hun hotels. U krijgt nog steeds een ervaren lokale chauffeurgids, ophaalservice op de luchthaven en een flexibel dagplan.',
       links: [{ pageId: 'guidePrivateDriver', label: 'Gids privéchauffeur' }],
     },
     {
@@ -3280,12 +3280,12 @@ const ja: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: 'スリランカの専用車ドライバー付きツアー',
       intro: [
-        '<strong>スリランカの専用車ドライバー</strong>は、単なるタクシーではありません。スリランカでドライバーを手配したい旅行者にとって、免許を持つドライバーガイドは、毎日の計画役であり、文化の通訳であり、慣れない道での安心でもあります。',
+        '<strong>スリランカの専用車ドライバー</strong>は、単なるタクシーではありません。スリランカでドライバーを手配したい旅行者にとって、経験豊富なドライバーガイドは、毎日の計画役であり、文化の通訳であり、慣れない道での安心でもあります。',
         'エアコン付きの快適さ、自由な出発時間、写真、紅茶農園、気になった寺院への立ち寄りができる自由が、貸切ツアーの魅力です。団体のスケジュールに縛られることはありません。',
       ],
       subsections: [{ heading: '貸切ツアーに含まれるもの' }],
       list: [
-        '行程全体を通した専用車と、免許を持つドライバーガイド',
+        '行程全体を通した専用車と、経験豊富なドライバーガイド',
         'コロンボ（CMB）などの空港での送迎',
         '燃料、駐車料金、ドライバーの宿泊費は、事前に明確にお見積もり',
         '道路、見どころ、レストラン、季節の状況に関する現地の知識',
@@ -3369,7 +3369,7 @@ const ja: HomeSeoContent = {
     },
     {
       q: '専用車ドライバーには何が含まれますか？',
-      a: '専用車、免許を持つドライバーガイド、燃料、駐車料金、ドライバーの宿泊費が含まれ、空港での送迎も含みます。',
+      a: '専用車、経験豊富なドライバーガイド、燃料、駐車料金、ドライバーの宿泊費が含まれ、空港での送迎も含みます。',
       links: [{ pageId: 'guidePrivateDriver', label: '専用車ドライバーのガイド' }],
     },
     {
@@ -3462,12 +3462,12 @@ const zh: HomeSeoContent = {
       anchor: 'chauffeur-tours',
       heading: '斯里蘭卡專屬司機包車旅遊',
       intro: [
-        '<strong>斯里蘭卡的專屬司機</strong>不只是計程車。對想在斯里蘭卡找司機的旅客來說，持有執照的司機導遊是每天的行程規劃者、文化的翻譯，也是在陌生道路上的安心保障。',
+        '<strong>斯里蘭卡的專屬司機</strong>不只是計程車。對想在斯里蘭卡找司機的旅客來說，經驗豐富的司機導遊是每天的行程規劃者、文化的翻譯，也是在陌生道路上的安心保障。',
         '冷氣車輛的舒適、自由的出發時間，以及隨時停下來拍照、參觀茶園或臨時想去的寺廟，就是包車旅遊的魅力。您不必被團體時程綁住。',
       ],
       subsections: [{ heading: '包車行程包含的項目' }],
       list: [
-        '全程專屬車輛，以及持有執照的司機導遊',
+        '全程專屬車輛，以及經驗豐富的司機導遊',
         '在可倫坡（CMB）等機場接機與送機',
         '燃料、停車費與司機的住宿費，事先清楚報價',
         '對道路、景點、餐廳與季節狀況的在地了解',
@@ -3549,7 +3549,7 @@ const zh: HomeSeoContent = {
     },
     {
       q: '專屬司機服務包含哪些項目？',
-      a: '包含專屬車輛、持有執照的司機導遊、燃料、停車費與司機的住宿費，並包含機場接送。',
+      a: '包含專屬車輛、經驗豐富的司機導遊、燃料、停車費與司機的住宿費，並包含機場接送。',
       links: [{ pageId: 'guidePrivateDriver', label: '專屬司機指南' }],
     },
     {

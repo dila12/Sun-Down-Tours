@@ -4,14 +4,14 @@ import type { ArticleContent } from '../articles/types';
 export const NETHERLANDS_FROM_NL_GUIDE: ArticleContent = {
  "en": {
   "h1": "Sri Lanka Holidays from the Netherlands: Private Rondreis with a Chauffeur",
-  "lead": "Dutch travellers searching for a Sri Lanka rondreis or vakantie usually want a private island circuit after landing in Colombo, not airline tickets. This page covers flight time from Amsterdam, CMB airport, the ETA (eta.gov.lk), the best time to go, Sigiriya, safari and a licensed chauffeur guide.",
+  "lead": "Dutch travellers searching for a Sri Lanka rondreis or vakantie usually want a private island circuit after landing in Colombo, not airline tickets. This page covers flight time from Amsterdam, CMB airport, the ETA (eta.gov.lk), the best time to go, Sigiriya, safari and an experienced chauffeur guide.",
   "heroImage": "assets/img/5daysTours/12.webp",
   "heroAlt": "Private Sri Lanka tour with a chauffeur guide for travellers from the Netherlands",
   "sections": [
    {
     "id": "who",
     "title": "Sri Lanka holidays from the Netherlands: a local operator, not a brochure brand",
-    "body": "Sundown Tours is a licensed local operator based in Sri Lanka since 1992. We do not sell flights from Schiphol and we are not a Dutch tour operator. We organise private tours with a licensed chauffeur guide, airport pickup, cultural sights, wildlife safaris and time on the coast.\n\nIf you are searching for rondreis Sri Lanka, vakantie Sri Lanka, Sri Lanka reizen, privérondreis Sri Lanka or Sri Lanka met chauffeur, this is exactly what we plan. Sri Lanka is an island south of India and not part of India, with its own entry rules and currency."
+    "body": "Sundown Tours is a registered local business based in Sri Lanka since 1992. We do not sell flights from Schiphol and we are not a Dutch tour operator. We organise private tours with an experienced chauffeur guide, airport pickup, cultural sights, wildlife safaris and time on the coast.\n\nIf you are searching for rondreis Sri Lanka, vakantie Sri Lanka, Sri Lanka reizen, privérondreis Sri Lanka or Sri Lanka met chauffeur, this is exactly what we plan. Sri Lanka is an island south of India and not part of India, with its own entry rules and currency."
    },
    {
     "id": "flight",
@@ -62,7 +62,7 @@ export const NETHERLANDS_FROM_NL_GUIDE: ArticleContent = {
    },
    {
     "q": "Is this self drive or a chauffeur tour?",
-    "a": "A private tour with a licensed chauffeur guide in an insured air conditioned vehicle. It is not self drive, and it is not a group coach."
+    "a": "A private tour with an experienced chauffeur guide in an insured air conditioned vehicle. It is not self drive, and it is not a group coach."
    },
    {
     "q": "Do you sell all inclusive packages like a Dutch tour operator?",
@@ -754,7 +754,7 @@ export const NETHERLANDS_FROM_NL_GUIDE: ArticleContent = {
   "sections": [
    {
     "title": "Vakantie Sri Lanka vanuit Nederland: een lokale organisator, geen brochuremerk",
-    "body": "Sundown Tours is sinds 1992 een erkende lokale organisator op Sri Lanka. Wij verkopen geen vluchten vanaf Schiphol en zijn geen Nederlandse reisorganisator. Wij organiseren privérondreizen met een gelicentieerde chauffeur gids, ophalen op het vliegveld, culturele bezienswaardigheden, safari's en tijd aan de kust.\n\nZoekt u een rondreis Sri Lanka, vakantie Sri Lanka, Sri Lanka reizen, privérondreis Sri Lanka of Sri Lanka met chauffeur, dan plannen wij precies dat. Sri Lanka is een eiland ten zuiden van India en geen onderdeel van India, met eigen inreisregels en een eigen munt."
+    "body": "Sundown Tours is sinds 1992 een geregistreerde lokale organisator op Sri Lanka. Wij verkopen geen vluchten vanaf Schiphol en zijn geen Nederlandse reisorganisator. Wij organiseren privérondreizen met een ervaren chauffeur gids, ophalen op het vliegveld, culturele bezienswaardigheden, safari's en tijd aan de kust.\n\nZoekt u een rondreis Sri Lanka, vakantie Sri Lanka, Sri Lanka reizen, privérondreis Sri Lanka of Sri Lanka met chauffeur, dan plannen wij precies dat. Sri Lanka is een eiland ten zuiden van India en geen onderdeel van India, met eigen inreisregels en een eigen munt."
    },
    {
     "title": "Vliegtijd vanuit Nederland",
@@ -800,7 +800,7 @@ export const NETHERLANDS_FROM_NL_GUIDE: ArticleContent = {
    },
    {
     "q": "Is dit zelf rijden of een rondreis met chauffeur?",
-    "a": "Een privérondreis met een gelicentieerde chauffeur gids in een verzekerd voertuig met airconditioning. Het is geen zelf rijden en geen groepsbus."
+    "a": "Een privérondreis met een ervaren chauffeur gids in een verzekerd voertuig met airconditioning. Het is geen zelf rijden en geen groepsbus."
    },
    {
     "q": "Verkoopt u all inclusive pakketten zoals een Nederlandse reisorganisator?",

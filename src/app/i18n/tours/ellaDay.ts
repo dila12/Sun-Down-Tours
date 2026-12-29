@@ -6,9 +6,9 @@ import type { TourContent } from './localize';
  */
 export const ELLA_DAY: TourContent = {
   en: {
-    title: 'Private One Day Tour to Ella, Sri Lanka',
+    title: 'Private Ella Day Tour from Kalutara and Bentota',
     description:
-      'Private one day tour to Ella with a driver: Nine Arch Bridge, Ravana Falls, Little Adam’s Peak and a scenic train ride. Book direct, free quote.',
+      'Private Ella day tour with hotel pickup in Kalutara or Bentota: Nine Arch Bridge, Ravana Falls, Little Adam’s Peak and a train ride. Book direct, free quote.',
     duration: 'one Day',
     persons: '20 Persons',
     filecode: 'ella-day-tour',
@@ -87,7 +87,6 @@ export const ELLA_DAY: TourContent = {
       'Fuel and Parking Fees',
       '24 Hours Service',
       'Unlimited mileage for the entire tour',
-      'Your Accommodation',
     ],
     excludes: ['Food and Drinks', 'Entrance and Activities Fees'],
     seoIntro:
@@ -100,13 +99,13 @@ export const ELLA_DAY: TourContent = {
       'Udawalawe Elephant Transit Home visit for ethical wildlife viewing',
     ],
     whoIsFor:
-      'Ideal for travellers staying in or near Ella, Kandy or Nuwara Eliya who want the best of the hill country in one relaxed day. Moderate fitness helps for the walk to Little Adam’s Peak and the Nine Arch Bridge.',
+      'Ideal for travellers staying on the west or south west coast, around Kalutara, Bentota or Hikkaduwa, who want to see the best of the hill country in one day. Moderate fitness helps for the walk to Little Adam’s Peak and the Nine Arch Bridge.',
     bestTimeNote:
       'Year round, though January to April usually brings the clearest mornings and driest paths. An early start gets you to the Nine Arch Bridge before the midday crowds and, when possible, in line with the train times.',
     faq: [
       {
-        q: 'Can this Ella day tour pick up from Nuwara Eliya or only Ella town?',
-        a: 'We can collect from Ella, Bandarawela, Haputale or Nuwara Eliya hotels. Pickup point affects departure time, so share your hotel when booking and we can plan driving and train connections.',
+        q: 'Can you pick us up from Kalutara, Bentota or Hikkaduwa?',
+        a: 'Yes. We collect you from your hotel in Kalutara, Waskaduwa, Bentota or Hikkaduwa. It is a full day with an early start. If you are staying somewhere else, such as Kandy or Nuwara Eliya, send us your hotel and we will confirm the pickup time and price.',
       },
       {
         q: 'Do we ride the full Kandy to Ella train or a shorter sector?',
@@ -140,7 +139,6 @@ export const ELLA_DAY: TourContent = {
       'Kraftstoff und Parkgebühren',
       '24 Stunden Service',
       'Unbegrenzte Kilometer für die gesamte Tour',
-      'Ihre Unterkunft',
     ],
     excludes: ['Speisen und Getränke', 'Eintritts- und Aktivitätsgebühren'],
     seoIntro:
@@ -153,13 +151,13 @@ export const ELLA_DAY: TourContent = {
       'Besuch des Udawalawe Elephant Transit Home für ethisches Tierbeobachten',
     ],
     whoIsFor:
-      'Ideal für Reisende, die in oder nahe Ella, Kandy oder Nuwara Eliya wohnen und das Beste des Berglands an einem entspannten Tag erleben möchten. Eine moderate Fitness hilft beim Weg zum Little Adam’s Peak und zur Nine Arch Bridge.',
+      'Ideal für Reisende an der West- und Südwestküste rund um Kalutara, Bentota oder Hikkaduwa, die das Beste des Berglands an einem Tag erleben möchten. Eine moderate Fitness hilft beim Weg zum Little Adam’s Peak und zur Nine Arch Bridge.',
     bestTimeNote:
       'Ganzjährig möglich, wobei von Januar bis April meist die klarsten Morgen und die trockensten Wege warten. Ein früher Start bringt Sie vor dem Mittagsandrang zur Nine Arch Bridge und, wenn möglich, passend zu den Zugzeiten.',
     faq: [
       {
-        q: 'Kann diese Ella Tagestour ab Nuwara Eliya oder nur ab Ella starten?',
-        a: 'Wir können Sie von Hotels in Ella, Bandarawela, Haputale oder Nuwara Eliya abholen. Der Abholort beeinflusst die Abfahrtszeit. Teilen Sie uns Ihr Hotel bei der Buchung mit, damit wir Fahrzeit und Zuganschlüsse planen können.',
+        q: 'Können Sie uns in Kalutara, Bentota oder Hikkaduwa abholen?',
+        a: 'Ja. Wir holen Sie in Ihrem Hotel in Kalutara, Waskaduwa, Bentota oder Hikkaduwa ab. Es ist ein voller Tag mit frühem Start. Wenn Sie woanders wohnen, zum Beispiel in Kandy oder Nuwara Eliya, nennen Sie uns Ihr Hotel und wir bestätigen Abholzeit und Preis.',
       },
       {
         q: 'Fahren wir die vollständige Zugstrecke von Kandy nach Ella oder nur einen kürzeren Abschnitt?',
@@ -230,7 +228,6 @@ export const ELLA_DAY: TourContent = {
  'Carburant et frais de parking',
  'Service 24h/24',
  'Kilométrage illimité pour toute l’excursion',
- 'Votre hébergement',
  ],
  excludes: ['Repas et boissons', 'Entrées et frais d’activités'],
  seoIntro:
@@ -243,13 +240,13 @@ export const ELLA_DAY: TourContent = {
  'Visite du centre de transit des éléphants d’Udawalawe pour une observation éthique de la faune',
  ],
  whoIsFor:
- 'Idéal pour les voyageurs séjournant à Ella, Kandy ou Nuwara Eliya, ou près de ces villes, qui veulent le meilleur des hauts plateaux en une journée détendue. Une forme physique modérée aide pour la marche vers Little Adam’s Peak et le pont Nine Arch.',
+ 'Idéal pour les voyageurs séjournant sur la côte ouest ou sud ouest, autour de Kalutara, Bentota ou Hikkaduwa, qui veulent découvrir le meilleur des hauts plateaux en une journée. Une forme physique modérée aide pour la marche vers Little Adam’s Peak et le pont Nine Arch.',
  bestTimeNote:
  'Toute l’année, avec en général les matinées les plus claires et les sentiers les plus secs de janvier à avril. Un départ tôt vous amène au pont Nine Arch avant la foule de midi et, si possible, en phase avec les horaires des trains.',
  faq: [
  {
- q: 'On peut être pris en charge à Nuwara Eliya pour cette excursion à Ella, ou seulement à Ella ?',
- a: 'Nous pouvons vous prendre en charge dans les hôtels d’Ella, de Bandarawela, de Haputale ou de Nuwara Eliya. Le point de prise en charge influence l’heure de départ ; indiquez votre hôtel lors de la réservation afin que nous planifiions la conduite et les correspondances du train.',
+ q: 'Pouvez vous venir nous chercher à Kalutara, Bentota ou Hikkaduwa ?',
+ a: 'Oui. Nous venons vous chercher à votre hôtel à Kalutara, Waskaduwa, Bentota ou Hikkaduwa. C’est une journée complète avec un départ matinal. Si vous logez ailleurs, par exemple à Kandy ou Nuwara Eliya, indiquez nous votre hôtel et nous confirmerons l’heure et le prix.',
  },
  {
  q: 'Nous prenons le train complet de Kandy à Ella ou un tronçon plus court ?',
@@ -320,7 +317,6 @@ export const ELLA_DAY: TourContent = {
       'Carburante e parcheggi',
       'Servizio 24 ore',
       'Chilometraggio illimitato per tutto il tour',
-      'Il tuo alloggio',
     ],
     excludes: ['Cibo e bevande', 'Ingressi e costi delle attività'],
     seoIntro:
@@ -333,13 +329,13 @@ export const ELLA_DAY: TourContent = {
       'Visita all’Udawalawe Elephant Transit Home per un’osservazione etica della fauna',
     ],
     whoIsFor:
-      'Ideale per chi soggiorna a Ella, Kandy o Nuwara Eliya, o nelle vicinanze, e vuole il meglio degli altopiani in una giornata rilassata. Una forma fisica moderata aiuta nella camminata verso Little Adam’s Peak e il ponte Nine Arch.',
+      'Ideale per chi soggiorna sulla costa ovest o sud ovest, intorno a Kalutara, Bentota o Hikkaduwa, e vuole vedere il meglio degli altopiani in un giorno. Una forma fisica moderata aiuta nella camminata verso Little Adam’s Peak e il ponte Nine Arch.',
     bestTimeNote:
       'Tutto l’anno, anche se da gennaio ad aprile di solito si trovano le mattine più limpide e i sentieri più asciutti. Una partenza presto permette di raggiungere il ponte Nine Arch prima della folla di mezzogiorno e, quando possibile, in linea con gli orari dei treni.',
     faq: [
       {
-        q: 'Questo tour di un giorno a Ella può partire da Nuwara Eliya o solo dalla città di Ella?',
-        a: 'Possiamo venire a prendervi dagli hotel di Ella, Bandarawela, Haputale o Nuwara Eliya. Il punto di partenza influisce sull’orario: comunicateci il vostro hotel al momento della prenotazione così pianifichiamo la guida e le coincidenze del treno.',
+        q: 'Potete venirci a prendere a Kalutara, Bentota o Hikkaduwa?',
+        a: 'Sì. Veniamo a prendervi in hotel a Kalutara, Waskaduwa, Bentota o Hikkaduwa. È una giornata intera con partenza presto. Se alloggiate altrove, per esempio a Kandy o Nuwara Eliya, comunicateci l’hotel e confermeremo orario e prezzo.',
       },
       {
         q: 'Facciamo l’intero tratto ferroviario da Kandy a Ella o un tratto più breve?',
@@ -410,7 +406,6 @@ export const ELLA_DAY: TourContent = {
       'Combustible y aparcamiento',
       'Servicio 24 horas',
       'Kilometraje ilimitado durante todo el tour',
-      'Su alojamiento',
     ],
     excludes: ['Comidas y bebidas', 'Entradas y costes de actividades'],
     seoIntro:
@@ -423,13 +418,13 @@ export const ELLA_DAY: TourContent = {
       'Visita al Udawalawe Elephant Transit Home para una observación ética de la fauna',
     ],
     whoIsFor:
-      'Ideal para viajeros alojados en Ella, Kandy o Nuwara Eliya, o cerca de ellas, que quieren lo mejor de las tierras altas en un día relajado. Una forma física moderada ayuda en la caminata a Little Adam’s Peak y al puente Nine Arch.',
+      'Ideal para viajeros alojados en la costa oeste o suroeste, cerca de Kalutara, Bentota o Hikkaduwa, que quieren ver lo mejor de las tierras altas en un día. Una forma física moderada ayuda en la caminata a Little Adam’s Peak y al puente Nine Arch.',
     bestTimeNote:
       'Todo el año, aunque de enero a abril suele haber las mañanas más despejadas y los senderos más secos. Una salida temprana le permite llegar al puente Nine Arch antes de la multitud del mediodía y, cuando es posible, coincidir con los horarios del tren.',
     faq: [
       {
-        q: '¿Este circuito de un día por Ella puede recoger desde Nuwara Eliya o solo desde la ciudad de Ella?',
-        a: 'Podemos recogerle en hoteles de Ella, Bandarawela, Haputale o Nuwara Eliya. El punto de recogida afecta la hora de salida; indique su hotel al reservar para que planifiquemos la conducción y las conexiones del tren.',
+        q: '¿Pueden recogernos en Kalutara, Bentota o Hikkaduwa?',
+        a: 'Sí. Le recogemos en su hotel en Kalutara, Waskaduwa, Bentota o Hikkaduwa. Es un día completo con salida temprana. Si se aloja en otro lugar, como Kandy o Nuwara Eliya, indíquenos su hotel y confirmaremos la hora y el precio.',
       },
       {
         q: '¿Recorremos todo el trayecto en tren de Kandy a Ella o un tramo más corto?',
@@ -500,7 +495,6 @@ export const ELLA_DAY: TourContent = {
  'Paliwo i opłaty parkingowe',
  'Obsługa 24 godziny',
  'Nielimitowany kilometraż na całą wycieczkę',
- 'Zakwaterowanie',
  ],
  excludes: ['Jedzenie i napoje', 'Bilety wstępu i opłaty za atrakcje'],
  seoIntro:
@@ -513,13 +507,13 @@ export const ELLA_DAY: TourContent = {
  'Wizyta w Udawalawe Elephant Transit Home w celu etycznej obserwacji dzikiej przyrody',
  ],
  whoIsFor:
- 'Idealna dla podróżnych mieszkających w Elli, Kandy lub Nuwara Eliya albo w ich pobliżu, którzy chcą zobaczyć najlepsze miejsca wyżyn podczas jednego spokojnego dnia. Umiarkowana kondycja pomaga na trasie do Little Adam’s Peak i do mostu Nine Arch.',
+ 'Idealna dla osób wypoczywających na zachodnim lub południowo zachodnim wybrzeżu, w okolicach Kalutary, Bentoty lub Hikkaduwy, które chcą zobaczyć najlepsze miejsca wyżyn w jeden dzień. Umiarkowana kondycja pomaga na trasie do Little Adam’s Peak i do mostu Nine Arch.',
  bestTimeNote:
  'Przez cały rok, choć od stycznia do kwietnia zwykle trafiają się najjaśniejsze poranki i najsuchsze ścieżki. Wczesny start pozwala dotrzeć do mostu Nine Arch przed południowym tłumem i, jeśli to możliwe, zgrać się z rozkładem pociągów.',
  faq: [
  {
- q: 'Czy odbiór do wycieczki po Elli jest możliwy z Nuwara Eliya, czy tylko z miasta Ella?',
- a: 'Możemy odebrać Państwa z hoteli w Elli, Bandarawela, Haputale lub Nuwara Eliya. Miejsce odbioru wpływa na godzinę wyjazdu; prosimy podać hotel przy rezerwacji, abyśmy zaplanowali jazdę i połączenia kolejowe.',
+ q: 'Czy możecie odebrać nas z Kalutary, Bentoty lub Hikkaduwy?',
+ a: 'Tak. Odbieramy Państwa z hotelu w Kalutarze, Waskaduwie, Bentocie lub Hikkaduwie. To cały dzień z wczesnym wyjazdem. Jeśli nocują Państwo gdzie indziej, na przykład w Kandy lub Nuwara Eliya, prosimy podać hotel, a potwierdzimy godzinę i cenę.',
  },
  {
  q: 'Czy przejeżdżamy całą trasę kolejową z Kandy do Elli, czy krótszym odcinkiem?',
@@ -590,7 +584,6 @@ export const ELLA_DAY: TourContent = {
       'Топливо и парковка',
       'Обслуживание 24 часа',
       'Неограниченный пробег на весь тур',
-      'Ваше проживание',
     ],
     excludes: ['Еда и напитки', 'Входные билеты и оплата активностей'],
     seoIntro:
@@ -603,13 +596,13 @@ export const ELLA_DAY: TourContent = {
       'Посещение Udawalawe Elephant Transit Home для этичного наблюдения за дикой природой',
     ],
     whoIsFor:
-      'Подходит тем, кто остановился в Элле, Канди или Нувара Элии либо рядом с ними и хочет увидеть лучшее в горном крае за один спокойный день. Умеренная физическая форма пригодится на пути к Малому пику Адама и мосту Девяти Арок.',
+      'Подходит тем, кто отдыхает на западном или юго западном побережье, в районе Калутары, Бентоты или Хиккадувы, и хочет увидеть лучшее в горном крае за один день. Умеренная физическая форма пригодится на пути к Малому пику Адама и мосту Девяти Арок.',
     bestTimeNote:
       'Круглый год, но с января по апрель обычно самые ясные утра и самые сухие тропы. Ранний выезд поможет добраться до моста Девяти Арок до полуденной толпы и, по возможности, подстроиться под расписание поездов.',
     faq: [
       {
-        q: 'Может ли этот однодневный тур по Элле забирать из Нувара Элии, а не только из города Элла?',
-        a: 'Мы можем забрать вас из отелей в Элле, Бандаравеле, Хапутале или Нувара Элии. Место посадки влияет на время отправления: сообщите нам свой отель при бронировании, чтобы мы спланировали маршрут и стыковки с поездом.',
+        q: 'Можете ли вы забрать нас из Калутары, Бентоты или Хиккадувы?',
+        a: 'Да. Мы забираем вас из отеля в Калутаре, Васкадуве, Бентоте или Хиккадуве. Это полный день с ранним выездом. Если вы живёте в другом месте, например в Канди или Нувара Элии, сообщите нам отель, и мы подтвердим время и цену.',
       },
       {
         q: 'Проезжаем ли мы весь маршрут поезда от Канди до Эллы или более короткий участок?',
@@ -679,7 +672,6 @@ export const ELLA_DAY: TourContent = {
       'Brandstof en parkeerkosten',
       '24 uur service',
       'Onbeperkt aantal kilometers voor de hele tocht',
-      'Uw accommodatie',
     ],
     excludes: ['Eten en drinken', 'Entreegelden en kosten voor activiteiten'],
     seoIntro:
@@ -692,13 +684,13 @@ export const ELLA_DAY: TourContent = {
       'Bezoek aan het Udawalawe Elephant Transit Home om dieren op een verantwoorde manier te bekijken',
     ],
     whoIsFor:
-      'Ideaal voor reizigers die in of bij Ella, Kandy of Nuwara Eliya verblijven en het beste van het heuvelland in één ontspannen dag willen zien. Een redelijke conditie helpt bij de wandeling naar Little Adam’s Peak en de Nine Arch Bridge.',
+      'Ideaal voor reizigers die aan de west- of zuidwestkust verblijven, rond Kalutara, Bentota of Hikkaduwa, en het beste van het heuvelland in één dag willen zien. Een redelijke conditie helpt bij de wandeling naar Little Adam’s Peak en de Nine Arch Bridge.',
     bestTimeNote:
       'Het hele jaar door, al zijn de ochtenden van januari tot april meestal het helderst en de paden het droogst. Met een vroege start bent u bij de Nine Arch Bridge voor de middagdrukte en, indien mogelijk, afgestemd op de treintijden.',
     faq: [
       {
-        q: 'Kan deze dagtocht naar Ella u ophalen in Nuwara Eliya, of alleen in de stad Ella?',
-        a: 'Wij kunnen u ophalen bij hotels in Ella, Bandarawela, Haputale of Nuwara Eliya. De ophaalplaats bepaalt het vertrektijdstip. Geef uw hotel door bij de boeking, zodat wij de rijtijd en de treinaansluitingen kunnen plannen.',
+        q: 'Kunt u ons ophalen in Kalutara, Bentota of Hikkaduwa?',
+        a: 'Ja. Wij halen u op bij uw hotel in Kalutara, Waskaduwa, Bentota of Hikkaduwa. Het is een volle dag met een vroeg vertrek. Verblijft u ergens anders, bijvoorbeeld in Kandy of Nuwara Eliya, geef dan uw hotel door en wij bevestigen de ophaaltijd en de prijs.',
       },
       {
         q: 'Nemen wij de volledige treinroute van Kandy naar Ella, of alleen een korter traject?',
@@ -768,7 +760,6 @@ export const ELLA_DAY: TourContent = {
       '燃料費と駐車料金',
       '24時間対応',
       'ツアー全体で走行距離無制限',
-      'ご自身の宿泊',
     ],
     excludes: ['お食事と飲み物', '入場料とアクティビティ料金'],
     seoIntro:
@@ -781,13 +772,13 @@ export const ELLA_DAY: TourContent = {
       'ウダワラウェのエレファント・トランジット・ホームで、動物に配慮した観察',
     ],
     whoIsFor:
-      'エッラ、キャンディ、ヌワラエリヤ、またはその近くに滞在していて、高原地帯の最高の景色を1日でゆったり味わいたい方に最適です。リトル・アダムスピークとナインアーチブリッジへの歩きには、ほどよい体力が必要です。',
+      'カルタラ、ベントタ、ヒッカドゥワなど西海岸や南西海岸に滞在し、高原地帯の見どころを1日で巡りたい方に最適です。リトル・アダムスピークとナインアーチブリッジへの歩きには、ほどよい体力が必要です。',
     bestTimeNote:
       '一年中可能ですが、1月から4月は、朝の景色が最も澄み、道も乾いています。早めに出発すると、正午の混雑の前にナインアーチブリッジに着き、可能なら列車の時刻にも合わせられます。',
     faq: [
       {
-        q: 'このエッラの日帰りツアーは、ヌワラエリヤからも出発できますか？エッラの町のみですか？',
-        a: 'エッラ、バンダーラウェラ、ハプタレ、ヌワラエリヤのホテルでお迎えできます。お迎えの場所によって出発時間が変わるため、ご予約の際にホテルをお知らせいただければ、運転と列車の接続を計画します。',
+        q: 'カルタラ、ベントタ、ヒッカドゥワからお迎えできますか？',
+        a: 'はい。カルタラ、ワスカドゥワ、ベントタ、ヒッカドゥワのホテルまでお迎えに伺います。早朝に出発する丸1日のツアーです。キャンディやヌワラエリヤなど別の場所にご滞在の場合は、ホテルをお知らせいただければ、お迎え時間と料金を確認します。',
       },
       {
         q: 'キャンディからエッラまで全区間の列車に乗りますか？短い区間ですか？',
@@ -848,7 +839,7 @@ export const ELLA_DAY: TourContent = {
     tourType: '一日遊',
     overview:
       '透過這趟難忘的行程探索斯里蘭卡之美，包括代表性的艾拉九孔橋，您可以欣賞火車駛過的美景。參觀烏達瓦拉韋大象孤兒院，近距離觀察獲救的大象。體驗斯里蘭卡最壯觀瀑布之一羅波那瀑布的自然壯麗。健行登上小亞當峰，欣賞令人驚嘆的全景，感受斯里蘭卡高地的精髓。最後搭乘艾拉風景如畫的迷你火車，為這趟迷人的旅程留下持久的回憶。',
-    includes: ['有空調的專屬車輛', '專業英語司機', '司機的住宿與餐食', '接送服務', '燃料與停車費', '24小時服務', '全程里程不限', '您自己的住宿'],
+    includes: ['有空調的專屬車輛', '專業英語司機', '司機的住宿與餐食', '接送服務', '燃料與停車費', '24小時服務', '全程里程不限'],
     excludes: ['餐飲', '門票與活動費用'],
     seoIntro:
       '艾拉在一天之內濃縮的高地風景，比多數目的地一週還多。這趟從您飯店出發的專屬一日遊，結合在社群媒體上大受歡迎的九孔橋（配合火車駛過的時間）、前往小亞當峰的短程健行、氣勢磅礴的羅波那瀑布、一段高地火車體驗，以及在烏達瓦拉韋大象孤兒院觀察獲救的大象。Sundown Tours會安排行程避開橋上的正午人潮，並盡可能配合火車時刻表。您的司機兼導遊負責狹窄的山路，您只需專心拍照並呼吸茶鄉的清新空氣。門票與午餐由您自行決定，讓您可以隨時延長或縮短停留時間。',
@@ -859,12 +850,12 @@ export const ELLA_DAY: TourContent = {
       '穿越茶園的艾拉風景火車路段體驗',
       '參觀烏達瓦拉韋大象孤兒院，以友善的方式觀察野生動物',
     ],
-    whoIsFor: '最適合住在艾拉、康提或努沃勒埃利耶或附近，想在一天內輕鬆體驗高地精華的旅客。前往小亞當峰與九孔橋的步行需要中等體能。',
+    whoIsFor: '最適合住在西岸或西南岸（卡盧特勒、本托塔或希卡杜瓦一帶），想在一天內看遍高地精華的旅客。前往小亞當峰與九孔橋的步行需要中等體能。',
     bestTimeNote: '全年皆可成行，但1月至4月通常早晨最晴朗，步道也最乾燥。早點出發，可以在正午人潮之前抵達九孔橋，並盡可能配合火車時間。',
     faq: [
       {
-        q: '這個艾拉一日遊可以從努沃勒埃利耶接送，還是只能從艾拉鎮出發？',
-        a: '我們可以從艾拉、班達拉韋拉、哈普特萊或努沃勒埃利耶的飯店接送。接送地點會影響出發時間，預訂時請告訴我們您的飯店，我們會據此規劃車程與火車銜接。',
+        q: '可以從卡盧特勒、本托塔或希卡杜瓦接送嗎？',
+        a: '可以。我們會到您在卡盧特勒、瓦斯卡杜瓦、本托塔或希卡杜瓦的飯店接您。這是清晨出發的全天行程。若您住在其他地方，例如康提或努沃勒埃利耶，請告訴我們飯店，我們會確認接送時間與價格。',
       },
       {
         q: '我們會搭完整的康提至艾拉火車，還是較短的路段？',

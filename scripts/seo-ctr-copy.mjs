@@ -11,13 +11,13 @@ import { fileURLToPath } from 'node:url';
 export const SEO_CTR_COPY = {
   en: {
     home: {
-      title: "Private Sri Lanka Tours with Driver | 5 to 10 Days",
-      description: "Private chauffeur Sri Lanka tours for European travellers. Choose 5 to 10 day itineraries with a local driver. Licensed since 1992. Get a free quote.",
+      title: "Sri Lanka Private Tours with Driver | 4 to 10 Days",
+      description: "Private Sri Lanka tours with your own driver and a route made for you. Choose 4 to 10 days and book direct with a local team in Kalutara. Free quote.",
       keywords: "private Sri Lanka tours, Sri Lanka with driver, chauffeur tour Sri Lanka, 7 day Sri Lanka itinerary, private driver Sri Lanka",
     },
     tours: {
-      title: "Sri Lanka Private Tour Packages | 4 to 10 Days with Driver",
-      description: "Compare private Sri Lanka tour packages from 4 to 10 days with chauffeur guide, safari and beach time. Tailor-made, not group coaches. Get a free quote.",
+      title: "Sri Lanka Private Tour Packages with Prices | 2 to 10 Days",
+      description: "Compare private Sri Lanka tour packages from 2 to 10 days, with clear prices and your own driver. Book direct with the local team. Get a free quote.",
       keywords: "Sri Lanka tour packages, private Sri Lanka tour, round tour with driver, 7 day Sri Lanka tour, 10 day itinerary",
     },
     services: {
@@ -32,67 +32,67 @@ export const SEO_CTR_COPY = {
     },
     contact: {
       title: "Contact Sundown Tours | Free Quote for Sri Lanka",
-      description: "Plan a private Sri Lanka tour with chauffeur. Tell us dates and style; we reply with a free quote, usually within a day. Licensed team since 1992.",
+      description: "Plan a private Sri Lanka tour with chauffeur. Tell us your dates and style; we reply with a free quote, usually within a day. Local team since 1992.",
       keywords: "contact Sri Lanka tour, free quote Sri Lanka tour, book private chauffeur Sri Lanka",
     },
     tour7: {
-      title: "7 Day Private Sri Lanka Tour | Wilpattu & Mirissa",
-      description: "Wilpattu safari, Sigiriya, Kandy, Ella and Mirissa beach with optional whale watching. 4-star hotels. From $788 per person. Get a free quote.",
+      title: "7 Day Sri Lanka Private Tour with Driver | From $788",
+      description: "Private 7 day Sri Lanka tour with driver: Wilpattu safari, Sigiriya, Kandy, Ella train and Mirissa beach. 4 star hotels, from $788 per person.",
       keywords: "7 day Sri Lanka tour, Wilpattu Mirissa itinerary, private chauffeur tour",
     },
     tour10: {
-      title: "10 Day Private Sri Lanka Tour | Full Island Circuit",
-      description: "Full-island highlights: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella and Hikkaduwa beach days. From $1100 per person. Get a free quote today.",
+      title: "10 Day Sri Lanka Private Tour with Driver | From $1,100",
+      description: "Private 10 day Sri Lanka tour: Wilpattu safari, Anuradhapura, Sigiriya, Kandy, Ella and the south coast. From $1,100 per person. Get a free quote.",
       keywords: "10 day Sri Lanka tour, full island private circuit, Hikkaduwa beach itinerary",
     },
     tour8: {
-      title: "8 Day Private Sri Lanka Tour | Yala & Mirissa Beach",
-      description: "Pidurangala, Sigiriya, Kandy, tea country, Ella, Yala safari and Mirissa beach nights. From $995 per person. Free cancel up to 14 days. Get a free quote.",
+      title: "8 Day Sri Lanka Private Tour with Driver | From $995",
+      description: "Private 8 day Sri Lanka tour with driver: Sigiriya, Kandy, the Ella train, a Yala safari and 2 nights in Mirissa. 4 star hotels, from $995 per person.",
       keywords: "8 day Sri Lanka tour, Yala and Mirissa beach, private island itinerary",
     },
     tour6: {
-      title: "6 Day Private Sri Lanka Tour | Yala Safari & Beach",
-      description: "Sigiriya, Kandy, tea hills, Yala safari and south-west beach time with 4-star hotels. From $750 per person. Free cancel up to 14 days. Get a free quote.",
+      title: "6 Day Sri Lanka Private Tour with Driver | From $750",
+      description: "Private 6 day Sri Lanka tour with driver: Sigiriya, Kandy, tea country, a Yala safari and Mirissa beach. 4 star hotels, from $750 per person.",
       keywords: "6 day Sri Lanka tour, Yala safari and beach, private tour with driver",
     },
     tour5: {
-      title: "5 Day Private Sri Lanka Tour | Tea Country & Coast",
-      description: "Sigiriya, Kandy, Nuwara Eliya tea country, Ella and a south-coast finish with Madu River. 4-star hotels. From $700 per person. Get a free quote.",
+      title: "5 Day Sri Lanka Private Tour with Driver | From $700",
+      description: "Private 5 day Sri Lanka tour with driver: Sigiriya, Kandy, tea country, the Ella train and an Udawalawe safari. 4 star hotels, from $700 per person.",
       keywords: "5 day Sri Lanka tour, Nuwara Eliya tea country, private chauffeur itinerary",
     },
     tour4: {
-      title: "4 Day Private Sri Lanka Tour | Kandy, Ella & Yala",
-      description: "Kandy culture, Ella hills and Yala safari, then Galle or Bentota south coast. From $650 per person. Free cancel up to 14 days. Get a free quote.",
+      title: "4 Day Sri Lanka Private Tour with Driver | From $650",
+      description: "Private 4 day Sri Lanka tour with driver: Kandy, the Ella train ride, a Yala jeep safari and Galle Fort. Half board hotels, from $650 per person.",
       keywords: "4 day Sri Lanka tour, Kandy Ella Yala, private safari tour with driver",
     },
     tour2ek: {
-      title: "2 Day Private Sri Lanka Tour | Ella & Kandy",
-      description: "Short hill-country trip: Udawalawa, Ella highlights, then Kandy Temple of the Tooth with private driver. From $285 per person. Get a free quote today.",
+      title: "2 Day Ella and Kandy Tour | Private Car, From $285",
+      description: "Private 2 day Ella and Kandy tour with your own driver. See Udawalawe elephants, Nine Arch Bridge and the Temple of the Tooth. From $285 per person.",
       keywords: "2 day Ella Kandy tour, private hill country Sri Lanka, Temple of the Tooth tour",
     },
     tour2ey: {
-      title: "2 Day Private Sri Lanka Tour | Ella & Yala Safari",
-      description: "Ella hills plus a private Yala jeep safari weekend with chauffeur and 4-star hotel stay. From $275 per person. Free cancel up to 14 days. Get a free quote.",
+      title: "2 Day Ella and Yala Safari Tour | Private, From $275",
+      description: "Private 2 day Ella and Yala safari tour with your own driver. Nine Arch Bridge, Ravana Falls, a morning jeep safari and hotel night. From $275 per person.",
       keywords: "2 day Ella Yala safari, private Yala tour, Ella safari weekend Sri Lanka",
     },
     ellaDay: {
-      title: "Ella Day Tour with Private Driver | Nine Arch",
-      description: "Private Ella day tour: Nine Arch Bridge, Little Adams Peak and Ravana Falls with chauffeur. From $175 per person. Free quote. Payment later available.",
+      title: "Ella Day Tour from Kalutara and Bentota | Private Car",
+      description: "Private Ella day tour with hotel pickup in Kalutara or Bentota. See Nine Arch Bridge, Ravana Falls and ride the train. $290 for 2 people. Book direct.",
       keywords: "Ella day tour, Nine Arch Bridge private tour, Little Adams Peak chauffeur",
     },
     galleDay: {
-      title: "Galle Day Tour with Private Driver | Dutch Fort",
-      description: "Private Galle day tour: Dutch Fort walls, lighthouse and south-coast stops with chauffeur. From $95 per person. Get a free quote. Payment later.",
+      title: "Galle Day Tour from Bentota and Colombo | Private Car",
+      description: "Private Galle day tour with hotel pickup. Visit Galle Fort, a turtle hatchery and the Bentota River with your own driver. $190 for 2 people. Book direct.",
       keywords: "Galle day tour, Galle Fort private tour, south coast Sri Lanka chauffeur",
     },
     kandyDay: {
-      title: "Kandy Day Tour with Private Driver | Tooth Temple",
-      description: "Private Kandy day tour: Temple of the Tooth, viewpoint and city highlights with chauffeur. From $125 per person. Get a free quote. Plan with confidence.",
+      title: "Kandy Day Tour from Colombo | Private Car and Driver",
+      description: "Private Kandy day tour from Colombo with hotel pickup. Visit the Temple of the Tooth, a tea factory and Kandy Lake. $250 for 2 people. Book direct.",
       keywords: "Kandy day tour, Temple of the Tooth private tour, Kandy chauffeur",
     },
     sigiriyaDay: {
-      title: "Sigiriya Day Tour with Private Driver | Lion Rock",
-      description: "Private Sigiriya day: Lion Rock or Pidurangala, Dambulla caves and village life with chauffeur. From $133 per person. Get a free quote. Since 1992.",
+      title: "Sigiriya Day Tour from Colombo or Kandy | Private Car",
+      description: "Private Sigiriya day tour from Colombo or Kandy. Climb Sigiriya or Pidurangala, see Dambulla Cave Temple and the Temple of the Tooth. $266 for 2 people.",
       keywords: "Sigiriya day tour, Lion Rock private tour, Dambulla caves day trip",
     },
     destinations: {
@@ -157,8 +157,8 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Cancellation Policy | Sundown Tours Sri Lanka",
-      description: "Our cancellation terms for private Sri Lanka tours. Free cancellation is typically available up to 14 days before start. Read details, then get a free.",
-      keywords: "Sri Lanka tour cancellation, free cancellation 14 days, Sundown Tours policy",
+      description: "Cancellation terms for private Sri Lanka tours: free cancellation up to 1 day before your tour starts, plus deposits, refunds and date changes explained.",
+      keywords: "Sri Lanka tour cancellation, free cancellation 1 day before, Sundown Tours policy",
     },
     restaurants: {
       title: "Where to Eat in Sri Lanka | Coast Dining Tips",
@@ -172,27 +172,27 @@ export const SEO_CTR_COPY = {
     },
     marketGermany: {
       title: "Sri Lanka Tours from Germany | Private Driver",
-      description: "Private Sri Lanka Rundreisen for travellers from Germany: mit Fahrer, flexible days, local planning since 1992. Jetzt anfragen for a free quote.",
+      description: "Private Sri Lanka tours for travellers from Germany: your own driver, flexible days and a local team since 1992. Book direct and get a free quote today.",
       keywords: "Sri Lanka Rundreise Deutschland, Privatreise mit Fahrer, Sri Lanka Tour Germany",
     },
     marketFrance: {
       title: "Sri Lanka Tours from France | Private Driver",
-      description: "Circuits prives Sri Lanka for travellers from France: avec chauffeur, flexible pacing, local team since 1992. Demandez un devis today. Licensed local team.",
+      description: "Private Sri Lanka tours for travellers from France: your own driver, flexible days and a local team since 1992. Book direct and get a free quote today.",
       keywords: "circuit Sri Lanka France, voyage prive chauffeur, Sri Lanka tour from France",
     },
     marketItaly: {
       title: "Sri Lanka Tours from Italy | Private Driver",
-      description: "Tour privati Sri Lanka for travellers from Italy: con autista, flexible itineraries, local team since 1992. Get a free quote for your dates.",
+      description: "Private Sri Lanka tours for travellers from Italy: your own driver, flexible days and a local team since 1992. Book direct and get a free quote today.",
       keywords: "tour Sri Lanka Italia, viaggio privato con autista, Sri Lanka from Italy",
     },
     marketSpain: {
       title: "Sri Lanka Tours from Spain | Private Driver",
-      description: "Circuitos privados Sri Lanka for travellers from Spain: con chofer, flexible days, local planning since 1992. Get a free quote for your trip.",
+      description: "Private Sri Lanka tours for travellers from Spain: your own driver, flexible days and a local team since 1992. Book direct and get a free quote today.",
       keywords: "viaje Sri Lanka Espana, circuito privado chofer, Sri Lanka from Spain",
     },
     marketPoland: {
       title: "Sri Lanka Tours from Poland | Private Driver",
-      description: "Private Sri Lanka tours for travellers from Poland: z kierowca, flexible days, local team since 1992. Get a free quote for your itinerary. Since 1992.",
+      description: "Private Sri Lanka tours for travellers from Poland: your own driver, flexible days and a local team since 1992. Book direct and get a free quote today.",
       keywords: "wycieczka Sri Lanka Polska, prywatna wycieczka z kierowca, Sri Lanka Poland",
     },
     marketRussia: {
@@ -244,7 +244,7 @@ export const SEO_CTR_COPY = {
     },
     tour10: {
       title: "Sri Lanka Rundreise 10 Tage privat | Ganze Insel Highlights",
-      description: "Sri Lanka Rundreise 10 Tage privat mit Fahrer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella und Hikkaduwa Strand. Jetzt Angebot anfragen. Team seit 1992.",
+      description: "Sri Lanka Rundreise 10 Tage privat mit Fahrer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella und Mirissa Strand. Jetzt Angebot anfragen. Team seit 1992.",
       keywords: "Sri Lanka Rundreise 10 Tage, Sri Lanka 10 Tage Privatreise, Rundreise mit Fahrer",
     },
     tour8: {
@@ -269,7 +269,7 @@ export const SEO_CTR_COPY = {
     },
     tour2ek: {
       title: "Sri Lanka Rundreise 2 Tage privat | Ella & Kandy",
-      description: "Sri Lanka Rundreise 2 Tage privat mit Fahrer: Ella, Kandy und Udawalawa Safari, Flughafentransfer. Privater Fahrer, 4 Sterne Hotels. Team seit 1992.",
+      description: "Sri Lanka Rundreise 2 Tage privat mit Fahrer: Ella, Kandy und Elefanten in Udawalawe, Flughafentransfer. Privater Fahrer, 4 Sterne Hotels. Team seit 1992.",
       keywords: "Sri Lanka Rundreise 2 Tage, Sri Lanka 2 Tage Privatreise, Rundreise mit Fahrer",
     },
     tour2ey: {
@@ -289,7 +289,7 @@ export const SEO_CTR_COPY = {
     },
     kandyDay: {
       title: "Sri Lanka Tagesausflug Kandy mit Fahrer | Zahntempel",
-      description: "Sri Lanka Tagesausflug Kandy mit Fahrer: Zahntempel, Kandy See und Botanischer Garten. Flexibler Ablauf, nur Ihre Gruppe. Jetzt Angebot anfragen.",
+      description: "Sri Lanka Tagesausflug Kandy mit Fahrer: Zahntempel, Kandy See und Teefabrik mit Plantage. Flexibler Ablauf, nur Ihre Gruppe. Jetzt Angebot anfragen.",
       keywords: "Sri Lanka Tagesausflug Kandy, Kandy Tagestour mit Fahrer, Privattour Sri Lanka",
     },
     sigiriyaDay: {
@@ -359,8 +359,8 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Stornobedingungen | Sundown Tours Sri Lanka",
-      description: "Stornoregeln für private Sri Lanka Touren. Kostenlose Stornierung ist oft bis 14 Tage vor Start möglich. Details lesen, dann anfragen. Sicher planen.",
-      keywords: "Storno Sri Lanka Tour, kostenlos stornieren 14 Tage, Sundown Tours Policy",
+      description: "Stornoregeln für private Sri Lanka Touren: kostenlose Stornierung bis 1 Tag vor Reisebeginn. Anzahlung, Erstattung und Änderungen einfach und klar erklärt.",
+      keywords: "Storno Sri Lanka Tour, kostenlos stornieren 1 Tag, Sundown Tours Policy",
     },
     restaurants: {
       title: "Essen auf Sri Lanka | Küste und Tour Tipps",
@@ -446,7 +446,7 @@ export const SEO_CTR_COPY = {
     },
     tour10: {
       title: "Circuit Sri Lanka 10 jours privé | Tour de l’île",
-      description: "Circuit Sri Lanka 10 jours privé avec chauffeur : Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella et plage de Hikkaduwa. Chauffeur privé, hôtels 4 étoiles.",
+      description: "Circuit Sri Lanka 10 jours privé avec chauffeur : Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella et plage de Mirissa. Chauffeur privé, hôtels 4 étoiles.",
       keywords: "circuit Sri Lanka 10 jours, voyage Sri Lanka 10 jours, circuit privé avec chauffeur",
     },
     tour8: {
@@ -471,7 +471,7 @@ export const SEO_CTR_COPY = {
     },
     tour2ek: {
       title: "Circuit Sri Lanka 2 jours privé | Ella & Kandy",
-      description: "Circuit Sri Lanka 2 jours privé avec chauffeur : Ella, Kandy et safari à Udawalawa, transfert aéroport. Demandez un devis. Équipe depuis 1992.",
+      description: "Circuit Sri Lanka 2 jours privé avec chauffeur : Ella, Kandy et éléphants à Udawalawe, transfert aéroport. Demandez un devis. Équipe depuis 1992.",
       keywords: "circuit Sri Lanka 2 jours, voyage Sri Lanka 2 jours, circuit privé avec chauffeur",
     },
     tour2ey: {
@@ -491,7 +491,7 @@ export const SEO_CTR_COPY = {
     },
     kandyDay: {
       title: "Excursion Kandy Sri Lanka avec chauffeur | Temple de la Dent",
-      description: "Excursion Kandy Sri Lanka avec chauffeur : temple de la Dent, lac de Kandy et jardin botanique. Rythme flexible, groupe privé. Demandez un devis.",
+      description: "Excursion Kandy Sri Lanka avec chauffeur : temple de la Dent, lac de Kandy et fabrique de thé. Rythme flexible, groupe privé. Demandez un devis.",
       keywords: "excursion Kandy Sri Lanka, Kandy journée avec chauffeur, excursion privée Sri Lanka",
     },
     sigiriyaDay: {
@@ -561,8 +561,8 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Politique d annulation | Sundown Tours",
-      description: "Conditions d annulation pour circuits privés Sri Lanka. Annulation gratuite souvent possible jusqu à 14 jours avant. Lisez puis demandez un devis.",
-      keywords: "annulation circuit Sri Lanka, gratuit 14 jours, politique Sundown Tours",
+      description: "Conditions d’annulation des circuits privés au Sri Lanka : annulation gratuite jusqu’à 1 jour avant le départ. Acompte, remboursement et changements.",
+      keywords: "annulation circuit Sri Lanka, gratuit 1 jour avant, politique Sundown Tours",
     },
     restaurants: {
       title: "Ou manger à Sri Lanka | Côte & conseils tour",
@@ -648,7 +648,7 @@ export const SEO_CTR_COPY = {
     },
     tour10: {
       title: "Tour Sri Lanka 10 giorni privato | Giro dell’isola",
-      description: "Tour Sri Lanka 10 giorni privato con autista: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella e spiaggia di Hikkaduwa. Richiedi un preventivo. Team dal 1992.",
+      description: "Tour Sri Lanka 10 giorni privato con autista: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella e spiaggia di Mirissa. Richiedi un preventivo. Team dal 1992.",
       keywords: "tour Sri Lanka 10 giorni, viaggio Sri Lanka 10 giorni, tour privato con autista",
     },
     tour8: {
@@ -673,7 +673,7 @@ export const SEO_CTR_COPY = {
     },
     tour2ek: {
       title: "Tour Sri Lanka 2 giorni privato | Ella & Kandy",
-      description: "Tour Sri Lanka 2 giorni privato con autista: Ella, Kandy e safari a Udawalawa, transfer aeroporto. Autista privato, hotel 4 stelle. Richiedi un preventivo.",
+      description: "Tour Sri Lanka 2 giorni privato con autista: Ella, Kandy ed elefanti a Udawalawe, transfer aeroporto. Hotel 4 stelle incluso. Richiedi un preventivo.",
       keywords: "tour Sri Lanka 2 giorni, viaggio Sri Lanka 2 giorni, tour privato con autista",
     },
     tour2ey: {
@@ -693,7 +693,7 @@ export const SEO_CTR_COPY = {
     },
     kandyDay: {
       title: "Escursione Kandy Sri Lanka con autista | Tempio del Dente",
-      description: "Escursione Kandy Sri Lanka con autista: tempio del Dente, lago di Kandy e giardino botanico. Ritmo flessibile, gruppo privato. Richiedi un preventivo.",
+      description: "Escursione Kandy Sri Lanka con autista: tempio del Dente, lago di Kandy e fabbrica di tè. Ritmo flessibile, gruppo privato. Richiedi un preventivo.",
       keywords: "escursione Kandy Sri Lanka, Kandy in giornata con autista, tour privato Sri Lanka",
     },
     sigiriyaDay: {
@@ -763,8 +763,8 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Politica di cancellazione | Sundown Tours",
-      description: "Termini di cancellazione per tour privati Sri Lanka. Cancellazione gratuita spesso fino a 14 giorni prima. Leggi e richiedi un preventivo. Autista privato.",
-      keywords: "cancellazione tour Sri Lanka, gratuita 14 giorni, policy Sundown Tours",
+      description: "Termini di cancellazione per tour privati in Sri Lanka: cancellazione gratuita fino a 1 giorno prima della partenza. Acconto, rimborso e modifiche.",
+      keywords: "cancellazione tour Sri Lanka, gratuita 1 giorno prima, policy Sundown Tours",
     },
     restaurants: {
       title: "Dove mangiare in Sri Lanka | Costa e tour tips",
@@ -850,7 +850,7 @@ export const SEO_CTR_COPY = {
     },
     tour10: {
       title: "Circuito Sri Lanka 10 días privado | Vuelta a la isla",
-      description: "Viaje Sri Lanka 10 días privado con chofer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella y playa de Hikkaduwa. Pide un presupuesto. Equipo desde 1992.",
+      description: "Viaje Sri Lanka 10 días privado con chofer: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella y playa de Mirissa. Pide un presupuesto. Equipo desde 1992.",
       keywords: "circuito Sri Lanka 10 días, viaje a Sri Lanka 10 días, tour privado con chofer",
     },
     tour8: {
@@ -875,7 +875,7 @@ export const SEO_CTR_COPY = {
     },
     tour2ek: {
       title: "Circuito Sri Lanka 2 días privado | Ella y Kandy",
-      description: "Viaje Sri Lanka 2 días privado con chofer: Ella, Kandy y safari en Udawalawa, traslado al aeropuerto. Pide un presupuesto. Equipo desde 1992.",
+      description: "Viaje Sri Lanka 2 días privado con chofer: Ella, Kandy y elefantes en Udawalawe, traslado al aeropuerto. Pide un presupuesto. Equipo desde 1992.",
       keywords: "circuito Sri Lanka 2 días, viaje a Sri Lanka 2 días, tour privado con chofer",
     },
     tour2ey: {
@@ -895,7 +895,7 @@ export const SEO_CTR_COPY = {
     },
     kandyDay: {
       title: "Excursión Kandy Sri Lanka con chofer | Templo del Diente",
-      description: "Excursión Kandy Sri Lanka con chofer: templo del Diente, lago de Kandy y jardín botánico. Ritmo flexible, grupo privado. Pide un presupuesto.",
+      description: "Excursión Kandy Sri Lanka con chofer: templo del Diente, lago de Kandy y plantación de té. Ritmo flexible, grupo privado. Pide un presupuesto.",
       keywords: "excursión Kandy Sri Lanka, Kandy en un día con chofer, tour privado Sri Lanka",
     },
     sigiriyaDay: {
@@ -965,8 +965,8 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Política de cancelación | Sundown Tours",
-      description: "Términos de cancelación para circuitos privados Sri Lanka. Cancelación gratis suele ser posible hasta 14 días antes. Lee y pide un presupuesto.",
-      keywords: "cancelación tour Sri Lanka, gratis 14 días, política Sundown Tours",
+      description: "Condiciones de cancelación de tours privados en Sri Lanka: cancelación gratuita hasta 1 día antes del inicio. Depósito, reembolso y cambios explicados.",
+      keywords: "cancelación tour Sri Lanka, gratis 1 día antes, política Sundown Tours",
     },
     restaurants: {
       title: "Dónde comer en Sri Lanka | Costa y tips de tour",
@@ -1052,7 +1052,7 @@ export const SEO_CTR_COPY = {
     },
     tour10: {
       title: "Wycieczka objazdowa Sri Lanka 10 dni | Cała wyspa",
-      description: "Sri Lanka 10 dni, wycieczka objazdowa z kierowcą: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella i plaża Hikkaduwa. Hotele 4 gwiazdki. Zapytaj o ofertę.",
+      description: "Sri Lanka 10 dni, wycieczka objazdowa z kierowcą: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella i plaża Mirissa. Hotele 4 gwiazdki. Zapytaj o ofertę.",
       keywords: "Sri Lanka 10 dni, wycieczka Sri Lanka 10 dni, objazd Sri Lanki z kierowcą",
     },
     tour8: {
@@ -1077,7 +1077,7 @@ export const SEO_CTR_COPY = {
     },
     tour2ek: {
       title: "Sri Lanka 2 dni wycieczka prywatna | Ella i Kandy",
-      description: "Sri Lanka 2 dni, prywatna wycieczka z kierowcą: Ella, Kandy i safari w Udawalawe, transfer z lotniska. Hotele 4 gwiazdki. Zapytaj o ofertę. Zespół od 1992.",
+      description: "Sri Lanka 2 dni, prywatna wycieczka z kierowcą: Ella, Kandy i słonie w Udawalawe, transfer z lotniska. Hotele 4 gwiazdki. Zapytaj o ofertę. Zespół od 1992.",
       keywords: "Sri Lanka 2 dni, wycieczka Sri Lanka 2 dni, objazd Sri Lanki z kierowcą",
     },
     tour2ey: {
@@ -1097,7 +1097,7 @@ export const SEO_CTR_COPY = {
     },
     kandyDay: {
       title: "Wycieczka Kandy Sri Lanka z kierowcą | Świątynia Zęba",
-      description: "Wycieczka Kandy Sri Lanka z kierowcą: Świątynia Zęba, jezioro Kandy i ogród botaniczny. Elastyczny plan, tylko Twoja grupa. Zapytaj o ofertę.",
+      description: "Wycieczka Kandy Sri Lanka z kierowcą: Świątynia Zęba, jezioro Kandy i fabryka herbaty. Elastyczny plan, tylko Twoja grupa. Zapytaj o ofertę.",
       keywords: "wycieczka Kandy Sri Lanka, Kandy jednodniowa z kierowcą, prywatna wycieczka Sri Lanka",
     },
     sigiriyaDay: {
@@ -1167,8 +1167,8 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Polityka anulowania | Sundown Tours Sri Lanka",
-      description: "Zasady anulowania prywatnych wycieczek Sri Lanka. Darmowe anulowanie zwykle do 14 dni przed startem. Przeczytaj i zapytaj o ofertę. Trasy na miarę.",
-      keywords: "anulowanie wycieczki Sri Lanka, darmowe 14 dni, polityka Sundown Tours",
+      description: "Zasady anulowania prywatnych wycieczek po Sri Lance: bezpłatne odwołanie do 1 dnia przed rozpoczęciem. Zaliczka, zwrot i zmiany jasno wyjaśnione.",
+      keywords: "anulowanie wycieczki Sri Lanka, darmowe 1 dzień przed, polityka Sundown Tours",
     },
     restaurants: {
       title: "Gdzie jeść na Sri Lance | Wybrzeże i tipy tour",
@@ -1254,7 +1254,7 @@ export const SEO_CTR_COPY = {
     },
     tour10: {
       title: "Индивидуальный тур по Шри Ланке на 10 дней | Весь остров",
-      description: "Индивидуальный тур по Шри Ланке на 10 дней с водителем: Вилпатту, Анурадхапура, Сигирия, Канди, Элла и пляж Хиккадува. Отели 4 звезды. Запросите расчет.",
+      description: "Индивидуальный тур по Шри Ланке на 10 дней с водителем: Вилпатту, Анурадхапура, Сигирия, Канди, Элла и пляж Мирисса. Отели 4 звезды. Запросите расчет.",
       keywords: "тур по Шри Ланке 10 дней, Шри Ланка 10 дней с водителем, индивидуальный тур Шри Ланка",
     },
     tour8: {
@@ -1279,7 +1279,7 @@ export const SEO_CTR_COPY = {
     },
     tour2ek: {
       title: "Тур по Шри Ланке на 2 дня с водителем | Элла и Канди",
-      description: "Тур по Шри Ланке на 2 дня с личным водителем: Элла, Канди и сафари в Удавалаве, трансфер из аэропорта. Запросите расчет. Команда с 1992 года.",
+      description: "Тур по Шри Ланке на 2 дня с личным водителем: Элла, Канди и слоны в Удавалаве, трансфер из аэропорта. Запросите расчет. Команда с 1992 года.",
       keywords: "тур по Шри Ланке 2 дней, Шри Ланка 2 дней с водителем, индивидуальный тур Шри Ланка",
     },
     tour2ey: {
@@ -1299,7 +1299,7 @@ export const SEO_CTR_COPY = {
     },
     kandyDay: {
       title: "Экскурсия Канди Шри Ланка с водителем | Храм Зуба",
-      description: "Экскурсия Канди Шри Ланка с водителем: Храм Зуба, озеро Канди и ботанический сад. Гибкий план, только ваша группа. Запросите расчет. Команда с 1992 года.",
+      description: "Экскурсия Канди Шри Ланка с водителем: Храм Зуба, озеро Канди и чайная фабрика. Гибкий план, только ваша группа. Запросите расчет. Команда с 1992 года.",
       keywords: "экскурсия Канди Шри Ланка, Канди за один день, индивидуальная экскурсия Шри Ланка",
     },
     sigiriyaDay: {
@@ -1369,8 +1369,8 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Политика отмены | Sundown Tours Шри Ланка",
-      description: "Условия отмены частных туров по Шри Ланке. Бесплатная отмена обычно возможна за 14 дней до старта. Прочитайте и запросите расчет. Гибкий частный темп.",
-      keywords: "отмена тура Шри Ланка, бесплатно 14 дней, политика Sundown Tours",
+      description: "Условия отмены частных туров по Шри Ланке: бесплатная отмена не позднее чем за 1 день до начала. Депозит, возврат и изменения понятно объяснены.",
+      keywords: "отмена тура Шри Ланка, бесплатно за 1 день, политика Sundown Tours",
     },
     restaurants: {
       title: "Где есть на Шри Ланке | Побережье и советы тура",
@@ -1456,7 +1456,7 @@ export const SEO_CTR_COPY = {
     },
     tour10: {
       title: "Rondreis Sri Lanka 10 dagen privé | Rondje eiland",
-      description: "Rondreis Sri Lanka 10 dagen privé met chauffeur: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella en strand van Hikkaduwa. Vraag een offerte aan.",
+      description: "Rondreis Sri Lanka 10 dagen privé met chauffeur: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella en strand van Mirissa. Vraag een offerte aan.",
       keywords: "rondreis Sri Lanka 10 dagen, Sri Lanka 10 dagen met chauffeur, privé rondreis",
     },
     tour8: {
@@ -1481,7 +1481,7 @@ export const SEO_CTR_COPY = {
     },
     tour2ek: {
       title: "Rondreis Sri Lanka 2 dagen privé | Ella & Kandy",
-      description: "Rondreis Sri Lanka 2 dagen privé met chauffeur: Ella, Kandy en safari in Udawalawe, vliegveldtransfer. Vraag een offerte aan. Team sinds 1992.",
+      description: "Rondreis Sri Lanka 2 dagen privé met chauffeur: Ella, Kandy en olifanten in Udawalawe, vliegveldtransfer. Vraag een offerte aan. Team sinds 1992.",
       keywords: "rondreis Sri Lanka 2 dagen, Sri Lanka 2 dagen met chauffeur, privé rondreis",
     },
     tour2ey: {
@@ -1501,7 +1501,7 @@ export const SEO_CTR_COPY = {
     },
     kandyDay: {
       title: "Dagtocht Kandy Sri Lanka met chauffeur | Tandtempel",
-      description: "Dagtocht Kandy Sri Lanka met chauffeur: Tandtempel, meer van Kandy en botanische tuin. Flexibel tempo, alleen uw groep. Vraag een offerte aan.",
+      description: "Dagtocht Kandy Sri Lanka met chauffeur: Tandtempel, meer van Kandy en een theeplantage. Flexibel tempo, alleen uw groep. Vraag een offerte aan.",
       keywords: "dagtocht Kandy Sri Lanka, Kandy dagtour met chauffeur, privétour Sri Lanka",
     },
     sigiriyaDay: {
@@ -1571,8 +1571,8 @@ export const SEO_CTR_COPY = {
     },
     cancellation: {
       title: "Annuleringsvoorwaarden | Sundown Tours",
-      description: "Annuleringsregels voor privé Sri Lanka tours. Gratis annuleren is vaak tot 14 dagen voor start mogelijk. Lees en vraag een offerte. Privechauffeur.",
-      keywords: "annulering Sri Lanka tour, gratis 14 dagen, Sundown Tours policy",
+      description: "Annuleringsregels voor privétours door Sri Lanka: gratis annuleren tot 1 dag voor aanvang. Aanbetaling, restitutie en wijzigingen duidelijk uitgelegd.",
+      keywords: "annulering Sri Lanka tour, gratis 1 dag vooraf, Sundown Tours policy",
     },
     restaurants: {
       title: "Eten op Sri Lanka | Kust & tourtips",

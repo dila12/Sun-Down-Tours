@@ -1,5 +1,5 @@
 import type { TourContent } from './localize';
-import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
+import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA } from './package-inclusions';
 
 /**
  * 4 day Sri Lanka round tour (id: tour4).
@@ -7,9 +7,9 @@ import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
  */
 export const TOUR4: TourContent = {
   en: {
-    title: '4 Day Sri Lanka Private Tour | Kandy, Ella, Yala and South Coast',
+    title: '4 Day Sri Lanka Private Tour: Kandy, Ella, Yala and Galle',
     description:
-      'Explore Sri Lanka in 4 unforgettable days including Kandy cultural heritage, Ella hill country, Yala safari adventure and the stunning southern coastline.',
+      'Private 4 day Sri Lanka tour with driver: Kandy, Ella, a Yala National Park safari, Mirissa Beach and Galle Fort. Book direct, free quote.',
     duration: '4 Days',
     persons: '1 to 20 Persons',
     filecode: '4-day-sri-lanka-tour',
@@ -103,17 +103,18 @@ export const TOUR4: TourContent = {
         title: 'Ella, Yala Wildlife Safari',
         activities: [
           {
+            type: 'Train Ride',
+            title: { title: 'Scenic Train Ride, Hali Ela to Ella', icon: 'fa-train', color: '#33138b' },
+            description:
+              'Board the train at Hali Ela and ride past green valleys and through tunnels, over the Nine Arch Bridge, to Ella. Your driver meets you in Ella. The train ticket is included, subject to availability.',
+            image: 'assets/img/5daysTours/6.jpg',
+          },
+          {
             type: 'Waterfall',
             title: { title: 'Ravana Falls', icon: 'fa-water', color: '#3498db' },
             description:
               'Stop at Ravana Falls, one of Sri Lanka’s most picturesque waterfalls located along the Ella to Wellawaya road.',
             image: 'assets/img/5daysTours/n0oxsxmicxgleixkq2rx.jpg',
-          },
-          {
-            type: 'Historical Site',
-            title: { title: 'Buduruwagala Temple', icon: 'fa-landmark', color: '#e67e22' },
-            description: 'Visit this ancient rock temple complex featuring impressive carved Buddha statues.',
-            image: 'assets/img/5daysTours/18.jpg',
           },
           {
             type: 'Safari',
@@ -156,13 +157,13 @@ export const TOUR4: TourContent = {
         ],
       },
     ],
-    includes: PACKAGE_INCLUDES.en,
+    includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.en,
     excludes: PACKAGE_EXCLUDES.en,
     seoIntro:
       'Four days is the sweet spot when you want Sri Lanka\'s greatest hits without a full week commitment. This private round tour links the sacred lake city of Kandy, Ella\'s misty ridges and Nine Arch Bridge, a Yala National Park jeep safari for elephants and leopards, and the colonial charm of Galle Fort on the south coast, all with one English speaking chauffeur and unlimited mileage. Sundown Tours paces the driving so you enjoy Peradeniya Gardens and tea country viewpoints rather than rushing between checkpoints. Hotels are arranged on half board in star class properties; entrance fees and lunches stay flexible so you choose which temples, parks and restaurants matter most. Ideal as a standalone holiday or as a focused add on before a beach extension.',
     highlights: [
       'Kandy Sacred Tooth Relic Temple, cultural dance show and lake viewpoints',
-      'Ella Nine Arch Bridge, tea factory visit and scenic hill country drives',
+      'Hali Ela to Ella train ride, Nine Arch Bridge and a tea factory visit',
       'Yala National Park 4x4 safari for wild elephants and leopard country',
       'Galle Fort UNESCO walk and Madu River mangrove boat safari',
       'Private air conditioned vehicle with professional driver guide throughout',
@@ -199,13 +200,13 @@ export const TOUR4: TourContent = {
     tourType: 'Privatrundreise',
     overview:
       'Entdecken Sie auf dieser Privatrundreise über 4 Tage die perfekte Mischung aus Kultur, Landschaft, Tierwelt und Küstenzauber Sri Lankas. Besuchen Sie die heilige Stadt Kandy, erleben Sie das atemberaubende Hügelland von Ella, genießen Sie eine spannende Safari im Yala Nationalpark und erkunden Sie das historische Galle Fort vor Ihrem Transfer zum Flughafen.',
-    includes: PACKAGE_INCLUDES.de,
+    includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
       'Vier Tage sind der ideale Zeitrahmen, um die Höhepunkte Sri Lankas zu erleben, ohne sich für eine ganze Woche zu binden. Diese private Rundreise verbindet die heilige Seestadt Kandy, die nebligen Hügel von Ella mit der Nine Arch Bridge, eine Jeepsafari im Yala Nationalpark auf der Suche nach Elefanten und Leoparden sowie den kolonialen Charme des Galle Forts an der Südküste, alles mit einem englischsprachigen Chauffeur und unbegrenzter Kilometerleistung. Sundown Tours plant die Fahrzeiten so, dass Sie die Botanischen Gärten von Peradeniya und die Aussichtspunkte im Teeland genießen können, statt zwischen den Stationen zu hetzen. Die Hotels werden auf Halbpension in Häusern gehobener Kategorie gebucht; Eintrittsgebühren und Mittagessen bleiben flexibel, sodass Sie selbst entscheiden, welche Tempel, Parks und Restaurants Ihnen am wichtigsten sind. Ideal als eigenständiger Urlaub oder als gezielte Ergänzung vor einer Strandverlängerung.',
     highlights: [
       'Zahntempel in Kandy, kulturelle Tanzshow und Aussichtspunkte am See',
-      'Nine Arch Bridge in Ella, Besuch einer Teefabrik und malerische Fahrten durchs Hügelland',
+      'Zugfahrt von Hali Ela nach Ella, Nine Arch Bridge und Besuch einer Teefabrik',
       '4x4 Safari im Yala Nationalpark auf der Suche nach wilden Elefanten und Leoparden',
       'Spaziergang durch das UNESCO Galle Fort und Bootssafari durch die Mangroven des Madu Flusses',
       'Privates klimatisiertes Fahrzeug mit professionellem Fahrerguide während der gesamten Reise',
@@ -307,16 +308,16 @@ export const TOUR4: TourContent = {
         title: 'Ella, Wildlife Safari in Yala',
         activities: [
           {
+            type: 'Zugfahrt',
+            title: 'Zugfahrt von Hali Ela nach Ella',
+            description:
+              'Steigen Sie in Hali Ela in den Zug und fahren Sie durch grüne Täler und Tunnel und über die Nine Arch Bridge nach Ella. Ihr Fahrer erwartet Sie in Ella. Die Fahrkarte ist nach Verfügbarkeit inklusive.',
+          },
+          {
             type: 'Wasserfall',
             title: 'Ravana Wasserfälle',
             description:
               'Halten Sie an den Ravana Wasserfällen, einem der malerischsten Wasserfälle Sri Lankas an der Straße zwischen Ella und Wellawaya.',
-          },
-          {
-            type: 'Historische Stätte',
-            title: 'Buduruwagala Tempel',
-            description:
-              'Besuchen Sie diesen antiken Felsentempel mit beeindruckenden, in den Fels gemeißelten Buddhastatuen.',
           },
           {
             type: 'Safari',
@@ -364,13 +365,13 @@ export const TOUR4: TourContent = {
  tourType: 'Circuit',
  overview:
  'Découvrez la combinaison parfaite entre culture, paysages, faune et charme côtier du Sri Lanka lors de ce circuit privé de 4 jours. Visitez la ville sacrée de Kandy, explorez les hauts plateaux d’Ella à couper le souffle, profitez d’un safari palpitant dans le parc national de Yala et découvrez le fort historique de Galle avant votre transfert à l’aéroport.',
- includes: PACKAGE_INCLUDES.fr,
+ includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.fr,
  excludes: PACKAGE_EXCLUDES.fr,
  seoIntro:
  'Quatre jours, c’est la durée idéale pour découvrir les incontournables du Sri Lanka sans s’engager sur une semaine entière. Ce circuit privé relie la ville sacrée au bord du lac de Kandy, les crêtes brumeuses d’Ella et le pont Nine Arch, un safari en jeep dans le parc national de Yala à la recherche d’éléphants et de léopards, ainsi que le charme colonial du fort de Galle sur la côte sud, le tout avec un chauffeur anglophone et un kilométrage illimité. Sundown Tours rythme les trajets pour que vous puissiez profiter des jardins de Peradeniya et des points de vue sur les plantations de thé plutôt que de vous précipiter d’un site à l’autre. Nous réservons des hôtels de standing, petit déjeuner et dîner inclus ; les frais d’entrée et les déjeuners restent flexibles afin que vous choisissiez librement les temples, parcs et restaurants qui vous tiennent le plus à cœur. Idéal comme séjour autonome ou comme complément avant une prolongation en bord de mer.',
  highlights: [
  'Temple de la Dent Sacrée à Kandy, spectacle de danse traditionnelle et points de vue sur le lac',
- 'Nine Arch Bridge à Ella, visite d’une fabrique de thé et routes panoramiques dans les hauts plateaux',
+ 'Train de Hali Ela à Ella, Nine Arch Bridge et visite d’une fabrique de thé',
  'Safari en 4x4 dans le parc national de Yala à la recherche d’éléphants sauvages et de léopards',
  'Balade dans le fort de Galle classé UNESCO et safari en bateau dans les mangroves de la rivière Madu',
  'Véhicule privé climatisé avec chauffeur guide professionnel pendant tout le circuit',
@@ -470,16 +471,16 @@ export const TOUR4: TourContent = {
  title: 'Ella, Safari animalier à Yala',
  activities: [
  {
+   type: 'Trajet en train',
+   title: 'Train panoramique de Hali Ela à Ella',
+   description:
+     'Prenez le train à Hali Ela et traversez vallées verdoyantes et tunnels, puis le pont Nine Arch, jusqu’à Ella. Votre chauffeur vous retrouve à Ella. Le billet est inclus, sous réserve de disponibilité.',
+ },
+ {
  type: 'Cascade',
  title: 'Chutes de Ravana',
  description:
  'Arrêt aux chutes de Ravana, l’une des cascades les plus pittoresques du Sri Lanka, située sur la route entre Ella et Wellawaya.',
- },
- {
- type: 'Site historique',
- title: 'Temple de Buduruwagala',
- description:
- 'Visitez ce complexe de temples rupestres antiques abritant d’impressionnantes statues de Bouddha sculptées dans la roche.',
  },
  {
  type: 'Safari',
@@ -527,13 +528,13 @@ export const TOUR4: TourContent = {
     tourType: 'Tour',
     overview:
       'Scoprite la combinazione perfetta tra cultura, paesaggi, fauna selvatica e fascino costiero dello Sri Lanka in questo tour privato di 4 giorni. Visitate la città sacra di Kandy, vivete le splendide colline di Ella, godetevi un emozionante safari nel Parco Nazionale di Yala ed esplorate lo storico Forte di Galle prima del trasferimento in aeroporto.',
-    includes: PACKAGE_INCLUDES.it,
+    includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
       'Quattro giorni sono la durata ideale per vivere il meglio dello Sri Lanka senza impegnarsi per un’intera settimana. Questo tour privato collega la sacra città lacustre di Kandy, le colline avvolte nella nebbia di Ella con il ponte Nine Arch, un safari in jeep nel Parco Nazionale di Yala alla ricerca di elefanti e leopardi, e il fascino coloniale del Forte di Galle sulla costa meridionale, tutto con un autista di lingua inglese e chilometraggio illimitato. Sundown Tours scandisce i tempi di guida in modo da godersi i Giardini di Peradeniya e i punti panoramici delle piantagioni di tè invece di correre da una tappa all’altra. Gli hotel 4 stelle sono selezionati da noi, con colazione e cena incluse; i biglietti d’ingresso e i pranzi restano flessibili, così potete scegliere quali templi, parchi e ristoranti preferite. Ideale come vacanza autonoma o come tappa mirata prima di un’estensione al mare.',
     highlights: [
       'Tempio del Dente del Buddha a Kandy, spettacolo di danza tradizionale e punti panoramici sul lago',
-      'Nine Arch Bridge a Ella, visita a una fabbrica di tè e percorsi panoramici tra le colline',
+      'Treno da Hali Ela a Ella, Nine Arch Bridge e visita a una fabbrica di tè',
       'Safari in 4x4 nel Parco Nazionale di Yala alla ricerca di elefanti selvatici e leopardi',
       'Passeggiata nel Forte di Galle, patrimonio UNESCO, e safari in barca tra le mangrovie del fiume Madu',
       'Veicolo privato climatizzato con autista professionale per tutta la durata del tour',
@@ -629,14 +630,15 @@ export const TOUR4: TourContent = {
         title: 'Ella, Safari nella Fauna di Yala',
         activities: [
           {
+            type: 'Viaggio in treno',
+            title: 'Treno panoramico da Hali Ela a Ella',
+            description:
+              'Salite sul treno a Hali Ela e viaggiate tra valli verdi e gallerie, passando sul Nine Arch Bridge, fino a Ella. Il vostro autista vi aspetta a Ella. Il biglietto è incluso, secondo disponibilità.',
+          },
+          {
             type: 'Cascata',
             title: 'Cascate di Ravana',
             description: 'Sosta alle cascate di Ravana, una delle più suggestive dello Sri Lanka, lungo la strada tra Ella e Wellawaya.',
-          },
-          {
-            type: 'Sito storico',
-            title: 'Tempio di Buduruwagala',
-            description: 'Visitate questo antico complesso rupestre con imponenti statue del Buddha scolpite nella roccia.',
           },
           {
             type: 'Safari',
@@ -684,13 +686,13 @@ export const TOUR4: TourContent = {
     tourType: 'Circuito',
     overview:
       'Descubra la combinación perfecta de cultura, paisajes, fauna y encanto costero de Sri Lanka en este circuito privado de 4 días. Visite la sagrada ciudad de Kandy, disfrute de las impresionantes colinas de Ella, viva un emocionante safari en el Parque Nacional de Yala y explore el histórico Fuerte de Galle antes de su traslado al aeropuerto.',
-    includes: PACKAGE_INCLUDES.es,
+    includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
       'Cuatro días son la duración perfecta para disfrutar de lo mejor de Sri Lanka sin comprometerse a una semana completa. Este circuito privado conecta la sagrada ciudad lacustre de Kandy, las colinas neblinosas de Ella con el puente Nine Arch, un safari en jeep por el Parque Nacional de Yala en busca de elefantes y leopardos, y el encanto colonial del Fuerte de Galle en la costa sur, todo ello con un chofer de habla inglesa y kilometraje ilimitado. Sundown Tours organiza los trayectos para que pueda disfrutar de los Jardines de Peradeniya y los miradores de las plantaciones de té sin tener que correr de un punto a otro. Los hoteles se reservan con desayuno y cena en establecimientos de categoría; las entradas y los almuerzos se mantienen flexibles para que usted decida qué templos, parques y restaurantes le interesan más. Ideal como escapada independiente o como complemento antes de una ampliación de playa.',
     highlights: [
       'Templo del Diente de Buda en Kandy, espectáculo de danza tradicional y miradores junto al lago',
-      'Nine Arch Bridge en Ella, visite a una fábrica de té y trayectos panorámicos por las colinas',
+      'Tren de Hali Ela a Ella, Nine Arch Bridge y visita a una fábrica de té',
       'Safari en 4x4 por el Parque Nacional de Yala en busca de elefantes salvajes y leopardos',
       'Paseo por el Fuerte de Galle, Patrimonio de la Humanidad, y safari en barco por los manglares del río Madu',
       'Vehículo privado con aire acondicionado y chofer profesional durante todo el circuito',
@@ -786,14 +788,15 @@ export const TOUR4: TourContent = {
         title: 'De Ella al safari en Yala',
         activities: [
           {
+            type: 'Viaje en tren',
+            title: 'Tren panorámico de Hali Ela a Ella',
+            description:
+              'Suba al tren en Hali Ela y viaje entre valles verdes y túneles, cruzando el Nine Arch Bridge, hasta Ella. Su conductor le espera en Ella. El billete está incluido, según disponibilidad.',
+          },
+          {
             type: 'Cascada',
             title: 'Cataratas de Ravana',
             description: 'Parada en las cataratas de Ravana, una de las más pintorescas de Sri Lanka, en la carretera entre Ella y Wellawaya.',
-          },
-          {
-            type: 'Sitio histórico',
-            title: 'Templo de Buduruwagala',
-            description: 'Visite este antiguo complejo de templos rupestres con impresionantes estatuas de Buda talladas en piedra.',
           },
           {
             type: 'Safari',
@@ -841,13 +844,13 @@ export const TOUR4: TourContent = {
  tourType: 'Wycieczka',
  overview:
  'Odkryj idealne połączenie kultury, malowniczych krajobrazów, dzikiej przyrody i nadmorskiego uroku Sri Lanki podczas tej czterodniowej prywatnej wycieczki. Odwiedź święte miasto Kandy, poznaj zapierające dech wyżyny Elli, przeżyj emocjonujące safari w Parku Narodowym Yala i zwiedź historyczny Fort Galle przed transferem na lotnisko.',
- includes: PACKAGE_INCLUDES.pl,
+ includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.pl,
  excludes: PACKAGE_EXCLUDES.pl,
  seoIntro:
  'Cztery dni to idealny czas, aby poznać najważniejsze atrakcje Sri Lanki bez konieczności poświęcania całego tygodnia. Ta prywatna wycieczka łączy święte miasto Kandy nad jeziorem, mgliste wzgórza Elli z mostem Nine Arch, safari jeepem w Parku Narodowym Yala w poszukiwaniu słoni i lampartów oraz kolonialny urok Fortu Galle na południowym wybrzeżu, wszystko z anglojęzycznym kierowcą i nielimitowanym przebiegiem. Sundown Tours rozkłada czas jazdy tak, aby móc cieszyć się Ogrodami Peradeniya i punktami widokowymi wśród plantacji herbaty, a nie pędzić między punktami programu. Hotele wyższej kategorii ze śniadaniem i kolacją są wliczone w cenę; opłaty za wstęp i lunch pozostają elastyczne, dzięki czemu sami wybierają Państwo, które świątynie, parki i restauracje są dla Państwa najważniejsze. Idealna jako samodzielny wyjazd lub jako uzupełnienie przed wydłużeniem pobytu na plaży.',
  highlights: [
  'Świątynia Zęba Buddy w Kandy, tradycyjny pokaz tańca i punkty widokowe nad jeziorem',
- 'Most Nine Arch w Elli, wizyta w fabryce herbaty i widokowe trasy przez wzgórza',
+ 'Pociąg z Hali Ela do Elli, most Nine Arch i wizyta w fabryce herbaty',
  'Safari 4x4 w Parku Narodowym Yala w poszukiwaniu dzikich słoni i lampartów',
  'Spacer po Forcie Galle wpisanym na listę UNESCO i safari łodzią przez namorzyny rzeki Madu',
  'Prywatny klimatyzowany pojazd z profesjonalnym kierowcą przewodnikiem przez całą podróż',
@@ -943,14 +946,15 @@ export const TOUR4: TourContent = {
  title: 'Ella, Safari w Yali',
  activities: [
  {
+   type: 'Przejazd pociągiem',
+   title: 'Widokowy pociąg z Hali Ela do Elli',
+   description:
+     'Wsiądź do pociągu w Hali Ela i jedź wśród zielonych dolin i tuneli, przez most Nine Arch, do Elli. Kierowca czeka na Ciebie w Elli. Bilet jest w cenie, w zależności od dostępności.',
+ },
+ {
  type: 'Wodospad',
  title: 'Wodospad Ravana',
  description: 'Zatrzymaj się przy wodospadzie Ravana, jednym z najbardziej malowniczych wodospadów Sri Lanki, przy drodze między Ellą a Wellawayą.',
- },
- {
- type: 'Miejsce historyczne',
- title: 'Świątynia Buduruwagala',
- description: 'Odwiedź ten starożytny kompleks skalny z imponującymi posągami Buddy wykutymi w skale.',
  },
  {
  type: 'Safari',
@@ -998,13 +1002,13 @@ export const TOUR4: TourContent = {
     tourType: 'Тур',
     overview:
       'Откройте идеальное сочетание культуры, живописной природы, дикой природы и очарования побережья Шри Ланки в этом частном туре на 4 дня. Посетите священный город Канди, познакомьтесь с захватывающей дух горной страной Эллы, насладитесь увлекательным сафари в национальном парке Яла и исследуйте исторический форт Галле перед трансфером в аэропорт.',
-    includes: PACKAGE_INCLUDES.ru,
+    includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.ru,
     excludes: PACKAGE_EXCLUDES.ru,
     seoIntro:
       'Четыре дня составляют оптимальную продолжительность, чтобы увидеть главные достопримечательности Шри Ланки, не тратя на это целую неделю. Этот частный тур соединяет священный город у озера Канди, туманные гряды Эллы с мостом Девяти Арок, джип сафари в национальном парке Яла в поисках слонов и леопардов, а также колониальное очарование форта Галле на южном побережье, и всё это с англоговорящим шофёром и неограниченным пробегом. Sundown Tours распределяет время в пути так, чтобы вы успели насладиться садами Перадении и видовыми точками чайных плантаций, а не спешили между остановками. Отели категории 4 звезды подбираем мы, завтрак и ужин включены; входные билеты и обеды остаются гибкими, чтобы вы сами выбирали, какие храмы, парки и рестораны для вас важнее. Идеально подходит как самостоятельный отпуск или как дополнение перед продлением отдыха на побережье.',
     highlights: [
       'Храм Зуба Будды в Канди, культурное танцевальное шоу и смотровые площадки у озера',
-      'Мост Девяти Арок в Элле, посещение чайной фабрики и живописные дороги горной страны',
+      'Поезд из Хали Элы в Эллу, мост Девяти Арок и посещение чайной фабрики',
       'Джип сафари 4x4 в национальном парке Яла в поисках диких слонов и леопардов',
       'Прогулка по форту Галле, объекту ЮНЕСКО, и лодочное сафари по мангровым зарослям реки Маду',
       'Частный автомобиль с кондиционером и профессиональным водителем и гидом на протяжении всего тура',
@@ -1100,14 +1104,15 @@ export const TOUR4: TourContent = {
         title: 'Из Эллы на сафари в Яле',
         activities: [
           {
+            type: 'Поездка на поезде',
+            title: 'Поезд из Хали Элы в Эллу',
+            description:
+              'Сядьте на поезд в Хали Эле и проедьте мимо зелёных долин, через тоннели и по мосту Девяти Арок до Эллы. Водитель встретит вас в Элле. Билет включён при наличии мест.',
+          },
+          {
             type: 'Водопад',
             title: 'Водопад Равана',
             description: 'Остановка у водопада Равана, одного из самых живописных водопадов Шри Ланки на дороге между Эллой и Веллавайей.',
-          },
-          {
-            type: 'Историческое место',
-            title: 'Храм Будурувагала',
-            description: 'Посетите этот древний скальный храмовый комплекс с впечатляющими статуями Будды, вырезанными в камне.',
           },
           {
             type: 'Сафари',
@@ -1155,13 +1160,13 @@ export const TOUR4: TourContent = {
     tourType: 'Rondreis',
     overview:
       'Ontdek in deze privétour van 4 dagen hoe cultuur, landschap, wilde dieren en de sfeer van de kust in Sri Lanka samenkomen. Bezoek de heilige stad Kandy, beleef het indrukwekkende heuvelland van Ella, maak een spannende safari in Nationaal Park Yala en verken het historische fort van Galle voordat wij u afzetten op de luchthaven.',
-    includes: PACKAGE_INCLUDES.nl,
+    includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.nl,
     excludes: PACKAGE_EXCLUDES.nl,
     seoIntro:
       'Vier dagen zijn een goede lengte als u de hoogtepunten van Sri Lanka wilt zien zonder u voor een volle week vast te leggen. Deze privérondreis verbindt de heilige stad aan het meer van Kandy, de nevelige bergkammen van Ella en de Nine Arch Bridge, een jeepsafari in Nationaal Park Yala op zoek naar olifanten en luipaarden, en de koloniale sfeer van het fort van Galle aan de zuidkust. Dat alles met één Engelssprekende chauffeur en een onbeperkt aantal kilometers. Sundown Tours plant de ritten zo dat u van de tuinen van Peradeniya en de uitzichtpunten in het theeland geniet, in plaats van gehaast van de ene stop naar de andere te rijden. De hotels met 4 sterren regelen wij inclusief ontbijt en avondeten. Entreegelden en lunches blijven flexibel, zodat u zelf kiest welke tempels, parken en restaurants voor u het belangrijkst zijn. Geschikt als zelfstandige vakantie of als gerichte aanvulling vóór extra dagen aan het strand.',
     highlights: [
       'Tempel van de Tand in Kandy, culturele dansshow en uitzicht op het meer',
-      'Nine Arch Bridge in Ella, bezoek aan een theefabriek en ritten door het heuvelland',
+      'Treinrit van Hali Ela naar Ella, Nine Arch Bridge en bezoek aan een theefabriek',
       'Jeepsafari met een 4x4 in Nationaal Park Yala, op zoek naar wilde olifanten en luipaarden',
       'Wandeling door het fort van Galle op de werelderfgoedlijst van UNESCO en boottocht door de mangroven van de Madurivier',
       'Privévoertuig met airconditioning en een professionele chauffeurgids tijdens de hele reis',
@@ -1263,16 +1268,16 @@ export const TOUR4: TourContent = {
         title: 'Van Ella naar de wildsafarie in Yala',
         activities: [
           {
+            type: 'Treinrit',
+            title: 'Treinrit van Hali Ela naar Ella',
+            description:
+              'U stapt in Hali Ela op de trein en reist langs groene dalen, door tunnels en over de Nine Arch Bridge naar Ella. Uw chauffeur wacht u op in Ella. Het treinkaartje is inbegrepen, afhankelijk van beschikbaarheid.',
+          },
+          {
             type: 'Waterval',
             title: 'Ravana Falls',
             description:
               'Stop bij Ravana Falls, een van de mooiste watervallen van Sri Lanka, langs de weg van Ella naar Wellawaya.',
-          },
-          {
-            type: 'Historische plek',
-            title: 'Tempel van Buduruwagala',
-            description:
-              'Bezoek dit eeuwenoude rotstempelcomplex, met indrukwekkende Boeddhabeelden die in de rots zijn uitgehouwen.',
           },
           {
             type: 'Safari',
@@ -1322,13 +1327,13 @@ export const TOUR4: TourContent = {
     tourType: '周遊ツアー',
     overview:
       '文化、美しい景色、野生動物、海岸の魅力を、4日間の貸切ツアーで味わいます。聖地キャンディを訪ね、エッラの高原地帯の絶景を見て、ヤーラ国立公園でサファリを楽しみ、空港に向かう前に歴史あるゴール要塞を探検します。',
-    includes: PACKAGE_INCLUDES.ja,
+    includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.ja,
     excludes: PACKAGE_EXCLUDES.ja,
     seoIntro:
       'スリランカの代表的な見どころを、1週間かけずに味わいたいなら、4日間が最適です。この貸切周遊は、聖なる湖の古都キャンディ、霧のエッラの尾根とナインアーチブリッジ、ゾウとヒョウを探すヤーラ国立公園のジープサファリ、南海岸の植民地時代の魅力、ゴール要塞を、英語を話す1人のドライバー（走行距離無制限）でつなぎます。Sundown Toursは、運転のペースを調整し、ペラデニヤの植物園と紅茶の産地の展望台を、急がずに楽しめるようにします。ホテルは星付きの2食付きで、入場料と昼食は含まれず、訪ねたい寺院、公園、レストランを自由に選べます。単独の休暇にも、ビーチの延長の前の、集中した旅にも向いています。',
     highlights: [
       'キャンディの仏歯寺、文化舞踊ショー、湖の展望台',
-      'エッラのナインアーチブリッジ、紅茶工場の見学、景色のよい高原のドライブ',
+      'ハリエラからエッラへの列車の旅、ナインアーチブリッジ、紅茶工場の見学',
       'ヤーラ国立公園の4x4サファリ：野生のゾウとヒョウの生息地',
       'ユネスコ世界遺産のゴール要塞の散策と、マドゥ川のマングローブのボートサファリ',
       'プロのドライバーガイド付きの、エアコン付き専用車で終始移動',
@@ -1432,16 +1437,16 @@ export const TOUR4: TourContent = {
         title: 'エッラとヤーラの野生動物のサファリ',
         activities: [
           {
+            type: '列車の旅',
+            title: 'ハリエラからエッラへの列車の旅',
+            description:
+              'ハリエラで列車に乗り、緑の谷とトンネルを抜け、ナインアーチブリッジを渡ってエッラへ向かいます。ドライバーはエッラでお待ちしています。切符は空席状況に応じて料金に含まれます。',
+          },
+          {
             type: '滝',
             title: 'ラーヴァナの滝',
             description:
               'エッラからウェラワヤへ向かう道沿いにある、スリランカで最も絵になる滝の一つ、ラーヴァナの滝に立ち寄ります。',
-          },
-          {
-            type: '史跡',
-            title: 'ブドゥルワガラ寺院',
-            description:
-              '大きな仏像が彫られた、古代の岩の寺院群を訪ねます。',
           },
           {
             type: 'サファリ',
@@ -1491,13 +1496,13 @@ export const TOUR4: TourContent = {
     tourType: '環島行程',
     overview:
       '在這趟4天專屬行程中，發現斯里蘭卡集文化、風景、野生動物與海岸魅力於一身的完美結合。造訪神聖的康提古城，體驗艾拉令人屏息的高地，在亞拉國家公園享受刺激的野生動物遊，並在送機前探索歷史悠久的加勒古堡。',
-    includes: PACKAGE_INCLUDES.zh,
+    includes: PACKAGE_INCLUDES_TRAIN_HALI_ELA_ELLA.zh,
     excludes: PACKAGE_EXCLUDES.zh,
     seoIntro:
       '如果您想體驗斯里蘭卡的精華，又不想花上整整一週，4天是最理想的長度。這趟專屬環島行程串連神聖的湖畔古城康提、艾拉雲霧繚繞的山脊與九孔橋、尋找大象與豹的亞拉國家公園吉普車野生動物遊，以及南部海岸充滿殖民風情的加勒古堡，全程由一位英語司機負責，里程不限。Sundown Tours會規劃車程節奏，讓您悠閒欣賞佩拉德尼亞植物園與茶鄉觀景點，而不是在各個停靠點之間趕行程。飯店安排在星級住宿，含早餐與晚餐，門票與午餐保持彈性，讓您自行選擇最重要的寺廟、公園與餐廳。可作為獨立的假期，也很適合作為海灘延伸行程之前的精簡行程。',
     highlights: [
       '康提佛牙寺、文化舞蹈表演與湖畔觀景點',
-      '艾拉九孔橋、茶廠參觀與風景優美的高地車程',
+      '哈利艾拉至艾拉火車之旅、九孔橋與茶廠參觀',
       '亞拉國家公園4x4野生動物遊，尋找野生大象與豹的棲息地',
       '加勒古堡世界遺產漫步與馬杜河紅樹林野生動物遊船',
       '全程乘坐有空調的專屬車輛，並有專業司機兼導遊',
@@ -1589,14 +1594,15 @@ export const TOUR4: TourContent = {
         title: '艾拉，亞拉野生動物遊',
         activities: [
           {
+            type: '火車之旅',
+            title: '哈利艾拉至艾拉火車之旅',
+            description:
+              '在哈利艾拉（Hali Ela）搭上火車，穿越翠綠山谷與隧道，駛過九孔橋，抵達艾拉。司機會在艾拉等候您。火車票已包含在內，視座位情況而定。',
+          },
+          {
             type: '瀑布',
             title: '羅波那瀑布',
             description: '停靠羅波那瀑布，這是斯里蘭卡最如畫的瀑布之一，位於艾拉前往韋拉瓦亞的公路旁。',
-          },
-          {
-            type: '歷史古蹟',
-            title: '布杜魯瓦加拉寺',
-            description: '參觀這座古老的岩石寺廟建築群，有令人印象深刻的雕刻佛像。',
           },
           {
             type: '野生動物遊',

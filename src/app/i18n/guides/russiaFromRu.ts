@@ -11,7 +11,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
    {
     "id": "who",
     "title": "Private Sri Lanka tours from Russia with a local team",
-    "body": "Sundown Tours is a licensed local operator based in Sri Lanka since 1992. We are not a Russian tour operator and we do not sell flights. We arrange private tours with a licensed chauffeur guide, airport pickup, cultural sights, wildlife safaris and time on the coast.\n\nIf you are searching for туры на Шри Ланку, отдых на Шри Ланке, Шри Ланка из России or экскурсии на Шри Ланке, this is exactly what we plan. Sri Lanka is an island south of India and not part of India, with its own visa rules and currency."
+    "body": "Sundown Tours is a registered local business based in Sri Lanka since 1992. We are not a Russian tour operator and we do not sell flights. We arrange private tours with an experienced chauffeur guide, airport pickup, cultural sights, wildlife safaris and time on the coast.\n\nIf you are searching for туры на Шри Ланку, отдых на Шри Ланке, Шри Ланка из России or экскурсии на Шри Ланке, this is exactly what we plan. Sri Lanka is an island south of India and not part of India, with its own visa rules and currency."
    },
    {
     "id": "flight",
@@ -31,7 +31,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
    {
     "id": "driver",
     "title": "Car rental with a driver, not self drive",
-    "body": "Rent a car in Sri Lanka and car rental with a driver are two different products. Self drive is legal with the right permit but stressful on narrow, busy roads. Our product is a licensed chauffeur guide with an insured air conditioned vehicle for the whole trip.\n\nFuel, parking, motorway fees, bottled water during transfers and airport pickup are included. Entrance tickets are paid at the gate, and your driver tells you current prices in advance."
+    "body": "Rent a car in Sri Lanka and car rental with a driver are two different products. Self drive is legal with the right permit but stressful on narrow, busy roads. Our product is an experienced chauffeur guide with an insured air conditioned vehicle for the whole trip.\n\nFuel, parking, motorway fees, bottled water during transfers and airport pickup are included. Entrance tickets are paid at the gate, and your driver tells you current prices in advance."
    },
    {
     "id": "whatToDo",
@@ -66,7 +66,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
    },
    {
     "q": "Is this car rental or a guided tour?",
-    "a": "A private tour with a licensed chauffeur guide in an insured air conditioned vehicle. It is not self drive, and it is not a group coach."
+    "a": "A private tour with an experienced chauffeur guide in an insured air conditioned vehicle. It is not self drive, and it is not a group coach."
    },
    {
     "q": "How much does a Sri Lanka tour package cost?",
@@ -664,7 +664,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
   "sections": [
    {
     "title": "Частные туры по Шри Ланке из России с местной командой",
-    "body": "Sundown Tours это лицензированный местный организатор, работающий на Шри Ланке с 1992 года. Мы не российский туроператор и не продаём авиабилеты. Мы организуем частные туры с лицензированным водителем гидом, встречей в аэропорту, культурными достопримечательностями, сафари и отдыхом на побережье.\n\nЕсли вы ищете туры на Шри Ланку, отдых на Шри Ланке, поездку на Шри Ланку из России или экскурсии на Шри Ланке, именно это мы и планируем. Шри Ланка это остров к югу от Индии, а не часть Индии, со своими правилами въезда и своей валютой."
+    "body": "Sundown Tours это зарегистрированный местный организатор, работающий на Шри Ланке с 1992 года. Мы не российский туроператор и не продаём авиабилеты. Мы организуем частные туры с опытным водителем гидом, встречей в аэропорту, культурными достопримечательностями, сафари и отдыхом на побережье.\n\nЕсли вы ищете туры на Шри Ланку, отдых на Шри Ланке, поездку на Шри Ланку из России или экскурсии на Шри Ланке, именно это мы и планируем. Шри Ланка это остров к югу от Индии, а не часть Индии, со своими правилами въезда и своей валютой."
    },
    {
     "title": "Перелёт из России на Шри Ланку",
@@ -680,7 +680,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
    },
    {
     "title": "Аренда автомобиля с водителем, а не самостоятельное вождение",
-    "body": "Аренда автомобиля на Шри Ланке и аренда автомобиля с водителем это два разных продукта. Самостоятельное вождение законно при наличии нужного разрешения, но стрессово на узких и оживлённых дорогах. Наш продукт это лицензированный водитель гид и застрахованный автомобиль с кондиционером на всю поездку.\n\nТопливо, парковки, плата за скоростные дороги, бутилированная вода во время трансферов и встреча в аэропорту включены. Входные билеты оплачиваются на входе, а текущие цены водитель сообщает заранее."
+    "body": "Аренда автомобиля на Шри Ланке и аренда автомобиля с водителем это два разных продукта. Самостоятельное вождение законно при наличии нужного разрешения, но стрессово на узких и оживлённых дорогах. Наш продукт это опытный водитель гид и застрахованный автомобиль с кондиционером на всю поездку.\n\nТопливо, парковки, плата за скоростные дороги, бутилированная вода во время трансферов и встреча в аэропорту включены. Входные билеты оплачиваются на входе, а текущие цены водитель сообщает заранее."
    },
    {
     "title": "Что посмотреть: Львиная скала, Яла, пляжи и Мальдивы",
@@ -714,7 +714,7 @@ export const RUSSIA_FROM_RU_GUIDE: ArticleContent = {
    },
    {
     "q": "Это аренда автомобиля или экскурсионный тур?",
-    "a": "Это частный тур с лицензированным водителем гидом на застрахованном автомобиле с кондиционером. Это не самостоятельное вождение и не групповой автобус."
+    "a": "Это частный тур с опытным водителем гидом на застрахованном автомобиле с кондиционером. Это не самостоятельное вождение и не групповой автобус."
    },
    {
     "q": "Сколько стоит тур по Шри Ланке?",

@@ -111,21 +111,26 @@ export const it: Dict = {
       previewAlt: 'Anteprima della foto del tour',
       bookNow: 'Prenota questo tour',
       chatWhatsApp: 'Chatta su WhatsApp',
-      trustFreeCancel: 'Cancellazione gratuita',
+      trustFreeCancel: 'Cancellazione gratuita fino a 1 giorno prima',
       trustPayLater: 'Paga dopo',
       trustLocal: 'Team locale dal 1992',
+      directTitle: 'Perché prenotare direttamente con Sundown Tours?',
+      direct1: 'Pianificate il viaggio con il team locale che lo organizza.',
+      direct2: 'Percorso, hotel e ritmo si possono adattare a voi.',
+      direct3: 'Ricevete il prezzo totale per iscritto prima di pagare.',
+      direct4: 'Potete scriverci su WhatsApp prima e durante il tour.',
       reviewsTripAdvisor: 'Leggi le recensioni TripAdvisor',
       mobileBookBar: 'Pronto a prenotare?',
     },
     card: {
       perPerson: '/ persona',
-      freeCancel: 'Cancellazione gratuita',
-      instantConfirm: 'Conferma immediata',
+      freeCancel: 'Cancellazione gratuita fino a 1 giorno prima',
+      instantConfirm: 'Conferma entro 24 ore',
       payLater: 'Pagamento in seguito',
     },
     booking: {
       title: 'Prenota questo tour',
-      freeCancel: 'Cancellazione gratuita',
+      freeCancel: 'Cancellazione gratuita fino a 1 giorno prima',
       payLater: 'Pagamento in seguito',
       travelers: 'Viaggiatori',
       travelersWord: 'viaggiatori',
@@ -337,7 +342,7 @@ export const it: Dict = {
       kdhWhiteAlt: 'Van Toyota tetto alto bianco per viaggi in famiglia in Sri Lanka',
       kdhSilver: 'Van tetto alto argento',
       kdhSilverAlt: 'Van Toyota tetto alto argento per gruppi in Sri Lanka',
-      note: 'Climatizzato · Autista autorizzato · Targhe sfocate per la privacy',
+      note: 'Climatizzato · Autista esperto · Targhe sfocate per la privacy',
     },
     faqTitle: 'Domande frequenti',
     faq: [
@@ -347,7 +352,7 @@ export const it: Dict = {
       },
       {
         q: 'I pacchetti vacanze includono un autista privato?',
-        a: 'Sì. Ogni pacchetto privato include un autista guida autorizzato di lingua inglese, un veicolo climatizzato, carburante e tutte le spese dell’autista. Non condividi l’auto con altri gruppi.',
+        a: 'Sì. Ogni pacchetto privato include un autista guida esperto di lingua inglese, un veicolo climatizzato, carburante e tutte le spese dell’autista. Non condividi l’auto con altri gruppi.',
       },
       {
         q: 'Posso personalizzare la vacanza in Sri Lanka?',
@@ -414,8 +419,8 @@ export const it: Dict = {
         a: 'Creiamo tour privati in Sri Lanka dal 1992, con oltre 30 anni di esperienza locale e migliaia di viaggiatori europei soddisfatti.',
       },
       {
-        q: 'Siete un tour operator locale autorizzato?',
-        a: 'Si, Sundown Tours e un tour operator dello Sri Lanka registrato e autorizzato, con autisti guida professionali approvati dal governo.',
+        q: 'Sundown Tours è un’azienda locale registrata?',
+        a: 'Sì. Sundown Tours è un’azienda registrata in Sri Lanka con sede a Waskaduwa, Kalutara. Pianificate il viaggio direttamente con il nostro team locale e viaggiate con un autista guida esperto.',
       },
       {
         q: 'Quali lingue parlano le vostre guide?',
@@ -434,7 +439,7 @@ export const it: Dict = {
       s1Title: 'Tour privati in Sri Lanka',
       s1Desc: 'Tour privati di più giorni con autista guida dedicato: cultura, fauna, montagne e spiagge.',
       s2Title: 'Servizio autista privato',
-      s2Desc: "Veicoli climatizzati confortevoli con autista autorizzato che parla inglese per l'intero viaggio.",
+      s2Desc: "Veicoli climatizzati confortevoli con autista esperto che parla inglese per l'intero viaggio.",
       s3Title: 'Pacchetti vacanza su misura',
       s3Desc: 'Itinerari completamente personalizzati in base alle tue date, ai tuoi interessi, al ritmo e al budget.',
       s4Title: 'Safari',
@@ -448,7 +453,7 @@ export const it: Dict = {
     faq: [
       {
         q: 'Cosa include il servizio autista?',
-        a: "Il nostro servizio autista include un moderno veicolo climatizzato, un autista guida autorizzato che parla inglese, carburante, parcheggio e vitto e alloggio dell'autista.",
+        a: "Il nostro servizio autista include un moderno veicolo climatizzato, un autista guida esperto che parla inglese, carburante, parcheggio e vitto e alloggio dell'autista.",
       },
       {
         q: "Offrite il trasferimento dall'aeroporto?",
@@ -486,7 +491,7 @@ export const it: Dict = {
       },
       {
         q: 'Posso prenotare solo un autista privato, senza pacchetto hotel?',
-        a: 'Si. Scegli un pacchetto completo con hotel, oppure solo l’autista guida se prenoti tu le notti. Entrambe le opzioni includono un autista guida autorizzato.',
+        a: 'Si. Scegli un pacchetto completo con hotel, oppure solo l’autista guida se prenoti tu le notti. Entrambe le opzioni includono un autista guida esperto.',
       },
     ],
   },
@@ -593,12 +598,12 @@ export const it: Dict = {
     h1: 'Politica di cancellazione',
     heroText:
       'Questa pagina spiega come Sundown Tours Sri Lanka gestisce le modifiche di prenotazione, gli acconti e le cancellazioni per tour privati e servizi di autista.',
-    lastUpdated: 'Ultimo aggiornamento: 18 luglio 2026',
+    lastUpdated: 'Ultimo aggiornamento: 29 dicembre 2026',
     backLink: 'Torna alla home',
     summaryTitle: "In breve",
     s1: 'Le richieste sono gratuite \u2014 nessun costo prima della conferma',
     s2: 'Potrebbe essere richiesto un acconto per bloccare le date',
-    s3: 'Cancellazione gratuita fino a 14 giorni prima della partenza',
+    s3: 'Cancellazione gratuita fino a 1 giorno prima della partenza',
     s4: 'Contattaci su WhatsApp o e mail per richiedere modifiche',
     sec1Title: '1. Prima della conferma della prenotazione',
     sec1P1:
@@ -613,11 +618,9 @@ export const it: Dict = {
     sec3Title: '3. Cancellazione da parte tua',
     sec3Intro:
       "Se devi cancellare una prenotazione confermata, contattaci il prima possibile. I rimborsi dipendono da quanto tempo prima cancelli:",
-    tier1Label: '14 giorni o più prima della data di inizio del tour:',
+    tier1Label: '1 giorno o più prima della data di inizio del tour:',
     tier1Text: "rimborso completo di eventuali acconti versati",
-    tier2Label: '7\u201313 giorni prima della data di inizio del tour:',
-    tier2Text: "rimborso del 50% dell'acconto",
-    tier3Label: 'Meno di 7 giorni prima della data di inizio, o mancata presentazione:',
+    tier3Label: 'Meno di 1 giorno prima della data di inizio, o mancata presentazione:',
     tier3Text: "l'acconto non e rimborsabile",
     sec3Note:
       "Le commissioni bancarie o del fornitore di pagamento già sostenute potranno essere dedotte da qualsiasi rimborso. I costi di terzi prepagati per tuo conto (biglietti dei parchi, acconti hotel, jeep safari, ecc.) vengono rimborsati solo se questi fornitori lo consentono.",
@@ -834,7 +837,7 @@ export const it: Dict = {
     tour10: {
       title: 'Tour Sri Lanka 10 giorni privato | Giro dell’isola',
       description:
-        'Tour Sri Lanka 10 giorni privato con autista: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella e spiaggia di Hikkaduwa. Richiedi un preventivo. Team dal 1992.',
+        'Tour Sri Lanka 10 giorni privato con autista: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella e spiaggia di Mirissa. Richiedi un preventivo. Team dal 1992.',
       keywords: 'tour Sri Lanka 10 giorni, viaggio Sri Lanka 10 giorni, tour privato con autista',
     },
     tour8: {
@@ -864,7 +867,7 @@ export const it: Dict = {
     tour2ek: {
       title: 'Tour Sri Lanka 2 giorni privato | Ella e Kandy',
       description:
-        'Tour Sri Lanka 2 giorni privato con autista: Ella, Kandy e safari a Udawalawa, transfer aeroporto. Autista privato, hotel 4 stelle. Richiedi un preventivo.',
+        'Tour Sri Lanka 2 giorni privato con autista: Ella, Kandy ed elefanti a Udawalawe, transfer aeroporto. Hotel 4 stelle incluso. Richiedi un preventivo.',
       keywords: 'tour Sri Lanka 2 giorni, viaggio Sri Lanka 2 giorni, tour privato con autista',
     },
     tour2ey: {
@@ -888,7 +891,7 @@ export const it: Dict = {
     kandyDay: {
       title: 'Escursione Kandy Sri Lanka con autista | Tempio del Dente',
       description:
-        'Escursione Kandy Sri Lanka con autista: tempio del Dente, lago di Kandy e giardino botanico. Ritmo flessibile, gruppo privato. Richiedi un preventivo.',
+        'Escursione Kandy Sri Lanka con autista: tempio del Dente, lago di Kandy e fabbrica di tè. Ritmo flessibile, gruppo privato. Richiedi un preventivo.',
       keywords: 'escursione Kandy Sri Lanka, Kandy in giornata con autista, tour privato Sri Lanka',
     },
     sigiriyaDay: {
@@ -1014,8 +1017,8 @@ export const it: Dict = {
     cancellation: {
       title: 'Politica di cancellazione | Sundown Tours',
       description:
-        'Termini di cancellazione per tour privati Sri Lanka. Cancellazione gratuita spesso fino a 14 giorni prima. Leggi e richiedi un preventivo. Autista privato.',
-      keywords: 'cancellazione tour Sri Lanka, gratuita 14 giorni, policy Sundown Tours',
+        'Termini di cancellazione per tour privati in Sri Lanka: cancellazione gratuita fino a 1 giorno prima della partenza. Acconto, rimborso e modifiche.',
+      keywords: 'cancellazione tour Sri Lanka, gratuita 1 giorno prima, policy Sundown Tours',
     },
     restaurants: {
       title: 'Dove mangiare in Sri Lanka | Costa e tour tips',

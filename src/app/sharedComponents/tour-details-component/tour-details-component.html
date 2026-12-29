@@ -170,6 +170,16 @@
 
         <app-guest-reviews [tour]="tour?.filecode ?? 'none'" />
 
+        <div class="tour-content-panel bg-white p-4 p-lg-5 my-lg-3 shadow-sm rounded-3">
+          <h2 class="tour-section-heading text-primary">{{ 'common.tourUi.directTitle' | t }}</h2>
+          <ul class="tour-highlights mb-0">
+            <li>{{ 'common.tourUi.direct1' | t }}</li>
+            <li>{{ 'common.tourUi.direct2' | t }}</li>
+            <li>{{ 'common.tourUi.direct3' | t }}</li>
+            <li>{{ 'common.tourUi.direct4' | t }}</li>
+          </ul>
+        </div>
+
         <div id="tour-included" class="tour-split-grid mb-4">
           <section class="tour-split-card tour-split-card--include" aria-labelledby="tour-included-heading">
             <header class="tour-split-card__head">

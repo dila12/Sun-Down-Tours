@@ -233,16 +233,15 @@ export const TOUR7: TourContent = {
         },
       ],
     },
-    title: '7 Day Sri Lanka Private Tour | Wilpattu, Sigiriya, Kandy, Ella and Yala',
+    title:
+      '7 Day Sri Lanka Private Tour with Driver',
     description:
-      '7 day private Sri Lanka tour with driver: Wilpattu safari, Sigiriya, Kandy, Ella train, Yala and the coast. Book direct and get a free quote.',
+      'Private 7 day Sri Lanka tour with driver: Wilpattu safari, Sigiriya, Kandy, Ella train and Mirissa beach. Book direct and get a free quote.',
     duration: '7 Days',
     persons: '20 Persons',
     filecode: '7-day-sri-lanka-tour',
-    overview: `We are here for you to organize the perfect holiday you always dreamed of in 'Paradise Island', Sri Lanka.
-    Our 7 day (6 nights) travel package is scheduled in a way that you'll cover not only all the famous attractions but also some of the rare experiences that are very unique to Sundown Tours while accommodating our guests in Sri Lanka's finest 4 star category hotels on half board basis.
-    Yala Safari, Sigiriya, Ella Nine Arch Bridge, Ella train journey, Kandy Sacred Tooth Relic Temple, Ramboda waterfall, Little Adam's Peak hike, Nuwara Eliya, Galle Fort, Bentota River tour are just to name a few main attractions that you'll cover during the journey.
-    Altogether you'll be visiting 28 attractions in total covering 10 districts of Sri Lanka while enjoying private transportation.`,
+    overview:
+      'This private 7 day, 6 night tour covers the Cultural Triangle, the hill country and the south coast. You travel in an air conditioned vehicle with your own English speaking driver, and stay in 4 star hotels with breakfast and dinner included. The Ella train ticket is included in the price, subject to availability. Would you rather visit Yala? Choose Plan B, which runs for 7 days at the same price.',
     tourType: 'Round Tour',
     itinerary: [
       {
@@ -390,17 +389,17 @@ export const TOUR7: TourContent = {
             image: 'assets/img/5daysTours/11.jpg',
           },
           {
-            type: 'City Tour',
-            title: { title: 'Nine Arch Bridge', icon: 'fa-mountain', color: '#bdcf16' },
+            type: 'Ella Train Ride',
+            title: { title: 'Scenic Train Ride, Nanu Oya to Ella', icon: 'fa-train', color: '#33138b' },
             description:
-              'Visit the iconic Nine Arch Bridge in Ella, one of Sri Lanka’s most photographed landmarks. Surrounded by lush green tea plantations and dense jungle, this impressive colonial era railway bridge was built entirely of stone and brick without the use of steel. Travelers will enjoy a short walk through scenic pathways to reach the bridge viewpoint. If timing allows, you may witness a train passing over the bridge, a memorable and picturesque moment perfect for photography. From the viewing area, admire the beautiful arches stretching across the valley and the peaceful hill country landscape surrounding the bridge. This stop offers excellent photo opportunities and a chance to experience one of Ella’s most famous attractions.',
-            image: 'assets/img/5daysTours/beqnuxidbmckapjcag2m.jpg',
+              'Board the train at Nanu Oya and ride through tea plantations, misty mountains and tunnels to Ella, on one of the most scenic railway journeys in the world. Your driver meets you in Ella. The train ticket is included, subject to availability.',
+            image: 'assets/img/5daysTours/6.jpg',
           },
           {
             type: 'City Tour',
             title: { title: 'Ella Night City Tour', icon: 'fa-city', color: '#bdcf16' },
             description:
-              'Enjoy a scenic city tour of Ella, one of Sri Lanka’s most charming hill country towns. Surrounded by lush tea plantations, rolling hills, and breathtaking mountain views, Ella offers a perfect combination of nature and relaxation. During the tour, travelers will visit popular attractions such as the famous Nine Arch Bridge, Little Adam’s Peak viewpoint, and Ravana Falls (depending on time availability). Enjoy panoramic views of the Ella Gap and the surrounding valleys while experiencing the peaceful atmosphere of this mountain town. The tour provides excellent photography opportunities and light adventure experiences, making Ella one of the highlights of the hill country journey.',
+              'Enjoy a relaxed evening in Ella, a small hill country town with views over the Ella Gap and the surrounding valleys. There is time for a walk, a cafe stop and photos before you return to your hotel.',
             image: 'assets/img/5daysTours/493941167_1168713261935959_7694929961337031118_n.jpg',
           },
           {
@@ -423,11 +422,11 @@ export const TOUR7: TourContent = {
         title: 'Ella Mirissa',
         activities: [
           {
-            type: 'Ella Train Ride',
-            title: { title: 'Ella Train Ride', icon: 'fa-train', color: '#33138b' },
+            type: 'City Tour',
+            title: { title: 'Nine Arch Bridge', icon: 'fa-mountain', color: '#bdcf16' },
             description:
-              'Travelers will experience the famous Ella train ride, one of the most scenic railway journeys in the world. The journey passes through lush tea plantations, misty mountains, tunnels, waterfalls, and picturesque villages, offering breathtaking views of Sri Lanka’s hill country. Guests can relax and enjoy the spectacular landscapes while capturing memorable photos from the train. This iconic rail journey provides a unique opportunity to experience local culture, stunning natural beauty, and the charm of Sri Lanka’s historic railway system, making it one of the highlights of the tour.',
-            image: 'assets/img/5daysTours/6.jpg',
+              'Visit the iconic Nine Arch Bridge in Ella, one of Sri Lanka’s most photographed landmarks. Surrounded by lush green tea plantations and dense jungle, this impressive colonial era railway bridge was built entirely of stone and brick without the use of steel. Travelers will enjoy a short walk through scenic pathways to reach the bridge viewpoint. If timing allows, you may witness a train passing over the bridge, a memorable and picturesque moment perfect for photography. From the viewing area, admire the beautiful arches stretching across the valley and the peaceful hill country landscape surrounding the bridge. This stop offers excellent photo opportunities and a chance to experience one of Ella’s most famous attractions.',
+            image: 'assets/img/5daysTours/beqnuxidbmckapjcag2m.jpg',
           },
           {
             type: 'Little Adam’s Peak View Point',
@@ -445,10 +444,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Accommodation',
-            title: { title: 'Mandara Resort Hotel', icon: 'fa-hotel', color: '#0f4572' },
+            title: { title: 'Randiya Sea View Hotel', icon: 'fa-hotel', color: '#0f4572' },
             description:
               'Overnight stay in Mirissa.',
-            image: 'assets/img/5daysTours/mandara-resort.jpg',
             extra: ['Breakfast and Dinner Included', '4 Star Hotel'],
           },
         ],
@@ -467,17 +465,6 @@ export const TOUR7: TourContent = {
             description:
               'Embark on an unforgettable whale and dolphin watching adventure in Mirissa, Sri Lanka’s premier marine wildlife destination. Cruise into the deep waters of the Indian Ocean in search of magnificent Blue Whales, Sperm Whales, Bryde’s Whales, and large pods of playful dolphins. Mirissa is recognized as one of the best whale watching locations in the world, offering visitors a rare opportunity to witness these gentle giants in their natural habitat while enjoying breathtaking ocean views and a memorable wildlife experience.',
             image: 'assets/img/5daysTours/Mirissa-Whale-Watching-1.jpg',
-          },
-          {
-            type: 'Snorkeling',
-            title: {
-              title: 'Mirissa Whale Snorkeling Experience',
-              icon: 'fa-mask-snorkel',
-              color: '#1abc9c',
-            },
-            description:
-              'Discover the vibrant underwater world of Mirissa through an exciting snorkeling experience in crystal clear tropical waters. Explore colorful coral formations, tropical reef fish, and diverse marine ecosystems along Sri Lanka’s southern coastline. This activity is perfect for ocean lovers seeking an immersive marine adventure surrounded by stunning natural beauty and rich biodiversity.',
-            image: 'assets/img/5daysTours/images.jpg',
           },
           {
             type: 'Snorkeling',
@@ -515,13 +502,12 @@ export const TOUR7: TourContent = {
           {
             type: 'Accommodation',
             title: {
-              title: 'Mandara Resort Hotel',
+              title: 'Randiya Sea View Hotel',
               icon: 'fa-hotel',
               color: '#16a085',
             },
             description:
-              'Enjoy a comfortable overnight stay at Mandara Resort Hotel or a similar premium beachfront property in Mirissa. Located close to the beach and major attractions, the hotel offers modern amenities, spacious rooms, excellent hospitality, and a relaxing atmosphere. The package includes half board accommodation with breakfast and dinner, ensuring a pleasant and memorable stay on Sri Lanka’s beautiful southern coast.',
-            image: 'assets/img/5daysTours/mandara-resort.jpg',
+              'Overnight stay at Randiya Sea View Hotel in Mirissa (or similar), with breakfast and dinner included.',
             extra: [
               'Hotel 4 Stars (Premium)',
               'Breakfast Included',
@@ -582,30 +568,33 @@ export const TOUR7: TourContent = {
     includes: PACKAGE_INCLUDES.en,
     excludes: PACKAGE_EXCLUDES.en,
     seoIntro:
-      'A 7 days tour in Sri Lanka is the benchmark first time itinerary, and for good reason. In one week you move from the ancient Cultural Triangle through misty tea country to leopard territory and the palm lined south coast, without wasteful backtracking or a new hotel every night. Sundown Tours built this private route for couples, families and small groups who want breadth and depth: Wilpattu wildlife at the start, village life and elephant gatherings near Sigiriya, the Lion Rock ascent and Tooth Relic rituals in Kandy, scenic train views into Ella, Nine Arch Bridge and Little Adam\'s Peak, a Yala National Park jeep safari, and UNESCO Galle Fort plus river and turtle experiences before departure. Your English speaking chauffeur guide handles navigation, timing and local insight while you travel in an air conditioned private vehicle with unlimited mileage. Accommodation is arranged in selected 4 Star hotels on half board, though we can adjust category or add beach nights on request. This is not a rushed coach tour; each day balances iconic landmarks with hands on experiences like Ayurvedic massage, spice gardens and cultural dance shows that many operators skip.',
+      'See Sri Lanka in one week with your own driver and vehicle. Start with a safari in Wilpattu, look for elephants near Sigiriya, climb the Lion Rock and visit the Temple of the Tooth in Kandy. Then travel through the tea hills to Ella for the train, the Nine Arch Bridge and Little Adam’s Peak, and finish by the sea in Mirissa. Your driver handles the roads and timing, and we can change the hotels, pace or stops to suit you.',
     highlights: [
-      '28 curated stops across 10 districts in 7 days with a private chauffeur and unlimited mileage',
-      'Wilpattu safari, Sigiriya Lion Rock, Kandy Temple of the Tooth and Ella hill country train views',
-      'Yala National Park leopard and elephant safari in your own 4x4 jeep',
-      'Half board stays in carefully selected 4 Star hotels',
-      'Sundown extras: village cooking, Ayurvedic wellness, Pidurangala sunset and Madu River mangroves',
+      'Safari in Wilpattu National Park',
+      'Elephant safari in Kaudulla or Minneriya',
+      'Sigiriya Lion Rock Fortress and sunset at Pidurangala',
+      'Temple of the Sacred Tooth Relic in Kandy',
+      'Scenic Ella train ride with the ticket included, subject to availability',
+      'Nine Arch Bridge, Little Adam’s Peak and Ravana Falls',
+      'Two nights in Mirissa with optional whale watching',
+      'Madu River boat safari on the last day',
     ],
     whoIsFor:
       'Ideal for first time visitors, families with teens, and couples who want culture, wildlife and scenery in one week without self driving. Requires moderate fitness for rock climbs and short hikes; we adapt pacing for seniors on request.',
     bestTimeNote:
-      'Year round, but December to April offers the driest weather on the west and south coasts and reliable Yala access. May to September suits the Cultural Triangle and east coast extensions; we adjust safari parks seasonally for elephant gatherings.',
+      'You can take this tour all year. December to April is the driest time on the south coast, and whale watching in Mirissa is usually best from November to April. May to September is a good time for the Cultural Triangle and its elephant safaris.',
     faq: [
       {
-        q: 'How many nights of hotel accommodation are included on the 7 day tour?',
-        a: 'The package covers 6 nights in 4 Star half board hotels along the route. Your driver guide\'s accommodation and meals are included separately; entrance fees and lunches remain at your discretion.',
+        q: 'What is included in the 7 day tour price?',
+        a: 'The price includes 6 nights in 4 star hotels with breakfast and dinner, a private vehicle with an English speaking driver, airport transfers, fuel, parking, tolls, bottled water and the Ella train ticket. Lunch and attraction entrance fees are extra. When we book your hotels, the driver’s accommodation and meals are already covered.',
       },
       {
-        q: 'Can we customize the Day 1 Wilpattu safari or swap Yala for another park?',
-        a: 'Yes. Wildlife routes vary by season, so we may use Minneriya/Kaudulla for elephant gatherings or Udawalawe as alternatives. Tell us your priorities when booking and we will align park choices and driving times.',
+        q: 'Does this tour visit Yala National Park?',
+        a: 'Plan A visits Wilpattu National Park. If you prefer Yala, choose Plan B, which runs for 7 days at the same price. Tell us your priorities when booking and we will plan the parks and driving times around them.',
       },
       {
         q: 'Is the scenic train ride in Ella included in the price?',
-        a: 'The iconic Ella train sector is part of the itinerary; ticket costs for the train segment are not included in the base tour price, but our guide arranges the best available class and timing for your group.',
+        a: 'Yes. The Ella train ticket is included in the tour price. Seats are subject to availability, so we recommend booking your tour early.',
       },
       {
         q: 'What fitness level is needed for Sigiriya and Little Adam\'s Peak?',
@@ -803,24 +792,27 @@ export const TOUR7: TourContent = {
         },
       ],
     },
-    title: '7 Tage Sri Lanka Privatrundreise | Wilpattu, Sigiriya, Kandy, Ella und Yala',
+    title: '7 Tage Sri Lanka Privatrundreise',
     description:
-      '7 Tage Sri Lanka Privatrundreise mit Fahrer: Wilpattu Safari, Sigiriya, Kandy, Ella, Yala und Küste. Direkt buchen, kostenloses Angebot.',
+      'Private 7 Tage Sri Lanka Rundreise mit Fahrer: Wilpattu Safari, Sigiriya, Kandy, Zug nach Ella und Strand in Mirissa. Direkt buchen, kostenloses Angebot.',
     duration: '7 Tage',
     persons: '20 Personen',
     tourType: 'Rundreise',
     overview:
-      'Wir organisieren für Sie den perfekten Urlaub auf der „Paradiesinsel“ Sri Lanka. Unser 7 Tage Paket mit 6 Nächten verbindet alle berühmten Höhepunkte mit seltenen, für Sundown Tours typischen Erlebnissen. Wir bringen Sie in Sri Lankas besten 4 Sterne Hotels auf Halbpension unter. Yala Safari, Sigiriya, die Nine Arch Bridge in Ella, die Zugfahrt nach Ella, der Zahntempel in Kandy, der Ramboda Wasserfall, die Wanderung auf Little Adam’s Peak, Nuwara Eliya, das Fort von Galle und eine Bootstour auf dem Bentota Fluss sind nur einige der Attraktionen. Insgesamt besuchen Sie 28 Attraktionen in 10 Distrikten, mit privatem Transport.',
+      'Diese private Rundreise über 7 Tage und 6 Nächte führt durch das Kulturdreieck, das Hochland und an die Südküste. Sie reisen im klimatisierten Fahrzeug mit eigenem englischsprachigem Fahrer und wohnen in 4 Sterne Hotels mit Frühstück und Abendessen. Die Fahrkarte für den Zug nach Ella ist nach Verfügbarkeit im Preis enthalten. Möchten Sie lieber nach Yala? Dann wählen Sie Plan B, ebenfalls 7 Tage zum gleichen Preis.',
     includes: PACKAGE_INCLUDES.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
-      'Eine 7 Tage Rundreise durch Sri Lanka ist das klassische Programm für Erstbesucher, und das aus gutem Grund. In einer Woche reisen Sie vom antiken Kulturdreieck über das neblige Teehochland bis in Leopardengebiete und an die palmengesäumte Südküste, ohne sinnlose Umwege oder täglich ein neues Hotel. Sundown Tours hat diese private Route für Paare, Familien und kleine Gruppen konzipiert, die Kultur, Tierwelt und Landschaft kombinieren möchten: Wildtiere in Wilpattu zu Beginn, Dorfleben und Elefantentreffen bei Sigiriya, Aufstieg auf den Löwenfelsen und Zahntempelrituale in Kandy, malerische Zugfahrt nach Ella, Nine Arch Bridge und Little Adam\'s Peak, Jeepsafari im Yala Nationalpark sowie UNESCO Galle Fort plus Fluss- und Schildkrötenerlebnisse vor der Abreise. Ihr englischsprachiger Chauffeur kümmert sich um Navigation, Timing und lokales Wissen, während Sie in einem klimatisierten Privatfahrzeug mit unbegrenzter Kilometerleistung reisen. Die Unterbringung erfolgt in ausgewählten 4 Sterne Hotels auf Halbpension; Kategorie und Strandnächte passen wir auf Wunsch an.',
+      'Erleben Sie Sri Lanka in einer Woche mit eigenem Fahrer und Fahrzeug. Los geht es mit einer Safari in Wilpattu, dann suchen Sie Elefanten bei Sigiriya, besteigen den Löwenfelsen und besuchen den Zahntempel in Kandy. Durch das Teeland fahren Sie mit dem Zug nach Ella, sehen die Nine Arch Bridge und den Little Adam’s Peak und beenden die Reise am Meer in Mirissa. Hotels, Tempo und Stopps passen wir gern an.',
     highlights: [
-      '28 kuratierte Stopps in 10 Distrikten an 7 Tagen mit privatem Chauffeur und unbegrenzter Kilometerleistung',
-      'Wilpattu Safari, Sigiriya Löwenfelsen, Zahntempel in Kandy und Zugpanorama im Hügelland von Ella',
-      'Leoparden und Elefantensafari im Yala Nationalpark im eigenen 4x4 Jeep',
-      'Halbpension in sorgfältig ausgewählten 4 Sterne Hotels',
-      'Sundown Extras: Dorfkochkurs, Ayurveda, Sonnenuntergang am Pidurangala und Madu Fluss Mangroven',
+      'Safari im Wilpattu Nationalpark',
+      'Elefantensafari in Kaudulla oder Minneriya',
+      'Felsenfestung Sigiriya und Sonnenuntergang am Pidurangala',
+      'Zahntempel in Kandy',
+      'Zugfahrt von Nanu Oya nach Ella, Fahrkarte nach Verfügbarkeit inklusive',
+      'Nine Arch Bridge, Little Adam’s Peak und Ravana Wasserfälle',
+      'Zwei Nächte in Mirissa mit optionaler Walbeobachtung',
+      'Bootssafari auf dem Madu River am letzten Tag',
     ],
     whoIsFor:
       'Ideal für Erstbesucher, Familien mit Teenagern und Paare, die Kultur, Tierwelt und Landschaft in einer Woche ohne Selbstfahren wünschen. Moderate Fitness für Felsbesteigungen und kurze Wanderungen; für Senioren passen wir das Tempo auf Wunsch an.',
@@ -828,16 +820,16 @@ export const TOUR7: TourContent = {
       'Ganzjährig möglich; Dezember bis April bietet trockeneres Wetter an West- und Südküste und zuverlässigen Zugang nach Yala. Mai bis September eignet sich für das Kulturdreieck und Ostküstenerweiterungen; Safariparks passen wir saisonal für Elefantentreffen an.',
     faq: [
       {
-        q: 'Wie viele Hotelübernachtungen sind in der 7 Tage Rundreise enthalten?',
-        a: 'Das Paket umfasst 6 Nächte in 4 Sterne Hotels auf Halbpension entlang der Route. Unterkunft und Verpflegung des Fahrers sind separat inklusive; Eintrittsgebühren und Mittagessen tragen Sie selbst.',
+        q: 'Was ist im Preis der 7 Tage Rundreise enthalten?',
+        a: 'Enthalten sind 6 Nächte in 4 Sterne Hotels mit Frühstück und Abendessen, ein Privatfahrzeug mit englischsprachigem Fahrer, Flughafentransfers, Kraftstoff, Park- und Mautgebühren, Trinkwasser und die Fahrkarte nach Ella. Mittagessen und Eintrittsgebühren kommen hinzu. Wenn wir die Hotels buchen, sind Unterkunft und Verpflegung des Fahrers bereits enthalten.',
       },
       {
-        q: 'Können wir die Wilpattu Safari an Tag 1 anpassen oder Yala gegen einen anderen Park tauschen?',
-        a: 'Ja. Wildtierrouten variieren je nach Saison, daher nutzen wir gegebenenfalls Minneriya/Kaudulla für Elefantentreffen oder Udawalawe als Alternative. Nennen Sie uns Ihre Prioritäten bei der Buchung.',
+        q: 'Besucht diese Rundreise den Yala Nationalpark?',
+        a: 'Plan A besucht den Wilpattu Nationalpark. Wenn Sie lieber nach Yala möchten, wählen Sie Plan B, ebenfalls 7 Tage zum gleichen Preis.',
       },
       {
         q: 'Ist die malerische Zugfahrt in Ella im Preis enthalten?',
-        a: 'Der ikonische Ella Zugabschnitt gehört zur Route; Fahrkarten sind nicht im Basispaket enthalten, aber unser Guide organisiert die bestmögliche Klasse und Zeit für Ihre Gruppe.',
+        a: 'Ja. Die Fahrkarte für den Zug nach Ella ist im Reisepreis enthalten. Plätze gibt es nach Verfügbarkeit, daher empfehlen wir eine frühe Buchung.',
       },
       {
         q: 'Welche Fitness braucht man für Sigiriya und Little Adam\'s Peak?',
@@ -970,10 +962,10 @@ export const TOUR7: TourContent = {
               'Halten Sie am rund 109 Meter hohen Ramboda Wasserfall bei Pussellawa, umgeben von Teeplantagen und üppigem Grün, ein erfrischender Panoramastopp im zentralen Hochland.',
           },
           {
-            type: 'Stadttour',
-            title: 'Nine Arch Bridge',
+            type: 'Zugfahrt',
+            title: 'Zugfahrt von Nanu Oya nach Ella',
             description:
-              'Besuchen Sie die berühmte Nine Arch Bridge in Ella, ganz aus Stein und Ziegeln erbaut, inmitten von Teeplantagen und Dschungel. Mit etwas Glück fährt gerade ein Zug über die Brücke, ein perfektes Fotomotiv.',
+              'Steigen Sie in Nanu Oya in den Zug und fahren Sie vorbei an Teeplantagen, Nebelbergen und Tunneln nach Ella, auf einer der schönsten Bahnstrecken der Welt. Ihr Fahrer erwartet Sie in Ella. Die Fahrkarte ist nach Verfügbarkeit inklusive.',
           },
           {
             type: 'Stadttour',
@@ -993,10 +985,10 @@ export const TOUR7: TourContent = {
         title: 'Ella, Mirissa',
         activities: [
           {
-            type: 'Zugfahrt',
-            title: 'Zugfahrt durch Ella',
+            type: 'Stadttour',
+            title: 'Nine Arch Bridge',
             description:
-              'Erleben Sie die berühmte Zugfahrt durch Ella, eine der schönsten Bahnstrecken der Welt, vorbei an Teeplantagen, Nebelbergen, Tunneln und Wasserfällen mit spektakulären Ausblicken.',
+              'Besuchen Sie die berühmte Nine Arch Bridge in Ella, ganz aus Stein und Ziegeln erbaut, inmitten von Teeplantagen und Dschungel. Mit etwas Glück fährt gerade ein Zug über die Brücke, ein perfektes Fotomotiv.',
           },
           {
             type: 'Aussichtspunkt',
@@ -1012,7 +1004,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Übernachtung in Mirissa.',
             extra: ['Frühstück und Abendessen inklusive', '4 Sterne Hotel'],
           },
@@ -1026,12 +1018,6 @@ export const TOUR7: TourContent = {
             title: 'Wal- und Delfinbeobachtung in Mirissa',
             description:
               'Begeben Sie sich auf eine unvergessliche Wal- und Delfinbeobachtung in Mirissa, einem der besten Reviere weltweit. Auf dem Indischen Ozean suchen Sie nach Blauwalen, Pottwalen und verspielten Delfinschulen.',
-          },
-          {
-            type: 'Schnorcheln',
-            title: 'Schnorchelerlebnis in Mirissa',
-            description:
-              'Entdecken Sie beim Schnorcheln in kristallklarem Wasser die bunte Unterwasserwelt Mirissas mit Korallen und tropischen Rifffischen.',
           },
           {
             type: 'Schnorcheln',
@@ -1053,9 +1039,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Unterkunft',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Komfortable Übernachtung im Mandara Resort Hotel oder einem ähnlichen Strandhotel in Mirissa, auf Halbpension mit Frühstück und Abendessen.',
+              'Komfortable Übernachtung im Randiya Sea View Hotel oder einem ähnlichen Strandhotel in Mirissa, auf Halbpension mit Frühstück und Abendessen.',
             extra: ['4 Sterne Hotel (Premium)', 'Frühstück inklusive', 'Eigenes Bad', 'Abendessen inklusive'],
           },
         ],
@@ -1276,41 +1262,44 @@ export const TOUR7: TourContent = {
         },
       ],
     },
- title: 'Circuit privé de 7 jours au Sri Lanka | Wilpattu, Sigiriya, Kandy, Ella et Yala',
+ title: 'Circuit privé de 7 jours au Sri Lanka',
  description:
- 'Circuit privé de 7 jours au Sri Lanka avec chauffeur : safari à Wilpattu, Sigiriya, Kandy, Ella, Yala et la côte. Réservez en direct, devis gratuit.',
+ 'Circuit privé de 7 jours au Sri Lanka avec chauffeur : safari à Wilpattu, Sigiriya, Kandy, train d’Ella et plage de Mirissa. Réservez en direct, devis gratuit.',
  duration: '7 jours',
  persons: '20 personnes',
  tourType: 'Circuit',
  overview:
- 'Nous organisons pour vous les vacances parfaites sur l’« île paradis », le Sri Lanka. Notre formule de 7 jours (6 nuits) réunit tous les sites célèbres et des expériences rares propres à Sundown Tours, avec un hébergement dans les meilleurs hôtels 4 étoiles, petit déjeuner et dîner inclus. Safari à Yala, Sigiriya, le Nine Arch Bridge d’Ella, le train d’Ella, le Temple de la Dent à Kandy, la cascade de Ramboda, l’ascension du Little Adam’s Peak, Nuwara Eliya, le fort de Galle et une balade en bateau sur la rivière Bentota ne sont que quelques temps forts. Au total, vous visiterez 28 sites répartis sur 10 districts, en transport privé.',
+ 'Ce circuit privé de 7 jours et 6 nuits parcourt le Triangle culturel, les hauts plateaux et la côte sud. Vous voyagez en véhicule climatisé avec votre propre chauffeur anglophone et dormez en hôtels 4 étoiles, petit déjeuner et dîner inclus. Le billet du train d’Ella est inclus dans le prix, sous réserve de disponibilité. Vous préférez Yala ? Choisissez l’Option B, également de 7 jours et au même prix.',
  includes: PACKAGE_INCLUDES.fr,
  excludes: PACKAGE_EXCLUDES.fr,
  seoIntro:
- 'Un circuit de sept jours au Sri Lanka est l’itinéraire de référence pour une première visite. En une semaine, vous passez du Triangle culturel au pays du thé brumeux, aux territoires des léopards et à la côte sud bordée de palmiers, sans retours inutiles ni changement d’hôtel chaque soir. Sundown Tours a conçu ce parcours privé pour les couples, familles et petits groupes : safari à Wilpattu, vie villageoise et rassemblements d’éléphants près de Sigiriya, ascension du Rocher du Lion et rituels au Temple de la Dent à Kandy, train panoramique vers Ella, Nine Arch Bridge et Little Adam’s Peak, safari en jeep à Yala, Fort de Galle classé UNESCO et expériences fluviales avant le départ. Votre chauffeur anglophone gère navigation et timing dans un véhicule privé climatisé au kilométrage illimité. Hébergement en hôtels 4 étoiles, petit déjeuner et dîner inclus, modifiable sur demande.',
+ 'Découvrez le Sri Lanka en une semaine avec votre chauffeur et votre véhicule. Commencez par un safari à Wilpattu, cherchez les éléphants près de Sigiriya, gravissez le Rocher du Lion et visitez le Temple de la Dent à Kandy. Traversez ensuite les collines de thé en train jusqu’à Ella, son pont Nine Arch et Little Adam’s Peak, puis terminez au bord de la mer à Mirissa. Hôtels, rythme et étapes s’adaptent à vos envies.',
  highlights: [
- '28 étapes sélectionnées dans 10 districts en 7 jours avec chauffeur privé et kilométrage illimité',
- 'Safari Wilpattu, Sigiriya, Temple de la Dent à Kandy et vues en train dans les collines d’Ella',
- 'Safari léopards et éléphants à Yala en jeep 4x4 privé',
- 'Demi pension dans des hôtels 4 étoiles soigneusement choisis',
- 'Extras Sundown : cuisine villageoise, ayurveda, coucher de soleil à Pidurangala et mangroves de la rivière Madu',
- ],
+      'Safari au parc national de Wilpattu',
+      'Safari aux éléphants à Kaudulla ou Minneriya',
+      'Forteresse de Sigiriya et coucher de soleil à Pidurangala',
+      'Temple de la Dent sacrée à Kandy',
+      'Train de Nanu Oya à Ella, billet inclus sous réserve de disponibilité',
+      'Pont Nine Arch, Little Adam’s Peak et chutes de Ravana',
+      'Deux nuits à Mirissa avec observation des baleines en option',
+      'Safari en bateau sur la Madu River le dernier jour',
+    ],
  whoIsFor:
  'Idéal pour les primo visiteurs, familles avec ados et couples souhaitant culture, faune et paysages en une semaine sans conduire. Forme physique modérée pour les ascensions ; rythme adaptable pour les seniors.',
  bestTimeNote:
  'Toute l’année ; décembre à avril offre le temps le plus sec sur les côtes ouest et sud et un accès fiable à Yala. Mai à septembre convient au Triangle culturel ; nous adaptons les parcs safari selon la saison.',
  faq: [
  {
- q: 'Combien de nuits d’hôtel sont incluses dans le circuit de 7 jours ?',
- a: 'Le forfait couvre 6 nuits en hôtels 4 étoiles, petit déjeuner et dîner inclus. L’hébergement et les repas du chauffeur sont inclus ; entrées et déjeuners restent à votre charge.',
+ q: 'Que comprend le prix du circuit de 7 jours ?',
+ a: 'Le prix comprend 6 nuits en hôtels 4 étoiles avec petit déjeuner et dîner, un véhicule privé avec chauffeur anglophone, les transferts aéroport, le carburant, le stationnement, les péages, l’eau en bouteille et le billet du train d’Ella. Les déjeuners et les entrées sont en supplément. Quand nous réservons vos hôtels, l’hébergement et les repas du chauffeur sont déjà compris.',
  },
  {
- q: 'On peut personnaliser le safari Wilpattu ou remplacer Yala par un autre parc ?',
- a: 'Oui. Les itinéraires faune varient selon la saison ; Minneriya/Kaudulla ou Udawalawe sont des alternatives. Indiquez vos priorités à la réservation.',
+ q: 'Ce circuit passe t il par le parc national de Yala ?',
+ a: 'L’Option A visite le parc national de Wilpattu. Si vous préférez Yala, choisissez l’Option B, également de 7 jours et au même prix.',
  },
  {
  q: 'Le train panoramique à Ella est inclus dans le prix ?',
- a: 'Le tronçon emblématique fait partie du programme ; les billets ne sont pas inclus dans le tarif de base, mais notre guide organise la meilleure classe et horaire.',
+ a: 'Oui. Le billet du train d’Ella est inclus dans le prix du circuit. Les places dépendent des disponibilités, nous conseillons donc de réserver tôt.',
  },
  {
  q: 'Quel niveau de forme pour Sigiriya et Little Adam’s Peak ?',
@@ -1443,10 +1432,10 @@ export const TOUR7: TourContent = {
  'Arrêt à la cascade de Ramboda (environ 109 m) près de Pussellawa, entourée de plantations de thé et de verdure, une pause panoramique rafraîchissante dans les hauts plateaux.',
  },
  {
- type: 'Visite de ville',
- title: 'Nine Arch Bridge',
+ type: 'Trajet en train',
+ title: 'Train panoramique de Nanu Oya à Ella',
  description:
- 'Visitez le célèbre Nine Arch Bridge d’Ella, entièrement construit en pierre et brique, au milieu des plantations de thé et de la jungle. Avec un peu de chance, un train le traverse, un cliché parfait.',
+ 'Prenez le train à Nanu Oya et traversez plantations de thé, montagnes brumeuses et tunnels jusqu’à Ella, sur l’un des plus beaux trajets en train au monde. Votre chauffeur vous retrouve à Ella. Le billet est inclus, sous réserve de disponibilité.',
  },
  {
  type: 'Visite de ville',
@@ -1466,10 +1455,10 @@ export const TOUR7: TourContent = {
  title: 'Ella, Mirissa',
  activities: [
  {
- type: 'Trajet en train',
- title: 'Trajet en train à Ella',
+ type: 'Visite de ville',
+ title: 'Nine Arch Bridge',
  description:
- 'Vivez le célèbre trajet en train d’Ella, l’un des plus beaux au monde, à travers plantations de thé, montagnes brumeuses, tunnels et cascades, avec des panoramas spectaculaires.',
+ 'Visitez le célèbre Nine Arch Bridge d’Ella, entièrement construit en pierre et brique, au milieu des plantations de thé et de la jungle. Avec un peu de chance, un train le traverse, un cliché parfait.',
  },
  {
  type: 'Point de vue',
@@ -1485,7 +1474,7 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Mandara Resort Hotel',
+ title: 'Randiya Sea View Hotel',
  description: 'Nuit à Mirissa.',
  extra: ['Petit déjeuner et dîner inclus', 'Hôtel 4 étoiles'],
  },
@@ -1499,12 +1488,6 @@ export const TOUR7: TourContent = {
  title: 'Observation des baleines et dauphins à Mirissa',
  description:
  'Partez pour une sortie inoubliable d’observation des baleines et dauphins à Mirissa, l’un des meilleurs spots au monde. Sur l’océan Indien, guettez baleines bleues, cachalots et bancs de dauphins joueurs.',
- },
- {
- type: 'Snorkeling',
- title: 'Snorkeling à Mirissa',
- description:
- 'Découvrez en snorkeling les eaux cristallines de Mirissa, ses coraux colorés et ses poissons tropicaux.',
  },
  {
  type: 'Snorkeling',
@@ -1526,9 +1509,9 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Hébergement',
- title: 'Mandara Resort Hotel',
+ title: 'Randiya Sea View Hotel',
  description:
- 'Nuit confortable au Mandara Resort Hotel ou un hôtel de plage similaire à Mirissa, petit déjeuner et dîner inclus.',
+ 'Nuit confortable au Randiya Sea View Hotel ou un hôtel de plage similaire à Mirissa, petit déjeuner et dîner inclus.',
  extra: ['Hôtel 4 étoiles (premium)', 'Petit déjeuner inclus', 'Salle de bain privée', 'Dîner inclus'],
  },
  ],
@@ -1749,24 +1732,27 @@ export const TOUR7: TourContent = {
         },
       ],
     },
-    title: 'Tour privato in Sri Lanka di 7 giorni | Wilpattu, Sigiriya, Kandy, Ella e Yala',
+    title: 'Tour privato in Sri Lanka di 7 giorni',
     description:
-      'Tour privato di 7 giorni in Sri Lanka con autista: safari a Wilpattu, Sigiriya, Kandy, Ella, Yala e costa. Prenota direttamente, preventivo gratuito.',
+      'Tour privato di 7 giorni in Sri Lanka con autista: safari a Wilpattu, Sigiriya, Kandy, treno di Ella e spiaggia di Mirissa. Prenota direttamente, preventivo gratuito.',
     duration: '7 giorni',
     persons: '20 persone',
     tourType: 'Tour completo',
     overview:
-      'Organizziamo per voi la vacanza perfetta sull’«isola paradiso», lo Sri Lanka. Il nostro pacchetto di 7 giorni (6 notti) unisce tutte le attrazioni famose a esperienze rare tipiche di Sundown Tours, con sistemazione nei migliori hotel 4 stelle con colazione e cena. Safari a Yala, Sigiriya, il Nine Arch Bridge di Ella, il treno di Ella, il Tempio del Dente a Kandy, la cascata di Ramboda, la salita al Little Adam’s Peak, Nuwara Eliya, il Forte di Galle e un giro in barca sul fiume Bentota sono solo alcune delle attrazioni. In tutto visiterete 28 attrazioni in 10 distretti, con trasporto privato.',
+      'Questo tour privato di 7 giorni e 6 notti attraversa il Triangolo Culturale, gli altopiani e la costa sud. Viaggiate in un veicolo climatizzato con il vostro autista di lingua inglese e dormite in hotel 4 stelle con colazione e cena. Il biglietto del treno di Ella è incluso nel prezzo, secondo disponibilità. Preferite Yala? Scegliete il Piano B, sempre di 7 giorni e allo stesso prezzo.',
     includes: PACKAGE_INCLUDES.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
-      'Un tour di sette giorni in Sri Lanka è l’itinerario classico per chi visita l’isola per la prima volta. In una settimana si attraversano il Triangolo culturale, le colline del tè, i territori dei leopardi e la costa sud, senza spostamenti inutili. Sundown Tours ha creato questo percorso privato per coppie, famiglie e piccoli gruppi: safari a Wilpattu, vita di villaggio e raduni di elefanti vicino a Sigiriya, salita al Lion Rock e riti al Tempio del Dente a Kandy, treno panoramico verso Ella, Nine Arch Bridge e Little Adam’s Peak, safari in jeep a Yala, Forte di Galle UNESCO ed esperienze fluviali prima della partenza. L’autista di lingua inglese guida in un veicolo privato climatizzato con chilometraggio illimitato. Sistemazione in hotel 4 stelle con colazione e cena, personalizzabile su richiesta.',
+      'Scoprite lo Sri Lanka in una settimana con autista e veicolo privati. Si parte con un safari a Wilpattu, poi si cercano gli elefanti vicino a Sigiriya, si sale sulla Roccia del Leone e si visita il Tempio del Dente a Kandy. Il treno attraversa le colline del tè fino a Ella, con il ponte Nine Arch e Little Adam’s Peak, e il viaggio finisce sul mare a Mirissa. Hotel, ritmo e soste si adattano a voi.',
     highlights: [
-      '28 tappe selezionate in 10 distretti in 7 giorni con autista privato e chilometraggio illimitato',
-      'Safari Wilpattu, Sigiriya, Tempio del Dente a Kandy e viste in treno sulle colline di Ella',
-      'Safari leopardi ed elefanti a Yala in jeep 4x4 privata',
-      'Mezza pensione in hotel 4 stelle selezionati',
-      'Extra Sundown: cucina di villaggio, ayurveda, tramonto a Pidurangala e mangrovie del fiume Madu',
+      'Safari nel Parco Nazionale di Wilpattu',
+      'Safari degli elefanti a Kaudulla o Minneriya',
+      'Fortezza di Sigiriya e tramonto a Pidurangala',
+      'Tempio del Dente del Buddha a Kandy',
+      'Treno da Nanu Oya a Ella, biglietto incluso secondo disponibilità',
+      'Ponte Nine Arch, Little Adam’s Peak e cascate di Ravana',
+      'Due notti a Mirissa con avvistamento balene opzionale',
+      'Safari in barca sul Madu River l’ultimo giorno',
     ],
     whoIsFor:
       'Ideale per chi visita l’isola per la prima volta, famiglie con adolescenti e coppie che vogliono cultura, fauna e paesaggi in una settimana senza guidare. Fitness moderata per le salite; ritmo adattabile per anziani.',
@@ -1774,16 +1760,16 @@ export const TOUR7: TourContent = {
       'Tutto l’anno; dicembre a aprile offre il clima più secco sulla costa ovest e sud e accesso affidabile a Yala. Maggio a settembre conviene al Triangolo culturale; adattiamo i parchi safari stagionalmente.',
     faq: [
       {
-        q: 'Quante notti in hotel sono incluse nel tour di 7 giorni?',
-        a: 'Il pacchetto copre 6 notti in hotel 4 stelle con colazione e cena. Alloggio e pasti dell’autista sono inclusi; ingressi e pranzi restano a carico del viaggiatore.',
+        q: 'Cosa comprende il prezzo del tour di 7 giorni?',
+        a: 'Il prezzo comprende 6 notti in hotel 4 stelle con colazione e cena, un veicolo privato con autista di lingua inglese, trasferimenti aeroportuali, carburante, parcheggi, pedaggi, acqua in bottiglia e il biglietto del treno di Ella. Pranzi e ingressi sono esclusi. Quando prenotiamo noi gli hotel, alloggio e pasti dell’autista sono già compresi.',
       },
       {
-        q: 'Possiamo personalizzare il safari Wilpattu o sostituire Yala con un altro parco?',
-        a: 'Sì. Gli itinerari faunistici variano per stagione: Minneriya, Kaudulla o Udawalawe sono alternative. Comunicate le priorità alla prenotazione.',
+        q: 'Questo tour visita il Parco Nazionale di Yala?',
+        a: 'Il Piano A visita il Parco Nazionale di Wilpattu. Se preferite Yala, scegliete il Piano B, sempre di 7 giorni e allo stesso prezzo.',
       },
       {
         q: 'Il viaggio in treno a Ella è incluso nel prezzo?',
-        a: 'Il tratto iconico fa parte del programma; i biglietti non sono nel prezzo base, ma la guida organizza classe e orario migliori.',
+        a: 'Sì. Il biglietto del treno di Ella è incluso nel prezzo del tour. I posti dipendono dalla disponibilità, quindi consigliamo di prenotare presto.',
       },
       {
         q: 'Quale livello di forma per Sigiriya e Little Adam’s Peak?',
@@ -1916,10 +1902,10 @@ export const TOUR7: TourContent = {
               'Sosta alla cascata di Ramboda (circa 109 m) vicino a Pussellawa, tra piantagioni di tè e verde rigoglioso, una pausa panoramica rinfrescante negli altopiani.',
           },
           {
-            type: 'Tour della città',
-            title: 'Nine Arch Bridge',
+            type: 'Viaggio in treno',
+            title: 'Treno panoramico da Nanu Oya a Ella',
             description:
-              'Visitate il celebre Nine Arch Bridge di Ella, costruito interamente in pietra e mattoni, tra piantagioni di tè e giungla. Con un po’ di fortuna un treno lo attraversa, uno scatto perfetto.',
+              'Salite sul treno a Nanu Oya e viaggiate tra piantagioni di tè, montagne nebbiose e gallerie fino a Ella, su una delle tratte più belle al mondo. Il vostro autista vi aspetta a Ella. Il biglietto è incluso, secondo disponibilità.',
           },
           {
             type: 'Tour della città',
@@ -1939,10 +1925,10 @@ export const TOUR7: TourContent = {
         title: 'Ella, Mirissa',
         activities: [
           {
-            type: 'Viaggio in treno',
-            title: 'Viaggio in treno a Ella',
+            type: 'Tour della città',
+            title: 'Nine Arch Bridge',
             description:
-              'Vivete il celebre viaggio in treno di Ella, uno dei più belli al mondo, tra piantagioni di tè, montagne nebbiose, gallerie e cascate, con panorami spettacolari.',
+              'Visitate il celebre Nine Arch Bridge di Ella, costruito interamente in pietra e mattoni, tra piantagioni di tè e giungla. Con un po’ di fortuna un treno lo attraversa, uno scatto perfetto.',
           },
           {
             type: 'Punto panoramico',
@@ -1958,7 +1944,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Pernottamento a Mirissa.',
             extra: ['Colazione e cena incluse', 'Hotel 4 stelle'],
           },
@@ -1972,12 +1958,6 @@ export const TOUR7: TourContent = {
             title: 'Avvistamento di balene e delfini a Mirissa',
             description:
               'Partite per un’indimenticabile escursione di avvistamento di balene e delfini a Mirissa, uno dei migliori spot al mondo. Sull’Oceano Indiano cercate balenottere azzurre, capodogli e branchi di delfini giocosi.',
-          },
-          {
-            type: 'Snorkeling',
-            title: 'Snorkeling a Mirissa',
-            description:
-              'Scoprite con lo snorkeling le acque cristalline di Mirissa, i coralli colorati e i pesci tropicali della barriera.',
           },
           {
             type: 'Snorkeling',
@@ -1999,9 +1979,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Sistemazione',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Comodo pernottamento al Mandara Resort Hotel o hotel fronte spiaggia simile a Mirissa, con colazione e cena.',
+              'Comodo pernottamento al Randiya Sea View Hotel o hotel fronte spiaggia simile a Mirissa, con colazione e cena.',
             extra: ['Hotel 4 stelle (premium)', 'Colazione inclusa', 'Bagno privato', 'Cena inclusa'],
           },
         ],
@@ -2222,24 +2202,27 @@ export const TOUR7: TourContent = {
         },
       ],
     },
-    title: 'Tour privado por Sri Lanka de 7 días | Wilpattu, Sigiriya, Kandy, Ella y Yala',
+    title: 'Tour privado por Sri Lanka de 7 días',
     description:
-      'Tour privado de 7 días por Sri Lanka con conductor: safari en Wilpattu, Sigiriya, Kandy, Ella, Yala y costa. Reserve directo, presupuesto gratis.',
+      'Tour privado de 7 días por Sri Lanka con conductor: safari en Wilpattu, Sigiriya, Kandy, tren de Ella y playa de Mirissa. Reserve directo, presupuesto gratis.',
     duration: '7 días',
     persons: '20 personas',
     tourType: 'Circuito',
     overview:
-      'Organizamos para usted las vacaciones perfectas en la «isla paraíso», Sri Lanka. Nuestro paquete de 7 días (6 noches) reúne todas las atracciones famosas y experiencias singulares propias de Sundown Tours, con alojamiento en los mejores hoteles de 4 estrellas con desayuno y cena. Safari en Yala, Sigiriya, el Nine Arch Bridge de Ella, el tren de Ella, el Templo del Diente en Kandy, la cascada de Ramboda, la subida al Little Adam’s Peak, Nuwara Eliya, el Fuerte de Galle y un paseo en barco por el río Bentota son solo algunas. En total visitará 28 lugares en 10 distritos, con transporte privado.',
+      'Este tour privado de 7 días y 6 noches recorre el Triángulo Cultural, las tierras altas y la costa sur. Viaja en un vehículo con aire acondicionado con su propio conductor de habla inglesa y duerme en hoteles de 4 estrellas con desayuno y cena. El billete del tren de Ella está incluido en el precio, según disponibilidad. ¿Prefiere Yala? Elija el Plan B, también de 7 días y al mismo precio.',
     includes: PACKAGE_INCLUDES.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
-      'Un tour de siete días por Sri Lanka es el itinerario de referencia para quienes visitan la isla por primera vez. En una semana se recorre el Triángulo Cultural, las montañas del té, territorio de leopardos y la costa sur, sin desplazamientos innecesarios. Sundown Tours diseñó esta ruta privada para parejas, familias y grupos pequeños: safari en Wilpattu, vida rural y reuniones de elefantes cerca de Sigiriya, ascenso al Lion Rock y rituales en el Templo del Diente en Kandy, tren panorámico a Ella, Nine Arch Bridge y Little Adam\'s Peak, safari en jeep en Yala, Fuerte de Galle UNESCO y experiencias fluviales antes de la salida. Su chofer de habla inglesa conduce un vehículo privado con aire acondicionado y kilometraje ilimitado. Alojamiento en hoteles 4 estrellas con desayuno y cena, adaptable bajo petición.',
+      'Conozca Sri Lanka en una semana con conductor y vehículo privados. Empiece con un safari en Wilpattu, busque elefantes cerca de Sigiriya, suba a la Roca del León y visite el Templo del Diente en Kandy. Después cruce las colinas del té en tren hasta Ella, con el puente Nine Arch y Little Adam’s Peak, y termine junto al mar en Mirissa. Los hoteles, el ritmo y las paradas se adaptan a usted.',
     highlights: [
-      '28 paradas seleccionadas en 10 distritos en 7 días con chofer privado y kilometraje ilimitado',
-      'Safari Wilpattu, Sigiriya, Templo del Diente en Kandy y vistas en tren en las colinas de Ella',
-      'Safari de leopardos y elefantes en Yala en jeep 4x4 privado',
-      'Media pensión en hoteles 4 estrellas cuidadosamente elegidos',
-      'Extras Sundown: cocina de aldea, ayurveda, atardecer en Pidurangala y manglares del río Madu',
+      'Safari en el Parque Nacional de Wilpattu',
+      'Safari de elefantes en Kaudulla o Minneriya',
+      'Fortaleza de Sigiriya y atardecer en Pidurangala',
+      'Templo del Diente de Buda en Kandy',
+      'Tren de Nanu Oya a Ella, billete incluido según disponibilidad',
+      'Puente Nine Arch, Little Adam’s Peak y cascadas de Ravana',
+      'Dos noches en Mirissa con avistamiento de ballenas opcional',
+      'Safari en barco por el Madu River el último día',
     ],
     whoIsFor:
       'Ideal para primerizos, familias con adolescentes y parejas que buscan cultura, fauna y paisajes en una semana sin conducir. Forma física moderada para las subidas; ritmo adaptable para personas mayores.',
@@ -2247,16 +2230,16 @@ export const TOUR7: TourContent = {
       'Todo el año; diciembre a abril ofrece el clima más seco en las costas oeste y sur y acceso fiable a Yala. Mayo a septiembre conviene al Triángulo Cultural; adaptamos parques safari según temporada.',
     faq: [
       {
-        q: '¿Cuántas noches de hotel incluye el tour de 7 días?',
-        a: 'El paquete cubre 6 noches en hoteles 4 estrellas con desayuno y cena. Alojamiento y comidas del chofer incluidos; entradas y almuerzos corren por su cuenta.',
+        q: '¿Qué incluye el precio del tour de 7 días?',
+        a: 'El precio incluye 6 noches en hoteles de 4 estrellas con desayuno y cena, vehículo privado con conductor de habla inglesa, traslados al aeropuerto, combustible, aparcamiento, peajes, agua embotellada y el billete del tren de Ella. Los almuerzos y las entradas van aparte. Cuando reservamos nosotros los hoteles, el alojamiento y las comidas del conductor ya están cubiertos.',
       },
       {
-        q: '¿Podemos personalizar el safari Wilpattu o cambiar Yala por otro parque?',
-        a: 'Sí. Las rutas de fauna varían por temporada: Minneriya, Kaudulla o Udawalawe son alternativas. Indique sus prioridades al reservar.',
+        q: '¿Este tour visita el Parque Nacional de Yala?',
+        a: 'El Plan A visita el Parque Nacional de Wilpattu. Si prefiere Yala, elija el Plan B, también de 7 días y al mismo precio.',
       },
       {
         q: '¿El tren panorámico en Ella está incluido en el precio?',
-        a: 'El tramo icónico forma parte del itinerario; los billetes no están en el precio base, pero la guía organiza la mejor clase y horario.',
+        a: 'Sí. El billete del tren de Ella está incluido en el precio del tour. Las plazas dependen de la disponibilidad, por eso recomendamos reservar pronto.',
       },
       {
         q: '¿Qué nivel de forma se necesita para Sigiriya y Little Adam\'s Peak?',
@@ -2389,10 +2372,10 @@ export const TOUR7: TourContent = {
               'Parada en la cascada de Ramboda (unos 109 m) cerca de Pussellawa, entre plantaciones de té y vegetación, una pausa panorámica refrescante en las tierras altas.',
           },
           {
-            type: 'Tour por la ciudad',
-            title: 'Nine Arch Bridge',
+            type: 'Viaje en tren',
+            title: 'Tren panorámico de Nanu Oya a Ella',
             description:
-              'Visite el famoso Nine Arch Bridge de Ella, construido totalmente en piedra y ladrillo, entre plantaciones de té y jungla. Con suerte, un tren lo cruza, una foto perfecta.',
+              'Suba al tren en Nanu Oya y viaje entre plantaciones de té, montañas neblinosas y túneles hasta Ella, en uno de los trayectos más bonitos del mundo. Su conductor le espera en Ella. El billete está incluido, según disponibilidad.',
           },
           {
             type: 'Tour por la ciudad',
@@ -2412,10 +2395,10 @@ export const TOUR7: TourContent = {
         title: 'Ella, Mirissa',
         activities: [
           {
-            type: 'Viaje en tren',
-            title: 'Viaje en tren por Ella',
+            type: 'Tour por la ciudad',
+            title: 'Nine Arch Bridge',
             description:
-              'Viva el famoso viaje en tren de Ella, uno de los más bonitos del mundo, entre plantaciones de té, montañas neblinosas, túneles y cascadas, con panorámicas espectaculares.',
+              'Visite el famoso Nine Arch Bridge de Ella, construido totalmente en piedra y ladrillo, entre plantaciones de té y jungla. Con suerte, un tren lo cruza, una foto perfecta.',
           },
           {
             type: 'Mirador',
@@ -2431,7 +2414,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Noche en Mirissa.',
             extra: ['Desayuno y cena incluidos', 'Hotel 4 estrellas'],
           },
@@ -2445,12 +2428,6 @@ export const TOUR7: TourContent = {
             title: 'Avistamiento de ballenas y delfines en Mirissa',
             description:
               'Salga a un inolvidable avistamiento de ballenas y delfines en Mirissa, uno de los mejores lugares del mundo. En el océano Índico busca ballenas azules, cachalotes y bancos de delfines juguetones.',
-          },
-          {
-            type: 'Snorkel',
-            title: 'Snorkel en Mirissa',
-            description:
-              'Descubra con snorkel las aguas cristalinas de Mirissa, sus corales coloridos y sus peces tropicales.',
           },
           {
             type: 'Snorkel',
@@ -2472,9 +2449,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Alojamiento',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Cómoda noche en el Mandara Resort Hotel o un hotel frente al mar similar en Mirissa, con desayuno y cena.',
+              'Cómoda noche en el Randiya Sea View Hotel o un hotel frente al mar similar en Mirissa, con desayuno y cena.',
             extra: ['Hotel 4 estrellas (premium)', 'Desayuno incluido', 'Baño privado', 'Cena incluida'],
           },
         ],
@@ -2695,41 +2672,44 @@ export const TOUR7: TourContent = {
         },
       ],
     },
- title: 'Prywatna wycieczka objazdowa po Sri Lance 7 dni | Wilpattu, Sigiriya, Kandy, Ella i Yala',
+ title: 'Prywatna wycieczka objazdowa po Sri Lance 7 dni',
  description:
- 'Prywatna wycieczka po Sri Lance na 7 dni z kierowcą: safari w Wilpattu, Sigiriya, Kandy, Ella, Yala i wybrzeże. Rezerwacja bezpośrednia, bezpłatna wycena.',
+ 'Prywatna wycieczka po Sri Lance na 7 dni z kierowcą: safari w Wilpattu, Sigiriya, Kandy, pociąg do Elli i plaża w Mirissie. Rezerwacja bezpośrednia, bezpłatna wycena.',
  duration: '7 dni',
  persons: '20 osób',
  tourType: 'Wycieczka objazdowa',
  overview:
- 'Organizujemy dla Państwa idealny urlop na „rajskiej wyspie” Sri Lance. Nasz siedmiodniowy pakiet (6 nocy) łączy wszystkie słynne atrakcje z niezwykłymi przeżyciami typowymi dla Sundown Tours, z zakwaterowaniem w najlepszych hotelach czterogwiazdkowych ze śniadaniem i kolacją. Safari w Yali, Sigiriya, most Nine Arch w Elli, przejazd pociągiem do Elli, Świątynia Zęba w Kandy, wodospad Ramboda, wejście na Little Adam’s Peak, Nuwara Eliya, Fort Galle i rejs po rzece Bentota to tylko niektóre z nich. Łącznie odwiedzą Państwo 28 atrakcji w 10 dystryktach, korzystając z prywatnego transportu.',
+ 'Ta prywatna wycieczka na 7 dni i 6 nocy prowadzi przez Trójkąt Kulturowy, wyżyny i południowe wybrzeże. Podróżują Państwo klimatyzowanym pojazdem z własnym anglojęzycznym kierowcą i nocują w hotelach czterogwiazdkowych ze śniadaniem i kolacją. Bilet na pociąg do Elli jest wliczony w cenę, w zależności od dostępności. Wolą Państwo Yalę? Prosimy wybrać Plan B, również na 7 dni i w tej samej cenie.',
  includes: PACKAGE_INCLUDES.pl,
  excludes: PACKAGE_EXCLUDES.pl,
  seoIntro:
- 'Siedmiodniowa wycieczka po Sri Lance to klasyczny program dla osób odwiedzających wyspę po raz pierwszy. W tydzień przemierzają Państwo Trójkąt Kulturowy, mgliste regiony herbaciane, terytoria lampartów i południowe wybrzeże bez zbędnych objazdów. Sundown Tours stworzyło tę prywatną trasę dla par, rodzin i małych grup. W programie są: safari w Wilpattu, życie wioski i zgromadzenia słoni przy Sigiriya, wspinaczka na Lion Rock i rytuały w Świątyni Zęba w Kandy, panoramiczny przejazd pociągiem do Elli, most Nine Arch Bridge i Little Adam’s Peak, safari jeepem w Yali, twierdza Galle wpisana na listę UNESCO oraz doświadczenia rzeczne przed wyjazdem. Anglojęzyczny kierowca prowadzi klimatyzowany pojazd prywatny z nielimitowanym przebiegiem. Zakwaterowanie w hotelach czterogwiazdkowych ze śniadaniem i kolacją można dostosować na życzenie.',
+ 'Poznaj Sri Lankę w tydzień z prywatnym kierowcą i pojazdem. Zaczynamy od safari w Wilpattu, szukamy słoni w okolicach Sigiriyi, wchodzimy na Lwią Skałę i odwiedzamy Świątynię Zęba Buddy w Kandy. Potem pociąg wiezie przez herbaciane wzgórza do Elli, gdzie czekają most Nine Arch i Little Adam’s Peak, a podróż kończy się nad morzem w Mirissie. Hotele, tempo i przystanki można dopasować.',
  highlights: [
- '28 wybranych przystanków w 10 dystryktach w 7 dni z prywatnym kierowcą i nielimitowanym przebiegiem',
- 'Safari Wilpattu, Sigiriya, Świątynia Zęba w Kandy i widoki z pociągu w regionie Ella',
- 'Safari w poszukiwaniu lampartów i słoni w Yali w prywatnym jeepie 4x4',
- 'Śniadanie i kolacja w starannie dobranych hotelach czterogwiazdkowych',
- 'Dodatki Sundown: gotowanie wiejskie, ajurweda, zachód słońca na Pidurangali i namorzyny rzeki Madu',
- ],
+      'Safari w Parku Narodowym Wilpattu',
+      'Safari ze słoniami w Kaudulla lub Minneriya',
+      'Forteca Sigiriya i zachód słońca na Pidurangala',
+      'Świątynia Zęba Buddy w Kandy',
+      'Pociąg z Nanu Oya do Elli, bilet w cenie w zależności od dostępności',
+      'Most Nine Arch, Little Adam’s Peak i wodospady Ravana',
+      'Dwie noce w Mirissie z opcjonalną obserwacją wielorybów',
+      'Safari łodzią po Madu River ostatniego dnia',
+    ],
  whoIsFor:
  'Idealne dla osób odwiedzających wyspę po raz pierwszy, rodzin z nastolatkami i par, które chcą w tydzień poznać kulturę, przyrodę i krajobrazy bez samodzielnej jazdy. Umiarkowana kondycja przydaje się przy wspinaczkach; tempo dostosowujemy dla seniorów.',
  bestTimeNote:
  'Przez cały rok. Od grudnia do kwietnia pogoda na wybrzeżu zachodnim i południowym jest najsuchsza, a dostęp do Yali pewny. Od maja do września trasa najlepiej pasuje do Trójkąta Kulturowego; parki safari dobieramy sezonowo.',
  faq: [
  {
- q: 'Ile noclegów w hotelu obejmuje siedmiodniowa wycieczka?',
- a: 'Pakiet obejmuje 6 nocy w hotelach czterogwiazdkowych ze śniadaniem i kolacją. Zakwaterowanie i posiłki kierowcy są w cenie; bilety wstępu i lunche pokrywają Państwo we własnym zakresie.',
+ q: 'Co obejmuje cena wycieczki na 7 dni?',
+ a: 'Cena obejmuje 6 nocy w hotelach czterogwiazdkowych ze śniadaniem i kolacją, prywatny pojazd z anglojęzycznym kierowcą, transfery lotniskowe, paliwo, parking, opłaty drogowe, wodę butelkowaną i bilet na pociąg do Elli. Lunche i bilety wstępu są dodatkowo płatne. Gdy to my rezerwujemy hotele, nocleg i posiłki kierowcy są już w cenie.',
  },
  {
- q: 'Czy można dostosować safari Wilpattu lub zamienić Yala na inny park?',
- a: 'Tak. Trasy safari zależą od sezonu; Minneriya i Kaudulla lub Udawalawe to alternatywy. Prosimy podać swoje priorytety przy rezerwacji.',
+ q: 'Czy ta wycieczka obejmuje Park Narodowy Yala?',
+ a: 'Plan A obejmuje Park Narodowy Wilpattu. Jeśli wolą Państwo Yalę, prosimy wybrać Plan B, również na 7 dni i w tej samej cenie.',
  },
  {
  q: 'Czy panoramiczny pociąg w Elli jest w cenie?',
- a: 'Ten słynny odcinek jest w programie; bilety nie wchodzą w cenę bazową, ale kierowca przewodnik zorganizuje najlepszą klasę i termin.',
+ a: 'Tak. Bilet na pociąg w Elli jest wliczony w cenę wycieczki. Miejsca zależą od dostępności, dlatego zalecamy wczesną rezerwację.',
  },
  {
  q: 'Jaka kondycja jest potrzebna na Sigiriyę i Little Adam’s Peak?',
@@ -2862,10 +2842,10 @@ export const TOUR7: TourContent = {
  'Postój przy wodospadzie Ramboda (ok. 109 m) koło Pussellawy, wśród plantacji herbaty i bujnej zieleni, odświeżająca panoramiczna przerwa na wyżynach.',
  },
  {
- type: 'Zwiedzanie miasta',
- title: 'Nine Arch Bridge',
+ type: 'Przejazd pociągiem',
+ title: 'Widokowy pociąg z Nanu Oya do Elli',
  description:
- 'Zobacz słynny most Nine Arch w Elli, zbudowany w całości z kamienia i cegły, wśród plantacji herbaty i dżungli. Przy odrobinie szczęścia przejedzie przez niego pociąg, idealne ujęcie.',
+ 'Wsiądź do pociągu w Nanu Oya i jedź wśród plantacji herbaty, mglistych gór i tuneli do Elli, jedną z najpiękniejszych tras kolejowych na świecie. Kierowca czeka na Ciebie w Elli. Bilet jest w cenie, w zależności od dostępności.',
  },
  {
  type: 'Zwiedzanie miasta',
@@ -2885,10 +2865,10 @@ export const TOUR7: TourContent = {
  title: 'Ella, Mirissa',
  activities: [
  {
- type: 'Przejazd pociągiem',
- title: 'Przejazd pociągiem przez Ellę',
+ type: 'Zwiedzanie miasta',
+ title: 'Nine Arch Bridge',
  description:
- 'Przeżyj słynny przejazd pociągiem przez Ellę, jeden z najpiękniejszych na świecie, wśród plantacji herbaty, mglistych gór, tuneli i wodospadów, z zapierającymi dech widokami.',
+ 'Zobacz słynny most Nine Arch w Elli, zbudowany w całości z kamienia i cegły, wśród plantacji herbaty i dżungli. Przy odrobinie szczęścia przejedzie przez niego pociąg, idealne ujęcie.',
  },
  {
  type: 'Punkt widokowy',
@@ -2904,7 +2884,7 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Mandara Resort Hotel',
+ title: 'Randiya Sea View Hotel',
  description: 'Nocleg w Mirissie.',
  extra: ['Śniadanie i kolacja w cenie', 'Hotel 4 gwiazdki'],
  },
@@ -2918,12 +2898,6 @@ export const TOUR7: TourContent = {
  title: 'Obserwacja wielorybów i delfinów w Mirissie',
  description:
  'Wyrusz na niezapomnianą obserwację wielorybów i delfinów w Mirissie, jednym z najlepszych miejsc na świecie. Na Oceanie Indyjskim wypatruj płetwali błękitnych, kaszalotów i stąd figlarnych delfinów.',
- },
- {
- type: 'Snorkeling',
- title: 'Snorkeling w Mirissie',
- description:
- 'Odkryj podczas snorkelingu krystaliczne wody Mirissy, kolorowe koralowce i tropikalne ryby rafowe.',
  },
  {
  type: 'Snorkeling',
@@ -2945,9 +2919,9 @@ export const TOUR7: TourContent = {
  },
  {
  type: 'Nocleg',
- title: 'Mandara Resort Hotel',
+ title: 'Randiya Sea View Hotel',
  description:
- 'Wygodny nocleg w Mandara Resort Hotel lub podobnym hotelu przy plaży w Mirissie, ze śniadaniem i kolacją.',
+ 'Wygodny nocleg w Randiya Sea View Hotel lub podobnym hotelu przy plaży w Mirissie, ze śniadaniem i kolacją.',
  extra: ['Hotel czterogwiazdkowy (premium)', 'Śniadanie w cenie', 'Prywatna łazienka', 'Kolacja w cenie'],
  },
  ],
@@ -3168,24 +3142,27 @@ export const TOUR7: TourContent = {
         },
       ],
     },
-    title: 'Частный тур по Шри Ланке на 7 дней | Вилпатту, Сигирия, Канди, Элла и Яла',
+    title: 'Частный тур по Шри Ланке на 7 дней',
     description:
-      'Частный тур по Шри Ланке на 7 дней с водителем: сафари в Вилпатту, Сигирия, Канди, Элла, Яла и побережье. Бронь напрямую, расчёт бесплатно.',
+      'Частный тур по Шри Ланке на 7 дней с водителем: сафари в Вилпатту, Сигирия, Канди, поезд в Эллу и пляж в Мириссе. Бронь напрямую, расчёт бесплатно.',
     duration: '7 дней',
     persons: '20 человек',
     tourType: 'Обзорный тур',
     overview:
-      'Мы организуем для вас идеальный отдых на «райском острове» Шри Ланка. Наш семидневный пакет (6 ночей) объединяет все знаменитые достопримечательности и редкие впечатления, характерные для Sundown Tours, с проживанием в лучших отелях категории 4 звезды с завтраком и ужином. Сафари в Яле, Сигирия, мост Девяти Арок в Элле, поездка на поезде в Эллу, Храм Зуба Будды в Канди, водопад Рамбода, восхождение на Малый пик Адама, Нувара Элия, форт Галле и прогулка по реке Бентота: это лишь часть программы. Всего вы посетите 28 достопримечательностей в 10 округах на частном транспорте.',
+      'Этот частный тур на 7 дней и 6 ночей проходит через Культурный треугольник, горный край и южное побережье. Вы путешествуете на автомобиле с кондиционером с личным англоговорящим водителем и живёте в отелях 4 звезды с завтраком и ужином. Билет на поезд в Эллу включён в стоимость при наличии мест. Хотите в Ялу? Выберите План B, тоже на 7 дней и по той же цене.',
     includes: PACKAGE_INCLUDES.ru,
     excludes: PACKAGE_EXCLUDES.ru,
     seoIntro:
-      'Семидневный тур по Шри Ланке это классический маршрут для первого визита. За неделю вы проедете Культурный треугольник, чайные горы, земли леопардов и южное побережье без лишних объездов. Sundown Tours создала этот частный маршрут для пар, семей и небольших групп: сафари в Вилпатту, деревенская жизнь и слоновьи стада у Сигирии, восхождение на Львиную скалу и ритуалы в Храме Зуба в Канди, живописный поезд в Элле, мост Девяти Арок и Малый пик Адама, сафари на джипе в Яле, форт Галле, объект ЮНЕСКО и речные впечатления перед отъездом. Англоговорящий шофёр ведёт кондиционированный автомобиль с неограниченным пробегом. Размещение в отелях категории 4 звезды с завтраком и ужином, настраивается по запросу.',
+      'Познакомьтесь со Шри Ланкой за неделю с личным водителем и автомобилем. Начните с сафари в Вилпатту, поищите слонов рядом с Сигирией, поднимитесь на Львиную скалу и посетите Храм Зуба Будды в Канди. Затем поезд провезёт вас через чайные холмы в Эллу к мосту Девяти Арок и Малому пику Адама, а завершится поездка у моря в Мириссе. Отели, темп и остановки можно изменить под вас.',
     highlights: [
-      '28 отобранных остановок в 10 округах за 7 дней с частным шофёром и неограниченным пробегом',
-      'Safari Вилпатту, Сигирия, Храм Зуба в Канди и виды из поезда в горах Элла',
-      'Сафари на леопардов и слонов в Яле на частном джипе 4x4',
-      'Завтрак и ужин в тщательно отобранных отелях категории 4 звезды',
-      'Бонусы Sundown: деревенская кухня, аюрведа, закат на Пидурангалу и мангровые заросли Маду',
+      'Сафари в национальном парке Вилпатту',
+      'Сафари со слонами в Каудулле или Миннерии',
+      'Крепость Сигирия и закат на Пидурангале',
+      'Храм Зуба Будды в Канди',
+      'Поезд из Нану Ойя в Эллу, билет включён при наличии мест',
+      'Мост Девяти Арок, Малый пик Адама и водопад Равана',
+      'Две ночи в Мириссе, наблюдение за китами по желанию',
+      'Сафари на лодке по реке Маду в последний день',
     ],
     whoIsFor:
       'Идеально для первого визита, семей с подростками и пар, желающих культуру, природу и пейзажи за неделю без самостоятельного вождения. Умеренная физическая форма для подъёмов; темп адаптируем для пожилых.',
@@ -3193,16 +3170,16 @@ export const TOUR7: TourContent = {
       'Круглый год; с декабря по апрель сухая погода на западном и южном побережьях и надёжный доступ к Яле. С мая по сентябрь подходит для Культурного треугольника; парки сафари подбираем по сезону.',
     faq: [
       {
-        q: 'Сколько ночей в отеле включено в семидневный тур?',
-        a: 'Пакет включает 6 ночей в отелях категории 4 звезды с завтраком и ужином. Проживание и питание водителя включены; входные билеты и обеды оплачиваются отдельно.',
+        q: 'Что входит в стоимость тура на 7 дней?',
+        a: 'В стоимость входят 6 ночей в отелях 4 звезды с завтраком и ужином, частный автомобиль с англоговорящим водителем, трансферы из аэропорта и обратно, топливо, парковка, дорожные сборы, вода в бутылках и билет на поезд в Эллу. Обеды и входные билеты оплачиваются отдельно. Если отели бронируем мы, проживание и питание водителя уже включены.',
       },
       {
-        q: 'Можно ли изменить safari Вилпатту или заменить Яла другим парком?',
-        a: 'Да. Маршруты зависят от сезона: Миннерия, Каудулла или Удавалаве служат альтернативами. Укажите приоритеты при бронировании.',
+        q: 'Посещает ли этот тур национальный парк Яла?',
+        a: 'План A включает национальный парк Вилпатту. Если вы предпочитаете Ялу, выберите План B, тоже на 7 дней и по той же цене.',
       },
       {
         q: 'Включён ли живописный поезд в Элле в цену?',
-        a: 'Знаменитый участок входит в программу; билеты не включены в базовую цену, но гид организует лучший класс и время.',
+        a: 'Да. Билет на поезд в Элле включён в стоимость тура. Места зависят от наличия, поэтому советуем бронировать заранее.',
       },
       {
         q: 'Какая физическая форма нужна для Сигирии и Малый пик Адама?',
@@ -3335,10 +3312,10 @@ export const TOUR7: TourContent = {
               'Остановка у водопада Рамбода (около 109 м) близ Пусселлавы, среди чайных плантаций и зелени освежающая панорамная пауза в горах.',
           },
           {
-            type: 'Обзор города',
-            title: 'Мост Девяти Арок',
+            type: 'Поездка на поезде',
+            title: 'Поезд из Нану Ойя в Эллу',
             description:
-              'Посетите знаменитый мост Девяти Арок в Элле, целиком из камня и кирпича, среди чайных плантаций и джунглей. Если повезёт, по нему проедет поезд идеальный кадр.',
+              'Сядьте на поезд в Нану Ойя и проедьте мимо чайных плантаций, туманных гор и через тоннели до Эллы по одному из самых красивых маршрутов в мире. Водитель встретит вас в Элле. Билет включён при наличии мест.',
           },
           {
             type: 'Обзор города',
@@ -3348,8 +3325,8 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'La Элла Breeze Hotel',
-            description: 'Ночь в La Элла Breeze Hotel или подобном, с завтраком и ужином.',
+            title: 'La Ella Breeze Hotel',
+            description: 'Ночь в La Ella Breeze Hotel или подобном, с завтраком и ужином.',
             extra: ['Отель 4 звезды (премиум)', 'Завтрак', 'Отдельная ванная', 'Ужин'],
           },
         ],
@@ -3358,10 +3335,10 @@ export const TOUR7: TourContent = {
         title: 'Элла, Мирисса',
         activities: [
           {
-            type: 'Поездка на поезде',
-            title: 'Поездка на поезде по Элле',
+            type: 'Обзор города',
+            title: 'Мост Девяти Арок',
             description:
-              'Совершите знаменитую поездку на поезде по Элле, одну из красивейших в мире среди чайных плантаций, туманных гор, тоннелей и водопадов с потрясающими видами.',
+              'Посетите знаменитый мост Девяти Арок в Элле, целиком из камня и кирпича, среди чайных плантаций и джунглей. Если повезёт, по нему проедет поезд идеальный кадр.',
           },
           {
             type: 'Смотровая площадка',
@@ -3377,7 +3354,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Ночь в Мириссе.',
             extra: ['Завтрак и ужин включены', 'Отель 4 звезды'],
           },
@@ -3391,12 +3368,6 @@ export const TOUR7: TourContent = {
             title: 'Наблюдение за китами и дельфинами в Мириссе',
             description:
               'Отправьтесь на незабываемое наблюдение за китами и дельфинами в Мириссе одном из лучших мест в мире. В Индийском океане ищите синих китов, кашалотов и стаи игривых дельфинов.',
-          },
-          {
-            type: 'Снорклинг',
-            title: 'Снорклинг в Мириссе',
-            description:
-              'Откройте во время снорклинга кристально чистые воды Мириссы, красочные кораллы и тропических рифовых рыб.',
           },
           {
             type: 'Снорклинг',
@@ -3418,9 +3389,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Проживание',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Комфортная ночь в Mandara Resort Hotel или подобном отеле у пляжа в Мириссе, с завтраком и ужином (завтрак и ужин).',
+              'Комфортная ночь в Randiya Sea View Hotel или подобном отеле у пляжа в Мириссе, с завтраком и ужином (завтрак и ужин).',
             extra: ['Отель 4 звезды (премиум)', 'Завтрак включён', 'Отдельная ванная', 'Ужин включён'],
           },
         ],
@@ -3640,24 +3611,27 @@ export const TOUR7: TourContent = {
         },
       ],
     },
-    title: 'Privérondreis van 7 dagen door Sri Lanka | Wilpattu, Sigiriya, Kandy, Ella en Yala',
+    title: 'Privérondreis van 7 dagen door Sri Lanka',
     description:
-      'Privérondreis van 7 dagen door Sri Lanka met chauffeur: safari in Wilpattu, Sigiriya, Kandy, Ella, Yala en kust. Boek rechtstreeks, gratis offerte.',
+      'Privérondreis van 7 dagen door Sri Lanka met chauffeur: safari in Wilpattu, Sigiriya, Kandy, trein naar Ella en strand in Mirissa. Boek rechtstreeks, gratis offerte.',
     duration: '7 dagen',
     persons: '20 personen',
     tourType: 'Rondreis',
     overview:
-      'Wij organiseren de vakantie waar u van droomde op Sri Lanka, het paradijselijke eiland. Ons pakket van 7 dagen en 6 nachten is zo opgezet dat u niet alleen de bekende hoogtepunten ziet, maar ook zeldzame ervaringen die typisch zijn voor Sundown Tours. U verblijft in uitstekende hotels met 4 sterren inclusief ontbijt en avondeten. Een safari in Yala, Sigiriya, de Nine Arch Bridge in Ella, de treinrit naar Ella, de Tempel van de Tand in Kandy, Ramboda Falls, de wandeling naar Little Adam’s Peak, Nuwara Eliya, het fort van Galle en een boottocht op de Bentotarivier zijn slechts enkele hoogtepunten. In totaal bezoekt u 28 bezienswaardigheden in 10 districten van Sri Lanka, met privévervoer.',
+      'Deze privérondreis van 7 dagen en 6 nachten voert door de Culturele Driehoek, het hoogland en langs de zuidkust. U reist in een voertuig met airconditioning met uw eigen Engelssprekende chauffeur en verblijft in hotels met 4 sterren, inclusief ontbijt en avondeten. Het treinkaartje naar Ella is bij de prijs inbegrepen, afhankelijk van beschikbaarheid. Gaat u liever naar Yala? Kies dan Plan B, ook 7 dagen voor dezelfde prijs.',
     includes: PACKAGE_INCLUDES.nl,
     excludes: PACKAGE_EXCLUDES.nl,
     seoIntro:
-      'Een rondreis van zeven dagen door Sri Lanka is voor een eerste bezoek de maatstaf, en dat is met reden. In een week gaat u van de oude Culturele Driehoek door het nevelige theeland naar luipaardgebied en de door palmen omzoomde zuidkust, zonder onnodig heen en weer rijden en zonder elke nacht een ander hotel. Sundown Tours heeft deze privérondreis opgezet voor stellen, gezinnen en kleine groepen die breedte en diepte willen: wilde dieren in Wilpattu aan het begin, dorpsleven en olifantenbijeenkomsten bij Sigiriya, de beklimming van de Leeuwenrots en de rituelen rond de Tandrelikwie in Kandy, uitzichten vanuit de trein naar Ella, de Nine Arch Bridge en Little Adam’s Peak, een jeepsafari in Nationaal Park Yala, en het fort van Galle, UNESCO werelderfgoed, plus een rivier en schildpadden voor het vertrek. Uw Engelssprekende chauffeurgids regelt de route, de tijdsindeling en lokale uitleg, terwijl u reist in een privévoertuig met airconditioning en een onbeperkt aantal kilometers. Het verblijf is geregeld in geselecteerde hotels met 4 sterren inclusief ontbijt en avondeten. De categorie kunnen we aanpassen, of op verzoek strandnachten toevoegen. Dit is geen gehaaste bustour. Elke dag combineert bekende monumenten met ervaringen die u zelf meemaakt, zoals een ayurvedische massage, specerijentuinen en culturele dansshows die veel andere aanbieders overslaan.',
+      'Ontdek Sri Lanka in één week met uw eigen chauffeur en voertuig. U begint met een safari in Wilpattu, zoekt olifanten bij Sigiriya, beklimt de Leeuwenrots en bezoekt de Tempel van de Tand in Kandy. Daarna rijdt u met de trein door de theeheuvels naar Ella, met de Nine Arch Bridge en Little Adam’s Peak, en sluit u af aan zee in Mirissa. Hotels, tempo en stops zijn aan te passen.',
     highlights: [
-      '28 zorgvuldig gekozen plekken in 10 districten in 7 dagen, met een privéchauffeur en een onbeperkt aantal kilometers',
-      'Safari in Wilpattu, Leeuwenrots van Sigiriya, Tempel van de Tand in Kandy en treinuitzichten in het hoogland van Ella',
-      'Safari op luipaarden en olifanten in Nationaal Park Yala in uw eigen 4x4 jeep',
-      'Verblijf met ontbijt en avondeten in zorgvuldig gekozen hotels met 4 sterren',
-      'Extra belevenissen van Sundown Tours: koken in het dorp, ayurvedisch welzijn, zonsondergang op Pidurangala en mangroven van de Madurivier',
+      'Safari in Nationaal Park Wilpattu',
+      'Olifantensafari in Kaudulla of Minneriya',
+      'Rotsfort Sigiriya en zonsondergang op Pidurangala',
+      'Tempel van de Tand in Kandy',
+      'Trein van Nanu Oya naar Ella, kaartje inbegrepen afhankelijk van beschikbaarheid',
+      'Nine Arch Bridge, Little Adam’s Peak en Ravana Falls',
+      'Twee nachten in Mirissa met optioneel walvissen kijken',
+      'Bootsafari op de Madu River op de laatste dag',
     ],
     whoIsFor:
       'Ideaal voor wie Sri Lanka voor het eerst bezoekt, voor gezinnen met tieners en voor stellen die cultuur, wilde dieren en landschap in een week willen, zonder zelf te rijden. Voor de beklimmingen en korte wandelingen is een redelijke conditie nodig. Voor senioren passen we het tempo op verzoek aan.',
@@ -3665,16 +3639,16 @@ export const TOUR7: TourContent = {
       'Het hele jaar mogelijk, maar december tot april geeft het droogste weer aan de westkust en de zuidkust en betrouwbare toegang tot Yala. Mei tot september past bij de Culturele Driehoek en uitbreidingen naar de oostkust. De safariparken stemmen we per seizoen af op de olifantenbijeenkomsten.',
     faq: [
       {
-        q: 'Hoeveel hotelnachten zijn inbegrepen in de reis van 7 dagen?',
-        a: 'Het pakket omvat 6 nachten in hotels met 4 sterren inclusief ontbijt en avondeten langs de route. Verblijf en maaltijden van de chauffeurgids zijn apart inbegrepen. Toegangsprijzen en de lunch kiest u zelf.',
+        q: 'Wat is inbegrepen in de prijs van de reis van 7 dagen?',
+        a: 'De prijs omvat 6 nachten in hotels met 4 sterren met ontbijt en avondeten, een privévoertuig met Engelssprekende chauffeur, vervoer van en naar de luchthaven, brandstof, parkeren, tol, flessenwater en het treinkaartje naar Ella. Lunch en entreegelden komen erbij. Als wij de hotels boeken, zijn verblijf en maaltijden van de chauffeur al gedekt.',
       },
       {
-        q: 'Kunnen we de safari in Wilpattu op dag 1 aanpassen of Yala ruilen voor een ander park?',
-        a: 'Ja. Routes voor wilde dieren verschillen per seizoen. We kunnen Minneriya of Kaudulla inzetten voor de olifantenbijeenkomsten, of Udawalawe als alternatief. Vertel ons bij de boeking wat u belangrijk vindt, dan stemmen we de parken en de rijtijden daarop af.',
+        q: 'Bezoekt deze reis Nationaal Park Yala?',
+        a: 'Plan A bezoekt Nationaal Park Wilpattu. Gaat u liever naar Yala, kies dan Plan B, ook 7 dagen voor dezelfde prijs.',
       },
       {
         q: 'Is de mooie treinrit in Ella in de prijs inbegrepen?',
-        a: 'Het bekende traject met de trein bij Ella hoort bij de route. De treinkaartjes voor dat stuk zitten niet in de basisprijs, maar onze gids regelt de best beschikbare klasse en het beste tijdstip voor uw groep.',
+        a: 'Ja. Het treinkaartje voor Ella is bij de reisprijs inbegrepen. Plaatsen zijn afhankelijk van beschikbaarheid, dus we raden aan vroeg te boeken.',
       },
       {
         q: 'Welke conditie is nodig voor Sigiriya en Little Adam’s Peak?',
@@ -3808,16 +3782,16 @@ export const TOUR7: TourContent = {
               'Stop bij Ramboda Falls, een van de hoogste en mooiste watervallen van Sri Lanka, in het hoogland bij Pussellawa. Omgeven door weelderig groen en theeplantages valt het water ongeveer 109 meter naar beneden. Een korte wandeling brengt u bij het uitzichtpunt voor foto’s. Het koele bergklimaat en de rust maken dit een verfrissende stop op weg door het centrale hoogland. Uw chauffeurgids vertelt over de omgeving en u heeft tijd om te genieten voordat de reis verdergaat. Een mooie pauze op de route tussen Kandy en Nuwara Eliya.',
           },
           {
-            type: 'Stadsbezoek',
-            title: 'Nine Arch Bridge',
+            type: 'Treinrit',
+            title: 'Treinrit van Nanu Oya naar Ella',
             description:
-              'Bezoek de beroemde Nine Arch Bridge in Ella, een van de meest gefotografeerde plekken van Sri Lanka. Rondom liggen weelderige theeplantages en dichte jungle. Deze indrukwekkende spoorbrug uit de koloniale tijd is geheel van steen en baksteen gebouwd, zonder staal. Een korte wandeling over schilderachtige paden brengt u bij het uitzichtpunt. Als het tijdstip meezit, ziet u een trein over de brug rijden, een fotomoment dat bijblijft. Vanaf het uitzicht bewondert u de bogen over het dal en het rustige hoogland rond de brug. Een uitstekende plek voor foto’s en een van de bekendste bezienswaardigheden van Ella.',
+              'U stapt in Nanu Oya op de trein en reist langs theeplantages, nevelige bergen en door tunnels naar Ella, over een van de mooiste spoortrajecten ter wereld. Uw chauffeur wacht u op in Ella. Het treinkaartje is inbegrepen, afhankelijk van beschikbaarheid.',
           },
           {
             type: 'Stadsbezoek',
             title: 'Avondlijke rondgang door Ella',
             description:
-              'Geniet van een rondgang door Ella, een van de charmantste plaatsen in de bergen van Sri Lanka. Rondom liggen weelderige theeplantages, glooiende heuvels en wijde berggezichten. Ella combineert natuur en ontspanning. Tijdens deze tocht bezoekt u, afhankelijk van de beschikbare tijd, bekende plekken zoals de Nine Arch Bridge, het uitzichtpunt Little Adam’s Peak en Ravana Falls. U kijkt uit over de Ella Gap en de omliggende dalen en ervaart de rust van dit bergstadje. Er is volop gelegenheid voor foto’s en licht avontuur, waardoor Ella een hoogtepunt van de reis door het hoogland is.',
+              'Geniet van een ontspannen avond in Ella, een klein bergstadje met uitzicht op de Ella Gap en de omliggende dalen. Er is tijd voor een wandeling, een café en foto’s voordat u teruggaat naar uw hotel.',
           },
           {
             type: 'Overnachting',
@@ -3831,10 +3805,10 @@ export const TOUR7: TourContent = {
         title: 'Van Ella naar Mirissa',
         activities: [
           {
-            type: 'Treinrit',
-            title: 'Treinrit door Ella',
+            type: 'Stadsbezoek',
+            title: 'Nine Arch Bridge',
             description:
-              'U maakt de beroemde treinrit door Ella, een van de mooiste spoortrajecten ter wereld. De rit voert door weelderige theeplantages, nevelige bergen, tunnels, watervallen en schilderachtige dorpen, met wijde uitzichten over het hoogland van Sri Lanka. U kunt ontspannen genieten van het landschap en foto’s maken vanuit de trein. Deze bekende rit laat lokale cultuur, natuurlijke schoonheid en de charme van het historische spoor zien, en is een hoogtepunt van de reis.',
+              'Bezoek de beroemde Nine Arch Bridge in Ella, een van de meest gefotografeerde plekken van Sri Lanka. Rondom liggen weelderige theeplantages en dichte jungle. Deze indrukwekkende spoorbrug uit de koloniale tijd is geheel van steen en baksteen gebouwd, zonder staal. Een korte wandeling over schilderachtige paden brengt u bij het uitzichtpunt. Als het tijdstip meezit, ziet u een trein over de brug rijden, een fotomoment dat bijblijft. Vanaf het uitzicht bewondert u de bogen over het dal en het rustige hoogland rond de brug. Een uitstekende plek voor foto’s en een van de bekendste bezienswaardigheden van Ella.',
           },
           {
             type: 'Uitzichtpunt',
@@ -3850,7 +3824,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: 'Overnachting in Mirissa.',
             extra: ['Ontbijt en avondeten inbegrepen', 'Hotel met 4 sterren'],
           },
@@ -3864,12 +3838,6 @@ export const TOUR7: TourContent = {
             title: 'Walvissen en dolfijnen kijken in Mirissa',
             description:
               'Ga op een onvergetelijke tocht om walvissen en dolfijnen te zien in Mirissa, de voornaamste plek in Sri Lanka om zeedieren te zien. U vaart het diepe water van de Indische Oceaan op, op zoek naar blauwe vinvissen, potvissen, Brydewalvissen en grote groepen speelse dolfijnen. Mirissa geldt als een van de beste plekken ter wereld om walvissen te zien. U krijgt een zeldzame kans om deze rustige reuzen in hun natuurlijke omgeving te zien, met een weids uitzicht over de oceaan.',
-          },
-          {
-            type: 'Snorkelen',
-            title: 'Snorkelervaring in Mirissa',
-            description:
-              'Ontdek de levendige onderwaterwereld van Mirissa tijdens het snorkelen in kristalhelder tropisch water. U ziet kleurrijke koraalformaties, tropische rifvissen en gevarieerde zeenatuur langs de zuidkust van Sri Lanka. Deze activiteit past bij wie van de oceaan houdt en een echte ervaring op zee zoekt, omgeven door natuurlijke schoonheid en een rijke biodiversiteit.',
           },
           {
             type: 'Snorkelen',
@@ -3891,9 +3859,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: 'Overnachting',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              'Geniet van een comfortabele overnachting in Mandara Resort Hotel of een vergelijkbaar strandhotel van hogere klasse in Mirissa. Dicht bij het strand en de belangrijkste bezienswaardigheden biedt het hotel moderne voorzieningen, ruime kamers, gastvrije ontvangst en een ontspannen sfeer. Het pakket omvat ontbijt en avondeten, voor een prettig verblijf aan de mooie zuidkust van Sri Lanka.',
+              'Overnachting in Randiya Sea View Hotel in Mirissa (of een vergelijkbaar hotel), inclusief ontbijt en avondeten.',
             extra: [
               'Hotel met 4 sterren (premium)',
               'Ontbijt inbegrepen',
@@ -4116,23 +4084,26 @@ export const TOUR7: TourContent = {
         },
       ],
     },
-    title: '7日間 スリランカ貸切ツアー | ウィルパットゥ、シーギリヤ、キャンディ、エッラ、ヤーラ',
-    description: 'ドライバー付き7日間のスリランカ貸切ツアー。ウィルパットゥのサファリ、シーギリヤ、キャンディ、エッラの列車、ヤーラ、海岸まで。直接予約で無料お見積もり。',
+    title: '7日間 スリランカ貸切ツアー',
+    description: '専用ドライバー付き、7日間のスリランカ貸切ツアー。ウィルパットゥのサファリ、シーギリヤ、キャンディ、エッラの列車、ミリッサのビーチ。直接予約で無料お見積もり。',
     duration: '7日間',
     persons: '最大20名',
     tourType: '周遊ツアー',
     overview:
-      '「楽園の島」スリランカで、ずっと夢見てきた理想の休暇を、私たちがご用意します。7日間（6泊）のこのパッケージは、有名な見どころに加えて、Sundown Toursならではの珍しい体験も巡れるように組んでいます。宿泊は、スリランカ最高クラスの4つ星ホテルで、2食付きです。\n\nヤーラのサファリ、シーギリヤ、エッラのナインアーチブリッジと列車の旅、キャンディの仏歯寺、ランボダの滝、リトル・アダムスピークのハイキング、ヌワラエリヤ、ゴール要塞、ベントタのリバーツアーなどを巡ります。専用車で、スリランカの10地区にまたがる合計28か所の見どころを訪ねます。',
+      '文化三角地帯、高原地帯、南海岸を巡る、7日間6泊の貸切ツアーです。英語を話す専用ドライバーとエアコン付きの車で移動し、朝食と夕食付きの4つ星ホテルに宿泊します。エッラへの列車の切符は、空席状況に応じて料金に含まれます。ヤーラをご希望の場合は、同じ7日間、同じ料金のプランBをお選びください。',
     includes: PACKAGE_INCLUDES.ja,
     excludes: PACKAGE_EXCLUDES.ja,
     seoIntro:
-      'スリランカの7日間のツアーは、初めての旅の基準となる行程で、それには理由があります。1週間で、古代の文化三角地帯から、霧の茶畑、ヒョウの生息地、ヤシの並ぶ南海岸まで、無駄な往復や毎晩のホテルの移動なしに巡れます。Sundown Toursは、広さと深さの両方を求めるカップル、ご家族、少人数のグループ向けに、この貸切ルートを作りました。最初のウィルパットゥの野生動物、シーギリヤ近くの村の暮らしとゾウの群れ、シーギリヤ・ロックの登頂、キャンディの仏歯寺の儀式、エッラへの列車の景色、ナインアーチブリッジとリトル・アダムスピーク、ヤーラ国立公園のジープサファリ、出発前の世界遺産のゴール要塞と川とウミガメの体験です。英語を話すドライバーガイドが、ナビゲーション、時間、現地の情報を担当し、お客様は走行距離無制限のエアコン付き専用車で旅します。宿泊は、厳選した4つ星ホテルの2食付きで、ご希望によりクラスの変更やビーチの宿泊の追加もできます。急ぎ足のバスツアーではなく、毎日、有名な名所と、アーユルヴェーダのマッサージ、スパイスの庭、文化舞踊のショーなど、他社が省きがちな体験を組み合わせています。',
+      '専用ドライバーと車で、スリランカを1週間で巡ります。ウィルパットゥのサファリから始め、シーギリヤ周辺でゾウを探し、シーギリヤ・ロックに登り、キャンディの仏歯寺を訪ねます。その後、列車で茶畑の丘を抜けてエッラへ向かい、ナインアーチブリッジとリトル・アダムスピークを楽しみ、最後はミリッサの海辺で過ごします。ホテル、ペース、立ち寄り先はご希望に合わせて変更できます。',
     highlights: [
-      '7日間で10地区、厳選した28か所を、専用ドライバー付き、走行距離無制限で巡ります',
-      'ウィルパットゥのサファリ、シーギリヤ・ロック、キャンディの仏歯寺、エッラの高原列車の景色',
-      'ヤーラ国立公園で、専用の4x4ジープによる、ヒョウとゾウのサファリ',
-      '厳選した4つ星ホテルで、2食付きの宿泊',
-      'Sundownならではの体験：村の料理、アーユルヴェーダ、ピドゥランガラの夕日、マドゥ川のマングローブ',
+      'ウィルパットゥ国立公園のサファリ',
+      'カウドゥッラまたはミンネリヤのゾウのサファリ',
+      'シーギリヤ・ロックの要塞とピドゥランガラの夕日',
+      'キャンディの仏歯寺',
+      'ナヌオヤからエッラへの列車の旅（切符は空席状況に応じて料金込み）',
+      'ナインアーチブリッジ、リトル・アダムスピーク、ラーヴァナの滝',
+      'ミリッサに2泊、ホエールウォッチングはオプション',
+      '最終日のマドゥ川ボートサファリ',
     ],
     whoIsFor:
       '初めてのスリランカ旅行、10代のお子様連れのご家族、運転せずに文化、野生動物、景色を1週間で楽しみたいカップルに最適です。岩場の登りと短いハイキングには、ほどよい体力が必要です。ご高齢の方には、ご希望に応じてペースを調整します。',
@@ -4140,16 +4111,16 @@ export const TOUR7: TourContent = {
       '一年中可能ですが、12月から4月は、西海岸と南海岸の天気が最も安定し、ヤーラにも確実に行けます。5月から9月は、文化三角地帯と東海岸への延長に向いています。サファリの公園は、ゾウの群れの時期に合わせて調整します。',
     faq: [
       {
-        q: '7日間のツアーには、ホテルは何泊含まれますか？',
-        a: 'ルート上の4つ星ホテルで、2食付きの6泊が含まれます。ドライバーガイドの宿泊と食事は別に含まれます。入場料と昼食は、お客様のご負担です。',
+        q: '7日間のツアー料金には、何が含まれますか？',
+        a: '4つ星ホテル6泊（朝食と夕食付き）、英語を話すドライバー付きの専用車、空港送迎、燃料、駐車料金、高速道路料金、ミネラルウォーター、エッラへの列車の切符が含まれます。昼食と入場料は別料金です。ホテルを当社が手配する場合、ドライバーの宿泊と食事は料金に含まれています。',
       },
       {
-        q: '1日目のウィルパットゥのサファリを変更したり、ヤーラを別の公園に変えたりできますか？',
-        a: 'はい。野生動物のルートは季節によって異なるため、ゾウの群れにはミンネリヤやカウドゥッラ、代わりにウダワラウェを使うこともあります。ご予約の際に優先したいことをお知らせいただければ、公園と移動時間を調整します。',
+        q: 'このツアーはヤーラ国立公園を訪れますか？',
+        a: 'プランAではウィルパットゥ国立公園を訪れます。ヤーラをご希望の場合は、同じ7日間、同じ料金のプランBをお選びください。',
       },
       {
         q: 'エッラの景色のよい列車の旅は、料金に含まれますか？',
-        a: 'エッラの有名な列車の区間は、行程に含まれています。列車の切符代は基本料金には含まれませんが、ガイドが、利用できる最良のクラスと時間を手配します。',
+        a: 'はい。エッラの列車の切符は、ツアー料金に含まれています。座席は空席状況によるため、早めのご予約をおすすめします。',
       },
       {
         q: 'シーギリヤとリトル・アダムスピークには、どのくらいの体力が必要ですか？',
@@ -4285,16 +4256,16 @@ export const TOUR7: TourContent = {
               'プッセラワ近くの高原地帯にある、スリランカで最も高く美しい滝の一つ、ランボダの滝に立ち寄ります。茶畑と緑に囲まれ、約109メートルを流れ落ちます。展望台まで短く歩き、写真を撮れます。キャンディとヌワラエリヤの間の、気持ちのよい休憩です。',
           },
           {
-            type: '市内観光',
-            title: 'ナインアーチブリッジ',
+            type: 'エッラの列車の旅',
+            title: 'ナヌオヤからエッラへの列車の旅',
             description:
-              'スリランカで最も多く撮影される名所の一つ、エッラのナインアーチブリッジを訪ねます。茶畑とジャングルに囲まれた、植民地時代の鉄道橋で、鉄を使わず石とレンガだけで造られています。景色のよい小道を歩いて展望台へ向かいます。運がよければ、橋を渡る列車を撮影できます。',
+              'ナヌオヤで列車に乗り、茶畑、霧に包まれた山々、トンネルを抜けてエッラへ向かいます。世界でも特に美しい鉄道の旅の一つです。ドライバーはエッラでお待ちしています。切符は空席状況に応じて料金に含まれます。',
           },
           {
             type: '市内観光',
             title: 'エッラの夜の街歩き',
             description:
-              '茶畑、なだらかな丘、山の景色に囲まれた、魅力的な高原の町エッラを巡ります。時間に応じて、ナインアーチブリッジ、リトル・アダムスピークの展望台、ラーヴァナの滝を訪ねます。エッラ・ギャップと谷のパノラマが楽しめます。',
+              'エッラ・ギャップと周囲の谷を望む高原の小さな町、エッラでゆったりとした夕べを過ごします。ホテルに戻る前に、散策やカフェ、写真撮影の時間があります。',
           },
           {
             type: '宿泊',
@@ -4309,10 +4280,10 @@ export const TOUR7: TourContent = {
         title: 'エッラからミリッサへ',
         activities: [
           {
-            type: 'エッラの列車の旅',
-            title: 'エッラの列車の旅',
+            type: '市内観光',
+            title: 'ナインアーチブリッジ',
             description:
-              '世界で最も景色のよい鉄道の旅の一つ、エッラの列車に乗ります。茶畑、霧に包まれた山々、トンネル、滝、素朴な村を抜け、高原地帯の絶景を眺められます。車窓から写真も撮れる、旅のハイライトの一つです。',
+              'スリランカで最も多く撮影される名所の一つ、エッラのナインアーチブリッジを訪ねます。茶畑とジャングルに囲まれた、植民地時代の鉄道橋で、鉄を使わず石とレンガだけで造られています。景色のよい小道を歩いて展望台へ向かいます。運がよければ、橋を渡る列車を撮影できます。',
           },
           {
             type: 'リトル・アダムスピークの展望台',
@@ -4328,7 +4299,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'マンダラ・リゾート・ホテル',
+            title: 'ランディヤ・シービュー・ホテル',
             description:
               'ミリッサに宿泊。',
             extra: ['朝食と夕食付き', '4つ星ホテル'],
@@ -4343,12 +4314,6 @@ export const TOUR7: TourContent = {
             title: 'ミリッサのホエールウォッチングとイルカ観察',
             description:
               'スリランカ屈指の海の野生動物の名所、ミリッサで、ホエールウォッチングとイルカ観察のクルーズに出かけます。インド洋の沖合で、シロナガスクジラ、マッコウクジラ、ニタリクジラ、イルカの群れを探します。ミリッサは世界有数のホエールウォッチングの地として知られています。',
-          },
-          {
-            type: 'シュノーケリング',
-            title: 'ミリッサのシュノーケリング体験',
-            description:
-              '透明度の高い熱帯の海で、シュノーケリングを楽しみます。スリランカ南海岸の、色とりどりのサンゴや熱帯魚を観察します。',
           },
           {
             type: 'シュノーケリング',
@@ -4370,9 +4335,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: '宿泊',
-            title: 'マンダラ・リゾート・ホテル',
+            title: 'ランディヤ・シービュー・ホテル',
             description:
-              'マンダラ・リゾート・ホテル、またはミリッサの同等のプレミアムなビーチフロントのホテルに宿泊します。ビーチと主な見どころに近く、モダンな設備と広い客室があります。朝食と夕食付きの2食付きプランです。',
+              'ランディヤ・シービュー・ホテル、またはミリッサの同等のプレミアムなビーチフロントのホテルに宿泊します。ビーチと主な見どころに近く、モダンな設備と広い客室があります。朝食と夕食付きの2食付きプランです。',
             extra: ['4つ星ホテル（プレミアム）', '朝食付き', '専用バスルーム', '夕食付き'],
           },
         ],
@@ -4549,38 +4514,41 @@ export const TOUR7: TourContent = {
         },
       ],
     },
-    title: '7天斯里蘭卡專屬包車之旅｜威爾帕圖、錫吉里耶、康提、艾拉與亞拉',
-    description: '7天斯里蘭卡專屬司機包車行程：威爾帕圖野生動物遊、錫吉里耶、康提、艾拉火車、亞拉與海岸。直接預訂，免費報價。',
+    title: '7天斯里蘭卡專屬包車之旅',
+    description: '7天斯里蘭卡專屬司機行程：威爾帕圖野生動物遊、錫吉里耶、康提、艾拉火車與米瑞莎海灘。直接預訂，免費報價。',
     duration: '7天',
     persons: '最多20位',
     tourType: '環島行程',
     overview:
-      '我們為您規劃夢想中的「天堂之島」斯里蘭卡完美假期。7天6夜的行程不只涵蓋所有知名景點，也安排了Sundown Tours獨有的難得體驗，並讓旅客入住斯里蘭卡優質的4星級飯店，含早餐與晚餐。亞拉野生動物遊、錫吉里耶、艾拉九孔橋、艾拉火車之旅、康提佛牙寺、藍博達瀑布、小亞當峰健行、努沃勒埃利耶、加勒古堡、本托塔河遊船，只是沿途主要景點的一部分。全程搭乘專屬交通工具，共造訪斯里蘭卡10個行政區內的28個景點。',
+      '這趟7天6晚的專屬行程，帶您走訪文化三角區、高地與南部海岸。您乘坐有空調的車輛，由會說英語的專屬司機陪同，入住含早餐與晚餐的4星級飯店。艾拉火車票已包含在價格內，視座位情況而定。想去亞拉嗎？請選擇方案B，同樣7天、價格相同。',
     includes: PACKAGE_INCLUDES.zh,
     excludes: PACKAGE_EXCLUDES.zh,
     seoIntro:
-      '斯里蘭卡7天行程是初訪者的標準路線，而且理由充分。一週之內，您可以從古老的文化三角區，經過雲霧繚繞的茶鄉，來到豹的棲息地與椰影搖曳的南部海岸，不必走回頭路，也不必每晚換飯店。Sundown Tours為想要兼顧廣度與深度的情侶、家庭與小團體設計了這條專屬路線：開頭是威爾帕圖的野生動物，接著是錫吉里耶附近的鄉村生活與大象聚集，再到康提攀登獅子岩並參與佛牙寺儀式，搭乘景觀火車前往艾拉，造訪九孔橋與小亞當峰，進行亞拉國家公園吉普車野生動物遊，最後在離開前參觀聯合國教科文組織認定的加勒古堡，並體驗河流與海龜行程。您的英語司機兼導遊負責導航、掌握時間並提供在地見解，您則乘坐有空調的專屬車輛，里程不限。住宿安排在精選的4星級飯店，含早餐與晚餐，也可依需求調整等級或加入海灘住宿。這不是匆忙的巴士團，每天都兼顧代表性景點與親身參與的體驗，例如阿育吠陀按摩、香料園與文化舞蹈表演，這些是許多業者會略過的內容。',
+      '由專屬司機與車輛陪同，用一週時間認識斯里蘭卡。從威爾帕圖的野生動物遊開始，在錫吉里耶附近尋找大象，登上獅子岩，並參觀康提佛牙寺。接著搭火車穿越茶園山丘前往艾拉，欣賞九孔橋與小亞當峰，最後在米瑞莎的海邊畫下句點。飯店、步調與停留點都可以依您的需求調整。',
     highlights: [
-      '7天內由專屬司機載您造訪10個行政區的28個精選景點，里程不限',
-      '威爾帕圖野生動物遊、錫吉里耶獅子岩、康提佛牙寺與艾拉高地景觀火車',
-      '搭乘專屬4x4吉普車，在亞拉國家公園尋找豹與大象',
-      '入住精選4星級飯店，含早餐與晚餐',
-      'Sundown獨家體驗：村莊烹飪、阿育吠陀養生、皮杜朗加拉日落與馬杜河紅樹林',
+      '威爾帕圖國家公園野生動物遊',
+      '考杜拉或明尼里亞大象野生動物遊',
+      '錫吉里耶岩石堡壘與皮杜朗加拉日落',
+      '康提佛牙寺',
+      '納努奧亞至艾拉火車之旅，含車票，視座位情況而定',
+      '九孔橋、小亞當峰與羅波那瀑布',
+      '米瑞莎住宿兩晚，可自選賞鯨',
+      '最後一天的馬杜河遊船',
     ],
     whoIsFor: '適合初訪斯里蘭卡的旅客、帶青少年的家庭，以及想在一週內體驗文化、野生動物與風景又不想自己開車的情侶。攀登岩石與短程健行需要中等體能，長輩同行時可依需求調整節奏。',
     bestTimeNote: '全年皆可成行，但12月至4月是西海岸與南海岸最乾燥的時期，前往亞拉也最穩定。5月至9月適合文化三角區與東海岸延伸行程，我們也會依季節調整野生動物遊的園區，以配合大象聚集。',
     faq: [
       {
-        q: '7天行程包含幾晚飯店住宿？',
-        a: '行程包含沿途4星級飯店6晚住宿，含早餐與晚餐。司機兼導遊的住宿與餐食另外包含，門票與午餐由您自行決定。',
+        q: '7天行程的價格包含哪些項目？',
+        a: '價格包含4星級飯店6晚住宿（含早餐與晚餐）、專屬車輛與英語司機、機場接送、燃料、停車費、高速公路費用、瓶裝水，以及艾拉火車票。午餐與景點門票另計。由我們代訂飯店時，司機的住宿與餐食已包含在內。',
       },
       {
-        q: '可以調整第1天的威爾帕圖野生動物遊，或把亞拉換成其他園區嗎？',
-        a: '可以。野生動物路線會依季節而異，我們可能改用明尼里亞、考杜拉或烏達瓦拉韋，讓您看到大象聚集。預訂時請告訴我們您的優先順序，我們會配合調整園區與車程。',
+        q: '這個行程會去亞拉國家公園嗎？',
+        a: '方案A會前往威爾帕圖國家公園。若您偏好亞拉，請選擇方案B，同樣7天、價格相同。',
       },
       {
         q: '艾拉的景觀火車之旅包含在價格內嗎？',
-        a: '艾拉著名的火車路段是行程的一部分。火車票費用不含在基本行程價格內，但我們的導遊會為您的團體安排當時最好的車廂等級與時段。',
+        a: '是的，艾拉火車票已包含在行程價格內。座位依實際供應情況而定，建議您提早預訂。',
       },
       {
         q: '錫吉里耶與小亞當峰需要什麼程度的體力？',
@@ -4712,16 +4680,16 @@ export const TOUR7: TourContent = {
               '停靠藍博達瀑布，這是斯里蘭卡最高也最美的瀑布之一，位於普塞拉瓦附近風景秀麗的高地。瀑布周圍是蒼翠綠意與茶園，約109公尺的落差傾瀉而下，形成壯觀的自然景象。旅客可以短程步行到觀景點欣賞瀑布並拍照留念。涼爽的山區氣候與寧靜環境，讓這裡成為穿越中部高地途中令人神清氣爽的一站。司機兼導遊會介紹周邊地區，並留給您時間放鬆、享受自然，之後再繼續行程。這一站是康提與努沃勒埃利耶之間的絕佳風景休息點。',
           },
           {
-            type: '城市導覽',
-            title: '九孔橋',
+            type: '艾拉火車之旅',
+            title: '納努奧亞至艾拉火車之旅',
             description:
-              '參觀艾拉的代表性景點九孔橋，這是斯里蘭卡最常被拍攝的地標之一。這座殖民時期的壯觀鐵路橋完全以石頭與磚塊建成，沒有使用鋼材，四周是蒼翠的茶園與茂密叢林。旅客沿著風景優美的小徑短程步行即可到達觀景點。若時間配合，您或許能看到火車駛過橋面，這是難忘又如畫的一刻，非常適合拍照。從觀景區可欣賞橫跨山谷的美麗拱門，以及橋樑周圍寧靜的高地風光。這一站有絕佳的拍照機會，也能體驗艾拉最著名的景點之一。',
+              '在納努奧亞搭上火車，穿越茶園、雲霧繚繞的山巒與隧道前往艾拉，這是世界上最美的鐵路旅程之一。司機會在艾拉等候您。火車票已包含在內，視座位情況而定。',
           },
           {
             type: '城市導覽',
             title: '艾拉夜間城市導覽',
             description:
-              '欣賞艾拉的風景城市導覽，艾拉是斯里蘭卡高地最迷人的小鎮之一。四周是蒼翠的茶園、起伏的山丘與令人屏息的山景，自然與放鬆兼具。行程中，旅客會造訪知名景點，包括著名的九孔橋、小亞當峰觀景點，以及羅波那瀑布（視時間而定）。您可以欣賞艾拉隘口與周圍山谷的全景，感受這座山城的寧靜氣氛。這趟導覽有絕佳的攝影機會與輕度冒險體驗，讓艾拉成為高地之旅的亮點之一。',
+              '在艾拉度過輕鬆的夜晚。這座高地小鎮可眺望艾拉隘口與周圍山谷，回飯店前有時間散步、喝咖啡與拍照。',
           },
           {
             type: '住宿',
@@ -4735,10 +4703,10 @@ export const TOUR7: TourContent = {
         title: '艾拉，前往米瑞莎',
         activities: [
           {
-            type: '艾拉火車之旅',
-            title: '艾拉火車之旅',
+            type: '城市導覽',
+            title: '九孔橋',
             description:
-              '旅客將體驗著名的艾拉火車之旅，這是世界上最具風景的鐵路旅程之一。沿途經過蒼翠的茶園、雲霧繚繞的山巒、隧道、瀑布與如畫的村莊，欣賞斯里蘭卡高地令人屏息的景色。旅客可以放鬆心情欣賞壯麗風景，並在火車上拍下難忘的照片。這段具代表性的鐵路旅程讓您體驗當地文化、絕美的自然景觀，以及斯里蘭卡歷史鐵路系統的魅力，是行程的亮點之一。',
+              '參觀艾拉的代表性景點九孔橋，這是斯里蘭卡最常被拍攝的地標之一。這座殖民時期的壯觀鐵路橋完全以石頭與磚塊建成，沒有使用鋼材，四周是蒼翠的茶園與茂密叢林。旅客沿著風景優美的小徑短程步行即可到達觀景點。若時間配合，您或許能看到火車駛過橋面，這是難忘又如畫的一刻，非常適合拍照。從觀景區可欣賞橫跨山谷的美麗拱門，以及橋樑周圍寧靜的高地風光。這一站有絕佳的拍照機會，也能體驗艾拉最著名的景點之一。',
           },
           {
             type: '小亞當峰觀景點',
@@ -4754,7 +4722,7 @@ export const TOUR7: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description: '夜宿米瑞莎。',
             extra: ['含早餐與晚餐', '4星級飯店'],
           },
@@ -4768,12 +4736,6 @@ export const TOUR7: TourContent = {
             title: '米瑞莎賞鯨與賞海豚',
             description:
               '在斯里蘭卡首屈一指的海洋野生動物勝地米瑞莎，展開難忘的賞鯨與賞海豚之旅。乘船前往印度洋深處，尋找壯麗的藍鯨、抹香鯨、布氏鯨與成群嬉戲的海豚。米瑞莎被公認為世界上最佳的賞鯨地點之一，讓遊客有難得的機會，在欣賞絕美海景的同時，看到這些溫和巨獸在自然棲地的模樣，留下難忘的野生動物體驗。',
-          },
-          {
-            type: '浮潛',
-            title: '米瑞莎浮潛體驗',
-            description:
-              '在清澈的熱帶海水中，透過刺激的浮潛體驗探索米瑞莎繽紛的水下世界。沿著斯里蘭卡南部海岸線，欣賞色彩豐富的珊瑚、熱帶礁魚與多樣的海洋生態系。這項活動非常適合熱愛海洋的旅客，在絕美的自然風光與豐富的生物多樣性中，展開沉浸式的海洋冒險。',
           },
           {
             type: '浮潛',
@@ -4795,9 +4757,9 @@ export const TOUR7: TourContent = {
           },
           {
             type: '住宿',
-            title: 'Mandara Resort Hotel',
+            title: 'Randiya Sea View Hotel',
             description:
-              '在米瑞莎的Mandara Resort Hotel或同等級的高級海灘飯店舒適過夜。飯店鄰近海灘與主要景點，提供現代化設施、寬敞客房、周到的服務與放鬆的氛圍。住宿含早餐與晚餐，讓您在斯里蘭卡美麗的南部海岸度過愉快難忘的時光。',
+              '入住米瑞莎的Randiya Sea View Hotel（或同等級飯店），含早餐與晚餐。',
             extra: ['4星級飯店（高級）', '含早餐', '私人浴室', '含晚餐'],
           },
         ],

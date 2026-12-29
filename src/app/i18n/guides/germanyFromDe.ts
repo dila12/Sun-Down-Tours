@@ -15,7 +15,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       {
         id: 'who',
         title: 'Sri Lanka holidays from Germany: private, not a coach tour',
-        body: 'Sundown Tours is a Sri Lanka based operator. We do not sell airline tickets. We collect you at Colombo (CMB) with a licensed chauffeur guide and run a tailor made round trip: Cultural Triangle, hill country, safari and beach.\n\nCeylon is the historic name of Sri Lanka. Ceylon tea and true cinnamon still carry it; we run tours, not a grocery shop.\n\nSearches such as “günstige Flüge nach Sri Lanka” or “SriLankan Airlines” are shopping for seats. Searches such as “Sri Lanka Rundreise”, “Urlaub Sri Lanka” and “Rundreise 2 Wochen” are what we serve: independent travel with a local team since 1992.',
+        body: 'Sundown Tours is a Sri Lanka based operator. We do not sell airline tickets. We collect you at Colombo (CMB) with an experienced chauffeur guide and run a tailor made round trip: Cultural Triangle, hill country, safari and beach.\n\nCeylon is the historic name of Sri Lanka. Ceylon tea and true cinnamon still carry it; we run tours, not a grocery shop.\n\nSearches such as “günstige Flüge nach Sri Lanka” or “SriLankan Airlines” are shopping for seats. Searches such as “Sri Lanka Rundreise”, “Urlaub Sri Lanka” and “Rundreise 2 Wochen” are what we serve: independent travel with a local team since 1992.',
       },
       {
         id: 'flight',
@@ -123,7 +123,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Sri Lanka Urlaub aus Deutschland: privat statt im Reisebus',
-        body: 'Sundown Tours ist ein Reiseveranstalter mit Sitz in Sri Lanka. Wir verkaufen keine Flugtickets. Wir holen Sie am Flughafen Colombo (CMB) mit einem lizenzierten Fahrer ab, der auch Guide ist, und führen eine maßgeschneiderte Rundreise durch: Kulturdreieck, Hochland, Safari und Strand.\n\nCeylon ist der historische Name von Sri Lanka. Ceylon Tee und echter Ceylon Zimt tragen ihn bis heute. Wir fahren Touren und führen keinen Gewürzladen.\n\nSuchen wie „günstige Flüge nach Sri Lanka“ zielen auf Tickets. Suchen wie „Sri Lanka Rundreise“, „Urlaub Sri Lanka“ und „Rundreise 2 Wochen“ sind unser Feld: unabhängig reisen mit einem lokalen Team, seit 1992.',
+        body: 'Sundown Tours ist ein Reiseveranstalter mit Sitz in Sri Lanka. Wir verkaufen keine Flugtickets. Wir holen Sie am Flughafen Colombo (CMB) mit einem erfahrenen Fahrer ab, der auch Guide ist, und führen eine maßgeschneiderte Rundreise durch: Kulturdreieck, Hochland, Safari und Strand.\n\nCeylon ist der historische Name von Sri Lanka. Ceylon Tee und echter Ceylon Zimt tragen ihn bis heute. Wir fahren Touren und führen keinen Gewürzladen.\n\nSuchen wie „günstige Flüge nach Sri Lanka“ zielen auf Tickets. Suchen wie „Sri Lanka Rundreise“, „Urlaub Sri Lanka“ und „Rundreise 2 Wochen“ sind unser Feld: unabhängig reisen mit einem lokalen Team, seit 1992.',
       },
       {
         title: 'Flugzeit ab Frankfurt und Direktflüge nach Sri Lanka',
@@ -193,7 +193,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       },
       {
         q: 'Ist Sri Lanka für Reisende aus Deutschland sicher?',
-        a: 'Ja, auf den üblichen Routen mit seriösem Transport und normaler Vorsicht. Ein lizenzierter Fahrer mit Guide Kenntnissen ist für die meisten Gäste aus Deutschland, Österreich und der Schweiz die übliche Lösung. Die aktuelle Lage zeigt das Auswärtige Amt.',
+        a: 'Ja, auf den üblichen Routen mit seriösem Transport und normaler Vorsicht. Ein erfahrener Fahrer mit Guide Kenntnissen ist für die meisten Gäste aus Deutschland, Österreich und der Schweiz die übliche Lösung. Die aktuelle Lage zeigt das Auswärtige Amt.',
       },
       {
         q: 'Wie ist der Euro Kurs in Sri Lanka, und kann ich Euro wechseln?',
@@ -255,7 +255,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Vacances au Sri Lanka depuis l’Allemagne : en privé, pas en autocar",
-        "body": "Sundown Tours est un voyagiste basé au Sri Lanka. Nous ne vendons pas de billets d’avion. Nous vous accueillons à l’aéroport de Colombo (CMB) avec un chauffeur agréé qui est aussi votre guide, et nous organisons un circuit sur mesure : Triangle culturel, hauts plateaux, safari et plage.\n\nCeylan est l’ancien nom du Sri Lanka. Le thé de Ceylan et la vraie cannelle de Ceylan le portent encore aujourd’hui. Nous organisons des circuits et nous ne tenons pas une boutique d’épices.\n\nLes recherches comme « vols pas chers pour le Sri Lanka » visent des billets. Les recherches comme « circuit Sri Lanka », « voyage Sri Lanka » et « circuit de 2 semaines » sont notre domaine : voyager en indépendant avec une équipe locale, depuis 1992."
+        "body": "Sundown Tours est un voyagiste basé au Sri Lanka. Nous ne vendons pas de billets d’avion. Nous vous accueillons à l’aéroport de Colombo (CMB) avec un chauffeur expérimenté qui est aussi votre guide, et nous organisons un circuit sur mesure : Triangle culturel, hauts plateaux, safari et plage.\n\nCeylan est l’ancien nom du Sri Lanka. Le thé de Ceylan et la vraie cannelle de Ceylan le portent encore aujourd’hui. Nous organisons des circuits et nous ne tenons pas une boutique d’épices.\n\nLes recherches comme « vols pas chers pour le Sri Lanka » visent des billets. Les recherches comme « circuit Sri Lanka », « voyage Sri Lanka » et « circuit de 2 semaines » sont notre domaine : voyager en indépendant avec une équipe locale, depuis 1992."
       },
       {
         "title": "Durée du vol depuis Francfort et vols directs vers le Sri Lanka",
@@ -325,7 +325,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       },
       {
         "q": "Le Sri Lanka est sûr pour les voyageurs venant d’Allemagne ?",
-        "a": "Oui, sur les itinéraires habituels avec un transport sérieux et des précautions normales. Un chauffeur agréé qui est aussi guide est la solution habituelle pour la plupart des voyageurs d’Allemagne, d’Autriche et de Suisse. La situation actuelle est indiquée par le ministère des Affaires étrangères."
+        "a": "Oui, sur les itinéraires habituels avec un transport sérieux et des précautions normales. Un chauffeur expérimenté qui est aussi guide est la solution habituelle pour la plupart des voyageurs d’Allemagne, d’Autriche et de Suisse. La situation actuelle est indiquée par le ministère des Affaires étrangères."
       },
       {
         "q": "Quel est le cours de l’euro au Sri Lanka et je peux changer des euros ?",
@@ -453,7 +453,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Vacanza in Sri Lanka dalla Germania: privata, non in pullman",
-        "body": "Sundown Tours è un operatore con sede in Sri Lanka. Non vendiamo biglietti aerei. Vi accogliamo all’aeroporto di Colombo (CMB) con un autista autorizzato che è anche la vostra guida, e organizziamo un tour su misura: Triangolo culturale, altopiani, safari e spiaggia.\n\nCeylon è il nome storico dello Sri Lanka. Il tè di Ceylon e la vera cannella di Ceylon lo portano ancora oggi. Organizziamo tour e non gestiamo un negozio di spezie.\n\nRicerche come «voli economici per lo Sri Lanka» puntano ai biglietti. Ricerche come «tour Sri Lanka», «vacanza Sri Lanka» e «tour di 2 settimane» sono il nostro campo: viaggiare in modo indipendente con un team locale, dal 1992."
+        "body": "Sundown Tours è un operatore con sede in Sri Lanka. Non vendiamo biglietti aerei. Vi accogliamo all’aeroporto di Colombo (CMB) con un autista esperto che è anche la vostra guida, e organizziamo un tour su misura: Triangolo culturale, altopiani, safari e spiaggia.\n\nCeylon è il nome storico dello Sri Lanka. Il tè di Ceylon e la vera cannella di Ceylon lo portano ancora oggi. Organizziamo tour e non gestiamo un negozio di spezie.\n\nRicerche come «voli economici per lo Sri Lanka» puntano ai biglietti. Ricerche come «tour Sri Lanka», «vacanza Sri Lanka» e «tour di 2 settimane» sono il nostro campo: viaggiare in modo indipendente con un team locale, dal 1992."
       },
       {
         "title": "Durata del volo da Francoforte e voli diretti per lo Sri Lanka",
@@ -523,7 +523,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       },
       {
         "q": "Lo Sri Lanka è sicuro per chi viaggia dalla Germania?",
-        "a": "Sì, sugli itinerari abituali con trasporti affidabili e le normali precauzioni. Un autista autorizzato che è anche guida è la soluzione abituale per la maggior parte degli ospiti di Germania, Austria e Svizzera. La situazione attuale è indicata dal ministero degli Esteri."
+        "a": "Sì, sugli itinerari abituali con trasporti affidabili e le normali precauzioni. Un autista esperto che è anche guida è la soluzione abituale per la maggior parte degli ospiti di Germania, Austria e Svizzera. La situazione attuale è indicata dal ministero degli Esteri."
       },
       {
         "q": "Qual è il cambio dell’euro in Sri Lanka e posso cambiare euro?",
@@ -651,7 +651,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Vacaciones en Sri Lanka desde Alemania: en privado, no en autocar",
-        "body": "Sundown Tours es un operador con sede en Sri Lanka. No vendemos billetes de avión. Le recibimos en el aeropuerto de Colombo (CMB) con un conductor autorizado que además es su guía, y organizamos un circuito a medida: Triángulo Cultural, tierras altas, safari y playa.\n\nCeilán es el nombre histórico de Sri Lanka. El té de Ceilán y la auténtica canela de Ceilán todavía lo llevan. Organizamos circuitos y no tenemos una tienda de especias.\n\nBúsquedas como «vuelos baratos a Sri Lanka» buscan billetes. Búsquedas como «circuito por Sri Lanka», «vacaciones en Sri Lanka» y «circuito de 2 semanas» son nuestro campo: viajar de forma independiente con un equipo local, desde 1992."
+        "body": "Sundown Tours es un operador con sede en Sri Lanka. No vendemos billetes de avión. Le recibimos en el aeropuerto de Colombo (CMB) con un conductor con experiencia que además es su guía, y organizamos un circuito a medida: Triángulo Cultural, tierras altas, safari y playa.\n\nCeilán es el nombre histórico de Sri Lanka. El té de Ceilán y la auténtica canela de Ceilán todavía lo llevan. Organizamos circuitos y no tenemos una tienda de especias.\n\nBúsquedas como «vuelos baratos a Sri Lanka» buscan billetes. Búsquedas como «circuito por Sri Lanka», «vacaciones en Sri Lanka» y «circuito de 2 semanas» son nuestro campo: viajar de forma independiente con un equipo local, desde 1992."
       },
       {
         "title": "Duración del vuelo desde Fráncfort y vuelos directos a Sri Lanka",
@@ -721,7 +721,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       },
       {
         "q": "¿Es seguro Sri Lanka para viajeros procedentes de Alemania?",
-        "a": "Sí, en las rutas habituales con transporte fiable y las precauciones normales. Un conductor autorizado que además es guía es la solución habitual para la mayoría de los viajeros de Alemania, Austria y Suiza. La situación actual la indica el Ministerio de Asuntos Exteriores."
+        "a": "Sí, en las rutas habituales con transporte fiable y las precauciones normales. Un conductor con experiencia que además es guía es la solución habitual para la mayoría de los viajeros de Alemania, Austria y Suiza. La situación actual la indica el Ministerio de Asuntos Exteriores."
       },
       {
         "q": "¿Cuál es el tipo de cambio del euro en Sri Lanka y puedo cambiar euros?",
@@ -849,7 +849,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Wakacje na Sri Lance z Niemiec: prywatnie, a nie autokarem",
-        "body": "Sundown Tours to organizator z siedzibą na Sri Lance. Nie sprzedajemy biletów lotniczych. Odbieramy Cię na lotnisku w Kolombo (CMB) z licencjonowanym kierowcą, który jest też przewodnikiem, i prowadzimy wycieczkę szytą na miarę: Trójkąt Kulturowy, wyżyny, safari i plaża.\n\nCejlon to historyczna nazwa Sri Lanki. Herbata cejlońska i prawdziwy cynamon cejloński noszą ją do dziś. Organizujemy wycieczki i nie prowadzimy sklepu z przyprawami.\n\nWyszukiwania takie jak „tanie loty na Sri Lankę” dotyczą biletów. Wyszukiwania takie jak „wycieczka po Sri Lance”, „wakacje na Sri Lance” i „objazdówka 2 tygodnie” to nasza dziedzina: podróżowanie na własną rękę z lokalnym zespołem, od 1992 roku."
+        "body": "Sundown Tours to organizator z siedzibą na Sri Lance. Nie sprzedajemy biletów lotniczych. Odbieramy Cię na lotnisku w Kolombo (CMB) z doświadczonym kierowcą, który jest też przewodnikiem, i prowadzimy wycieczkę szytą na miarę: Trójkąt Kulturowy, wyżyny, safari i plaża.\n\nCejlon to historyczna nazwa Sri Lanki. Herbata cejlońska i prawdziwy cynamon cejloński noszą ją do dziś. Organizujemy wycieczki i nie prowadzimy sklepu z przyprawami.\n\nWyszukiwania takie jak „tanie loty na Sri Lankę” dotyczą biletów. Wyszukiwania takie jak „wycieczka po Sri Lance”, „wakacje na Sri Lance” i „objazdówka 2 tygodnie” to nasza dziedzina: podróżowanie na własną rękę z lokalnym zespołem, od 1992 roku."
       },
       {
         "title": "Czas lotu z Frankfurtu i loty bezpośrednie na Sri Lankę",
@@ -919,7 +919,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       },
       {
         "q": "Czy Sri Lanka jest bezpieczna dla podróżnych z Niemiec?",
-        "a": "Tak, na typowych trasach z rzetelnym transportem i zwykłą ostrożnością. Licencjonowany kierowca, który jest też przewodnikiem, to zwykłe rozwiązanie dla większości gości z Niemiec, Austrii i Szwajcarii. Aktualną sytuację podaje ministerstwo spraw zagranicznych."
+        "a": "Tak, na typowych trasach z rzetelnym transportem i zwykłą ostrożnością. Doświadczony kierowca, który jest też przewodnikiem, to zwykłe rozwiązanie dla większości gości z Niemiec, Austrii i Szwajcarii. Aktualną sytuację podaje ministerstwo spraw zagranicznych."
       },
       {
         "q": "Jaki jest kurs euro na Sri Lance i czy mogę wymienić euro?",
@@ -1047,7 +1047,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Отдых на Шри Ланке из Германии: в частном порядке, а не в автобусе",
-        "body": "Sundown Tours это туроператор, работающий на Шри Ланке. Мы не продаём авиабилеты. Мы встречаем вас в аэропорту Коломбо (CMB) с лицензированным водителем, который также является гидом, и проводим тур по вашему плану: Культурный треугольник, горная часть острова, сафари и пляж.\n\nЦейлон это историческое название Шри Ланки. Цейлонский чай и настоящая цейлонская корица носят его до сих пор. Мы проводим туры и не держим магазин специй.\n\nЗапросы вроде «дешёвые авиабилеты на Шри Ланку» ищут билеты. Запросы вроде «тур на Шри Ланку», «отдых на Шри Ланке» и «тур на 2 недели» это наша область: самостоятельное путешествие с местной командой, с 1992 года."
+        "body": "Sundown Tours это туроператор, работающий на Шри Ланке. Мы не продаём авиабилеты. Мы встречаем вас в аэропорту Коломбо (CMB) с опытным водителем, который также является гидом, и проводим тур по вашему плану: Культурный треугольник, горная часть острова, сафари и пляж.\n\nЦейлон это историческое название Шри Ланки. Цейлонский чай и настоящая цейлонская корица носят его до сих пор. Мы проводим туры и не держим магазин специй.\n\nЗапросы вроде «дешёвые авиабилеты на Шри Ланку» ищут билеты. Запросы вроде «тур на Шри Ланку», «отдых на Шри Ланке» и «тур на 2 недели» это наша область: самостоятельное путешествие с местной командой, с 1992 года."
       },
       {
         "title": "Время перелёта из Франкфурта и прямые рейсы на Шри Ланку",
@@ -1117,7 +1117,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       },
       {
         "q": "Безопасна ли Шри Ланка для путешественников из Германии?",
-        "a": "Да, на обычных маршрутах при надёжном транспорте и нормальной осторожности. Лицензированный водитель, который также гид, это привычное решение для большинства гостей из Германии, Австрии и Швейцарии. Актуальную обстановку показывает министерство иностранных дел."
+        "a": "Да, на обычных маршрутах при надёжном транспорте и нормальной осторожности. Опытный водитель, который также гид, это привычное решение для большинства гостей из Германии, Австрии и Швейцарии. Актуальную обстановку показывает министерство иностранных дел."
       },
       {
         "q": "Какой курс евро на Шри Ланке и можно ли поменять евро?",
@@ -1245,7 +1245,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Vakantie in Sri Lanka vanuit Duitsland: privé in plaats van in een touringcar",
-        "body": "Sundown Tours is een reisorganisator met vestiging in Sri Lanka. Wij verkopen geen vliegtickets. Wij halen u op bij de luchthaven van Colombo (CMB) met een erkende chauffeur die ook uw gids is, en verzorgen een rondreis op maat: de Culturele Driehoek, het hoogland, safari en strand.\n\nCeylon is de historische naam van Sri Lanka. Ceylonthee en echte Ceylonkaneel dragen die naam nog steeds. Wij verzorgen rondreizen en hebben geen kruidenwinkel.\n\nZoekopdrachten als «goedkope vluchten naar Sri Lanka» gaan over tickets. Zoekopdrachten als «rondreis Sri Lanka», «vakantie Sri Lanka» en «rondreis van 2 weken» zijn ons vak: zelfstandig reizen met een lokaal team, sinds 1992."
+        "body": "Sundown Tours is een reisorganisator met vestiging in Sri Lanka. Wij verkopen geen vliegtickets. Wij halen u op bij de luchthaven van Colombo (CMB) met een ervaren chauffeur die ook uw gids is, en verzorgen een rondreis op maat: de Culturele Driehoek, het hoogland, safari en strand.\n\nCeylon is de historische naam van Sri Lanka. Ceylonthee en echte Ceylonkaneel dragen die naam nog steeds. Wij verzorgen rondreizen en hebben geen kruidenwinkel.\n\nZoekopdrachten als «goedkope vluchten naar Sri Lanka» gaan over tickets. Zoekopdrachten als «rondreis Sri Lanka», «vakantie Sri Lanka» en «rondreis van 2 weken» zijn ons vak: zelfstandig reizen met een lokaal team, sinds 1992."
       },
       {
         "title": "Vliegtijd vanaf Frankfurt en directe vluchten naar Sri Lanka",
@@ -1315,7 +1315,7 @@ export const GERMANY_FROM_DE_GUIDE: ArticleContent = {
       },
       {
         "q": "Is Sri Lanka veilig voor reizigers uit Duitsland?",
-        "a": "Ja, op de gebruikelijke routes met betrouwbaar vervoer en normale voorzichtigheid. Een erkende chauffeur die ook gids is, is voor de meeste gasten uit Duitsland, Oostenrijk en Zwitserland de gebruikelijke oplossing. De actuele situatie vindt u in het reisadvies van de overheid."
+        "a": "Ja, op de gebruikelijke routes met betrouwbaar vervoer en normale voorzichtigheid. Een ervaren chauffeur die ook gids is, is voor de meeste gasten uit Duitsland, Oostenrijk en Zwitserland de gebruikelijke oplossing. De actuele situatie vindt u in het reisadvies van de overheid."
       },
       {
         "q": "Wat is de eurokoers in Sri Lanka en kan ik euro wisselen?",

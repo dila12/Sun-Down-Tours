@@ -11,7 +11,7 @@ export const FRANCE_FROM_FR_GUIDE: ArticleContent = {
    {
     "id": "who",
     "title": "A Sri Lanka trip from France: a private circuit, not a package brochure",
-    "body": "Sundown Tours is a licensed local operator based in Sri Lanka. We do not sell flights and we are not a large tour packager. We meet you at Colombo airport (CMB) with a licensed chauffeur guide and run a tailor made circuit covering the Cultural Triangle, Kandy, the hill country, safari and the beach.\n\nIf you are searching for a voyage au Sri Lanka, a circuit au Sri Lanka or what to do in Sri Lanka, this is exactly what we plan. If you are only comparing seats on a flight from Paris, book those with your airline, then send us your dates."
+    "body": "Sundown Tours is a registered local business based in Sri Lanka. We do not sell flights and we are not a large tour packager. We meet you at Colombo airport (CMB) with an experienced chauffeur guide and run a tailor made circuit covering the Cultural Triangle, Kandy, the hill country, safari and the beach.\n\nIf you are searching for a voyage au Sri Lanka, a circuit au Sri Lanka or what to do in Sri Lanka, this is exactly what we plan. If you are only comparing seats on a flight from Paris, book those with your airline, then send us your dates."
    },
    {
     "id": "flight",
@@ -248,7 +248,7 @@ export const FRANCE_FROM_FR_GUIDE: ArticleContent = {
   "sections": [
    {
     "title": "Un voyage au Sri Lanka depuis la France : un circuit privé, pas une brochure",
-    "body": "Sundown Tours est une agence locale agréée, basée au Sri Lanka. Nous ne vendons pas de billets d’avion et nous ne sommes pas un grand voyagiste. Nous vous accueillons à l’aéroport de Colombo (CMB) avec un chauffeur guide agréé et organisons un circuit sur mesure : Triangle culturel, Kandy, hautes terres, safari et plage.\n\nSi vous cherchez un voyage au Sri Lanka, un circuit au Sri Lanka ou que faire au Sri Lanka, c’est exactement ce que nous préparons. Si vous comparez seulement des places d’avion depuis Paris, réservez les auprès de votre compagnie, puis envoyez nous vos dates."
+    "body": "Sundown Tours est une agence locale enregistrée, basée au Sri Lanka. Nous ne vendons pas de billets d’avion et nous ne sommes pas un grand voyagiste. Nous vous accueillons à l’aéroport de Colombo (CMB) avec un chauffeur guide expérimenté et organisons un circuit sur mesure : Triangle culturel, Kandy, hautes terres, safari et plage.\n\nSi vous cherchez un voyage au Sri Lanka, un circuit au Sri Lanka ou que faire au Sri Lanka, c’est exactement ce que nous préparons. Si vous comparez seulement des places d’avion depuis Paris, réservez les auprès de votre compagnie, puis envoyez nous vos dates."
    },
    {
     "title": "Vol Paris Sri Lanka : durée du vol et correspondances",

@@ -23,6 +23,16 @@ export const BENTOTA_DEST: ArticleContent = {
         title: 'Bentota on a private round tour',
         body: 'A typical pattern is culture and hills first, then two or three beach nights in Bentota or nearby Hikkaduwa before the flight home from Colombo airport (CMB). Combining Bentota with the full south coast, including Mirissa and Weligama, in one week costs driving time, so pick one beach base unless you have 10 to 14 days.',
       },
+      {
+        id: 'nearby',
+        title: 'Lunuganga, the Madu River and temples near Bentota',
+        body: 'Beyond the beach, Bentota is a good base for outings of a few hours. Lunuganga, the country estate of the Sri Lankan architect Geoffrey Bawa, sits a short drive inland and is known for its terraced gardens, so check visiting and tour times before you go. About half an hour north, the Madu River winds through mangroves and small islands on boat trips. Kande Vihara, a temple near Aluthgama with a large seated Buddha statue, adds a cultural stop, and many hotels offer Ayurveda treatments for a slower day. Your driver can link two of these in one morning and leave the rest of the day for the beach.',
+      },
+      {
+        id: 'stay',
+        title: 'How many nights, and how to get there',
+        body: 'Two or three nights suit most travellers: one beach day, one day for the river and nearby sights, and a relaxed morning before you move on. One night is mostly a transfer stop. The drive from Colombo airport (CMB) takes roughly 1.5 to 2.5 hours, and the Southern Expressway can shorten the run towards Galle and the south coast. The coastal railway also stops at Bentota, but with luggage and a tight schedule a private chauffeur is simpler, because the car waits, stops where you like and takes you straight to your hotel. Tell us your flights and hotel style and we will fit Bentota around them.',
+      },
     ],
     faq: [
       {
@@ -40,6 +50,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: 'Is Bentota good for families?',
         a: 'Yes. Many resort hotels have pools, the beach is long and the river offers calm boat trips. A private driver with a family vehicle keeps luggage and children easy to manage.',
+      },
+      {
+        q: 'How many nights should I spend in Bentota?',
+        a: 'Two or three nights suit most travellers. That gives one full beach day, one day for the river and nearby sights, and a calm morning before the next transfer. One night makes sense mainly as a stop between the airport and a longer drive.',
+      },
+      {
+        q: 'Is the sea in Bentota safe for swimming?',
+        a: 'It depends on the season. The sea is calmer from roughly November to April. Currents can be strong, so swim where your hotel or lifeguards say it is safe, and stay out of the water on red flag days or in monsoon swell.',
       },
     ],
     ctaTitle: 'Book a private Bentota beach stay direct',
@@ -79,6 +97,14 @@ export const BENTOTA_DEST: ArticleContent = {
         title: 'In der Rundreise',
         body: 'Typisch: zuerst Kultur und Bergland, dann zwei oder drei Nächte Bentota oder Hikkaduwa vor CMB. Bentota plus komplette Südküste (Mirissa, Weligama) in einer Woche kostet Fahrzeit, eine Strandbasis wählen, außer Sie haben 10 bis 14 Tage.',
       },
+      {
+        title: 'Lunuganga, Madu River und Tempel bei Bentota',
+        body: 'Neben dem Strand ist Bentota ein guter Ausgangspunkt für Ausflüge von wenigen Stunden. Lunuganga, das Landgut des Architekten Geoffrey Bawa aus Sri Lanka, liegt nur eine kurze Fahrt im Landesinneren und ist für seine Gartenterrassen bekannt. Prüfen Sie vorher, wann Besuche und Führungen möglich sind. Etwa eine halbe Stunde nördlich führt der Madu River bei Bootsfahrten durch Mangroven und kleine Inseln. Der Tempel Kande Vihara bei Aluthgama mit seiner großen sitzenden Buddhastatue ergänzt das Programm kulturell, und viele Hotels bieten Ayurveda Anwendungen für einen ruhigeren Tag. Ihr Fahrer kann zwei dieser Ziele an einem Vormittag verbinden, sodass der Rest des Tages für den Strand bleibt.',
+      },
+      {
+        title: 'Wie viele Nächte und wie Sie anreisen',
+        body: 'Zwei oder drei Nächte passen für die meisten Reisenden: ein Strandtag, ein Tag für Fluss und Umgebung und ein entspannter Vormittag vor der Weiterfahrt. Eine Nacht ist meist nur ein Zwischenstopp. Die Fahrt vom Flughafen Colombo (CMB) dauert etwa 1,5 bis 2,5 Stunden, und die Autobahn im Süden kann die Strecke Richtung Galle und Südküste verkürzen. Die Küstenbahn hält ebenfalls in Bentota, doch mit Gepäck und festem Zeitplan ist ein privater Chauffeur einfacher: Das Auto wartet, hält, wo Sie möchten, und bringt Sie direkt zum Hotel. Nennen Sie uns Flüge und Hotelstil, dann planen wir Bentota passend dazu.',
+      },
     ],
     faq: [
       {
@@ -96,6 +122,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: 'Wie buche ich eine private Tour mit Bentota direkt?',
         a: 'Schreiben Sie uns Ihre Reisedaten über das Formular oder per WhatsApp. Unser lokales Team in Sri Lanka plant Route, Fahrer und Hotels und schickt Ihnen ein kostenloses Angebot. Sie buchen direkt bei uns, ohne Zwischenhändler.',
+      },
+      {
+        q: 'Wie viele Nächte sollte ich in Bentota bleiben?',
+        a: 'Zwei oder drei Nächte passen für die meisten Reisenden. So bleiben ein voller Strandtag, ein Tag für Fluss und Sehenswürdigkeiten in der Nähe und ein ruhiger Morgen vor der Weiterfahrt. Eine Nacht lohnt sich vor allem als Stopp zwischen Flughafen und einer längeren Fahrt.',
+      },
+      {
+        q: 'Ist das Meer bei Bentota zum Baden sicher?',
+        a: 'Das hängt von der Jahreszeit ab. Ruhiger ist das Meer etwa von November bis April. Strömungen können stark sein: Baden Sie dort, wo Hotel oder Rettungsschwimmer es für sicher erklären, und meiden Sie das Meer bei roter Flagge und hohem Monsunwellengang.',
       },
     ],
     ctaTitle: 'Bentota in Ihrer privaten Sri Lanka Tour direkt buchen',
@@ -135,6 +169,14 @@ export const BENTOTA_DEST: ArticleContent = {
         title: 'Dans un circuit',
         body: 'Schéma type : culture et collines d’abord, puis deux ou trois nuits Bentota ou Hikkaduwa avant CMB. Bentota plus toute la côte sud (Mirissa, Weligama) en une semaine coûte du temps de route : choisissez une base plage, sauf si vous avez 10 à 14 jours.',
       },
+      {
+        title: 'Lunuganga, rivière Madu et temples près de Bentota',
+        body: 'Outre la plage, Bentota est une bonne base pour des sorties de quelques heures. Lunuganga, la propriété de campagne de l’architecte sri lankais Geoffrey Bawa, se trouve à courte distance dans les terres et est connue pour ses jardins en terrasses ; vérifiez les horaires de visite avant de partir. À environ trente minutes vers le nord, la rivière Madu serpente entre mangroves et petites îles lors de sorties en bateau. Kande Vihara, un temple près d’Aluthgama avec une grande statue de Bouddha assis, apporte une touche culturelle, et de nombreux hôtels proposent des soins ayurvédiques pour une journée plus calme. Votre chauffeur peut enchaîner deux de ces étapes dans la matinée et laisser le reste de la journée à la plage.',
+      },
+      {
+        title: 'Combien de nuits et comment venir',
+        body: 'Deux ou trois nuits conviennent à la plupart des voyageurs : une journée de plage, une journée pour la rivière et les environs, et une matinée tranquille avant de repartir. Une seule nuit sert surtout d’étape. Le trajet depuis l’aéroport de Colombo (CMB) prend environ 1 h 30 à 2 h 30, et l’autoroute du sud peut raccourcir la route vers Galle et la côte sud. Le train côtier s’arrête aussi à Bentota, mais avec des bagages et un programme serré, un chauffeur privé est plus simple : la voiture attend, s’arrête où vous voulez et vous dépose directement à l’hôtel. Indiquez vos vols et le style d’hôtel souhaité, nous adaptons Bentota à votre voyage.',
+      },
     ],
     faq: [
       {
@@ -152,6 +194,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: 'Comment réserver directement un circuit privé avec Bentota ?',
         a: 'Envoyez vos dates par le formulaire ou par WhatsApp. Notre équipe locale au Sri Lanka prépare l’itinéraire, le chauffeur et les hôtels, puis vous envoie un devis gratuit. Vous réservez directement chez nous, sans intermédiaire.',
+      },
+      {
+        q: 'Combien de nuits passer à Bentota ?',
+        a: 'Deux ou trois nuits conviennent à la plupart des voyageurs. Cela laisse une vraie journée de plage, une journée pour la rivière et les sites proches, et une matinée calme avant la suite. Une nuit n’a de sens que comme étape entre l’aéroport et un long trajet.',
+      },
+      {
+        q: 'Est ce que la mer à Bentota est sûre pour la baignade ?',
+        a: 'Cela dépend de la saison. La mer est plus calme environ de novembre à avril. Les courants peuvent être forts : choisissez les zones que l’hôtel ou les sauveteurs jugent sûres, et évitez la mer les jours de drapeau rouge ou de forte houle de mousson.',
       },
     ],
     ctaTitle: 'Réservez directement votre circuit privé : Bentota',
@@ -191,6 +241,14 @@ export const BENTOTA_DEST: ArticleContent = {
         title: 'En un circuito',
         body: 'Un itinerario típico visita primero la cultura y las tierras altas y después pasa dos o tres noches en Bentota o Hikkaduwa antes del traslado a CMB. Combinar Bentota con toda la costa sur en una semana supone muchas horas de carretera, así que conviene elegir una sola base de playa, salvo que disponga de 10 a 14 días.',
       },
+      {
+        title: 'Lunuganga, el río Madu y templos cerca de Bentota',
+        body: 'Además de la playa, Bentota es una buena base para excursiones de pocas horas. Lunuganga, la finca del arquitecto Geoffrey Bawa, de Sri Lanka, queda a poca distancia tierra adentro y es conocida por sus jardines en terrazas. Conviene comprobar antes los horarios de visita. A unos treinta minutos al norte, el río Madu atraviesa manglares y pequeñas islas en paseos en barco. Kande Vihara, un templo cerca de Aluthgama con una gran estatua de Buda sentado, aporta una parada cultural, y muchos hoteles ofrecen tratamientos ayurvédicos para un día más tranquilo. Su conductor puede enlazar dos de estas visitas en una mañana y dejar el resto del día para la playa.',
+      },
+      {
+        title: 'Cuántas noches y cómo llegar',
+        body: 'Dos o tres noches encajan con la mayoría de viajeros: un día de playa, un día para el río y los alrededores, y una mañana tranquila antes de seguir. Una sola noche es sobre todo una etapa de traslado. El trayecto desde el aeropuerto de Colombo (CMB) dura entre 1,5 y 2,5 horas, y la autopista del sur puede acortar el camino hacia Galle y la costa sur. El tren costero también para en Bentota, pero con equipaje y un horario ajustado un chófer privado es más sencillo: el coche espera, para donde usted quiera y le lleva directo al hotel. Indíquenos sus vuelos y el estilo de hotel, y encajamos Bentota en su viaje.',
+      },
     ],
     faq: [
       {
@@ -208,6 +266,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: '¿Cómo reservo directamente un circuito privado que incluya Bentota?',
         a: 'Envíenos sus fechas desde el formulario o por WhatsApp. Nuestro equipo local en Sri Lanka prepara itinerario, chófer y hoteles y le envía un presupuesto gratuito. Reserve directamente con nosotros, sin intermediarios.',
+      },
+      {
+        q: '¿Cuántas noches conviene pasar en Bentota?',
+        a: 'Dos o tres noches encajan con la mayoría de viajeros. Así hay un día completo de playa, un día para el río y los lugares cercanos, y una mañana tranquila antes de continuar. Una noche solo tiene sentido como parada entre el aeropuerto y un trayecto largo.',
+      },
+      {
+        q: '¿Es seguro bañarse en el mar de Bentota?',
+        a: 'Depende de la temporada. El mar suele estar más tranquilo de noviembre a abril. Las corrientes pueden ser fuertes: báñese donde el hotel o los socorristas lo indiquen como seguro y evite el mar con bandera roja o con oleaje de monzón.',
       },
     ],
     ctaTitle: 'Reserve directamente su circuito privado: Bentota',
@@ -247,6 +313,14 @@ export const BENTOTA_DEST: ArticleContent = {
         title: 'Bentota na trasie objazdu',
         body: 'Typowa trasa najpierw prowadzi przez zabytki i góry, a potem obejmuje dwie lub trzy noce w Bentocie albo Hikkaduwie przed powrotem na CMB. Połączenie Bentoty z dalszym południowym wybrzeżem w jeden tydzień oznacza dużo jazdy, dlatego warto wybrać jedną bazę plażową. Na dłuższą podróż, trwającą od 10 do 14 dni, można zaplanować oba regiony.',
       },
+      {
+        title: 'Lunuganga, rzeka Madu i świątynie w pobliżu Bentoty',
+        body: 'Poza plażą Bentota to dobra baza na kilkugodzinne wypady. Lunuganga, wiejska posiadłość architekta Geoffreya Bawy ze Sri Lanki, leży niedaleko w głębi lądu i słynie z tarasowych ogrodów. Przed wizytą sprawdź godziny zwiedzania. Około pół godziny jazdy na północ rzeka Madu wije się wśród namorzynów i małych wysp podczas rejsów łodzią. Kande Vihara, świątynia koło Aluthgamy z dużym posągiem siedzącego Buddy, dodaje punkt kulturalny, a wiele hoteli oferuje zabiegi ajurwedyjskie na spokojniejszy dzień. Kierowca może połączyć dwa z tych miejsc w jedno przedpołudnie i zostawić resztę dnia na plażę.',
+      },
+      {
+        title: 'Ile nocy i jak dojechać',
+        body: 'Dwie lub trzy noce pasują większości podróżnych: dzień na plaży, dzień na rzekę i okolicę oraz spokojny poranek przed dalszą drogą. Jedna noc to głównie przystanek w drodze. Przejazd z lotniska w Kolombo (CMB) trwa zwykle od 1,5 do 2,5 godziny, a autostrada południowa może skrócić trasę w stronę Galle i południowego wybrzeża. Pociąg nadmorski też zatrzymuje się w Bentocie, ale z bagażem i napiętym planem prostszy jest prywatny kierowca: samochód czeka, zatrzymuje się tam, gdzie chcesz, i wiezie prosto do hotelu. Podaj nam loty i styl hotelu, a dopasujemy Bentotę do Twojej podróży.',
+      },
     ],
     faq: [
       {
@@ -264,6 +338,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: 'Jak bezpośrednio zarezerwować prywatną wycieczkę, która obejmuje Bentotę?',
         a: 'Wyślij nam terminy przez formularz lub WhatsApp. Nasz lokalny zespół na Sri Lance przygotuje trasę, kierowcę i hotele oraz wyśle bezpłatną wycenę. Rezerwujesz bezpośrednio z nami, bez pośredników.',
+      },
+      {
+        q: 'Ile nocy spędzić w Bentocie?',
+        a: 'Dwie lub trzy noce pasują większości podróżnych. Wystarczy to na pełny dzień na plaży, dzień na rzekę i pobliskie atrakcje oraz spokojny poranek przed dalszą drogą. Jedna noc ma sens głównie jako przystanek między lotniskiem a dłuższą trasą.',
+      },
+      {
+        q: 'Czy w Bentocie można bezpiecznie pływać w morzu?',
+        a: 'To zależy od pory roku. Morze jest spokojniejsze mniej więcej od listopada do kwietnia. Prądy bywają silne, więc pływaj tam, gdzie hotel lub ratownicy uznają to za bezpieczne, i unikaj morza przy czerwonej fladze oraz wysokich falach monsunowych.',
       },
     ],
     ctaTitle: 'Zarezerwuj bezpośrednio prywatną wycieczkę: Bentota',
@@ -303,6 +385,14 @@ export const BENTOTA_DEST: ArticleContent = {
         title: 'Bentota in un itinerario privato',
         body: 'Un itinerario classico visita prima i siti culturali e gli altopiani, poi trascorre due o tre notti a Bentota o Hikkaduwa prima del trasferimento a CMB. Aggiungere tutta la costa sud in una settimana significa passare più tempo in auto: conviene scegliere una sola base di mare. Con 10 o 14 giorni a disposizione si possono includere entrambe le zone.',
       },
+      {
+        title: 'Lunuganga, il fiume Madu e i templi vicino a Bentota',
+        body: 'Oltre alla spiaggia, Bentota è una buona base per escursioni di qualche ora. Lunuganga, la tenuta di campagna dell’architetto Geoffrey Bawa dello Sri Lanka, si trova a breve distanza nell’entroterra ed è nota per i giardini a terrazze. Prima di andare, verificate gli orari di visita. A circa mezz’ora a nord, il fiume Madu attraversa mangrovie e piccole isole durante le gite in barca. Kande Vihara, un tempio vicino ad Aluthgama con una grande statua di Buddha seduto, aggiunge una tappa culturale, e molti hotel offrono trattamenti ayurvedici per una giornata più lenta. Il vostro autista può unire due di queste tappe in una mattina e lasciare il resto della giornata alla spiaggia.',
+      },
+      {
+        title: 'Quante notti e come arrivare',
+        body: 'Due o tre notti vanno bene per la maggior parte dei viaggiatori: un giorno di spiaggia, un giorno per il fiume e i dintorni e una mattina tranquilla prima di ripartire. Una sola notte è soprattutto una tappa di trasferimento. Il tragitto dall’aeroporto di Colombo (CMB) richiede da 1,5 a 2,5 ore circa, e l’autostrada del sud può accorciare la strada verso Galle e la costa meridionale. Anche il treno costiero ferma a Bentota, ma con i bagagli e un programma serrato un autista privato è più semplice: l’auto aspetta, si ferma dove volete e vi porta direttamente in hotel. Indicateci voli e stile di hotel e inseriamo Bentota nel vostro viaggio.',
+      },
     ],
     faq: [
       {
@@ -320,6 +410,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: 'Come posso prenotare direttamente un tour privato che include Bentota?',
         a: 'Inviateci le date dal modulo o su WhatsApp. Il nostro team locale in Sri Lanka prepara itinerario, autista e hotel e vi manda un preventivo gratuito. Prenotate direttamente con noi, senza intermediari.',
+      },
+      {
+        q: 'Quante notti conviene passare a Bentota?',
+        a: 'Due o tre notti vanno bene per la maggior parte dei viaggiatori. Bastano per un giorno intero di spiaggia, un giorno per il fiume e i luoghi vicini e una mattina tranquilla prima di proseguire. Una notte ha senso soprattutto come tappa tra l’aeroporto e un lungo tragitto.',
+      },
+      {
+        q: 'Il mare di Bentota è sicuro per nuotare?',
+        a: 'Dipende dalla stagione. Il mare è più calmo circa da novembre ad aprile. Le correnti possono essere forti: fate il bagno dove l’hotel o i bagnini lo indicano come sicuro ed evitate il mare con bandiera rossa o con onde da monsone.',
       },
     ],
     ctaTitle: 'Prenotate direttamente il vostro tour privato: Bentota',
@@ -359,6 +457,14 @@ export const BENTOTA_DEST: ArticleContent = {
         title: 'Бентота в частном маршруте',
         body: 'Обычно путешествие начинается с культурных достопримечательностей и горного региона, а затем включает две или три ночи в Бентоте или Хиккадуве перед поездкой в аэропорт CMB. За одну неделю совместить Бентоту со всем южным побережьем означает много времени в дороге, поэтому лучше выбрать одну пляжную базу. Для поездки на срок от 10 до 14 дней можно включить оба региона.',
       },
+      {
+        title: 'Лунуганга, река Маду и храмы рядом с Бентотой',
+        body: 'Помимо пляжа, Бентота хорошо подходит как база для поездок на несколько часов. Лунуганга, загородная усадьба архитектора Джеффри Бава из Шри Ланки, находится недалеко от побережья вглубь страны и известна садами на террасах. Перед поездкой уточните часы посещения. Примерно в получасе пути к северу река Маду петляет среди мангровых зарослей и небольших островов во время лодочных прогулок. Храм Кандэ Вихара возле Алутгамы с большой статуей сидящего Будды добавляет культурную остановку, а во многих отелях есть аюрведические процедуры для более спокойного дня. Водитель может объединить две такие поездки в одно утро, а остаток дня останется для пляжа.',
+      },
+      {
+        title: 'Сколько ночей и как добраться',
+        body: 'Двух или трёх ночей хватает большинству путешественников: день на пляже, день для реки и окрестностей и спокойное утро перед дорогой дальше. Одна ночь это в основном остановка по пути. Дорога от аэропорта Коломбо (CMB) занимает примерно от 1,5 до 2,5 часов, а южная скоростная магистраль может сократить путь к Галле и южному побережью. Прибрежная железная дорога тоже останавливается в Бентоте, но с багажом и плотным графиком проще частный водитель: машина ждёт, останавливается там, где вам удобно, и привозит прямо к отелю. Сообщите рейсы и желаемый тип отеля, и мы впишем Бентоту в ваш маршрут.',
+      },
     ],
     faq: [
       {
@@ -376,6 +482,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: 'Как напрямую забронировать частный тур, включающий Бентоту?',
         a: 'Отправьте нам даты через форму на сайте или в WhatsApp. Наша местная команда на Шри Ланке подготовит маршрут, водителя и отели и пришлёт бесплатный расчёт. Вы бронируете напрямую у нас, без посредников.',
+      },
+      {
+        q: 'Сколько ночей провести в Бентоте?',
+        a: 'Большинству путешественников хватает двух или трёх ночей. Этого достаточно для полного пляжного дня, дня на реке и рядом с ней и спокойного утра перед дорогой дальше. Одна ночь имеет смысл в основном как остановка между аэропортом и долгим переездом.',
+      },
+      {
+        q: 'Безопасно ли купаться в море у Бентоты?',
+        a: 'Это зависит от сезона. Море спокойнее примерно с ноября по апрель. Течения бывают сильными, поэтому купайтесь там, где отель или спасатели считают это безопасным, и не заходите в воду при красном флаге или сильных муссонных волнах.',
       },
     ],
     ctaTitle: 'Забронируйте частный тур напрямую: Бентота',
@@ -414,6 +528,14 @@ export const BENTOTA_DEST: ArticleContent = {
         title: 'Bentota in een rondreis',
         body: 'Een gebruikelijke route bezoekt eerst culturele bezienswaardigheden en het hoogland, gevolgd door twee of drie nachten in Bentota of Hikkaduwa voor de terugrit naar CMB. Bentota combineren met de hele zuidkust in één week betekent veel reistijd; kies liever één strandbasis. Met 10 tot 14 dagen kunt u beide gebieden opnemen.',
       },
+      {
+        title: 'Lunuganga, de rivier Madu en tempels bij Bentota',
+        body: 'Naast het strand is Bentota een goede uitvalsbasis voor uitstapjes van een paar uur. Lunuganga, het landgoed van de architect Geoffrey Bawa uit Sri Lanka, ligt op korte afstand landinwaarts en staat bekend om zijn terrastuinen. Controleer vooraf wanneer bezoek en rondleidingen mogelijk zijn. Ongeveer een half uur naar het noorden meandert de rivier Madu tijdens boottochten tussen mangroven en kleine eilanden. Kande Vihara, een tempel bij Aluthgama met een groot zittend Boeddhabeeld, voegt een culturele stop toe, en veel hotels bieden ayurvedische behandelingen voor een rustiger dag. Uw chauffeur kan twee van deze bezienswaardigheden in één ochtend combineren en de rest van de dag voor het strand laten.',
+      },
+      {
+        title: 'Hoeveel nachten en hoe u er komt',
+        body: 'Twee of drie nachten passen bij de meeste reizigers: een dag aan het strand, een dag voor de rivier en de omgeving en een rustige ochtend voor u verder reist. Eén nacht is vooral een tussenstop. De rit vanaf de luchthaven van Colombo (CMB) duurt ongeveer 1,5 tot 2,5 uur, en de zuidelijke snelweg kan de route naar Galle en de zuidkust inkorten. De kusttrein stopt ook in Bentota, maar met bagage en een krap schema is een privéchauffeur eenvoudiger: de auto wacht, stopt waar u wilt en brengt u rechtstreeks naar uw hotel. Laat ons uw vluchten en hotelstijl weten, dan passen we Bentota in uw reis in.',
+      },
     ],
     faq: [
       { q: 'Is Bentota geschikt tijdens de Europese zomer?', a: 'Niet altijd om te zwemmen: van mei tot september kan de zuidwestmoesson regen en ruwe zee brengen. Overweeg dan de oostkust of houd rekening met wisselvallig strandweer.' },
@@ -425,6 +547,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: 'Hoe boek ik rechtstreeks een privétour met Bentota?',
         a: 'Stuur ons uw reisdata via het formulier op de website of via WhatsApp. Ons lokale team in Sri Lanka stelt een route met chauffeur en hotels samen en stuurt u een gratis offerte. U boekt rechtstreeks bij ons, zonder tussenpersonen.',
+      },
+      {
+        q: 'Hoeveel nachten blijf ik in Bentota?',
+        a: 'Twee of drie nachten passen bij de meeste reizigers. Dat geeft ruimte voor een hele dag aan het strand, een dag voor de rivier en bezienswaardigheden in de buurt en een rustige ochtend voor u verder reist. Eén nacht heeft vooral zin als tussenstop tussen de luchthaven en een langere rit.',
+      },
+      {
+        q: 'Is de zee bij Bentota veilig om in te zwemmen?',
+        a: 'Dat hangt van het seizoen af. De zee is ongeveer van november tot april rustiger. Stromingen kunnen sterk zijn: zwem waar uw hotel of de lifeguards het veilig noemen en blijf uit zee bij een rode vlag of hoge moessongolven.',
       },
     ],
     ctaTitle: 'Boek rechtstreeks uw privétour: Bentota',
@@ -464,6 +594,14 @@ export const BENTOTA_DEST: ArticleContent = {
         title: '貸切の周遊ツアーの中のベントタ',
         body: '一般的な流れは、最初に文化と高原地帯を巡り、その後、ベントタまたは近くのヒッカドゥワで、2泊から3泊のビーチを楽しみ、コロンボ空港（CMB）から帰国する形です。1週間で、ミリッサとウェリガマを含む南海岸全体とベントタを組み合わせると、移動時間がかかるため、10日から14日ない限り、ビーチの拠点は一つに絞ってください。',
       },
+      {
+        title: 'ルヌガンガ、マドゥ川、ベントタ近くの寺院',
+        body: 'ベントタは、ビーチ以外にも、数時間の小旅行の拠点に向いています。スリランカの建築家ジェフリー・バワの別邸であるルヌガンガは、内陸へ少し車で走った所にあり、段々になった庭園で知られています。訪問前に、見学できる時間をご確認ください。北へ約30分の所では、マドゥ川が、マングローブや小さな島々の間を流れ、ボートクルーズで楽しめます。アルトガマ近くのカンデ・ヴィハーラ寺院には、大きな座像の仏像があり、文化的な立ち寄り先になります。また、多くのホテルでは、のんびりした一日に向く、アーユルヴェーダのトリートメントを受けられます。ドライバーは、これらのうち2か所を午前中にまとめて回り、午後はビーチに充てることもできます。',
+      },
+      {
+        title: '何泊するか、どう行くか',
+        body: '多くの旅行者には、2泊から3泊がちょうどよい長さです。ビーチで過ごす日、川と周辺を巡る日、次へ向かう前のゆったりした朝、という流れになります。1泊だけの場合は、主に移動の途中の立ち寄りになります。コロンボ空港（CMB）からは、車でおよそ1.5時間から2.5時間かかり、南部高速道路を使うと、ゴールや南海岸方面への道のりが短くなることがあります。海岸線の鉄道もベントタに停まりますが、荷物が多く、予定が詰まっている場合は、専用ドライバー付きの車のほうが簡単です。車は待っていてくれ、希望の場所に停まり、ホテルまで直接送ります。フライトとホテルの希望をお知らせいただければ、それに合わせてベントタを組み込みます。',
+      },
     ],
     faq: [
       {
@@ -481,6 +619,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: 'ベントタは、ご家族に向いていますか？',
         a: 'はい。多くのリゾートホテルにプールがあり、ビーチは長く、川では穏やかなボートクルーズが楽しめます。ファミリー向けの車の専用ドライバーなら、荷物とお子様も楽に管理できます。',
+      },
+      {
+        q: 'ベントタには何泊するのがよいですか？',
+        a: '多くの旅行者には、2泊から3泊が向いています。ビーチで丸一日、川と近くの見どころで一日、次へ向かう前の静かな朝を過ごせます。1泊は、空港と長い移動の間の立ち寄りとして意味があります。',
+      },
+      {
+        q: 'ベントタの海は、泳いでも安全ですか？',
+        a: '季節によって変わります。海が比較的穏やかなのは、およそ11月から4月です。流れが強いことがあるため、ホテルや監視員が安全と示す場所で泳ぎ、赤い旗が出ている日や、モンスーンで波が高い時は、海に入らないでください。',
       },
     ],
     ctaTitle: 'ベントタのビーチ滞在を、貸切で直接予約',
@@ -522,6 +668,14 @@ export const BENTOTA_DEST: ArticleContent = {
         body:
           '常見的安排是先體驗文化與高地，再到本托塔或附近的希卡杜瓦住兩三晚海灘，之後從可倫坡機場（CMB）搭機返程。如果在一週內把本托塔與包括米瑞莎和韋利加馬在內的整個南部海岸結合，會耗掉車程時間，除非有10至14天，否則建議只選一個海灘據點。',
       },
+      {
+        title: '本托塔附近的盧努甘加、馬杜河與寺廟',
+        body: '除了海灘，本托塔也很適合當作數小時小旅行的據點。盧努甘加是斯里蘭卡建築師傑佛瑞·巴瓦的鄉間莊園，位於內陸不遠處，以階梯式庭園聞名，出發前請先確認參觀與導覽時間。往北約三十分鐘，馬杜河在遊船行程中穿過紅樹林與小島。阿盧特加馬附近的坎德寺有一尊大型坐佛像，可增添文化行程，許多飯店也提供阿育吠陀療程，適合想放慢步調的一天。司機可以在同一個上午串連其中兩處，下午仍留給海灘。',
+      },
+      {
+        title: '住幾晚與如何前往',
+        body: '多數旅客住兩到三晚最合適：一天海灘、一天河流與周邊景點，再加上出發前輕鬆的早晨。只住一晚，通常只是轉移途中的停留。從可倫坡機場（CMB）開車約需1.5至2.5小時，南部高速公路有機會縮短前往加勒與南部海岸的路程。沿海鐵路也在本托塔設站，但帶著行李、行程又緊湊時，專屬司機更省事：車子會等您，想停哪裡就停哪裡，並直接送您到飯店。請告訴我們您的航班與飯店風格，我們會把本托塔排進適合的行程。',
+      },
     ],
     faq: [
       {
@@ -539,6 +693,14 @@ export const BENTOTA_DEST: ArticleContent = {
       {
         q: '本托塔適合家庭嗎？',
         a: '適合。許多度假飯店設有泳池，海灘很長，河上也有平靜的遊船。搭配家庭用車的專屬司機，讓行李與孩子都容易照顧。',
+      },
+      {
+        q: '在本托塔要住幾晚？',
+        a: '多數旅客住兩到三晚最合適。這樣有一整天的海灘時光、一天的河流與附近景點，以及出發前安靜的早晨。住一晚主要適合當作機場與長途車程之間的中繼站。',
+      },
+      {
+        q: '本托塔的海適合游泳嗎？',
+        a: '這取決於季節。海面大約在11月至4月較平靜。海流有時很強，請在飯店或救生員認為安全的區域游泳，遇到紅旗或季風浪大時請勿下水。',
       },
     ],
     ctaTitle: '直接預訂本托塔海灘專屬住宿',

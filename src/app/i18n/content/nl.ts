@@ -111,21 +111,26 @@ export const nl: Dict = {
       previewAlt: 'Voorbeeld tourfoto',
       bookNow: 'Boek deze rondreis',
       chatWhatsApp: 'Chat via WhatsApp',
-      trustFreeCancel: 'Gratis annuleren',
+      trustFreeCancel: 'Gratis annuleren tot 1 dag vooraf',
       trustPayLater: 'Later betalen',
       trustLocal: 'Lokaal team sinds 1992',
+      directTitle: 'Waarom rechtstreeks boeken bij Sundown Tours?',
+      direct1: 'U plant uw reis met het lokale team dat de reis ook uitvoert.',
+      direct2: 'Route, hotels en tempo zijn aan te passen aan uw wensen.',
+      direct3: 'U krijgt de volledige prijs schriftelijk voordat u betaalt.',
+      direct4: 'U kunt ons voor en tijdens de reis bereiken via WhatsApp.',
       reviewsTripAdvisor: 'Lees TripAdvisor reviews',
       mobileBookBar: 'Klaar om te boeken?',
     },
     card: {
       perPerson: '/ persoon',
-      freeCancel: 'Gratis annuleren',
-      instantConfirm: 'Directe bevestiging',
+      freeCancel: 'Gratis annuleren tot 1 dag vooraf',
+      instantConfirm: 'Bevestiging binnen 24 uur',
       payLater: 'Later betalen',
     },
     booking: {
       title: 'Boek deze rondreis',
-      freeCancel: 'Gratis annuleren',
+      freeCancel: 'Gratis annuleren tot 1 dag vooraf',
       payLater: 'Later betalen',
       travelers: 'Reizigers',
       travelersWord: 'reizigers',
@@ -336,7 +341,7 @@ export const nl: Dict = {
       kdhWhiteAlt: 'Witte Toyota bus met hoog dak voor gezinsrondreizen op Sri Lanka',
       kdhSilver: 'Zilveren bus met hoog dak',
       kdhSilverAlt: 'Zilveren Toyota bus met hoog dak voor groepsreizen op Sri Lanka',
-      note: 'Airco · Vergunde chauffeur · Kentekenplaten onleesbaar gemaakt voor privacy',
+      note: 'Airco · Ervaren chauffeur · Kentekenplaten onleesbaar gemaakt voor privacy',
     },
     faqTitle: 'Veelgestelde vragen',
     faq: [
@@ -346,7 +351,7 @@ export const nl: Dict = {
       },
       {
         q: 'Is een privéchauffeur inbegrepen in de vakantiepakketten?',
-        a: 'Ja. Elk privépakket omvat een erkende Engelssprekende chauffeurgids, een auto met airco, brandstof en alle chauffeurskosten. U deelt de auto niet met andere groepen.',
+        a: 'Ja. Elk privépakket omvat een ervaren Engelssprekende chauffeurgids, een auto met airco, brandstof en alle chauffeurskosten. U deelt de auto niet met andere groepen.',
       },
       {
         q: 'Kan ik mijn vakantie op Sri Lanka op maat laten maken?',
@@ -430,9 +435,9 @@ export const nl: Dict = {
     partnershipsTitle: 'Lokale partnerschappen',
     partnershipsBody:
       'Wij werken samen met hotels, safarjeep operators en lokale restaurants langs onze routes waaronder Sundown Beach Restaurant in Waskaduwa en vermelden boekingsprijzen transparant in uw offerte.',
-    credentialsTitle: 'Vergunning en registratie',
+    credentialsTitle: 'Bedrijfsregistratie',
     credentialsBody:
-      'Sundown Tours is een lokaal geregistreerde Sri Lankaanse touroperator. Wij publiceren geen registratie- of toerismebordcertificaatnummers op deze pagina tenzij een gescand certificaat beschikbaar is ter verificatie. Vraag ons via WhatsApp als u documentatie nodig heeft voor uw boeking.',
+      'Sundown Tours is een in Sri Lanka geregistreerd bedrijf. Vraag ons via WhatsApp als u onze bedrijfsregistratie wilt zien voordat u boekt.',
     features: {
       f1Title: 'Betaalbare Sri Lanka reisepakketten',
       f1Desc:
@@ -451,8 +456,8 @@ export const nl: Dict = {
         a: 'Wij organiseren sinds 1992 privé rondreizen door Sri Lanka met meer dan 30 jaar lokale expertise en duizenden tevreden reizigers uit heel Europa.',
       },
       {
-        q: 'Bent u een vergunde lokale touroperator?',
-        a: 'Ja, Sundown Tours is een lokaal geregistreerde en vergunde Sri Lankaanse touroperator met professionele, door de overheid erkende chauffeur gidsen.',
+        q: 'Is Sundown Tours een geregistreerd lokaal bedrijf?',
+        a: 'Ja. Sundown Tours is een in Sri Lanka geregistreerd bedrijf, gevestigd in Waskaduwa, Kalutara. U plant uw reis rechtstreeks met ons lokale team en reist met een ervaren chauffeurgids.',
       },
       {
         q: 'Welke talen spreken uw gidsen?',
@@ -632,12 +637,12 @@ export const nl: Dict = {
     h1: 'Annuleringsvoorwaarden',
     heroText:
       'Deze pagina legt uit hoe Sundown Tours Sri Lanka omgaat met boekingswijzigingen, aanbetalingen en annuleringen voor privé rondreizen en chauffeurservice.',
-    lastUpdated: 'Laatst bijgewerkt: 18 juli 2026',
+    lastUpdated: 'Laatst bijgewerkt: 29 december 2026',
     backLink: 'Terug naar home',
     summaryTitle: 'In het kort',
     s1: 'Aanvragen zijn gratis \u2014 geen kosten voor bevestiging',
     s2: 'Een aanbetaling kan nodig zijn om uw data vast te leggen',
-    s3: 'Gratis annuleren tot 14 dagen voor aanvang van uw rondreis',
+    s3: 'Gratis annuleren tot 1 dag voor aanvang van uw rondreis',
     s4: 'Neem contact op via WhatsApp of e mail om wijzigingen te vragen',
     sec1Title: '1. Voordat uw boeking is bevestigd',
     sec1P1:
@@ -652,11 +657,9 @@ export const nl: Dict = {
     sec3Title: '3. Annulering door u',
     sec3Intro:
       'Als u een bevestigde boeking moet annuleren, neem dan zo snel mogelijk contact met ons op. Restituties hangen af van hoe ver van tevoren u annuleert:',
-    tier1Label: '14 of meer dagen voor de startdatum van de rondreis:',
+    tier1Label: '1 dag of meer voor de startdatum van de rondreis:',
     tier1Text: 'volledige restitutie van de betaalde aanbetaling',
-    tier2Label: '7\u201313 dagen voor de startdatum van de rondreis:',
-    tier2Text: '50% restitutie van de aanbetaling',
-    tier3Label: 'Minder dan 7 dagen voor de startdatum, of no show:',
+    tier3Label: 'Minder dan 1 dag voor de startdatum, of no show:',
     tier3Text: 'aanbetaling niet restituabel',
     sec3Note:
       'Reeds gemaakte bank- of betalingsproviderkosten kunnen van enige restitutie worden afgetrokken. Derdenkosten die wij namens u vooruit hebben betaald (parkentickets, hoteldeposits, safarjeeps, enz.) worden alleen gerestitueerd als die leveranciers restitutie toestaan.',
@@ -855,7 +858,7 @@ export const nl: Dict = {
     tour10: {
       title: 'Rondreis Sri Lanka 10 dagen privé | Rondje eiland',
       description:
-        'Rondreis Sri Lanka 10 dagen privé met chauffeur: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella en strand van Hikkaduwa. Vraag een offerte aan.',
+        'Rondreis Sri Lanka 10 dagen privé met chauffeur: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella en strand van Mirissa. Vraag een offerte aan.',
       keywords: 'rondreis Sri Lanka 10 dagen, Sri Lanka 10 dagen met chauffeur, privé rondreis',
     },
     tour8: {
@@ -885,7 +888,7 @@ export const nl: Dict = {
     tour2ek: {
       title: 'Rondreis Sri Lanka 2 dagen privé | Ella en Kandy',
       description:
-        'Rondreis Sri Lanka 2 dagen privé met chauffeur: Ella, Kandy en safari in Udawalawe, vliegveldtransfer. Vraag een offerte aan. Team sinds 1992.',
+        'Rondreis Sri Lanka 2 dagen privé met chauffeur: Ella, Kandy en olifanten in Udawalawe, vliegveldtransfer. Vraag een offerte aan. Team sinds 1992.',
       keywords: 'rondreis Sri Lanka 2 dagen, Sri Lanka 2 dagen met chauffeur, privé rondreis',
     },
     tour2ey: {
@@ -909,7 +912,7 @@ export const nl: Dict = {
     kandyDay: {
       title: 'Dagtocht Kandy Sri Lanka met chauffeur | Tandtempel',
       description:
-        'Dagtocht Kandy Sri Lanka met chauffeur: Tandtempel, meer van Kandy en botanische tuin. Flexibel tempo, alleen uw groep. Vraag een offerte aan.',
+        'Dagtocht Kandy Sri Lanka met chauffeur: Tandtempel, meer van Kandy en een theeplantage. Flexibel tempo, alleen uw groep. Vraag een offerte aan.',
       keywords: 'dagtocht Kandy Sri Lanka, Kandy dagtour met chauffeur, privétour Sri Lanka',
     },
     sigiriyaDay: {
@@ -1035,8 +1038,8 @@ export const nl: Dict = {
     cancellation: {
       title: 'Annuleringsvoorwaarden | Sundown Tours',
       description:
-        'Annuleringsregels voor privé Sri Lanka tours. Gratis annuleren is vaak tot 14 dagen voor start mogelijk. Lees en vraag een offerte. Privechauffeur.',
-      keywords: 'annulering Sri Lanka tour, gratis 14 dagen, Sundown Tours policy',
+        'Annuleringsregels voor privétours door Sri Lanka: gratis annuleren tot 1 dag voor aanvang. Aanbetaling, restitutie en wijzigingen duidelijk uitgelegd.',
+      keywords: 'annulering Sri Lanka tour, gratis 1 dag vooraf, Sundown Tours policy',
     },
     restaurants: {
       title: 'Eten op Sri Lanka | Kust en tourtips',

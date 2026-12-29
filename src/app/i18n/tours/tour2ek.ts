@@ -1,5 +1,5 @@
 import type { TourContent } from './localize';
-import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
+import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES_NO_TRAIN } from './package-inclusions';
 
 /**
  * 2 day Ella + Kandy Sri Lanka round tour (id: tour2ek).
@@ -7,9 +7,9 @@ import { PACKAGE_EXCLUDES, PACKAGE_INCLUDES } from './package-inclusions';
  */
 export const TOUR2EK: TourContent = {
   en: {
-    title: '2 Day Sri Lanka Private Tour: Ella, Kandy and Udawalawe Safari | Airport Drop',
+    title: '2 Day Ella and Kandy Private Tour',
     description:
-      'Discover Sri Lanka’s wildlife, scenic hill country and cultural heritage in this 2 day private tour ending at the airport or your hotel.',
+      'Private 2 day tour to Ella and Kandy with your own driver: Udawalawe elephants, Nine Arch Bridge, Ambuluwawa Tower and the Temple of the Tooth. Ends at the airport or your hotel.',
     duration: '2 Days',
     persons: 'Private Tour (1 to 20 Persons)',
     filecode: '2-day-ella-kandy-private-tour-sri-lanka',
@@ -91,10 +91,10 @@ export const TOUR2EK: TourContent = {
         ],
       },
     ],
-    includes: PACKAGE_INCLUDES.en,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.en,
     excludes: PACKAGE_EXCLUDES.en,
     seoIntro:
-      'Two days is enough to link Ella\'s highland icons with Kandy\'s sacred heritage when a private chauffeur handles the mountain roads. Day one combines Udawalawe Elephant Transit Home for ethical viewing of rescued calves with Nine Arch Bridge, Little Adam\'s Peak, optional Flying Ravana zip lining and Ravana Falls. Day two descends through Ramboda Falls and the spiral Ambuluwawa Tower before Kandy\'s Temple of the Sacred Tooth and a Pinnawala elephant stop en route to the airport or your hotel. Sundown Tours times train viewpoints and hikes to beat midday crowds while you travel in an air conditioned vehicle with unlimited mileage. Accommodation is included; entrance fees and meals stay at your discretion. Ideal as a pre flight mini circuit from the south coast or a focused add on between beach days and departure.',
+      'Two days is enough to link Ella\'s highland icons with Kandy\'s sacred heritage when a private chauffeur handles the mountain roads. Day one combines Udawalawe Elephant Transit Home for ethical viewing of rescued calves with Nine Arch Bridge, Little Adam\'s Peak, optional Flying Ravana zip lining and Ravana Falls. Day two descends through Ramboda Falls and the spiral Ambuluwawa Tower before Kandy\'s Temple of the Sacred Tooth and a Pinnawala elephant stop en route to the airport or your hotel. Sundown Tours times train viewpoints and hikes to beat midday crowds while you travel in an air conditioned vehicle with unlimited mileage. Your hotel night includes breakfast and dinner; entrance fees and lunch are extra. Ideal as a pre flight mini circuit from the south coast or a focused add on between beach days and departure.',
     highlights: [
       'Udawalawe Elephant Transit Home and Ella Nine Arch Bridge viewpoints',
       'Little Adam\'s Peak hike and optional Flying Ravana zip line adventure',
@@ -127,7 +127,7 @@ export const TOUR2EK: TourContent = {
   },
 
   de: {
-    title: '2 Tage Sri Lanka Privatrundreise: Ella, Kandy und Udawalawe Safari | Flughafentransfer',
+    title: '2 Tage Sri Lanka Privatrundreise: Ella, Kandy und Elefanten in Udawalawe',
     description:
       'Entdecken Sie Sri Lankas Tierwelt, malerisches Bergland und kulturelles Erbe auf dieser Privatrundreise über 2 Tage, die am Flughafen oder in Ihrem Hotel endet.',
     duration: '2 Tage',
@@ -135,10 +135,10 @@ export const TOUR2EK: TourContent = {
     tourType: 'Rundreise',
     overview:
       'Erleben Sie eine unvergessliche Reise über 2 Tage durch Sri Lankas Tierwelt, Bergland und kulturelle Hauptstadt. Am ersten Tag besuchen Sie das Udawalawe Elephant Transit Home, bevor es nach Ella geht, um die Nine Arch Bridge, Little Adam’s Peak, Flying Ravana und die Ravana Wasserfälle zu entdecken. Am zweiten Tag reisen Sie durch die malerischen Hügel zu den Ramboda Wasserfällen und dem Ambuluwawa Turm, bevor Sie den heiligen Zahntempel in Kandy und das Pinnawala Elephant Orphanage besuchen. Diese Privatrundreise endet bequem am Flughafen oder in Ihrem Hotel.',
-    includes: PACKAGE_INCLUDES.de,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.de,
     excludes: PACKAGE_EXCLUDES.de,
     seoIntro:
-      'Zwei Tage reichen aus, um die Highlights von Ella mit dem heiligen Kulturerbe von Kandy zu verbinden, wenn ein privater Chauffeur die Bergstraßen übernimmt. Tag eins kombiniert das Udawalawe Elephant Transit Home, die ethische Beobachtung geretteter Elefantenkälber, mit der Nine Arch Bridge, Little Adam\'s Peak, dem optionalen Flying Ravana Zipline Abenteuer und den Ravana Wasserfällen. Tag zwei führt über die Ramboda Wasserfälle und den spiralförmigen Ambuluwawa Turm zum Zahntempel in Kandy und einem Stopp im Pinnawala Elefantenwaisenhaus auf dem Weg zum Flughafen oder Ihrem Hotel. Sundown Tours plant Zugblicke und Wanderungen so, dass Sie den Mittagsandrang vermeiden, während Sie in einem klimatisierten Fahrzeug mit unbegrenzter Kilometerleistung reisen. Die Unterkunft ist inklusive; Eintrittsgebühren und Mahlzeiten bleiben Ihnen selbst überlassen. Ideal als Minirundreise vor dem Flug ab der Südküste oder als gezielte Ergänzung zwischen Strandtagen und Abreise.',
+      'Zwei Tage reichen aus, um die Highlights von Ella mit dem heiligen Kulturerbe von Kandy zu verbinden, wenn ein privater Chauffeur die Bergstraßen übernimmt. Tag eins kombiniert das Udawalawe Elephant Transit Home, die ethische Beobachtung geretteter Elefantenkälber, mit der Nine Arch Bridge, Little Adam\'s Peak, dem optionalen Flying Ravana Zipline Abenteuer und den Ravana Wasserfällen. Tag zwei führt über die Ramboda Wasserfälle und den spiralförmigen Ambuluwawa Turm zum Zahntempel in Kandy und einem Stopp im Pinnawala Elefantenwaisenhaus auf dem Weg zum Flughafen oder Ihrem Hotel. Sundown Tours plant Zugblicke und Wanderungen so, dass Sie den Mittagsandrang vermeiden, während Sie in einem klimatisierten Fahrzeug mit unbegrenzter Kilometerleistung reisen. Die Hotelnacht ist mit Frühstück und Abendessen inklusive; Eintrittsgebühren und Mittagessen kommen hinzu. Ideal als Minirundreise vor dem Flug ab der Südküste oder als gezielte Ergänzung zwischen Strandtagen und Abreise.',
     highlights: [
       'Udawalawe Elephant Transit Home und Aussichtspunkte an der Nine Arch Bridge in Ella',
       'Wanderung zum Little Adam\'s Peak und optionales Flying Ravana Zipline Abenteuer',
@@ -237,7 +237,7 @@ export const TOUR2EK: TourContent = {
   },
 
   fr: {
- title: 'Circuit privé de 2 jours au Sri Lanka : Ella, Kandy et safari à Udawalawe | Transfert aéroport',
+ title: 'Circuit privé de 2 jours au Sri Lanka : Ella, Kandy et les éléphants d’Udawalawe',
  description:
  'Découvrez la faune, les paysages de montagne et le patrimoine culturel du Sri Lanka lors de ce circuit privé de 2 jours se terminant à l’aéroport ou à votre hôtel.',
  duration: '2 jours',
@@ -245,10 +245,10 @@ export const TOUR2EK: TourContent = {
  tourType: 'Circuit',
  overview:
  'Vivez un voyage inoubliable de 2 jours à travers la faune, les hauts plateaux et la capitale culturelle du Sri Lanka. Le premier jour, visitez l’Udawalawe Elephant Transit Home avant de rejoindre Ella pour découvrir le Nine Arch Bridge, le Little Adam’s Peak, Flying Ravana et les chutes de Ravana. Le deuxième jour, traversez les collines pittoresques jusqu’aux chutes de Ramboda et à la tour d’Ambuluwawa avant de découvrir le sacré Temple de la Dent à Kandy et l’orphelinat d’éléphants de Pinnawala. Ce circuit privé se termine confortablement à l’aéroport ou à votre hôtel.',
- includes: PACKAGE_INCLUDES.fr,
+ includes: PACKAGE_INCLUDES_NO_TRAIN.fr,
  excludes: PACKAGE_EXCLUDES.fr,
  seoIntro:
- 'Deux jours suffisent pour relier les incontournables d’Ella au patrimoine sacré de Kandy lorsqu’un chauffeur privé prend en charge les routes de montagne. Le premier jour associe le centre de transit des éléphants d’Udawalawe, pour une observation éthique de bébés éléphants secourus, au pont Nine Arch, à Little Adam’s Peak, à la tyrolienne optionnelle Flying Ravana et aux chutes de Ravana. Le second jour descend par les chutes de Ramboda et la tour en spirale d’Ambuluwawa avant le Temple de la Dent Sacrée à Kandy et un arrêt à l’orphelinat des éléphants de Pinnawala en route vers l’aéroport ou votre hôtel. Sundown Tours planifie les passages du train et les randonnées pour éviter la foule de midi, tandis que vous voyagez dans un véhicule climatisé au kilométrage illimité. L’hébergement est inclus ; les frais d’entrée et les repas restent à votre discrétion. Idéal comme petit circuit avant un vol depuis la côte sud ou comme complément ciblé entre les jours de plage et le départ.',
+ 'Deux jours suffisent pour relier les incontournables d’Ella au patrimoine sacré de Kandy lorsqu’un chauffeur privé prend en charge les routes de montagne. Le premier jour associe le centre de transit des éléphants d’Udawalawe, pour une observation éthique de bébés éléphants secourus, au pont Nine Arch, à Little Adam’s Peak, à la tyrolienne optionnelle Flying Ravana et aux chutes de Ravana. Le second jour descend par les chutes de Ramboda et la tour en spirale d’Ambuluwawa avant le Temple de la Dent Sacrée à Kandy et un arrêt à l’orphelinat des éléphants de Pinnawala en route vers l’aéroport ou votre hôtel. Sundown Tours planifie les passages du train et les randonnées pour éviter la foule de midi, tandis que vous voyagez dans un véhicule climatisé au kilométrage illimité. La nuit d’hôtel comprend petit déjeuner et dîner ; les entrées et les déjeuners sont en supplément. Idéal comme petit circuit avant un vol depuis la côte sud ou comme complément ciblé entre les jours de plage et le départ.',
  highlights: [
  'Centre de transit des éléphants d’Udawalawe et points de vue du pont Nine Arch à Ella',
  'Randonnée à Little Adam’s Peak et tyrolienne optionnelle Flying Ravana',
@@ -347,7 +347,7 @@ export const TOUR2EK: TourContent = {
  },
 
   it: {
-    title: 'Tour privato di 2 giorni in Sri Lanka: Ella, Kandy e safari a Udawalawe | Transfer dall’aeroporto',
+    title: 'Tour privato di 2 giorni in Sri Lanka: Ella, Kandy e gli elefanti di Udawalawe',
     description:
       'Scoprite la fauna selvatica, i paesaggi collinari e il patrimonio culturale dello Sri Lanka in questo tour privato di 2 giorni con trasferimento finale in aeroporto o in hotel.',
     duration: '2 giorni',
@@ -355,10 +355,10 @@ export const TOUR2EK: TourContent = {
     tourType: 'Tour completo',
     overview:
       'Vivete un indimenticabile viaggio di 2 giorni tra la fauna selvatica, le colline e la capitale culturale dello Sri Lanka. Il primo giorno visitate l’Udawalawe Elephant Transit Home prima di dirigervi a Ella per scoprire il Nine Arch Bridge, il Little Adam’s Peak, Flying Ravana e le cascate di Ravana. Il secondo giorno, attraversate le colline panoramiche fino alle cascate di Ramboda e alla torre di Ambuluwawa, prima di scoprire il sacro Tempio del Dente a Kandy e l’orfanotrofio degli elefanti di Pinnawala. Questo tour privato si conclude comodamente in aeroporto o nel tuo hotel.',
-    includes: PACKAGE_INCLUDES.it,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.it,
     excludes: PACKAGE_EXCLUDES.it,
     seoIntro:
-      'Due giorni sono sufficienti per collegare le icone dell’altopiano di Ella al patrimonio sacro di Kandy, con un autista privato che gestisce le strade di montagna. Il primo giorno combina l’Udawalawe Elephant Transit Home, per un’osservazione etica di cuccioli di elefante salvati, con il ponte Nine Arch, Little Adam’s Peak, la tirolesa opzionale Flying Ravana e le cascate di Ravana. Il secondo giorno scende attraverso le cascate di Ramboda e la torre a spirale di Ambuluwawa prima del Tempio del Dente del Buddha a Kandy e una sosta all’orfanotrofio degli elefanti di Pinnawala in viaggio verso l’aeroporto o il vostro hotel. Sundown Tours pianifica i punti panoramici del treno e le escursioni per evitare la folla di mezzogiorno, mentre viaggiate in un veicolo climatizzato con chilometraggio illimitato. L’alloggio è incluso; i biglietti d’ingresso e i pasti restano a vostra discrezione. Ideale come mini circuito prima del volo dalla costa meridionale o come tappa mirata tra i giorni di spiaggia e la partenza.',
+      'Due giorni sono sufficienti per collegare le icone dell’altopiano di Ella al patrimonio sacro di Kandy, con un autista privato che gestisce le strade di montagna. Il primo giorno combina l’Udawalawe Elephant Transit Home, per un’osservazione etica di cuccioli di elefante salvati, con il ponte Nine Arch, Little Adam’s Peak, la tirolesa opzionale Flying Ravana e le cascate di Ravana. Il secondo giorno scende attraverso le cascate di Ramboda e la torre a spirale di Ambuluwawa prima del Tempio del Dente del Buddha a Kandy e una sosta all’orfanotrofio degli elefanti di Pinnawala in viaggio verso l’aeroporto o il vostro hotel. Sundown Tours pianifica i punti panoramici del treno e le escursioni per evitare la folla di mezzogiorno, mentre viaggiate in un veicolo climatizzato con chilometraggio illimitato. La notte in hotel comprende colazione e cena; ingressi e pranzi sono esclusi. Ideale come mini circuito prima del volo dalla costa meridionale o come tappa mirata tra i giorni di spiaggia e la partenza.',
     highlights: [
       'Udawalawe Elephant Transit Home e punti panoramici del ponte Nine Arch a Ella',
       'Escursione a Little Adam’s Peak e tirolesa opzionale Flying Ravana',
@@ -457,7 +457,7 @@ export const TOUR2EK: TourContent = {
   },
 
   es: {
-    title: 'Tour privado de 2 días por Sri Lanka: Ella, Kandy y safari en Udawalawe | Traslado desde el aeropuerto',
+    title: 'Tour privado de 2 días por Sri Lanka: Ella, Kandy y los elefantes de Udawalawe',
     description:
       'Descubra la fauna, el paisaje montañoso y el patrimonio cultural de Sri Lanka en este tour privado de 2 días que termina en el aeropuerto o en su hotel.',
     duration: '2 días',
@@ -465,10 +465,10 @@ export const TOUR2EK: TourContent = {
     tourType: 'Circuito',
     overview:
       'Viva un viaje inolvidable de 2 días a través de la fauna, las tierras altas y la capital cultural de Sri Lanka. El primer día, visite el Udawalawe Elephant Transit Home antes de dirigirse a Ella para explorar el Nine Arch Bridge, el Little Adam’s Peak, Flying Ravana y las cascadas de Ravana. El segundo día, viaja por las colinas panorámicas hasta la cascada de Ramboda y la torre de Ambuluwawa antes de descubrir el sagrado Templo del Diente en Kandy y el orfanato de elefantes de Pinnawala. Este tour privado termina cómodamente en el aeropuerto o en su hotel.',
-    includes: PACKAGE_INCLUDES.es,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.es,
     excludes: PACKAGE_EXCLUDES.es,
     seoIntro:
-      'Dos días son suficientes para conectar los iconos de las tierras altas de Ella con el patrimonio sagrado de Kandy cuando un chofer privado se encarga de las carreteras de montaña. El primer día combina el Udawalawe Elephant Transit Home: observación ética de crías de elefante rescatadas, con el puente Nine Arch, Little Adam’s Peak, la tirolina opcional Flying Ravana y las cataratas de Ravana. El segundo día recorra las cataratas de Ramboda y la torre en espiral de Ambuluwawa antes del Templo del Diente de Buda en Kandy y una parada en el orfanato de elefantes de Pinnawala en el camino al aeropuerto o a su hotel. Sundown Tours programa los miradores del tren y las caminatas para evitar las multitudes del mediodía mientras usted viaja en un vehículo con aire acondicionado y kilometraje ilimitado. El alojamiento está incluido; las entradas y las comidas quedan a su discreción. Ideal como mini circuito antes de un vuelo desde la costa sur o como complemento entre días de playa y la salida.',
+      'Dos días son suficientes para conectar los iconos de las tierras altas de Ella con el patrimonio sagrado de Kandy cuando un chofer privado se encarga de las carreteras de montaña. El primer día combina el Udawalawe Elephant Transit Home: observación ética de crías de elefante rescatadas, con el puente Nine Arch, Little Adam’s Peak, la tirolina opcional Flying Ravana y las cataratas de Ravana. El segundo día recorra las cataratas de Ramboda y la torre en espiral de Ambuluwawa antes del Templo del Diente de Buda en Kandy y una parada en el orfanato de elefantes de Pinnawala en el camino al aeropuerto o a su hotel. Sundown Tours programa los miradores del tren y las caminatas para evitar las multitudes del mediodía mientras usted viaja en un vehículo con aire acondicionado y kilometraje ilimitado. La noche de hotel incluye desayuno y cena; las entradas y los almuerzos van aparte. Ideal como mini circuito antes de un vuelo desde la costa sur o como complemento entre días de playa y la salida.',
     highlights: [
       'Udawalawe Elephant Transit Home y miradores del puente Nine Arch en Ella',
       'Caminata a Little Adam’s Peak y tirolina opcional Flying Ravana',
@@ -567,7 +567,7 @@ export const TOUR2EK: TourContent = {
   },
 
   pl: {
- title: 'Prywatna wycieczka po Sri Lance 2 dni: Ella, Kandy i safari w Udawalawe | Transfer z lotniska',
+ title: 'Prywatna wycieczka po Sri Lance 2 dni: Ella, Kandy i słonie w Udawalawe',
  description:
  'Odkryj dziką przyrodę, malownicze wzgórza i dziedzictwo kulturowe Sri Lanki podczas tej dwudniowej prywatnej wycieczki zakończonej na lotnisku lub w hotelu.',
  duration: '2 dni',
@@ -575,10 +575,10 @@ export const TOUR2EK: TourContent = {
  tourType: 'Wycieczka objazdowa',
  overview:
  'Przeżyj niezapomnianą dwudniową podróż przez dziką przyrodę, wzgórza i kulturalną stolicę Sri Lanki. Pierwszego dnia odwiedzisz Udawalawe Elephant Transit Home, a następnie wyruszysz do Elli, by zobaczyć Nine Arch Bridge, Little Adam’s Peak, Flying Ravana i wodospady Ravana. Drugiego dnia przejedziesz przez malownicze wzgórza do wodospadu Ramboda i wieży Ambuluwawa, a następnie odwiedzisz świętą Świątynię Zęba Buddy w Kandy i sierociniec słoni w Pinnawali. Ta prywatna wycieczka zakończy się wygodnie na lotnisku lub w hotelu.',
- includes: PACKAGE_INCLUDES.pl,
+ includes: PACKAGE_INCLUDES_NO_TRAIN.pl,
  excludes: PACKAGE_EXCLUDES.pl,
  seoIntro:
- 'Dwa dni wystarczą, aby połączyć ikoniczne miejsca wyżyn Elli ze świętym dziedzictwem Kandy, gdy prywatny kierowca zajmuje się górskimi drogami. Pierwszy dzień łączy Udawalawe Elephant Transit Home, czyli etyczną obserwację uratowanych młodych słoni, z mostem Nine Arch, Little Adam’s Peak, opcjonalną tyrolką Flying Ravana i wodospadami Ravana. Drugi dzień prowadzi przez wodospady Ramboda i spiralną wieżę Ambuluwawa, a następnie do Świątyni Zęba Buddy w Kandy oraz do przystanku w sierocińcu słoni w Pinnawali w drodze na lotnisko lub do hotelu. Sundown Tours planuje punkty widokowe przy torach i wędrówki tak, by uniknąć tłumów w środku dnia, podczas gdy Państwo podróżują klimatyzowanym pojazdem z nielimitowanym przebiegiem. Nocleg jest wliczony w cenę; opłaty za wstęp i posiłki pozostają do Państwa decyzji. Idealna jako krótka wycieczka przed lotem z południowego wybrzeża lub jako dodatek między dniami na plaży a wyjazdem.',
+ 'Dwa dni wystarczą, aby połączyć ikoniczne miejsca wyżyn Elli ze świętym dziedzictwem Kandy, gdy prywatny kierowca zajmuje się górskimi drogami. Pierwszy dzień łączy Udawalawe Elephant Transit Home, czyli etyczną obserwację uratowanych młodych słoni, z mostem Nine Arch, Little Adam’s Peak, opcjonalną tyrolką Flying Ravana i wodospadami Ravana. Drugi dzień prowadzi przez wodospady Ramboda i spiralną wieżę Ambuluwawa, a następnie do Świątyni Zęba Buddy w Kandy oraz do przystanku w sierocińcu słoni w Pinnawali w drodze na lotnisko lub do hotelu. Sundown Tours planuje punkty widokowe przy torach i wędrówki tak, by uniknąć tłumów w środku dnia, podczas gdy Państwo podróżują klimatyzowanym pojazdem z nielimitowanym przebiegiem. Nocleg ze śniadaniem i kolacją jest w cenie; bilety wstępu i lunche są dodatkowo płatne. Idealna jako krótka wycieczka przed lotem z południowego wybrzeża lub jako dodatek między dniami na plaży a wyjazdem.',
  highlights: [
  'Udawalawe Elephant Transit Home i punkty widokowe mostu Nine Arch w Elli',
  'Wędrówka na Little Adam’s Peak i opcjonalna tyrolka Flying Ravana',
@@ -677,7 +677,7 @@ export const TOUR2EK: TourContent = {
  },
 
   ru: {
-    title: 'Частный тур на 2 дня по Шри Ланке: Элла, Канди и сафари в Удавалаве | Трансфер из аэропорта',
+    title: 'Частный тур на 2 дня по Шри Ланке: Элла, Канди и слоны Удавалаве',
     description:
       'Откройте для себя дикую природу, живописную горную местность и культурное наследие Шри Ланки в этом частном туре на 2 дня, завершающемся в аэропорту или в вашем отеле.',
     duration: '2 дня',
@@ -685,10 +685,10 @@ export const TOUR2EK: TourContent = {
     tourType: 'Обзорный тур',
     overview:
       'Совершите незабываемое двухдневное путешествие по дикой природе, горной местности и культурной столице Шри Ланки. В первый день вы посетите Udawalawe Elephant Transit Home перед тем, как отправиться в Эллу, чтобы увидеть мост Девяти Арок, Малый пик Адама, Flying Ravana и водопады Равана. На второй день вы проедете через живописные холмы к водопаду Рамбода и башне Амбулувава, а затем посетите священный Храм Зуба Будды в Канди и приют слонов Пиннавела. Этот частный тур удобно завершается в аэропорту или в вашем отеле.',
-    includes: PACKAGE_INCLUDES.ru,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.ru,
     excludes: PACKAGE_EXCLUDES.ru,
     seoIntro:
-      'Двух дней достаточно, чтобы соединить главные достопримечательности горной Эллы со священным наследием Канди, когда частный шофёр берёт на себя горные дороги. Первый день сочетает Udawalawe Elephant Transit Home этичное наблюдение за спасёнными слонятами с мостом Девяти Арок, Малый пик Адама, опциональным зиплайном Flying Ravana и водопадами Равана. Второй день проходит через водопады Рамбода и спиральную башню Амбулувава перед Храмом Зуба Будды в Канди и остановкой в приюте для слонов Пиннавела на пути в аэропорт или ваш отель. Sundown Tours планирует смотровые точки поезда и походы так, чтобы избежать полуденных толп, пока вы путешествуете в кондиционированном автомобиле с неограниченным пробегом. Проживание включено; входные билеты и питание остаются на ваш выбор. Идеально как короткий маршрут перед вылетом с южного побережья или как дополнение между пляжными днями и отъездом.',
+      'Двух дней достаточно, чтобы соединить главные достопримечательности горной Эллы со священным наследием Канди, когда частный шофёр берёт на себя горные дороги. Первый день сочетает Udawalawe Elephant Transit Home этичное наблюдение за спасёнными слонятами с мостом Девяти Арок, Малый пик Адама, опциональным зиплайном Flying Ravana и водопадами Равана. Второй день проходит через водопады Рамбода и спиральную башню Амбулувава перед Храмом Зуба Будды в Канди и остановкой в приюте для слонов Пиннавела на пути в аэропорт или ваш отель. Sundown Tours планирует смотровые точки поезда и походы так, чтобы избежать полуденных толп, пока вы путешествуете в кондиционированном автомобиле с неограниченным пробегом. Ночь в отеле с завтраком и ужином включена; входные билеты и обеды оплачиваются отдельно. Идеально как короткий маршрут перед вылетом с южного побережья или как дополнение между пляжными днями и отъездом.',
     highlights: [
       'Udawalawe Elephant Transit Home и смотровые точки моста Девяти Арок в Элле',
       'Поход на Малый пик Адама и опциональный зиплайн Flying Ravana',
@@ -786,7 +786,7 @@ export const TOUR2EK: TourContent = {
     ],
   },
   nl: {
-    title: 'Privétour van 2 dagen door Sri Lanka: Ella, Kandy en safari in Udawalawe | Transfer naar de luchthaven',
+    title: 'Privétour van 2 dagen door Sri Lanka: Ella, Kandy en de olifanten van Udawalawe',
     description:
       'Ontdek de wilde dieren, het groene heuvelland en het culturele erfgoed van Sri Lanka tijdens deze privétour van 2 dagen, die eindigt op de luchthaven of bij uw hotel.',
     duration: '2 dagen',
@@ -794,10 +794,10 @@ export const TOUR2EK: TourContent = {
     tourType: 'Rondreis',
     overview:
       'Beleef een onvergetelijke reis van 2 dagen door de wilde natuur, het heuvelland en de culturele hoofdstad van Sri Lanka. Op de eerste dag bezoekt u het Udawalawe Elephant Transit Home en reist u daarna naar Ella voor de Nine Arch Bridge, Little Adam’s Peak, Flying Ravana en Ravana Falls. Op de tweede dag rijdt u door het groene heuvelland naar Ramboda Falls en de toren van Ambuluwawa, en daarna naar de heilige Tempel van de Tand in Kandy en het olifantenweeshuis van Pinnawala. Deze privétour eindigt comfortabel op de luchthaven of bij uw hotel.',
-    includes: PACKAGE_INCLUDES.nl,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.nl,
     excludes: PACKAGE_EXCLUDES.nl,
     seoIntro:
-      'Twee dagen zijn genoeg om de hoogtepunten in het hoogland van Ella te verbinden met het heilige erfgoed van Kandy, terwijl een privéchauffeur de bergwegen rijdt. Op de eerste dag bekijkt u geredde olifantenkalveren op een verantwoorde manier in het Udawalawe Elephant Transit Home, en bezoekt u de Nine Arch Bridge, Little Adam’s Peak, de optionele tokkelbaan van Flying Ravana en Ravana Falls. Op de tweede dag daalt u af langs Ramboda Falls en de spiraalvormige toren van Ambuluwawa. Daarna bezoekt u de Tempel van de Tand in Kandy en stopt u bij de olifanten van Pinnawala, onderweg naar de luchthaven of uw hotel. Sundown Tours plant de uitzichtpunten bij de trein en de wandelingen zo dat u de drukte rond het middaguur voor bent, terwijl u reist in een privévoertuig met airconditioning en een onbeperkt aantal kilometers. Overnachting is inbegrepen. Entreegelden en maaltijden regelt u zelf. Geschikt als korte rondreis vóór uw vlucht vanaf de zuidkust, of als gerichte aanvulling tussen stranddagen en vertrek.',
+      'Twee dagen zijn genoeg om de hoogtepunten in het hoogland van Ella te verbinden met het heilige erfgoed van Kandy, terwijl een privéchauffeur de bergwegen rijdt. Op de eerste dag bekijkt u geredde olifantenkalveren op een verantwoorde manier in het Udawalawe Elephant Transit Home, en bezoekt u de Nine Arch Bridge, Little Adam’s Peak, de optionele tokkelbaan van Flying Ravana en Ravana Falls. Op de tweede dag daalt u af langs Ramboda Falls en de spiraalvormige toren van Ambuluwawa. Daarna bezoekt u de Tempel van de Tand in Kandy en stopt u bij de olifanten van Pinnawala, onderweg naar de luchthaven of uw hotel. Sundown Tours plant de uitzichtpunten bij de trein en de wandelingen zo dat u de drukte rond het middaguur voor bent, terwijl u reist in een privévoertuig met airconditioning en een onbeperkt aantal kilometers. Overnachting is inbegrepen. Ontbijt en avondeten zijn inbegrepen, entreegelden en lunch komen erbij. Geschikt als korte rondreis vóór uw vlucht vanaf de zuidkust, of als gerichte aanvulling tussen stranddagen en vertrek.',
     highlights: [
       'Udawalawe Elephant Transit Home en uitzichtpunten bij de Nine Arch Bridge in Ella',
       'Wandeling naar Little Adam’s Peak en optioneel tokkelavontuur bij Flying Ravana',
@@ -896,17 +896,17 @@ export const TOUR2EK: TourContent = {
   },
 
   ja: {
-    title: '2日間 スリランカ貸切ツアー：エッラ、キャンディ、ウダワラウェのサファリ | 空港まで送迎',
+    title: '2日間 スリランカ貸切ツアー：エッラ、キャンディ、ウダワラウェのゾウ',
     description: 'スリランカの野生動物、美しい高原地帯、文化遺産を巡り、空港またはホテルで終わる、2日間の貸切ツアーです。',
     duration: '2日間',
     persons: '貸切ツアー（1名から20名）',
     tourType: '周遊ツアー',
     overview:
       'スリランカの野生動物、高原地帯、文化の古都を巡る、忘れられない2日間の旅です。\n\n1日目は、ウダワラウェのエレファント・トランジット・ホームを訪ね、エッラへ向かい、ナインアーチブリッジ、リトル・アダムスピーク、フライング・ラーヴァナ、ラーヴァナの滝を巡ります。\n\n2日目は、景色のよい丘を抜けて、ランボダの滝とアンブルワワ・タワーを訪ね、キャンディの仏歯寺とピンナワラの象の孤児院を見学します。\n\n貸切ツアーは、空港またはホテルで終わります。',
-    includes: PACKAGE_INCLUDES.ja,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.ja,
     excludes: PACKAGE_EXCLUDES.ja,
     seoIntro:
-      'ドライバーが山道を担当する貸切なら、2日間で、エッラの高原の名所と、キャンディの聖なる遺産をつなげます。1日目は、保護された子ゾウを見られるウダワラウェのエレファント・トランジット・ホーム、ナインアーチブリッジ、リトル・アダムスピーク、オプションのフライング・ラーヴァナのジップライン、ラーヴァナの滝です。2日目は、ランボダの滝と螺旋状のアンブルワワ・タワーを経て、キャンディの仏歯寺に行き、空港またはホテルへ向かう途中に、ピンナワラのゾウに立ち寄ります。Sundown Toursは、正午の混雑を避けて、列車の撮影スポットとハイキングの時間を設定します。エアコン付きで走行距離無制限の車で移動します。宿泊は含まれ、入場料と食事は、お客様のご判断です。南海岸からフライト前の小さな周遊や、ビーチの日と出発の間の短い旅に向いています。',
+      'ドライバーが山道を担当する貸切なら、2日間で、エッラの高原の名所と、キャンディの聖なる遺産をつなげます。1日目は、保護された子ゾウを見られるウダワラウェのエレファント・トランジット・ホーム、ナインアーチブリッジ、リトル・アダムスピーク、オプションのフライング・ラーヴァナのジップライン、ラーヴァナの滝です。2日目は、ランボダの滝と螺旋状のアンブルワワ・タワーを経て、キャンディの仏歯寺に行き、空港またはホテルへ向かう途中に、ピンナワラのゾウに立ち寄ります。Sundown Toursは、正午の混雑を避けて、列車の撮影スポットとハイキングの時間を設定します。エアコン付きで走行距離無制限の車で移動します。朝食と夕食付きの宿泊が含まれ、入場料と昼食は別料金です。南海岸からフライト前の小さな周遊や、ビーチの日と出発の間の短い旅に向いています。',
     highlights: [
       'ウダワラウェのエレファント・トランジット・ホームと、エッラのナインアーチブリッジの展望台',
       'リトル・アダムスピークのハイキングと、オプションのフライング・ラーヴァナのジップライン',
@@ -1004,17 +1004,17 @@ export const TOUR2EK: TourContent = {
     ],
   },
   zh: {
-    title: '2天斯里蘭卡專屬包車之旅：艾拉、康提與烏達瓦拉韋野生動物遊｜終點機場',
+    title: '2天斯里蘭卡專屬包車之旅：艾拉、康提與烏達瓦拉韋大象',
     description: '在這趟2天專屬行程中，探索斯里蘭卡的野生動物、風景高地與文化遺產，終點為機場或您的飯店。',
     duration: '2天',
     persons: '專屬行程（1至20位）',
     tourType: '環島行程',
     overview:
       '體驗難忘的2天旅程，穿越斯里蘭卡的野生動物、高地與文化古都。第一天先參觀烏達瓦拉韋大象孤兒院，再前往艾拉探索九孔橋、小亞當峰、飛行羅波那與羅波那瀑布。第二天穿越風景優美的山丘，前往藍博達瀑布與安布盧瓦瓦塔，接著探索康提神聖的佛牙寺與品納瓦拉大象孤兒院。這趟專屬行程方便地結束於機場或您的飯店。',
-    includes: PACKAGE_INCLUDES.zh,
+    includes: PACKAGE_INCLUDES_NO_TRAIN.zh,
     excludes: PACKAGE_EXCLUDES.zh,
     seoIntro:
-      '有專屬司機處理山路，兩天就足以串連艾拉的高地代表景點與康提的神聖遺產。第一天結合烏達瓦拉韋大象孤兒院（以友善的方式觀察獲救的小象）、九孔橋、小亞當峰、選擇性的飛行羅波那高空滑索與羅波那瀑布。第二天下山途中經過藍博達瀑布與螺旋狀的安布盧瓦瓦塔，再到康提佛牙寺，並在前往機場或您的飯店途中停靠品納瓦拉大象孤兒院。Sundown Tours會安排火車觀景點與健行的時間，避開正午人潮，您乘坐有空調、里程不限的車輛。行程包含住宿，門票與餐食由您自行決定。非常適合作為從南部海岸出發的登機前小環線，或介於海灘日與離境之間的精簡延伸行程。',
+      '有專屬司機處理山路，兩天就足以串連艾拉的高地代表景點與康提的神聖遺產。第一天結合烏達瓦拉韋大象孤兒院（以友善的方式觀察獲救的小象）、九孔橋、小亞當峰、選擇性的飛行羅波那高空滑索與羅波那瀑布。第二天下山途中經過藍博達瀑布與螺旋狀的安布盧瓦瓦塔，再到康提佛牙寺，並在前往機場或您的飯店途中停靠品納瓦拉大象孤兒院。Sundown Tours會安排火車觀景點與健行的時間，避開正午人潮，您乘坐有空調、里程不限的車輛。行程包含附早餐與晚餐的住宿，門票與午餐另計。非常適合作為從南部海岸出發的登機前小環線，或介於海灘日與離境之間的精簡延伸行程。',
     highlights: [
       '烏達瓦拉韋大象孤兒院與艾拉九孔橋觀景點',
       '小亞當峰健行與選擇性的飛行羅波那高空滑索冒險',

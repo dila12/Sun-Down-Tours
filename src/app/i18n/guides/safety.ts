@@ -24,7 +24,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       {
         id: 'roadTravel',
         title: 'Road travel, tuk tuks and private drivers',
-        body: 'Sri Lankan driving is assertive by Western standards. Narrow roads, buses overtaking on bends and pedestrians on highway edges are normal. As a passenger, wear seatbelts when available and avoid night driving on unfamiliar hill country roads if you self drive.\n\nMost visitors on round tours travel with a licensed chauffeur guide in an insured vehicle, which is the safest and least stressful way to cover distance. If you use tuk tuks locally, choose drivers with roadworthy vehicles and wear a helmet yourself on busy routes.',
+        body: 'Sri Lankan driving is assertive by Western standards. Narrow roads, buses overtaking on bends and pedestrians on highway edges are normal. As a passenger, wear seatbelts when available and avoid night driving on unfamiliar hill country roads if you self drive.\n\nMost visitors on round tours travel with an experienced chauffeur guide in an insured vehicle, which is the safest and least stressful way to cover distance. If you use tuk tuks locally, choose drivers with roadworthy vehicles and wear a helmet yourself on busy routes.',
       },
       {
         id: 'templesAndRespect',
@@ -53,7 +53,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Is it safe to drive yourself in Sri Lanka?',
-        a: 'Self driving is legal but demanding: traffic is chaotic and signage limited outside main routes. Most visitors prefer a licensed chauffeur guide who knows road conditions and handles parking at busy sites.',
+        a: 'Self driving is legal but demanding: traffic is chaotic and signage limited outside main routes. Most visitors prefer an experienced chauffeur guide who knows road conditions and handles parking at busy sites.',
       },
       {
         q: 'Are safaris in Yala safe?',
@@ -61,7 +61,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Is it safe to travel to Sri Lanka from Europe?',
-        a: 'Yes, for typical holiday routes when you use reputable transport, keep valuables secure in crowds and follow temple etiquette. Check current FCDO advice before you fly. A licensed private chauffeur guide is how most UK visitors move around.',
+        a: 'Yes, for typical holiday routes when you use reputable transport, keep valuables secure in crowds and follow temple etiquette. Check current FCDO advice before you fly. An experienced private chauffeur guide is how most UK visitors move around.',
       },
       {
         q: 'Is Sri Lanka safe for tourists right now?',
@@ -77,7 +77,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Travel with a trusted local driver guide',
-    ctaBody: 'Our insured private tours pair you with licensed chauffeur guides who handle navigation, site logistics and vetted lunch stops so you focus on the experience, not on avoiding pitfalls. Book direct with our local team: free quote, English speaking chauffeur guide, no middlemen.',
+    ctaBody: 'Our insured private tours pair you with experienced chauffeur guides who handle navigation, site logistics and vetted lunch stops so you focus on the experience, not on avoiding pitfalls. Book direct with our local team: free quote, English speaking chauffeur guide, no middlemen.',
     ctaLabel: 'Get a free quote',
     relatedTours: [
       { pageId: 'tour7', label: '7 Day Sri Lanka Private Tour' },
@@ -113,7 +113,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'Straßenverkehr, Tuk Tuks und Privatfahrer',
-        body: 'Das Fahren in Sri Lanka ist nach europäischen Maßstäben forsch. Schmale Straßen, Busse, die in Kurven überholen, und Fußgänger am Straßenrand sind normal. Schnallen Sie sich als Fahrgast an, wo Gurte vorhanden sind, und fahren Sie nicht nachts auf unbekannten Straßen im Hochland, wenn Sie selbst fahren.\n\nDie meisten Besucher auf Rundreisen reisen mit einem lizenzierten Fahrer mit Guide Kenntnissen in einem versicherten Fahrzeug. Das ist der sicherste und stressärmste Weg, Strecke zu machen. Wenn Sie vor Ort Tuk Tuks nutzen, wählen Sie Fahrer mit verkehrssicheren Fahrzeugen und tragen Sie auf stark befahrenen Strecken selbst einen Helm.',
+        body: 'Das Fahren in Sri Lanka ist nach europäischen Maßstäben forsch. Schmale Straßen, Busse, die in Kurven überholen, und Fußgänger am Straßenrand sind normal. Schnallen Sie sich als Fahrgast an, wo Gurte vorhanden sind, und fahren Sie nicht nachts auf unbekannten Straßen im Hochland, wenn Sie selbst fahren.\n\nDie meisten Besucher auf Rundreisen reisen mit einem erfahrenen Fahrer mit Guide Kenntnissen in einem versicherten Fahrzeug. Das ist der sicherste und stressärmste Weg, Strecke zu machen. Wenn Sie vor Ort Tuk Tuks nutzen, wählen Sie Fahrer mit verkehrssicheren Fahrzeugen und tragen Sie auf stark befahrenen Strecken selbst einen Helm.',
       },
       {
         title: 'Tempel, kultureller Respekt und Fotografieren',
@@ -139,7 +139,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Ist es sicher, in Sri Lanka selbst zu fahren?',
-        a: 'Selbstfahren ist erlaubt, aber anspruchsvoll: Der Verkehr ist chaotisch, und außerhalb der Hauptrouten gibt es wenig Beschilderung. Die meisten Besucher bevorzugen einen lizenzierten Fahrer mit Guide Kenntnissen, der die Straßenlage kennt und an vollen Sehenswürdigkeiten das Parken übernimmt.',
+        a: 'Selbstfahren ist erlaubt, aber anspruchsvoll: Der Verkehr ist chaotisch, und außerhalb der Hauptrouten gibt es wenig Beschilderung. Die meisten Besucher bevorzugen einen erfahrenen Fahrer mit Guide Kenntnissen, der die Straßenlage kennt und an vollen Sehenswürdigkeiten das Parken übernimmt.',
       },
       {
         q: 'Sind Safaris in Yala sicher?',
@@ -147,7 +147,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Ist es sicher, von Deutschland aus nach Sri Lanka zu reisen?',
-        a: 'Ja, auf den üblichen Urlaubsrouten, wenn Sie seriöse Verkehrsmittel nutzen, Wertsachen in Menschenmengen sichern und die Tempeletikette beachten. Prüfen Sie vor dem Flug die aktuellen Reise und Sicherheitshinweise des Auswärtigen Amts. Die meisten Gäste bewegen sich mit einem lizenzierten privaten Fahrer mit Guide Kenntnissen.',
+        a: 'Ja, auf den üblichen Urlaubsrouten, wenn Sie seriöse Verkehrsmittel nutzen, Wertsachen in Menschenmengen sichern und die Tempeletikette beachten. Prüfen Sie vor dem Flug die aktuellen Reise und Sicherheitshinweise des Auswärtigen Amts. Die meisten Gäste bewegen sich mit einem erfahrenen privaten Fahrer mit Guide Kenntnissen.',
       },
       {
         q: 'Ist Sri Lanka gerade sicher für Touristen?',
@@ -163,7 +163,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Reisen Sie mit einem vertrauenswürdigen Fahrer vor Ort',
-    ctaBody: 'Unsere versicherten privaten Rundreisen stellen Ihnen lizenzierte Fahrer mit Guide Kenntnissen zur Seite, die Navigation, Logistik an den Stätten und geprüfte Mittagsstopps übernehmen, damit Sie das Erlebnis genießen und nicht Fallen ausweichen müssen. Buchen Sie direkt bei unserem lokalen Team: kostenloses Angebot, Fahrer und Guide in einem, keine Zwischenhändler.',
+    ctaBody: 'Unsere versicherten privaten Rundreisen stellen Ihnen erfahrene Fahrer mit Guide Kenntnissen zur Seite, die Navigation, Logistik an den Stätten und geprüfte Mittagsstopps übernehmen, damit Sie das Erlebnis genießen und nicht Fallen ausweichen müssen. Buchen Sie direkt bei unserem lokalen Team: kostenloses Angebot, Fahrer und Guide in einem, keine Zwischenhändler.',
     ctaLabel: 'Kostenloses Angebot anfordern',
     relatedTours: [
       { pageId: 'tour7', label: '7 Tage Sri Lanka Rundreise' },
@@ -199,7 +199,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'Route, tuk tuk et chauffeurs privés',
-        body: 'La conduite au Sri Lanka est affirmée selon les standards occidentaux. Routes étroites, bus qui dépassent dans les virages et piétons au bord des routes sont normaux. En tant que passager, bouclez la ceinture quand c’est possible et évitez de conduire de nuit sur des routes de montagne inconnues si vous conduisez vous même.\n\nLa plupart des visiteurs en circuit voyagent avec un chauffeur guide agréé dans un véhicule assuré, ce qui est la façon la plus sûre et la moins stressante de parcourir les distances. Si vous prenez un tuk tuk sur place, choisissez des conducteurs avec un véhicule en bon état et portez vous même un casque sur les routes très fréquentées.',
+        body: 'La conduite au Sri Lanka est affirmée selon les standards occidentaux. Routes étroites, bus qui dépassent dans les virages et piétons au bord des routes sont normaux. En tant que passager, bouclez la ceinture quand c’est possible et évitez de conduire de nuit sur des routes de montagne inconnues si vous conduisez vous même.\n\nLa plupart des visiteurs en circuit voyagent avec un chauffeur guide expérimenté dans un véhicule assuré, ce qui est la façon la plus sûre et la moins stressante de parcourir les distances. Si vous prenez un tuk tuk sur place, choisissez des conducteurs avec un véhicule en bon état et portez vous même un casque sur les routes très fréquentées.',
       },
       {
         title: 'Temples, respect culturel et photographie',
@@ -225,7 +225,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Conduire soi même au Sri Lanka est il sûr ?',
-        a: 'C’est légal mais exigeant : la circulation est chaotique et la signalisation limitée en dehors des routes principales. La plupart des visiteurs préfèrent un chauffeur guide agréé qui connaît l’état des routes et gère le stationnement sur les sites très fréquentés.',
+        a: 'C’est légal mais exigeant : la circulation est chaotique et la signalisation limitée en dehors des routes principales. La plupart des visiteurs préfèrent un chauffeur guide expérimenté qui connaît l’état des routes et gère le stationnement sur les sites très fréquentés.',
       },
       {
         q: 'Les safaris à Yala sont ils sûrs ?',
@@ -233,7 +233,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Voyager au Sri Lanka depuis l’Europe est il sûr ?',
-        a: 'Oui, sur les itinéraires de vacances habituels, avec des transports fiables, des objets de valeur en sécurité dans la foule et le respect des usages dans les temples. Consultez les conseils aux voyageurs du ministère de l’Europe et des Affaires étrangères (France Diplomatie) avant de partir. Un chauffeur guide privé agréé est la façon dont la plupart des visiteurs se déplacent.',
+        a: 'Oui, sur les itinéraires de vacances habituels, avec des transports fiables, des objets de valeur en sécurité dans la foule et le respect des usages dans les temples. Consultez les conseils aux voyageurs du ministère de l’Europe et des Affaires étrangères (France Diplomatie) avant de partir. Un chauffeur guide privé expérimenté est la façon dont la plupart des visiteurs se déplacent.',
       },
       {
         q: 'Le Sri Lanka est il sûr pour les touristes en ce moment ?',
@@ -249,7 +249,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Voyagez avec un chauffeur guide local de confiance',
-    ctaBody: 'Nos circuits privés assurés vous associent à des chauffeurs guides agréés qui gèrent la navigation, la logistique des sites et des déjeuners vérifiés : vous vous concentrez sur l’expérience, pas sur les pièges à éviter. Réservez en direct avec notre équipe locale : devis gratuit, chauffeur guide anglophone, sans intermédiaire.',
+    ctaBody: 'Nos circuits privés assurés vous associent à des chauffeurs guides expérimentés qui gèrent la navigation, la logistique des sites et des déjeuners vérifiés : vous vous concentrez sur l’expérience, pas sur les pièges à éviter. Réservez en direct avec notre équipe locale : devis gratuit, chauffeur guide anglophone, sans intermédiaire.',
     ctaLabel: 'Demander un devis gratuit',
     relatedTours: [
       { pageId: 'tour7', label: 'Circuit de 7 jours au Sri Lanka' },
@@ -285,7 +285,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'Strada, tuk tuk e autisti privati',
-        body: 'La guida in Sri Lanka è assertiva per gli standard occidentali. Strade strette, autobus che sorpassano in curva e pedoni ai margini delle strade sono normali. Da passeggero, allacciate le cinture quando ci sono ed evitate di guidare di notte su strade di montagna sconosciute se guidate da soli.\n\nLa maggior parte dei visitatori in tour viaggia con un autista guida con licenza su un veicolo assicurato, il modo più sicuro e meno stressante di coprire le distanze. Se usate i tuk tuk sul posto, scegliete conducenti con veicoli in buone condizioni e indossate voi stessi un casco sulle strade trafficate.',
+        body: 'La guida in Sri Lanka è assertiva per gli standard occidentali. Strade strette, autobus che sorpassano in curva e pedoni ai margini delle strade sono normali. Da passeggero, allacciate le cinture quando ci sono ed evitate di guidare di notte su strade di montagna sconosciute se guidate da soli.\n\nLa maggior parte dei visitatori in tour viaggia con un autista guida esperto su un veicolo assicurato, il modo più sicuro e meno stressante di coprire le distanze. Se usate i tuk tuk sul posto, scegliete conducenti con veicoli in buone condizioni e indossate voi stessi un casco sulle strade trafficate.',
       },
       {
         title: 'Templi, rispetto culturale e fotografia',
@@ -311,7 +311,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'È sicuro guidare da soli in Sri Lanka?',
-        a: 'È legale ma impegnativo: il traffico è caotico e la segnaletica limitata fuori dalle strade principali. La maggior parte dei visitatori preferisce un autista guida con licenza che conosce le condizioni stradali e gestisce il parcheggio nei siti affollati.',
+        a: 'È legale ma impegnativo: il traffico è caotico e la segnaletica limitata fuori dalle strade principali. La maggior parte dei visitatori preferisce un autista guida esperto che conosce le condizioni stradali e gestisce il parcheggio nei siti affollati.',
       },
       {
         q: 'I safari a Yala sono sicuri?',
@@ -319,7 +319,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Viaggiare in Sri Lanka dall’Europa è sicuro?',
-        a: 'Sì, sugli itinerari di vacanza tipici, con trasporti affidabili, oggetti di valore al sicuro tra la folla e rispetto delle regole nei templi. Consultate le indicazioni attuali del sito Viaggiare Sicuri della Farnesina prima di partire. Un autista guida privato con licenza è il modo in cui si muove la maggior parte dei visitatori.',
+        a: 'Sì, sugli itinerari di vacanza tipici, con trasporti affidabili, oggetti di valore al sicuro tra la folla e rispetto delle regole nei templi. Consultate le indicazioni attuali del sito Viaggiare Sicuri della Farnesina prima di partire. Un autista guida privato esperto è il modo in cui si muove la maggior parte dei visitatori.',
       },
       {
         q: 'Lo Sri Lanka è sicuro per i turisti in questo momento?',
@@ -335,7 +335,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Viaggiate con un autista guida locale di fiducia',
-    ctaBody: 'I nostri tour privati assicurati vi affiancano autisti guida con licenza che gestiscono navigazione, logistica dei siti e pranzi verificati: voi pensate all’esperienza, non alle trappole da evitare. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista guida che parla inglese, nessun intermediario.',
+    ctaBody: 'I nostri tour privati assicurati vi affiancano autisti guida esperti che gestiscono navigazione, logistica dei siti e pranzi verificati: voi pensate all’esperienza, non alle trappole da evitare. Prenotate direttamente con il nostro team locale: preventivo gratuito, autista guida che parla inglese, nessun intermediario.',
     ctaLabel: 'Richiedi un preventivo gratuito',
     relatedTours: [
       { pageId: 'tour7', label: 'Tour di 7 giorni in Sri Lanka' },
@@ -371,7 +371,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'Carretera, tuk tuks y conductores privados',
-        body: 'Conducir en Sri Lanka es asertivo según los estándares occidentales. Carreteras estrechas, autobuses que adelantan en las curvas y peatones en los bordes de la carretera son normales. Como pasajero, abróchate el cinturón cuando haya y evita conducir de noche por carreteras de montaña desconocidas si vas por tu cuenta.\n\nLa mayoría de los visitantes en tour viaja con un conductor guía con licencia en un vehículo asegurado, la forma más segura y menos estresante de cubrir las distancias. Si usas tuk tuks allí, elige conductores con vehículos en buen estado y ponte tú mismo un casco en las carreteras concurridas.',
+        body: 'Conducir en Sri Lanka es asertivo según los estándares occidentales. Carreteras estrechas, autobuses que adelantan en las curvas y peatones en los bordes de la carretera son normales. Como pasajero, abróchate el cinturón cuando haya y evita conducir de noche por carreteras de montaña desconocidas si vas por tu cuenta.\n\nLa mayoría de los visitantes en tour viaja con un conductor guía con experiencia en un vehículo asegurado, la forma más segura y menos estresante de cubrir las distancias. Si usas tuk tuks allí, elige conductores con vehículos en buen estado y ponte tú mismo un casco en las carreteras concurridas.',
       },
       {
         title: 'Templos, respeto cultural y fotografía',
@@ -397,7 +397,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: '¿Es seguro conducir uno mismo en Sri Lanka?',
-        a: 'Es legal pero exigente: el tráfico es caótico y la señalización es limitada fuera de las carreteras principales. La mayoría de los visitantes prefiere un conductor guía con licencia que conoce el estado de las carreteras y gestiona el aparcamiento en los sitios concurridos.',
+        a: 'Es legal pero exigente: el tráfico es caótico y la señalización es limitada fuera de las carreteras principales. La mayoría de los visitantes prefiere un conductor guía con experiencia que conoce el estado de las carreteras y gestiona el aparcamiento en los sitios concurridos.',
       },
       {
         q: '¿Son seguros los safaris en Yala?',
@@ -405,7 +405,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: '¿Es seguro viajar a Sri Lanka desde España?',
-        a: 'Sí, en los itinerarios de vacaciones típicos, con transporte fiable, objetos de valor a buen recaudo entre la multitud y respeto de las normas en los templos. Consulta las recomendaciones de viaje vigentes del Ministerio de Asuntos Exteriores de España (o de la cancillería de tu país) antes de salir. Un conductor guía privado con licencia es la forma en que se mueve la mayoría de los visitantes.',
+        a: 'Sí, en los itinerarios de vacaciones típicos, con transporte fiable, objetos de valor a buen recaudo entre la multitud y respeto de las normas en los templos. Consulta las recomendaciones de viaje vigentes del Ministerio de Asuntos Exteriores de España (o de la cancillería de tu país) antes de salir. Un conductor guía privado con experiencia es la forma en que se mueve la mayoría de los visitantes.',
       },
       {
         q: '¿Es seguro Sri Lanka para los turistas ahora mismo?',
@@ -421,7 +421,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Viaja con un conductor guía local de confianza',
-    ctaBody: 'Nuestros tours privados asegurados te ofrecen conductores guía con licencia que gestionan la navegación, la logística de los sitios y las comidas verificadas: tú piensas en la experiencia, no en las trampas que evitar. Reserva directamente con nuestro equipo local: presupuesto gratuito, conductor guía que habla inglés, sin intermediarios.',
+    ctaBody: 'Nuestros tours privados asegurados te ofrecen conductores guía con experiencia que gestionan la navegación, la logística de los sitios y las comidas verificadas: tú piensas en la experiencia, no en las trampas que evitar. Reserva directamente con nuestro equipo local: presupuesto gratuito, conductor guía que habla inglés, sin intermediarios.',
     ctaLabel: 'Solicita un presupuesto gratuito',
     relatedTours: [
       { pageId: 'tour7', label: 'Tour de 7 días por Sri Lanka' },
@@ -457,7 +457,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'Droga, tuk tuki i prywatni kierowcy',
-        body: 'Jazda na Sri Lance jest asertywna według zachodnich standardów. Wąskie drogi, autobusy wyprzedzające w zakrętach i piesi na poboczach są normą. Jako pasażer zapinaj pasy, gdy są, i unikaj jazdy nocą po nieznanych górskich drogach, jeśli jedziesz sam.\n\nWiększość odwiedzających na wycieczce podróżuje z licencjonowanym kierowcą przewodnikiem w ubezpieczonym pojeździe, najbezpieczniejszym i najmniej stresującym sposobem pokonywania dystansów. Jeśli korzystasz z tuk tuków na miejscu, wybieraj kierowców z pojazdami w dobrym stanie i sam noś kask na ruchliwych drogach.',
+        body: 'Jazda na Sri Lance jest asertywna według zachodnich standardów. Wąskie drogi, autobusy wyprzedzające w zakrętach i piesi na poboczach są normą. Jako pasażer zapinaj pasy, gdy są, i unikaj jazdy nocą po nieznanych górskich drogach, jeśli jedziesz sam.\n\nWiększość odwiedzających na wycieczce podróżuje z doświadczonym kierowcą przewodnikiem w ubezpieczonym pojeździe, najbezpieczniejszym i najmniej stresującym sposobem pokonywania dystansów. Jeśli korzystasz z tuk tuków na miejscu, wybieraj kierowców z pojazdami w dobrym stanie i sam noś kask na ruchliwych drogach.',
       },
       {
         title: 'Świątynie, szacunek kulturowy i fotografia',
@@ -483,7 +483,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Czy samodzielna jazda na Sri Lance jest bezpieczna?',
-        a: 'Jest legalna, ale wymagająca: ruch jest chaotyczny, a oznakowanie ograniczone poza głównymi drogami. Większość odwiedzających woli licencjonowanego kierowcę przewodnika, który zna stan dróg i zajmuje się parkowaniem w zatłoczonych miejscach.',
+        a: 'Jest legalna, ale wymagająca: ruch jest chaotyczny, a oznakowanie ograniczone poza głównymi drogami. Większość odwiedzających woli doświadczonego kierowcę przewodnika, który zna stan dróg i zajmuje się parkowaniem w zatłoczonych miejscach.',
       },
       {
         q: 'Czy safari w Yali jest bezpieczne?',
@@ -491,7 +491,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Czy podróż na Sri Lankę z Polski jest bezpieczna?',
-        a: 'Tak, na typowych trasach wakacyjnych, z rzetelnym transportem, kosztownościami zabezpieczonymi w tłumie i przestrzeganiem zasad w świątyniach. Przed wyjazdem sprawdź aktualne zalecenia polskiego Ministerstwa Spraw Zagranicznych dla podróżujących. Licencjonowany prywatny kierowca przewodnik to sposób, w jaki porusza się większość odwiedzających.',
+        a: 'Tak, na typowych trasach wakacyjnych, z rzetelnym transportem, kosztownościami zabezpieczonymi w tłumie i przestrzeganiem zasad w świątyniach. Przed wyjazdem sprawdź aktualne zalecenia polskiego Ministerstwa Spraw Zagranicznych dla podróżujących. Doświadczony prywatny kierowca przewodnik to sposób, w jaki porusza się większość odwiedzających.',
       },
       {
         q: 'Czy Sri Lanka jest teraz bezpieczna dla turystów?',
@@ -507,7 +507,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Podróżuj z zaufanym lokalnym kierowcą przewodnikiem',
-    ctaBody: 'Nasze ubezpieczone prywatne wycieczki dają Ci licencjonowanych kierowców przewodników, którzy zajmują się nawigacją, logistyką miejsc i sprawdzonymi lunchami: Ty myślisz o doświadczeniu, a nie o pułapkach do ominięcia. Rezerwuj bezpośrednio u naszego lokalnego zespołu: bezpłatna wycena, kierowca przewodnik mówiący po angielsku, bez pośredników.',
+    ctaBody: 'Nasze ubezpieczone prywatne wycieczki dają Ci doświadczonych kierowców przewodników, którzy zajmują się nawigacją, logistyką miejsc i sprawdzonymi lunchami: Ty myślisz o doświadczeniu, a nie o pułapkach do ominięcia. Rezerwuj bezpośrednio u naszego lokalnego zespołu: bezpłatna wycena, kierowca przewodnik mówiący po angielsku, bez pośredników.',
     ctaLabel: 'Poproś o bezpłatną wycenę',
     relatedTours: [
       { pageId: 'tour7', label: 'Wycieczka 7 dni po Sri Lance' },
@@ -543,7 +543,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'Дорога, тук туки и частные водители',
-        body: 'Езда на Шри Ланке по западным меркам напористая. Узкие дороги, автобусы, обгоняющие на поворотах, и пешеходы на обочинах это норма. Как пассажир пристёгивайтесь, когда есть ремни, и избегайте поездок ночью по незнакомым горным дорогам, если вы за рулём сами.\n\nБольшинство гостей в туре ездят с лицензированным водителем гидом в застрахованном автомобиле: это самый безопасный и наименее стрессовый способ преодолевать расстояния. Если вы пользуетесь тук туками на месте, выбирайте водителей с исправными машинами и сами надевайте шлем на оживлённых дорогах.',
+        body: 'Езда на Шри Ланке по западным меркам напористая. Узкие дороги, автобусы, обгоняющие на поворотах, и пешеходы на обочинах это норма. Как пассажир пристёгивайтесь, когда есть ремни, и избегайте поездок ночью по незнакомым горным дорогам, если вы за рулём сами.\n\nБольшинство гостей в туре ездят с опытным водителем гидом в застрахованном автомобиле: это самый безопасный и наименее стрессовый способ преодолевать расстояния. Если вы пользуетесь тук туками на месте, выбирайте водителей с исправными машинами и сами надевайте шлем на оживлённых дорогах.',
       },
       {
         title: 'Храмы, культурное уважение и фотография',
@@ -569,7 +569,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Безопасно ли самостоятельно водить на Шри Ланке?',
-        a: 'Это законно, но непросто: движение хаотичное, а разметка ограничена вне главных дорог. Большинство гостей предпочитает лицензированного водителя гида, который знает состояние дорог и решает вопрос парковки в людных местах.',
+        a: 'Это законно, но непросто: движение хаотичное, а разметка ограничена вне главных дорог. Большинство гостей предпочитает опытного водителя гида, который знает состояние дорог и решает вопрос парковки в людных местах.',
       },
       {
         q: 'Безопасно ли сафари в Яле?',
@@ -577,7 +577,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Безопасна ли поездка на Шри Ланку из России?',
-        a: 'Да, на типичных отпускных маршрутах, с надёжным транспортом, ценностями, защищёнными в толпе, и соблюдением правил в храмах. Перед поездкой проверьте актуальные официальные рекомендации МИД России для путешественников. Лицензированный частный водитель гид это то, как ездит большинство гостей.',
+        a: 'Да, на типичных отпускных маршрутах, с надёжным транспортом, ценностями, защищёнными в толпе, и соблюдением правил в храмах. Перед поездкой проверьте актуальные официальные рекомендации МИД России для путешественников. Опытный частный водитель гид это то, как ездит большинство гостей.',
       },
       {
         q: 'Безопасна ли сейчас Шри Ланка для туристов?',
@@ -593,7 +593,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Путешествуйте с надёжным местным водителем гидом',
-    ctaBody: 'Наши застрахованные частные туры дают вам лицензированных водителей гидов, которые занимаются навигацией, логистикой мест и проверенными обедами: вы думаете о впечатлениях, а не о ловушках, которых надо избегать. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель гид говорит по английски, без посредников.',
+    ctaBody: 'Наши застрахованные частные туры дают вам опытных водителей гидов, которые занимаются навигацией, логистикой мест и проверенными обедами: вы думаете о впечатлениях, а не о ловушках, которых надо избегать. Бронируйте напрямую у нашей местной команды: бесплатный расчёт, водитель гид говорит по английски, без посредников.',
     ctaLabel: 'Получить бесплатный расчёт',
     relatedTours: [
       { pageId: 'tour7', label: '7 дневный частный тур' },
@@ -629,7 +629,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: 'De weg, tuk tuks en privéchauffeurs',
-        body: 'Rijden op Sri Lanka is naar westerse maatstaven assertief. Smalle wegen, bussen die in bochten inhalen en voetgangers langs de weg zijn normaal. Doe als passagier de gordel om als die er is en vermijd \'s nachts rijden op onbekende bergwegen als u zelf rijdt.\n\nDe meeste bezoekers op een rondreis reizen met een gelicentieerde chauffeur gids in een verzekerd voertuig, de veiligste en minst stressvolle manier om afstanden af te leggen. Als u ter plekke tuk tuks gebruikt, kies dan chauffeurs met voertuigen in goede staat en draag zelf een helm op drukke wegen.',
+        body: 'Rijden op Sri Lanka is naar westerse maatstaven assertief. Smalle wegen, bussen die in bochten inhalen en voetgangers langs de weg zijn normaal. Doe als passagier de gordel om als die er is en vermijd \'s nachts rijden op onbekende bergwegen als u zelf rijdt.\n\nDe meeste bezoekers op een rondreis reizen met een ervaren chauffeur gids in een verzekerd voertuig, de veiligste en minst stressvolle manier om afstanden af te leggen. Als u ter plekke tuk tuks gebruikt, kies dan chauffeurs met voertuigen in goede staat en draag zelf een helm op drukke wegen.',
       },
       {
         title: 'Tempels, respect voor de cultuur en fotografie',
@@ -655,7 +655,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Is zelf rijden op Sri Lanka veilig?',
-        a: 'Het is legaal, maar veeleisend: het verkeer is chaotisch en de bewegwijzering beperkt buiten de hoofdwegen. De meeste bezoekers geven de voorkeur aan een gelicentieerde chauffeur gids die de staat van de wegen kent en het parkeren op drukke plekken regelt.',
+        a: 'Het is legaal, maar veeleisend: het verkeer is chaotisch en de bewegwijzering beperkt buiten de hoofdwegen. De meeste bezoekers geven de voorkeur aan een ervaren chauffeur gids die de staat van de wegen kent en het parkeren op drukke plekken regelt.',
       },
       {
         q: 'Is een safari in Yala veilig?',
@@ -663,7 +663,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'Is reizen naar Sri Lanka vanuit Nederland veilig?',
-        a: 'Ja, op typische vakantieroutes, met betrouwbaar vervoer, waardevolle spullen beschermd in de drukte en naleving van de regels in tempels. Controleer vóór vertrek het actuele reisadvies van het Nederlandse ministerie van Buitenlandse Zaken. Een gelicentieerde privéchauffeur gids is hoe de meeste bezoekers reizen.',
+        a: 'Ja, op typische vakantieroutes, met betrouwbaar vervoer, waardevolle spullen beschermd in de drukte en naleving van de regels in tempels. Controleer vóór vertrek het actuele reisadvies van het Nederlandse ministerie van Buitenlandse Zaken. Een ervaren privéchauffeur gids is hoe de meeste bezoekers reizen.',
       },
       {
         q: 'Is Sri Lanka nu veilig voor toeristen?',
@@ -679,7 +679,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: 'Reis met een vertrouwde lokale chauffeur gids',
-    ctaBody: 'Onze verzekerde privérondreizen geven u gelicentieerde chauffeur gidsen die zorgen voor navigatie, logistiek op de plekken en bewezen lunches: u denkt aan de ervaring, niet aan valkuilen die u moet vermijden. Boek rechtstreeks bij ons lokale team: gratis offerte, Engels sprekende chauffeur gids, geen tussenpersonen.',
+    ctaBody: 'Onze verzekerde privérondreizen geven u ervaren chauffeur gidsen die zorgen voor navigatie, logistiek op de plekken en bewezen lunches: u denkt aan de ervaring, niet aan valkuilen die u moet vermijden. Boek rechtstreeks bij ons lokale team: gratis offerte, Engels sprekende chauffeur gids, geen tussenpersonen.',
     ctaLabel: 'Vraag een gratis offerte aan',
     relatedTours: [
       { pageId: 'tour7', label: '7 daagse privérondreis' },
@@ -715,7 +715,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         title: '道路の移動、トゥクトゥク、貸切ドライバー',
-        body: 'スリランカの運転は、西洋の基準では積極的です。狭い道、カーブで追い越すバス、幹線道路の端を歩く歩行者は、普通のことです。同乗者として、利用できるときはシートベルトを締め、自分で運転する場合は、不慣れな高原地帯の道での夜間の運転を避けてください。\n\n周遊ツアーのほとんどの訪問者は、保険付きの車両で、認可を受けたドライバーガイドと移動し、それが、距離を移動する最も安全で、最もストレスの少ない方法です。現地でトゥクトゥクを使う場合は、整備された車両のドライバーを選び、混雑するルートでは、ご自身でヘルメットを着用してください。',
+        body: 'スリランカの運転は、西洋の基準では積極的です。狭い道、カーブで追い越すバス、幹線道路の端を歩く歩行者は、普通のことです。同乗者として、利用できるときはシートベルトを締め、自分で運転する場合は、不慣れな高原地帯の道での夜間の運転を避けてください。\n\n周遊ツアーのほとんどの訪問者は、保険付きの車両で、経験豊富なドライバーガイドと移動し、それが、距離を移動する最も安全で、最もストレスの少ない方法です。現地でトゥクトゥクを使う場合は、整備された車両のドライバーを選び、混雑するルートでは、ご自身でヘルメットを着用してください。',
       },
       {
         title: '寺院、文化への敬意、撮影',
@@ -741,7 +741,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'スリランカで、自分で運転しても安全ですか？',
-        a: '自分での運転は合法ですが、負担が大きく、交通は混沌とし、主要ルート以外は標識が限られます。ほとんどの訪問者は、道路状況を知り、混雑する遺跡で駐車を任せられる、認可を受けたドライバーガイドを好みます。',
+        a: '自分での運転は合法ですが、負担が大きく、交通は混沌とし、主要ルート以外は標識が限られます。ほとんどの訪問者は、道路状況を知り、混雑する遺跡で駐車を任せられる、経験豊富なドライバーガイドを好みます。',
       },
       {
         q: 'ヤーラのサファリは、安全ですか？',
@@ -749,7 +749,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: 'ヨーロッパから、スリランカへ旅行しても安全ですか？',
-        a: 'はい。信頼できる交通手段を使い、人混みで貴重品を守り、寺院のマナーに従えば、典型的な休暇のルートでは安全です。出発前に、最新の外務省の渡航情報をご確認ください。認可を受けたドライバーガイドは、ほとんどの英国の訪問者が、移動する方法です。',
+        a: 'はい。信頼できる交通手段を使い、人混みで貴重品を守り、寺院のマナーに従えば、典型的な休暇のルートでは安全です。出発前に、最新の外務省の渡航情報をご確認ください。経験豊富なドライバーガイドは、ほとんどの英国の訪問者が、移動する方法です。',
       },
       {
         q: 'スリランカは、今、観光客にとって安全ですか？',
@@ -765,7 +765,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
     ],
     ctaTitle: '信頼できる地元のドライバーガイドと旅する',
-    ctaBody: '保険付きの貸切ツアーでは、認可を受けたドライバーガイドが、ナビゲーション、遺跡での手配、厳選した昼食の場所を担当するため、落とし穴を避けるのではなく、体験に集中できます。現地チームに直接ご予約ください。無料でお見積もり、英語を話すドライバーガイド、仲介なしです。',
+    ctaBody: '保険付きの貸切ツアーでは、経験豊富なドライバーガイドが、ナビゲーション、遺跡での手配、厳選した昼食の場所を担当するため、落とし穴を避けるのではなく、体験に集中できます。現地チームに直接ご予約ください。無料でお見積もり、英語を話すドライバーガイド、仲介なしです。',
     ctaLabel: '無料でお見積もり',
     relatedTours: [
       { pageId: 'tour7', label: '7日間のスリランカ貸切ツアー' },
@@ -804,7 +804,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       {
         title: '道路旅行、嘟嘟車與專屬司機',
         body:
-          '以西方的標準來看，斯里蘭卡的駕駛風格很強勢。狹窄的道路、在彎道超車的巴士，以及公路邊緣的行人，都很正常。身為乘客，有安全帶時請繫上；如果自駕，請避免在不熟悉的高地道路上夜間駕駛。\n\n大多數環島行程的訪客，都搭乘有執照的司機兼導遊駕駛、有保險的車輛，這是涵蓋距離最安全、壓力最小的方式。如果您在當地搭嘟嘟車，請選擇車況良好的司機，並在繁忙的路線上自己戴安全帽。',
+          '以西方的標準來看，斯里蘭卡的駕駛風格很強勢。狹窄的道路、在彎道超車的巴士，以及公路邊緣的行人，都很正常。身為乘客，有安全帶時請繫上；如果自駕，請避免在不熟悉的高地道路上夜間駕駛。\n\n大多數環島行程的訪客，都搭乘經驗豐富的司機兼導遊駕駛、有保險的車輛，這是涵蓋距離最安全、壓力最小的方式。如果您在當地搭嘟嘟車，請選擇車況良好的司機，並在繁忙的路線上自己戴安全帽。',
       },
       {
         title: '寺廟、文化尊重與攝影',
@@ -833,7 +833,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       },
       {
         q: '在斯里蘭卡自駕安全嗎？',
-        a: '自駕是合法的，但要求很高：交通混亂，主要路線之外的標示有限。大多數訪客偏好有執照的司機兼導遊，他們熟悉路況，並在熱門景點處理停車。',
+        a: '自駕是合法的，但要求很高：交通混亂，主要路線之外的標示有限。大多數訪客偏好經驗豐富的司機兼導遊，他們熟悉路況，並在熱門景點處理停車。',
       },
       {
         q: '在亞拉的野生動物遊安全嗎？',
@@ -842,7 +842,7 @@ export const SAFETY_GUIDE: ArticleContent = {
       {
         q: '從國外前往斯里蘭卡旅行安全嗎？',
         a:
-          '對典型的假期路線是安全的，只要您使用信譽良好的交通工具，在人群中保管好貴重物品，並遵守寺廟禮儀。出發前，請查看您所在政府目前的旅遊建議。有執照的專屬司機兼導遊，是大多數訪客在島上移動的方式。',
+          '對典型的假期路線是安全的，只要您使用信譽良好的交通工具，在人群中保管好貴重物品，並遵守寺廟禮儀。出發前，請查看您所在政府目前的旅遊建議。經驗豐富的專屬司機兼導遊，是大多數訪客在島上移動的方式。',
       },
       {
         q: '斯里蘭卡目前對觀光客安全嗎？',
@@ -859,7 +859,7 @@ export const SAFETY_GUIDE: ArticleContent = {
     ],
     ctaTitle: '與值得信賴的當地司機兼導遊一起旅行',
     ctaBody:
-      '我們有保險的專屬行程，為您配對有執照的司機兼導遊，由他們處理導航、景點後勤與經過篩選的午餐停靠點，讓您專注於體驗，而不是迴避陷阱。直接向我們的當地團隊預訂：免費報價、說英語的司機兼導遊，沒有中間商。',
+      '我們有保險的專屬行程，為您配對經驗豐富的司機兼導遊，由他們處理導航、景點後勤與經過篩選的午餐停靠點，讓您專注於體驗，而不是迴避陷阱。直接向我們的當地團隊預訂：免費報價、說英語的司機兼導遊，沒有中間商。',
     ctaLabel: '取得免費報價',
     relatedTours: [
       { pageId: 'tour7', label: '7天斯里蘭卡專屬行程' },

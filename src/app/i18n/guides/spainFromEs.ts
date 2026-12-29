@@ -15,7 +15,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
       {
         id: 'who',
         title: 'A Sri Lanka trip from Spain: a private tour, not a brochure package',
-        body: 'Sundown Tours is a licensed local operator based in Sri Lanka. We do not sell flights and we are not a Spanish wholesaler. We meet you at Colombo airport (CMB) with a licensed chauffeur guide and run a tailor made itinerary covering the Cultural Triangle, Kandy, Ella, safari and the beach.\n\nIf you are searching for viaje a Sri Lanka, viajar a Sri Lanka, qué ver en Sri Lanka or qué hacer en Sri Lanka, this is exactly what we plan. If you are only comparing seats on a flight (vuelos a Sri Lanka), book those with your airline, then send us your dates.',
+        body: 'Sundown Tours is a registered local business based in Sri Lanka. We do not sell flights and we are not a Spanish wholesaler. We meet you at Colombo airport (CMB) with an experienced chauffeur guide and run a tailor made itinerary covering the Cultural Triangle, Kandy, Ella, safari and the beach.\n\nIf you are searching for viaje a Sri Lanka, viajar a Sri Lanka, qué ver en Sri Lanka or qué hacer en Sri Lanka, this is exactly what we plan. If you are only comparing seats on a flight (vuelos a Sri Lanka), book those with your airline, then send us your dates.',
       },
       {
         id: 'where',
@@ -120,7 +120,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Un viaje a Sri Lanka desde España: un tour privado, no un paquete de folleto',
-        body: 'Sundown Tours es un operador local con licencia, con sede en Sri Lanka. No vendemos vuelos y no somos un mayorista español. Te recibimos en el aeropuerto de Colombo (CMB) con un conductor guía con licencia y organizamos un itinerario a medida por el Triángulo Cultural, Kandy, Ella, el safari y la playa.\n\nSi buscas viaje a Sri Lanka, viajar a Sri Lanka, qué ver en Sri Lanka o qué hacer en Sri Lanka, es exactamente lo que planificamos. Si solo estás comparando plazas en un vuelo (vuelos a Sri Lanka), resérvalas con tu aerolínea y después envíanos tus fechas.',
+        body: 'Sundown Tours es un operador local registrado, con sede en Sri Lanka. No vendemos vuelos y no somos un mayorista español. Te recibimos en el aeropuerto de Colombo (CMB) con un conductor guía con experiencia y organizamos un itinerario a medida por el Triángulo Cultural, Kandy, Ella, el safari y la playa.\n\nSi buscas viaje a Sri Lanka, viajar a Sri Lanka, qué ver en Sri Lanka o qué hacer en Sri Lanka, es exactamente lo que planificamos. Si solo estás comparando plazas en un vuelo (vuelos a Sri Lanka), resérvalas con tu aerolínea y después envíanos tus fechas.',
       },
       {
         title: '¿Dónde está Sri Lanka y cuál es la capital?',
@@ -218,7 +218,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Eine Sri Lanka Reise aus Spanien: private Rundreise statt Katalogpaket",
-        "body": "Sundown Tours ist ein lizenzierter lokaler Veranstalter mit Sitz in Sri Lanka. Wir verkaufen keine Flüge und sind kein spanischer Großhändler. Wir holen Sie am Flughafen Colombo (CMB) mit einem lizenzierten Fahrer und Guide ab und organisieren eine maßgeschneiderte Route durch das Kulturdreieck, Kandy, Ella, Safari und Strand.\n\nWenn Sie nach „Reise nach Sri Lanka“, „Sri Lanka Urlaub“, „Sri Lanka Sehenswürdigkeiten“ oder „was kann man in Sri Lanka machen“ suchen, plant genau das unser Team. Wenn Sie nur Flugplätze vergleichen, buchen Sie diese bei Ihrer Airline und schicken uns danach Ihre Reisedaten."
+        "body": "Sundown Tours ist ein registrierter lokaler Veranstalter mit Sitz in Sri Lanka. Wir verkaufen keine Flüge und sind kein spanischer Großhändler. Wir holen Sie am Flughafen Colombo (CMB) mit einem erfahrenen Fahrer und Guide ab und organisieren eine maßgeschneiderte Route durch das Kulturdreieck, Kandy, Ella, Safari und Strand.\n\nWenn Sie nach „Reise nach Sri Lanka“, „Sri Lanka Urlaub“, „Sri Lanka Sehenswürdigkeiten“ oder „was kann man in Sri Lanka machen“ suchen, plant genau das unser Team. Wenn Sie nur Flugplätze vergleichen, buchen Sie diese bei Ihrer Airline und schicken uns danach Ihre Reisedaten."
       },
       {
         "title": "Wo liegt Sri Lanka und wie heißt die Hauptstadt?",
@@ -388,7 +388,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Un voyage au Sri Lanka depuis l’Espagne : un circuit privé, pas un forfait de brochure",
-        "body": "Sundown Tours est un opérateur local agréé, basé au Sri Lanka. Nous ne vendons pas de vols et nous ne sommes pas un grossiste espagnol. Nous vous accueillons à l’aéroport de Colombo (CMB) avec un chauffeur guide agréé et nous organisons un itinéraire sur mesure à travers le Triangle culturel, Kandy, Ella, le safari et la plage.\n\nSi vous cherchez « voyage au Sri Lanka », « partir au Sri Lanka », « que voir au Sri Lanka » ou « que faire au Sri Lanka », c’est exactement ce que nous planifions. Si vous comparez seulement des places d’avion, réservez les avec votre compagnie aérienne, puis envoyez nous vos dates."
+        "body": "Sundown Tours est un opérateur local enregistré, basé au Sri Lanka. Nous ne vendons pas de vols et nous ne sommes pas un grossiste espagnol. Nous vous accueillons à l’aéroport de Colombo (CMB) avec un chauffeur guide expérimenté et nous organisons un itinéraire sur mesure à travers le Triangle culturel, Kandy, Ella, le safari et la plage.\n\nSi vous cherchez « voyage au Sri Lanka », « partir au Sri Lanka », « que voir au Sri Lanka » ou « que faire au Sri Lanka », c’est exactement ce que nous planifions. Si vous comparez seulement des places d’avion, réservez les avec votre compagnie aérienne, puis envoyez nous vos dates."
       },
       {
         "title": "Où se trouve le Sri Lanka et quelle est sa capitale ?",
@@ -558,7 +558,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Un viaggio in Sri Lanka dalla Spagna: un tour privato, non un pacchetto da catalogo",
-        "body": "Sundown Tours è un operatore locale autorizzato con sede in Sri Lanka. Non vendiamo voli e non siamo un grossista spagnolo. Vi accogliamo all’aeroporto di Colombo (CMB) con un autista guida autorizzato e organizziamo un itinerario su misura tra Triangolo culturale, Kandy, Ella, safari e spiaggia.\n\nSe cercate «viaggio in Sri Lanka», «viaggiare in Sri Lanka», «cosa vedere in Sri Lanka» o «cosa fare in Sri Lanka», è esattamente ciò che pianifichiamo. Se state solo confrontando i posti in aereo, prenotateli con la vostra compagnia aerea e poi inviateci le date."
+        "body": "Sundown Tours è un operatore locale registrato con sede in Sri Lanka. Non vendiamo voli e non siamo un grossista spagnolo. Vi accogliamo all’aeroporto di Colombo (CMB) con un autista guida esperto e organizziamo un itinerario su misura tra Triangolo culturale, Kandy, Ella, safari e spiaggia.\n\nSe cercate «viaggio in Sri Lanka», «viaggiare in Sri Lanka», «cosa vedere in Sri Lanka» o «cosa fare in Sri Lanka», è esattamente ciò che pianifichiamo. Se state solo confrontando i posti in aereo, prenotateli con la vostra compagnia aerea e poi inviateci le date."
       },
       {
         "title": "Dov’è lo Sri Lanka e qual è la capitale?",
@@ -728,7 +728,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Podróż na Sri Lankę z Hiszpanii: prywatna wycieczka, a nie pakiet z katalogu",
-        "body": "Sundown Tours to licencjonowany lokalny organizator z siedzibą na Sri Lance. Nie sprzedajemy lotów i nie jesteśmy hiszpańskim hurtownikiem. Odbieramy Cię na lotnisku w Kolombo (CMB) z licencjonowanym kierowcą przewodnikiem i organizujemy trasę szytą na miarę przez Trójkąt Kulturowy, Kandy, Ellę, safari i plażę.\n\nJeśli szukasz „podróż na Sri Lankę”, „co zobaczyć na Sri Lance” lub „co robić na Sri Lance”, dokładnie to planujemy. Jeśli tylko porównujesz miejsca w samolocie, zarezerwuj je u linii lotniczej, a potem wyślij nam swoje daty."
+        "body": "Sundown Tours to zarejestrowany lokalny organizator z siedzibą na Sri Lance. Nie sprzedajemy lotów i nie jesteśmy hiszpańskim hurtownikiem. Odbieramy Cię na lotnisku w Kolombo (CMB) z doświadczonym kierowcą przewodnikiem i organizujemy trasę szytą na miarę przez Trójkąt Kulturowy, Kandy, Ellę, safari i plażę.\n\nJeśli szukasz „podróż na Sri Lankę”, „co zobaczyć na Sri Lance” lub „co robić na Sri Lance”, dokładnie to planujemy. Jeśli tylko porównujesz miejsca w samolocie, zarezerwuj je u linii lotniczej, a potem wyślij nam swoje daty."
       },
       {
         "title": "Gdzie leży Sri Lanka i jaka jest stolica?",
@@ -898,7 +898,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Поездка на Шри Ланку из Испании: частный тур, а не пакет из буклета",
-        "body": "Sundown Tours это лицензированный местный оператор, работающий на Шри Ланке. Мы не продаём авиабилеты и не являемся испанским оптовиком. Мы встречаем вас в аэропорту Коломбо (CMB) с лицензированным водителем гидом и проводим маршрут по вашему плану через Культурный треугольник, Канди, Эллу, сафари и пляж.\n\nЕсли вы ищете «поездка на Шри Ланку», «что посмотреть на Шри Ланке» или «чем заняться на Шри Ланке», мы планируем именно это. Если вы только сравниваете места в самолёте, забронируйте их у авиакомпании, а потом пришлите нам свои даты."
+        "body": "Sundown Tours это зарегистрированный местный оператор, работающий на Шри Ланке. Мы не продаём авиабилеты и не являемся испанским оптовиком. Мы встречаем вас в аэропорту Коломбо (CMB) с опытным водителем гидом и проводим маршрут по вашему плану через Культурный треугольник, Канди, Эллу, сафари и пляж.\n\nЕсли вы ищете «поездка на Шри Ланку», «что посмотреть на Шри Ланке» или «чем заняться на Шри Ланке», мы планируем именно это. Если вы только сравниваете места в самолёте, забронируйте их у авиакомпании, а потом пришлите нам свои даты."
       },
       {
         "title": "Где находится Шри Ланка и какая у неё столица?",
@@ -1068,7 +1068,7 @@ export const SPAIN_FROM_ES_GUIDE: ArticleContent = {
     "sections": [
       {
         "title": "Een reis naar Sri Lanka vanuit Spanje: een privérondreis, geen foldervakantie",
-        "body": "Sundown Tours is een erkende lokale organisator met vestiging in Sri Lanka. Wij verkopen geen vluchten en zijn geen Spaanse groothandelaar. Wij halen u op bij de luchthaven van Colombo (CMB) met een erkende chauffeur gids en verzorgen een route op maat langs de Culturele Driehoek, Kandy, Ella, safari en strand.\n\nZoekt u «reis naar Sri Lanka», «wat te zien in Sri Lanka» of «wat te doen in Sri Lanka», dan plannen wij precies dat. Vergelijkt u alleen plaatsen in het vliegtuig, boek die dan bij uw luchtvaartmaatschappij en stuur ons daarna uw data."
+        "body": "Sundown Tours is een geregistreerde lokale organisator met vestiging in Sri Lanka. Wij verkopen geen vluchten en zijn geen Spaanse groothandelaar. Wij halen u op bij de luchthaven van Colombo (CMB) met een ervaren chauffeur gids en verzorgen een route op maat langs de Culturele Driehoek, Kandy, Ella, safari en strand.\n\nZoekt u «reis naar Sri Lanka», «wat te zien in Sri Lanka» of «wat te doen in Sri Lanka», dan plannen wij precies dat. Vergelijkt u alleen plaatsen in het vliegtuig, boek die dan bij uw luchtvaartmaatschappij en stuur ons daarna uw data."
       },
       {
         "title": "Waar ligt Sri Lanka en wat is de hoofdstad?",

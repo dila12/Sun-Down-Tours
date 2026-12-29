@@ -6,19 +6,13 @@ import type { TourContent } from './localize';
  */
 export const SIGIRIYA_DAY: TourContent = {
   en: {
-    title: 'Private One Day Tour to Sigiriya, Sri Lanka',
+    title: 'Private Sigiriya Day Tour from Colombo or Kandy',
     description:
       'Discover Sri Lanka’s cultural and natural heritage on a full day tour to Sigiriya, including temples, rock climbing, and wildlife.',
     duration: 'One Day',
     persons: '20 Persons',
     filecode: 'sigiriya-day-tour',
-    overview: `
-    This one day tour to Sigiriya offers a perfect blend of culture, adventure, and wildlife.
-    Begin with a visit to the Golden Cave Temple in Dambulla, followed by climbing either
-    Sigiriya Rock Fortress or Pidurangala Rock for breathtaking views.
-    End the day with an exciting wild elephant safari, making this tour ideal for nature
-    and history lovers.
-      `,
+    overview: 'This one day tour to Sigiriya offers a perfect blend of culture, adventure, and wildlife. Begin with a visit to the Golden Cave Temple in Dambulla, followed by climbing either Sigiriya Rock Fortress or Pidurangala Rock for breathtaking views. End the day with an exciting wild elephant safari, making this tour ideal for nature and history lovers. The day also includes a visit to the Temple of the Sacred Tooth Relic in Kandy.',
     tourType: 'Day Tour',
 
     itinerary: [
@@ -86,21 +80,24 @@ export const SIGIRIYA_DAY: TourContent = {
     ],
 
     includes: [
-      'All attraction entrance fees (excluding safari entrance and jeep)',
       'Highway tickets and parking fees',
       'English speaking professional driver',
       'Private air conditioned vehicle',
-      'Lunch',
     ],
-    excludes: ['Safari entrance tickets and jeep', 'Personal expenses'],
+    excludes: [
+      'Food and Drinks',
+      'Entrance and Activities Fees',
+      'Safari entrance tickets and jeep',
+      'Personal expenses',
+    ],
     seoIntro:
-      'A Sigiriya day tour distils two thousand years of history and wild elephant country into a single unforgettable outing. Begin at the Dambulla Cave Temple\'s golden Buddha statues, continue with your choice of climbing Sigiriya Lion Rock or the sunset friendly Pidurangala viewpoint, and finish with an afternoon jeep safari where herds of elephants roam free. Sundown Tours handles early starts, ticket queues and the heat of the rock ascent so you travel in a private air conditioned vehicle with an English speaking driver guide. Lunch is included; safari jeep and park entrance fees are billed locally so you can opt in or out on the day. Perfect for culture lovers and wildlife photographers based in Colombo, Kandy or the Cultural Triangle.',
+      'A Sigiriya day tour distils two thousand years of history and wild elephant country into a single unforgettable outing. Begin at the Dambulla Cave Temple\'s golden Buddha statues, continue with your choice of climbing Sigiriya Lion Rock or the sunset friendly Pidurangala viewpoint, and finish with an afternoon jeep safari where herds of elephants roam free. Sundown Tours handles early starts, ticket queues and the heat of the rock ascent so you travel in a private air conditioned vehicle with an English speaking driver guide. Entrance fees, lunch and the safari jeep are paid on site, so you choose what to join on the day. Perfect for culture lovers and wildlife photographers based in Colombo, Kandy or the Cultural Triangle.',
     highlights: [
       'UNESCO Dambulla Cave Temple with ancient murals and golden statues',
+      'Temple of the Sacred Tooth Relic in Kandy',
       'Sigiriya Lion Rock or Pidurangala Rock climb for fortress ruins and jungle views',
       'Afternoon wild elephant safari in Minneriya, Kaudulla or nearby park',
       'Private air conditioned transport with professional English speaking driver',
-      'Included lunch at a local restaurant between cultural and safari stops',
     ],
     whoIsFor:
       'Ideal for culture lovers, photographers and families based in Colombo, Kandy or the Cultural Triangle who want Sigiriya and wildlife in one day. The Sigiriya climb is steep; Pidurangala is a lighter alternative on request.',
@@ -112,8 +109,8 @@ export const SIGIRIYA_DAY: TourContent = {
         a: 'Sigiriya offers the UNESCO fortress experience with frescoes and palace ruins but involves more steps and heat. Pidurangala is shorter, cheaper and famous for Lion Rock views, ideal if you prefer lighter climbing or travel with younger children.',
       },
       {
-        q: 'Are safari jeep and national park fees included?',
-        a: 'Your tour price covers the vehicle, driver, guide, temple entrances and lunch. Safari park tickets and jeep hire are paid locally (typically USD 30 to 50 per person) so you can skip the safari if you prefer more time at the rocks.',
+        q: 'Are entrance fees, lunch and the safari included?',
+        a: 'No. The price covers the private vehicle, driver, highway tolls and parking. Entrance fees, lunch and the safari are paid on site. Safari park tickets and jeep hire are typically USD 30 to 50 per person, and you can skip the safari if you prefer more time at the rocks.',
       },
       {
         q: 'How early does the day start from Colombo or Kandy?',
@@ -134,23 +131,26 @@ export const SIGIRIYA_DAY: TourContent = {
     persons: '1 bis 20 Reisende',
     tourType: 'Tagestour',
     overview:
-      'Diese Tagestour nach Sigiriya bietet die perfekte Mischung aus Kultur, Abenteuer und Tierwelt. Beginnen Sie mit einem Besuch des Goldenen Höhlentempels in Dambulla, gefolgt von der Besteigung der Felsenfestung Sigiriya oder des Pidurangala Felsens für atemberaubende Ausblicke. Beenden Sie den Tag mit einer spannenden Wildelefantensafari, ideal für Natur- und Geschichtsliebhaber.',
+      'Diese Tagestour nach Sigiriya bietet die perfekte Mischung aus Kultur, Abenteuer und Tierwelt. Beginnen Sie mit einem Besuch des Goldenen Höhlentempels in Dambulla, gefolgt von der Besteigung der Felsenfestung Sigiriya oder des Pidurangala Felsens für atemberaubende Ausblicke. Beenden Sie den Tag mit einer spannenden Wildelefantensafari, ideal für Natur- und Geschichtsliebhaber. Außerdem besuchen Sie den Zahntempel in Kandy.',
     includes: [
-      'Alle Eintrittsgebühren für Attraktionen (ohne Safarieintritt und Jeep)',
       'Autobahngebühren und Parkgebühren',
       'Englischsprachiger professioneller Fahrer',
       'Klimatisiertes Privatfahrzeug',
-      'Mittagessen',
     ],
-    excludes: ['Safarieintrittstickets und Jeep', 'Persönliche Ausgaben'],
+    excludes: [
+      'Speisen und Getränke',
+      'Eintritts- und Aktivitätsgebühren',
+      'Safarieintrittstickets und Jeep',
+      'Persönliche Ausgaben',
+    ],
     seoIntro:
-      'Eine Sigiriya Tagestour verdichtet zweitausend Jahre Geschichte und wilde Elefantengebiete in einen einzigen unvergesslichen Ausflug. Beginnen Sie bei den goldenen Buddhastatuen des Höhlentempels von Dambulla, entscheiden Sie sich anschließend für den Aufstieg auf den Löwenfelsen Sigiriya oder den sonnenuntergangsfreundlichen Aussichtspunkt Pidurangala, und schließen Sie den Tag mit einer nachmittäglichen Jeepsafari ab, bei der Elefantenherden frei umherziehen. Sundown Tours übernimmt frühe Startzeiten, Ticketwarteschlangen und die Hitze beim Felsaufstieg, während Sie in einem privaten klimatisierten Fahrzeug mit einem englischsprachigen Fahrerguide reisen. Mittagessen ist inklusive; Safarijeep und Parkeintrittsgebühren werden vor Ort abgerechnet, sodass Sie am Tag selbst entscheiden können. Perfekt für Kulturliebhaber und Tierfotografen mit Standort in Colombo, Kandy oder dem Kulturdreieck.',
+      'Eine Sigiriya Tagestour verdichtet zweitausend Jahre Geschichte und wilde Elefantengebiete in einen einzigen unvergesslichen Ausflug. Beginnen Sie bei den goldenen Buddhastatuen des Höhlentempels von Dambulla, entscheiden Sie sich anschließend für den Aufstieg auf den Löwenfelsen Sigiriya oder den sonnenuntergangsfreundlichen Aussichtspunkt Pidurangala, und schließen Sie den Tag mit einer nachmittäglichen Jeepsafari ab, bei der Elefantenherden frei umherziehen. Sundown Tours übernimmt frühe Startzeiten, Ticketwarteschlangen und die Hitze beim Felsaufstieg, während Sie in einem privaten klimatisierten Fahrzeug mit einem englischsprachigen Fahrerguide reisen. Eintrittsgebühren, Mittagessen und Safarijeep werden vor Ort bezahlt, sodass Sie am Tag selbst entscheiden können. Perfekt für Kulturliebhaber und Tierfotografen mit Standort in Colombo, Kandy oder dem Kulturdreieck.',
     highlights: [
       'UNESCO Höhlentempel von Dambulla mit antiken Wandmalereien und goldenen Statuen',
+      'Zahntempel (Sri Dalada Maligawa) in Kandy',
       'Aufstieg auf den Löwenfelsen Sigiriya oder den Pidurangala Felsen für Festungsruinen und Dschungelblicke',
       'Nachmittägliche Wildelefantensafari in Minneriya, Kaudulla oder einem nahegelegenen Park',
       'Privater klimatisierter Transport mit professionellem englischsprachigem Fahrer',
-      'Inklusive Mittagessen in einem lokalen Restaurant zwischen Kultur- und Safaristopps',
     ],
     whoIsFor:
       'Ideal für Kulturinteressierte, Fotografen und Familien mit Standort in Colombo, Kandy oder im Kulturdreieck, die Sigiriya und Tierwelt an einem Tag verbinden möchten. Der Aufstieg zum Sigiriya ist steil; auf Wunsch ist Pidurangala eine leichtere Alternative.',
@@ -162,8 +162,8 @@ export const SIGIRIYA_DAY: TourContent = {
         a: 'Sigiriya bietet das UNESCO Festungserlebnis mit Fresken und Palastruinen, erfordert aber mehr Stufen und Hitze. Pidurangala ist kürzer, günstiger und berühmt für die Aussicht auf den Löwenfelsen, ideal, wenn Sie einen leichteren Aufstieg bevorzugen oder mit jüngeren Kindern reisen.',
       },
       {
-        q: 'Sind Safarijeep und Nationalparkgebühren enthalten?',
-        a: 'Ihr Tourpreis umfasst Fahrzeug, Fahrer, Guide, Tempeleintritte und Mittagessen. Safariparktickets und Jeepmiete werden vor Ort bezahlt (in der Regel 30 bis 50 USD pro Person), sodass Sie die Safari auch auslassen können, um mehr Zeit an den Felsen zu haben.',
+        q: 'Sind Eintrittsgebühren, Mittagessen und Safari enthalten?',
+        a: 'Nein. Der Preis umfasst Privatfahrzeug, Fahrer, Autobahngebühren und Parkgebühren. Eintrittsgebühren, Mittagessen und Safari werden vor Ort bezahlt. Safariparktickets und Jeepmiete kosten in der Regel 30 bis 50 USD pro Person, und Sie können die Safari auslassen, um mehr Zeit an den Felsen zu haben.',
       },
       {
         q: 'Wie früh beginnt der Tag von Colombo oder Kandy aus?',
@@ -221,24 +221,27 @@ export const SIGIRIYA_DAY: TourContent = {
  persons: '1 à 20 voyageurs',
  tourType: 'Excursion d’une journée',
  overview:
- 'Cette excursion d’une journée à Sigiriya offre un mélange parfait de culture, d’aventure et de faune sauvage. Commencez par la visite du Temple d’or des grottes de Dambulla, puis grimpez soit à la forteresse rocheuse de Sigiriya, soit au rocher de Pidurangala pour des vues à couper le souffle. Terminez la journée par un safari passionnant à la recherche d’éléphants sauvages, un programme idéal pour les amoureux de nature et d’histoire.',
+ 'Cette excursion d’une journée à Sigiriya offre un mélange parfait de culture, d’aventure et de faune sauvage. Commencez par la visite du Temple d’or des grottes de Dambulla, puis grimpez soit à la forteresse rocheuse de Sigiriya, soit au rocher de Pidurangala pour des vues à couper le souffle. Terminez la journée par un safari passionnant à la recherche d’éléphants sauvages, un programme idéal pour les amoureux de nature et d’histoire. La journée comprend aussi la visite du Temple de la Dent sacrée à Kandy.',
  includes: [
- 'Tous les frais d’entrée aux sites (hors entrée safari et jeep)',
  'Péages d’autoroute et frais de parking',
  'Chauffeur professionnel anglophone',
  'Véhicule privé climatisé',
- 'Déjeuner',
- ],
- excludes: ['Billets d’entrée safari et jeep', 'Dépenses personnelles'],
+],
+ excludes: [
+      'Repas et boissons',
+      'Entrées et frais d’activités',
+      'Billets d’entrée safari et jeep',
+      'Dépenses personnelles',
+    ],
  seoIntro:
- 'Une excursion d’une journée à Sigiriya condense deux mille ans d’histoire et un territoire d’éléphants sauvages en une seule sortie inoubliable. Commencez par les statues de Bouddha dorées du temple grotte de Dambulla, poursuivez au choix par l’ascension du Rocher du Lion de Sigiriya ou le point de vue de Pidurangala, idéal au coucher du soleil, et terminez par un safari en jeep l’après midi, où des troupeaux d’éléphants évoluent en liberté. Sundown Tours gère les départs matinaux, les files d’attente aux billets et la chaleur de l’ascension du rocher, tandis que vous voyagez dans un véhicule privé climatisé avec un chauffeur guide anglophone. Le déjeuner est inclus ; la jeep de safari et les frais d’entrée au parc sont facturés sur place, vous laissant le choix d’y participer ou non le jour même. Parfait pour les amateurs de culture et les photographes de faune basés à Colombo, Kandy ou dans le Triangle culturel.',
+ 'Une excursion d’une journée à Sigiriya condense deux mille ans d’histoire et un territoire d’éléphants sauvages en une seule sortie inoubliable. Commencez par les statues de Bouddha dorées du temple grotte de Dambulla, poursuivez au choix par l’ascension du Rocher du Lion de Sigiriya ou le point de vue de Pidurangala, idéal au coucher du soleil, et terminez par un safari en jeep l’après midi, où des troupeaux d’éléphants évoluent en liberté. Sundown Tours gère les départs matinaux, les files d’attente aux billets et la chaleur de l’ascension du rocher, tandis que vous voyagez dans un véhicule privé climatisé avec un chauffeur guide anglophone. Les entrées, le déjeuner et la jeep de safari se paient sur place, ce qui vous laisse le choix le jour même. Parfait pour les amateurs de culture et les photographes de faune basés à Colombo, Kandy ou dans le Triangle culturel.',
  highlights: [
- 'Temple grotte de Dambulla classé UNESCO avec fresques anciennes et statues dorées',
- 'Ascension du Rocher du Lion de Sigiriya ou du rocher de Pidurangala pour les ruines de la forteresse et les vues sur la jungle',
- 'Safari aux éléphants sauvages l’après midi à Minneriya, Kaudulla ou dans un parc voisin',
- 'Transport privé climatisé avec chauffeur professionnel anglophone',
- 'Déjeuner inclus dans un restaurant local entre les arrêts culturels et le safari',
- ],
+      'Temple grotte de Dambulla classé UNESCO avec fresques anciennes et statues dorées',
+      'Temple de la Dent sacrée à Kandy',
+      'Ascension du Rocher du Lion de Sigiriya ou du rocher de Pidurangala pour les ruines de la forteresse et les vues sur la jungle',
+      'Safari aux éléphants sauvages l’après midi à Minneriya, Kaudulla ou dans un parc voisin',
+      'Transport privé climatisé avec chauffeur professionnel anglophone',
+    ],
  whoIsFor:
  'Idéal pour les amateurs de culture, les photographes et les familles basés à Colombo, Kandy ou dans le Triangle culturel qui veulent voir Sigiriya et la faune en une journée. L’ascension de Sigiriya est raide ; Pidurangala est une alternative plus légère sur demande.',
  bestTimeNote:
@@ -249,8 +252,8 @@ export const SIGIRIYA_DAY: TourContent = {
  a: 'Sigiriya offre l’expérience de la forteresse classée UNESCO avec fresques et ruines du palais, mais implique plus de marches et de chaleur. Pidurangala est plus court, moins cher et réputé pour ses vues sur le Rocher du Lion, idéal si vous préférez une ascension plus légère ou voyagez avec de jeunes enfants.',
  },
  {
- q: 'La jeep de safari et les frais du parc national sont inclus ?',
- a: 'Le prix de votre circuit couvre le véhicule, le chauffeur, le guide, les entrées des temples et le déjeuner. Les billets du parc safari et la location de la jeep sont payés sur place (généralement 30 à 50 USD par personne), ce qui vous permet de sauter le safari si vous préférez plus de temps aux rochers.',
+ q: 'Les entrées, le déjeuner et le safari sont ils inclus ?',
+ a: 'Non. Le prix couvre le véhicule privé, le chauffeur, les péages et le stationnement. Les entrées, le déjeuner et le safari se paient sur place. Les billets du parc et la jeep coûtent généralement 30 à 50 USD par personne, et vous pouvez sauter le safari pour passer plus de temps aux rochers.',
  },
  {
  q: 'À quelle heure la journée commence depuis Colombo ou Kandy ?',
@@ -308,23 +311,26 @@ export const SIGIRIYA_DAY: TourContent = {
     persons: '1 a 20 viaggiatori',
     tourType: 'Tour di un giorno',
     overview:
-      'Questo tour di un giorno a Sigiriya offre il perfetto mix di cultura, avventura e fauna selvatica. Iniziate con la visita al Tempio d’Oro delle grotte di Dambulla, poi salite alla fortezza rocciosa di Sigiriya oppure alla roccia di Pidurangala per vedute spettacolari. Concludete la giornata con un emozionante safari alla ricerca di elefanti selvatici, ideale per gli amanti della natura e della storia.',
+      'Questo tour di un giorno a Sigiriya offre il perfetto mix di cultura, avventura e fauna selvatica. Iniziate con la visita al Tempio d’Oro delle grotte di Dambulla, poi salite alla fortezza rocciosa di Sigiriya oppure alla roccia di Pidurangala per vedute spettacolari. Concludete la giornata con un emozionante safari alla ricerca di elefanti selvatici, ideale per gli amanti della natura e della storia. La giornata comprende anche la visita al Tempio del Dente del Buddha a Kandy.',
     includes: [
-      'Tutti gli ingressi alle attrazioni (esclusi ingresso al safari e jeep)',
       'Pedaggi autostradali e parcheggi',
       'Autista professionista di lingua inglese',
       'Veicolo privato climatizzato',
-      'Pranzo',
     ],
-    excludes: ['Biglietti d’ingresso safari e jeep', 'Spese personali'],
+    excludes: [
+      'Cibo e bevande',
+      'Ingressi e costi delle attività',
+      'Biglietti d’ingresso safari e jeep',
+      'Spese personali',
+    ],
     seoIntro:
-      'Un’escursione di un giorno a Sigiriya condensa duemila anni di storia e un territorio di elefanti selvatici in una sola indimenticabile uscita. Iniziate con le statue dorate del Buddha nel tempio rupestre di Dambulla, continuate scegliendo tra la scalata al Lion Rock di Sigiriya o il punto panoramico di Pidurangala, ideale al tramonto, e concludete con un safari in jeep nel pomeriggio dove mandrie di elefanti vivono libere. Sundown Tours gestisce le partenze anticipate, le code ai biglietti e il caldo della scalata alla roccia, mentre voi viaggiate in un veicolo privato climatizzato con un autista di lingua inglese. Il pranzo è incluso; la jeep per il safari e i biglietti d’ingresso al parco vengono fatturati in loco, così potete decidere il giorno stesso se partecipare o no. Perfetto per gli amanti della cultura e i fotografi naturalisti con base a Colombo, Kandy o nel Triangolo Culturale.',
+      'Un’escursione di un giorno a Sigiriya condensa duemila anni di storia e un territorio di elefanti selvatici in una sola indimenticabile uscita. Iniziate con le statue dorate del Buddha nel tempio rupestre di Dambulla, continuate scegliendo tra la scalata al Lion Rock di Sigiriya o il punto panoramico di Pidurangala, ideale al tramonto, e concludete con un safari in jeep nel pomeriggio dove mandrie di elefanti vivono libere. Sundown Tours gestisce le partenze anticipate, le code ai biglietti e il caldo della scalata alla roccia, mentre voi viaggiate in un veicolo privato climatizzato con un autista di lingua inglese. Ingressi, pranzo e jeep per il safari si pagano sul posto, così potete decidere il giorno stesso. Perfetto per gli amanti della cultura e i fotografi naturalisti con base a Colombo, Kandy o nel Triangolo Culturale.',
     highlights: [
       'Tempio rupestre UNESCO di Dambulla con antichi murales e statue dorate',
+      'Tempio del Dente del Buddha a Kandy',
       'Scalata al Lion Rock di Sigiriya o alla Rocca di Pidurangala per le rovine della fortezza e le viste sulla giungla',
       'Safari agli elefanti selvatici nel pomeriggio a Minneriya, Kaudulla o in un parco vicino',
       'Trasporto privato climatizzato con autista professionista di lingua inglese',
-      'Pranzo incluso in un ristorante locale tra le soste culturali e il safari',
     ],
     whoIsFor:
       'Ideale per gli amanti della cultura, i fotografi e le famiglie con base a Colombo, Kandy o nel Triangolo culturale che vogliono unire Sigiriya e la fauna selvatica in un solo giorno. La salita a Sigiriya è ripida; su richiesta Pidurangala è un’alternativa più leggera.',
@@ -336,8 +342,8 @@ export const SIGIRIYA_DAY: TourContent = {
         a: 'Sigiriya offre l’esperienza della fortezza UNESCO con affreschi e rovine del palazzo, ma comporta più gradini e più caldo. Pidurangala è più breve, più economica ed è famosa per le vedute sul Lion Rock: ideale se preferite una salita più leggera o viaggiate con bambini piccoli.',
       },
       {
-        q: 'La jeep per il safari e i biglietti del parco nazionale sono inclusi?',
-        a: 'Il prezzo del tour comprende veicolo, autista, guida, ingressi ai templi e pranzo. I biglietti del parco safari e il noleggio della jeep si pagano in loco (generalmente da 30 a 50 USD a persona), così potete saltare il safari se preferite più tempo alle rocce.',
+        q: 'Ingressi, pranzo e safari sono inclusi?',
+        a: 'No. Il prezzo comprende veicolo privato, autista, pedaggi autostradali e parcheggio. Ingressi, pranzo e safari si pagano sul posto. I biglietti del parco e la jeep costano generalmente da 30 a 50 USD a persona, e potete saltare il safari se preferite più tempo alle rocce.',
       },
       {
         q: 'A che ora inizia la giornata da Colombo o Kandy?',
@@ -395,23 +401,26 @@ export const SIGIRIYA_DAY: TourContent = {
     persons: '1 a 20 viajeros',
     tourType: 'Excursión de un día',
     overview:
-      'Este tour de un día a Sigiriya ofrece la combinación perfecta de cultura, aventura y fauna salvaje. Comience con una visita al Templo Dorado de las cuevas de Dambulla, seguido de la subida a la Fortaleza Rocosa de Sigiriya o a la Roca de Pidurangala para disfrutar de vistas impresionantes. Termine el día con un emocionante safari en busca de elefantes salvajes, ideal para los amantes de la naturaleza y la historia.',
+      'Este tour de un día a Sigiriya ofrece la combinación perfecta de cultura, aventura y fauna salvaje. Comience con una visita al Templo Dorado de las cuevas de Dambulla, seguido de la subida a la Fortaleza Rocosa de Sigiriya o a la Roca de Pidurangala para disfrutar de vistas impresionantes. Termine el día con un emocionante safari en busca de elefantes salvajes, ideal para los amantes de la naturaleza y la historia. El día incluye también una visita al Templo del Diente de Buda en Kandy.',
     includes: [
-      'Todas las entradas a las atracciones (sin incluir entrada al safari ni jeep)',
       'Peajes de autopista y aparcamiento',
       'Chofer profesional de habla inglesa',
       'Vehículo privado con aire acondicionado',
-      'Almuerzo',
     ],
-    excludes: ['Entradas del safari y jeep', 'Gastos personales'],
+    excludes: [
+      'Comidas y bebidas',
+      'Entradas y costes de actividades',
+      'Entradas del safari y jeep',
+      'Gastos personales',
+    ],
     seoIntro:
-      'Una excursión de un día a Sigiriya condensa dos mil años de historia y un territorio de elefantes salvajes en una sola salida inolvidable. Comience con las estatuas doradas de Buda del templo rupestre de Dambulla, continúe eligiendo entre la ascensión al Lion Rock de Sigiriya o el mirador de Pidurangala, ideal para el atardecer, y termine con un safari en jeep por la tarde donde manadas de elefantes se mueven en libertad. Sundown Tours se encarga de las salidas tempranas, las colas de entradas y el calor de la subida a la roca, mientras usted viaja en un vehículo privado con aire acondicionado y un chofer de habla inglesa. El almuerzo está incluido; el jeep de safari y las entradas al parque se facturan in situ, para que pueda decidir participar o no el mismo día. Perfecto para los amantes de la cultura y los fotógrafos de naturaleza con base en Colombo, Kandy o el Triángulo Cultural.',
+      'Una excursión de un día a Sigiriya condensa dos mil años de historia y un territorio de elefantes salvajes en una sola salida inolvidable. Comience con las estatuas doradas de Buda del templo rupestre de Dambulla, continúe eligiendo entre la ascensión al Lion Rock de Sigiriya o el mirador de Pidurangala, ideal para el atardecer, y termine con un safari en jeep por la tarde donde manadas de elefantes se mueven en libertad. Sundown Tours se encarga de las salidas tempranas, las colas de entradas y el calor de la subida a la roca, mientras usted viaja en un vehículo privado con aire acondicionado y un chofer de habla inglesa. Las entradas, el almuerzo y el jeep de safari se pagan en el lugar, para que pueda decidir el mismo día. Perfecto para los amantes de la cultura y los fotógrafos de naturaleza con base en Colombo, Kandy o el Triángulo Cultural.',
     highlights: [
       'Templo rupestre de Dambulla, Patrimonio UNESCO, con antiguos murales y estatuas doradas',
+      'Templo del Diente de Buda en Kandy',
       'Ascenso al Lion Rock de Sigiriya o a la roca de Pidurangala para ver las ruinas de la fortaleza y vistas de la jungla',
       'Safari de elefantes salvajes por la tarde en Minneriya, Kaudulla o un parque cercano',
       'Transporte privado con aire acondicionado y conductor profesional de habla inglesa',
-      'Almuerzo incluido en un restaurante local entre las paradas culturales y el safari',
     ],
     whoIsFor:
       'Ideal para amantes de la cultura, fotógrafos y familias con base en Colombo, Kandy o el Triángulo Cultural que quieren combinar Sigiriya y la vida salvaje en un solo día. La subida a Sigiriya es empinada; si lo solicita, Pidurangala es una alternativa más suave.',
@@ -423,8 +432,8 @@ export const SIGIRIYA_DAY: TourContent = {
         a: 'Sigiriya ofrece la experiencia de la fortaleza UNESCO con frescos y ruinas del palacio, pero implica más escalones y calor. Pidurangala es más corta, más económica y famosa por sus vistas del Lion Rock, ideal si prefiere una subida más ligera o viaja con niños pequeños.',
       },
       {
-        q: '¿Están incluidos el jeep de safari y las tarifas del parque nacional?',
-        a: 'El precio de su circuito cubre el vehículo, el conductor, el guía, las entradas a los templos y el almuerzo. Las entradas al parque de safari y el alquiler del jeep se pagan in situ (normalmente entre 30 y 50 USD por persona), por lo que puede omitir el safari si prefiere pasar más tiempo en las rocas.',
+        q: '¿Están incluidas las entradas, el almuerzo y el safari?',
+        a: 'No. El precio cubre el vehículo privado, el conductor, los peajes y el aparcamiento. Las entradas, el almuerzo y el safari se pagan en el lugar. La entrada al parque y el jeep cuestan normalmente entre 30 y 50 USD por persona, y puede omitir el safari si prefiere pasar más tiempo en las rocas.',
       },
       {
         q: '¿A qué hora empieza el día desde Colombo o Kandy?',
@@ -482,24 +491,27 @@ export const SIGIRIYA_DAY: TourContent = {
  persons: 'Od 1 do 20 podróżnych',
  tourType: 'Wycieczka jednodniowa',
  overview:
- 'Ta jednodniowa wycieczka do Sigiriyi to idealne połączenie kultury, przygody i dzikiej przyrody. Zacznij od wizyty w Złotej Świątyni Jaskiniowej w Dambulli, a następnie wejdź na Skalną Fortecę Sigiriya lub na skałę Pidurangala, by zobaczyć zapierające dech widoki. Zakończ dzień emocjonującym safari w poszukiwaniu dzikich słoni. To idealna propozycja dla miłośników natury i historii.',
+ 'Ta jednodniowa wycieczka do Sigiriyi to idealne połączenie kultury, przygody i dzikiej przyrody. Zacznij od wizyty w Złotej Świątyni Jaskiniowej w Dambulli, a następnie wejdź na Skalną Fortecę Sigiriya lub na skałę Pidurangala, by zobaczyć zapierające dech widoki. Zakończ dzień emocjonującym safari w poszukiwaniu dzikich słoni. To idealna propozycja dla miłośników natury i historii. W programie jest także wizyta w Świątyni Zęba Buddy w Kandy.',
  includes: [
- 'Wszystkie bilety wstępu do atrakcji (bez wstępu na safari i jeepa)',
  'Opłaty autostradowe i parkingowe',
  'Profesjonalny kierowca mówiący po angielsku',
  'Klimatyzowany prywatny pojazd',
- 'Obiad',
- ],
- excludes: ['Bilety wstępu na safari i jeep', 'Wydatki osobiste'],
+],
+ excludes: [
+      'Jedzenie i napoje',
+      'Bilety wstępu i opłaty za atrakcje',
+      'Bilety wstępu na safari i jeep',
+      'Wydatki osobiste',
+    ],
  seoIntro:
- 'Jednodniowa wycieczka do Sigiriyi łączy dwa tysiące lat historii i teren dzikich słoni w jedną niezapomnianą wyprawę. Zacznij od złotych posągów Buddy w jaskiniowej świątyni Dambulla, następnie wybierz wspinaczkę na Lion Rock w Sigiriya lub punkt widokowy Pidurangala, idealny na zachód słońca, a na koniec weź udział w popołudniowym safari jeepem, gdzie stada słoni żyją na wolności. Sundown Tours zajmuje się wczesnymi wyjazdami, kolejkami po bilety i upałem podczas wspinaczki na skałę, podczas gdy Państwo podróżują prywatnym klimatyzowanym pojazdem z anglojęzycznym kierowcą przewodnikiem. Lunch jest wliczony; jeep na safari i opłaty za wstęp do parku są rozliczane na miejscu, dzięki czemu można zdecydować tego samego dnia. Idealna dla miłośników kultury i fotografów przyrody mieszkających w Colombo, Kandy lub Trójkącie Kulturowym.',
+ 'Jednodniowa wycieczka do Sigiriyi łączy dwa tysiące lat historii i teren dzikich słoni w jedną niezapomnianą wyprawę. Zacznij od złotych posągów Buddy w jaskiniowej świątyni Dambulla, następnie wybierz wspinaczkę na Lion Rock w Sigiriya lub punkt widokowy Pidurangala, idealny na zachód słońca, a na koniec weź udział w popołudniowym safari jeepem, gdzie stada słoni żyją na wolności. Sundown Tours zajmuje się wczesnymi wyjazdami, kolejkami po bilety i upałem podczas wspinaczki na skałę, podczas gdy Państwo podróżują prywatnym klimatyzowanym pojazdem z anglojęzycznym kierowcą przewodnikiem. Za bilety wstępu, lunch i jeepa na safari płaci się na miejscu, dzięki czemu można zdecydować tego samego dnia. Idealna dla miłośników kultury i fotografów przyrody mieszkających w Colombo, Kandy lub Trójkącie Kulturowym.',
  highlights: [
- 'Jaskiniowa świątynia Dambulla wpisana na listę UNESCO z antycznymi malowidłami i złotymi posągami',
- 'Wspinaczka na Lion Rock w Sigiriya lub skałę Pidurangala dla widoku na ruiny fortecy i dżunglę',
- 'Popołudniowe safari z dzikimi słoniami w Minneriya, Kaudulla lub pobliskim parku',
- 'Prywatny klimatyzowany transport z profesjonalnym anglojęzycznym kierowcą',
- 'Wliczony lunch w lokalnej restauracji między przystankami kulturowymi i safari',
- ],
+      'Jaskiniowa świątynia Dambulla wpisana na listę UNESCO z antycznymi malowidłami i złotymi posągami',
+      'Świątynia Zęba Buddy w Kandy',
+      'Wspinaczka na Lion Rock w Sigiriya lub skałę Pidurangala dla widoku na ruiny fortecy i dżunglę',
+      'Popołudniowe safari z dzikimi słoniami w Minneriya, Kaudulla lub pobliskim parku',
+      'Prywatny klimatyzowany transport z profesjonalnym anglojęzycznym kierowcą',
+    ],
  whoIsFor:
  'Idealna dla miłośników kultury, fotografów i rodzin mieszkających w Colombo, Kandy lub w Trójkącie Kulturowym, którzy chcą połączyć Sigiriya i dziką przyrodę w jeden dzień. Wejście na Sigiriyę jest strome; na życzenie Pidurangala to lżejsza alternatywa.',
  bestTimeNote:
@@ -510,8 +522,8 @@ export const SIGIRIYA_DAY: TourContent = {
  a: 'Sigiriya oferuje doświadczenie fortecy UNESCO z freskami i ruinami pałacu, ale wymaga więcej stopni i wytrzymania upału. Pidurangala jest krótsza, tańsza i znana z widoków na Lion Rock, idealna, jeśli preferują Państwo łatwiejszą wspinaczkę lub podróżują Państwo z małymi dziećmi.',
  },
  {
- q: 'Czy jeep na safari i opłaty za park narodowy są wliczone?',
- a: 'Cena wycieczki obejmuje pojazd, kierowcę, przewodnika, wstępy do świątyń i lunch. Bilety do parku safari i wynajem jeepa płaci się na miejscu (zwykle 30 do 50 USD na osobę), dzięki czemu można pominąć safari, jeśli wolą Państwo więcej czasu przy skałach.',
+ q: 'Czy bilety wstępu, lunch i safari są wliczone w cenę?',
+ a: 'Nie. Cena obejmuje prywatny pojazd, kierowcę, opłaty autostradowe i parking. Za bilety wstępu, lunch i safari płaci się na miejscu. Bilety do parku i wynajem jeepa kosztują zwykle od 30 do 50 USD na osobę, a safari można pominąć, jeśli wolą Państwo więcej czasu przy skałach.',
  },
  {
  q: 'Jak wcześnie zaczyna się dzień z Colombo lub Kandy?',
@@ -569,23 +581,26 @@ export const SIGIRIYA_DAY: TourContent = {
     persons: 'От 1 до 20 путешественников',
     tourType: 'Однодневный тур',
     overview:
-      'Этот однодневный тур в Сигирию предлагает идеальное сочетание культуры, приключений и дикой природы. Начните с посещения Золотого пещерного храма в Дамбулле, затем взойдите на скальную крепость Сигирия или на скалу Пидурангала ради захватывающих видов. Завершите день увлекательным сафари в поисках диких слонов идеально для любителей природы и истории.',
+      'Этот однодневный тур в Сигирию предлагает идеальное сочетание культуры, приключений и дикой природы. Начните с посещения Золотого пещерного храма в Дамбулле, затем взойдите на скальную крепость Сигирия или на скалу Пидурангала ради захватывающих видов. Завершите день увлекательным сафари в поисках диких слонов идеально для любителей природы и истории. В программу также входит посещение Храма Зуба Будды в Канди.',
     includes: [
-      'Все входные билеты на достопримечательности (без входа на сафари и джипа)',
       'Дорожные сборы и парковка',
       'Профессиональный англоговорящий водитель',
       'Частный автомобиль с кондиционером',
-      'Обед',
     ],
-    excludes: ['Входные билеты на сафари и джип', 'Личные расходы'],
+    excludes: [
+      'Еда и напитки',
+      'Входные билеты и оплата активностей',
+      'Входные билеты на сафари и джип',
+      'Личные расходы',
+    ],
     seoIntro:
-      'Однодневный тур в Сигирию объединяет две тысячи лет истории и территорию диких слонов в одну незабываемую поездку. Начните с золотых статуй Будды в пещерном храме Дамбулла, затем выберите восхождение на Львиную скалу в Сигирии или смотровую точку Пидурангала, идеальную для закатов, и завершите день послеобеденным джип сафари, где стада слонов свободно бродят по местности. Sundown Tours берёт на себя ранние выезды, очереди за билетами и жару при подъёме на скалу, пока вы путешествуете в частном кондиционированном автомобиле с англоговорящим водителем и гидом. Обед включён; сафари джип и входные билеты в парк оплачиваются на месте, что позволяет решить в день поездки, участвовать ли в сафари. Идеально для любителей культуры и фотографов дикой природы, проживающих в Коломбо, Канди или Культурном треугольнике.',
+      'Однодневный тур в Сигирию объединяет две тысячи лет истории и территорию диких слонов в одну незабываемую поездку. Начните с золотых статуй Будды в пещерном храме Дамбулла, затем выберите восхождение на Львиную скалу в Сигирии или смотровую точку Пидурангала, идеальную для закатов, и завершите день послеобеденным джип сафари, где стада слонов свободно бродят по местности. Sundown Tours берёт на себя ранние выезды, очереди за билетами и жару при подъёме на скалу, пока вы путешествуете в частном кондиционированном автомобиле с англоговорящим водителем и гидом. Входные билеты, обед и джип для сафари оплачиваются на месте, что позволяет решить в день поездки, участвовать ли в сафари. Идеально для любителей культуры и фотографов дикой природы, проживающих в Коломбо, Канди или Культурном треугольнике.',
     highlights: [
       'Пещерный храм Дамбулла, объект ЮНЕСКО, с древними росписями и золотыми статуями',
+      'Храм Зуба Будды в Канди',
       'Восхождение на Львиную скалу в Сигирии или скалу Пидурангала с видом на руины крепости и джунгли',
       'Послеобеденное сафари на диких слонов в Миннерии, Каудулла или соседнем парке',
       'Частный кондиционированный транспорт с профессиональным англоговорящим водителем',
-      'Включённый обед в местном ресторане между культурными остановками и сафари',
     ],
     whoIsFor:
       'Подходит любителям культуры, фотографам и семьям, которые живут в Коломбо, Канди или Культурном треугольнике и хотят совместить Сигирию и дикую природу за один день. Подъём на Сигирию крутой; по запросу Пидурангала станет более лёгкой альтернативой.',
@@ -597,8 +612,8 @@ export const SIGIRIYA_DAY: TourContent = {
         a: 'Сигирия предлагает впечатления от крепости ЮНЕСКО с фресками и руинами дворца, но требует больше ступеней и жары. Пидурангала короче, дешевле и славится видами на Львиную скалу идеально, если вы предпочитаете более лёгкий подъём или путешествуете с маленькими детьми.',
       },
       {
-        q: 'Включены ли сафари джип и сборы за национальный парк?',
-        a: 'Стоимость тура включает автомобиль, водителя, гида, входные билеты в храмы и обед. Билеты в парк для сафари и аренда джипа оплачиваются на месте (обычно от 30 до 50 долларов США на человека), так что вы можете пропустить сафари, если предпочитаете больше времени у скал.',
+        q: 'Включены ли входные билеты, обед и сафари?',
+        a: 'Нет. В стоимость входят частный автомобиль, водитель, дорожные сборы и парковка. Входные билеты, обед и сафари оплачиваются на месте. Билеты в парк и аренда джипа обычно стоят от 30 до 50 долларов США на человека, и вы можете пропустить сафари, если хотите провести больше времени у скал.',
       },
       {
         q: 'Как рано начинается день из Коломбо или Канди?',
@@ -655,23 +670,26 @@ export const SIGIRIYA_DAY: TourContent = {
     persons: '1 tot 20 reizigers',
     tourType: 'Dagtocht',
     overview:
-      'Deze dagtocht naar Sigiriya biedt de perfecte mix van cultuur, avontuur en wilde dieren. U begint met een bezoek aan de Gouden grottentempel in Dambulla en beklimt daarna het rotsfort Sigiriya of de rots Pidurangala voor adembenemende uitzichten. U sluit de dag af met een spannende safari naar wilde olifanten. De tocht is ideaal voor liefhebbers van natuur en geschiedenis.',
+      'Deze dagtocht naar Sigiriya biedt de perfecte mix van cultuur, avontuur en wilde dieren. U begint met een bezoek aan de Gouden grottentempel in Dambulla en beklimt daarna het rotsfort Sigiriya of de rots Pidurangala voor adembenemende uitzichten. U sluit de dag af met een spannende safari naar wilde olifanten. De tocht is ideaal voor liefhebbers van natuur en geschiedenis. U bezoekt ook de Tempel van de Tand in Kandy.',
     includes: [
-      'Alle entreegelden voor de bezienswaardigheden (zonder entree voor de safari en zonder de jeep)',
       'Snelwegtickets en parkeerkosten',
       'Professionele Engelssprekende chauffeur',
       'Privévoertuig met airconditioning',
-      'Lunch',
     ],
-    excludes: ['Entreegelden voor de safari en de jeep', 'Persoonlijke uitgaven'],
+    excludes: [
+      'Eten en drinken',
+      'Entreegelden en kosten voor activiteiten',
+      'Entreegelden voor de safari en de jeep',
+      'Persoonlijke uitgaven',
+    ],
     seoIntro:
-      'Een dagtocht naar Sigiriya vat tweeduizend jaar geschiedenis en gebieden met wilde olifanten samen in één onvergetelijke uitstap. U begint bij de gouden Boeddhabeelden van de grottentempel van Dambulla, kiest daarna voor de beklimming van de Leeuwenrots van Sigiriya of het uitzichtpunt op Pidurangala, dat zich goed leent voor de zonsondergang, en sluit af met een jeepsafari in de middag, waar kuddes olifanten vrij rondlopen. Sundown Tours regelt het vroege vertrek, de wachtrijen voor de kaartjes en de hitte tijdens de klim, terwijl u reist in een privévoertuig met airconditioning en een Engelssprekende chauffeur gids. De lunch is inbegrepen. De jeep voor de safari en de toegang tot het park rekent u ter plaatse af, zodat u op de dag zelf kunt kiezen of u meedoet. De dag past bij cultuurliefhebbers en natuurfotografen die in Colombo, Kandy of de Culturele Driehoek verblijven.',
+      'Een dagtocht naar Sigiriya vat tweeduizend jaar geschiedenis en gebieden met wilde olifanten samen in één onvergetelijke uitstap. U begint bij de gouden Boeddhabeelden van de grottentempel van Dambulla, kiest daarna voor de beklimming van de Leeuwenrots van Sigiriya of het uitzichtpunt op Pidurangala, dat zich goed leent voor de zonsondergang, en sluit af met een jeepsafari in de middag, waar kuddes olifanten vrij rondlopen. Sundown Tours regelt het vroege vertrek, de wachtrijen voor de kaartjes en de hitte tijdens de klim, terwijl u reist in een privévoertuig met airconditioning en een Engelssprekende chauffeur gids. Entreegelden, lunch en de jeep voor de safari betaalt u ter plaatse, zodat u op de dag zelf kunt kiezen of u meedoet. De dag past bij cultuurliefhebbers en natuurfotografen die in Colombo, Kandy of de Culturele Driehoek verblijven.',
     highlights: [
       'UNESCO grottentempel van Dambulla, met eeuwenoude muurschilderingen en gouden beelden',
+      'Tempel van de Tand in Kandy',
       'Beklimming van de Leeuwenrots van Sigiriya of de rots Pidurangala, voor de ruïnes van het fort en uitzicht over de jungle',
       'Safari naar wilde olifanten in de middag, in Minneriya, Kaudulla of een nabijgelegen park',
       'Privévoertuig met airconditioning en een professionele Engelssprekende chauffeur',
-      'Lunch inbegrepen in een lokaal restaurant, tussen de culturele stops en de safari',
     ],
     whoIsFor:
       'Ideaal voor cultuurliefhebbers, fotografen en gezinnen met een uitvalsbasis in Colombo, Kandy of de Culturele Driehoek die Sigiriya en wilde dieren in één dag willen combineren. De klim naar Sigiriya is steil; op verzoek is Pidurangala een lichter alternatief.',
@@ -683,8 +701,8 @@ export const SIGIRIYA_DAY: TourContent = {
         a: 'Sigiriya biedt het fort op de werelderfgoedlijst van UNESCO, met fresco’s en paleisruïnes, en de klim vraagt meer treden en meer hitte. Pidurangala is korter, voordeliger en beroemd om het uitzicht op de Leeuwenrots. Dat past als u een lichtere klim wilt of met jongere kinderen reist.',
       },
       {
-        q: 'Zijn de jeep voor de safari en de kosten van het nationaal park inbegrepen?',
-        a: 'De prijs van uw tocht dekt het voertuig, de chauffeur, de gids, de toegang tot de tempels en de lunch. De kaartjes voor het safaripark en de huur van de jeep betaalt u ter plaatse, doorgaans 30 tot 50 USD per persoon. Zo kunt u de safari overslaan als u meer tijd bij de rotsen wilt.',
+        q: 'Zijn entreegelden, lunch en de safari inbegrepen?',
+        a: 'Nee. De prijs dekt het privévoertuig, de chauffeur, de snelwegtickets en de parkeerkosten. Entreegelden, lunch en de safari betaalt u ter plaatse. De kaartjes voor het park en de huur van de jeep kosten doorgaans 30 tot 50 USD per persoon. U kunt de safari overslaan als u meer tijd bij de rotsen wilt.',
       },
       {
         q: 'Hoe vroeg begint de dag vanuit Colombo of Kandy?',
@@ -741,23 +759,26 @@ export const SIGIRIYA_DAY: TourContent = {
     persons: '最大20名',
     tourType: '日帰りツアー',
     overview:
-      'シーギリヤへの1日ツアーは、文化、冒険、野生動物を組み合わせたツアーです。\n\nダンブッラの黄金寺院の訪問から始め、シーギリヤ・ロックの要塞またはピドゥランガラ・ロックに登って絶景を楽しみます。\n\n最後は、野生のゾウのサファリでわくわくしながら締めくくります。自然と歴史が好きな方に最適です。',
+      'シーギリヤへの1日ツアーは、文化、冒険、野生動物を組み合わせたツアーです。 ダンブッラの黄金寺院の訪問から始め、シーギリヤ・ロックの要塞またはピドゥランガラ・ロックに登って絶景を楽しみます。 最後は、野生のゾウのサファリでわくわくしながら締めくくります。自然と歴史が好きな方に最適です。キャンディの仏歯寺も訪れます。',
     includes: [
-      'すべての見どころの入場料（サファリの入園料とジープを除く）',
       '高速道路料金と駐車料金',
       '英語を話すプロのドライバー',
       'エアコン付きの専用車',
-      '昼食',
     ],
-    excludes: ['サファリの入園券とジープ', '個人的な費用'],
+    excludes: [
+      'お食事と飲み物',
+      '入場料とアクティビティ料金',
+      'サファリの入園券とジープ',
+      '個人的な費用',
+    ],
     seoIntro:
-      'シーギリヤの日帰りツアーは、2,000年の歴史と野生のゾウの地を、忘れられない1日に凝縮します。ダンブッラ石窟寺院の黄金の仏像から始め、シーギリヤ・ロックの登頂、または夕日に向くピドゥランガラの展望台のどちらかを選び、最後は午後のジープサファリで、自由に歩くゾウの群れを探します。Sundown Toursは、早朝の出発、チケットの行列、岩登りの暑さに対応し、英語を話すドライバーガイド付きのエアコン付き専用車で移動します。昼食は含まれ、サファリジープと公園の入園料は現地請求で、当日参加するかを選べます。コロンボ、キャンディ、文化三角地帯に滞在する、文化好きと野生動物の写真家に最適です。',
+      'シーギリヤの日帰りツアーは、2,000年の歴史と野生のゾウの地を、忘れられない1日に凝縮します。ダンブッラ石窟寺院の黄金の仏像から始め、シーギリヤ・ロックの登頂、または夕日に向くピドゥランガラの展望台のどちらかを選び、最後は午後のジープサファリで、自由に歩くゾウの群れを探します。Sundown Toursは、早朝の出発、チケットの行列、岩登りの暑さに対応し、英語を話すドライバーガイド付きのエアコン付き専用車で移動します。入場料、昼食、サファリのジープ代は現地払いで、当日参加するかを選べます。コロンボ、キャンディ、文化三角地帯に滞在する、文化好きと野生動物の写真家に最適です。',
     highlights: [
       '古い壁画と黄金の仏像がある、ユネスコ世界遺産のダンブッラ石窟寺院',
+      'キャンディの仏歯寺',
       'シーギリヤ・ロックまたはピドゥランガラ・ロックに登り、要塞の跡とジャングルの眺め',
       'ミンネリヤ、カウドゥッラ、または近くの公園での、午後の野生のゾウのサファリ',
       '英語を話すプロのドライバー付きの、エアコン付き専用車',
-      '文化とサファリの間に、地元レストランでの昼食が含まれます',
     ],
     whoIsFor:
       'コロンボ、キャンディ、文化三角地帯に滞在し、シーギリヤと野生動物を1日で楽しみたい、文化好き、写真家、ご家族に最適です。シーギリヤの登りは急で、ご希望により、軽めのピドゥランガラに変更できます。',
@@ -769,8 +790,8 @@ export const SIGIRIYA_DAY: TourContent = {
         a: 'シーギリヤは、壁画と宮殿の跡がある、ユネスコ世界遺産の要塞を体験できますが、段数が多く、暑さもあります。ピドゥランガラは、短く、費用も抑えられ、シーギリヤ・ロックの眺めで有名で、軽めの登りがよい方や、小さなお子様連れに向いています。',
       },
       {
-        q: 'サファリジープと国立公園の入園料は含まれますか？',
-        a: '料金には、車両、ドライバー、ガイド、寺院の入場料、昼食が含まれます。サファリの公園の入園券とジープの手配は現地払い（通常、お1人様30米ドルから50米ドル）で、岩でより長く過ごしたい場合は、サファリを省けます。',
+        q: '入場料、昼食、サファリは含まれますか？',
+        a: 'いいえ。料金には、専用車、ドライバー、高速道路料金、駐車料金が含まれます。入場料、昼食、サファリは現地でお支払いいただきます。公園の入園券とジープ代は、通常お1人様30米ドルから50米ドルです。岩でより長く過ごしたい場合は、サファリを省けます。',
       },
       {
         q: 'コロンボまたはキャンディからは、何時に出発しますか？',
@@ -826,17 +847,26 @@ export const SIGIRIYA_DAY: TourContent = {
     persons: '最多20位',
     tourType: '一日遊',
     overview:
-      '這趟錫吉里耶一日遊完美融合文化、冒險與野生動物。先參觀丹布勒黃金石窟寺，接著攀登錫吉里耶岩石堡壘或皮杜朗加拉岩欣賞壯麗景色，最後以刺激的野生大象野生動物遊作結，非常適合熱愛自然與歷史的旅客。',
-    includes: ['所有景點門票（不含野生動物遊門票與吉普車）', '高速公路通行費與停車費', '專業英語司機', '有空調的專屬車輛', '午餐'],
-    excludes: ['野生動物遊門票與吉普車', '個人花費'],
+      '這趟錫吉里耶一日遊完美融合文化、冒險與野生動物。先參觀丹布勒黃金石窟寺，接著攀登錫吉里耶岩石堡壘或皮杜朗加拉岩欣賞壯麗景色，最後以刺激的野生大象野生動物遊作結，非常適合熱愛自然與歷史的旅客。當天也會參觀康提佛牙寺。',
+    includes: [
+      '高速公路通行費與停車費',
+      '專業英語司機',
+      '有空調的專屬車輛',
+    ],
+    excludes: [
+      '餐飲',
+      '門票與活動費用',
+      '野生動物遊門票與吉普車',
+      '個人花費',
+    ],
     seoIntro:
-      '錫吉里耶一日遊把兩千年的歷史與野生大象的國度，濃縮成一次難忘的行程。從丹布勒石窟寺的金色佛像開始，接著選擇攀登錫吉里耶獅子岩，或適合看日落的皮杜朗加拉觀景點，最後以下午的吉普車野生動物遊作結，看象群自由漫步。Sundown Tours處理清晨出發、排隊買票與攀岩的炎熱，您乘坐有空調的專屬車輛，並有英語司機兼導遊。行程含午餐，野生動物遊吉普車與公園門票在當地計費，您可以當天決定是否參加。非常適合住在可倫坡、康提或文化三角區的文化愛好者與野生動物攝影師。',
+      '錫吉里耶一日遊把兩千年的歷史與野生大象的國度，濃縮成一次難忘的行程。從丹布勒石窟寺的金色佛像開始，接著選擇攀登錫吉里耶獅子岩，或適合看日落的皮杜朗加拉觀景點，最後以下午的吉普車野生動物遊作結，看象群自由漫步。Sundown Tours處理清晨出發、排隊買票與攀岩的炎熱，您乘坐有空調的專屬車輛，並有英語司機兼導遊。景點門票、午餐與野生動物遊吉普車在現場支付，您可以當天決定是否參加。非常適合住在可倫坡、康提或文化三角區的文化愛好者與野生動物攝影師。',
     highlights: [
       '聯合國教科文組織世界遺產丹布勒石窟寺，有古老壁畫與金色雕像',
+      '康提佛牙寺',
       '攀登錫吉里耶獅子岩或皮杜朗加拉岩，欣賞堡壘遺跡與叢林景色',
       '下午在明尼里亞、考杜拉或附近公園進行野生大象野生動物遊',
       '有空調的專屬交通，並有專業英語司機',
-      '在文化與野生動物遊之間，於當地餐廳享用含在內的午餐',
     ],
     whoIsFor: '最適合住在可倫坡、康提或文化三角區，想在一天內體驗錫吉里耶與野生動物的文化愛好者、攝影師與家庭。錫吉里耶的攀登較陡，可依需求改為較輕鬆的皮杜朗加拉。',
     bestTimeNote: '全年皆可成行。早晨較涼爽也較安靜，5月至9月的乾季最適合錫吉里耶。明尼里亞與考杜拉的大象聚集通常在較乾燥的月份最為壯觀，我們會依您的日期選擇園區。',
@@ -846,8 +876,8 @@ export const SIGIRIYA_DAY: TourContent = {
         a: '錫吉里耶是聯合國教科文組織世界遺產堡壘，有壁畫與皇宮遺跡，但階梯較多、天氣較熱。皮杜朗加拉較短、門票較便宜，並以獅子岩景色聞名，適合偏好輕鬆攀登或帶幼童的旅客。',
       },
       {
-        q: '包含野生動物遊吉普車與國家公園費用嗎？',
-        a: '行程價格包含車輛、司機、導遊、寺廟門票與午餐。野生動物遊公園門票與吉普車租用在當地支付（通常每人約30至50美元），若您想把更多時間留給岩石，也可以不參加野生動物遊。',
+        q: '包含門票、午餐與野生動物遊嗎？',
+        a: '不包含。價格包含專屬車輛、司機、高速公路費用與停車費。門票、午餐與野生動物遊在現場支付。公園門票與吉普車通常每人約30至50美元，若您想把更多時間留給岩石，也可以不參加野生動物遊。',
       },
       {
         q: '從可倫坡或康提出發，一天要多早開始？',

@@ -11,7 +11,7 @@ export const ITALY_FROM_IT_GUIDE: ArticleContent = {
    {
     "id": "who",
     "title": "A Sri Lanka trip from Italy: a private tour, not a group brochure",
-    "body": "Sundown Tours is a licensed local operator based in Sri Lanka. We do not sell flights and we are not a group tour packager. We meet you at Colombo airport (CMB) with a licensed chauffeur guide and run a tailor made itinerary covering the Cultural Triangle, hill country, safari and the beach.\n\nIf you are searching for a viaggio in Sri Lanka, a tour Sri Lanka, quando andare or cosa vedere, this is exactly what we plan. If you are only comparing seats on a flight from Milan, book those with your airline, then send us your dates. The island’s older name is Ceylon, which is history rather than a separate destination."
+    "body": "Sundown Tours is a registered local business based in Sri Lanka. We do not sell flights and we are not a group tour packager. We meet you at Colombo airport (CMB) with an experienced chauffeur guide and run a tailor made itinerary covering the Cultural Triangle, hill country, safari and the beach.\n\nIf you are searching for a viaggio in Sri Lanka, a tour Sri Lanka, quando andare or cosa vedere, this is exactly what we plan. If you are only comparing seats on a flight from Milan, book those with your airline, then send us your dates. The island’s older name is Ceylon, which is history rather than a separate destination."
    },
    {
     "id": "where",
@@ -359,7 +359,7 @@ export const ITALY_FROM_IT_GUIDE: ArticleContent = {
   "sections": [
    {
     "title": "Un viaggio in Sri Lanka dall’Italia: un tour privato, non un catalogo di gruppo",
-    "body": "Sundown Tours è un operatore locale con licenza, con sede in Sri Lanka. Non vendiamo biglietti aerei e non siamo un organizzatore di tour di gruppo. Vi accogliamo all’aeroporto di Colombo (CMB) con un autista guida con licenza e organizziamo un itinerario su misura tra Triangolo Culturale, altopiani, safari e mare.\n\nSe cercate un viaggio in Sri Lanka, un tour in Sri Lanka, quando andare o cosa vedere, è esattamente ciò che pianifichiamo. Se state solo confrontando i posti su un volo da Milano, prenotateli con la vostra compagnia e poi inviateci le date. Il nome più antico dell’isola è Ceylon: è storia, non una destinazione diversa."
+    "body": "Sundown Tours è un operatore locale registrato, con sede in Sri Lanka. Non vendiamo biglietti aerei e non siamo un organizzatore di tour di gruppo. Vi accogliamo all’aeroporto di Colombo (CMB) con un autista guida esperto e organizziamo un itinerario su misura tra Triangolo Culturale, altopiani, safari e mare.\n\nSe cercate un viaggio in Sri Lanka, un tour in Sri Lanka, quando andare o cosa vedere, è esattamente ciò che pianifichiamo. Se state solo confrontando i posti su un volo da Milano, prenotateli con la vostra compagnia e poi inviateci le date. Il nome più antico dell’isola è Ceylon: è storia, non una destinazione diversa."
    },
    {
     "title": "Dov’è lo Sri Lanka e qual è la capitale?",

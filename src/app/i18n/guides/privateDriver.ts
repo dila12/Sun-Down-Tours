@@ -13,7 +13,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       {
         id: 'whyPrivate',
         title: 'Why hire a private driver in Sri Lanka instead of self driving or buses',
-        body: 'Most people who search for a private driver in Sri Lanka, a chauffeur guide, or a Sri Lanka private tour with driver want the same thing: a licensed local driver, a private air conditioned vehicle, and a route built around their own pace. It is the most popular way for visitors to see the island, and for good reason.\n\nSelf driving is possible with the right permit, but most visitors find it tiring rather than relaxing. Roads are narrow, overtaking habits are unfamiliar, buses and tuk tuks share every lane, and the hill country roads around Kandy, Nuwara Eliya and Ella are slow and winding. Public buses and trains are cheap and memorable for a day, but they run on their own timetable and will not stop at a viewpoint, a spice garden or a roadside fruit stall when you ask.\n\nWith a private driver you get door to door transfers between hotels, help with luggage, stops whenever you want them, and a local who already knows which detours are worth the time. Many of our guests tell us their driver became one of the highlights of the trip.',
+        body: 'Most people who search for a private driver in Sri Lanka, a chauffeur guide, or a Sri Lanka private tour with driver want the same thing: an experienced local driver, a private air conditioned vehicle, and a route built around their own pace. It is the most popular way for visitors to see the island, and for good reason.\n\nSelf driving is possible with the right permit, but most visitors find it tiring rather than relaxing. Roads are narrow, overtaking habits are unfamiliar, buses and tuk tuks share every lane, and the hill country roads around Kandy, Nuwara Eliya and Ella are slow and winding. Public buses and trains are cheap and memorable for a day, but they run on their own timetable and will not stop at a viewpoint, a spice garden or a roadside fruit stall when you ask.\n\nWith a private driver you get door to door transfers between hotels, help with luggage, stops whenever you want them, and a local who already knows which detours are worth the time. Many of our guests tell us their driver became one of the highlights of the trip.',
       },
       {
         id: 'whatIncluded',
@@ -38,7 +38,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       {
         id: 'choosingOperator',
         title: 'How to choose the right private driver or tour operator',
-        body: 'Look for an operator with genuine, specific reviews that describe real itineraries and name the drivers, rather than generic five star ratings with no detail. Check that the drivers are licensed chauffeur guides registered with the Sri Lanka tourism authority, and that the company has a real address and phone number on the island. Sundown Tours has been licensed since 1992.\n\nA well run local operator will happily adjust a suggested itinerary to your interests rather than pushing a fixed package. Before you travel, confirm in writing the vehicle type, the exact inclusions, the total cost and the cancellation terms, and ask how changes are handled once you are on the road, such as extending a day or adding a stop.\n\nIf you want to build your own route, send us your dates, number of travellers and the places you would like to see. We will reply with a suggested plan, realistic driving times and a fixed price.',
+        body: 'Look for an operator with genuine, specific reviews that describe real itineraries and name the drivers, rather than generic five star ratings with no detail. Check that the drivers are licensed chauffeur guides registered with the Sri Lanka tourism authority, and that the company has a real address and phone number on the island. Sundown Tours has planned private tours since 1992.\n\nA well run local operator will happily adjust a suggested itinerary to your interests rather than pushing a fixed package. Before you travel, confirm in writing the vehicle type, the exact inclusions, the total cost and the cancellation terms, and ask how changes are handled once you are on the road, such as extending a day or adding a stop.\n\nIf you want to build your own route, send us your dates, number of travellers and the places you would like to see. We will reply with a suggested plan, realistic driving times and a fixed price.',
       },
     ],
     faq: [
@@ -60,7 +60,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'Is the driver also a tour guide?',
-        a: 'Our drivers are licensed chauffeur guides who share local knowledge on the road and help you at each stop. At some major sites, such as Sigiriya, the Temple of the Tooth or the Dambulla caves, a local site guide can explain the history in more depth if you want one.',
+        a: 'Our drivers are experienced chauffeur guides who share local knowledge on the road and help you at each stop. At some major sites, such as Sigiriya, the Temple of the Tooth or the Dambulla caves, a local site guide can explain the history in more depth if you want one.',
       },
       {
         q: 'Where does the driver sleep on a multi day tour?',
@@ -113,7 +113,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Warum ein Privatfahrer in Sri Lanka besser ist als Selbstfahren oder Busse',
-        body: 'Wer nach einem Mietwagen mit Fahrer in Sri Lanka, einem Chauffeur mit Guide oder einer privaten Rundreise mit Fahrer sucht, will fast immer dasselbe: einen lizenzierten einheimischen Fahrer, ein privates klimatisiertes Fahrzeug und eine Route im eigenen Tempo. Für Besucher ist das die beliebteste Art, die Insel zu sehen, und das aus gutem Grund.\n\nSelbstfahren ist mit dem richtigen Führerschein möglich, aber die meisten Besucher finden es anstrengend statt erholsam. Die Straßen sind schmal, die Überholgewohnheiten ungewohnt, Busse und Tuk Tuks teilen sich jede Spur, und die Straßen im Hochland um Kandy, Nuwara Eliya und Ella sind langsam und kurvig. Öffentliche Busse und Züge sind günstig und für einen Tag unvergesslich, aber sie fahren nach eigenem Fahrplan und halten nicht am Aussichtspunkt, im Gewürzgarten oder am Obststand, wenn Sie darum bitten.\n\nMit einem Privatfahrer bekommen Sie Transfers von Tür zu Tür zwischen den Hotels, Hilfe mit dem Gepäck, Stopps, wann immer Sie möchten, und einen Einheimischen, der schon weiß, welche Umwege sich lohnen. Viele Gäste erzählen uns, ihr Fahrer sei eines der Highlights der Reise gewesen.',
+        body: 'Wer nach einem Mietwagen mit Fahrer in Sri Lanka, einem Chauffeur mit Guide oder einer privaten Rundreise mit Fahrer sucht, will fast immer dasselbe: einen erfahrenen einheimischen Fahrer, ein privates klimatisiertes Fahrzeug und eine Route im eigenen Tempo. Für Besucher ist das die beliebteste Art, die Insel zu sehen, und das aus gutem Grund.\n\nSelbstfahren ist mit dem richtigen Führerschein möglich, aber die meisten Besucher finden es anstrengend statt erholsam. Die Straßen sind schmal, die Überholgewohnheiten ungewohnt, Busse und Tuk Tuks teilen sich jede Spur, und die Straßen im Hochland um Kandy, Nuwara Eliya und Ella sind langsam und kurvig. Öffentliche Busse und Züge sind günstig und für einen Tag unvergesslich, aber sie fahren nach eigenem Fahrplan und halten nicht am Aussichtspunkt, im Gewürzgarten oder am Obststand, wenn Sie darum bitten.\n\nMit einem Privatfahrer bekommen Sie Transfers von Tür zu Tür zwischen den Hotels, Hilfe mit dem Gepäck, Stopps, wann immer Sie möchten, und einen Einheimischen, der schon weiß, welche Umwege sich lohnen. Viele Gäste erzählen uns, ihr Fahrer sei eines der Highlights der Reise gewesen.',
       },
       {
         title: 'Was bei einem Privatfahrer von Sundown Tours enthalten ist',
@@ -133,7 +133,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         title: 'So wählen Sie den richtigen Privatfahrer oder Reiseveranstalter',
-        body: 'Achten Sie auf einen Anbieter mit echten, konkreten Bewertungen, die reale Routen beschreiben und Fahrer beim Namen nennen, statt allgemeiner Fünf Sterne Bewertungen ohne Details. Prüfen Sie, ob die Fahrer lizenzierte Chauffeure mit Guide Kenntnissen sind, die bei der Tourismusbehörde Sri Lankas registriert sind, und ob das Unternehmen eine echte Adresse und Telefonnummer auf der Insel hat. Sundown Tours besitzt seit 1992 eine Lizenz.\n\nEin gut geführter lokaler Anbieter passt eine vorgeschlagene Route gern an Ihre Interessen an, statt ein festes Paket aufzudrängen. Bestätigen Sie vor der Reise schriftlich Fahrzeugtyp, genaue Leistungen, Gesamtpreis und Stornobedingungen. Fragen Sie auch, wie Änderungen unterwegs behandelt werden, etwa ein zusätzlicher Tag oder ein weiterer Stopp.\n\nWenn Sie Ihre Route selbst planen möchten, schicken Sie uns Reisedaten, Personenzahl und die Orte, die Sie sehen wollen. Wir antworten mit einem Vorschlag, realistischen Fahrzeiten und einem Festpreis.',
+        body: 'Achten Sie auf einen Anbieter mit echten, konkreten Bewertungen, die reale Routen beschreiben und Fahrer beim Namen nennen, statt allgemeiner Fünf Sterne Bewertungen ohne Details. Prüfen Sie, ob die Fahrer lizenzierte Chauffeure mit Guide Kenntnissen sind, die bei der Tourismusbehörde Sri Lankas registriert sind, und ob das Unternehmen eine echte Adresse und Telefonnummer auf der Insel hat. Sundown Tours plant seit 1992 private Reisen.\n\nEin gut geführter lokaler Anbieter passt eine vorgeschlagene Route gern an Ihre Interessen an, statt ein festes Paket aufzudrängen. Bestätigen Sie vor der Reise schriftlich Fahrzeugtyp, genaue Leistungen, Gesamtpreis und Stornobedingungen. Fragen Sie auch, wie Änderungen unterwegs behandelt werden, etwa ein zusätzlicher Tag oder ein weiterer Stopp.\n\nWenn Sie Ihre Route selbst planen möchten, schicken Sie uns Reisedaten, Personenzahl und die Orte, die Sie sehen wollen. Wir antworten mit einem Vorschlag, realistischen Fahrzeiten und einem Festpreis.',
       },
     ],
     faq: [
@@ -155,7 +155,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'Ist der Fahrer auch Reiseführer?',
-        a: 'Unsere Fahrer sind lizenzierte Chauffeure mit Guide Kenntnissen, die unterwegs lokales Wissen teilen und Ihnen an jedem Stopp helfen. An großen Stätten wie Sigiriya, dem Zahntempel oder den Höhlen von Dambulla kann auf Wunsch ein örtlicher Guide die Geschichte genauer erklären.',
+        a: 'Unsere Fahrer sind erfahrene Chauffeure mit Guide Kenntnissen, die unterwegs lokales Wissen teilen und Ihnen an jedem Stopp helfen. An großen Stätten wie Sigiriya, dem Zahntempel oder den Höhlen von Dambulla kann auf Wunsch ein örtlicher Guide die Geschichte genauer erklären.',
       },
       {
         q: 'Wo schläft der Fahrer auf einer mehrtägigen Rundreise?',
@@ -208,7 +208,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Pourquoi engager un chauffeur privé au Sri Lanka plutôt que conduire soi même ou prendre le bus',
-        body: 'La plupart des voyageurs qui cherchent un chauffeur privé au Sri Lanka, un chauffeur guide ou un circuit privé avec chauffeur veulent la même chose : un chauffeur local agréé, un véhicule privé climatisé et un itinéraire construit à leur rythme. C’est la façon la plus répandue de voir l’île, et pour de bonnes raisons.\n\nConduire soi même est possible avec le bon permis, mais la plupart des visiteurs trouvent cela fatigant plutôt que reposant. Les routes sont étroites, les habitudes de dépassement déroutantes, bus et tuk tuk partagent chaque voie, et les routes des hautes terres autour de Kandy, de Nuwara Eliya et d’Ella sont lentes et sinueuses. Les bus et trains publics sont bon marché et mémorables le temps d’une journée, mais ils suivent leurs propres horaires et ne s’arrêtent pas à un point de vue, un jardin d’épices ou un étal de fruits quand vous le demandez.\n\nAvec un chauffeur privé, vous avez des transferts de porte à porte entre les hôtels, de l’aide pour les bagages, des arrêts quand vous le voulez et un local qui sait déjà quels détours valent le temps. Beaucoup de nos voyageurs nous disent que leur chauffeur a été l’un des temps forts du voyage.',
+        body: 'La plupart des voyageurs qui cherchent un chauffeur privé au Sri Lanka, un chauffeur guide ou un circuit privé avec chauffeur veulent la même chose : un chauffeur local expérimenté, un véhicule privé climatisé et un itinéraire construit à leur rythme. C’est la façon la plus répandue de voir l’île, et pour de bonnes raisons.\n\nConduire soi même est possible avec le bon permis, mais la plupart des visiteurs trouvent cela fatigant plutôt que reposant. Les routes sont étroites, les habitudes de dépassement déroutantes, bus et tuk tuk partagent chaque voie, et les routes des hautes terres autour de Kandy, de Nuwara Eliya et d’Ella sont lentes et sinueuses. Les bus et trains publics sont bon marché et mémorables le temps d’une journée, mais ils suivent leurs propres horaires et ne s’arrêtent pas à un point de vue, un jardin d’épices ou un étal de fruits quand vous le demandez.\n\nAvec un chauffeur privé, vous avez des transferts de porte à porte entre les hôtels, de l’aide pour les bagages, des arrêts quand vous le voulez et un local qui sait déjà quels détours valent le temps. Beaucoup de nos voyageurs nous disent que leur chauffeur a été l’un des temps forts du voyage.',
       },
       {
         title: 'Ce qui est inclus avec un chauffeur privé Sundown Tours',
@@ -228,7 +228,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         title: 'Comment choisir le bon chauffeur privé ou la bonne agence',
-        body: 'Cherchez une agence dont les avis sont authentiques et précis, qui décrivent de vrais itinéraires et nomment les chauffeurs, plutôt que des notes cinq étoiles génériques sans détail. Vérifiez que les chauffeurs sont des chauffeurs guides agréés et enregistrés auprès de l’autorité du tourisme du Sri Lanka, et que l’entreprise a une vraie adresse et un vrai numéro de téléphone sur l’île. Sundown Tours est agréée depuis 1992.\n\nUne agence locale sérieuse adaptera volontiers un itinéraire proposé à vos intérêts plutôt que de pousser un forfait figé. Avant de partir, confirmez par écrit le type de véhicule, les prestations exactes incluses, le coût total et les conditions d’annulation, et demandez comment les changements sont gérés une fois sur place, comme prolonger une journée ou ajouter une étape.\n\nSi vous voulez construire votre propre itinéraire, envoyez nous vos dates, le nombre de voyageurs et les lieux que vous souhaitez voir. Nous répondons avec un plan suggéré, des durées de route réalistes et un prix fixe.',
+        body: 'Cherchez une agence dont les avis sont authentiques et précis, qui décrivent de vrais itinéraires et nomment les chauffeurs, plutôt que des notes cinq étoiles génériques sans détail. Vérifiez que les chauffeurs sont des chauffeurs guides agréés et enregistrés auprès de l’autorité du tourisme du Sri Lanka, et que l’entreprise a une vraie adresse et un vrai numéro de téléphone sur l’île. Sundown Tours organise des circuits privés depuis 1992.\n\nUne agence locale sérieuse adaptera volontiers un itinéraire proposé à vos intérêts plutôt que de pousser un forfait figé. Avant de partir, confirmez par écrit le type de véhicule, les prestations exactes incluses, le coût total et les conditions d’annulation, et demandez comment les changements sont gérés une fois sur place, comme prolonger une journée ou ajouter une étape.\n\nSi vous voulez construire votre propre itinéraire, envoyez nous vos dates, le nombre de voyageurs et les lieux que vous souhaitez voir. Nous répondons avec un plan suggéré, des durées de route réalistes et un prix fixe.',
       },
     ],
     faq: [
@@ -250,7 +250,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'Le chauffeur est il aussi guide touristique ?',
-        a: 'Nos chauffeurs sont des chauffeurs guides agréés qui partagent leurs connaissances locales sur la route et vous aident à chaque étape. Sur certains grands sites, comme Sigiriya, le temple de la Dent ou les grottes de Dambulla, un guide local du site peut expliquer l’histoire plus en détail si vous le souhaitez.',
+        a: 'Nos chauffeurs sont des chauffeurs guides expérimentés qui partagent leurs connaissances locales sur la route et vous aident à chaque étape. Sur certains grands sites, comme Sigiriya, le temple de la Dent ou les grottes de Dambulla, un guide local du site peut expliquer l’histoire plus en détail si vous le souhaitez.',
       },
       {
         q: 'Où dort le chauffeur pendant un circuit de plusieurs jours ?',
@@ -303,7 +303,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Perché scegliere un autista privato in Sri Lanka invece di guidare da soli o usare gli autobus',
-        body: 'La maggior parte di chi cerca un autista privato in Sri Lanka, un autista guida o un tour privato con autista vuole la stessa cosa: un autista locale con licenza, un veicolo privato con aria condizionata e un percorso costruito sul proprio ritmo. È il modo più diffuso di vedere l’isola, e per buoni motivi.\n\nGuidare da soli è possibile con il permesso giusto, ma la maggior parte dei visitatori lo trova faticoso più che rilassante. Le strade sono strette, le abitudini di sorpasso poco familiari, autobus e tuk tuk condividono ogni corsia e le strade degli altopiani attorno a Kandy, Nuwara Eliya ed Ella sono lente e tortuose. Autobus e treni pubblici costano poco e restano impressi per un giorno, ma seguono il proprio orario e non si fermano a un belvedere, a un giardino di spezie o a una bancarella di frutta quando lo chiedete.\n\nCon un autista privato avete trasferimenti da porta a porta tra gli hotel, aiuto con i bagagli, soste quando volete e una persona locale che sa già quali deviazioni valgono il tempo. Molti nostri ospiti dicono che il loro autista è stato uno dei momenti migliori del viaggio.',
+        body: 'La maggior parte di chi cerca un autista privato in Sri Lanka, un autista guida o un tour privato con autista vuole la stessa cosa: un autista locale esperto, un veicolo privato con aria condizionata e un percorso costruito sul proprio ritmo. È il modo più diffuso di vedere l’isola, e per buoni motivi.\n\nGuidare da soli è possibile con il permesso giusto, ma la maggior parte dei visitatori lo trova faticoso più che rilassante. Le strade sono strette, le abitudini di sorpasso poco familiari, autobus e tuk tuk condividono ogni corsia e le strade degli altopiani attorno a Kandy, Nuwara Eliya ed Ella sono lente e tortuose. Autobus e treni pubblici costano poco e restano impressi per un giorno, ma seguono il proprio orario e non si fermano a un belvedere, a un giardino di spezie o a una bancarella di frutta quando lo chiedete.\n\nCon un autista privato avete trasferimenti da porta a porta tra gli hotel, aiuto con i bagagli, soste quando volete e una persona locale che sa già quali deviazioni valgono il tempo. Molti nostri ospiti dicono che il loro autista è stato uno dei momenti migliori del viaggio.',
       },
       {
         title: 'Cosa è incluso con un autista privato Sundown Tours',
@@ -323,7 +323,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         title: 'Come scegliere l’autista privato o il tour operator giusto',
-        body: 'Cercate un operatore con recensioni autentiche e specifiche, che descrivono itinerari reali e nominano gli autisti, invece di valutazioni generiche a cinque stelle senza dettagli. Verificate che gli autisti siano autisti guida con licenza e registrati presso l’autorità del turismo dello Sri Lanka, e che l’azienda abbia un vero indirizzo e un vero numero di telefono sull’isola. Sundown Tours ha la licenza dal 1992.\n\nUn operatore locale serio adatterà volentieri un itinerario proposto ai vostri interessi invece di spingere un pacchetto fisso. Prima di partire, confermate per iscritto tipo di veicolo, prestazioni esatte incluse, costo totale e condizioni di cancellazione, e chiedete come vengono gestiti i cambiamenti una volta sul posto, come prolungare una giornata o aggiungere una tappa.\n\nSe volete costruire il vostro percorso, inviateci date, numero di viaggiatori e luoghi che desiderate vedere. Rispondiamo con un piano suggerito, tempi di guida realistici e un prezzo fisso.',
+        body: 'Cercate un operatore con recensioni autentiche e specifiche, che descrivono itinerari reali e nominano gli autisti, invece di valutazioni generiche a cinque stelle senza dettagli. Verificate che gli autisti siano autisti guida con licenza e registrati presso l’autorità del turismo dello Sri Lanka, e che l’azienda abbia un vero indirizzo e un vero numero di telefono sull’isola. Sundown Tours organizza tour privati dal 1992.\n\nUn operatore locale serio adatterà volentieri un itinerario proposto ai vostri interessi invece di spingere un pacchetto fisso. Prima di partire, confermate per iscritto tipo di veicolo, prestazioni esatte incluse, costo totale e condizioni di cancellazione, e chiedete come vengono gestiti i cambiamenti una volta sul posto, come prolungare una giornata o aggiungere una tappa.\n\nSe volete costruire il vostro percorso, inviateci date, numero di viaggiatori e luoghi che desiderate vedere. Rispondiamo con un piano suggerito, tempi di guida realistici e un prezzo fisso.',
       },
     ],
     faq: [
@@ -345,7 +345,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'L’autista è anche una guida turistica?',
-        a: 'I nostri autisti sono autisti guida con licenza che condividono conoscenze locali lungo la strada e vi aiutano a ogni tappa. In alcuni grandi siti, come Sigiriya, il Tempio del Dente o le grotte di Dambulla, una guida locale del sito può spiegare la storia più a fondo se lo desiderate.',
+        a: 'I nostri autisti sono autisti guida esperti che condividono conoscenze locali lungo la strada e vi aiutano a ogni tappa. In alcuni grandi siti, come Sigiriya, il Tempio del Dente o le grotte di Dambulla, una guida locale del sito può spiegare la storia più a fondo se lo desiderate.',
       },
       {
         q: 'Dove dorme l’autista durante un tour di più giorni?',
@@ -398,7 +398,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Por qué elegir un conductor privado en Sri Lanka en lugar de conducir tú mismo o usar autobuses',
-        body: 'La mayoría de quienes buscan un conductor privado en Sri Lanka, un conductor guía o un tour privado con conductor quiere lo mismo: un conductor local con licencia, un vehículo privado con aire acondicionado y una ruta construida a su ritmo. Es la forma más extendida de ver la isla, y con buenos motivos.\n\nConducir tú mismo es posible con el permiso adecuado, pero la mayoría de los visitantes lo encuentra más agotador que relajante. Las carreteras son estrechas, las costumbres de adelantamiento poco familiares, autobuses y tuk tuks comparten cada carril y las carreteras de las tierras altas alrededor de Kandy, Nuwara Eliya y Ella son lentas y sinuosas. Los autobuses y trenes públicos cuestan poco y dejan huella durante un día, pero siguen su propio horario y no paran en un mirador, un jardín de especias o un puesto de fruta cuando lo pides.\n\nCon un conductor privado tienes traslados de puerta a puerta entre hoteles, ayuda con el equipaje, paradas cuando quieras y una persona local que ya sabe qué desvíos merecen el tiempo. Muchos de nuestros huéspedes dicen que su conductor fue uno de los mejores momentos del viaje.',
+        body: 'La mayoría de quienes buscan un conductor privado en Sri Lanka, un conductor guía o un tour privado con conductor quiere lo mismo: un conductor local con experiencia, un vehículo privado con aire acondicionado y una ruta construida a su ritmo. Es la forma más extendida de ver la isla, y con buenos motivos.\n\nConducir tú mismo es posible con el permiso adecuado, pero la mayoría de los visitantes lo encuentra más agotador que relajante. Las carreteras son estrechas, las costumbres de adelantamiento poco familiares, autobuses y tuk tuks comparten cada carril y las carreteras de las tierras altas alrededor de Kandy, Nuwara Eliya y Ella son lentas y sinuosas. Los autobuses y trenes públicos cuestan poco y dejan huella durante un día, pero siguen su propio horario y no paran en un mirador, un jardín de especias o un puesto de fruta cuando lo pides.\n\nCon un conductor privado tienes traslados de puerta a puerta entre hoteles, ayuda con el equipaje, paradas cuando quieras y una persona local que ya sabe qué desvíos merecen el tiempo. Muchos de nuestros huéspedes dicen que su conductor fue uno de los mejores momentos del viaje.',
       },
       {
         title: 'Qué incluye un conductor privado de Sundown Tours',
@@ -418,7 +418,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         title: 'Cómo elegir al conductor privado o al operador turístico adecuado',
-        body: 'Busca un operador con reseñas auténticas y específicas, que describan itinerarios reales y nombren a los conductores, en lugar de valoraciones genéricas de cinco estrellas sin detalles. Comprueba que los conductores sean conductores guía con licencia y registrados en la autoridad de turismo de Sri Lanka, y que la empresa tenga una dirección real y un número de teléfono real en la isla. Sundown Tours tiene licencia desde 1992.\n\nUn operador local serio adaptará con gusto un itinerario propuesto a tus intereses en lugar de empujar un paquete fijo. Antes de salir, confirma por escrito el tipo de vehículo, las prestaciones exactas incluidas, el coste total y las condiciones de cancelación, y pregunta cómo se gestionan los cambios una vez allí, como alargar un día o añadir una parada.\n\nSi quieres construir tu propia ruta, envíanos fechas, número de viajeros y lugares que deseas ver. Respondemos con un plan sugerido, tiempos de conducción realistas y un precio fijo.',
+        body: 'Busca un operador con reseñas auténticas y específicas, que describan itinerarios reales y nombren a los conductores, en lugar de valoraciones genéricas de cinco estrellas sin detalles. Comprueba que los conductores sean conductores guía con licencia y registrados en la autoridad de turismo de Sri Lanka, y que la empresa tenga una dirección real y un número de teléfono real en la isla. Sundown Tours organiza viajes privados desde 1992.\n\nUn operador local serio adaptará con gusto un itinerario propuesto a tus intereses en lugar de empujar un paquete fijo. Antes de salir, confirma por escrito el tipo de vehículo, las prestaciones exactas incluidas, el coste total y las condiciones de cancelación, y pregunta cómo se gestionan los cambios una vez allí, como alargar un día o añadir una parada.\n\nSi quieres construir tu propia ruta, envíanos fechas, número de viajeros y lugares que deseas ver. Respondemos con un plan sugerido, tiempos de conducción realistas y un precio fijo.',
       },
     ],
     faq: [
@@ -440,7 +440,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: '¿El conductor es también guía turístico?',
-        a: 'Nuestros conductores son conductores guía con licencia que comparten conocimientos locales por el camino y te ayudan en cada parada. En algunos grandes sitios, como Sigiriya, el Templo del Diente o las cuevas de Dambulla, un guía local del sitio puede explicar la historia con más profundidad si lo deseas.',
+        a: 'Nuestros conductores son conductores guía con experiencia que comparten conocimientos locales por el camino y te ayudan en cada parada. En algunos grandes sitios, como Sigiriya, el Templo del Diente o las cuevas de Dambulla, un guía local del sitio puede explicar la historia con más profundidad si lo deseas.',
       },
       {
         q: '¿Dónde duerme el conductor durante un tour de varios días?',
@@ -493,7 +493,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Dlaczego wybrać prywatnego kierowcę na Sri Lance zamiast jeździć samemu lub korzystać z autobusów',
-        body: 'Większość osób szukających prywatnego kierowcy na Sri Lance, kierowcy przewodnika lub prywatnej wycieczki z kierowcą chce tego samego: lokalnego kierowcy z licencją, prywatnego pojazdu z klimatyzacją i trasy zbudowanej we własnym tempie. To najpopularniejszy sposób zwiedzania wyspy i nie bez powodu.\n\nSamodzielna jazda jest możliwa z odpowiednim pozwoleniem, ale większość odwiedzających uważa ją za bardziej męczącą niż relaksującą. Drogi są wąskie, zwyczaje wyprzedzania nieznane, autobusy i tuk tuki dzielą każdy pas, a drogi w wyżynach wokół Kandy, Nuwara Eliyi i Elli są wolne i kręte. Publiczne autobusy i pociągi kosztują niewiele i zostają w pamięci na jeden dzień, ale kierują się własnym rozkładem i nie zatrzymają się przy punkcie widokowym, ogrodzie przypraw czy straganie z owocami, gdy o to poprosisz.\n\nZ prywatnym kierowcą masz transfery od drzwi do drzwi między hotelami, pomoc z bagażami, przystanki, kiedy chcesz, i lokalną osobę, która już wie, które objazdy są warte czasu. Wielu naszych gości mówi, że ich kierowca był jednym z najlepszych momentów podróży.',
+        body: 'Większość osób szukających prywatnego kierowcy na Sri Lance, kierowcy przewodnika lub prywatnej wycieczki z kierowcą chce tego samego: lokalnego kierowcy z doświadczeniem, prywatnego pojazdu z klimatyzacją i trasy zbudowanej we własnym tempie. To najpopularniejszy sposób zwiedzania wyspy i nie bez powodu.\n\nSamodzielna jazda jest możliwa z odpowiednim pozwoleniem, ale większość odwiedzających uważa ją za bardziej męczącą niż relaksującą. Drogi są wąskie, zwyczaje wyprzedzania nieznane, autobusy i tuk tuki dzielą każdy pas, a drogi w wyżynach wokół Kandy, Nuwara Eliyi i Elli są wolne i kręte. Publiczne autobusy i pociągi kosztują niewiele i zostają w pamięci na jeden dzień, ale kierują się własnym rozkładem i nie zatrzymają się przy punkcie widokowym, ogrodzie przypraw czy straganie z owocami, gdy o to poprosisz.\n\nZ prywatnym kierowcą masz transfery od drzwi do drzwi między hotelami, pomoc z bagażami, przystanki, kiedy chcesz, i lokalną osobę, która już wie, które objazdy są warte czasu. Wielu naszych gości mówi, że ich kierowca był jednym z najlepszych momentów podróży.',
       },
       {
         title: 'Co jest wliczone w prywatnego kierowcę Sundown Tours',
@@ -513,7 +513,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         title: 'Jak wybrać odpowiedniego prywatnego kierowcę lub organizatora wycieczek',
-        body: 'Szukaj organizatora z autentycznymi, konkretnymi opiniami, które opisują prawdziwe trasy i wymieniają kierowców, a nie ogólnymi pięciogwiazdkowymi ocenami bez szczegółów. Sprawdź, czy kierowcy są licencjonowanymi kierowcami przewodnikami zarejestrowanymi w urzędzie turystyki Sri Lanki i czy firma ma prawdziwy adres i prawdziwy numer telefonu na wyspie. Sundown Tours ma licencję od 1992 roku.\n\nPoważny lokalny organizator chętnie dostosuje proponowaną trasę do Twoich zainteresowań, zamiast wciskać stały pakiet. Przed wyjazdem potwierdź na piśmie typ pojazdu, dokładne wliczone świadczenia, całkowity koszt i warunki anulowania, i zapytaj, jak wygląda zmiana planów na miejscu, na przykład wydłużenie dnia lub dodanie przystanku.\n\nJeśli chcesz zbudować własną trasę, wyślij nam terminy, liczbę podróżnych i miejsca, które chcesz zobaczyć. Odpowiadamy proponowanym planem, realistycznymi czasami jazdy i stałą ceną.',
+        body: 'Szukaj organizatora z autentycznymi, konkretnymi opiniami, które opisują prawdziwe trasy i wymieniają kierowców, a nie ogólnymi pięciogwiazdkowymi ocenami bez szczegółów. Sprawdź, czy kierowcy są licencjonowanymi kierowcami przewodnikami zarejestrowanymi w urzędzie turystyki Sri Lanki i czy firma ma prawdziwy adres i prawdziwy numer telefonu na wyspie. Sundown Tours organizuje prywatne wycieczki od 1992 roku.\n\nPoważny lokalny organizator chętnie dostosuje proponowaną trasę do Twoich zainteresowań, zamiast wciskać stały pakiet. Przed wyjazdem potwierdź na piśmie typ pojazdu, dokładne wliczone świadczenia, całkowity koszt i warunki anulowania, i zapytaj, jak wygląda zmiana planów na miejscu, na przykład wydłużenie dnia lub dodanie przystanku.\n\nJeśli chcesz zbudować własną trasę, wyślij nam terminy, liczbę podróżnych i miejsca, które chcesz zobaczyć. Odpowiadamy proponowanym planem, realistycznymi czasami jazdy i stałą ceną.',
       },
     ],
     faq: [
@@ -535,7 +535,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'Czy kierowca jest też przewodnikiem turystycznym?',
-        a: 'Nasi kierowcy to licencjonowani kierowcy przewodnicy, którzy dzielą się wiedzą lokalną po drodze i pomagają na każdym przystanku. W niektórych dużych miejscach, takich jak Sigiriya, Świątynia Zęba czy jaskinie w Dambulli, lokalny przewodnik po miejscu może głębiej opowiedzieć historię, jeśli sobie tego życzysz.',
+        a: 'Nasi kierowcy to doświadczeni kierowcy przewodnicy, którzy dzielą się wiedzą lokalną po drodze i pomagają na każdym przystanku. W niektórych dużych miejscach, takich jak Sigiriya, Świątynia Zęba czy jaskinie w Dambulli, lokalny przewodnik po miejscu może głębiej opowiedzieć historię, jeśli sobie tego życzysz.',
       },
       {
         q: 'Gdzie śpi kierowca podczas wycieczki wielodniowej?',
@@ -588,7 +588,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Почему стоит выбрать частного водителя на Шри Ланке, а не ездить самостоятельно или на автобусах',
-        body: 'Большинство тех, кто ищет частного водителя на Шри Ланке, водителя гида или частный тур с водителем, хотят одного и того же: местного водителя с лицензией, частного автомобиля с кондиционером и маршрута, построенного в собственном темпе. Это самый популярный способ осмотреть остров, и не без причины.\n\nСамостоятельное вождение возможно при наличии нужного разрешения, но большинство гостей находят его скорее утомительным, чем расслабляющим. Дороги узкие, обычаи обгона незнакомые, автобусы и тук туки делят каждую полосу, а дороги в нагорье вокруг Канди, Нувара Элии и Эллы медленные и извилистые. Общественные автобусы и поезда стоят недорого и запоминаются на один день, но идут по своему расписанию и не остановятся у смотровой площадки, сада специй или лотка с фруктами, когда вы об этом попросите.\n\nС частным водителем у вас трансферы от двери до двери между отелями, помощь с багажом, остановки, когда вы хотите, и местный человек, который уже знает, какие объезды стоят времени. Многие наши гости говорят, что водитель был одним из лучших моментов поездки.',
+        body: 'Большинство тех, кто ищет частного водителя на Шри Ланке, водителя гида или частный тур с водителем, хотят одного и того же: местного водителя с опытом, частного автомобиля с кондиционером и маршрута, построенного в собственном темпе. Это самый популярный способ осмотреть остров, и не без причины.\n\nСамостоятельное вождение возможно при наличии нужного разрешения, но большинство гостей находят его скорее утомительным, чем расслабляющим. Дороги узкие, обычаи обгона незнакомые, автобусы и тук туки делят каждую полосу, а дороги в нагорье вокруг Канди, Нувара Элии и Эллы медленные и извилистые. Общественные автобусы и поезда стоят недорого и запоминаются на один день, но идут по своему расписанию и не остановятся у смотровой площадки, сада специй или лотка с фруктами, когда вы об этом попросите.\n\nС частным водителем у вас трансферы от двери до двери между отелями, помощь с багажом, остановки, когда вы хотите, и местный человек, который уже знает, какие объезды стоят времени. Многие наши гости говорят, что водитель был одним из лучших моментов поездки.',
       },
       {
         title: 'Что входит в стоимость частного водителя Sundown Tours',
@@ -608,7 +608,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         title: 'Как выбрать подходящего частного водителя или организатора туров',
-        body: 'Ищите организатора с настоящими, конкретными отзывами, описывающими реальные маршруты и упоминающими водителей, а не общие пятизвёздочные оценки без деталей. Проверьте, что водители это лицензированные водители гиды, зарегистрированные в туристическом ведомстве Шри Ланки, а у компании есть настоящий адрес и настоящий телефон на острове. Sundown Tours работает по лицензии с 1992 года.\n\nСерьёзный местный организатор охотно подстроит предложенный маршрут под ваши интересы, а не навязывает фиксированный пакет. До поездки подтвердите письменно тип автомобиля, точные включённые услуги, общую стоимость и условия отмены, и спросите, как выглядит изменение планов на месте, например продление дня или добавление остановки.\n\nЕсли хотите построить собственный маршрут, пришлите даты, число путешественников и места, которые хотите увидеть. Мы ответим предложенным планом, реалистичным временем в пути и фиксированной ценой.',
+        body: 'Ищите организатора с настоящими, конкретными отзывами, описывающими реальные маршруты и упоминающими водителей, а не общие пятизвёздочные оценки без деталей. Проверьте, что водители это лицензированные водители гиды, зарегистрированные в туристическом ведомстве Шри Ланки, а у компании есть настоящий адрес и настоящий телефон на острове. Sundown Tours организует частные туры с 1992 года.\n\nСерьёзный местный организатор охотно подстроит предложенный маршрут под ваши интересы, а не навязывает фиксированный пакет. До поездки подтвердите письменно тип автомобиля, точные включённые услуги, общую стоимость и условия отмены, и спросите, как выглядит изменение планов на месте, например продление дня или добавление остановки.\n\nЕсли хотите построить собственный маршрут, пришлите даты, число путешественников и места, которые хотите увидеть. Мы ответим предложенным планом, реалистичным временем в пути и фиксированной ценой.',
       },
     ],
     faq: [
@@ -630,7 +630,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'Водитель также является туристическим гидом?',
-        a: 'Наши водители это лицензированные водители гиды, которые делятся местными знаниями по дороге и помогают на каждой остановке. В некоторых крупных местах, таких как Сигирия, храм Зуба или пещеры Дамбуллы, местный гид по объекту может глубже рассказать историю, если вы этого хотите.',
+        a: 'Наши водители это опытные водители гиды, которые делятся местными знаниями по дороге и помогают на каждой остановке. В некоторых крупных местах, таких как Сигирия, храм Зуба или пещеры Дамбуллы, местный гид по объекту может глубже рассказать историю, если вы этого хотите.',
       },
       {
         q: 'Где спит водитель во время многодневного тура?',
@@ -683,7 +683,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'Waarom een privéchauffeur op Sri Lanka kiezen in plaats van zelf rijden of de bus nemen',
-        body: 'De meeste mensen die een privéchauffeur op Sri Lanka, een chauffeur gids of een privérondreis met chauffeur zoeken, willen hetzelfde: een lokale chauffeur met vergunning, een privévoertuig met airconditioning en een route in hun eigen tempo. Het is de populairste manier om het eiland te zien, en niet zonder reden.\n\nZelf rijden kan met de juiste vergunning, maar de meeste bezoekers vinden het vermoeiender dan ontspannend. De wegen zijn smal, de inhaalgewoonten onbekend, bussen en tuk tuks delen elke rijstrook en de wegen in het hoogland rond Kandy, Nuwara Eliya en Ella zijn traag en kronkelig. Openbare bussen en treinen kosten weinig en zijn een dag lang een ervaring, maar ze volgen hun eigen dienstregeling en stoppen niet bij een uitkijkpunt, kruidentuin of fruitkraam als u erom vraagt.\n\nMet een privéchauffeur hebt u transfers van deur tot deur tussen hotels, hulp met bagage, stops wanneer u dat wilt en een local die al weet welke omwegen de tijd waard zijn. Veel van onze gasten zeggen dat hun chauffeur een van de beste momenten van de reis was.',
+        body: 'De meeste mensen die een privéchauffeur op Sri Lanka, een chauffeur gids of een privérondreis met chauffeur zoeken, willen hetzelfde: een lokale chauffeur met ervaring, een privévoertuig met airconditioning en een route in hun eigen tempo. Het is de populairste manier om het eiland te zien, en niet zonder reden.\n\nZelf rijden kan met de juiste vergunning, maar de meeste bezoekers vinden het vermoeiender dan ontspannend. De wegen zijn smal, de inhaalgewoonten onbekend, bussen en tuk tuks delen elke rijstrook en de wegen in het hoogland rond Kandy, Nuwara Eliya en Ella zijn traag en kronkelig. Openbare bussen en treinen kosten weinig en zijn een dag lang een ervaring, maar ze volgen hun eigen dienstregeling en stoppen niet bij een uitkijkpunt, kruidentuin of fruitkraam als u erom vraagt.\n\nMet een privéchauffeur hebt u transfers van deur tot deur tussen hotels, hulp met bagage, stops wanneer u dat wilt en een local die al weet welke omwegen de tijd waard zijn. Veel van onze gasten zeggen dat hun chauffeur een van de beste momenten van de reis was.',
       },
       {
         title: 'Wat zit er bij een privéchauffeur van Sundown Tours',
@@ -703,7 +703,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         title: 'Hoe kiest u de juiste privéchauffeur of organisator van rondreizen',
-        body: 'Zoek een organisator met authentieke, concrete beoordelingen die echte routes beschrijven en chauffeurs noemen, niet algemene vijfsterrenbeoordelingen zonder details. Controleer of de chauffeurs gelicentieerde chauffeur gidsen zijn die bij de toeristische autoriteit van Sri Lanka zijn geregistreerd en of het bedrijf een echt adres en een echt telefoonnummer op het eiland heeft. Sundown Tours heeft sinds 1992 een licentie.\n\nEen serieuze lokale organisator past de voorgestelde route graag aan uw interesses aan in plaats van een vast pakket op te dringen. Bevestig vóór vertrek schriftelijk het type voertuig, de exacte inbegrepen onderdelen, de totale kosten en de annuleringsvoorwaarden, en vraag hoe het wijzigen van plannen ter plekke verloopt, bijvoorbeeld een dag verlengen of een stop toevoegen.\n\nWilt u uw eigen route bouwen, stuur ons dan uw data, het aantal reizigers en de plekken die u wilt zien. Wij antwoorden met een voorgesteld plan, realistische rijtijden en een vaste prijs.',
+        body: 'Zoek een organisator met authentieke, concrete beoordelingen die echte routes beschrijven en chauffeurs noemen, niet algemene vijfsterrenbeoordelingen zonder details. Controleer of de chauffeurs gelicentieerde chauffeur gidsen zijn die bij de toeristische autoriteit van Sri Lanka zijn geregistreerd en of het bedrijf een echt adres en een echt telefoonnummer op het eiland heeft. Sundown Tours organiseert sinds 1992 privéreizen.\n\nEen serieuze lokale organisator past de voorgestelde route graag aan uw interesses aan in plaats van een vast pakket op te dringen. Bevestig vóór vertrek schriftelijk het type voertuig, de exacte inbegrepen onderdelen, de totale kosten en de annuleringsvoorwaarden, en vraag hoe het wijzigen van plannen ter plekke verloopt, bijvoorbeeld een dag verlengen of een stop toevoegen.\n\nWilt u uw eigen route bouwen, stuur ons dan uw data, het aantal reizigers en de plekken die u wilt zien. Wij antwoorden met een voorgesteld plan, realistische rijtijden en een vaste prijs.',
       },
     ],
     faq: [
@@ -725,7 +725,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'Is de chauffeur ook een toeristische gids?',
-        a: 'Onze chauffeurs zijn gelicentieerde chauffeur gidsen die onderweg lokale kennis delen en bij elke stop helpen. Op sommige grote plekken, zoals Sigiriya, de Tempel van de Tand of de grotten van Dambulla, kan een lokale gids ter plekke de geschiedenis dieper toelichten als u dat wilt.',
+        a: 'Onze chauffeurs zijn ervaren chauffeur gidsen die onderweg lokale kennis delen en bij elke stop helpen. Op sommige grote plekken, zoals Sigiriya, de Tempel van de Tand of de grotten van Dambulla, kan een lokale gids ter plekke de geschiedenis dieper toelichten als u dat wilt.',
       },
       {
         q: 'Waar slaapt de chauffeur tijdens een rondreis van meerdere dagen?',
@@ -778,7 +778,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
     sections: [
       {
         title: 'レンタカーの運転やバスではなく、スリランカで専用車のドライバーを雇う理由',
-        body: 'スリランカの専用車のドライバー、ドライバーガイド、またはドライバー付きのスリランカ貸切ツアーを探す多くの方は、同じことを求めています。認可を受けた地元のドライバー、専用のエアコン付きの車、ご自身のペースで組むルートです。島を巡る最も人気のある方法で、それには理由があります。\n\nしかるべき許可があれば、自分での運転も可能ですが、ほとんどの訪問者は、くつろげるどころか疲れると感じます。道は狭く、追い越しの習慣は不慣れで、バスとトゥクトゥクがすべての車線を共有し、キャンディ、ヌワラエリヤ、エッラ周辺の高原地帯の道は、遅くて曲がりくねっています。公共のバスと列車は、安価で一日の思い出にはなりますが、独自の時刻表で動き、展望台、スパイスガーデン、路傍の果物屋に、頼んでも停まりません。\n\n専用車のドライバーがいれば、ホテル間のドアツードアの移動、荷物の手伝い、いつでも立ち寄れる自由、寄り道の価値をすでに知る地元の人が得られます。多くのお客様が、ドライバーが旅の見どころの一つになったとおっしゃいます。',
+        body: 'スリランカの専用車のドライバー、ドライバーガイド、またはドライバー付きのスリランカ貸切ツアーを探す多くの方は、同じことを求めています。経験豊富な地元のドライバー、専用のエアコン付きの車、ご自身のペースで組むルートです。島を巡る最も人気のある方法で、それには理由があります。\n\nしかるべき許可があれば、自分での運転も可能ですが、ほとんどの訪問者は、くつろげるどころか疲れると感じます。道は狭く、追い越しの習慣は不慣れで、バスとトゥクトゥクがすべての車線を共有し、キャンディ、ヌワラエリヤ、エッラ周辺の高原地帯の道は、遅くて曲がりくねっています。公共のバスと列車は、安価で一日の思い出にはなりますが、独自の時刻表で動き、展望台、スパイスガーデン、路傍の果物屋に、頼んでも停まりません。\n\n専用車のドライバーがいれば、ホテル間のドアツードアの移動、荷物の手伝い、いつでも立ち寄れる自由、寄り道の価値をすでに知る地元の人が得られます。多くのお客様が、ドライバーが旅の見どころの一つになったとおっしゃいます。',
       },
       {
         title: 'Sundown Toursの専用車ドライバーに含まれるもの',
@@ -798,7 +798,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         title: '適切な専用車のドライバーまたは旅行会社の選び方',
-        body: '詳細のない一般的な5つ星の評価ではなく、実際の旅程を説明し、ドライバーの名前を挙げる、本物で具体的な口コミのある会社を探してください。ドライバーが、スリランカの観光当局に登録された認可を受けたドライバーガイドであり、会社が島内に実在の住所と電話番号を持つことを確認してください。Sundown Toursは、1992年から認可を受けています。\n\nきちんと運営された地元の会社は、決まったパッケージを押しつけず、提案した旅程を、ご興味に合わせて喜んで調整します。旅行の前に、車両の種類、含まれるものの詳細、総額、キャンセル条件を書面で確認し、1日の延長や立ち寄りの追加など、道中での変更の扱いも尋ねてください。\n\nご自身でルートを組みたい場合は、日程、旅行者の人数、見たい場所をお知らせください。計画の提案、現実的な運転時間、固定料金をお返しします。',
+        body: '詳細のない一般的な5つ星の評価ではなく、実際の旅程を説明し、ドライバーの名前を挙げる、本物で具体的な口コミのある会社を探してください。ドライバーが、スリランカの観光当局に登録された認可を受けたドライバーガイドであり、会社が島内に実在の住所と電話番号を持つことを確認してください。Sundown Toursは、1992年から貸切ツアーを手がけています。\n\nきちんと運営された地元の会社は、決まったパッケージを押しつけず、提案した旅程を、ご興味に合わせて喜んで調整します。旅行の前に、車両の種類、含まれるものの詳細、総額、キャンセル条件を書面で確認し、1日の延長や立ち寄りの追加など、道中での変更の扱いも尋ねてください。\n\nご自身でルートを組みたい場合は、日程、旅行者の人数、見たい場所をお知らせください。計画の提案、現実的な運転時間、固定料金をお返しします。',
       },
     ],
     faq: [
@@ -820,7 +820,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       },
       {
         q: 'ドライバーは、ツアーガイドも兼ねますか？',
-        a: 'ドライバーは、道中で地元の知識を共有し、各立ち寄り先でお客様を手助けする、認可を受けたドライバーガイドです。シーギリヤ、仏歯寺、ダンブッラの石窟寺院などの主要な遺跡では、ご希望により、現地の遺跡ガイドが、歴史をより深く説明できます。',
+        a: 'ドライバーは、道中で地元の知識を共有し、各立ち寄り先でお客様を手助けする、経験豊富なドライバーガイドです。シーギリヤ、仏歯寺、ダンブッラの石窟寺院などの主要な遺跡では、ご希望により、現地の遺跡ガイドが、歴史をより深く説明できます。',
       },
       {
         q: '複数日のツアーで、ドライバーはどこに泊まりますか？',
@@ -874,7 +874,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       {
         title: '為什麼在斯里蘭卡聘請專屬司機，而不是自駕或搭巴士',
         body:
-          '大多數搜尋斯里蘭卡專屬司機、司機兼導遊或附司機的斯里蘭卡專屬行程的人，想要的都是同一件事：有執照的當地司機、有空調的專屬車輛，以及依自己步調規劃的路線。這是旅客遊覽全島最受歡迎的方式，而且理由充分。\n\n只要有合適的駕照許可，自駕是可行的，但大多數旅客覺得疲累而不是輕鬆。道路狹窄、超車習慣陌生、巴士與嘟嘟車共用每條車道，而康提、努沃勒埃利耶與艾拉一帶的高地道路緩慢又蜿蜒。公共巴士與火車便宜，也值得體驗一天，但它們依自己的時刻表運行，不會在您提出時為觀景點、香料園或路邊水果攤停下來。\n\n有了專屬司機，您能享有飯店之間的門到門接送、行李協助、想停就停，以及一位已經知道哪些繞路值得花時間的當地人。許多旅客告訴我們，他們的司機是這趟旅行的亮點之一。',
+          '大多數搜尋斯里蘭卡專屬司機、司機兼導遊或附司機的斯里蘭卡專屬行程的人，想要的都是同一件事：經驗豐富的當地司機、有空調的專屬車輛，以及依自己步調規劃的路線。這是旅客遊覽全島最受歡迎的方式，而且理由充分。\n\n只要有合適的駕照許可，自駕是可行的，但大多數旅客覺得疲累而不是輕鬆。道路狹窄、超車習慣陌生、巴士與嘟嘟車共用每條車道，而康提、努沃勒埃利耶與艾拉一帶的高地道路緩慢又蜿蜒。公共巴士與火車便宜，也值得體驗一天，但它們依自己的時刻表運行，不會在您提出時為觀景點、香料園或路邊水果攤停下來。\n\n有了專屬司機，您能享有飯店之間的門到門接送、行李協助、想停就停，以及一位已經知道哪些繞路值得花時間的當地人。許多旅客告訴我們，他們的司機是這趟旅行的亮點之一。',
       },
       {
         title: 'Sundown Tours專屬司機包含哪些服務',
@@ -899,7 +899,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       {
         title: '如何選擇適合的專屬司機或旅行社',
         body:
-          '請尋找擁有真實、具體評論的業者，評論中描述真實的行程並提及司機姓名，而不是沒有細節的泛泛五星評價。確認司機是向斯里蘭卡旅遊主管機關登記、有執照的司機兼導遊，也確認公司在島上有真實的地址與電話。Sundown Tours自1992年起就持有執照。\n\n經營良好的當地業者，會樂於依您的興趣調整建議的行程，而不是強推固定套裝。出發前，請以書面確認車型、確切的內含服務、總費用與取消條款，並詢問上路後如何處理變更，例如延長一天或增加一個景點。\n\n如果您想自己規劃路線，請把您的日期、旅客人數與想去的地方寄給我們。我們會回覆建議的計畫、實際的車程時間與固定價格。',
+          '請尋找擁有真實、具體評論的業者，評論中描述真實的行程並提及司機姓名，而不是沒有細節的泛泛五星評價。確認司機是向斯里蘭卡旅遊主管機關登記、有執照的司機兼導遊，也確認公司在島上有真實的地址與電話。Sundown Tours自1992年起規劃專屬行程。\n\n經營良好的當地業者，會樂於依您的興趣調整建議的行程，而不是強推固定套裝。出發前，請以書面確認車型、確切的內含服務、總費用與取消條款，並詢問上路後如何處理變更，例如延長一天或增加一個景點。\n\n如果您想自己規劃路線，請把您的日期、旅客人數與想去的地方寄給我們。我們會回覆建議的計畫、實際的車程時間與固定價格。',
       },
     ],
     faq: [
@@ -924,7 +924,7 @@ export const PRIVATE_DRIVER_GUIDE: ArticleContent = {
       {
         q: '司機也是導遊嗎？',
         a:
-          '我們的司機是有執照的司機兼導遊，會在路上分享當地知識，並在每個景點協助您。在錫吉里耶、佛牙寺或丹布勒石窟等主要景點，如果您需要，當地的景點導遊可以更深入地解說歷史。',
+          '我們的司機是經驗豐富的司機兼導遊，會在路上分享當地知識，並在每個景點協助您。在錫吉里耶、佛牙寺或丹布勒石窟等主要景點，如果您需要，當地的景點導遊可以更深入地解說歷史。',
       },
       {
         q: '多日行程中，司機睡在哪裡？',

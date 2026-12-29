@@ -116,21 +116,26 @@ export const zh: Dict = {
       previewAlt: '行程照片預覽',
       bookNow: '預訂此行程',
       chatWhatsApp: '用 WhatsApp 聊聊',
-      trustFreeCancel: '免費取消',
+      trustFreeCancel: '出發1天前可免費取消',
       trustPayLater: '抵達後付款',
       trustLocal: '1992年起深耕當地',
+      directTitle: '為什麼直接向Sundown Tours預訂？',
+      direct1: '您與實際負責行程的當地團隊一起規劃旅程。',
+      direct2: '路線、飯店與步調都可以依您的需求調整。',
+      direct3: '付款前，您會收到書面的完整價格。',
+      direct4: '出發前與旅途中，您都可以透過WhatsApp聯絡我們。',
       reviewsTripAdvisor: '閱讀 TripAdvisor 評價',
       mobileBookBar: '準備好預訂了嗎？',
     },
     card: {
       perPerson: '/ 每人',
-      freeCancel: '免費取消',
-      instantConfirm: '即時確認',
+      freeCancel: '出發1天前可免費取消',
+      instantConfirm: '24小時內確認',
       payLater: '稍後付款',
     },
     booking: {
       title: '預訂此行程',
-      freeCancel: '免費取消',
+      freeCancel: '出發1天前可免費取消',
       payLater: '稍後付款',
       travelers: '旅客人數',
       travelersWord: '位旅客',
@@ -443,7 +448,7 @@ export const zh: Dict = {
       '我們與沿途的飯店、野生動物吉普車業者與當地餐廳合作，包括位於瓦斯卡杜瓦的 Sundown Beach Restaurant，並在報價中透明列出預訂價格。',
     credentialsTitle: '營業登記',
     credentialsBody:
-      'Sundown Tours 是在斯里蘭卡當地登記的旅遊業者。除非有可供查驗的證書掃描檔，本頁不公布登記或旅遊局證書編號。若您的預訂需要相關文件，請透過 WhatsApp 向我們索取。',
+      'Sundown Tours是在斯里蘭卡登記的公司。若您想在預訂前查看我們的營業登記文件，請透過WhatsApp與我們聯絡。',
     features: {
       f1Title: '價格合理的斯里蘭卡行程',
       f1Desc:
@@ -462,8 +467,8 @@ export const zh: Dict = {
         a: '自1992年起，我們就在斯里蘭卡規劃專屬行程，擁有三十多年的在地經驗，服務過許多來自世界各地的旅客。',
       },
       {
-        q: '你們是合法登記的當地旅遊業者嗎？',
-        a: '是的，Sundown Tours 是在斯里蘭卡當地登記並取得許可的旅遊業者，司機導遊均為專業人員，並經政府核准。',
+        q: 'Sundown Tours是在當地登記的公司嗎？',
+        a: '是的。Sundown Tours是在斯里蘭卡登記的公司，位於卡盧特勒的瓦斯卡杜瓦。您可以直接與我們的當地團隊規劃行程，並由經驗豐富的司機兼導遊陪同。',
       },
       {
         q: '你們的導遊說哪些語言？',
@@ -482,7 +487,7 @@ export const zh: Dict = {
       s1Title: '斯里蘭卡專屬環島行程',
       s1Desc: '多日專屬環島行程，由專屬司機導遊陪同，涵蓋文化、野生動物、高地與海灘。',
       s2Title: '專屬司機服務',
-      s2Desc: '舒適的冷氣車輛，並由持有執照、會說英語的司機全程陪同。',
+      s2Desc: '舒適的冷氣車輛，並由經驗豐富、會說英語的司機全程陪同。',
       s3Title: '量身規劃的假期',
       s3Desc: '依照您的日期、興趣、步調與預算，完整客製的行程。',
       s4Title: '野生動物遊獵之旅',
@@ -496,7 +501,7 @@ export const zh: Dict = {
     faq: [
       {
         q: '專屬司機服務包含哪些項目？',
-        a: '專屬司機服務包含新型冷氣車輛、持有執照且會說英語的司機導遊、燃料、停車費，以及司機的食宿。',
+        a: '專屬司機服務包含新型冷氣車輛、經驗豐富且會說英語的司機導遊、燃料、停車費，以及司機的食宿。',
       },
       {
         q: '有提供機場接機嗎？',
@@ -534,7 +539,7 @@ export const zh: Dict = {
       },
       {
         q: '可以只租用專屬司機，自己訂住宿嗎？',
-        a: '可以。您可以選擇已安排好飯店的完整行程，也可以只包司機，自行預訂住宿。兩種方式都包含持有執照的專屬司機導遊。',
+        a: '可以。您可以選擇已安排好飯店的完整行程，也可以只包司機，自行預訂住宿。兩種方式都包含經驗豐富的專屬司機導遊。',
       },
     ],
   },
@@ -619,12 +624,12 @@ export const zh: Dict = {
     h1: '取消政策',
     heroText:
       '本頁說明 Sundown Tours Sri Lanka 如何處理專屬行程與司機服務的預訂變更、訂金與取消。',
-    lastUpdated: '最後更新：2026年7月18日',
+    lastUpdated: '最後更新：2026年12月29日',
     backLink: '回到首頁',
     summaryTitle: '重點摘要',
     s1: '詢問免費，確認前不收取任何費用',
     s2: '可能需要支付訂金以保留日期',
-    s3: '行程開始前14天以前可免費取消',
+    s3: '行程開始前1天以前可免費取消',
     s4: '請透過 WhatsApp 或電子郵件聯絡我們申請變更',
     sec1Title: '1. 預訂確認前',
     sec1P1:
@@ -639,11 +644,9 @@ export const zh: Dict = {
     sec3Title: '3. 由您取消',
     sec3Intro:
       '如果需要取消已確認的預訂，請盡快與我們聯絡。退款金額取決於您提前多久取消：',
-    tier1Label: '行程開始日14天或更早以前：',
+    tier1Label: '行程開始日1天或更早以前：',
     tier1Text: '全額退還已付的訂金',
-    tier2Label: '行程開始日前7至13天：',
-    tier2Text: '退還50%的訂金',
-    tier3Label: '距開始日不到7天，或未出現：',
+    tier3Label: '距開始日不到1天，或未出現：',
     tier3Text: '訂金不予退還',
     sec3Note:
       '已經產生的銀行或支付機構手續費，可能會從退款中扣除。我們代您預先支付的第三方費用（公園門票、飯店訂金、野生動物吉普車等），只有在該供應商允許退款時才會退還。',
@@ -799,8 +802,8 @@ export const zh: Dict = {
     cancellation: {
       title: '取消政策 | Sundown Tours 斯里蘭卡',
       description:
-        '斯里蘭卡專屬行程的取消條件說明。行程開始前14天以前，通常可以免費取消，訂金與變更的規定也請查看頁面詳細說明。',
-      keywords: '斯里蘭卡行程取消, 斯里蘭卡免費取消 14天, Sundown Tours 政策',
+        '斯里蘭卡專屬行程的取消條件說明。行程開始前1天以前可免費取消，訂金、退款與變更的規定也請查看頁面詳細說明。',
+      keywords: '斯里蘭卡行程取消, 斯里蘭卡免費取消 1天前, Sundown Tours 政策',
     },
     bookingSuccess: {
       title: '預訂已收到 | Sundown Tours 斯里蘭卡',
@@ -814,8 +817,8 @@ export const zh: Dict = {
     },
     tour10: {
       title: '10天斯里蘭卡專屬包車之旅 | 環島完整行程',
-      description: '威爾帕圖、阿努拉德普勒、錫吉里耶、康提、艾拉與希卡杜瓦海灘，10天環島專屬司機行程。直接預訂，免費報價。',
-      keywords: '斯里蘭卡10天行程, 斯里蘭卡環島, 斯里蘭卡10天包車, 希卡杜瓦海灘',
+      description: '威爾帕圖、阿努拉德普勒、錫吉里耶、康提、艾拉與米瑞莎海灘，10天環島專屬司機行程。直接預訂，免費報價。',
+      keywords: '斯里蘭卡10天行程, 斯里蘭卡環島, 斯里蘭卡10天包車, 米瑞莎海灘',
     },
     tour8: {
       title: '8天斯里蘭卡專屬包車之旅 | 亞拉與米瑞莎海灘',
@@ -829,7 +832,7 @@ export const zh: Dict = {
     },
     tour5: {
       title: '5天斯里蘭卡專屬包車之旅 | 茶鄉與海岸',
-      description: '錫吉里耶、康提、努沃勒埃利耶茶鄉、艾拉，並以馬杜河與南部海岸作結。5天專屬司機行程，入住4星級飯店，免費報價。',
+      description: '錫吉里耶、康提、努沃勒埃利耶茶鄉、艾拉火車與烏達瓦拉韋野生動物遊，並以南部海岸作結。5天專屬司機行程，入住4星級飯店，免費報價。',
       keywords: '斯里蘭卡5天行程, 努沃勒埃利耶茶鄉, 斯里蘭卡5天包車, 斯里蘭卡專屬司機',
     },
     tour4: {

@@ -11,7 +11,7 @@ export const UK_FROM_UK_GUIDE: ArticleContent = {
    {
     "id": "whoThisIsFor",
     "title": "Sri Lanka holidays from the UK, without a coach tour",
-    "body": "Sundown Tours is a Sri Lanka based private tour operator, licensed since 1992. We are not an airline or a UK package brand: you book your own flights and we look after everything on the ground. We meet you at Colombo airport (CMB) with a licensed chauffeur guide, then run private Sri Lanka tours covering culture, wildlife and beaches.\n\nBecause you book directly with our local team, there are no middlemen and no hidden commission. You receive a free written quote that lists the vehicle, the driver guide and the hotels. A private vehicle is the usual choice for UK couples, families and small groups who want a tailor made Sri Lanka tour instead of a fixed group departure."
+    "body": "Sundown Tours is a Sri Lanka based private tour operator, planning private tours since 1992. We are not an airline or a UK package brand: you book your own flights and we look after everything on the ground. We meet you at Colombo airport (CMB) with an experienced chauffeur guide, then run private Sri Lanka tours covering culture, wildlife and beaches.\n\nBecause you book directly with our local team, there are no middlemen and no hidden commission. You receive a free written quote that lists the vehicle, the driver guide and the hotels. A private vehicle is the usual choice for UK couples, families and small groups who want a tailor made Sri Lanka tour instead of a fixed group departure."
    },
    {
     "id": "flightTime",
@@ -64,7 +64,7 @@ export const UK_FROM_UK_GUIDE: ArticleContent = {
    },
    {
     "q": "Is it safe to travel to Sri Lanka from the UK?",
-    "a": "Yes, for standard tourist circuits when you use reputable transport, keep valuables secure in crowds and follow temple dress codes. Read our safety guide and current FCDO advice. A licensed private driver is the usual UK visitor setup."
+    "a": "Yes, for standard tourist circuits when you use reputable transport, keep valuables secure in crowds and follow temple dress codes. Read our safety guide and current FCDO advice. An experienced private driver is the usual UK visitor setup."
    },
    {
     "q": "What is the time difference between the UK and Sri Lanka?",

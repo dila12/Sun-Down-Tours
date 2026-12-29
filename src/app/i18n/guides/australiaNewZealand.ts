@@ -17,13 +17,13 @@ export const AUSTRALIA_NZ_GUIDE: ArticleContent = {
    {"value": "About 10 hours", "label": "Nonstop from Melbourne and Sydney"},
    {"value": "Free ETA", "label": "For Australian and New Zealand passports"},
    {"value": "4.5 to 5.5 hours", "label": "Behind eastern Australia, so mild jet lag"},
-   {"value": "Since 1992", "label": "Licensed local operator, book direct"}
+   {"value": "Since 1992", "label": "Local team, book direct"}
   ],
   "sections": [
    {
     "id": "whoThisIsFor",
     "title": "Private Sri Lanka tours for Australians and New Zealanders",
-    "body": "Sundown Tours is a Sri Lanka based private tour operator, licensed since 1992. We are not an airline or a package holiday brand: you book your own flights and we look after everything on the ground. A licensed chauffeur guide meets you at Colombo airport (CMB), drives you in a private air conditioned vehicle and plans each day around you.\n\nBecause you book directly with our local team, there is no reseller between you and the people running your trip. You receive a free written quote that lists the vehicle, the driver guide and the hotels. Private touring suits Australian and New Zealand couples, families with children, friends travelling together and small groups who want a tailor made route instead of a fixed group departure."
+    "body": "Sundown Tours is a Sri Lanka based private tour operator, planning private tours since 1992. We are not an airline or a package holiday brand: you book your own flights and we look after everything on the ground. An experienced chauffeur guide meets you at Colombo airport (CMB), drives you in a private air conditioned vehicle and plans each day around you.\n\nBecause you book directly with our local team, there is no reseller between you and the people running your trip. You receive a free written quote that lists the vehicle, the driver guide and the hotels. Private touring suits Australian and New Zealand couples, families with children, friends travelling together and small groups who want a tailor made route instead of a fixed group departure."
    },
    {
     "id": "flights",
@@ -93,7 +93,7 @@ export const AUSTRALIA_NZ_GUIDE: ArticleContent = {
    },
    {
     "q": "Is Sri Lanka safe for Australian and New Zealand tourists?",
-    "a": "Standard tourist routes are widely travelled, especially with a licensed private driver, careful valuables handling in crowds and respectful temple dress. Check current advice on Smartraveller if you are Australian or SafeTravel if you are a New Zealander before you book."
+    "a": "Standard tourist routes are widely travelled, especially with an experienced private driver, careful valuables handling in crowds and respectful temple dress. Check current advice on Smartraveller if you are Australian or SafeTravel if you are a New Zealander before you book."
    },
    {
     "q": "How many days do I need in Sri Lanka?",
@@ -101,11 +101,11 @@ export const AUSTRALIA_NZ_GUIDE: ArticleContent = {
    },
    {
     "q": "How does a private driver guided tour work in Sri Lanka?",
-    "a": "A licensed chauffeur guide meets you at the airport, drives you in a private air conditioned vehicle and follows an itinerary built around your dates and interests. You choose the pace, the stops and the hotels, and you can change plans on the road."
+    "a": "An experienced chauffeur guide meets you at the airport, drives you in a private air conditioned vehicle and follows an itinerary built around your dates and interests. You choose the pace, the stops and the hotels, and you can change plans on the road."
    },
    {
     "q": "Can I book a Sri Lanka tour directly instead of through a marketplace?",
-    "a": "Yes. Sundown Tours is a local operator licensed since 1992, and you can book directly with our team. You receive one free written quote covering the route, vehicle, driver guide and hotels, with no reseller in between."
+    "a": "Yes. Sundown Tours is a local team planning private tours since 1992, and you can book directly with our team. You receive one free written quote covering the route, vehicle, driver guide and hotels, with no reseller in between."
    },
    {
     "q": "Can you plan a family or honeymoon tour from Australia?",

@@ -111,21 +111,26 @@ export const pl: Dict = {
       previewAlt: 'Podgląd zdjęcia z wycieczki',
       bookNow: 'Zarezerwuj ta wycieczkę',
       chatWhatsApp: 'Napisz na WhatsApp',
-      trustFreeCancel: 'Bezpłatne anulowanie',
+      trustFreeCancel: 'Bezpłatne odwołanie do 1 dnia przed',
       trustPayLater: 'Zapłać później',
       trustLocal: 'Lokalny zespół od 1992',
+      directTitle: 'Dlaczego warto rezerwować bezpośrednio w Sundown Tours?',
+      direct1: 'Planujesz podróż z lokalnym zespołem, który ją realizuje.',
+      direct2: 'Trasę, hotele i tempo można dopasować do Ciebie.',
+      direct3: 'Otrzymujesz pełną cenę na piśmie, zanim zapłacisz.',
+      direct4: 'Możesz pisać do nas na WhatsApp przed podróżą i w jej trakcie.',
       reviewsTripAdvisor: 'Przeczytaj opinie TripAdvisor',
       mobileBookBar: 'Gotowy do rezerwacji?',
     },
     card: {
       perPerson: '/ osoba',
-      freeCancel: 'Bezpłatna anulacja',
-      instantConfirm: 'Natychmiastowe potwierdzenie',
+      freeCancel: 'Bezpłatne odwołanie do 1 dnia przed',
+      instantConfirm: 'Potwierdzenie w ciągu 24 godzin',
       payLater: 'Płatność później',
     },
     booking: {
       title: 'Zarezerwuj te wycieczkę',
-      freeCancel: 'Bezpłatna anulacja',
+      freeCancel: 'Bezpłatne odwołanie do 1 dnia przed',
       payLater: 'Płatność później',
       travelers: 'Podróżni',
       travelersWord: 'podroznych',
@@ -337,7 +342,7 @@ export const pl: Dict = {
       kdhWhiteAlt: 'Biały van Toyota z wysokim dachem na rodzinne wycieczki po Sri Lance',
       kdhSilver: 'Srebrny van z wysokim dachem',
       kdhSilverAlt: 'Srebrny van Toyota z wysokim dachem na wycieczki grupowe po Sri Lance',
-      note: 'Klimatyzacja · Licencjonowany kierowca · Tablice rejestracyjne zamazane dla prywatności',
+      note: 'Klimatyzacja · Doświadczony kierowca · Tablice rejestracyjne zamazane dla prywatności',
     },
     faqTitle: 'Najczęściej zadawane pytania',
     faq: [
@@ -347,7 +352,7 @@ export const pl: Dict = {
       },
       {
         q: 'Czy pakiety wakacyjne obejmują prywatnego kierowcę?',
-        a: 'Tak. Każdy prywatny pakiet obejmuje licencjonowanego, anglojęzycznego kierowcę przewodnika, klimatyzowany pojazd, paliwo i wszystkie koszty kierowcy. Nie dzielisz auta z innymi grupami.',
+        a: 'Tak. Każdy prywatny pakiet obejmuje doświadczonego, anglojęzycznego kierowcę przewodnika, klimatyzowany pojazd, paliwo i wszystkie koszty kierowcy. Nie dzielisz auta z innymi grupami.',
       },
       {
         q: 'Czy mogę dostosować wakacje na Sri Lance?',
@@ -414,8 +419,8 @@ export const pl: Dict = {
         a: 'Tworzymy prywatne wycieczki po Sri Lance od 1992 roku, z ponad 30 letnim lokalnym doświadczeniem i tysiącami zadowolonych podróżnych z całej Europy.',
       },
       {
-        q: 'Czy jesteście licencjonowanym lokalnym organizatorem?',
-        a: 'Tak, Sundown Tours to zarejestrowany i licencjonowany lankijski organizator turystyki z profesjonalnymi, zatwierdzonymi przez rząd kierowcami przewodnikami.',
+        q: 'Czy Sundown Tours to zarejestrowana lokalna firma?',
+        a: 'Tak. Sundown Tours to firma zarejestrowana na Sri Lance z siedzibą w Waskaduwa, Kalutara. Planujesz podróż bezpośrednio z naszym lokalnym zespołem i podróżujesz z doświadczonym kierowcą przewodnikiem.',
       },
       {
         q: 'W jakich językach mówią Wasi przewodnicy?',
@@ -434,7 +439,7 @@ export const pl: Dict = {
       s1Title: 'Prywatne objazdy po Sri Lance',
       s1Desc: 'Wielodniowe prywatne objazdy z dedykowanym kierowca przewodnikiem: kultura, przyroda, góry i plażę.',
       s2Title: 'Usługi prywatnego kierowcy',
-      s2Desc: 'Komfortowe klimatyzowane pojazdy z licencjonowanym anglojęzycznym kierowca przez całą podróż.',
+      s2Desc: 'Komfortowe klimatyzowane pojazdy z doświadczonym anglojęzycznym kierowca przez całą podróż.',
       s3Title: 'Pakiety wakacyjne na miarę',
       s3Desc: 'W pełni spersonalizowane trasy dostosowane do Twoich terminów, zainteresowań, tempa i budżetu.',
       s4Title: 'Safari',
@@ -448,7 +453,7 @@ export const pl: Dict = {
     faq: [
       {
         q: 'Co obejmuje usługa kierowcy?',
-        a: 'Nasza usługa kierowcy obejmuje nowoczesny klimatyzowany pojazd, licencjonowanego anglojęzycznego kierowcę przewodnika, paliwo, parking oraz nocleg i wyżywienie kierowcy.',
+        a: 'Nasza usługa kierowcy obejmuje nowoczesny klimatyzowany pojazd, doświadczonego anglojęzycznego kierowcę przewodnika, paliwo, parking oraz nocleg i wyżywienie kierowcy.',
       },
       {
         q: 'Czy oferujecie odbiór z lotniska?',
@@ -486,7 +491,7 @@ export const pl: Dict = {
       },
       {
         q: 'Czy mogę wynająć tylko prywatnego kierowcę, bez pakietu hoteli?',
-        a: 'Tak. Wybierz pełny pakiet z hotelami albo samego kierowcę przewodnika, jeśli noclegi rezerwujesz samodzielnie. Obie opcje obejmują licencjonowanego prywatnego kierowcę przewodnika.',
+        a: 'Tak. Wybierz pełny pakiet z hotelami albo samego kierowcę przewodnika, jeśli noclegi rezerwujesz samodzielnie. Obie opcje obejmują doświadczonego prywatnego kierowcę przewodnika.',
       },
     ],
   },
@@ -593,12 +598,12 @@ export const pl: Dict = {
     h1: 'Polityka anulowania',
     heroText:
       'Ta strona wyjaśnia, jak Sundown Tours Sri Lanka obsługuje zmiany rezerwacji, zaliczki i anulowania dla prywatnych wycieczek i usług kierowcy.',
-    lastUpdated: 'Ostatnia aktualizacja: 18 lipca 2026',
+    lastUpdated: 'Ostatnia aktualizacja: 29 grudnia 2026',
     backLink: 'Powrót do strony głównej',
     summaryTitle: 'W skrócie',
     s1: 'Zapytania są bezpłatne \u2014 brak opłat przed potwierdzeniem',
     s2: 'Zaliczka może być wymagana, aby zarezerwować Twoje terminy',
-    s3: 'Bezpłatne odwołanie do 14 dni przed rozpoczęciem wycieczki',
+    s3: 'Bezpłatne odwołanie do 1 dnia przed rozpoczęciem wycieczki',
     s4: 'Skontaktuj się z nami przez WhatsApp lub e mail, aby poprosić o zmiany',
     sec1Title: '1. Przed potwierdzeniem rezerwacji',
     sec1P1:
@@ -613,11 +618,9 @@ export const pl: Dict = {
     sec3Title: '3. Anulowanie przez Ciebie',
     sec3Intro:
       'Jeśli musisz odwołać potwierdzona rezerwacje, skontaktuj się z nami jak najszybciej. Zwroty zależą od tego, z jakim wyprzedzeniem anulujesz:',
-    tier1Label: '14 dni lub więcej przed data rozpoczęcia wycieczki:',
+    tier1Label: '1 dzień lub więcej przed datą rozpoczęcia wycieczki:',
     tier1Text: 'pełny zwrot wplaconej zaliczki',
-    tier2Label: '7\u201313 dni przed data rozpoczęcia wycieczki:',
-    tier2Text: 'zwrot 50% zaliczki',
-    tier3Label: 'Mniej niż 7 dni przed data rozpoczęcia lub brak stawienia się:',
+    tier3Label: 'Mniej niż 1 dzień przed datą rozpoczęcia lub brak stawienia się:',
     tier3Text: 'zaliczka jest bezzwrotna',
     sec3Note:
       'Opłaty bankowe lub opłaty dostawcy płatności już poniesione mogą być odliczone od każdego zwrotu. Koszty stron trzecich opłacone z góry w Twoim imieniu (bilety do parków, zaliczki hotelowe, jeepy safari itp.) są zwracane tylko, jeśli dostawcy tych usług na to zezwalają.',
@@ -816,7 +819,7 @@ export const pl: Dict = {
     tour10: {
       title: 'Sri Lanka 10 dni wycieczka prywatna | Objeżdżanie wyspy',
       description:
-        'Sri Lanka 10 dni, prywatna wycieczka z kierowcą: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella i plaża Hikkaduwa. Hotele 4 gwiazdki. Zapytaj o ofertę.',
+        'Sri Lanka 10 dni, prywatna wycieczka z kierowcą: Wilpattu, Anuradhapura, Sigiriya, Kandy, Ella i plaża Mirissa. Hotele 4 gwiazdki. Zapytaj o ofertę.',
       keywords: 'Sri Lanka 10 dni, wycieczka Sri Lanka 10 dni, objazd Sri Lanki z kierowcą',
     },
     tour8: {
@@ -846,7 +849,7 @@ export const pl: Dict = {
     tour2ek: {
       title: 'Sri Lanka 2 dni wycieczka prywatna | Ella i Kandy',
       description:
-        'Sri Lanka 2 dni, prywatna wycieczka z kierowcą: Ella, Kandy i safari w Udawalawe, transfer z lotniska. Hotele 4 gwiazdki. Zapytaj o ofertę. Zespół od 1992.',
+        'Sri Lanka 2 dni, prywatna wycieczka z kierowcą: Ella, Kandy i słonie w Udawalawe, transfer z lotniska. Hotele 4 gwiazdki. Zapytaj o ofertę. Zespół od 1992.',
       keywords: 'Sri Lanka 2 dni, wycieczka Sri Lanka 2 dni, objazd Sri Lanki z kierowcą',
     },
     tour2ey: {
@@ -870,7 +873,7 @@ export const pl: Dict = {
     kandyDay: {
       title: 'Wycieczka Kandy Sri Lanka z kierowcą | Świątynia Zęba',
       description:
-        'Wycieczka Kandy Sri Lanka z kierowcą: Świątynia Zęba, jezioro Kandy i ogród botaniczny. Elastyczny plan, tylko Twoja grupa. Zapytaj o ofertę.',
+        'Wycieczka Kandy Sri Lanka z kierowcą: Świątynia Zęba, jezioro Kandy i fabryka herbaty. Elastyczny plan, tylko Twoja grupa. Zapytaj o ofertę.',
       keywords: 'wycieczka Kandy Sri Lanka, Kandy jednodniowa z kierowcą, prywatna wycieczka Sri Lanka',
     },
     sigiriyaDay: {
@@ -996,8 +999,8 @@ export const pl: Dict = {
     cancellation: {
       title: 'Polityka anulowania | Sundown Tours Sri Lanka',
       description:
-        'Zasady anulowania prywatnych wycieczek Sri Lanka. Darmowe anulowanie zwykle do 14 dni przed startem. Przeczytaj i zapytaj o ofertę. Trasy na miarę.',
-      keywords: 'anulowanie wycieczki Sri Lanka, darmowe 14 dni, polityka Sundown Tours',
+        'Zasady anulowania prywatnych wycieczek po Sri Lance: bezpłatne odwołanie do 1 dnia przed rozpoczęciem. Zaliczka, zwrot i zmiany jasno wyjaśnione.',
+      keywords: 'anulowanie wycieczki Sri Lanka, darmowe 1 dzień przed, polityka Sundown Tours',
     },
     restaurants: {
       title: 'Gdzie jeść na Sri Lance | Wybrzeże i wskazówki',

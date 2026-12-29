@@ -6,7 +6,7 @@ export const TOUR_OFFER_CURRENCY = 'USD' as const;
 
 /** pageId → 2-person package price in USD */
 export const TOUR_PRICE_2P_USD: Readonly<Record<string, number>> = {
-  ellaDay: 350,
+  ellaDay: 290,
   galleDay: 190,
   kandyDay: 250,
   sigiriyaDay: 266,
